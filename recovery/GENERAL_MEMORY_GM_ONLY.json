@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.030",
+  "cursor": "s19.text.033",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -15687,7 +15687,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.030"
+        "s19.text.033",
+        "s19.text.030",
+        "s19.text.031"
       ]
     },
     "place:ae853e75dcce0956": {
@@ -21776,28 +21778,6 @@
         "s12.text.055"
       ]
     },
-    "shiki_hyuga_biopsy_ao": {
-      "aliases": [
-        "shiki hyuga biopsy ao",
-        "Жизнеспособный биоптат донорского Бьякугана Ао"
-      ],
-      "facts": [],
-      "id": "shiki_hyuga_biopsy_ao",
-      "kind": "item",
-      "label": "Жизнеспособный биоптат донорского Бьякугана Ао",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s19.text.027",
-          "turn": "s19.text.027"
-        }
-      ],
-      "sources": [
-        "s19.text.027"
-      ]
-    },
     "shiki_kiri_coin_s19": {
       "aliases": [
         "shiki kiri coin s19",
@@ -23305,8 +23285,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -23346,7 +23325,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.030",
+          "seen": "s19.text.033",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23355,8 +23334,7 @@
       ],
       "sources": [
         "recovery/cast/terumi_mei.json",
-        "recovery/HOT.json",
-        "s19.text.030"
+        "recovery/HOT.json"
       ]
     },
     "tetsu": {
@@ -24441,13 +24419,6 @@
       "type": "held_by"
     },
     {
-      "from": "shiki_hyuga_biopsy_ao",
-      "source": "s19.text.027",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "kiri_training_hall_key_s19",
       "source": "s19.text.030",
       "status": "projected",
@@ -24456,5 +24427,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1833
+  "source_turns_indexed": 1834
 }
