@@ -1,4 +1,4 @@
-# Цунадэ · разговоры с Шики (118 ходов)
+# Цунадэ · разговоры с Шики (119 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -7,4 +7,4 @@
 - s16: 34 ходов, s16.text.019–s16.text.121 → `memory/npc/tsunade.talk.s16.md`
 - s17: 32 ходов, s17.text.032–s17.text.133 → `memory/npc/tsunade.talk.s17.md`
 - s18: 19 ходов, s18.text.001–s18.text.146 → `memory/npc/tsunade.talk.s18.md`
-- s19: 17 ходов, s19.text.002–s19.text.094 → `memory/npc/tsunade.talk.s19.md`
+- s19: 18 ходов, s19.text.002–s19.text.095 → `memory/npc/tsunade.talk.s19.md`

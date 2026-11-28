@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.094",
+  "cursor": "s19.text.095",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.094:0": {
+    "canon:s19.text.095:0": {
       "aliases": [
-        "canon:s19.text.094:0",
-        "s19.text.094: Хиаши объяснил свою реакцию s19.089 на грудную клетку: необычная разветвлённость и организация чакропутей вокруг сердца и между органами при сохранных органах и согла"
+        "canon:s19.text.095:0",
+        "s19.text.095: Шики добровольно принял приглашение Хиаши, ознакомился со всеми сохранившимися непосредственно о Тенсейгане текстами в библиотеке поместья. Новый ограниченный лор кам"
       ],
       "facts": [],
-      "id": "canon:s19.text.094:0",
+      "id": "canon:s19.text.095:0",
       "kind": "canon",
-      "label": "s19.text.094: Хиаши объяснил свою реакцию s19.089 на грудную клетку: необычная разветвлённость и организация чакропутей вокруг сердца и между органами при сохранных органах и согла",
+      "label": "s19.text.095: Шики добровольно принял приглашение Хиаши, ознакомился со всеми сохранившимися непосредственно о Тенсейгане текстами в библиотеке поместья. Новый ограниченный лор кам",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.094"
+        "s19.text.095"
       ]
     },
     "captive_guard": {
@@ -870,12 +870,13 @@
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.038",
+          "seen": "s19.text.095",
           "voice": "Вежливый, слегка смущённый."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json"
+        "recovery/cast/chojuro.json",
+        "s19.text.095"
       ]
     },
     "clinic_assistant": {
@@ -2378,12 +2379,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.094"
+          "seen": "s19.text.095"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.095"
       ]
     },
     "hidan": {
@@ -4163,7 +4165,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4202,12 +4205,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.037",
+          "seen": "s19.text.095",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s19.text.095"
       ]
     },
     "kiri_training_hall_key_s19": {
@@ -11035,7 +11039,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.094",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -11058,7 +11061,8 @@
         "s16.text.116",
         "s16.text.117",
         "s16.text.118",
-        "s16.text.119"
+        "s16.text.119",
+        "s16.text.120"
       ]
     },
     "place:53cb9e14de8eae9b": {
@@ -16910,6 +16914,25 @@
         "s08.text.020"
       ]
     },
+    "place:c2600e0cd5a5692c": {
+      "aliases": [
+        "place:c2600e0cd5a5692c",
+        "Конохагакуре, поместье Хьюга, библиотека",
+        "Конохагакуре",
+        "поместье Хьюга",
+        "библиотека"
+      ],
+      "facts": [],
+      "id": "place:c2600e0cd5a5692c",
+      "kind": "place",
+      "label": "Конохагакуре, поместье Хьюга, библиотека",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.095"
+      ]
+    },
     "place:c260bf06d3c7477d": {
       "aliases": [
         "place:c260bf06d3c7477d",
@@ -22598,14 +22621,10 @@
         {
           "seen": "s19.text.094",
           "state": "Вручила подписанный допуск, организован проводник."
-        },
-        {
-          "state": "Вручила подписанный допуск, организован проводник."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "recovery/HOT.json"
+        "recovery/cast/shizune.json"
       ]
     },
     "signalshchik": {
@@ -23731,7 +23750,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 173,
+      "mention_count": 174,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23739,13 +23758,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:48:00",
-          "excerpt": "да как соответствующие структуры Сангэнгана непрерывно сохраняли свою активность. **Хиаши:** — Тенсейган… Цунадэ повернула к нему голову. **Цунадэ:** — Что? Хиаши помедлил. Из коридора донёсся звук шагов, и он дождался, пока они стихнут за дверью. Лишь затем м",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.092"
         },
         {
           "at": "0010-05-22T09:51:00",
@@ -23760,20 +23772,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.094"
+        },
+        {
+          "at": "0010-05-22T10:24:00",
+          "excerpt": "Хьюга **Мугами Шики:** — Понятно. Благодарю за объяснение. И да, я хотел бы ознакомиться с записями. Цунадэ убрала сравнительные схемы в отдельную папку, закрыла её и положила в запирающийся ящик стола. **Цунадэ:** — Хиаши, прошу пока сохранить содержание наше",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.095"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.094",
-          "state": "Распорядилась выдать допуск и проводника."
-        },
-        {
+          "seen": "s19.text.095",
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "s19.text.095"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24712,5 +24728,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1889
+  "source_turns_indexed": 1890
 }
