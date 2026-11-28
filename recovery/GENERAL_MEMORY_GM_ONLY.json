@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.150",
+  "cursor": "s18.text.151",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -4978,7 +4978,7 @@
       "id": "matros",
       "kind": "npc",
       "label": "Матрос",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -4993,6 +4993,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.150"
+        },
+        {
+          "at": "0010-05-17T22:29:00",
+          "excerpt": "куре Шики поднёс зажигалку к сигарете матроса. **Мугами Шики:** — А когда-то времена не были такими? Матрос прикрыл огонёк широкой ладонью, затянулся и откинулся спиной на деревянный борт. **Матрос:** — Ха. Пожалуй, никогда. Он некоторое время молчал. Под ногт",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.151"
         }
       ],
       "projections": [
@@ -16356,6 +16363,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s18.text.151",
         "s18.text.150"
       ]
     },
@@ -20473,8 +20481,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/rybak.json",
-        "s18.text.150"
+        "recovery/cast/rybak.json"
       ]
     },
     "ryuchi_west_elder": {
@@ -23261,7 +23268,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 180,
+      "mention_count": 181,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23269,13 +23276,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T21:32:00",
-          "excerpt": "стка на операционной поверхности. Отростки постепенно освободили его тело, не изменив положения инородного предмета. Коюки самостоятельно перебралась на свободную полку, подальше от инструментов и рабочего пространства медиков. Помощник начал готовить инфузион",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.148"
         },
         {
           "at": "0010-05-17T22:18:00",
@@ -23290,16 +23290,27 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.150"
+        },
+        {
+          "at": "0010-05-17T22:29:00",
+          "excerpt": "словно рассказывал об одном из сотен своих рейсов между островами. Из дверей корабельной надстройки показалась Коюки. Она пересекла палубу, но, приблизившись к курящим мужчинам, резко свернула в сторону. Табачный дым явно пришёлся ей не по нраву. **Коюки:** — ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.151"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.149",
+          "seen": "s18.text.151",
+          "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
+        },
+        {
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -23855,5 +23866,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1785
+  "source_turns_indexed": 1786
 }
