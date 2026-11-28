@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.065: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
 - s19.text.064: поправки игрока: 1
 - s19.text.063: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
 - s19.text.062: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.008: Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Ао (`npc/ao`), Шиноби Песка (`npc/suna_night_gate_guard`), Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
 - s19.text.007: Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), вещь `kiri_guest_order`
 - s19.text.006: Тёдзюро (`npc/chojuro`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
-- s19.text.005: Ао (`npc/ao`), Гаара (`npc/gaara`)
