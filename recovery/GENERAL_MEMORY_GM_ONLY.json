@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.006",
+  "cursor": "s19.text.007",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.006",
+          "seen": "s19.text.007",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -825,7 +825,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -833,12 +833,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
+        },
+        {
+          "at": "0010-05-21T09:53:00",
+          "excerpt": "Тёдзюро рад знакомству, Мугами Шики. #прохожу в кабинет# <text color=\"secondary\" size=\"xs\">Пятница, 21 мая 1287 года · 09:53</text> ### Киригакуре. Кабинет Мидзукагэ **Мугами Шик",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.007"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.006",
+          "seen": "s19.text.007",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -847,8 +854,7 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s19.text.006"
+        "recovery/HOT.json"
       ]
     },
     "clinic_assistant": {
@@ -3724,13 +3730,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "ao",
+          "holder": "terumi_mei",
           "since": "s19.text.003",
-          "turn": "s19.text.003"
+          "turn": "s19.text.007"
         }
       ],
       "sources": [
-        "s19.text.003"
+        "s19.text.007"
       ]
     },
     "kiri_guest_visitor": {
@@ -3776,13 +3782,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.006",
+          "seen": "s19.text.007",
           "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
-        "s19.text.006"
+        "s19.text.007"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -3828,13 +3834,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.006",
+          "seen": "s19.text.007",
           "state": "По сообщению Ао, ночью дал показания; их проверяют."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
-        "s19.text.006"
+        "s19.text.007"
       ]
     },
     "kiri_hunter_man": {
@@ -4006,6 +4012,54 @@
       ],
       "sources": [
         "recovery/cast/kiri_port_guard_senior.json"
+      ]
+    },
+    "kiri_research_chief": {
+      "aliases": [
+        "kiri research chief",
+        "Начальник исследовательского отдела"
+      ],
+      "facts": [],
+      "id": "kiri_research_chief",
+      "kind": "npc",
+      "label": "Начальник исследовательского отдела",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0010-05-21T09:30:00",
+          "excerpt": "му. **Ао:** — Доброе утро, Мугами-сан. В руке он держал тонкую папку с документами, перевязанную красным шнуром. **Ао:** — Мидзукагэ осведомлена о вчерашнем происшествии. Оба задержанных живы. Начальник исследовательского отдела уже находится в резиденции. Вет",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.005"
+        },
+        {
+          "at": "0010-05-21T09:52:00",
+          "excerpt": "вас ночь была менее приятна. Ао коротко усмехнулся, потирая переносицу. **Ао:** — Я спал часа два. Но начальник исследовательского отдела, подозреваю, и того меньше. Ветеран дождался Шики у калитки. Они вышли на улицу, где торговцы уже расставляли деревянные я",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.006"
+        },
+        {
+          "at": "0010-05-21T09:53:00",
+          "excerpt": "йчас он требует, чтобы его показания рассматривались отдельно от показаний старшего. Начальник отдела шумно вдохнул. **Начальник исследовательского отдела:** — Мидзукагэ-сама, обстоятельства операции… **Мэй:** — Я ещё не закончила. Мужчина замолчал. За окнами ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.007"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Руководитель исследовательского отдела Кири.",
+          "seen": "s19.text.007"
+        },
+        {
+          "role": "Руководитель исследовательского отдела Кири."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kiri_research_chief.json",
+        "recovery/HOT.json",
+        "s19.text.007"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -17468,6 +17522,25 @@
         "s10.text.020"
       ]
     },
+    "place:d3735f04be22c2af": {
+      "aliases": [
+        "place:d3735f04be22c2af",
+        "Страна Воды, Киригакуре, резиденция Мидзукагэ, кабинет",
+        "Страна Воды",
+        "Киригакуре",
+        "резиденция Мидзукагэ"
+      ],
+      "facts": [],
+      "id": "place:d3735f04be22c2af",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, резиденция Мидзукагэ, кабинет",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.007"
+      ]
+    },
     "place:d3745c6077f59194": {
       "aliases": [
         "place:d3745c6077f59194",
@@ -23096,6 +23169,62 @@
         "recovery/cast/tenten.json"
       ]
     },
+    "terumi_mei": {
+      "aliases": [
+        "terumi mei",
+        "Тэруми Мэй"
+      ],
+      "facts": [],
+      "id": "terumi_mei",
+      "kind": "npc",
+      "label": "Тэруми Мэй",
+      "mention_count": 4,
+      "mentions": [
+        {
+          "at": "0010-04-27T12:00:00",
+          "excerpt": "и. Его пальцы медленно придвинулись к папке. **Ао:** — Мугами Шики. Меня зовут Ао. Я представляю Пятую Мидзукагэ, Тэруми Мэй. Он слегка наклонил голову и указал на свободное место. **Ао:** — Прежде всего хочу прояснить позицию моего руководства. Мы рассматрива",
+          "source": "archive/session-016-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s16.text.076"
+        },
+        {
+          "at": "0010-05-16T17:48:00",
+          "excerpt": "тствующих покинуть помещение. Через несколько мгновений закрылась дверь. **Офицер корабельной охраны:** — Тэруми Мэй приглашает вас в Киригакуре в качестве своего личного гостя. Она готова провести переговоры девятнадцатого мая. Ваше пребывание до окончания де",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.139"
+        },
+        {
+          "at": "0010-05-20T19:07:34",
+          "excerpt": "споряжению властей Киригакуре, двое людей только что попытались лишить его свободы. До официальной встречи с Тэруми Мэй оставалось почти пятнадцать часов. Риннешаринган оставался активным. Оба противника были живы, но физически не связаны. Принудительная доста",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.001"
+        },
+        {
+          "at": "0010-05-21T09:53:00",
+          "excerpt": "ми. Правая часть её лица была скрыта густой прядью. Открытый зелёный глаз внимательно следил за вошедшими. Тэруми Мэй. Пятая Мидзукагэ. Справа от неё находился немолодой мужчина в тёмной одежде с высоким воротником. Перед ним лежали несколько раскрытых папок. ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.007"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Пятая Мидзукагэ.",
+          "seen": "s19.text.007",
+          "voice": "Мягкая, властная, не терпит перебиваний."
+        },
+        {
+          "role": "Пятая Мидзукагэ."
+        }
+      ],
+      "sources": [
+        "recovery/cast/terumi_mei.json",
+        "recovery/HOT.json",
+        "s19.text.007"
+      ]
+    },
     "tetsu": {
       "aliases": [
         "tetsu",
@@ -24151,12 +24280,12 @@
     },
     {
       "from": "kiri_guest_order",
-      "source": "s19.text.003",
+      "source": "s19.text.007",
       "status": "projected",
-      "to": "ao",
+      "to": "terumi_mei",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1809
+  "source_turns_indexed": 1810
 }
