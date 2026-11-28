@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.055: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `seina_clinic_spare_key_s19`, поправки игрока: 1
 - s19.text.054: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `shiki_seina_coin_s19`, поправки игрока: 1
 - s19.text.053: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s19.text.052: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `shiki_seina_coin_s19`, поправки игрока: 1
@@ -58,4 +59,3 @@
 - s18.text.166: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), бой
 - s18.text.165: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), бой
 - s18.text.164: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
-- s18.text.163: Неизвестный (`npc/kiri_guest_visitor`)
