@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.091",
+  "cursor": "s19.text.092",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.091:0": {
+    "canon:s19.text.092:0": {
       "aliases": [
-        "canon:s19.text.091:0",
-        "s19.text.091: Шики сообщил, что размер полученного от Ао биоптата менее миллиметра (уточнение размера ранее установленного образца s19.027). Хиаши, Цунадэ, Шизунэ услышали. Цунадэ "
+        "canon:s19.text.092:0",
+        "s19.text.092: Шики сообщил Хиаши, Цунадэ и Шизунэ о невозможности пересадки своих глаз, создания их для других, ядовитости тела и успешном переносе по воспоминанию s19.048. Это зая"
       ],
       "facts": [],
-      "id": "canon:s19.text.091:0",
+      "id": "canon:s19.text.092:0",
       "kind": "canon",
-      "label": "s19.text.091: Шики сообщил, что размер полученного от Ао биоптата менее миллиметра (уточнение размера ранее установленного образца s19.027). Хиаши, Цунадэ, Шизунэ услышали. Цунадэ ",
+      "label": "s19.text.092: Шики сообщил Хиаши, Цунадэ и Шизунэ о невозможности пересадки своих глаз, создания их для других, ядовитости тела и успешном переносе по воспоминанию s19.048. Это зая",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.091"
+        "s19.text.092"
       ]
     },
     "captive_guard": {
@@ -2378,13 +2378,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.091"
+          "seen": "s19.text.092"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
         "recovery/HOT.json",
-        "s19.text.091"
+        "s19.text.092"
       ]
     },
     "hidan": {
@@ -11036,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.091",
+        "s19.text.092",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22564,7 +22564,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 73,
+      "mention_count": 74,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22572,13 +22572,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:45:00",
-          "excerpt": "х грудной клетки, затем вернулся к голове. **Хиаши:** — Что за… Он оборвал фразу. Цунадэ молча наблюдала за ним. Шизунэ переставила чашку с чаем подальше от края стола. В наступившей тишине был слышен каждый удар настенных часов. Хиаши продолжил осмотр. Особен",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.089"
         },
         {
           "at": "0010-05-22T09:45:30",
@@ -22593,11 +22586,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.091"
+        },
+        {
+          "at": "0010-05-22T09:48:00",
+          "excerpt": "взгляд оставался настороженным. Он не стал оспаривать сказанное Шики о невозможности трансплантации. **Шизунэ:** — Обыкновенное прикосновение при этом безопасно. Мы уже имели возможность убедиться в этом. Она придвинула чашку к Хиаши. Тот поблагодарил её, но к",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.091",
+          "seen": "s19.text.092",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22606,7 +22606,8 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.092"
       ]
     },
     "signalshchik": {
@@ -23732,7 +23733,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 170,
+      "mention_count": 171,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23740,13 +23741,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:45:00",
-          "excerpt": "сочтёте необходимым, можете воспользоваться Бьякуганом для более тщательного осмотра. Хиаши посмотрел на Цунадэ. Та ответила коротким кивком. **Хиаши:** — С вашего позволения. По обе стороны его глазниц проступили напряжённые сосуды. **Бьякуган.** Шики наблюда",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.089"
         },
         {
           "at": "0010-05-22T09:45:30",
@@ -23761,11 +23755,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.091"
+        },
+        {
+          "at": "0010-05-22T09:48:00",
+          "excerpt": "да как соответствующие структуры Сангэнгана непрерывно сохраняли свою активность. **Хиаши:** — Тенсейган… Цунадэ повернула к нему голову. **Цунадэ:** — Что? Хиаши помедлил. Из коридора донёсся звук шагов, и он дождался, пока они стихнут за дверью. Лишь затем м",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.091",
+          "seen": "s19.text.092",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23774,8 +23775,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s19.text.091"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24714,5 +24714,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1886
+  "source_turns_indexed": 1887
 }
