@@ -341,6 +341,7 @@
 - Сунагакуре, резиденция Кадзекагэ · `places/sunagakure-rezidentsiya-kadzekage` · 1 ход(ов), s12–s12
 - Сунагакуре, старые водяные сады · `places/sunagakure-starye-vodyanye-sady` · 1 ход(ов), s12–s12
 - Сунагакуре, старый торговый квартал · `places/sunagakure-staryy-torgovyy-kvartal` · 1 ход(ов), s12–s12
+- Сунагакуре, улица у западной мастерской кукловодов · `places/sunagakure-ulitsa-u-zapadnoy-masterskoy-kuklovodov` · 1 ход(ов), s18–s18
 - Сунагакуре, внешняя галерея центрального госпиталя · `places/sunagakure-vneshnyaya-galereya-tsentralnogo-gospitalya` · 1 ход(ов), s11–s11
 - Сунагакуре, выход из старых водяных садов · `places/sunagakure-vykhod-iz-starykh-vodyanykh-sadov` · 1 ход(ов), s12–s12
 - Тайная лаборатория Шики, известняковая галерея северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-izvestnyakovaya-galereya-severo-z` · 1 ход(ов), s04–s04

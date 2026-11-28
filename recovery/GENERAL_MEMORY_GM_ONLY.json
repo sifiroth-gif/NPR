@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.134",
+  "cursor": "s18.text.135",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -3311,7 +3311,7 @@
       "id": "kankuro",
       "kind": "npc",
       "label": "Канкуро",
-      "mention_count": 81,
+      "mention_count": 82,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -3319,13 +3319,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-05-16T12:06:00",
-          "excerpt": "унагакуре. Западная мастерская кукловодов **Мугами Шики:** — Достаточно для того, чтобы их лечить. **Канкуро:** — Ты ещё и змей лечишь? Хотя чему я удивляюсь… Кукловод перевернул лист бумаги чистой стороной вверх. Затем достал из ящика несколько одинаковых дер",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.132"
         },
         {
           "at": "0010-05-16T12:09:00",
@@ -3340,21 +3333,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.134"
+        },
+        {
+          "at": "0010-05-16T12:34:00",
+          "excerpt": "Нет Канкуро, я пожалуй отправлюсь домой #протягиваю руку коюки, а после этого канкуро# <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 12:34</text> ### Сунагакуре. З",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.135"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.134",
-          "state": "До 11 утра исполнил собственный план: предоставил Баки подписанные письменные показания об официальном допуске Шики и обстоятельствах спасения, Баки удостоверил и внёс их в официальный архив Суны."
-        },
-        {
+          "seen": "s18.text.135",
           "state": "До 11 утра исполнил собственный план: предоставил Баки подписанные письменные показания об официальном допуске Шики и обстоятельствах спасения, Баки удостоверил и внёс их в официальный архив Суны."
         }
       ],
       "sources": [
         "recovery/cast/kankuro.json",
-        "recovery/HOT.json",
-        "s18.text.134"
+        "s18.text.135"
       ]
     },
     "kase": {
@@ -11920,6 +11916,24 @@
         "s09.text.056"
       ]
     },
+    "place:6f7b6fcc9603f308": {
+      "aliases": [
+        "place:6f7b6fcc9603f308",
+        "Сунагакуре, улица у западной мастерской кукловодов",
+        "Сунагакуре",
+        "улица у западной мастерской кукловодов"
+      ],
+      "facts": [],
+      "id": "place:6f7b6fcc9603f308",
+      "kind": "place",
+      "label": "Сунагакуре, улица у западной мастерской кукловодов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.135"
+      ]
+    },
     "place:6f9baf8f5b777910": {
       "aliases": [
         "place:6f9baf8f5b777910",
@@ -12130,13 +12144,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.134",
         "s18.text.128",
         "s18.text.129",
         "s18.text.130",
         "s18.text.131",
         "s18.text.132",
-        "s18.text.133"
+        "s18.text.133",
+        "s18.text.134"
       ]
     },
     "place:7356990db0f0bec1": {
@@ -23021,7 +23035,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 165,
+      "mention_count": 166,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23029,13 +23043,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T12:06:00",
-          "excerpt": "**Канкуро:** — Вот с этим у меня и возникнет проблема. Согнуть её легко. Заставить ползти — другое дело. Коюки спустилась на стол и расположилась рядом с деревянной цепочкой. Она медленно проползла вдоль неё, затем развернулась и проделала обратный путь. Канку",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.132"
         },
         {
           "at": "0010-05-16T12:09:00",
@@ -23050,11 +23057,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.134"
+        },
+        {
+          "at": "0010-05-16T12:34:00",
+          "excerpt": "Нет Канкуро, я пожалуй отправлюсь домой #протягиваю руку коюки, а после этого канкуро# <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 12:34</text> ### Сунагакуре. Западная мастерская кукловодов **Мугами Шики:** — Нет",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.135"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.134",
+          "seen": "s18.text.135",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23605,5 +23619,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1769
+  "source_turns_indexed": 1770
 }
