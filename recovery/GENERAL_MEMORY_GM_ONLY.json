@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.085",
+  "cursor": "s19.text.086",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.085:0": {
+    "canon:s19.text.086:0": {
       "aliases": [
-        "canon:s19.text.085:0",
-        "s19.text.085: решение ведущего, принятое в ответ на вопрос игрока до подтверждения реплики: руководство Конохи и старейшины Хьюга осведомлены о Бьякугане Ао как военном трофее; Цун"
+        "canon:s19.text.086:0",
+        "s19.text.086: прямая поправка игрока — Сангэнган состоит из ВМШ, Риннегана и Тенсейгана, а не отдельного Бьякугана. Бьякуган существовал как промежуточная стадия интеграции 21.05, "
       ],
       "facts": [],
-      "id": "canon:s19.text.085:0",
+      "id": "canon:s19.text.086:0",
       "kind": "canon",
-      "label": "s19.text.085: решение ведущего, принятое в ответ на вопрос игрока до подтверждения реплики: руководство Конохи и старейшины Хьюга осведомлены о Бьякугане Ао как военном трофее; Цун",
+      "label": "s19.text.086: прямая поправка игрока — Сангэнган состоит из ВМШ, Риннегана и Тенсейгана, а не отдельного Бьякугана. Бьякуган существовал как промежуточная стадия интеграции 21.05, ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.085"
+        "s19.text.086"
       ]
     },
     "captive_guard": {
@@ -11006,7 +11006,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.085",
+        "s19.text.086",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22534,7 +22534,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 67,
+      "mention_count": 68,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22542,13 +22542,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:15:00",
-          "excerpt": "Шики:** — Хорошо. Значит в семь утра. Можно мне более подробный план? Какаши развернул карту обратно. Шизунэ достала из папки последние донесения дозорных групп, а Цунадэ уступила дзёнину место перед столом. **Какаши:** — Разумеется. Начнём с того, что нам изв",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.083"
         },
         {
           "at": "0010-05-22T09:16:00",
@@ -22563,11 +22556,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.085"
+        },
+        {
+          "at": "0010-05-22T09:17:00",
+          "excerpt": "о-бирюзовой области вокруг вертикального зрачка. Привычных внешних признаков Бьякугана она не обнаруживала. Шизунэ приблизилась к наставнице, но осталась немного позади. Она внимательно слушала разговор, не пытаясь самостоятельно истолковать природу незнакомог",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.086"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.085",
+          "seen": "s19.text.086",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22577,7 +22577,7 @@
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s19.text.085"
+        "s19.text.086"
       ]
     },
     "signalshchik": {
@@ -23703,7 +23703,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 164,
+      "mention_count": 165,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23711,13 +23711,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:15:00",
-          "excerpt": "й план? Какаши развернул карту обратно. Шизунэ достала из папки последние донесения дозорных групп, а Цунадэ уступила дзёнину место перед столом. **Какаши:** — Разумеется. Начнём с того, что нам известно. Он обозначил район северной границы Страны Рек, где три",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.083"
         },
         {
           "at": "0010-05-22T09:16:00",
@@ -23732,11 +23725,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.085"
+        },
+        {
+          "at": "0010-05-22T09:17:00",
+          "excerpt": ". Кабинет Хокагэ **Мугами Шики:** — Беда в том, что это не бьякуган, хоть и был им в момент интеграции. Цунадэ нахмурилась. **Цунадэ:** — Он изменился уже после интеграции? Она несколько секунд рассматривала радужки Шики. Её взгляд переходил от концентрических",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.086"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.085",
+          "seen": "s19.text.086",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23746,7 +23746,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s19.text.085"
+        "s19.text.086"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24685,5 +24685,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1880
+  "source_turns_indexed": 1881
 }
