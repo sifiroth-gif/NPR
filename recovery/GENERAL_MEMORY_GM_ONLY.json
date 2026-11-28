@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.157",
+  "cursor": "s18.text.158",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s18.text.157",
+          "seen": "s18.text.158",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s18.text.157"
+        "s18.text.158"
       ]
     },
     "arai_mitiko": {
@@ -1128,8 +1128,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ebizo.json",
-        "s18.text.157"
+        "recovery/cast/ebizo.json"
       ]
     },
     "endo_hajime": {
@@ -3680,6 +3679,27 @@
         "s09.text.030"
       ]
     },
+    "kiri_guest_house_keys": {
+      "aliases": [
+        "kiri guest house keys"
+      ],
+      "facts": [],
+      "id": "kiri_guest_house_keys",
+      "kind": "item",
+      "label": "kiri guest house keys",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s18.text.158",
+          "turn": "s18.text.158"
+        }
+      ],
+      "sources": [
+        "s18.text.158"
+      ]
+    },
     "kiri_hunter_man": {
       "aliases": [
         "kiri hunter man",
@@ -3884,20 +3904,19 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "ao",
+          "holder": "shiki",
           "since": "s18.text.156",
-          "turn": "s18.text.156"
+          "turn": "s18.text.158"
         }
       ],
       "sources": [
-        "s18.text.156"
+        "s18.text.158"
       ]
     },
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -3941,8 +3960,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s18.text.157"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -10225,9 +10243,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.157",
         "s18.text.155",
-        "s18.text.156"
+        "s18.text.156",
+        "s18.text.157"
       ]
     },
     "place:4f1e6d8d4eea3cf3": {
@@ -11962,6 +11980,26 @@
         "s17.text.106",
         "s17.text.107",
         "s17.text.108"
+      ]
+    },
+    "place:6cf04d7bfa7279e1": {
+      "aliases": [
+        "place:6cf04d7bfa7279e1",
+        "Страна Воды, Киригакуре, морская гавань, у сходен",
+        "Страна Воды",
+        "Киригакуре",
+        "морская гавань",
+        "у сходен"
+      ],
+      "facts": [],
+      "id": "place:6cf04d7bfa7279e1",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, морская гавань, у сходен",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.158"
       ]
     },
     "place:6cfdffecccff3eba": {
@@ -23030,12 +23068,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.146",
+          "seen": "s18.text.158",
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s18.text.158"
       ]
     },
     "unknown_masked_prisoner": {
@@ -23325,13 +23364,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 187,
+      "mention_count": 188,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23339,13 +23379,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T18:40:00",
-          "excerpt": "ёл в сознание и мог самостоятельно разговаривать. Его отец остался в лечебнице. Два часа стоянки Шики и Коюки провели на острове. Змейка с особенным интересом осматривала тёплые камни возле источников и наблюдала за небольшими крабами, обитавшими среди прибреж",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.155"
         },
         {
           "at": "0010-05-20T18:42:00",
@@ -23360,11 +23393,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.157"
+        },
+        {
+          "at": "0010-05-20T18:47:00",
+          "excerpt": "а деревянной табличке стоял номер семь. **Ао:** — Хорошо. До завтра материалы останутся запечатанными. Коюки проводила взглядом рыбака, нёсшего корзину с мелкой серебристой рыбой. Несколько рыб ещё шевелились, ударяясь хвостами о плетёные стенки. **Коюки:** — ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.158"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.157",
+          "seen": "s18.text.158",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23373,7 +23413,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.158"
       ]
     },
     "white_snake_sage": {
@@ -23929,12 +23970,19 @@
     },
     {
       "from": "kiri_sample_research_report",
-      "source": "s18.text.156",
+      "source": "s18.text.158",
       "status": "projected",
-      "to": "ao",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "kiri_guest_house_keys",
+      "source": "s18.text.158",
+      "status": "projected",
+      "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1792
+  "source_turns_indexed": 1793
 }
