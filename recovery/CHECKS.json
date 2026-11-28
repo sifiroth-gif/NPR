@@ -1,9 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s19.text.001",
- "fold_errors": [
-  "recovery/TURN.json: news_delivered: stable event ID and channel required"
- ],
+ "cursor": "s19.text.003",
+ "fold_errors": [],
  "checks": [
   {
    "turn": "s16.text.049",
@@ -41,9 +39,35 @@
    "text": "kiri_guest_visitor_second: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
-   "turn": "s19.text.001",
-   "kind": "will",
-   "text": "«Второй неизвестный» появляется уже 5 раз, а воли у него нет: задай d.cast.kiri_guest_visitor_second.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s19.text.002",
+   "kind": "review",
+   "text": "kiri_ship_security_officer: offscreen knows+ requires knowledge_events with source/channel"
+  },
+  {
+   "turn": "s19.text.002",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4147 знаков (норма до 4000); крупнее всего: cast 1997, scene 535, cognition 372."
+  },
+  {
+   "turn": "s19.text.003",
+   "kind": "things",
+   "text": "kiri_guest_order: изменён предмет вне учёта; введён без проверки прежнего состояния"
+  },
+  {
+   "turn": "s19.text.003",
+   "kind": "review",
+   "text": "Предпроверка: дословная речь Шики не найдена под его подписью; сверить исходный текст.",
+   "since": "s19.text.002"
+  },
+  {
+   "turn": "s19.text.003",
+   "kind": "acquaint",
+   "text": "Виденное не удивляет заново: Ао уже видел «Змеиные вертикальные зрачки» (s16.text.077). Реакция — от этой памяти: узнал, сравнил, насторожился, — не открытие."
+  },
+  {
+   "turn": "s19.text.002",
+   "kind": "read",
+   "text": "«Цунадэ» вернулся в сцену, а его страница `npc/tsunade` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/tsunade.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

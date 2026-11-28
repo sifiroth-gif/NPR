@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.001",
+  "cursor": "s19.text.003",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,13 +153,19 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s18.text.159",
+          "seen": "s19.text.003",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
+          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
+        },
+        {
+          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json"
+        "recovery/cast/ao.json",
+        "recovery/HOT.json",
+        "s19.text.003"
       ]
     },
     "arai_mitiko": {
@@ -525,6 +531,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s19.text.003:0": {
+      "aliases": [
+        "canon:s19.text.003:0",
+        "s19.text.003, прямая поправка игрока: активный объединённый Риннешаринган Шики для Киригакуре — первый опыт; двое нападавших увидели его в s18.text.165, Ао и сопровождающие впервые"
+      ],
+      "facts": [],
+      "id": "canon:s19.text.003:0",
+      "kind": "canon",
+      "label": "s19.text.003, прямая поправка игрока: активный объединённый Риннешаринган Шики для Киригакуре — первый опыт; двое нападавших увидели его в s18.text.165, Ао и сопровождающие впервые",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.003"
       ]
     },
     "captive_guard": {
@@ -3672,11 +3694,31 @@
         "s18.text.158"
       ]
     },
+    "kiri_guest_order": {
+      "aliases": [
+        "kiri guest order"
+      ],
+      "facts": [],
+      "id": "kiri_guest_order",
+      "kind": "item",
+      "label": "kiri guest order",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "ao",
+          "since": "s19.text.003",
+          "turn": "s19.text.003"
+        }
+      ],
+      "sources": [
+        "s19.text.003"
+      ]
+    },
     "kiri_guest_visitor": {
       "aliases": [
         "kiri guest visitor",
-        "Неизвестный",
-        "kiri_guest_visitor"
+        "Неизвестный"
       ],
       "facts": [],
       "id": "kiri_guest_visitor",
@@ -3715,7 +3757,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.001",
+          "seen": "s19.text.003",
           "state": "Без сознания после удара, витальные функции сохранены, обследования не было."
         },
         {
@@ -3724,8 +3766,7 @@
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
-        "recovery/HOT.json",
-        "s19.text.001"
+        "recovery/HOT.json"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -3771,17 +3812,17 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.001",
-          "state": "Под зрительным гендзюцу, произвольные движения остановлены, витальные функции сохранены."
+          "seen": "s19.text.003",
+          "state": "Под иллюзией сна, руки зафиксированы сопровождающим Ао."
         },
         {
-          "state": "Под зрительным гендзюцу, произвольные движения остановлены, витальные функции сохранены."
+          "state": "Под иллюзией сна, руки зафиксированы сопровождающим Ао."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
         "recovery/HOT.json",
-        "s19.text.001"
+        "s19.text.003"
       ]
     },
     "kiri_hunter_man": {
@@ -4039,7 +4080,7 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.157",
+          "seen": "s19.text.002",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
@@ -9605,7 +9646,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.001",
+        "s19.text.003",
         "s18.text.160",
         "s18.text.161",
         "s18.text.162",
@@ -9614,7 +9655,9 @@
         "s18.text.165",
         "s18.text.166",
         "s18.text.167",
-        "s18.text.168"
+        "s18.text.168",
+        "s19.text.001",
+        "s19.text.002"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -22553,7 +22596,7 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.096"
+          "seen": "s19.text.002"
         }
       ],
       "sources": [
@@ -22602,7 +22645,7 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.084"
+          "seen": "s19.text.002"
         }
       ],
       "sources": [
@@ -23146,7 +23189,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 152,
+      "mention_count": 153,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23154,13 +23197,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-16T17:51:00",
-          "excerpt": "Сирамэ поднялась к Шики. **Сирамэ:** — Орочимару и Джирайя договорились о встрече. Завтра утром, на старой переправе. Цунадэ тоже приглашена. Она остановилась возле стола. **Сирамэ:** — И Кабуто просил передать тебе, что готов исполнить своё обещание. То, кото",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.140"
         },
         {
           "at": "0010-05-17T20:36:00",
@@ -23175,6 +23211,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
+        },
+        {
+          "at": "0010-05-20T19:15:00",
+          "excerpt": "знаки наложенной иллюзии. Старший ещё не пришёл в сознание. Спустя несколько минут отозвался другой канал связи. **Цунадэ:** — Шики, коротко насчёт Саске. Поисковая группа начнёт самостоятельную разведку по имеющимся следам. Точного местонахождения у нас пока ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.002"
         }
       ],
       "projections": [
@@ -24071,8 +24114,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "kiri_guest_order",
+      "source": "s19.text.003",
+      "status": "projected",
+      "to": "ao",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1804
+  "source_turns_indexed": 1806
 }

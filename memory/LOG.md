@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.003: Ао (`npc/ao`), Второй неизвестный (`npc/kiri_guest_visitor_second`), вещь `kiri_guest_order`, поправки игрока: 1
+- s19.text.002: Второй неизвестный (`npc/kiri_guest_visitor_second`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Ао (`npc/ao`), Шиноби Песка (`npc/suna_night_gate_guard`), Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
 - s19.text.001: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
 - s18.text.168: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), бой
 - s18.text.167: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), бой
@@ -59,5 +61,3 @@
 - s18.text.114: Тиё (`npc/chiyo`)
 - s18.text.113: Канкуро (`npc/kankuro`)
 - s18.text.112: Канкуро (`npc/kankuro`)
-- s18.text.111: Канкуро (`npc/kankuro`)
-- s18.text.110: Канкуро (`npc/kankuro`)

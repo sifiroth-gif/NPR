@@ -2,18 +2,21 @@
   "current_focus": [
     "kiri_guest_visitor",
     "kiri_guest_visitor_second",
-    "place:440792366cd64b9d"
+    "ao",
+    "place:440792366cd64b9d",
+    "kiri_guest_order"
   ],
-  "cursor": "s19.text.001",
+  "cursor": "s19.text.003",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1367,
-  "index_entities": 958,
-  "index_source_records": 1804,
-  "indexed_cursor": "s19.text.001",
+  "focus_bytes": 1659,
+  "index_entities": 960,
+  "index_source_records": 1806,
+  "indexed_cursor": "s19.text.003",
   "kinds": {
+    "canon": 1,
     "clock": 1,
     "entity": 1,
-    "item": 53,
+    "item": 54,
     "npc": 232,
     "place": 669,
     "thread": 2
@@ -25,6 +28,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s19.text.003:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -124,6 +133,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "kiri_guest_order",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "kiri_sample_receipt_s16",
       "kind": "item"
     },
@@ -173,12 +188,6 @@
       "at_1": true,
       "at_5": true,
       "id": "orochimaru_original_matrix_s17",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "possible_sasuke_hair",
       "kind": "item"
     },
     {
@@ -483,9 +492,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
