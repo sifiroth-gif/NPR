@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.092",
+  "cursor": "s19.text.093",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.092:0": {
+    "canon:s19.text.093:0": {
       "aliases": [
-        "canon:s19.text.092:0",
-        "s19.text.092: Шики сообщил Хиаши, Цунадэ и Шизунэ о невозможности пересадки своих глаз, создания их для других, ядовитости тела и успешном переносе по воспоминанию s19.048. Это зая"
+        "canon:s19.text.093:0",
+        "s19.text.093: Шики сообщил присутствующим об интеграции наследия Хьюга собственным кеккей генкай и гипотезе связи преобразования с единством Инь, Ян и природной энергии, а также о "
       ],
       "facts": [],
-      "id": "canon:s19.text.092:0",
+      "id": "canon:s19.text.093:0",
       "kind": "canon",
-      "label": "s19.text.092: Шики сообщил Хиаши, Цунадэ и Шизунэ о невозможности пересадки своих глаз, создания их для других, ядовитости тела и успешном переносе по воспоминанию s19.048. Это зая",
+      "label": "s19.text.093: Шики сообщил присутствующим об интеграции наследия Хьюга собственным кеккей генкай и гипотезе связи преобразования с единством Инь, Ян и природной энергии, а также о ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.092"
+        "s19.text.093"
       ]
     },
     "captive_guard": {
@@ -2378,13 +2378,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.092"
+          "seen": "s19.text.093"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
         "recovery/HOT.json",
-        "s19.text.092"
+        "s19.text.093"
       ]
     },
     "hidan": {
@@ -11036,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.092",
+        "s19.text.093",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22597,7 +22597,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.092",
+          "seen": "s19.text.093",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22606,8 +22606,7 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s19.text.092"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -23733,7 +23732,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 171,
+      "mention_count": 172,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23741,13 +23740,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:45:30",
-          "excerpt": "н уловил резкое повышение мышечного тонуса и учащение сердечных сокращений. **Хиаши:** — Ао из Киригакуре? Цунадэ тяжело вздохнула. Шизунэ перевела взгляд на неё, но Хокагэ не вмешалась. Глава Хьюга поднялся с кресла и подошёл к окну. Несколько секунд он смотр",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.090"
         },
         {
           "at": "0010-05-22T09:46:00",
@@ -23762,11 +23754,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.092"
+        },
+        {
+          "at": "0010-05-22T09:51:00",
+          "excerpt": "это состояние поддерживается самостоятельно. Хиаши медленно покачал головой. **Хиаши:** — Постоянно? Цунадэ поднялась и подошла к шкафу, стоявшему у стены. Пока она перебирала медицинские свитки, глава Хьюга вновь активировал Бьякуган. На этот раз его внимание",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.093"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.092",
+          "seen": "s19.text.093",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -24714,5 +24713,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1887
+  "source_turns_indexed": 1888
 }
