@@ -7,7 +7,7 @@
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 54 ход(ов), s15–s18
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 54 ход(ов), s15–s17
-- Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 51 ход(ов), s18–s19
+- Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
 - Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 38 ход(ов), s08–s15
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08

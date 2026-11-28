@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.043",
+  "cursor": "s19.text.044",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -15263,6 +15263,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.044",
         "s19.text.043"
       ]
     },
@@ -23349,12 +23350,16 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.039",
+          "seen": "s19.text.044",
           "voice": "Мягкая, властная, не терпит перебиваний."
+        },
+        {
+          "role": "Пятая Мидзукагэ."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json"
+        "recovery/cast/terumi_mei.json",
+        "recovery/HOT.json"
       ]
     },
     "tetsu": {
@@ -24447,5 +24452,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1840
+  "source_turns_indexed": 1841
 }

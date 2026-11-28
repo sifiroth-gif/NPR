@@ -60,4 +60,3 @@
 - s18.text.155: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s18.text.154: Коюки (`npc/western_nest_young_courier`)
 - s18.text.153: Матрос (`npc/matros`), Коюки (`npc/western_nest_young_courier`)
-- s18.text.152: Коюки (`npc/western_nest_young_courier`)
