@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.063: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
+- s19.text.062: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
 - s19.text.061: Кирисава Сэйна (`npc/seina`), вещь `shiki_light_kote_s16`, поправки игрока: 1
 - s19.text.060: поправки игрока: 1
 - s19.text.059: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), поправки игрока: 1
@@ -57,5 +59,3 @@
 - s19.text.006: Тёдзюро (`npc/chojuro`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
 - s19.text.005: Ао (`npc/ao`), Гаара (`npc/gaara`)
 - s19.text.004: Ао (`npc/ao`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), Шикамару Нара (`npc/shikamaru`), Тёдзи Акимичи (`npc/choji`), Асума Сарутоби (`npc/asuma`)
-- s19.text.003: Ао (`npc/ao`), Второй неизвестный (`npc/kiri_guest_visitor_second`), вещь `kiri_guest_order`, поправки игрока: 1
-- s19.text.002: Второй неизвестный (`npc/kiri_guest_visitor_second`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Ао (`npc/ao`), Шиноби Песка (`npc/suna_night_gate_guard`), Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
