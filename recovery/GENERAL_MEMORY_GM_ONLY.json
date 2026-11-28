@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.097",
+  "cursor": "s19.text.098",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.097:0": {
+    "canon:s19.text.098:0": {
       "aliases": [
-        "canon:s19.text.097:0",
-        "s19.text.097: проверка пассивной фокусировки Сангэнгана на собственной ладони; доступны анатомические структуры и тонкие нервные ветви, но ультраструктуру нервно-мышечного синапса "
+        "canon:s19.text.098:0",
+        "s19.text.098: игрок делегировал Шики на время опыта. Два повторных успешных самопереноса по воспоминанию между предварительно осмотренными свободными площадками Конохи за пределами"
       ],
       "facts": [],
-      "id": "canon:s19.text.097:0",
+      "id": "canon:s19.text.098:0",
       "kind": "canon",
-      "label": "s19.text.097: проверка пассивной фокусировки Сангэнгана на собственной ладони; доступны анатомические структуры и тонкие нервные ветви, но ультраструктуру нервно-мышечного синапса ",
+      "label": "s19.text.098: игрок делегировал Шики на время опыта. Два повторных успешных самопереноса по воспоминанию между предварительно осмотренными свободными площадками Конохи за пределами",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.097"
+        "s19.text.098"
       ]
     },
     "captive_guard": {
@@ -870,12 +870,13 @@
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.095",
+          "seen": "s19.text.098",
           "voice": "Вежливый, слегка смущённый."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json"
+        "recovery/cast/chojuro.json",
+        "s19.text.098"
       ]
     },
     "clinic_assistant": {
@@ -2378,12 +2379,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.097"
+          "seen": "s19.text.098"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.098"
       ]
     },
     "hidan": {
@@ -16926,9 +16928,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.097",
+        "s19.text.098",
         "s19.text.095",
-        "s19.text.096"
+        "s19.text.096",
+        "s19.text.097"
       ]
     },
     "place:c260bf06d3c7477d": {
@@ -24725,5 +24728,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1892
+  "source_turns_indexed": 1893
 }
