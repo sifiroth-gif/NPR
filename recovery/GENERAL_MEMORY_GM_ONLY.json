@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.158",
+  "cursor": "s18.text.159",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,19 +153,14 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s18.text.158",
+          "seen": "s18.text.159",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
-          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
-        },
-        {
-          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
         "recovery/cast/ao.json",
-        "recovery/HOT.json",
-        "s18.text.158"
+        "s18.text.159"
       ]
     },
     "arai_mitiko": {
@@ -3830,7 +3825,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -3838,13 +3833,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-05-14T17:46:00",
-          "excerpt": "опленное за день тепло. Тишину нарушил сигнал личного приёмника связи. Активировался канал Киригакуре. **Шиноби Тумана:** — Мугами, добрый вечер. Это корабельная охрана. Мне поручено передать вам уточнение относительно восточной гавани. Голос принадлежал тому ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.041"
         },
         {
           "at": "0010-05-17T18:24:00",
@@ -3859,6 +3847,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.155"
+        },
+        {
+          "at": "0010-05-20T19:02:00",
+          "excerpt": "становился у калитки. Он сверил номер на деревянной табличке и указал на соседнее строение, где жил смотритель. **Шиноби Тумана:** — Завтра в половине десятого за вами придут. До этого времени можете располагать собой. Он поклонился и ушёл. В окнах гостевого д",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.159"
         }
       ],
       "projections": [
@@ -13526,6 +13521,26 @@
         "s18.text.140"
       ]
     },
+    "place:8b669e646ed09025": {
+      "aliases": [
+        "place:8b669e646ed09025",
+        "Страна Воды, Киригакуре, гостевой дом №7, сад у калитки",
+        "Страна Воды",
+        "Киригакуре",
+        "гостевой дом №7",
+        "сад у калитки"
+      ],
+      "facts": [],
+      "id": "place:8b669e646ed09025",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, гостевой дом №7, сад у калитки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.159"
+      ]
+    },
     "place:8bf2702ed9c6fbda": {
       "aliases": [
         "place:8bf2702ed9c6fbda",
@@ -23073,8 +23088,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s18.text.158"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -23364,14 +23378,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 188,
+      "mention_count": 189,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23379,13 +23392,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T18:42:00",
-          "excerpt": "женщина с корзиной свежей рыбы. Заметив Шики, она замедлила шаг. Её маленькая дочь с любопытством посмотрела на Коюки, однако мать взяла девочку за руку и увела. Ао проследил за ними единственным открытым глазом. Затем жестом велел сопровождающим отойти на нес",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.156"
         },
         {
           "at": "0010-05-20T18:44:00",
@@ -23400,11 +23406,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.158"
+        },
+        {
+          "at": "0010-05-20T19:02:00",
+          "excerpt": "лагался небольшой сад с папоротниками и декоративным прудом. Вода в него поступала из тонкой бамбуковой трубки. Коюки спустилась на землю и немедленно отправилась обследовать камни возле пруда. Под одним из них обнаружилась маленькая лягушка. Змейка проводила ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.159"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.158",
+          "seen": "s18.text.159",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23413,8 +23426,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s18.text.158"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -23984,5 +23996,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1793
+  "source_turns_indexed": 1794
 }
