@@ -44,11 +44,11 @@
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 12 ход(ов), s15–s16
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
+- Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 12 ход(ов), s18–s18
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 11 ход(ов), s14–s14
-- Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 11 ход(ов), s18–s18
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 10 ход(ов), s05–s08
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.165",
+  "cursor": "s18.text.166",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -3704,7 +3704,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 143,
+      "mention_count": 144,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3712,13 +3712,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-20T19:07:08",
-          "excerpt": "д рубцом на челюсти, виднелось старое повреждение ушной раковины. Он машинально коснулся этого места. **Неизвестный:** — Нам сообщили, что вы чрезвычайно опасны. Мужчина поднял ладонь, обращаясь к напарнику за окном. Тот не ушёл. Напротив, приблизился к стеклу",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.163"
         },
         {
           "at": "0010-05-20T19:07:25",
@@ -3733,17 +3726,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.165"
+        },
+        {
+          "at": "0010-05-20T19:07:27",
+          "excerpt": "ведомственная печать и рисунок фуиндзюцу сохранились. Однако голосовой канал также перестал функционировать. **Неизвестный:** — Нет! Старший посмотрел на погасшие символы. Затем открыл рот, словно собираясь обратиться к своему руководителю, но ничего не произн",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.166"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.165"
+          "seen": "s18.text.166"
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
         "recovery/HOT.json",
-        "s18.text.165"
+        "s18.text.166"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -3789,13 +3789,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.165"
+          "seen": "s18.text.166"
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
         "recovery/HOT.json",
-        "s18.text.165"
+        "s18.text.166"
       ]
     },
     "kiri_hunter_man": {
@@ -9619,12 +9619,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.165",
+        "s18.text.166",
         "s18.text.160",
         "s18.text.161",
         "s18.text.162",
         "s18.text.163",
-        "s18.text.164"
+        "s18.text.164",
+        "s18.text.165"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -24120,5 +24121,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1800
+  "source_turns_indexed": 1801
 }
