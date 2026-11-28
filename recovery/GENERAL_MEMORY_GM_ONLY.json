@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.136",
+  "cursor": "s18.text.137",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -525,6 +525,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s18.text.137:0": {
+      "aliases": [
+        "canon:s18.text.137:0",
+        "s18.text.137: подтверждён первый успешный дальний физический Хирайшин Шики с небольшим живым пассажиром — Коюки добровольно держалась за шею, перенос из Суны к домашней метке успеш"
+      ],
+      "facts": [],
+      "id": "canon:s18.text.137:0",
+      "kind": "canon",
+      "label": "s18.text.137: подтверждён первый успешный дальний физический Хирайшин Шики с небольшим живым пассажиром — Коюки добровольно держалась за шею, перенос из Суны к домашней метке успеш",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.137"
       ]
     },
     "captive_guard": {
@@ -11930,8 +11946,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.136",
-        "s18.text.135"
+        "s18.text.135",
+        "s18.text.136"
       ]
     },
     "place:6f9baf8f5b777910": {
@@ -13283,6 +13299,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s18.text.137",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -23036,7 +23053,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 167,
+      "mention_count": 168,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23044,13 +23061,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T12:32:00",
-          "excerpt": "ы и молодом поколении шиноби, среди которого становилось всё меньше желающих осваивать кукольное искусство. Коюки за это время успела исследовать несколько пустых коробок возле стола. В одной из них обнаружились мягкие обрезки ткани, и змейка устроилась среди ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.134"
         },
         {
           "at": "0010-05-16T12:34:00",
@@ -23065,11 +23075,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.136"
+        },
+        {
+          "at": "0010-05-16T12:35:05",
+          "excerpt": "# Страна Рек. Убежище Шики Пространственная формула Хирайшина замкнулась, охватив тело Шики вместе с Коюки. В одно мгновение исчезли раскалённые улицы Суны. Под ногами оказался знакомый каменный пол жилого коридора. **Коюки:** — А?! Змейка резко сжалась вокруг",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.137"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.136",
+          "seen": "s18.text.137",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23079,7 +23096,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.136"
+        "s18.text.137"
       ]
     },
     "white_snake_sage": {
@@ -23621,5 +23638,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1771
+  "source_turns_indexed": 1772
 }
