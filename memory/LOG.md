@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.015: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`), вещь `kiri_shiki_nonaggression_copy`
 - s19.text.014: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`)
 - s19.text.013: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)
 - s19.text.012: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
@@ -60,4 +61,3 @@
 - s18.text.126: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
 - s18.text.125: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
 - s18.text.124: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
-- s18.text.123: Коюки (`npc/western_nest_young_courier`), Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)

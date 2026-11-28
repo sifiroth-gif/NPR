@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.014",
+  "cursor": "s19.text.015",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.014",
+          "seen": "s19.text.015",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.014"
+        "s19.text.015"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T10:07:00",
-          "excerpt": "затем повернулся к Шики. **Начальник исследовательского отдела:** — Господин Мугами. Других слов не последовало. Тёдзюро открыл ему дверь. Чакросистема исследователя постепенно удалялась по коридору, пока не смешалась с многочисленными присутствиями за стенами",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.012"
         },
         {
           "at": "0010-05-21T10:10:00",
@@ -855,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.014"
+        },
+        {
+          "at": "0010-05-21T10:20:00",
+          "excerpt": "ыв приказа. Не приостановление, не временное исключение. Прекращение розыска. **Ао:** — Будет исполнено. Тёдзюро подошёл к столу. **Тёдзюро:** — Мидзукагэ-сама, разрешите один вопрос? Получив её согласие, молодой мечник повернулся к Шики. Он говорил заметно ос",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.015"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.014",
+          "seen": "s19.text.015",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -870,7 +870,7 @@
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s19.text.014"
+        "s19.text.015"
       ]
     },
     "clinic_assistant": {
@@ -898,24 +898,18 @@
     "clock:kiri_sample_agreement_expiry_s16": {
       "aliases": [
         "clock:kiri sample agreement expiry s16",
-        "Истекает 30-суточное временное соглашение K-0418",
+        "kiri sample agreement expiry s16",
         "kiri_sample_agreement_expiry_s16"
       ],
       "facts": [],
       "id": "clock:kiri_sample_agreement_expiry_s16",
       "kind": "clock",
-      "label": "Истекает 30-суточное временное соглашение K-0418",
+      "label": "kiri sample agreement expiry s16",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0010-05-27T13:51:00",
-          "owner": "Ао и Тэруми Мэй",
-          "what": "Истекает 30-суточное временное соглашение K-0418"
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s19.text.015"
       ]
     },
     "contract_1184_docs": {
@@ -4117,6 +4111,28 @@
       ],
       "sources": [
         "s18.text.158"
+      ]
+    },
+    "kiri_shiki_nonaggression_copy": {
+      "aliases": [
+        "kiri shiki nonaggression copy",
+        "Экземпляр бессрочного соглашения Киригакуре и Мугами Шики"
+      ],
+      "facts": [],
+      "id": "kiri_shiki_nonaggression_copy",
+      "kind": "item",
+      "label": "Экземпляр бессрочного соглашения Киригакуре и Мугами Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s19.text.015",
+          "turn": "s19.text.015"
+        }
+      ],
+      "sources": [
+        "s19.text.015"
       ]
     },
     "kiri_ship_security_officer": {
@@ -17553,14 +17569,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.014",
+        "s19.text.015",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
         "s19.text.010",
         "s19.text.011",
         "s19.text.012",
-        "s19.text.013"
+        "s19.text.013",
+        "s19.text.014"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23257,7 +23274,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.014",
+          "seen": "s19.text.015",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23267,7 +23284,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.014"
+        "s19.text.015"
       ]
     },
     "tetsu": {
@@ -24336,8 +24353,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "kiri_shiki_nonaggression_copy",
+      "source": "s19.text.015",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1817
+  "source_turns_indexed": 1818
 }
