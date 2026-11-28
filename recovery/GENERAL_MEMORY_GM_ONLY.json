@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.072",
+  "cursor": "s19.text.073",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.072:0": {
+    "canon:s19.text.073:0": {
       "aliases": [
-        "canon:s19.text.072:0",
-        "s19.text.072: три фрагмента извлечены собственными отростками Шики, медицинская чакра восстановила доступные повреждённые ткани и функцию. Спазмы прекратились, произвольное сгибани"
+        "canon:s19.text.073:0",
+        "s19.text.073: раненый после лечения самостоятельно встал и направился к выходу, сохраняется нарушение координации, эвакуация не подтверждена. Источник чакры обнаружен Шики в распре"
       ],
       "facts": [],
-      "id": "canon:s19.text.072:0",
+      "id": "canon:s19.text.073:0",
       "kind": "canon",
-      "label": "s19.text.072: три фрагмента извлечены собственными отростками Шики, медицинская чакра восстановила доступные повреждённые ткани и функцию. Спазмы прекратились, произвольное сгибани",
+      "label": "s19.text.073: раненый после лечения самостоятельно встал и направился к выходу, сохраняется нарушение координации, эвакуация не подтверждена. Источник чакры обнаружен Шики в распре",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.072"
+        "s19.text.073"
       ]
     },
     "captive_guard": {
@@ -898,6 +898,32 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
+      ]
+    },
+    "collector_controller_s19": {
+      "aliases": [
+        "collector controller s19",
+        "Неизвестный в коллекторе"
+      ],
+      "facts": [],
+      "id": "collector_controller_s19",
+      "kind": "npc",
+      "label": "Неизвестный в коллекторе",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s19.text.073",
+          "state": "Сидит в распределительной камере, держит нити правой кистью; левая движется к груди, конструкции направлены к проходу."
+        },
+        {
+          "state": "Сидит в распределительной камере, держит нити правой кистью; левая движется к груди, конструкции направлены к проходу."
+        }
+      ],
+      "sources": [
+        "recovery/cast/collector_controller_s19.json",
+        "recovery/HOT.json",
+        "s19.text.073"
       ]
     },
     "contract_1184_docs": {
@@ -3746,7 +3772,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 146,
+      "mention_count": 147,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3754,13 +3780,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-20T19:07:27",
-          "excerpt": "ведомственная печать и рисунок фуиндзюцу сохранились. Однако голосовой канал также перестал функционировать. **Неизвестный:** — Нет! Старший посмотрел на погасшие символы. Затем открыл рот, словно собираясь обратиться к своему руководителю, но ничего не произн",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.166"
         },
         {
           "at": "0010-05-20T19:07:28",
@@ -3775,6 +3794,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.004"
+        },
+        {
+          "at": "0010-05-22T08:49:50",
+          "excerpt": "чности, суставные соединения, чёрные игольчатые пластинки. Некоторые из них продолжали двигаться по стенам камеры. **Неизвестный:** — Ты видишь нити? Он резко изменил положение указательного пальца. Шики различил, как натянулись чакровые связи, уходящие в боко",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.073"
         }
       ],
       "projections": [
@@ -8276,6 +8302,25 @@
         "s04.text.025"
       ]
     },
+    "place:24b33e1a82b2abfd": {
+      "aliases": [
+        "place:24b33e1a82b2abfd",
+        "Кусагакуре, восточный коллектор, распределительная камера",
+        "Кусагакуре",
+        "восточный коллектор",
+        "распределительная камера"
+      ],
+      "facts": [],
+      "id": "place:24b33e1a82b2abfd",
+      "kind": "place",
+      "label": "Кусагакуре, восточный коллектор, распределительная камера",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.073"
+      ]
+    },
     "place:24e743932ced52f0": {
       "aliases": [
         "place:24e743932ced52f0",
@@ -11364,8 +11409,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.072",
-        "s19.text.071"
+        "s19.text.071",
+        "s19.text.072"
       ]
     },
     "place:5be5a442ce3db538": {
@@ -24619,5 +24664,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1867
+  "source_turns_indexed": 1868
 }

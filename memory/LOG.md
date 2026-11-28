@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.073: Неизвестный в коллекторе (`npc/collector_controller_s19`), поправки игрока: 1
 - s19.text.072: поправки игрока: 1
 - s19.text.071: бой, поправки игрока: 1
 - s19.text.070: вещь `shiki_light_kote_s16`, поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.016: Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), вещь `shiki_kiri_coin_s19`, вещь `shiki_kiri_emergency_coin`
 - s19.text.015: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`), вещь `kiri_shiki_nonaggression_copy`
 - s19.text.014: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`)
-- s19.text.013: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)
