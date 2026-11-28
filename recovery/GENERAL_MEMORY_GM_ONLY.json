@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.146",
+  "cursor": "s18.text.147",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,22 +527,6 @@
         "s09.text.067"
       ]
     },
-    "canon:s18.text.146:0": {
-      "aliases": [
-        "canon:s18.text.146:0",
-        "s18.text.146 — указание игрока ведущему: «в рамках путешествий могут быть одноразовые события, диалоги, ситуации. Это тоже важно». Дополняет требование событийности: короткие самос"
-      ],
-      "facts": [],
-      "id": "canon:s18.text.146:0",
-      "kind": "canon",
-      "label": "s18.text.146 — указание игрока ведущему: «в рамках путешествий могут быть одноразовые события, диалоги, ситуации. Это тоже важно». Дополняет требование событийности: короткие самос",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s18.text.146"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -754,8 +738,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chiyo.json",
-        "s18.text.146"
+        "recovery/cast/chiyo.json"
       ]
     },
     "chiyo_caravan": {
@@ -1223,8 +1206,7 @@
     "fire_port_official": {
       "aliases": [
         "fire port official",
-        "Портовый чиновник",
-        "fire_port_official"
+        "Портовый чиновник"
       ],
       "facts": [],
       "id": "fire_port_official",
@@ -1268,8 +1250,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_port_official.json",
-        "s18.text.146"
+        "recovery/cast/fire_port_official.json"
       ]
     },
     "fire_port_security_staff": {
@@ -15624,6 +15605,25 @@
         "s14.text.030"
       ]
     },
+    "place:b464291387fca2dd": {
+      "aliases": [
+        "place:b464291387fca2dd",
+        "Восточное море, корабль Киригакуре, палуба у мачты",
+        "Восточное море",
+        "корабль Киригакуре",
+        "палуба у мачты"
+      ],
+      "facts": [],
+      "id": "place:b464291387fca2dd",
+      "kind": "place",
+      "label": "Восточное море, корабль Киригакуре, палуба у мачты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.147"
+      ]
+    },
     "place:b4a8ed224fe07233": {
       "aliases": [
         "place:b4a8ed224fe07233",
@@ -20353,6 +20353,46 @@
         "recovery/cast/root_wayhouse_liaison.json"
       ]
     },
+    "rybak": {
+      "aliases": [
+        "rybak",
+        "Рыбак"
+      ],
+      "facts": [],
+      "id": "rybak",
+      "kind": "npc",
+      "label": "Рыбак",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0010-05-17T21:27:00",
+          "excerpt": "тся в небольшую спасательную лодку. Спустя несколько минут пострадавших подняли на палубу. Первым оказался пожилой рыбак в разорванной куртке. Он судорожно кашлял и пытался удержаться на ногах. Второго, подростка лет четырнадцати, матросы уложили возле мачты. ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.146"
+        },
+        {
+          "at": "0010-05-17T21:29:00",
+          "excerpt": "олжал тяжело дышать. Его собственные повреждения, судя по первичным признакам, были значительно менее опасны. **Рыбак:** — Он ведь будет жить? Медик посмотрел на Шики, ожидая его заключения. Корабль накренился на очередной волне. Помощник придержал медицинские",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.147"
+        }
+      ],
+      "projections": [
+        {
+          "role": "по подписи в сцене",
+          "seen": "s18.text.147"
+        },
+        {
+          "role": "по подписи в сцене"
+        }
+      ],
+      "sources": [
+        "recovery/cast/rybak.json",
+        "recovery/HOT.json"
+      ]
+    },
     "ryuchi_west_elder": {
       "aliases": [
         "ryuchi west elder",
@@ -21585,8 +21625,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s18.text.146"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -22800,8 +22839,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s18.text.146"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -23130,7 +23168,7 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.146",
+          "seen": "s18.text.147",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23681,5 +23719,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1781
+  "source_turns_indexed": 1782
 }
