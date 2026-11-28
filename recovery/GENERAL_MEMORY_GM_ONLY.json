@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.003",
+  "cursor": "s19.text.004",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,19 +153,14 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.003",
+          "seen": "s19.text.004",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
-          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
-        },
-        {
-          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
         "recovery/cast/ao.json",
-        "recovery/HOT.json",
-        "s19.text.003"
+        "s19.text.004"
       ]
     },
     "arai_mitiko": {
@@ -433,12 +428,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.083",
+          "seen": "s19.text.004",
           "state": "Остался у пункта наград с отрядом, готовится вернуть тело Тирику в храм."
         }
       ],
       "sources": [
-        "recovery/cast/asuma.json"
+        "recovery/cast/asuma.json",
+        "s19.text.004"
       ]
     },
     "baki": {
@@ -531,22 +527,6 @@
       ],
       "sources": [
         "s09.text.067"
-      ]
-    },
-    "canon:s19.text.003:0": {
-      "aliases": [
-        "canon:s19.text.003:0",
-        "s19.text.003, прямая поправка игрока: активный объединённый Риннешаринган Шики для Киригакуре — первый опыт; двое нападавших увидели его в s18.text.165, Ао и сопровождающие впервые"
-      ],
-      "facts": [],
-      "id": "canon:s19.text.003:0",
-      "kind": "canon",
-      "label": "s19.text.003, прямая поправка игрока: активный объединённый Риннешаринган Шики для Киригакуре — первый опыт; двое нападавших увидели его в s18.text.165, Ао и сопровождающие впервые",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s19.text.003"
       ]
     },
     "captive_guard": {
@@ -826,11 +806,12 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.084"
+          "seen": "s19.text.004"
         }
       ],
       "sources": [
-        "recovery/cast/choji.json"
+        "recovery/cast/choji.json",
+        "s19.text.004"
       ]
     },
     "clinic_assistant": {
@@ -3718,13 +3699,14 @@
     "kiri_guest_visitor": {
       "aliases": [
         "kiri guest visitor",
-        "Неизвестный"
+        "Неизвестный",
+        "kiri_guest_visitor"
       ],
       "facts": [],
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 145,
+      "mention_count": 146,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3732,13 +3714,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-20T19:07:26",
-          "excerpt": "е лезвия Вечного Мангекё. Молодой шиноби осёкся. Его пальцы не сразу завершили начатую печать. **Второй неизвестный:** — Что у него с глазами?.. Старший не ответил. В восприятии Риннешарингана документ перестал быть просто исписанным листом. Под видимыми симво",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.165"
         },
         {
           "at": "0010-05-20T19:07:27",
@@ -3753,20 +3728,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.167"
+        },
+        {
+          "at": "0010-05-20T19:24:00",
+          "excerpt": "ь, но связанные запястья не позволили ему опереться о пол. Сопровождающий придержал его за плечо. **Второй неизвестный:** — Где… Он увидел Шики. Мужчина отпрянул настолько резко, что затылком ударился о дверной косяк. Затем обнаружил рядом неподвижное тело нап",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.003",
-          "state": "Без сознания после удара, витальные функции сохранены, обследования не было."
-        },
-        {
-          "state": "Без сознания после удара, витальные функции сохранены, обследования не было."
+          "seen": "s19.text.004",
+          "state": "Без сознания, вынесен на носилках под охраной Ао; госпитализация ещё не подтверждена."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
-        "recovery/HOT.json"
+        "s19.text.004"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -3779,7 +3758,7 @@
       "id": "kiri_guest_visitor_second",
       "kind": "npc",
       "label": "Второй неизвестный",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0001-08-07T12:17:00",
@@ -3787,13 +3766,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.048"
-        },
-        {
-          "at": "0010-05-20T19:06:30",
-          "excerpt": "сторону улицы и приблизился к калитке. Снаружи послышался шёпот. **Неизвестный:** — Внутри была ещё змея. **Второй неизвестный:** — Не трогай её. Нам нужен он. Вслед за этими словами Шики ощутил кратковременное изменение циркуляции чакры у человека возле калит",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.161"
         },
         {
           "at": "0010-05-20T19:07:25",
@@ -3808,21 +3780,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.165"
+        },
+        {
+          "at": "0010-05-20T19:24:00",
+          "excerpt": "ёрнулось, но связанные запястья не позволили ему опереться о пол. Сопровождающий придержал его за плечо. **Второй неизвестный:** — Где… Он увидел Шики. Мужчина отпрянул настолько резко, что затылком ударился о дверной косяк. Затем обнаружил рядом неподвижное т",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.003",
-          "state": "Под иллюзией сна, руки зафиксированы сопровождающим Ао."
-        },
-        {
-          "state": "Под иллюзией сна, руки зафиксированы сопровождающим Ао."
+          "seen": "s19.text.004",
+          "state": "Гендзюцу снято, в сознании, руки связаны; покинул дом под охраной, испуган."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
-        "recovery/HOT.json",
-        "s19.text.003"
+        "s19.text.004"
       ]
     },
     "kiri_hunter_man": {
@@ -9646,7 +9621,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.003",
+        "s19.text.004",
         "s18.text.160",
         "s18.text.161",
         "s18.text.162",
@@ -9657,7 +9632,8 @@
         "s18.text.167",
         "s18.text.168",
         "s19.text.001",
-        "s19.text.002"
+        "s19.text.002",
+        "s19.text.003"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -21489,12 +21465,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.083",
+          "seen": "s19.text.004",
           "state": "Остался на поверхности наблюдать за отделённым телом Хидана."
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json"
+        "recovery/cast/shikamaru.json",
+        "s19.text.004"
       ]
     },
     "shiki_arm_wraps": {
@@ -24124,5 +24101,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1806
+  "source_turns_indexed": 1807
 }
