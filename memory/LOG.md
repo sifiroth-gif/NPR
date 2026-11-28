@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.096: Хьюга Хиаши (`npc/hiashi`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), поправки игрока: 1
 - s19.text.095: Цунадэ (`npc/tsunade`), Хьюга Хиаши (`npc/hiashi`), Тёдзюро (`npc/chojuro`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), поправки игрока: 1
 - s19.text.094: поправки игрока: 1
 - s19.text.093: Хьюга Хиаши (`npc/hiashi`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.039: Начальник исследовательского отдела (`npc/kiri_research_chief`), поправки игрока: 1
 - s19.text.038: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.037: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), поправки игрока: 1
-- s19.text.036: поправки игрока: 1
