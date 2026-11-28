@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.151",
+  "cursor": "s18.text.152",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -4978,7 +4978,7 @@
       "id": "matros",
       "kind": "npc",
       "label": "Матрос",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -5000,15 +5000,27 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.151"
+        },
+        {
+          "at": "0010-05-17T22:31:00",
+          "excerpt": "ами Шики:** — Вода замерзала в руках, длинные тёмные волосы, и его можно было перепутать с девчонкой? Матрос задумался, прищурившись. Он несколько раз постучал пальцем по сигарете, хотя пепел уже давно унёс ветер. **Матрос:** — Нет. Волосы у него были короткие",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.152"
         }
       ],
       "projections": [
+        {
+          "role": "по подписи в сцене",
+          "seen": "s18.text.152"
+        },
         {
           "role": "по подписи в сцене"
         }
       ],
       "sources": [
-        "recovery/cast/matros.json"
+        "recovery/cast/matros.json",
+        "recovery/HOT.json"
       ]
     },
     "matsuda": {
@@ -16363,8 +16375,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.151",
-        "s18.text.150"
+        "s18.text.152",
+        "s18.text.150",
+        "s18.text.151"
       ]
     },
     "place:c46623184674af8a": {
@@ -23262,13 +23275,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23276,13 +23290,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T22:18:00",
-          "excerpt": "тавшиеся загрязнения и восстановил повреждённые грудные мышцы. Мягкие ткани были послойно сопоставлены, хирургическая рана закрыта и перевязана. Плевральный дренаж оставлен для дальнейшего наблюдения. Коюки всё это время неподвижно лежала на полке. Когда инстр",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.149"
         },
         {
           "at": "0010-05-17T22:25:00",
@@ -23297,11 +23304,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.151"
+        },
+        {
+          "at": "0010-05-17T22:31:00",
+          "excerpt": "показывая длину волос мальчика. Затем перевёл взгляд на Шики. **Матрос:** — А вы знали кого-то похожего? Коюки осторожно приблизилась к отшельнику со стороны, защищённой от табачного дыма. Она попыталась устроиться возле его бедра, но очередной порыв ветра зас",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.152"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.151",
+          "seen": "s18.text.152",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23310,7 +23324,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.152"
       ]
     },
     "white_snake_sage": {
@@ -23866,5 +23881,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1786
+  "source_turns_indexed": 1787
 }
