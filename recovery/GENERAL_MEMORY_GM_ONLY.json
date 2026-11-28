@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.040",
+  "cursor": "s19.text.041",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,22 +527,6 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.040:0": {
-      "aliases": [
-        "canon:s19.text.040:0",
-        "s19.text.040: служащий, принесший футон в s19.text.039, местный безымянный работник резиденции Киригакуре; не служащий западной почты Сирана. Ошибочное автоматическое отождествлени"
-      ],
-      "facts": [],
-      "id": "canon:s19.text.040:0",
-      "kind": "canon",
-      "label": "s19.text.040: служащий, принесший футон в s19.text.039, местный безымянный работник резиденции Киригакуре; не служащий западной почты Сирана. Ошибочное автоматическое отождествлени",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s19.text.040"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -749,12 +733,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s18.text.146",
+          "seen": "s19.text.041",
           "state": "Говорила с Шики у ворот о собственной вине и невозможности поговорить с умершим Сасори; потребовала полные материалы о проникновении Акацуки. Ушла к описи останков."
         }
       ],
       "sources": [
-        "recovery/cast/chiyo.json"
+        "recovery/cast/chiyo.json",
+        "s19.text.041"
       ]
     },
     "chiyo_caravan": {
@@ -15703,12 +15688,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.040",
+        "s19.text.041",
         "s19.text.030",
         "s19.text.031",
         "s19.text.037",
         "s19.text.038",
-        "s19.text.039"
+        "s19.text.039",
+        "s19.text.040"
       ]
     },
     "place:ae853e75dcce0956": {
@@ -23761,8 +23747,7 @@
     "west_siran_mail_clerk": {
       "aliases": [
         "west siran mail clerk",
-        "Служащий западной почты",
-        "west_siran_mail_clerk"
+        "Служащий западной почты"
       ],
       "facts": [],
       "id": "west_siran_mail_clerk",
@@ -23781,8 +23766,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/west_siran_mail_clerk.json",
-        "s19.text.040"
+        "recovery/cast/west_siran_mail_clerk.json"
       ]
     },
     "western_nest_adult_courier": {
@@ -24444,5 +24428,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1838
+  "source_turns_indexed": 1839
 }
