@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.123",
+  "cursor": "s18.text.124",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -733,7 +733,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s18.text.123",
+          "seen": "s18.text.124",
           "state": "Говорила с Шики у ворот о собственной вине и невозможности поговорить с умершим Сасори; потребовала полные материалы о проникновении Акацуки. Ушла к описи останков."
         },
         {
@@ -743,7 +743,7 @@
       "sources": [
         "recovery/cast/chiyo.json",
         "recovery/HOT.json",
-        "s18.text.123"
+        "s18.text.124"
       ]
     },
     "chiyo_caravan": {
@@ -1090,7 +1090,7 @@
       "id": "ebizo",
       "kind": "npc",
       "label": "Эбидзо",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-05-16T08:52:00",
@@ -1098,13 +1098,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.113"
-        },
-        {
-          "at": "0010-05-16T10:18:00",
-          "excerpt": "ечаешь, только когда он начинает мешать. Она опустила руку и больше не стала расспрашивать о сенсорике. Эбидзо тем временем обнаружил, что течение постепенно сносит его поплавок к зарослям тростника. Он попытался поправить леску, но крючок зацепился за один из",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.121"
         },
         {
           "at": "0010-05-16T10:21:00",
@@ -1119,17 +1112,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.123"
+        },
+        {
+          "at": "0010-05-16T10:28:00",
+          "excerpt": "ки:** — Мы с ней иногда путешествуем вместе. **Чиё:** — Приятная компания. И места много не занимает. Эбидзо посмотрел на белую головку, едва различимую среди бликов на воде. **Эбидзо:** — Во всяком случае, она разговаривает меньше моей сестры. Чиё демонстрати",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.123"
+          "seen": "s18.text.124"
         }
       ],
       "sources": [
         "recovery/cast/ebizo.json",
         "recovery/HOT.json",
-        "s18.text.123"
+        "s18.text.124"
       ]
     },
     "endo_hajime": {
@@ -19020,10 +19020,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.123",
+        "s18.text.124",
         "s18.text.119",
         "s18.text.120",
-        "s18.text.121"
+        "s18.text.121",
+        "s18.text.123"
       ]
     },
     "place:fcd327ae808eead8": {
@@ -22988,14 +22989,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 154,
+      "mention_count": 155,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23003,13 +23003,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T08:00:00",
-          "excerpt": "Спасибо. Коюки, мне тебя призвать когда буду уходить? <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 08:00</text> ### Сунагакуре. Кабинет Пятого Кадзекагэ **Мугами Шики",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.093"
         },
         {
           "at": "0010-05-16T10:21:00",
@@ -23024,11 +23017,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.123"
+        },
+        {
+          "at": "0010-05-16T10:28:00",
+          "excerpt": "разговаривает меньше моей сестры. Чиё демонстративно отвернулась от брата. В нескольких метрах от берега Коюки медленно погрузилась под воду. Некоторое время её присутствие можно было различить лишь посредством сенсорики. Змейка обогнула камень и приблизилась ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.123",
+          "seen": "s18.text.124",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23037,8 +23037,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s18.text.123"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -23580,5 +23579,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1758
+  "source_turns_indexed": 1759
 }
