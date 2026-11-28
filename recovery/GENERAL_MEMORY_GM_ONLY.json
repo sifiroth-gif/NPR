@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.083",
+  "cursor": "s19.text.084",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.083:0": {
+    "canon:s19.text.084:0": {
       "aliases": [
-        "canon:s19.text.083:0",
-        "s19.text.083: Какаши изложил план добровольной совместной операции: сбор 23.05 07:00 главные ворота, выдвижение, рассредоточение сенсоров, обнаружение цели и концентрация сил. Кака"
+        "canon:s19.text.084:0",
+        "s19.text.084: Шики создал две малые физические метки на металлических монетах по освоенной формуле, фактический расход 1 чакры (0.5 за монету, как s19.052), обе переданы Какаши. Од"
       ],
       "facts": [],
-      "id": "canon:s19.text.083:0",
+      "id": "canon:s19.text.084:0",
       "kind": "canon",
-      "label": "s19.text.083: Какаши изложил план добровольной совместной операции: сбор 23.05 07:00 главные ворота, выдвижение, рассредоточение сенсоров, обнаружение цели и концентрация сил. Кака",
+      "label": "s19.text.084: Шики создал две малые физические метки на металлических монетах по освоенной формуле, фактический расход 1 чакры (0.5 за монету, как s19.052), обе переданы Какаши. Од",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.083"
+        "s19.text.084"
       ]
     },
     "captive_guard": {
@@ -903,7 +903,8 @@
     "collector_controller_s19": {
       "aliases": [
         "collector controller s19",
-        "Хирано Дзюн"
+        "Хирано Дзюн",
+        "collector_controller_s19"
       ],
       "facts": [],
       "id": "collector_controller_s19",
@@ -921,12 +922,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.075",
+          "seen": "s19.text.084",
           "state": "Мёртв, чакровая сеть и управление конструкциями прекратились."
         }
       ],
       "sources": [
-        "recovery/cast/collector_controller_s19.json"
+        "recovery/cast/collector_controller_s19.json",
+        "s19.text.084"
       ]
     },
     "contract_1184_docs": {
@@ -1819,27 +1821,6 @@
       ],
       "sources": [
         "recovery/cast/fire_west_border_senior.json"
-      ]
-    },
-    "forehead_protector": {
-      "aliases": [
-        "forehead protector"
-      ],
-      "facts": [],
-      "id": "forehead_protector",
-      "kind": "item",
-      "label": "forehead protector",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.005",
-          "turn": "s09.text.005"
-        }
-      ],
-      "sources": [
-        "s09.text.005"
       ]
     },
     "front_unknown": {
@@ -3294,16 +3275,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.083",
-          "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
-        },
-        {
+          "seen": "s19.text.084",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
         "recovery/cast/kakashi.json",
-        "recovery/HOT.json"
+        "s19.text.084"
       ]
     },
     "kakuzu": {
@@ -6067,14 +6045,10 @@
         {
           "seen": "s19.text.083",
           "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
-        },
-        {
-          "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -11035,7 +11009,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.083",
+        "s19.text.084",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -20082,27 +20056,6 @@
         "s01.text.101"
       ]
     },
-    "possible_sasuke_hair": {
-      "aliases": [
-        "possible sasuke hair"
-      ],
-      "facts": [],
-      "id": "possible_sasuke_hair",
-      "kind": "item",
-      "label": "possible sasuke hair",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.016",
-          "turn": "s09.text.020"
-        }
-      ],
-      "sources": [
-        "s09.text.020"
-      ]
-    },
     "post_second_attacker": {
       "aliases": [
         "post second attacker",
@@ -22020,6 +21973,28 @@
         "s12.text.055"
       ]
     },
+    "shiki_kakashi_coin_s19": {
+      "aliases": [
+        "shiki kakashi coin s19",
+        "Монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_kakashi_coin_s19",
+      "kind": "item",
+      "label": "Монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "kakashi",
+          "since": "s19.text.084",
+          "turn": "s19.text.084"
+        }
+      ],
+      "sources": [
+        "s19.text.084"
+      ]
+    },
     "shiki_kiri_coin_s19": {
       "aliases": [
         "shiki kiri coin s19",
@@ -22328,6 +22303,28 @@
         "s12.text.004"
       ]
     },
+    "shiki_yamato_coin_s19": {
+      "aliases": [
+        "shiki yamato coin s19",
+        "Вторая монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_yamato_coin_s19",
+      "kind": "item",
+      "label": "Вторая монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "kakashi",
+          "since": "s19.text.084",
+          "turn": "s19.text.084"
+        }
+      ],
+      "sources": [
+        "s19.text.084"
+      ]
+    },
     "shima": {
       "aliases": [
         "shima",
@@ -22540,7 +22537,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 65,
+      "mention_count": 66,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22548,13 +22545,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:07:00",
-          "excerpt": "контролировать состояние Наруто. Сакура отвечает за медицинское сопровождение. Сай — за воздушную разведку. Шизунэ подготовила дополнительную копию маршрута. Она ненадолго задержала кисть над графой, предназначенной для перечисления участников операции, но ост",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.081"
         },
         {
           "at": "0010-05-22T09:08:00",
@@ -22569,11 +22559,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
+        },
+        {
+          "at": "0010-05-22T09:16:00",
+          "excerpt": "бится вся ваша чакра. Наруто хотел возразить, однако встретился взглядом с Цунадэ и передумал. После их ухода Шизунэ собрала документы операции. Хокагэ откинулась на спинку кресла, провожая взглядом закрывшуюся дверь. На её лице проступили признаки накопившейс",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.083",
+          "seen": "s19.text.084",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -23708,7 +23705,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 162,
+      "mention_count": 163,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23716,13 +23713,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:07:00",
-          "excerpt": "# Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Вы попросили помощи я решил помочь. Собственно все Цунадэ кивнула и придвинула карту ближе. **Цунадэ:** — Хорошо. Тогда не будем усложнять. Какаши стоял у края стола, чуть наклонив голову. Серебристые волосы, п",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.081"
         },
         {
           "at": "0010-05-22T09:08:00",
@@ -23737,11 +23727,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
+        },
+        {
+          "at": "0010-05-22T09:16:00",
+          "excerpt": "редупреди Сакуру. Завтра нам понадобится вся ваша чакра. Наруто хотел возразить, однако встретился взглядом с Цунадэ и передумал. После их ухода Шизунэ собрала документы операции. Хокагэ откинулась на спинку кресла, провожая взглядом закрывшуюся дверь. На её л",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.083",
+          "seen": "s19.text.084",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -24186,7 +24183,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24194,13 +24191,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.039"
-        },
-        {
-          "at": "0010-05-22T09:06:10",
-          "excerpt": "унадэ:** — Какаши возглавит поисковую группу. Я намерена объединить его команду с командой Курэнай под руководством Ямато. На карте были отмечены дороги, населённые пункты и несколько районов предполагаемого поиска. Ни одна отметка не обозначала подтверждённог",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.080"
         },
         {
           "at": "0010-05-22T09:07:00",
@@ -24215,6 +24205,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
+        },
+        {
+          "at": "0010-05-22T09:16:00",
+          "excerpt": "ики оставил ему во время совместного изучения Хирайшина. **Какаши:** — Одну оставлю себе. Вторую получит Ямато. Дзёнин убрал монеты в отдельные отделения жилета, после чего сделал соответствующие пометки на карте поисковой операции. Теперь при разделении отряд",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.084"
         }
       ],
       "projections": [
@@ -24267,20 +24264,6 @@
     }
   },
   "links": [
-    {
-      "from": "forehead_protector",
-      "source": "s09.text.005",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "possible_sasuke_hair",
-      "source": "s09.text.020",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "kiri_bingo_book",
       "source": "s09.text.030",
@@ -24686,8 +24669,22 @@
       "status": "projected",
       "to": "seina",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_kakashi_coin_s19",
+      "source": "s19.text.084",
+      "status": "projected",
+      "to": "kakashi",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_yamato_coin_s19",
+      "source": "s19.text.084",
+      "status": "projected",
+      "to": "kakashi",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1878
+  "source_turns_indexed": 1879
 }

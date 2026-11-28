@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s19.text.083`
+# Карта мира NPR · на ходе `s19.text.084`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,14 +6,14 @@
 - места · `places/INDEX` (365) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (277)
-- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi` · в сцене
-- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
 - Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune` · в сцене
+- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
+- Хирано Дзюн (Неизвестный в коллекторе) — Мужчина около 40 лет, впалые щёки, короткие грязные волосы,… · `npc/collector_controller_s19`
+- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
 - Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao`
-- Хирано Дзюн (Неизвестный в коллекторе) — Мужчина около 40 лет, впалые щёки, короткие грязные волосы,… · `npc/collector_controller_s19`
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
 - Тиё — сопровождающая каравана «Северный тростник» · `npc/chiyo`
 - Служащий западной почты — Приёмщик частных отправлений · `npc/west_siran_mail_clerk`
@@ -291,7 +291,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (129)
+## Вещи (131)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
@@ -394,6 +394,7 @@
 - `shiki_hair_markers` · `items/shiki_hair_markers`
 - `shiki_hospital_gown_gloves` · `items/shiki_hospital_gown_gloves`
 - `shiki_hyuga_biopsy_ao` · `items/shiki_hyuga_biopsy_ao`
+- `shiki_kakashi_coin_s19` · `items/shiki_kakashi_coin_s19`
 - `shiki_kiri_coin_s19` · `items/shiki_kiri_coin_s19`
 - `shiki_kiri_emergency_coin` · `items/shiki_kiri_emergency_coin`
 - `shiki_light_kote_s16` · `items/shiki_light_kote_s16`
@@ -410,6 +411,7 @@
 - `shiki_spare_communication_plate` · `items/shiki_spare_communication_plate`
 - `shiki_upper_clothing` · `items/shiki_upper_clothing`
 - `shiki_wraps` · `items/shiki_wraps`
+- `shiki_yamato_coin_s19` · `items/shiki_yamato_coin_s19`
 - `shima_food_s16` · `items/shima_food_s16`
 - `signaller_contract_tube` · `items/signaller_contract_tube`
 - `sluice_saboteur_remains` · `items/sluice_saboteur_remains`
