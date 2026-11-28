@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.156: Ао (`npc/ao`), вещь `kiri_sample_research_report`
 - s18.text.155: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s18.text.154: Коюки (`npc/western_nest_young_courier`)
 - s18.text.153: Матрос (`npc/matros`), Коюки (`npc/western_nest_young_courier`)
@@ -60,4 +61,3 @@
 - s18.text.099: Канкуро (`npc/kankuro`)
 - s18.text.098: Канкуро (`npc/kankuro`)
 - s18.text.097: Канкуро (`npc/kankuro`), вещь `sasori_puppet_body`, поправки игрока: 1
-- s18.text.096: Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
