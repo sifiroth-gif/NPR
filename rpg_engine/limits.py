@@ -12,34 +12,34 @@ ENGINE = Path(__file__).resolve().parents[1]
 
 # 23.11.2026, игрок: «нужно было не разгружать, а увеличивать лимиты». Пять разгрузок за сессию 11 увели в
 # архив её же страхи, планы и линию В-7; пределы подняты, а текущая сессия не стареет (aging.py).
-HOT_NORM = 150_000           # рабочая норма HOT, байт; выше — строгое старение (но не текущей сессии)
-HOT_LIMIT = 180_000          # выше — свёртка блокируется
-GM_ONLY_NORM = 1_000_000       # скрытая часть: только предупреждение
-BRIEF_TARGET = 60_000        # GM_BRIEF: цель (читается раз в начале чата)
-BRIEF_HARD = 96_000          # GM_BRIEF: предел
+HOT_NORM = 195_000           # рабочая норма HOT, байт; выше — строгое старение (но не текущей сессии)
+HOT_LIMIT = 234_000          # выше — свёртка блокируется
+GM_ONLY_NORM = 1_300_000       # скрытая часть: только предупреждение
+BRIEF_TARGET = 78_000        # GM_BRIEF: цель (читается раз в начале чата)
+BRIEF_HARD = 124_800          # GM_BRIEF: предел
 # Пакет хода: 23.11.2026 в нём появились канон арки, знание присутствующих, арсенал боя, а поправок
 # игрока стало 19 (7,6 КБ) — прежние 14/17 КБ не держались ни одним ходом. Сверх цели код ужимает сам.
-NEXT_TARGET = 40_000         # пакет хода: цель (24.11.2026: + историческая память присутствующих)
-NEXT_HARD = 50_000           # пакет хода: предел
+NEXT_TARGET = 52_000         # пакет хода: цель (24.11.2026: + историческая память присутствующих)
+NEXT_HARD = 65_000           # пакет хода: предел
 SESSION_TURNS = 120          # длинная сессия: пора закрыть
 WARN = 0.9                   # с какой доли предела предупреждать
 REMIND_TURNS = 15            # одно и то же предупреждение — не чаще раза в 15 ходов
 
 # Файлы правил (знаков). Тест tests/test_instruction_budget.py берёт пределы отсюда.
 RULES = {
-    "AGENTS.md": 7000,
-    "campaigns/shiki/GM_CORE.md": 18000,
-    "skills/dark-literary-gm/SKILL.md": 9000,
-    "campaigns/shiki/SHIKI.md": 15000,
-    "campaigns/shiki/ref/TECHNIQUES.md": 30000,
-    "campaigns/shiki/ref/NEMERA.md": 8000,
-    "skills/dark-literary-gm/references/horror-masters.md": 6000,
-    "campaigns/shiki/BOOT.md": 2400,
-    "campaigns/shiki/ref/MEDICINE.md": 7000,
-    "campaigns/shiki/ref/COMBAT.md": 16000,
-    "campaigns/shiki/ref/KNOWLEDGE.md": 7000,
-    "campaigns/shiki/ref/MEMORY.md": 7000,
-    "campaigns/shiki/ref/HORROR.md": 7000,
+    "AGENTS.md": 9100,
+    "campaigns/shiki/GM_CORE.md": 23400,
+    "skills/dark-literary-gm/SKILL.md": 11700,
+    "campaigns/shiki/SHIKI.md": 19500,
+    "campaigns/shiki/ref/TECHNIQUES.md": 39000,
+    "campaigns/shiki/ref/NEMERA.md": 10400,
+    "skills/dark-literary-gm/references/horror-masters.md": 7800,
+    "campaigns/shiki/BOOT.md": 3120,
+    "campaigns/shiki/ref/MEDICINE.md": 9100,
+    "campaigns/shiki/ref/COMBAT.md": 20800,
+    "campaigns/shiki/ref/KNOWLEDGE.md": 9100,
+    "campaigns/shiki/ref/MEMORY.md": 9100,
+    "campaigns/shiki/ref/HORROR.md": 9100,
 }
 
 TRIM_REQUEST = "recovery/MEMORY_TRIM.json"
