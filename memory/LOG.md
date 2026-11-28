@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.030: Тэруми Мэй (`npc/terumi_mei`), вещь `kiri_training_hall_key_s19`
 - s19.text.029: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.028: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), вещь `kiri_training_hall_key_s19`
 - s19.text.027: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), вещь `shiki_hyuga_biopsy_ao`, вещь `shiki_medical_kit`, поправки игрока: 1
@@ -60,4 +61,3 @@
 - s18.text.141: Сирамэ (`npc/shirame`), линия `shiki_promise_nemera`, план сюжета, поправки игрока: 1
 - s18.text.140: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s18.text.139: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Ао (`npc/ao`), Коюки (`npc/western_nest_young_courier`)
-- s18.text.138: Коюки (`npc/western_nest_young_courier`)

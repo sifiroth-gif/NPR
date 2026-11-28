@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.029",
+  "cursor": "s19.text.030",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -159,8 +159,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ao.json",
-        "s19.text.029"
+        "recovery/cast/ao.json"
       ]
     },
     "arai_mitiko": {
@@ -4173,11 +4172,11 @@
         {
           "holder": "terumi_mei",
           "since": "s19.text.028",
-          "turn": "s19.text.028"
+          "turn": "s19.text.030"
         }
       ],
       "sources": [
-        "s19.text.028"
+        "s19.text.030"
       ]
     },
     "kiri_transfer_carrier": {
@@ -15671,6 +15670,26 @@
         "s01.text.125"
       ]
     },
+    "place:ae7159277741e505": {
+      "aliases": [
+        "place:ae7159277741e505",
+        "Страна Воды, Киригакуре, резиденция Мидзукагэ, закрытый тренировочный зал",
+        "Страна Воды",
+        "Киригакуре",
+        "резиденция Мидзукагэ",
+        "закрытый тренировочный зал"
+      ],
+      "facts": [],
+      "id": "place:ae7159277741e505",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, резиденция Мидзукагэ, закрытый тренировочный зал",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.030"
+      ]
+    },
     "place:ae853e75dcce0956": {
       "aliases": [
         "place:ae853e75dcce0956",
@@ -17564,7 +17583,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.029",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17586,7 +17604,8 @@
         "s19.text.025",
         "s19.text.026",
         "s19.text.027",
-        "s19.text.028"
+        "s19.text.028",
+        "s19.text.029"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23327,7 +23346,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.029",
+          "seen": "s19.text.030",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23337,7 +23356,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.029"
+        "s19.text.030"
       ]
     },
     "tetsu": {
@@ -24430,12 +24449,12 @@
     },
     {
       "from": "kiri_training_hall_key_s19",
-      "source": "s19.text.028",
+      "source": "s19.text.030",
       "status": "projected",
       "to": "terumi_mei",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1832
+  "source_turns_indexed": 1833
 }
