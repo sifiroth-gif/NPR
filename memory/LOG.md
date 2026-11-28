@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.134: Канкуро (`npc/kankuro`)
 - s18.text.133: Канкуро (`npc/kankuro`)
 - s18.text.132: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.131: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
@@ -60,4 +61,3 @@
 - s18.text.077: Асума Сарутоби (`npc/asuma`), Ино Яманака (`npc/ino`), Шикамару Нара (`npc/shikamaru`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.076: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.075: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
-- s18.text.074: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
