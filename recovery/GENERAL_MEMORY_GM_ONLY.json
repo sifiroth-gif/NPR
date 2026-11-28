@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.087",
+  "cursor": "s19.text.088",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.087:0": {
+    "canon:s19.text.088:0": {
       "aliases": [
-        "canon:s19.text.087:0",
-        "s19.text.087: прямая поправка игрока — выраженная напряжённая периорбитальная сосудистая сеть Сангэнгана (вокруг глаз и на висках) остаётся постоянной морфологической особенностью,"
+        "canon:s19.text.088:0",
+        "s19.text.088: по выбору Шики встреча с главой Хьюга организована в кабинете Хокагэ при Цунадэ. Шизунэ передала приглашение, Хиаши добровольно прибыл 09:44. Первое установленное зна"
       ],
       "facts": [],
-      "id": "canon:s19.text.087:0",
+      "id": "canon:s19.text.088:0",
       "kind": "canon",
-      "label": "s19.text.087: прямая поправка игрока — выраженная напряжённая периорбитальная сосудистая сеть Сангэнгана (вокруг глаз и на висках) остаётся постоянной морфологической особенностью,",
+      "label": "s19.text.088: по выбору Шики встреча с главой Хьюга организована в кабинете Хокагэ при Цунадэ. Шизунэ передала приглашение, Хиаши добровольно прибыл 09:44. Первое установленное зна",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.087"
+        "s19.text.088"
       ]
     },
     "captive_guard": {
@@ -2355,6 +2355,36 @@
       ],
       "sources": [
         "recovery/cast/haru_brother_jun.json"
+      ]
+    },
+    "hiashi": {
+      "aliases": [
+        "hiashi",
+        "Хьюга Хиаши"
+      ],
+      "facts": [],
+      "id": "hiashi",
+      "kind": "npc",
+      "label": "Хьюга Хиаши",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-22T09:44:00",
+          "excerpt": "каждому опытному представителю его клана. **Цунадэ:** — Познакомьтесь. Мугами Шики, независимый шиноби и врач. Хьюга Хиаши, глава клана Хьюга. Хиаши ответил сдержанным наклоном головы. Он занял предложенное кресло, сохраняя прямую осанку. Его руки спокойно леж",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.088"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.088"
+        }
+      ],
+      "sources": [
+        "recovery/cast/hiashi.json",
+        "recovery/HOT.json",
+        "s19.text.088"
       ]
     },
     "hidan": {
@@ -11006,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.087",
+        "s19.text.088",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22534,7 +22564,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22542,13 +22572,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:16:40",
-          "excerpt": "рассмотреть структуру радужки при падающем из окна свете. **Цунадэ:** — Шаринган, Риннеган… и Бьякуган? Шизунэ медленно положила папку обратно на стол. Её взгляд переместился с Шики на наставницу. Она открыла рот, намереваясь что-то сказать, но Цунадэ жестом п",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.085"
         },
         {
           "at": "0010-05-22T09:17:00",
@@ -22563,11 +22586,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.087"
+        },
+        {
+          "at": "0010-05-22T09:44:00",
+          "excerpt": "Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Тут и присутствует пожалуйста **Цунадэ:** — Хорошо. Шизунэ, пригласи Хиаши. Пока Шизунэ отсутствовала, Цунадэ закончила работу с несколькими административными документами. Она освободила центральную часть стола и",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.088"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.087",
+          "seen": "s19.text.088",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22576,8 +22606,7 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s19.text.087"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -23703,7 +23732,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 166,
+      "mention_count": 167,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23711,13 +23740,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:16:40",
-          "excerpt": "e=\"xs\">Суббота, 22 мая 1287 года · 09:16</text> ### Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Цунадэ-сама есть ещё момент. Охххх альянсы иногда очень неудобны. В общем все три додзюцу теперь у меня в глазах. Но есть странность которую я сам не понимаю Цу",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.085"
         },
         {
           "at": "0010-05-22T09:17:00",
@@ -23732,11 +23754,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.087"
+        },
+        {
+          "at": "0010-05-22T09:44:00",
+          "excerpt": "20–09:44</text> ### Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Тут и присутствует пожалуйста **Цунадэ:** — Хорошо. Шизунэ, пригласи Хиаши. Пока Шизунэ отсутствовала, Цунадэ закончила работу с несколькими административными документами. Она освободила центр",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.088"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.087",
+          "seen": "s19.text.088",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23746,7 +23775,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s19.text.087"
+        "s19.text.088"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24685,5 +24714,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1882
+  "source_turns_indexed": 1883
 }
