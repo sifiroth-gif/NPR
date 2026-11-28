@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.165: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), бой
 - s18.text.164: Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
 - s18.text.163: Неизвестный (`npc/kiri_guest_visitor`)
 - s18.text.162: Неизвестный (`npc/kiri_guest_visitor`)
@@ -60,4 +61,3 @@
 - s18.text.108: Канкуро (`npc/kankuro`)
 - s18.text.107: Канкуро (`npc/kankuro`)
 - s18.text.106: Канкуро (`npc/kankuro`)
-- s18.text.105: Канкуро (`npc/kankuro`)
