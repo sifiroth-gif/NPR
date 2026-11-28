@@ -158,6 +158,7 @@
 - Кусагакуре, Старая насосная станция · `places/kusagakure-staraya-nasosnaya-stantsiya` · 2 ход(ов), s03–s03
 - Кусагакуре, старое административное крыло · `places/kusagakure-staroe-administrativnoe-krylo` · 2 ход(ов), s06–s06
 - Кусагакуре, старый западный шлюз · `places/kusagakure-staryy-zapadnyy-shlyuz` · 2 ход(ов), s11–s11
+- Кусагакуре, восточный коллектор · `places/kusagakure-vostochnyy-kollektor` · 2 ход(ов), s19–s19
 - Кусагакуре, Восточный жилой квартал · `places/kusagakure-vostochnyy-zhiloy-kvartal` · 2 ход(ов), s03–s03
 - Кусагакуре, западное медицинское отделение · `places/kusagakure-zapadnoe-meditsinskoe-otdelenie` · 2 ход(ов), s11–s11
 - Мьёбоку, дом Фукасаку и Симы · `places/meboku-dom-fukasaku-i-simy` · 2 ход(ов), s16–s16
@@ -252,7 +253,6 @@
 - Кусагакуре, Внутренний двор исследовательского корпуса № 3 · `places/kusagakure-vnutrenniy-dvor-issledovatelskogo-korpusa-n-3` · 1 ход(ов), s02–s02
 - Кусагакуре, внутри дома Магами Шики · `places/kusagakure-vnutri-doma-magami-shiki` · 1 ход(ов), s04–s04
 - Кусагакуре, Восточная хозяйственная калитка школы · `places/kusagakure-vostochnaya-khozyaystvennaya-kalitka-shkoly` · 1 ход(ов), s03–s03
-- Кусагакуре, восточный коллектор · `places/kusagakure-vostochnyy-kollektor` · 1 ход(ов), s19–s19
 - Кусагакуре, Восточный смотровой колодец старого коллектора · `places/kusagakure-vostochnyy-smotrovoy-kolodets-starogo-kollektora` · 1 ход(ов), s03–s03
 - Кусагакуре, южная часть деревни · `places/kusagakure-yuzhnaya-chast-derevni` · 1 ход(ов), s08–s08
 - Кусагакуре, южные кварталы · `places/kusagakure-yuzhnye-kvartaly` · 1 ход(ов), s11–s11

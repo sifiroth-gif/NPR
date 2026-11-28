@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.072: поправки игрока: 1
 - s19.text.071: бой, поправки игрока: 1
 - s19.text.070: вещь `shiki_light_kote_s16`, поправки игрока: 1
 - s19.text.069: Кирисава Сэйна (`npc/seina`), вещь `shiki_light_kote_s16`, вещь `kusa_collector_fragment_s19`, поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.015: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`), вещь `kiri_shiki_nonaggression_copy`
 - s19.text.014: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`)
 - s19.text.013: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)
-- s19.text.012: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
