@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.139",
+  "cursor": "s18.text.140",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -159,8 +159,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ao.json",
-        "s18.text.139"
+        "recovery/cast/ao.json"
       ]
     },
     "arai_mitiko": {
@@ -2815,7 +2814,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 157,
+      "mention_count": 158,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -2823,13 +2822,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-05-14T12:34:00",
-          "excerpt": ". Но сейчас её пальцы беспокойно перебирали край рукава. **Цунадэ:** — Знаешь, когда Орочимару покинул деревню, Джирайя ещё долго верил, что сможет его вернуть. Она усмехнулась, глядя куда-то поверх бумаг. **Цунадэ:** — А я считала его идиотом. Усмешка исчезла",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.004"
         },
         {
           "at": "0010-05-14T12:36:00",
@@ -2844,6 +2836,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.055"
+        },
+        {
+          "at": "0010-05-16T17:51:00",
+          "excerpt": "австречу старшей змее. Они обменялись коротким шипением, после чего Сирамэ поднялась к Шики. **Сирамэ:** — Орочимару и Джирайя договорились о встрече. Завтра утром, на старой переправе. Цунадэ тоже приглашена. Она остановилась возле стола. **Сирамэ:** — И Кабу",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.140"
         }
       ],
       "projections": [
@@ -3909,13 +3908,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.139",
+          "seen": "s18.text.140",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
         "recovery/cast/kiri_ship_security_officer.json",
-        "s18.text.139"
+        "s18.text.140"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5935,7 +5934,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 243,
+      "mention_count": 244,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -5943,13 +5942,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-14T13:19:00",
-          "excerpt": "енности я бы защищал животных, не людей. Вы как-то через своих людей спрашивали о моих отношениях с Орочимару. Мой вид прекрасно показывает что у меня есть связь с Рьючидо. Как-то у нас с Орочимару возникла сделка. Как думаете что я попросил в оплату? <text co",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.017"
         },
         {
           "at": "0010-05-14T13:21:00",
@@ -5964,6 +5956,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.019"
+        },
+        {
+          "at": "0010-05-16T17:51:00",
+          "excerpt": "спустилась навстречу старшей змее. Они обменялись коротким шипением, после чего Сирамэ поднялась к Шики. **Сирамэ:** — Орочимару и Джирайя договорились о встрече. Завтра утром, на старой переправе. Цунадэ тоже приглашена. Она остановилась возле стола. **Сирамэ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.140"
         }
       ],
       "projections": [
@@ -13286,7 +13285,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.139",
+        "s18.text.140",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -13308,7 +13307,8 @@
         "s18.text.078",
         "s18.text.079",
         "s18.text.137",
-        "s18.text.138"
+        "s18.text.138",
+        "s18.text.139"
       ]
     },
     "place:8bf2702ed9c6fbda": {
@@ -21469,7 +21469,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 106,
+      "mention_count": 107,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -21477,13 +21477,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-13T11:36:00",
-          "excerpt": "Шики. Влажный след, оставленный её телом на камне, быстро высыхал в более тёплом воздухе жилых помещений. **Коюки:** — А Сирамэ с тобой не вернулась? **Ход Шики.** Шики попрощался и успешно переместился Хирайшином к домашней метке. Коюки встретила его, рассказ",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.120"
         },
         {
           "at": "0010-05-13T11:38:00",
@@ -21498,19 +21491,32 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.045"
+        },
+        {
+          "at": "0010-05-16T17:51:00",
+          "excerpt": "оказалась белая голова с очень светлыми глазами. За ней по ступеням скользнуло длинное тело с тонким боковым рубцом. Сирамэ. Коюки немедленно спустилась навстречу старшей змее. Они обменялись коротким шипением, после чего Сирамэ поднялась к Шики. **Сирамэ:** —",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.140"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s17.text.116",
+          "seen": "s18.text.140",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -22707,7 +22713,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 149,
+      "mention_count": 150,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -22715,13 +22721,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-14T14:24:00",
-          "excerpt": "Асума усмехнулся и достал из кармана пачку сигарет. **Асума Сарутоби:** — Врач просит закурить? Только Цунадэ не говори, что это я тебя угостил. Он протянул Шики сигарету и щёлкнул зажигалкой, прикрывая небольшое пламя ладонью от ветра. Дорога к кладбищу прохо",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.021"
         },
         {
           "at": "0010-05-16T07:37:00",
@@ -22736,6 +22735,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.091"
+        },
+        {
+          "at": "0010-05-16T17:51:00",
+          "excerpt": "Сирамэ поднялась к Шики. **Сирамэ:** — Орочимару и Джирайя договорились о встрече. Завтра утром, на старой переправе. Цунадэ тоже приглашена. Она остановилась возле стола. **Сирамэ:** — И Кабуто просил передать тебе, что готов исполнить своё обещание. То, кото",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.140"
         }
       ],
       "projections": [
@@ -23042,7 +23048,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 170,
+      "mention_count": 171,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23050,13 +23056,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T12:35:05",
-          "excerpt": "# Страна Рек. Убежище Шики Пространственная формула Хирайшина замкнулась, охватив тело Шики вместе с Коюки. В одно мгновение исчезли раскалённые улицы Суны. Под ногами оказался знакомый каменный пол жилого коридора. **Коюки:** — А?! Змейка резко сжалась вокруг",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.137"
         },
         {
           "at": "0010-05-16T12:38:00",
@@ -23071,11 +23070,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.139"
+        },
+        {
+          "at": "0010-05-16T17:51:00",
+          "excerpt": "забрал бумаги и торопливо вышел. **Офицер корабельной охраны:** — До завтра, Мугами-сан. Связь прервалась. Коюки проводила взглядом угасшие символы на металлической пластине. Затем она поднялась по ножке стола и устроилась на его краю. Вечерняя прохлада ещё не",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.140"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.139",
+          "seen": "s18.text.140",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23085,7 +23091,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.139"
+        "s18.text.140"
       ]
     },
     "white_snake_sage": {
@@ -23627,5 +23633,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1774
+  "source_turns_indexed": 1775
 }
