@@ -263,7 +263,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
     if speech and speech not in lines:
-        cues.append("Сверь дословную речь Шики: возможен пропуск или другая атрибуция.")
+        cues.append("Сверь литературно отредактированную речь Шики с заявкой: смысл, намерение, интонация и атрибуция; дословность не требуется.")
     actions = re.findall(r"#([^#]+)#", turn["player"])
     if actions:
         cues.append("Сверь все %d фрагментов действий; прерванное — попытка, не добавляй решения." % len(actions))
@@ -332,8 +332,8 @@ def postcheck(turn):
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))
     errors = description_errors(turn) + sensory_review_notes(turn)
-    if speech and len(speech.split()) >= 4 and speech not in lines:
-        errors.append("Предпроверка: дословная речь Шики не найдена под его подписью; сверить исходный текст.")
+    if speech and len(speech.split()) >= 4 and not lines:
+        errors.append("Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст.")
     return errors
 
 
