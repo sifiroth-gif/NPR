@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.153",
+  "cursor": "s18.text.154",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -4978,7 +4978,7 @@
       "id": "matros",
       "kind": "npc",
       "label": "Матрос",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -4986,13 +4986,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
-        },
-        {
-          "at": "0010-05-17T22:29:00",
-          "excerpt": "куре Шики поднёс зажигалку к сигарете матроса. **Мугами Шики:** — А когда-то времена не были такими? Матрос прикрыл огонёк широкой ладонью, затянулся и откинулся спиной на деревянный борт. **Матрос:** — Ха. Пожалуй, никогда. Он некоторое время молчал. Под ногт",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.151"
         },
         {
           "at": "0010-05-17T22:31:00",
@@ -5007,6 +5000,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.153"
+        },
+        {
+          "at": "0010-05-17T22:42:00",
+          "excerpt": "я. Она свернулась, положив голову поверх собственных колец. На носу корабля сменились наблюдатели. Седой матрос, с которым только что разговаривал Шики, принял от товарища подзорную трубу и принялся осматривать горизонт. Из лазарета вынесли окровавленную одежд",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.154"
         }
       ],
       "projections": [
@@ -5016,8 +5016,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/matros.json",
-        "s18.text.153"
+        "recovery/cast/matros.json"
       ]
     },
     "matsuda": {
@@ -16372,10 +16371,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.153",
+        "s18.text.154",
         "s18.text.150",
         "s18.text.151",
-        "s18.text.152"
+        "s18.text.152",
+        "s18.text.153"
       ]
     },
     "place:c46623184674af8a": {
@@ -23280,7 +23280,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 183,
+      "mention_count": 184,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23288,13 +23288,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T22:29:00",
-          "excerpt": "словно рассказывал об одном из сотен своих рейсов между островами. Из дверей корабельной надстройки показалась Коюки. Она пересекла палубу, но, приблизившись к курящим мужчинам, резко свернула в сторону. Табачный дым явно пришёлся ей не по нраву. **Коюки:** — ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.151"
         },
         {
           "at": "0010-05-17T22:31:00",
@@ -23309,11 +23302,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.153"
+        },
+        {
+          "at": "0010-05-17T22:42:00",
+          "excerpt": "о стенку металлической банки и оставил окурок внутри. **Мугами Шики:** — Да, порой случается и такое. Коюки помолчала. Теперь, когда ветер унёс остатки табачного дыма, она приблизилась к Шики и забралась ему на колено. **Коюки:** — Тогда хорошо, что у нас есть",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.154"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.153",
+          "seen": "s18.text.154",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23323,7 +23323,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.153"
+        "s18.text.154"
       ]
     },
     "white_snake_sage": {
@@ -23879,5 +23879,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1788
+  "source_turns_indexed": 1789
 }
