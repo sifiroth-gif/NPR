@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.162",
+  "cursor": "s18.text.163",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -3697,13 +3697,14 @@
     "kiri_guest_visitor": {
       "aliases": [
         "kiri guest visitor",
-        "Неизвестный"
+        "Неизвестный",
+        "kiri_guest_visitor"
       ],
       "facts": [],
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 140,
+      "mention_count": 141,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3711,13 +3712,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-16T08:41:00",
-          "excerpt": "адолго оставаться, но согласен поужинать. Канкуро предложил обед после работы, общественные бани и восточный рынок. Неизвестный механизм Сасори оставил нетронутым.",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.105"
         },
         {
           "at": "0010-05-20T19:06:30",
@@ -3732,17 +3726,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.162"
+        },
+        {
+          "at": "0010-05-20T19:07:08",
+          "excerpt": "д рубцом на челюсти, виднелось старое повреждение ушной раковины. Он машинально коснулся этого места. **Неизвестный:** — Нам сообщили, что вы чрезвычайно опасны. Мужчина поднял ладонь, обращаясь к напарнику за окном. Тот не ушёл. Напротив, приблизился к стеклу",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.163"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.162"
+          "seen": "s18.text.163"
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
         "recovery/HOT.json",
-        "s18.text.162"
+        "s18.text.163"
       ]
     },
     "kiri_hunter_man": {
@@ -9566,9 +9567,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.162",
+        "s18.text.163",
         "s18.text.160",
-        "s18.text.161"
+        "s18.text.161",
+        "s18.text.162"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -24064,5 +24066,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1797
+  "source_turns_indexed": 1798
 }
