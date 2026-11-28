@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.044",
+  "cursor": "s19.text.045",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -525,6 +525,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s19.text.045:0": {
+      "aliases": [
+        "canon:s19.text.045:0",
+        "s19.text.045: первый практический дальний Хирайшин после Сангэнгана, к существующей метке дома. Восприятие собственных компонентов формулы (адрес, целостность тела, сопряжение) бол"
+      ],
+      "facts": [],
+      "id": "canon:s19.text.045:0",
+      "kind": "canon",
+      "label": "s19.text.045: первый практический дальний Хирайшин после Сангэнгана, к существующей метке дома. Восприятие собственных компонентов формулы (адрес, целостность тела, сопряжение) бол",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.045"
       ]
     },
     "captive_guard": {
@@ -13749,6 +13765,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.045",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -13771,8 +13788,7 @@
         "s18.text.079",
         "s18.text.137",
         "s18.text.138",
-        "s18.text.139",
-        "s18.text.140"
+        "s18.text.139"
       ]
     },
     "place:8b669e646ed09025": {
@@ -15263,8 +15279,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.044",
-        "s19.text.043"
+        "s19.text.043",
+        "s19.text.044"
       ]
     },
     "place:a9435f438e23cac0": {
@@ -23310,7 +23326,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -23350,16 +23367,13 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.044",
+          "seen": "s19.text.045",
           "voice": "Мягкая, властная, не терпит перебиваний."
-        },
-        {
-          "role": "Пятая Мидзукагэ."
         }
       ],
       "sources": [
         "recovery/cast/terumi_mei.json",
-        "recovery/HOT.json"
+        "s19.text.045"
       ]
     },
     "tetsu": {
@@ -24452,5 +24466,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1841
+  "source_turns_indexed": 1842
 }
