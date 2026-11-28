@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.146: Портовый чиновник (`npc/fire_port_official`), Тиё (`npc/chiyo`), Сирамэ (`npc/shirame`), Цунадэ (`npc/tsunade`), план сюжета, поправки игрока: 1
 - s18.text.145: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Эбидзо (`npc/ebizo`), Сирамэ (`npc/shirame`), Цунадэ (`npc/tsunade`), Джирайя (`npc/jiraiya`), Коюки (`npc/western_nest_young_courier`), план сюжета, поправки игрока: 1
 - s18.text.144: Коюки (`npc/western_nest_young_courier`), Портовый чиновник (`npc/fire_port_official`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
 - s18.text.143: Портовый чиновник (`npc/fire_port_official`), Коюки (`npc/western_nest_young_courier`)
@@ -60,4 +61,3 @@
 - s18.text.090: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.089: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.087: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`)
-- s18.text.086: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`), вещь `suna_shiki_nonaggression_copy`, поправки игрока: 1

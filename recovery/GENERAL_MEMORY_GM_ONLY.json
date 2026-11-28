@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.145",
+  "cursor": "s18.text.146",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s18.text.145:0": {
+    "canon:s18.text.146:0": {
       "aliases": [
-        "canon:s18.text.145:0",
-        "s18.text.145: обращение игрока к ведущему «событийность важна, добавляй событий». Приоритет событий, самостоятельных поступков NPC и причинно связанных последствий над бытовым запо"
+        "canon:s18.text.146:0",
+        "s18.text.146 — указание игрока ведущему: «в рамках путешествий могут быть одноразовые события, диалоги, ситуации. Это тоже важно». Дополняет требование событийности: короткие самос"
       ],
       "facts": [],
-      "id": "canon:s18.text.145:0",
+      "id": "canon:s18.text.146:0",
       "kind": "canon",
-      "label": "s18.text.145: обращение игрока к ведущему «событийность важна, добавляй событий». Приоритет событий, самостоятельных поступков NPC и причинно связанных последствий над бытовым запо",
+      "label": "s18.text.146 — указание игрока ведущему: «в рамках путешествий могут быть одноразовые события, диалоги, ситуации. Это тоже важно». Дополняет требование событийности: короткие самос",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.145"
+        "s18.text.146"
       ]
     },
     "captive_guard": {
@@ -749,12 +749,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s18.text.128",
+          "seen": "s18.text.146",
           "state": "Говорила с Шики у ворот о собственной вине и невозможности поговорить с умершим Сасори; потребовала полные материалы о проникновении Акацуки. Ушла к описи останков."
         }
       ],
       "sources": [
-        "recovery/cast/chiyo.json"
+        "recovery/cast/chiyo.json",
+        "s18.text.146"
       ]
     },
     "chiyo_caravan": {
@@ -1138,8 +1139,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ebizo.json",
-        "s18.text.145"
+        "recovery/cast/ebizo.json"
       ]
     },
     "endo_hajime": {
@@ -1223,7 +1223,8 @@
     "fire_port_official": {
       "aliases": [
         "fire port official",
-        "Портовый чиновник"
+        "Портовый чиновник",
+        "fire_port_official"
       ],
       "facts": [],
       "id": "fire_port_official",
@@ -1262,12 +1263,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.144",
+          "seen": "s18.text.146",
           "state": "Закончил собственные показания, вышел и попросил караульного проводить домой."
         }
       ],
       "sources": [
-        "recovery/cast/fire_port_official.json"
+        "recovery/cast/fire_port_official.json",
+        "s18.text.146"
       ]
     },
     "fire_port_security_staff": {
@@ -2831,7 +2833,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 159,
+      "mention_count": 160,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -2839,13 +2841,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-05-15T08:57:00",
-          "excerpt": "ледствием болезни или применения какой-нибудь временной техники. **Ино Яманака:** — Подождите. Отшельник — как Джирайя-сама? Асума стряхнул пепел на землю. **Асума Сарутоби:** — В общих чертах. Но не стоит считать, что способности у них одинаковые. На соседнем",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.055"
         },
         {
           "at": "0010-05-16T17:51:00",
@@ -2860,6 +2855,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.145"
+        },
+        {
+          "at": "0010-05-17T21:27:00",
+          "excerpt": "Приблизиться, думаю, да. Остановить его — точно нет. **Цунадэ:** — Чёрт. Я примерно этого и боялась. **Джирайя:** — Тогда хотя бы не будем обещать мальчишке, что он вернётся вместе с Саске. Цунадэ тяжело вздохнула. На другом конце канала послышался скрип перед",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.146"
         }
       ],
       "projections": [
@@ -2869,8 +2871,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s18.text.145"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -3886,8 +3887,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -3931,8 +3931,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s18.text.145"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -12633,8 +12632,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.145",
-        "s18.text.144"
+        "s18.text.144",
+        "s18.text.145"
       ]
     },
     "place:7a1b0e158d77c86b": {
@@ -12859,6 +12858,25 @@
       "projections": [],
       "sources": [
         "s10.text.029"
+      ]
+    },
+    "place:7e4da4f8e2ac8e81": {
+      "aliases": [
+        "place:7e4da4f8e2ac8e81",
+        "Восточное море, корабль Киригакуре, открытая палуба у мачты",
+        "Восточное море",
+        "корабль Киригакуре",
+        "открытая палуба у мачты"
+      ],
+      "facts": [],
+      "id": "place:7e4da4f8e2ac8e81",
+      "kind": "place",
+      "label": "Восточное море, корабль Киригакуре, открытая палуба у мачты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.146"
       ]
     },
     "place:7e5c0bcc086ef6f9": {
@@ -21560,7 +21578,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s18.text.145",
+          "seen": "s18.text.146",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -21568,7 +21586,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s18.text.145"
+        "s18.text.146"
       ]
     },
     "shiranami": {
@@ -22744,7 +22762,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 151,
+      "mention_count": 152,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -22752,13 +22770,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-16T07:57:00",
-          "excerpt": "омая Шики структура, которую он прежде использовал при изготовлении коммуникаторов для родителей, Сэйны и Цунадэ. В замкнутую систему проводящих линий вплетался индивидуальный отпечаток его чакры, связывающий новую пластину с личным приёмником. Гаара наблюдал ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.091"
         },
         {
           "at": "0010-05-16T17:51:00",
@@ -22773,17 +22784,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.145"
+        },
+        {
+          "at": "0010-05-17T21:27:00",
+          "excerpt": "7</text> ### Восточное море **Мугами Шики:** — Приблизиться, думаю, да. Остановить его — точно нет. **Цунадэ:** — Чёрт. Я примерно этого и боялась. **Джирайя:** — Тогда хотя бы не будем обещать мальчишке, что он вернётся вместе с Саске. Цунадэ тяжело вздохнула",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.145",
+          "seen": "s18.text.146",
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "s18.text.145"
+        "s18.text.146"
       ]
     },
     "unknown_masked_prisoner": {
@@ -23073,14 +23091,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 176,
+      "mention_count": 177,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23088,13 +23105,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T16:42:00",
-          "excerpt": "s\">16–17 мая 1287 года</text> **Мугами Шики:** — Можно выйти и сейчас. Тогда не придётся спешить. **Коюки:** — Тогда я готова. Покинув убежище, Шики направился на восток. Коюки устроилась на его плече, откуда могла наблюдать за дорогой. Ночь застала их среди л",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.143"
         },
         {
           "at": "0010-05-17T18:24:00",
@@ -23109,11 +23119,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.145"
+        },
+        {
+          "at": "0010-05-17T21:27:00",
+          "excerpt": "вность. У второго сердечная деятельность была заметно ослаблена. **Матрос:** — Двое за бортом! Спускайте шлюпку! Коюки высунулась из-под воротника. Она наблюдала, как четверо моряков перебираются в небольшую спасательную лодку. Спустя несколько минут пострадав",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.145",
+          "seen": "s18.text.146",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23122,8 +23139,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s18.text.145"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -23665,5 +23681,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1780
+  "source_turns_indexed": 1781
 }
