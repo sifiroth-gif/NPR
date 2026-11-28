@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.138: Коюки (`npc/western_nest_young_courier`)
 - s18.text.137: Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s18.text.136: Коюки (`npc/western_nest_young_courier`)
 - s18.text.135: Канкуро (`npc/kankuro`)
@@ -60,4 +61,3 @@
 - s18.text.081: Шиноби Песка (`npc/suna_night_gate_guard`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.080: Коюки (`npc/western_nest_young_courier`), Шиноби Песка (`npc/suna_night_gate_guard`)
 - s18.text.079: Коюки (`npc/western_nest_young_courier`)
-- s18.text.078: Асума Сарутоби (`npc/asuma`), Коюки (`npc/western_nest_young_courier`)
