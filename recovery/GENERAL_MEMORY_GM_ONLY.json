@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.019",
+  "cursor": "s19.text.020",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.019",
+          "seen": "s19.text.020",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.019"
+        "s19.text.020"
       ]
     },
     "arai_mitiko": {
@@ -1971,7 +1971,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 87,
+      "mention_count": 88,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -1979,13 +1979,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-05-16T08:12:00",
-          "excerpt": "гда пойду туда. Шики обратился к охраннику. **Мугами Шики:** — Проводите? **Шиноби Суны:** — Конечно. Гаара коротко кивнул на прощание и вернулся к письменному столу. Уже выходя из кабинета, Шики мог услышать, как Кадзекагэ пригласил ожидавшего в коридоре сове",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.094"
         },
         {
           "at": "0010-05-16T09:16:00",
@@ -2000,6 +1993,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.011"
+        },
+        {
+          "at": "0010-05-21T10:42:00",
+          "excerpt": "Да, как и с конохой и думаю гаара тоже в этом альянсе <text color=\"secondary\" size=\"xs\">Пятница, 21 мая 1287 года · 10:42</text> ### Киригакуре. Кабинет Мидзукагэ **Мугами Шики:** — Да, как и с конохой и ду",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.020"
         }
       ],
       "projections": [
@@ -17547,7 +17547,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.019",
+        "s19.text.020",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17559,7 +17559,8 @@
         "s19.text.015",
         "s19.text.016",
         "s19.text.017",
-        "s19.text.018"
+        "s19.text.018",
+        "s19.text.019"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23278,7 +23279,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.019",
+          "seen": "s19.text.020",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23288,7 +23289,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.019"
+        "s19.text.020"
       ]
     },
     "tetsu": {
@@ -23418,7 +23419,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 154,
+      "mention_count": 155,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23426,13 +23427,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-17T21:27:00",
-          "excerpt": "7</text> ### Восточное море **Мугами Шики:** — Приблизиться, думаю, да. Остановить его — точно нет. **Цунадэ:** — Чёрт. Я примерно этого и боялась. **Джирайя:** — Тогда хотя бы не будем обещать мальчишке, что он вернётся вместе с Саске. Цунадэ тяжело вздохнула",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.146"
         },
         {
           "at": "0010-05-20T19:15:00",
@@ -23447,6 +23441,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.011"
+        },
+        {
+          "at": "0010-05-21T10:42:00",
+          "excerpt": "идзукагэ **Мугами Шики:** — Да, как и с конохой и думаю гаара тоже в этом альянсе **Мэй:** — Значит, Цунадэ уже предложила вам сотрудничество. Мидзукагэ задумчиво постучала ногтем по столу. Затем достала из разведывательной папки письмо с печатью Хокагэ. Бумаг",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.020"
         }
       ],
       "projections": [
@@ -24374,5 +24375,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1822
+  "source_turns_indexed": 1823
 }
