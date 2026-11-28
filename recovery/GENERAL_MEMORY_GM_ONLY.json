@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.018",
+  "cursor": "s19.text.019",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.018",
+          "seen": "s19.text.019",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.018"
+        "s19.text.019"
       ]
     },
     "arai_mitiko": {
@@ -2348,7 +2348,7 @@
       "id": "hidan",
       "kind": "npc",
       "label": "Хидан",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0010-04-24T07:38:15",
@@ -2356,13 +2356,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.169"
-        },
-        {
-          "at": "0010-05-14T13:05:00",
-          "excerpt": "сь распоряжения и теперь держала карандаш над последней строкой. Из камеры вновь донёсся голос Хидана. **Хидан:** — Погоди-ка… Это ты, глазастый ублюдок?! Он узнал голос Шики. **Хидан:** — Только попробуй опять залезть мне в башку! Сквозь открытое смотровое от",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.010"
         },
         {
           "at": "0010-05-14T13:22:00",
@@ -2377,6 +2370,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.145"
+        },
+        {
+          "at": "0010-05-21T10:39:00",
+          "excerpt": "из Песка мёртв. Какудзу из Такигакуре также мёртв. Его характерные приметы — швы на теле, зелёные глаза, маска. Хидан, светловолосый поклонник Дзясина, носивший трёхлезвийную косу, жив, но обездвижен и находится под стражей Конохи. Продолжать деятельность Акац",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.019"
         }
       ],
       "projections": [
@@ -2683,7 +2683,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2691,13 +2691,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-03-15T08:40:08",
-          "excerpt": "Попытался сложить печать. Не смог. Левое предплечье всё ещё удерживало три ледяных сенбона. Правое теперь подчинялось ему лишь частично. **Итачи Учиха:** — Что... Слово оборвалось. Он посмотрел на рану. Мёртвая ткань не кровоточила. Кровь проступала из живого ",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.049"
         },
         {
           "at": "0010-03-15T08:40:11",
@@ -2712,6 +2705,13 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.031"
+        },
+        {
+          "at": "0010-05-21T10:39:00",
+          "excerpt": "ого из листов сохранилась выцветшая печать подразделения, которого уже не существовало. **Мугами Шики:** — Итачи Учиха. Длинные чёрные волосы, Шаринган, перечёркнутый протектор Конохи. Кисамэ — выходец из Тумана, синеватая кожа, жаброподобные отметины на лице,",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.019"
         }
       ],
       "projections": [
@@ -3272,7 +3272,7 @@
       "id": "kakuzu",
       "kind": "npc",
       "label": "Какудзу",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0010-04-24T07:38:00",
@@ -3280,13 +3280,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.168"
-        },
-        {
-          "at": "0010-05-14T14:26:00",
-          "excerpt": "обие. Он наклонился, поднял упавшую вазу и поставил её на прежнее место. **Асума Сарутоби:** — После встречи с Какудзу и Хиданом я решил изменить подготовку своих учеников. Слишком уж многие привычные правила перестают работать против таких противников. Дзёнин",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.022"
         },
         {
           "at": "0010-05-15T08:56:00",
@@ -3301,6 +3294,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.074"
+        },
+        {
+          "at": "0010-05-21T10:39:00",
+          "excerpt": "латком, хотя чернил на нём не было. **Мугами Шики:** — Что касается выбывших участников, Сасори из Песка мёртв. Какудзу из Такигакуре также мёртв. Его характерные приметы — швы на теле, зелёные глаза, маска. Хидан, светловолосый поклонник Дзясина, носивший трё",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.019"
         }
       ],
       "projections": [
@@ -4267,7 +4267,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -4275,13 +4275,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0010-05-05T19:19:00",
-          "excerpt": "ство энергетических рисунков. Три совершенно разных тела несли в себе практически одинаковую чужую силу. Конан оказалась единственной среди них, чьё присутствие сохраняло привычную неоднородность живого человека. **Пэйн:** — Ты предпочитаешь оставить мои вопро",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.027"
         },
         {
           "at": "0010-05-05T20:04:00",
@@ -4296,6 +4289,13 @@
           "source": "archive/session-017-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s17.text.032"
+        },
+        {
+          "at": "0010-05-21T10:39:00",
+          "excerpt": "неганом. Кисть Мэй остановилась. Она оставила между записями несколько пустых строк. **Мугами Шики:** — Конан. Женщина с синими волосами, бумажным цветком в причёске и пирсингом под нижней губой. Находится в непосредственном окружении Пэйна. Ао отыскал среди б",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.019"
         }
       ],
       "projections": [
@@ -6448,7 +6448,7 @@
       "id": "pain",
       "kind": "npc",
       "label": "Пэйн",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-04-23T14:09:00",
@@ -6456,13 +6456,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.132"
-        },
-        {
-          "at": "0010-05-05T19:18:24",
-          "excerpt": "ировка на него. Сорок восемь миллионов рё. Бумажные листы вокруг её предплечья вновь пришли в движение. **Пэйн:** — Разведка позволяет нам знать имя человека. Но она не объясняет, почему этот человек находится в моей башне. Двое других обладателей Риннегана по",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.026"
         },
         {
           "at": "0010-05-05T19:19:00",
@@ -6477,6 +6470,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.018"
+        },
+        {
+          "at": "0010-05-21T10:39:00",
+          "excerpt": "ько чистых листов. На каждом оставила место для имени и изображения разыскиваемого. **Мугами Шики:** — Пэйн. Короткие рыжие волосы, Риннеган в обоих глазах, чёрные металлические стержни на переносице, под нижней губой и в ушах. Перечёркнутый протектор Амэгакур",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.019"
         }
       ],
       "projections": [
@@ -17547,7 +17547,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.018",
+        "s19.text.019",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17558,7 +17558,8 @@
         "s19.text.014",
         "s19.text.015",
         "s19.text.016",
-        "s19.text.017"
+        "s19.text.017",
+        "s19.text.018"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23277,7 +23278,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.018",
+          "seen": "s19.text.019",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23287,7 +23288,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.018"
+        "s19.text.019"
       ]
     },
     "tetsu": {
@@ -24373,5 +24374,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1821
+  "source_turns_indexed": 1822
 }
