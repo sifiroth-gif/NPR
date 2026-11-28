@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.039",
+  "cursor": "s19.text.040",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -156,15 +156,10 @@
           "seen": "s19.text.039",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
-        },
-        {
-          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json",
-        "recovery/HOT.json"
+        "recovery/cast/ao.json"
       ]
     },
     "arai_mitiko": {
@@ -532,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.039:0": {
+    "canon:s19.text.040:0": {
       "aliases": [
-        "canon:s19.text.039:0",
-        "s19.text.039, внеигровое указание игрока: после фактического распространения сведений о Шики по независимым каналам создать отдельную книгу бинго чёрного рынка с его статусом и цен"
+        "canon:s19.text.040:0",
+        "s19.text.040: служащий, принесший футон в s19.text.039, местный безымянный работник резиденции Киригакуре; не служащий западной почты Сирана. Ошибочное автоматическое отождествлени"
       ],
       "facts": [],
-      "id": "canon:s19.text.039:0",
+      "id": "canon:s19.text.040:0",
       "kind": "canon",
-      "label": "s19.text.039, внеигровое указание игрока: после фактического распространения сведений о Шики по независимым каналам создать отдельную книгу бинго чёрного рынка с его статусом и цен",
+      "label": "s19.text.040: служащий, принесший футон в s19.text.039, местный безымянный работник резиденции Киригакуре; не служащий западной почты Сирана. Ошибочное автоматическое отождествлени",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.039"
+        "s19.text.040"
       ]
     },
     "captive_guard": {
@@ -4016,8 +4011,7 @@
     "kiri_research_chief": {
       "aliases": [
         "kiri research chief",
-        "Начальник исследовательского отдела",
-        "kiri_research_chief"
+        "Начальник исследовательского отдела"
       ],
       "facts": [],
       "id": "kiri_research_chief",
@@ -4062,8 +4056,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_research_chief.json",
-        "s19.text.039"
+        "recovery/cast/kiri_research_chief.json"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -15710,11 +15703,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.039",
+        "s19.text.040",
         "s19.text.030",
         "s19.text.031",
         "s19.text.037",
-        "s19.text.038"
+        "s19.text.038",
+        "s19.text.039"
       ]
     },
     "place:ae853e75dcce0956": {
@@ -23352,14 +23346,10 @@
           "role": "Пятая Мидзукагэ.",
           "seen": "s19.text.039",
           "voice": "Мягкая, властная, не терпит перебиваний."
-        },
-        {
-          "role": "Пятая Мидзукагэ."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "recovery/HOT.json"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "tetsu": {
@@ -23771,7 +23761,8 @@
     "west_siran_mail_clerk": {
       "aliases": [
         "west siran mail clerk",
-        "Служащий западной почты"
+        "Служащий западной почты",
+        "west_siran_mail_clerk"
       ],
       "facts": [],
       "id": "west_siran_mail_clerk",
@@ -23783,21 +23774,15 @@
         {
           "fears": "Ответственности за несанкционированную сделку.",
           "role": "Приёмщик частных отправлений",
-          "seen": "s19.text.039",
+          "seen": "s19.text.040",
           "state": "Не смог выдворить Шики, позвал начальника и охрану. В 20:51 пропустил Рэйку с карточкой трёх дуг и по её требованию вышел.",
           "voice": "Сухие деловые реплики.",
-          "wants": "Передать бумаги по правилам заказчика."
-        },
-        {
-          "fears": "Ответственности за несанкционированную сделку.",
-          "role": "Приёмщик частных отправлений",
-          "state": "Не смог выдворить Шики, позвал начальника и охрану. В 20:51 пропустил Рэйку с карточкой трёх дуг и по её требованию вышел.",
           "wants": "Передать бумаги по правилам заказчика."
         }
       ],
       "sources": [
         "recovery/cast/west_siran_mail_clerk.json",
-        "recovery/HOT.json"
+        "s19.text.040"
       ]
     },
     "western_nest_adult_courier": {
@@ -24459,5 +24444,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1837
+  "source_turns_indexed": 1838
 }
