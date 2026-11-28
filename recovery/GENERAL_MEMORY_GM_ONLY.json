@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.080",
+  "cursor": "s19.text.081",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.080:0": {
+    "canon:s19.text.081:0": {
       "aliases": [
-        "canon:s19.text.080:0",
-        "s19.text.080: Шики с разрешения Цунадэ успешно перенёсся к её ранее оставленной физической метке (s17.059, 103, 131), фактически 6.25 чакры, без переноса иных лиц. Сангэнган обеспе"
+        "canon:s19.text.081:0",
+        "s19.text.081: Шики прямо заявил, что помогает по просьбе Цунадэ, иной цели не назвал. Какаши обозначил план объединённого отряда (Какаши, Наруто, Сакура, Сай, Ямато, Хината, Киба, "
       ],
       "facts": [],
-      "id": "canon:s19.text.080:0",
+      "id": "canon:s19.text.081:0",
       "kind": "canon",
-      "label": "s19.text.080: Шики с разрешения Цунадэ успешно перенёсся к её ранее оставленной физической метке (s17.059, 103, 131), фактически 6.25 чакры, без переноса иных лиц. Сангэнган обеспе",
+      "label": "s19.text.081: Шики прямо заявил, что помогает по просьбе Цунадэ, иной цели не назвал. Какаши обозначил план объединённого отряда (Какаши, Наруто, Сакура, Сай, Ямато, Хината, Киба, ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.080"
+        "s19.text.081"
       ]
     },
     "captive_guard": {
@@ -3294,7 +3294,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.080",
+          "seen": "s19.text.081",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         },
         {
@@ -3303,7 +3303,8 @@
       ],
       "sources": [
         "recovery/cast/kakashi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.081"
       ]
     },
     "kakuzu": {
@@ -6065,12 +6066,16 @@
       ],
       "projections": [
         {
-          "seen": "s17.text.129",
+          "seen": "s19.text.081",
+          "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
+        },
+        {
           "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -11031,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.080",
+        "s19.text.081",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22536,7 +22541,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22544,13 +22549,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-17T20:36:00",
-          "excerpt": "тачи. **Цунадэ:** — Я собираюсь отправить поисковый отряд. Она ненадолго замолчала. **Цунадэ:** — Что касается Хидана, Шизунэ не смогла подтвердить безопасность отбора тканей. Данзо пока ничего не получит. Вдалеке над морем вспыхнул сигнальный огонь другого су",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.145"
         },
         {
           "at": "0010-05-22T09:06:00",
@@ -22565,11 +22563,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.080"
+        },
+        {
+          "at": "0010-05-22T09:07:00",
+          "excerpt": "контролировать состояние Наруто. Сакура отвечает за медицинское сопровождение. Сай — за воздушную разведку. Шизунэ подготовила дополнительную копию маршрута. Она ненадолго задержала кисть над графой, предназначенной для перечисления участников операции, но ост",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.080",
+          "seen": "s19.text.081",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22578,7 +22583,8 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.081"
       ]
     },
     "signalshchik": {
@@ -23704,7 +23710,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 159,
+      "mention_count": 160,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23712,13 +23718,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:05:00",
-          "excerpt": "s\">Суббота, 22 мая 1287 года · 09:02–09:05</text> ### Кусагакуре **Мугами Шики:** — Хорошо. Связь с Цунадэ завершилась. **Шуншин: Нулевая ступень.** Шики покинул восточную окраину серией стремительных рывков, выбирая свободные участки улиц. Сангэнган позволял ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.078"
         },
         {
           "at": "0010-05-22T09:06:00",
@@ -23733,11 +23732,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.080"
+        },
+        {
+          "at": "0010-05-22T09:07:00",
+          "excerpt": "# Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Вы попросили помощи я решил помочь. Собственно все Цунадэ кивнула и придвинула карту ближе. **Цунадэ:** — Хорошо. Тогда не будем усложнять. Какаши стоял у края стола, чуть наклонив голову. Серебристые волосы, п",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.080",
+          "seen": "s19.text.081",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23746,7 +23752,8 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.081"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24182,7 +24189,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24190,13 +24197,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.039"
-        },
-        {
-          "at": "0010-04-03T12:02:30",
-          "excerpt": "тема) Ладно. У меня есть ещё вопрос, вы можете не отвечать, это так волнение. Сай, Наруто, Сакура, Ямато вернулись живыми? И вернулись ли? <text color=\"secondary\" size=\"xs\">3 апреля 1287 года · 12:02</text> ### Старый сторожевой домик Удивление Шики выразилось",
-          "source": "archive/session-013-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s13.text.054"
         },
         {
           "at": "0010-04-23T15:13:00",
@@ -24211,6 +24211,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.080"
+        },
+        {
+          "at": "0010-05-22T09:07:00",
+          "excerpt": "чил пальцем предполагаемое направление движения отряда. **Какаши:** — Хината, Киба и Шино обеспечат поиск. Ямато будет контролировать состояние Наруто. Сакура отвечает за медицинское сопровождение. Сай — за воздушную разведку. Шизунэ подготовила дополнительную",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.081"
         }
       ],
       "projections": [
@@ -24685,5 +24692,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1875
+  "source_turns_indexed": 1876
 }
