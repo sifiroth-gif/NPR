@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.147",
+  "cursor": "s18.text.148",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -9972,6 +9972,24 @@
         "s07.text.029",
         "s07.text.030",
         "s07.text.031"
+      ]
+    },
+    "place:4da7e846eeb6b090": {
+      "aliases": [
+        "place:4da7e846eeb6b090",
+        "Восточное море, корабль Киригакуре, лазарет",
+        "Восточное море",
+        "корабль Киригакуре"
+      ],
+      "facts": [],
+      "id": "place:4da7e846eeb6b090",
+      "kind": "place",
+      "label": "Восточное море, корабль Киригакуре, лазарет",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.148"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -20362,7 +20380,7 @@
       "id": "rybak",
       "kind": "npc",
       "label": "Рыбак",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -20377,12 +20395,19 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.147"
+        },
+        {
+          "at": "0010-05-17T21:32:00",
+          "excerpt": "помните название лекарства? Врач подбирал препарат индивидуально или использовал обычный, как для всех? Рыбак с трудом поднялся на ноги. Вода продолжала стекать с его одежды, собираясь в небольшую лужицу между досками палубы. **Рыбак:** — Зуб ему удаляли прошл",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.148"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s18.text.147"
+          "seen": "s18.text.148"
         },
         {
           "role": "по подписи в сцене"
@@ -20390,7 +20415,8 @@
       ],
       "sources": [
         "recovery/cast/rybak.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.148"
       ]
     },
     "ryuchi_west_elder": {
@@ -23129,13 +23155,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 177,
+      "mention_count": 178,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23143,13 +23170,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T18:24:00",
-          "excerpt": "рабельную охрану. Сам он вернулся в управление, где его уже ожидали несколько капитанов торговых судов. Коюки спустилась с плеча Шики на широкий каменный парапет. С него открывался вид на гавань и уходившие далеко в море волнорезы. **Коюки:** — Вчера я провери",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.144"
         },
         {
           "at": "0010-05-17T20:36:00",
@@ -23164,11 +23184,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
+        },
+        {
+          "at": "0010-05-17T21:32:00",
+          "excerpt": "стка на операционной поверхности. Отростки постепенно освободили его тело, не изменив положения инородного предмета. Коюки самостоятельно перебралась на свободную полку, подальше от инструментов и рабочего пространства медиков. Помощник начал готовить инфузион",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.148"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.147",
+          "seen": "s18.text.148",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23177,7 +23204,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.148"
       ]
     },
     "white_snake_sage": {
@@ -23719,5 +23747,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1782
+  "source_turns_indexed": 1783
 }
