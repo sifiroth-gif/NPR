@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.021: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.020: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.019: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.018: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`)
@@ -60,4 +61,3 @@
 - s18.text.132: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.131: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.130: Канкуро (`npc/kankuro`)
-- s18.text.129: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
