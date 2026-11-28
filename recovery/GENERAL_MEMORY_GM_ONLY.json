@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.016",
+  "cursor": "s19.text.017",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.016",
+          "seen": "s19.text.017",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.016"
+        "s19.text.017"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T10:19:00",
-          "excerpt": "савшиеся полномочий военных подразделений и обязательного отзыва ранее выданных распоряжений о захвате. Тёдзюро принёс второй комплект письменных принадлежностей. Проходя возле Шики, он невольно посмотрел на его сумку, из которой несколько минут назад появилас",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.014"
         },
         {
           "at": "0010-05-21T10:20:00",
@@ -855,22 +848,25 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.016"
+        },
+        {
+          "at": "0010-05-21T10:25:00",
+          "excerpt": "на не передавала написанное Шики для согласования. Под текстом появилась только её подпись и печать Мидзукагэ. Тёдзюро принял документ для передачи в хранилище. Прежде чем убрать его, он невольно посмотрел на руки отшельника. Молодому шиноби предстояло распоря",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.017"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.016",
+          "seen": "s19.text.017",
           "voice": "Вежливый, слегка смущённый."
-        },
-        {
-          "role": "Шиноби Киригакуре при Мидзукагэ."
         }
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s19.text.016"
+        "s19.text.017"
       ]
     },
     "clinic_assistant": {
@@ -17552,7 +17548,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.016",
+        "s19.text.017",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17561,7 +17557,8 @@
         "s19.text.012",
         "s19.text.013",
         "s19.text.014",
-        "s19.text.015"
+        "s19.text.015",
+        "s19.text.016"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23280,7 +23277,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.016",
+          "seen": "s19.text.017",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23290,7 +23287,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.016"
+        "s19.text.017"
       ]
     },
     "tetsu": {
@@ -24376,5 +24373,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1819
+  "source_turns_indexed": 1820
 }
