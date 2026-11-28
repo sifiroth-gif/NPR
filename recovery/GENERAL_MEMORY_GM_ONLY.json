@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.090",
+  "cursor": "s19.text.091",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.090:0": {
+    "canon:s19.text.091:0": {
       "aliases": [
-        "canon:s19.text.090:0",
-        "s19.text.090: игрок смягчил прежнее ограничение знания Тенсейгана. Решение ведущего: Хиаши как глава Хьюга знаком с древними клановыми преданиями о Тенсейгане и его связи с Бьякуга"
+        "canon:s19.text.091:0",
+        "s19.text.091: Шики сообщил, что размер полученного от Ао биоптата менее миллиметра (уточнение размера ранее установленного образца s19.027). Хиаши, Цунадэ, Шизунэ услышали. Цунадэ "
       ],
       "facts": [],
-      "id": "canon:s19.text.090:0",
+      "id": "canon:s19.text.091:0",
       "kind": "canon",
-      "label": "s19.text.090: игрок смягчил прежнее ограничение знания Тенсейгана. Решение ведущего: Хиаши как глава Хьюга знаком с древними клановыми преданиями о Тенсейгане и его связи с Бьякуга",
+      "label": "s19.text.091: Шики сообщил, что размер полученного от Ао биоптата менее миллиметра (уточнение размера ранее установленного образца s19.027). Хиаши, Цунадэ, Шизунэ услышали. Цунадэ ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.090"
+        "s19.text.091"
       ]
     },
     "captive_guard": {
@@ -2378,13 +2378,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.090"
+          "seen": "s19.text.091"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
         "recovery/HOT.json",
-        "s19.text.090"
+        "s19.text.091"
       ]
     },
     "hidan": {
@@ -11036,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.090",
+        "s19.text.091",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22564,7 +22564,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 72,
+      "mention_count": 73,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22572,13 +22572,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:44:00",
-          "excerpt": "Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Тут и присутствует пожалуйста **Цунадэ:** — Хорошо. Шизунэ, пригласи Хиаши. Пока Шизунэ отсутствовала, Цунадэ закончила работу с несколькими административными документами. Она освободила центральную часть стола и",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.088"
         },
         {
           "at": "0010-05-22T09:45:00",
@@ -22593,11 +22586,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.090"
+        },
+        {
+          "at": "0010-05-22T09:46:00",
+          "excerpt": "раз моргнул. **Хиаши:** — Простите, сколько? Цунадэ прикрыла глаза и медленно провела ладонью по лбу. Шизунэ посмотрела на неё, словно ожидая подтверждения того, что правильно расслышала сказанное. **Цунадэ:** — Хиаши, я уже наблюдала, как Мугами изменяет собс",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.090",
+          "seen": "s19.text.091",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -23732,7 +23732,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 169,
+      "mention_count": 170,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23740,13 +23740,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:44:00",
-          "excerpt": "20–09:44</text> ### Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Тут и присутствует пожалуйста **Цунадэ:** — Хорошо. Шизунэ, пригласи Хиаши. Пока Шизунэ отсутствовала, Цунадэ закончила работу с несколькими административными документами. Она освободила центр",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.088"
         },
         {
           "at": "0010-05-22T09:45:00",
@@ -23761,11 +23754,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.090"
+        },
+        {
+          "at": "0010-05-22T09:46:00",
+          "excerpt": "рагмент ткани размером менее миллиметра. Хиаши несколько раз моргнул. **Хиаши:** — Простите, сколько? Цунадэ прикрыла глаза и медленно провела ладонью по лбу. Шизунэ посмотрела на неё, словно ожидая подтверждения того, что правильно расслышала сказанное. **Цун",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.090",
+          "seen": "s19.text.091",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23774,7 +23774,8 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.091"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24713,5 +24714,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1885
+  "source_turns_indexed": 1886
 }
