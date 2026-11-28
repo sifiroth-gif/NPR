@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.011",
+  "cursor": "s19.text.012",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.011",
+          "seen": "s19.text.012",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.011"
+        "s19.text.012"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T09:57:00",
-          "excerpt": "ского отдела:** — Я считал риск возникновения вражды допустимым. Полагаю, именно этого ответа вы от меня добиваетесь. Тёдзюро отвёл взгляд от Шики. Молодой мечник посмотрел на документ, лежавший перед Мидзукагэ, и медленно убрал руку от ремня своего оружия. Мэ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.009"
         },
         {
           "at": "0010-05-21T09:58:00",
@@ -855,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.011"
+        },
+        {
+          "at": "0010-05-21T10:07:00",
+          "excerpt": "затем повернулся к Шики. **Начальник исследовательского отдела:** — Господин Мугами. Других слов не последовало. Тёдзюро открыл ему дверь. Чакросистема исследователя постепенно удалялась по коридору, пока не смешалась с многочисленными присутствиями за стенами",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.012"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.011",
+          "seen": "s19.text.012",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -869,8 +869,7 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s19.text.011"
+        "recovery/HOT.json"
       ]
     },
     "clinic_assistant": {
@@ -4036,7 +4035,7 @@
       "id": "kiri_research_chief",
       "kind": "npc",
       "label": "Начальник исследовательского отдела",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-05-21T09:30:00",
@@ -4044,13 +4043,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.005"
-        },
-        {
-          "at": "0010-05-21T09:57:00",
-          "excerpt": "медленно скользнули по краю лабораторного заключения, загнув угол одного из листов. Мэй молча ждала. **Начальник исследовательского отдела:** — Я допускал такую возможность. Но рассчитывал, что операция завершится до того, как возникнет открытый конфликт. **Мэ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.009"
         },
         {
           "at": "0010-05-21T09:58:00",
@@ -4065,21 +4057,25 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.011"
+        },
+        {
+          "at": "0010-05-21T10:07:00",
+          "excerpt": "этом неудобном положении, поднял бумагу за самый край и выпрямился, стараясь не коснуться одежды отшельника. **Начальник исследовательского отдела:** — Мидзукагэ-сама. Я подчиняюсь вашему распоряжению. Он поклонился, затем повернулся к Шики. **Начальник исслед",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.012"
         }
       ],
       "projections": [
         {
           "role": "Руководитель исследовательского отдела Кири.",
-          "seen": "s19.text.011"
-        },
-        {
-          "role": "Руководитель исследовательского отдела Кири."
+          "seen": "s19.text.012",
+          "state": "Отстранён Мэй от работы с биоматериалами Шики до разбирательства, остальные обязанности сохранены; покинул кабинет."
         }
       ],
       "sources": [
         "recovery/cast/kiri_research_chief.json",
-        "recovery/HOT.json",
-        "s19.text.011"
+        "s19.text.012"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -4127,7 +4123,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4166,12 +4163,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.002",
+          "seen": "s19.text.012",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s19.text.012"
       ]
     },
     "kiri_transfer_carrier": {
@@ -17558,11 +17556,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.011",
+        "s19.text.012",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
-        "s19.text.010"
+        "s19.text.010",
+        "s19.text.011"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23259,7 +23258,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.011",
+          "seen": "s19.text.012",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23269,7 +23268,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.011"
+        "s19.text.012"
       ]
     },
     "tetsu": {
@@ -24341,5 +24340,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1814
+  "source_turns_indexed": 1815
 }
