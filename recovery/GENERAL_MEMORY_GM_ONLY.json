@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.012",
+  "cursor": "s19.text.014",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.012",
+          "seen": "s19.text.014",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.012"
+        "s19.text.014"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 7,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -836,31 +836,31 @@
           "turn": "s19.text.006"
         },
         {
-          "at": "0010-05-21T09:58:00",
-          "excerpt": "когда Шики вновь появился возле кресла и поймал его. Три соглашения легли на стол Мидзукагэ. В кабинете наступила тишина. Тёдзюро резко отступил от кресла Мэй, едва не задев рукоятью оружия книжный шкаф. Его пальцы замерли возле плеча. Он несколько раз посмотр",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.010"
-        },
-        {
-          "at": "0010-05-21T10:04:00",
-          "excerpt": "второй и пятый пункты. Затем придвинула соглашение Суны, сопоставляя формулировки. За дверью появился служащий. Тёдзюро вышел к нему, тихо попросил перенести следующие приёмы Мидзукагэ и вернулся. Теперь он оставался возле двери, откуда мог наблюдать за всеми ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.011"
-        },
-        {
           "at": "0010-05-21T10:07:00",
           "excerpt": "затем повернулся к Шики. **Начальник исследовательского отдела:** — Господин Мугами. Других слов не последовало. Тёдзюро открыл ему дверь. Чакросистема исследователя постепенно удалялась по коридору, пока не смешалась с многочисленными присутствиями за стенами",
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.012"
+        },
+        {
+          "at": "0010-05-21T10:10:00",
+          "excerpt": "сть Мэй остановилась над бумагой. С её кончика сорвалась капля чернил, оставив небольшое чёрное пятно. Тёдзюро посмотрел на Шики. После увиденного несколько минут назад исчезновения слова о возможности убивать уже не могли восприниматься им как обычное предост",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.013"
+        },
+        {
+          "at": "0010-05-21T10:19:00",
+          "excerpt": "савшиеся полномочий военных подразделений и обязательного отзыва ранее выданных распоряжений о захвате. Тёдзюро принёс второй комплект письменных принадлежностей. Проходя возле Шики, он невольно посмотрел на его сумку, из которой несколько минут назад появилас",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.014"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.012",
+          "seen": "s19.text.014",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -869,7 +869,8 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.014"
       ]
     },
     "clinic_assistant": {
@@ -4028,8 +4029,7 @@
     "kiri_research_chief": {
       "aliases": [
         "kiri research chief",
-        "Начальник исследовательского отдела",
-        "kiri_research_chief"
+        "Начальник исследовательского отдела"
       ],
       "facts": [],
       "id": "kiri_research_chief",
@@ -4074,8 +4074,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_research_chief.json",
-        "s19.text.012"
+        "recovery/cast/kiri_research_chief.json"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -4123,8 +4122,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4168,8 +4166,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s19.text.012"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -17556,12 +17553,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.012",
+        "s19.text.014",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
         "s19.text.010",
-        "s19.text.011"
+        "s19.text.011",
+        "s19.text.012",
+        "s19.text.013"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23224,7 +23223,7 @@
       "id": "terumi_mei",
       "kind": "npc",
       "label": "Тэруми Мэй",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-04-27T12:00:00",
@@ -23232,13 +23231,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.076"
-        },
-        {
-          "at": "0010-05-20T19:07:34",
-          "excerpt": "споряжению властей Киригакуре, двое людей только что попытались лишить его свободы. До официальной встречи с Тэруми Мэй оставалось почти пятнадцать часов. Риннешаринган оставался активным. Оба противника были живы, но физически не связаны. Принудительная доста",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.001"
         },
         {
           "at": "0010-05-21T09:53:00",
@@ -23253,12 +23245,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.010"
+        },
+        {
+          "at": "0010-05-21T10:19:00",
+          "excerpt": "витие и применение его собственных способностей. <divider/> Срок действия: бессрочно. От имени Киригакуре: **Пятая Мидзукагэ — Тэруми Мэй.** Мугами Шики: ____________________ </box> Мидзукагэ подписала оба экземпляра и поставила личную печать. Ао проверил отти",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.014"
         }
       ],
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.012",
+          "seen": "s19.text.014",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23268,7 +23267,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.012"
+        "s19.text.014"
       ]
     },
     "tetsu": {
@@ -24340,5 +24339,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1815
+  "source_turns_indexed": 1817
 }
