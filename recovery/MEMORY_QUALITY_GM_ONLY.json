@@ -1,23 +1,22 @@
 {
   "current_focus": [
-    "shirame",
     "western_nest_young_courier",
-    "place:8a93286cbfe7d3f2"
+    "place:8a93286cbfe7d3f2",
+    "shirame"
   ],
-  "cursor": "s18.text.141",
+  "cursor": "s18.text.142",
   "focus_byte_limit": 6600,
   "focus_bytes": 1267,
-  "index_entities": 944,
-  "index_source_records": 1776,
-  "indexed_cursor": "s18.text.141",
+  "index_entities": 942,
+  "index_source_records": 1777,
+  "indexed_cursor": "s18.text.142",
   "kinds": {
-    "canon": 1,
     "clock": 1,
     "entity": 1,
     "item": 51,
     "npc": 228,
     "place": 659,
-    "thread": 3
+    "thread": 2
   },
   "missing_critical": [],
   "notes": [
@@ -26,12 +25,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s18.text.141:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -485,20 +478,14 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:shiki_promise_nemera",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:shiki_underground_career",
       "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 78,
-  "self_query_at_5": 78,
-  "self_query_count": 78,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

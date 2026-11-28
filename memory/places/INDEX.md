@@ -2,7 +2,7 @@
 
 Где Шики бывал в сыгранных сессиях. Описание места — на его странице.
 
-- Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 63 ход(ов), s14–s18
+- Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 64 ход(ов), s14–s18
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 55 ход(ов), s13–s16
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 54 ход(ов), s15–s18

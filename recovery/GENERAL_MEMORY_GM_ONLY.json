@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.141",
+  "cursor": "s18.text.142",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -525,22 +525,6 @@
       ],
       "sources": [
         "s09.text.067"
-      ]
-    },
-    "canon:s18.text.141:0": {
-      "aliases": [
-        "canon:s18.text.141:0",
-        "Исправление s18.text.140: реплика Сирамэ «И Кабуто просил передать тебе, что готов исполнить своё обещание. То, которое касается имени Немеры» отменена после проверки первоисточник"
-      ],
-      "facts": [],
-      "id": "canon:s18.text.141:0",
-      "kind": "canon",
-      "label": "Исправление s18.text.140: реплика Сирамэ «И Кабуто просил передать тебе, что готов исполнить своё обещание. То, которое касается имени Немеры» отменена после проверки первоисточник",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s18.text.141"
       ]
     },
     "captive_guard": {
@@ -5948,7 +5932,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 245,
+      "mention_count": 246,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -5956,13 +5940,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-14T13:22:00",
-          "excerpt": "обычными средствами. **Цунадэ:** — Меня сейчас больше удивляет другое. Она обернулась к Шики. **Цунадэ:** — Орочимару согласился ограничить собственную свободу ради твоего условия. И, по твоим словам, продолжает соблюдать его даже после того, как получил желае",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.019"
         },
         {
           "at": "0010-05-16T17:51:00",
@@ -5977,6 +5954,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.141"
+        },
+        {
+          "at": "0010-05-16T18:12:00",
+          "excerpt": "и повернулась к выходу. **Сирамэ:** — Пожалуй, отправлюсь уже сейчас. Хочу добраться до переправы раньше Орочимару. Она попрощалась и поползла вниз. Её длинное тело постепенно исчезло среди каменных выступов. Природная сенсорика Шики ещё некоторое время различ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.142"
         }
       ],
       "projections": [
@@ -13299,7 +13283,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.141",
+        "s18.text.142",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -21483,7 +21467,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 108,
+      "mention_count": 109,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -21491,13 +21475,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-14T17:54:00",
-          "excerpt": "ек. Убежище Шики **Мугами Шики:** — Да. Коюки довольно качнула головой. **Коюки:** — Тогда я попрошу Сирамэ рассказать мне о морских змеях. Вдруг мы их встретим! Она быстро развернулась и направилась обратно к пещерам. Однако возле лестницы остановилась и посм",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.045"
         },
         {
           "at": "0010-05-16T17:51:00",
@@ -21512,26 +21489,27 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.141"
+        },
+        {
+          "at": "0010-05-16T18:12:00",
+          "excerpt": "Хорошо Сирамэ восточная гавань страны огня, отплытие в 18:00 <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 18:12</text> ### Страна Рек. Убежище Шики **Мугами Шики:**",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.142"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s18.text.141",
+          "seen": "s18.text.142",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s18.text.141"
+        "s18.text.142"
       ]
     },
     "shiranami": {
@@ -22657,23 +22635,6 @@
         "keeper@s08.text.090"
       ]
     },
-    "thread:shiki_promise_nemera": {
-      "aliases": [
-        "thread:shiki promise nemera",
-        "shiki promise nemera",
-        "shiki_promise_nemera"
-      ],
-      "facts": [],
-      "id": "thread:shiki_promise_nemera",
-      "kind": "thread",
-      "label": "shiki promise nemera",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s18.text.141"
-      ]
-    },
     "thread:shiki_underground_career": {
       "aliases": [
         "thread:shiki underground career",
@@ -23052,13 +23013,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 172,
+      "mention_count": 173,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23066,13 +23028,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T17:48:00",
-          "excerpt": "ndary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 17:48</text> ### Страна Рек. Убежище Шики К вечеру Коюки вернулась из нижних пещер. За время её отсутствия один из детёнышей завершил линьку. Белая змейка принесла с собой фрагмент сброшенной кожи и оставила его",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.139"
         },
         {
           "at": "0010-05-16T17:51:00",
@@ -23087,11 +23042,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.141"
+        },
+        {
+          "at": "0010-05-16T18:12:00",
+          "excerpt": "ов. **Сирамэ:** — Запомнила. Тогда встретимся на причале. Она разомкнула кольца своего тела, позволив Коюки спуститься на пол. Молодая змейка направилась к лестнице, однако Сирамэ окликнула её и коротко зашипела. Коюки ответила и скрылась в нижних помещениях. ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.142"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.141",
+          "seen": "s18.text.142",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23100,7 +23062,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.142"
       ]
     },
     "white_snake_sage": {
@@ -23642,5 +23605,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1776
+  "source_turns_indexed": 1777
 }
