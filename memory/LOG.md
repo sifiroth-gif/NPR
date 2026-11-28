@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.034: поправки игрока: 1
 - s19.text.033: поправки игрока: 1
 - s19.text.032: поправки игрока: 1
 - s19.text.031: Тэруми Мэй (`npc/terumi_mei`), вещь `shiki_hyuga_biopsy_ao`, поправки игрока: 1
@@ -60,4 +61,3 @@
 - s18.text.145: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Эбидзо (`npc/ebizo`), Сирамэ (`npc/shirame`), Цунадэ (`npc/tsunade`), Джирайя (`npc/jiraiya`), Коюки (`npc/western_nest_young_courier`), план сюжета, поправки игрока: 1
 - s18.text.144: Коюки (`npc/western_nest_young_courier`), Портовый чиновник (`npc/fire_port_official`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
 - s18.text.143: Портовый чиновник (`npc/fire_port_official`), Коюки (`npc/western_nest_young_courier`)
-- s18.text.142: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
