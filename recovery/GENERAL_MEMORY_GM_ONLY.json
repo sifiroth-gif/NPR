@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.088",
+  "cursor": "s19.text.089",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.088:0": {
+    "canon:s19.text.089:0": {
       "aliases": [
-        "canon:s19.text.088:0",
-        "s19.text.088: по выбору Шики встреча с главой Хьюга организована в кабинете Хокагэ при Цунадэ. Шизунэ передала приглашение, Хиаши добровольно прибыл 09:44. Первое установленное зна"
+        "canon:s19.text.089:0",
+        "s19.text.089: прямая поправка игрока — сосудистая сеть Сангэнгана едва выраженная, тонкая, постоянная, не сильно напряжённая. Описания резко выступающих сосудов s19.087–088 исправл"
       ],
       "facts": [],
-      "id": "canon:s19.text.088:0",
+      "id": "canon:s19.text.089:0",
       "kind": "canon",
-      "label": "s19.text.088: по выбору Шики встреча с главой Хьюга организована в кабинете Хокагэ при Цунадэ. Шизунэ передала приглашение, Хиаши добровольно прибыл 09:44. Первое установленное зна",
+      "label": "s19.text.089: прямая поправка игрока — сосудистая сеть Сангэнгана едва выраженная, тонкая, постоянная, не сильно напряжённая. Описания резко выступающих сосудов s19.087–088 исправл",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.088"
+        "s19.text.089"
       ]
     },
     "captive_guard": {
@@ -2378,13 +2378,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.088"
+          "seen": "s19.text.089"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
         "recovery/HOT.json",
-        "s19.text.088"
+        "s19.text.089"
       ]
     },
     "hidan": {
@@ -11036,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.088",
+        "s19.text.089",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22564,7 +22564,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22572,13 +22572,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:17:00",
-          "excerpt": "о-бирюзовой области вокруг вертикального зрачка. Привычных внешних признаков Бьякугана она не обнаруживала. Шизунэ приблизилась к наставнице, но осталась немного позади. Она внимательно слушала разговор, не пытаясь самостоятельно истолковать природу незнакомог",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.086"
         },
         {
           "at": "0010-05-22T09:20:00",
@@ -22593,11 +22586,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.088"
+        },
+        {
+          "at": "0010-05-22T09:45:00",
+          "excerpt": "х грудной клетки, затем вернулся к голове. **Хиаши:** — Что за… Он оборвал фразу. Цунадэ молча наблюдала за ним. Шизунэ переставила чашку с чаем подальше от края стола. В наступившей тишине был слышен каждый удар настенных часов. Хиаши продолжил осмотр. Особен",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.089"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.088",
+          "seen": "s19.text.089",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -23732,7 +23732,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 167,
+      "mention_count": 168,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23740,13 +23740,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:17:00",
-          "excerpt": ". Кабинет Хокагэ **Мугами Шики:** — Беда в том, что это не бьякуган, хоть и был им в момент интеграции. Цунадэ нахмурилась. **Цунадэ:** — Он изменился уже после интеграции? Она несколько секунд рассматривала радужки Шики. Её взгляд переходил от концентрических",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.086"
         },
         {
           "at": "0010-05-22T09:20:00",
@@ -23761,11 +23754,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.088"
+        },
+        {
+          "at": "0010-05-22T09:45:00",
+          "excerpt": "сочтёте необходимым, можете воспользоваться Бьякуганом для более тщательного осмотра. Хиаши посмотрел на Цунадэ. Та ответила коротким кивком. **Хиаши:** — С вашего позволения. По обе стороны его глазниц проступили напряжённые сосуды. **Бьякуган.** Шики наблюда",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.089"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.088",
+          "seen": "s19.text.089",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23775,7 +23775,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s19.text.088"
+        "s19.text.089"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24714,5 +24714,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1883
+  "source_turns_indexed": 1884
 }

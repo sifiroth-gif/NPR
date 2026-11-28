@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.089: Хьюга Хиаши (`npc/hiashi`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s19.text.088: Цунадэ (`npc/tsunade`), Хьюга Хиаши (`npc/hiashi`), поправки игрока: 1
 - s19.text.087: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s19.text.086: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.032: поправки игрока: 1
 - s19.text.031: Тэруми Мэй (`npc/terumi_mei`), вещь `shiki_hyuga_biopsy_ao`, поправки игрока: 1
 - s19.text.030: Тэруми Мэй (`npc/terumi_mei`), вещь `kiri_training_hall_key_s19`
-- s19.text.029: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
