@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.050: Кирисава Сэйна (`npc/seina`)
 - s19.text.048: поправки игрока: 1
 - s19.text.047: поправки игрока: 1
 - s19.text.046: поправки игрока: 1
@@ -58,4 +59,3 @@
 - s18.text.161: Коюки (`npc/western_nest_young_courier`), Канкуро (`npc/kankuro`), Сирамэ (`npc/shirame`)
 - s18.text.160: Коюки (`npc/western_nest_young_courier`), Портовый чиновник (`npc/fire_port_official`)
 - s18.text.159: Ао (`npc/ao`)
-- s18.text.158: Ао (`npc/ao`), Коюки (`npc/western_nest_young_courier`), Цунадэ (`npc/tsunade`), вещь `kiri_sample_research_report`, вещь `kiri_guest_house_keys`

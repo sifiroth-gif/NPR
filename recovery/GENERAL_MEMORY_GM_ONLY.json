@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.049",
+  "cursor": "s19.text.050",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -12616,8 +12616,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.049",
-        "s19.text.048"
+        "s19.text.048",
+        "s19.text.049"
       ]
     },
     "place:736a5184358039cb": {
@@ -16193,6 +16193,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.050",
         "s15.text.053",
         "s15.text.054",
         "s15.text.055",
@@ -21466,11 +21467,13 @@
       ],
       "projections": [
         {
-          "seen": "s15.text.112"
+          "seen": "s19.text.050"
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "recovery/HOT.json",
+        "s19.text.050"
       ]
     },
     "sekido_tadao": {
@@ -24468,5 +24471,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1845
+  "source_turns_indexed": 1846
 }
