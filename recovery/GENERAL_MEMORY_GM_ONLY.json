@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.081",
+  "cursor": "s19.text.082",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.081:0": {
+    "canon:s19.text.082:0": {
       "aliases": [
-        "canon:s19.text.081:0",
-        "s19.text.081: Шики прямо заявил, что помогает по просьбе Цунадэ, иной цели не назвал. Какаши обозначил план объединённого отряда (Какаши, Наруто, Сакура, Сай, Ямато, Хината, Киба, "
+        "canon:s19.text.082:0",
+        "s19.text.082: Шики предложил лично сопровождать поисковый отряд, сообщил присутствующим (Цунадэ, Шизунэ, Какаши, Наруто) об улучшенной сенсорике, невозможности деактивации глаз и п"
       ],
       "facts": [],
-      "id": "canon:s19.text.081:0",
+      "id": "canon:s19.text.082:0",
       "kind": "canon",
-      "label": "s19.text.081: Шики прямо заявил, что помогает по просьбе Цунадэ, иной цели не назвал. Какаши обозначил план объединённого отряда (Какаши, Наруто, Сакура, Сай, Ямато, Хината, Киба, ",
+      "label": "s19.text.082: Шики предложил лично сопровождать поисковый отряд, сообщил присутствующим (Цунадэ, Шизунэ, Какаши, Наруто) об улучшенной сенсорике, невозможности деактивации глаз и п",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.081"
+        "s19.text.082"
       ]
     },
     "captive_guard": {
@@ -3294,7 +3294,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.081",
+          "seen": "s19.text.082",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         },
         {
@@ -3304,7 +3304,7 @@
       "sources": [
         "recovery/cast/kakashi.json",
         "recovery/HOT.json",
-        "s19.text.081"
+        "s19.text.082"
       ]
     },
     "kakuzu": {
@@ -6066,7 +6066,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.081",
+          "seen": "s19.text.082",
           "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
         },
         {
@@ -6075,7 +6075,8 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.082"
       ]
     },
     "neji": {
@@ -11036,7 +11037,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.081",
+        "s19.text.082",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22541,7 +22542,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22549,13 +22550,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:06:00",
-          "excerpt": "унадэ:** — Разумеется. Перемещайся прямо ко мне. На другом конце связи послышался шелест бумаг. **Цунадэ:** — Шизунэ, предупреди охрану. Мугами сейчас прибудет. Сангэнган позволял Шики одновременно наблюдать за оставшимися в клинике людьми. Акихиро приблизился",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.079"
         },
         {
           "at": "0010-05-22T09:06:10",
@@ -22570,11 +22564,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.081"
+        },
+        {
+          "at": "0010-05-22T09:08:00",
+          "excerpt": "винула папку поисковой операции. Соглашение с Туманом явно заинтересовало её сильнее, чем договор с Гаарой. Шизунэ сделала короткую запись о двух новых соглашениях, не уточняя их неизвестных условий. **Какаши:** — Четыре скрытые деревни признают твою независим",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.082"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.081",
+          "seen": "s19.text.082",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22584,7 +22585,7 @@
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s19.text.081"
+        "s19.text.082"
       ]
     },
     "signalshchik": {
@@ -23710,7 +23711,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 160,
+      "mention_count": 161,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23718,13 +23719,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:06:00",
-          "excerpt": "Шики:** — Госпожа Хокагэ, если позволите я использую хирайшин для прибытия. Ответ последовал почти сразу. **Цунадэ:** — Разумеется. Перемещайся прямо ко мне. На другом конце связи послышался шелест бумаг. **Цунадэ:** — Шизунэ, предупреди охрану. Мугами сейчас ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.079"
         },
         {
           "at": "0010-05-22T09:06:10",
@@ -23739,11 +23733,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.081"
+        },
+        {
+          "at": "0010-05-22T09:08:00",
+          "excerpt": "овать скрытность очень пострадала и ещё, я заключил ещё 2 подобных нашему соглашений с песком и туманом. Цунадэ медленно выпрямилась. При упоминании Тумана её брови поднялись, а пальцы перестали перелистывать документы. **Цунадэ:** — Даже с Киригакуре? Значит,",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.082"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.081",
+          "seen": "s19.text.082",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23753,7 +23754,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s19.text.081"
+        "s19.text.082"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24692,5 +24693,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1876
+  "source_turns_indexed": 1877
 }

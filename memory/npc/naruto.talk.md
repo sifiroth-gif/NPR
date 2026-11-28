@@ -1,4 +1,4 @@
-# Наруто Узумаки · разговоры с Шики (92 ходов)
+# Наруто Узумаки · разговоры с Шики (93 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -9,4 +9,4 @@
 - s12: 40 ходов, s12.text.001–s12.text.071 → `memory/npc/naruto.talk.s12.md`
 - s15: 19 ходов, s15.text.137–s15.text.159 → `memory/npc/naruto.talk.s15.md`
 - s17: 3 ходов, s17.text.127–s17.text.129 → `memory/npc/naruto.talk.s17.md`
-- s19: 1 ходов, s19.text.081–s19.text.081 → `memory/npc/naruto.talk.s19.md`
+- s19: 2 ходов, s19.text.081–s19.text.082 → `memory/npc/naruto.talk.s19.md`
