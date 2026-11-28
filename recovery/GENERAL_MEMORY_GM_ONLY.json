@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.163",
+  "cursor": "s18.text.164",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -3704,7 +3704,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 141,
+      "mention_count": 142,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3712,13 +3712,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-20T19:06:30",
-          "excerpt": "постройки. Второй покинул противоположную сторону улицы и приблизился к калитке. Снаружи послышался шёпот. **Неизвестный:** — Внутри была ещё змея. **Второй неизвестный:** — Не трогай её. Нам нужен он. Вслед за этими словами Шики ощутил кратковременное изменен",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.161"
         },
         {
           "at": "0010-05-20T19:07:00",
@@ -3733,17 +3726,75 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.163"
+        },
+        {
+          "at": "0010-05-20T19:07:25",
+          "excerpt": "овернул голову. Незнакомец посмотрел на своего напарника, затем на разделявшее его и Шики окно. **Второй неизвестный:** — Чёрт… Он обошёл дом и появился в дверном проёме. Это был молодой мужчина с выбритыми висками и короткими каштановыми волосами. На металлич",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.164"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.163"
+          "seen": "s18.text.164"
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
         "recovery/HOT.json",
-        "s18.text.163"
+        "s18.text.164"
+      ]
+    },
+    "kiri_guest_visitor_second": {
+      "aliases": [
+        "kiri guest visitor second",
+        "Второй неизвестный"
+      ],
+      "facts": [],
+      "id": "kiri_guest_visitor_second",
+      "kind": "npc",
+      "label": "Второй неизвестный",
+      "mention_count": 4,
+      "mentions": [
+        {
+          "at": "0001-08-07T12:17:00",
+          "excerpt": "Морита\\! У нас раненые\\! Рэн нахмурился. Он не знал, существует ли такая группа. Старшая медсестра тоже не узнала имени. За дверью послышался ещё один голос, более слабый\\: **Второй неизвестный\\:** — Пожалуйста… у него кровь не останавливается… А затем — негро",
+          "source": "archive/session-002-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s02.text.048"
+        },
+        {
+          "at": "0001-08-07T12:24:00",
+          "excerpt": "умирает\\! На этот раз голос дрогнул совершенно естественно. Из-за двери послышалось тяжёлое дыхание другого человека. **Второй неизвестный\\:** — Морита… я не чувствую ног… У поста дежурной сестры женщина судорожно сжала край халата. **Медсестра\\:** — Если это ",
+          "source": "archive/session-002-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s02.text.049"
+        },
+        {
+          "at": "0010-05-20T19:06:30",
+          "excerpt": "сторону улицы и приблизился к калитке. Снаружи послышался шёпот. **Неизвестный:** — Внутри была ещё змея. **Второй неизвестный:** — Не трогай её. Нам нужен он. Вслед за этими словами Шики ощутил кратковременное изменение циркуляции чакры у человека возле калит",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.161"
+        },
+        {
+          "at": "0010-05-20T19:07:25",
+          "excerpt": "резко повернул голову. Незнакомец посмотрел на своего напарника, затем на разделявшее его и Шики окно. **Второй неизвестный:** — Чёрт… Он обошёл дом и появился в дверном проёме. Это был молодой мужчина с выбритыми висками и короткими каштановыми волосами. На м",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.164"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s18.text.164"
+        }
+      ],
+      "sources": [
+        "recovery/cast/kiri_guest_visitor_second.json",
+        "recovery/HOT.json",
+        "s18.text.164"
       ]
     },
     "kiri_hunter_man": {
@@ -9567,10 +9618,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.163",
+        "s18.text.164",
         "s18.text.160",
         "s18.text.161",
-        "s18.text.162"
+        "s18.text.162",
+        "s18.text.163"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -24066,5 +24118,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1798
+  "source_turns_indexed": 1799
 }
