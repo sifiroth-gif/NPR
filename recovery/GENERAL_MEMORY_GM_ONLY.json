@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.161",
+  "cursor": "s18.text.162",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -3349,8 +3349,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kankuro.json",
-        "s18.text.161"
+        "recovery/cast/kankuro.json"
       ]
     },
     "kase": {
@@ -3693,6 +3692,57 @@
       ],
       "sources": [
         "s18.text.158"
+      ]
+    },
+    "kiri_guest_visitor": {
+      "aliases": [
+        "kiri guest visitor",
+        "Неизвестный"
+      ],
+      "facts": [],
+      "id": "kiri_guest_visitor",
+      "kind": "npc",
+      "label": "Неизвестный",
+      "mention_count": 140,
+      "mentions": [
+        {
+          "at": "0001-07-01T14:13:00",
+          "excerpt": "го мешка при каждом принудительном вдохе. Рейго был жив. Его дыхание теперь поддерживала женщина из Конохи, а начатое Шики извлечение продолжалось. Но неизвестный токсин ещё действовал. И медицинская чакра не давала ответа на главный вопрос: сколько вещества у",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.005"
+        },
+        {
+          "at": "0010-05-16T08:41:00",
+          "excerpt": "адолго оставаться, но согласен поужинать. Канкуро предложил обед после работы, общественные бани и восточный рынок. Неизвестный механизм Сасори оставил нетронутым.",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.105"
+        },
+        {
+          "at": "0010-05-20T19:06:30",
+          "excerpt": "постройки. Второй покинул противоположную сторону улицы и приблизился к калитке. Снаружи послышался шёпот. **Неизвестный:** — Внутри была ещё змея. **Второй неизвестный:** — Не трогай её. Нам нужен он. Вслед за этими словами Шики ощутил кратковременное изменен",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.161"
+        },
+        {
+          "at": "0010-05-20T19:07:00",
+          "excerpt": "чина остановился. Его взгляд задержался на лице отшельника. Пальцы на дверной раме непроизвольно согнулись. **Неизвестный:** — Прошу прощения за поздний визит. Он переступил порог, не снимая обуви. Из внутреннего кармана достал сложенный документ с печатью исс",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.162"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s18.text.162"
+        }
+      ],
+      "sources": [
+        "recovery/cast/kiri_guest_visitor.json",
+        "recovery/HOT.json",
+        "s18.text.162"
       ]
     },
     "kiri_hunter_man": {
@@ -9516,8 +9566,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.161",
-        "s18.text.160"
+        "s18.text.162",
+        "s18.text.160",
+        "s18.text.161"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -21895,8 +21946,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s18.text.161"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -23400,14 +23450,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 191,
+      "mention_count": 192,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23415,13 +23464,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T19:02:00",
-          "excerpt": "лагался небольшой сад с папоротниками и декоративным прудом. Вода в него поступала из тонкой бамбуковой трубки. Коюки спустилась на землю и немедленно отправилась обследовать камни возле пруда. Под одним из них обнаружилась маленькая лягушка. Змейка проводила ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.159"
         },
         {
           "at": "0010-05-20T19:06:00",
@@ -23436,6 +23478,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.161"
+        },
+        {
+          "at": "0010-05-20T19:07:00",
+          "excerpt": "и остановился возле окна гостиной. Сквозь стекло был виден его тёмный силуэт. Первый посетитель заметил отсутствие Коюки. Он окинул комнату быстрым взглядом, после чего вновь обратился к Шики. **Неизвестный:** — Начальник отдела хотел бы поговорить с вами личн",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.162"
         }
       ],
       "projections": [
@@ -23445,8 +23494,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s18.text.161"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -24016,5 +24064,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1796
+  "source_turns_indexed": 1797
 }
