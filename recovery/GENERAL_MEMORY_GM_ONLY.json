@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.122",
+  "cursor": "s18.text.123",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -733,12 +733,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s18.text.121",
+          "seen": "s18.text.123",
+          "state": "Говорила с Шики у ворот о собственной вине и невозможности поговорить с умершим Сасори; потребовала полные материалы о проникновении Акацуки. Ушла к описи останков."
+        },
+        {
           "state": "Говорила с Шики у ворот о собственной вине и невозможности поговорить с умершим Сасори; потребовала полные материалы о проникновении Акацуки. Ушла к описи останков."
         }
       ],
       "sources": [
-        "recovery/cast/chiyo.json"
+        "recovery/cast/chiyo.json",
+        "recovery/HOT.json",
+        "s18.text.123"
       ]
     },
     "chiyo_caravan": {
@@ -1085,7 +1090,7 @@
       "id": "ebizo",
       "kind": "npc",
       "label": "Эбидзо",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-05-16T08:52:00",
@@ -1093,13 +1098,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.113"
-        },
-        {
-          "at": "0010-05-16T10:15:00",
-          "excerpt": "Шики расположился у берега. **Чиё:** — Каждую? Даже на дне? Старуха с удивлением посмотрела на воду. **Эбидзо:** — Не вздумай спрашивать, где они. Хоть раз попробуй поймать рыбу самостоятельно. **Чиё:** — Ты вообще молчи. У тебя даже крючок сухой. Следующие со",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.120"
         },
         {
           "at": "0010-05-16T10:18:00",
@@ -1114,15 +1112,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.122"
+        },
+        {
+          "at": "0010-05-16T10:24:00",
+          "excerpt": "едложение поохотиться явно заинтересовало её больше, чем предстоящий обед. Когда Шики вернулся к водоёму, Эбидзо как раз собирался забросить удочку. Заметив белую змею, старик остановился с поднятым удилищем и несколько секунд наблюдал за движениями её головы.",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.121"
+          "seen": "s18.text.123"
         }
       ],
       "sources": [
-        "recovery/cast/ebizo.json"
+        "recovery/cast/ebizo.json",
+        "recovery/HOT.json",
+        "s18.text.123"
       ]
     },
     "endo_hajime": {
@@ -19013,6 +19020,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s18.text.123",
         "s18.text.119",
         "s18.text.120",
         "s18.text.121"
@@ -22987,7 +22995,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 153,
+      "mention_count": 154,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -22995,13 +23003,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T07:59:00",
-          "excerpt": "бирался работать в мастерской кукловодов. Она находится в западном квартале. Думаю, он будет рад тебя увидеть. Коюки неожиданно направилась к открытому окну. Она спустилась на наружный каменный выступ и некоторое время рассматривала крыши соседних домов. Затем",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.092"
         },
         {
           "at": "0010-05-16T08:00:00",
@@ -23016,11 +23017,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.122"
+        },
+        {
+          "at": "0010-05-16T10:24:00",
+          "excerpt": "а · 10:24</text> ### Сунагакуре. Северный водоём **Мугами Шики:** — Да, разговаривал. Шики протянул Коюки руку. **Мугами Шики:** — Пойдём, посидим с ними, а потом отправимся на обед. А ты, если хочешь, можешь поохотиться на рыб. **Коюки:** — О, здесь есть рыба",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.122",
+          "seen": "s18.text.123",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23030,7 +23038,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.122"
+        "s18.text.123"
       ]
     },
     "white_snake_sage": {
@@ -23572,5 +23580,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1757
+  "source_turns_indexed": 1758
 }
