@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.131: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
+- s18.text.130: Канкуро (`npc/kankuro`)
 - s18.text.129: Канкуро (`npc/kankuro`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.128: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`), Канкуро (`npc/kankuro`)
 - s18.text.127: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`), Коюки (`npc/western_nest_young_courier`)
@@ -59,5 +61,3 @@
 - s18.text.074: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.073: Ино Яманака (`npc/ino`), Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Тёдзи Акимичи (`npc/choji`), поправки игрока: 1
 - s18.text.072: Ино Яманака (`npc/ino`), Асума Сарутоби (`npc/asuma`), Тёдзи Акимичи (`npc/choji`), Шикамару Нара (`npc/shikamaru`), бой, поправки игрока: 1
-- s18.text.071: Асума Сарутоби (`npc/asuma`), Ино Яманака (`npc/ino`), Шикамару Нара (`npc/shikamaru`), Тёдзи Акимичи (`npc/choji`)
-- s18.text.070: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
