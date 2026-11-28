@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.017",
+  "cursor": "s19.text.018",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.017",
+          "seen": "s19.text.018",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.017"
+        "s19.text.018"
       ]
     },
     "arai_mitiko": {
@@ -865,8 +865,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "s19.text.017"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -6449,7 +6448,7 @@
       "id": "pain",
       "kind": "npc",
       "label": "Пэйн",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-04-23T14:09:00",
@@ -6457,13 +6456,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.132"
-        },
-        {
-          "at": "0010-05-05T19:18:10",
-          "excerpt": "на его руку, удерживающую Джирайю. Несколько бумажных листов отделились от остальных и прикрыли шею женщины. Пэйн повернул голову. Его неподвижное лицо и лицо Шики, с его неестественной сероватой кожей и чёрными склерами, на мгновение оказались обращены друг к",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.025"
         },
         {
           "at": "0010-05-05T19:18:24",
@@ -6478,6 +6470,13 @@
           "source": "archive/session-017-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s17.text.027"
+        },
+        {
+          "at": "0010-05-21T10:31:00",
+          "excerpt": "падавший на раскрытые разведывательные документы. **Мугами Шики:** — Деятельность организации координирует Пэйн, обладатель Риннегана. Приказы передаются дистанционно. Участники способны присутствовать на совместных собраниях в виде проекций. Их кольца задейст",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.018"
         }
       ],
       "projections": [
@@ -17548,7 +17547,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.017",
+        "s19.text.018",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17558,7 +17557,8 @@
         "s19.text.013",
         "s19.text.014",
         "s19.text.015",
-        "s19.text.016"
+        "s19.text.016",
+        "s19.text.017"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23277,7 +23277,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.017",
+          "seen": "s19.text.018",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23287,7 +23287,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.017"
+        "s19.text.018"
       ]
     },
     "tetsu": {
@@ -24373,5 +24373,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1820
+  "source_turns_indexed": 1821
 }
