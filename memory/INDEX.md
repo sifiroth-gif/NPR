@@ -1,13 +1,14 @@
-# Карта мира NPR · на ходе `s18.text.149`
+# Карта мира NPR · на ходе `s18.text.150`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (361) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (270)
-- Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier` · в сцене
-- Рыбак — по подписи в сцене · `npc/rybak` · в сцене
+## Персонажи (271)
+- Рыбак — по подписи в сцене · `npc/rybak`
+- Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
+- Матрос — по подписи в сцене · `npc/matros`
 - Портовый чиновник — Гражданский служащий со списком пассажиров и письменной зап… · `npc/fire_port_official`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Тиё — сопровождающая каравана «Северный тростник» · `npc/chiyo`
@@ -284,7 +285,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (116)
+## Вещи (118)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
@@ -374,11 +375,13 @@
 - `seven_locks_scroll_fragments` · `items/seven_locks_scroll_fragments`
 - `shiki_arm_wraps` · `items/shiki_arm_wraps`
 - `shiki_blood_vial` · `items/shiki_blood_vial`
+- `shiki_cigarette_pack` · `items/shiki_cigarette_pack`
 - `shiki_communication_receiver` · `items/shiki_communication_receiver`
 - `shiki_finances` · `items/shiki_finances`
 - `shiki_hair_markers` · `items/shiki_hair_markers`
 - `shiki_hospital_gown_gloves` · `items/shiki_hospital_gown_gloves`
 - `shiki_light_kote_s16` · `items/shiki_light_kote_s16`
+- `shiki_lighter` · `items/shiki_lighter`
 - `shiki_medical_kit` · `items/shiki_medical_kit`
 - `shiki_nail_sample_1287` · `items/shiki_nail_sample_1287`
 - `shiki_new_refuge` · `items/shiki_new_refuge`
