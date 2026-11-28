@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.085: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s19.text.084: Какаши Хатакэ (`npc/kakashi`), Хирано Дзюн (`npc/collector_controller_s19`), вещь `shiki_kakashi_coin_s19`, вещь `shiki_yamato_coin_s19`, поправки игрока: 1
 - s19.text.083: план сюжета, поправки игрока: 1
 - s19.text.082: Наруто Узумаки (`npc/naruto`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Какаши Хатакэ (`npc/kakashi`), план сюжета, поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.028: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), вещь `kiri_training_hall_key_s19`
 - s19.text.027: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), вещь `shiki_hyuga_biopsy_ao`, вещь `shiki_medical_kit`, поправки игрока: 1
 - s19.text.026: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`)
-- s19.text.025: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`)

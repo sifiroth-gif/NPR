@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.084",
+  "cursor": "s19.text.085",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.084:0": {
+    "canon:s19.text.085:0": {
       "aliases": [
-        "canon:s19.text.084:0",
-        "s19.text.084: Шики создал две малые физические метки на металлических монетах по освоенной формуле, фактический расход 1 чакры (0.5 за монету, как s19.052), обе переданы Какаши. Од"
+        "canon:s19.text.085:0",
+        "s19.text.085: решение ведущего, принятое в ответ на вопрос игрока до подтверждения реплики: руководство Конохи и старейшины Хьюга осведомлены о Бьякугане Ао как военном трофее; Цун"
       ],
       "facts": [],
-      "id": "canon:s19.text.084:0",
+      "id": "canon:s19.text.085:0",
       "kind": "canon",
-      "label": "s19.text.084: Шики создал две малые физические метки на металлических монетах по освоенной формуле, фактический расход 1 чакры (0.5 за монету, как s19.052), обе переданы Какаши. Од",
+      "label": "s19.text.085: решение ведущего, принятое в ответ на вопрос игрока до подтверждения реплики: руководство Конохи и старейшины Хьюга осведомлены о Бьякугане Ао как военном трофее; Цун",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.084"
+        "s19.text.085"
       ]
     },
     "captive_guard": {
@@ -903,8 +903,7 @@
     "collector_controller_s19": {
       "aliases": [
         "collector controller s19",
-        "Хирано Дзюн",
-        "collector_controller_s19"
+        "Хирано Дзюн"
       ],
       "facts": [],
       "id": "collector_controller_s19",
@@ -927,8 +926,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/collector_controller_s19.json",
-        "s19.text.084"
+        "recovery/cast/collector_controller_s19.json"
       ]
     },
     "contract_1184_docs": {
@@ -3280,8 +3278,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s19.text.084"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -11009,7 +11006,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.084",
+        "s19.text.085",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22537,7 +22534,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22545,13 +22542,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:08:00",
-          "excerpt": "винула папку поисковой операции. Соглашение с Туманом явно заинтересовало её сильнее, чем договор с Гаарой. Шизунэ сделала короткую запись о двух новых соглашениях, не уточняя их неизвестных условий. **Какаши:** — Четыре скрытые деревни признают твою независим",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.082"
         },
         {
           "at": "0010-05-22T09:15:00",
@@ -22566,11 +22556,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.084"
+        },
+        {
+          "at": "0010-05-22T09:16:40",
+          "excerpt": "рассмотреть структуру радужки при падающем из окна свете. **Цунадэ:** — Шаринган, Риннеган… и Бьякуган? Шизунэ медленно положила папку обратно на стол. Её взгляд переместился с Шики на наставницу. Она открыла рот, намереваясь что-то сказать, но Цунадэ жестом п",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.085"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.084",
+          "seen": "s19.text.085",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22579,7 +22576,8 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.085"
       ]
     },
     "signalshchik": {
@@ -23705,7 +23703,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 163,
+      "mention_count": 164,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23713,13 +23711,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:08:00",
-          "excerpt": "овать скрытность очень пострадала и ещё, я заключил ещё 2 подобных нашему соглашений с песком и туманом. Цунадэ медленно выпрямилась. При упоминании Тумана её брови поднялись, а пальцы перестали перелистывать документы. **Цунадэ:** — Даже с Киригакуре? Значит,",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.082"
         },
         {
           "at": "0010-05-22T09:15:00",
@@ -23734,11 +23725,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.084"
+        },
+        {
+          "at": "0010-05-22T09:16:40",
+          "excerpt": "e=\"xs\">Суббота, 22 мая 1287 года · 09:16</text> ### Конохагакуре. Кабинет Хокагэ **Мугами Шики:** — Цунадэ-сама есть ещё момент. Охххх альянсы иногда очень неудобны. В общем все три додзюцу теперь у меня в глазах. Но есть странность которую я сам не понимаю Цу",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.085"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.084",
+          "seen": "s19.text.085",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23747,7 +23745,8 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.085"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24686,5 +24685,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1879
+  "source_turns_indexed": 1880
 }
