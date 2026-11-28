@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.082",
+  "cursor": "s19.text.083",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.082:0": {
+    "canon:s19.text.083:0": {
       "aliases": [
-        "canon:s19.text.082:0",
-        "s19.text.082: Шики предложил лично сопровождать поисковый отряд, сообщил присутствующим (Цунадэ, Шизунэ, Какаши, Наруто) об улучшенной сенсорике, невозможности деактивации глаз и п"
+        "canon:s19.text.083:0",
+        "s19.text.083: Какаши изложил план добровольной совместной операции: сбор 23.05 07:00 главные ворота, выдвижение, рассредоточение сенсоров, обнаружение цели и концентрация сил. Кака"
       ],
       "facts": [],
-      "id": "canon:s19.text.082:0",
+      "id": "canon:s19.text.083:0",
       "kind": "canon",
-      "label": "s19.text.082: Шики предложил лично сопровождать поисковый отряд, сообщил присутствующим (Цунадэ, Шизунэ, Какаши, Наруто) об улучшенной сенсорике, невозможности деактивации глаз и п",
+      "label": "s19.text.083: Какаши изложил план добровольной совместной операции: сбор 23.05 07:00 главные ворота, выдвижение, рассредоточение сенсоров, обнаружение цели и концентрация сил. Кака",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.082"
+        "s19.text.083"
       ]
     },
     "captive_guard": {
@@ -3294,7 +3294,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.082",
+          "seen": "s19.text.083",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         },
         {
@@ -3303,8 +3303,7 @@
       ],
       "sources": [
         "recovery/cast/kakashi.json",
-        "recovery/HOT.json",
-        "s19.text.082"
+        "recovery/HOT.json"
       ]
     },
     "kakuzu": {
@@ -6066,7 +6065,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.082",
+          "seen": "s19.text.083",
           "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
         },
         {
@@ -6075,8 +6074,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s19.text.082"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -6323,7 +6321,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 247,
+      "mention_count": 248,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6331,13 +6329,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-16T17:55:00",
-          "excerpt": "одвижным, затем она приблизилась и спокойно коснулась мордой его открытых пальцев. После пережитого в лаборатории Орочимару она больше не пыталась определить, где заканчивается знакомый ей лекарь и начинается то существо, которое прежде жило отдельно от него. ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.141"
         },
         {
           "at": "0010-05-16T18:12:00",
@@ -6352,6 +6343,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.145"
+        },
+        {
+          "at": "0010-05-22T09:15:00",
+          "excerpt": "и, поэтому отправляться непосредственно к месту встречи Какаши не собирался. **Какаши:** — Саске покинул Орочимару и собирает собственную команду. Его цель — Итачи. Мы намерены воспользоваться этим. **Операция по поиску братьев Учиха.** Начало: 23 мая, 07:00. ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.083"
         }
       ],
       "projections": [
@@ -11037,7 +11035,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.082",
+        "s19.text.083",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22542,7 +22540,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 64,
+      "mention_count": 65,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22550,13 +22548,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:06:10",
-          "excerpt": "имались Сангэнганом как единая структура. Цунадэ находилась перед раскрытой картой Страны Огня. Рядом стояли Шизунэ и Какаши. Последний инстинктивно повернулся к прибывшему. Его плечо сместилось, освобождая правой руке пространство для движения. Узнав Шики, он",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.080"
         },
         {
           "at": "0010-05-22T09:07:00",
@@ -22571,11 +22562,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.082"
+        },
+        {
+          "at": "0010-05-22T09:15:00",
+          "excerpt": "Шики:** — Хорошо. Значит в семь утра. Можно мне более подробный план? Какаши развернул карту обратно. Шизунэ достала из папки последние донесения дозорных групп, а Цунадэ уступила дзёнину место перед столом. **Какаши:** — Разумеется. Начнём с того, что нам изв",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.083"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.082",
+          "seen": "s19.text.083",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22584,8 +22582,7 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s19.text.082"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -23711,7 +23708,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 161,
+      "mention_count": 162,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23719,13 +23716,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:06:10",
-          "excerpt": "поднятая для прощания, осталась в воздухе. *** ### Конохагакуре. Кабинет Хокагэ Шики появился возле стола Цунадэ. Переход прошёл значительно плавнее, чем во время предыдущих визитов: пространственный адрес, контур собственного тела и точка сопряжения восприним",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.080"
         },
         {
           "at": "0010-05-22T09:07:00",
@@ -23740,11 +23730,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.082"
+        },
+        {
+          "at": "0010-05-22T09:15:00",
+          "excerpt": "й план? Какаши развернул карту обратно. Шизунэ достала из папки последние донесения дозорных групп, а Цунадэ уступила дзёнину место перед столом. **Какаши:** — Разумеется. Начнём с того, что нам известно. Он обозначил район северной границы Страны Рек, где три",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.083"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.082",
+          "seen": "s19.text.083",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23753,8 +23750,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s19.text.082"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24190,7 +24186,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24198,13 +24194,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.039"
-        },
-        {
-          "at": "0010-04-23T15:13:00",
-          "excerpt": "вительно чуть не сорвался. Потом долго думал о том, что ты мне сказал. Он опустил футболку. **Наруто:** — Ямато помогает, когда становится совсем плохо. Но он же не может всю жизнь ходить за мной. Наруто встал, достал две чашки и поставил чайник. **Наруто:** —",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.141"
         },
         {
           "at": "0010-05-22T09:06:10",
@@ -24219,6 +24208,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.081"
+        },
+        {
+          "at": "0010-05-22T09:15:00",
+          "excerpt": "ция по поиску братьев Учиха.** Начало: 23 мая, 07:00. Главные ворота Конохи. Состав: Какаши — руководство; Ямато — заместитель, контроль Девятихвостого; Наруто — боевая поддержка; Сакура — медицинское сопровождение; Сай — воздушная разведка; Хината — Бьякуган;",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.083"
         }
       ],
       "projections": [
@@ -24693,5 +24689,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1877
+  "source_turns_indexed": 1878
 }
