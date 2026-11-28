@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.154",
+  "cursor": "s18.text.155",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,13 +153,18 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s18.text.139",
+          "seen": "s18.text.155",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
+          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
+        },
+        {
+          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json"
+        "recovery/cast/ao.json",
+        "recovery/HOT.json"
       ]
     },
     "arai_mitiko": {
@@ -525,6 +530,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s18.text.155:0": {
+      "aliases": [
+        "canon:s18.text.155:0",
+        "s18.text.155: морской переход из восточной гавани Огня в Киригакуре 17.05 18:00–20.05 18:40, включая двухчасовую островную остановку; по поправке игрока ориентир 3–5 суток. Перегов"
+      ],
+      "facts": [],
+      "id": "canon:s18.text.155:0",
+      "kind": "canon",
+      "label": "s18.text.155: морской переход из восточной гавани Огня в Киригакуре 17.05 18:00–20.05 18:40, включая двухчасовую островную остановку; по поправке игрока ориентир 3–5 суток. Перегов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.155"
       ]
     },
     "captive_guard": {
@@ -3803,7 +3824,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -3811,13 +3832,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-04-26T17:40:00",
-          "excerpt": "ь дальше. *** Личная пластина связи вновь ожила. На этот раз голос офицера Киригакуре звучал спокойнее. **Шиноби Тумана:** — Мугами. Портовое управление подтвердило проведение переговоров. Делегацию возглавит Ао, доверенное лицо Пятой Мидзукагэ. Последовала па",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.073"
         },
         {
           "at": "0010-05-14T17:46:00",
@@ -3832,6 +3846,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.144"
+        },
+        {
+          "at": "0010-05-20T18:40:00",
+          "excerpt": "ые башни, крыши складов и высокие портовые сооружения. Над водой перекликались невидимые дозорные. Где-то за укреплениями звонил колокол. На причале ожидали трое шиноби Тумана. Среди них Шики узнал Ао — немолодого мужчину с повязкой, скрывающей правый глаз. На",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.155"
         }
       ],
       "projections": [
@@ -3868,7 +3889,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -3907,12 +3929,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.145",
+          "seen": "s18.text.155",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s18.text.155"
       ]
     },
     "kiri_transfer_carrier": {
@@ -10178,6 +10201,26 @@
         "s09.text.083"
       ]
     },
+    "place:4f134e21fd047570": {
+      "aliases": [
+        "place:4f134e21fd047570",
+        "Страна Воды, Киригакуре, морская гавань, судно у причала",
+        "Страна Воды",
+        "Киригакуре",
+        "морская гавань",
+        "судно у причала"
+      ],
+      "facts": [],
+      "id": "place:4f134e21fd047570",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, морская гавань, судно у причала",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.155"
+      ]
+    },
     "place:4f1e6d8d4eea3cf3": {
       "aliases": [
         "place:4f1e6d8d4eea3cf3",
@@ -16371,11 +16414,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.154",
         "s18.text.150",
         "s18.text.151",
         "s18.text.152",
-        "s18.text.153"
+        "s18.text.153",
+        "s18.text.154"
       ]
     },
     "place:c46623184674af8a": {
@@ -23280,7 +23323,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 184,
+      "mention_count": 185,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23288,13 +23331,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T22:31:00",
-          "excerpt": "показывая длину волос мальчика. Затем перевёл взгляд на Шики. **Матрос:** — А вы знали кого-то похожего? Коюки осторожно приблизилась к отшельнику со стороны, защищённой от табачного дыма. Она попыталась устроиться возле его бедра, но очередной порыв ветра зас",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.152"
         },
         {
           "at": "0010-05-17T22:34:00",
@@ -23309,11 +23345,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.154"
+        },
+        {
+          "at": "0010-05-20T18:40:00",
+          "excerpt": "ёл в сознание и мог самостоятельно разговаривать. Его отец остался в лечебнице. Два часа стоянки Шики и Коюки провели на острове. Змейка с особенным интересом осматривала тёплые камни возле источников и наблюдала за небольшими крабами, обитавшими среди прибреж",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.155"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.154",
+          "seen": "s18.text.155",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23323,7 +23366,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.154"
+        "s18.text.155"
       ]
     },
     "white_snake_sage": {
@@ -23879,5 +23922,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1789
+  "source_turns_indexed": 1790
 }
