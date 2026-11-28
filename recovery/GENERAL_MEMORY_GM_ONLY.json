@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.074",
+  "cursor": "s19.text.075",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.074:0": {
+    "canon:s19.text.075:0": {
       "aliases": [
-        "canon:s19.text.074:0",
-        "s19.text.074: неизвестный назвался Хирано Дзюном, бывшим чунином Травы, пятый год без протектора. Слова о перекрытии коллектора не подтверждены. Наблюдаемы давнее поражение ног, ме"
+        "canon:s19.text.075:0",
+        "s19.text.075: Хирано убит по заявке игрока контактным чакровым скальпелем (A, фактически 6.25 чакры); попытка ответного управления не успела, чистый успех d20=10 в полосе 6–7. Все "
       ],
       "facts": [],
-      "id": "canon:s19.text.074:0",
+      "id": "canon:s19.text.075:0",
       "kind": "canon",
-      "label": "s19.text.074: неизвестный назвался Хирано Дзюном, бывшим чунином Травы, пятый год без протектора. Слова о перекрытии коллектора не подтверждены. Наблюдаемы давнее поражение ног, ме",
+      "label": "s19.text.075: Хирано убит по заявке игрока контактным чакровым скальпелем (A, фактически 6.25 чакры); попытка ответного управления не успела, чистый успех d20=10 в полосе 6–7. Все ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.074"
+        "s19.text.075"
       ]
     },
     "captive_guard": {
@@ -903,7 +903,8 @@
     "collector_controller_s19": {
       "aliases": [
         "collector controller s19",
-        "Хирано Дзюн"
+        "Хирано Дзюн",
+        "collector_controller_s19"
       ],
       "facts": [],
       "id": "collector_controller_s19",
@@ -921,17 +922,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.074",
-          "state": "Поднялся на механических опорах и начал отход к боковому тоннелю, сохраняет часть управляемых конструкций в боевом положении."
-        },
-        {
-          "state": "Поднялся на механических опорах и начал отход к боковому тоннелю, сохраняет часть управляемых конструкций в боевом положении."
+          "seen": "s19.text.075",
+          "state": "Мёртв, чакровая сеть и управление конструкциями прекратились."
         }
       ],
       "sources": [
         "recovery/cast/collector_controller_s19.json",
-        "recovery/HOT.json",
-        "s19.text.074"
+        "s19.text.075"
       ]
     },
     "contract_1184_docs": {
@@ -1113,7 +1110,7 @@
       "id": "dzyun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1121,13 +1118,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-23T16:48:00",
-          "excerpt": "зрешение Хокагэ. Шикамару исчез с улицы. В памяти Шики возникла повозка, стоявшая среди деревьев, молодой монах Дзюн и бледный от кровопотери Сэйдзи. Они должны были добраться до Храма Огня в ближайшие дни. Возможно, теперь их путь пролегал через территорию, н",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.158"
         },
         {
           "at": "0010-04-24T04:13:00",
@@ -1142,6 +1132,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.074"
+        },
+        {
+          "at": "0010-05-22T08:50:34",
+          "excerpt": "Мастеру: ещё один дзюн? И ты вместо продолжения сюжетов ввел новый и такой который можно сделать обширным и он снова про расследование. По игре #убить чакра скальпелем в тенкецу# *Мастеру:* замечани",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.075"
         }
       ],
       "projections": [
@@ -1672,7 +1669,7 @@
       "id": "fire_temple_travel_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1680,13 +1677,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-23T16:48:00",
-          "excerpt": "зрешение Хокагэ. Шикамару исчез с улицы. В памяти Шики возникла повозка, стоявшая среди деревьев, молодой монах Дзюн и бледный от кровопотери Сэйдзи. Они должны были добраться до Храма Огня в ближайшие дни. Возможно, теперь их путь пролегал через территорию, н",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.158"
         },
         {
           "at": "0010-04-24T04:13:00",
@@ -1701,6 +1691,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.074"
+        },
+        {
+          "at": "0010-05-22T08:50:34",
+          "excerpt": "Мастеру: ещё один дзюн? И ты вместо продолжения сюжетов ввел новый и такой который можно сделать обширным и он снова про расследование. По игре #убить чакра скальпелем в тенкецу# *Мастеру:* замечани",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.075"
         }
       ],
       "projections": [
@@ -2340,7 +2337,7 @@
       "id": "haru_brother_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -2348,13 +2345,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-23T16:48:00",
-          "excerpt": "зрешение Хокагэ. Шикамару исчез с улицы. В памяти Шики возникла повозка, стоявшая среди деревьев, молодой монах Дзюн и бледный от кровопотери Сэйдзи. Они должны были добраться до Храма Огня в ближайшие дни. Возможно, теперь их путь пролегал через территорию, н",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.158"
         },
         {
           "at": "0010-04-24T04:13:00",
@@ -2369,6 +2359,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.074"
+        },
+        {
+          "at": "0010-05-22T08:50:34",
+          "excerpt": "Мастеру: ещё один дзюн? И ты вместо продолжения сюжетов ввел новый и такой который можно сделать обширным и он снова про расследование. По игре #убить чакра скальпелем в тенкецу# *Мастеру:* замечани",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.075"
         }
       ],
       "projections": [
@@ -2443,7 +2440,7 @@
       "id": "hirano",
       "kind": "npc",
       "label": "Хирано",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0006-09-22T21:18:52",
@@ -2451,13 +2448,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.106"
-        },
-        {
-          "at": "0010-03-12T20:14:00",
-          "excerpt": "19-Т, предусматривавшую изъятие материалов В-7 и отдельное устранение Шики и Тэцу. Подтверждение — предъявленный Хирано служебный документ с утверждением Осавы. **Хирано Сэйдзи** обеспечивал операцию финансированием и снабжением. **Фурукава Кёдзи** оформлял до",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.019"
         },
         {
           "at": "0010-03-12T20:48:00",
@@ -2472,6 +2462,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.074"
+        },
+        {
+          "at": "0010-05-22T08:50:34",
+          "excerpt": "xt> ### Восточный коллектор Чёрная чакра обволокла пальцы Шики. **Чакровый скальпель: Тихий разрез.** Хирано заметил изменение чакры. Его лицо мгновенно преобразилось. Пальцы дёрнулись, натягивая управляющие нити. Но Сангэнган позволял видеть начало движения е",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.075"
         }
       ],
       "projections": [
@@ -8326,8 +8323,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.074",
-        "s19.text.073"
+        "s19.text.075",
+        "s19.text.073",
+        "s19.text.074"
       ]
     },
     "place:24e743932ced52f0": {
@@ -24673,5 +24671,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1869
+  "source_turns_indexed": 1870
 }
