@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.148",
+  "cursor": "s18.text.149",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -9989,6 +9989,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s18.text.149",
         "s18.text.148"
       ]
     },
@@ -20380,7 +20381,7 @@
       "id": "rybak",
       "kind": "npc",
       "label": "Рыбак",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -20402,12 +20403,19 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.148"
+        },
+        {
+          "at": "0010-05-17T22:18:00",
+          "excerpt": "абельный медик:** — Никогда не видел, чтобы кто-нибудь восстанавливал сосуд таким образом. Он открыл дверь лазарета. Отец мальчика поднялся со скамьи. Увидев Шики, он невольно отступил на полшага, но тут же приблизился снова. Его взгляд переместился на сына, л",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.149"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s18.text.148"
+          "seen": "s18.text.149"
         },
         {
           "role": "по подписи в сцене"
@@ -20416,7 +20424,7 @@
       "sources": [
         "recovery/cast/rybak.json",
         "recovery/HOT.json",
-        "s18.text.148"
+        "s18.text.149"
       ]
     },
     "ryuchi_west_elder": {
@@ -23162,7 +23170,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 178,
+      "mention_count": 179,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23170,13 +23178,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-17T20:36:00",
-          "excerpt": "е С наступлением темноты на мачтах зажглись фонари. Вода за бортом приобрела густой чернильный оттенок. Коюки обнаружила, что морская качка мешает ей свободно передвигаться по палубе. После нескольких неудачных попыток добраться до носа корабля она вернулась н",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.145"
         },
         {
           "at": "0010-05-17T21:27:00",
@@ -23191,11 +23192,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.148"
+        },
+        {
+          "at": "0010-05-17T22:18:00",
+          "excerpt": "тавшиеся загрязнения и восстановил повреждённые грудные мышцы. Мягкие ткани были послойно сопоставлены, хирургическая рана закрыта и перевязана. Плевральный дренаж оставлен для дальнейшего наблюдения. Коюки всё это время неподвижно лежала на полке. Когда инстр",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.148",
+          "seen": "s18.text.149",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23205,7 +23213,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.148"
+        "s18.text.149"
       ]
     },
     "white_snake_sage": {
@@ -23747,5 +23755,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1783
+  "source_turns_indexed": 1784
 }
