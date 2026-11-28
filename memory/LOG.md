@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.077: Цунадэ (`npc/tsunade`), план сюжета, поправки игрока: 1
 - s19.text.076: поправки игрока: 1
 - s19.text.075: Хирано Дзюн (`npc/collector_controller_s19`), бой, поправки игрока: 1
 - s19.text.074: Хирано Дзюн (`npc/collector_controller_s19`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.020: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.019: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`)
 - s19.text.018: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`)
-- s19.text.017: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)

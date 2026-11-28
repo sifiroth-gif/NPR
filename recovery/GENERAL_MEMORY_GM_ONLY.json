@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.076",
+  "cursor": "s19.text.077",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.076:0": {
+    "canon:s19.text.077:0": {
       "aliases": [
-        "canon:s19.text.076:0",
-        "s19.text.076: Шики вышел из коллектора и сообщил отряду, где находится тело Хирано, и что конструкции остановлены. Спасённый подтвердил лечение; старший не задержал Шики, отправил "
+        "canon:s19.text.077:0",
+        "s19.text.077: тело Хирано извлечено отрядом, непосредственный эпизод закрыт. Нао сообщила через существующую пластину связи о письме Аки, оставленном у родителей 21.05; содержание "
       ],
       "facts": [],
-      "id": "canon:s19.text.076:0",
+      "id": "canon:s19.text.077:0",
       "kind": "canon",
-      "label": "s19.text.076: Шики вышел из коллектора и сообщил отряду, где находится тело Хирано, и что конструкции остановлены. Спасённый подтвердил лечение; старший не задержал Шики, отправил ",
+      "label": "s19.text.077: тело Хирано извлечено отрядом, непосредственный эпизод закрыт. Нао сообщила через существующую пластину связи о письме Аки, оставленном у родителей 21.05; содержание ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.076"
+        "s19.text.077"
       ]
     },
     "captive_guard": {
@@ -2438,7 +2438,7 @@
       "id": "hirano",
       "kind": "npc",
       "label": "Хирано",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0006-09-22T21:18:52",
@@ -2446,13 +2446,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.106"
-        },
-        {
-          "at": "0010-03-12T20:48:00",
-          "excerpt": "териалам 19-Т/1283. Внешняя сеть С-17. Новые сведения».** Под титульным листом находились сведения об Осаве Гэнсэе, Хирано Сэйдзи, Фурукаве Кёдзи, объединении «Кэйсин», зарубежных исследовательских объектах и продолжавшихся после уничтожения В-7 перевозках люд",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.020"
         },
         {
           "at": "0010-05-22T08:50:30",
@@ -2467,6 +2460,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.075"
+        },
+        {
+          "at": "0010-05-22T09:02:00",
+          "excerpt": ":02</text> ### Кусагакуре. Восточная окраина Отряд занял вход в коллектор. Двое шиноби вынесли тело Хирано на носилках, накрыли его полотном и передали старшему. На этом для Шики происшествие закончилось. Спасённый шиноби сидел на траве. Заметив носилки, он пе",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.077"
         }
       ],
       "projections": [
@@ -15755,8 +15755,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.076",
-        "s19.text.070"
+        "s19.text.077",
+        "s19.text.070",
+        "s19.text.076"
       ]
     },
     "place:ad845acbd93ba006": {
@@ -23693,7 +23694,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 155,
+      "mention_count": 156,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23701,13 +23702,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-20T19:15:00",
-          "excerpt": "знаки наложенной иллюзии. Старший ещё не пришёл в сознание. Спустя несколько минут отозвался другой канал связи. **Цунадэ:** — Шики, коротко насчёт Саске. Поисковая группа начнёт самостоятельную разведку по имеющимся следам. Точного местонахождения у нас пока ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.002"
         },
         {
           "at": "0010-05-21T10:04:00",
@@ -23722,16 +23716,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.020"
+        },
+        {
+          "at": "0010-05-22T09:02:00",
+          "excerpt": "ез несколько минут поступил вызов по другому каналу. Шики уже слышал этот голос в Киригакуре два дня назад. **Цунадэ:** — Шики, относительно нашего разговора о Саске. Мы меняем направление поиска. Наруто настаивает на том, чтобы выйти на Итачи и через него най",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.158",
+          "seen": "s19.text.077",
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s19.text.077"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24670,5 +24672,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1871
+  "source_turns_indexed": 1872
 }
