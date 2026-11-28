@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.089",
+  "cursor": "s19.text.090",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.089:0": {
+    "canon:s19.text.090:0": {
       "aliases": [
-        "canon:s19.text.089:0",
-        "s19.text.089: прямая поправка игрока — сосудистая сеть Сангэнгана едва выраженная, тонкая, постоянная, не сильно напряжённая. Описания резко выступающих сосудов s19.087–088 исправл"
+        "canon:s19.text.090:0",
+        "s19.text.090: игрок смягчил прежнее ограничение знания Тенсейгана. Решение ведущего: Хиаши как глава Хьюга знаком с древними клановыми преданиями о Тенсейгане и его связи с Бьякуга"
       ],
       "facts": [],
-      "id": "canon:s19.text.089:0",
+      "id": "canon:s19.text.090:0",
       "kind": "canon",
-      "label": "s19.text.089: прямая поправка игрока — сосудистая сеть Сангэнгана едва выраженная, тонкая, постоянная, не сильно напряжённая. Описания резко выступающих сосудов s19.087–088 исправл",
+      "label": "s19.text.090: игрок смягчил прежнее ограничение знания Тенсейгана. Решение ведущего: Хиаши как глава Хьюга знаком с древними клановыми преданиями о Тенсейгане и его связи с Бьякуга",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.089"
+        "s19.text.090"
       ]
     },
     "captive_guard": {
@@ -2378,13 +2378,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.089"
+          "seen": "s19.text.090"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
         "recovery/HOT.json",
-        "s19.text.089"
+        "s19.text.090"
       ]
     },
     "hidan": {
@@ -11036,7 +11036,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.089",
+        "s19.text.090",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22564,7 +22564,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 71,
+      "mention_count": 72,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22572,13 +22572,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:20:00",
-          "excerpt": "ала, какое значение имели физические метки для техники Четвёртого Хокагэ. **Цунадэ:** — По воспоминанию… Шизунэ перестала собирать документы. Её взгляд переместился на металлическую пластину, хранившуюся у Цунадэ. Она сопоставила слова Шики с его недавним приб",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.087"
         },
         {
           "at": "0010-05-22T09:44:00",
@@ -22593,11 +22586,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.089"
+        },
+        {
+          "at": "0010-05-22T09:45:30",
+          "excerpt": "мышечного тонуса и учащение сердечных сокращений. **Хиаши:** — Ао из Киригакуре? Цунадэ тяжело вздохнула. Шизунэ перевела взгляд на неё, но Хокагэ не вмешалась. Глава Хьюга поднялся с кресла и подошёл к окну. Несколько секунд он смотрел на крыши Конохи. Внизу ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.089",
+          "seen": "s19.text.090",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -23732,7 +23732,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 168,
+      "mention_count": 169,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23740,13 +23740,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:20:00",
-          "excerpt": "меститься без метки а по воспоминанию. В связи с этим, хоть это и опасно я хотел бы поговорить с Хьюга. Цунадэ резко подняла голову. На мгновение её внимание полностью переключилось с анатомических особенностей глаз Шики на описанный результат пространственног",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.087"
         },
         {
           "at": "0010-05-22T09:44:00",
@@ -23761,11 +23754,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.089"
+        },
+        {
+          "at": "0010-05-22T09:45:30",
+          "excerpt": "н уловил резкое повышение мышечного тонуса и учащение сердечных сокращений. **Хиаши:** — Ао из Киригакуре? Цунадэ тяжело вздохнула. Шизунэ перевела взгляд на неё, но Хокагэ не вмешалась. Глава Хьюга поднялся с кресла и подошёл к окну. Несколько секунд он смотр",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.089",
+          "seen": "s19.text.090",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23774,8 +23774,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s19.text.089"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24714,5 +24713,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1884
+  "source_turns_indexed": 1885
 }
