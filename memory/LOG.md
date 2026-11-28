@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.009: Начальник исследовательского отдела (`npc/kiri_research_chief`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)
 - s19.text.008: Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Ао (`npc/ao`), Шиноби Песка (`npc/suna_night_gate_guard`), Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
 - s19.text.007: Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`), вещь `kiri_guest_order`
 - s19.text.006: Тёдзюро (`npc/chojuro`), Неизвестный (`npc/kiri_guest_visitor`), Второй неизвестный (`npc/kiri_guest_visitor_second`)
@@ -60,4 +61,3 @@
 - s18.text.120: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
 - s18.text.119: Тиё (`npc/chiyo`)
 - s18.text.118: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
-- s18.text.117: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)

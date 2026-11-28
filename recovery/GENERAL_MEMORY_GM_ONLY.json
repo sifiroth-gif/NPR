@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.008",
+  "cursor": "s19.text.009",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.008",
+          "seen": "s19.text.009",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.008"
+        "s19.text.009"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -848,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.008"
+        },
+        {
+          "at": "0010-05-21T09:57:00",
+          "excerpt": "ского отдела:** — Я считал риск возникновения вражды допустимым. Полагаю, именно этого ответа вы от меня добиваетесь. Тёдзюро отвёл взгляд от Шики. Молодой мечник посмотрел на документ, лежавший перед Мидзукагэ, и медленно убрал руку от ремня своего оружия. Мэ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.009"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.008",
+          "seen": "s19.text.009",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -863,7 +870,7 @@
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s19.text.008"
+        "s19.text.009"
       ]
     },
     "clinic_assistant": {
@@ -4029,7 +4036,7 @@
       "id": "kiri_research_chief",
       "kind": "npc",
       "label": "Начальник исследовательского отдела",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-05-21T09:30:00",
@@ -4037,13 +4044,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.005"
-        },
-        {
-          "at": "0010-05-21T09:52:00",
-          "excerpt": "вас ночь была менее приятна. Ао коротко усмехнулся, потирая переносицу. **Ао:** — Я спал часа два. Но начальник исследовательского отдела, подозреваю, и того меньше. Ветеран дождался Шики у калитки. Они вышли на улицу, где торговцы уже расставляли деревянные я",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.006"
         },
         {
           "at": "0010-05-21T09:53:00",
@@ -4058,12 +4058,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.008"
+        },
+        {
+          "at": "0010-05-21T09:57:00",
+          "excerpt": "медленно скользнули по краю лабораторного заключения, загнув угол одного из листов. Мэй молча ждала. **Начальник исследовательского отдела:** — Я допускал такую возможность. Но рассчитывал, что операция завершится до того, как возникнет открытый конфликт. **Мэ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.009"
         }
       ],
       "projections": [
         {
           "role": "Руководитель исследовательского отдела Кири.",
-          "seen": "s19.text.008"
+          "seen": "s19.text.009"
         },
         {
           "role": "Руководитель исследовательского отдела Кири."
@@ -4072,7 +4079,7 @@
       "sources": [
         "recovery/cast/kiri_research_chief.json",
         "recovery/HOT.json",
-        "s19.text.008"
+        "s19.text.009"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -17551,8 +17558,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.008",
-        "s19.text.007"
+        "s19.text.009",
+        "s19.text.007",
+        "s19.text.008"
       ]
     },
     "place:d3745c6077f59194": {
@@ -22678,8 +22686,7 @@
     "suna_mark_courtyard_guard_chief": {
       "aliases": [
         "suna mark courtyard guard chief",
-        "Начальник караула",
-        "suna_mark_courtyard_guard_chief"
+        "Начальник караула"
       ],
       "facts": [],
       "id": "suna_mark_courtyard_guard_chief",
@@ -22722,15 +22729,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/suna_mark_courtyard_guard_chief.json",
-        "s19.text.008"
+        "recovery/cast/suna_mark_courtyard_guard_chief.json"
       ]
     },
     "suna_night_gate_guard": {
       "aliases": [
         "suna night gate guard",
-        "Шиноби Песка",
-        "suna_night_gate_guard"
+        "Шиноби Песка"
       ],
       "facts": [],
       "id": "suna_night_gate_guard",
@@ -22773,8 +22778,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/suna_night_gate_guard.json",
-        "s19.text.008"
+        "recovery/cast/suna_night_gate_guard.json"
       ]
     },
     "suna_shiki_nonaggression_copy": {
@@ -23231,7 +23235,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.008",
+          "seen": "s19.text.009",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23241,7 +23245,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.008"
+        "s19.text.009"
       ]
     },
     "tetsu": {
@@ -24306,5 +24310,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1811
+  "source_turns_indexed": 1812
 }
