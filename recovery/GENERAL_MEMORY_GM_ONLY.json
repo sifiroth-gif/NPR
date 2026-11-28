@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.159",
+  "cursor": "s18.text.160",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -159,8 +159,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ao.json",
-        "s18.text.159"
+        "recovery/cast/ao.json"
       ]
     },
     "arai_mitiko": {
@@ -1207,7 +1206,8 @@
     "fire_port_official": {
       "aliases": [
         "fire port official",
-        "Портовый чиновник"
+        "Портовый чиновник",
+        "fire_port_official"
       ],
       "facts": [],
       "id": "fire_port_official",
@@ -1246,12 +1246,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.146",
+          "seen": "s18.text.160",
           "state": "Закончил собственные показания, вышел и попросил караульного проводить домой."
         }
       ],
       "sources": [
-        "recovery/cast/fire_port_official.json"
+        "recovery/cast/fire_port_official.json",
+        "s18.text.160"
       ]
     },
     "fire_port_security_staff": {
@@ -9497,6 +9498,26 @@
         "s09.text.031",
         "s09.text.032",
         "s09.text.033"
+      ]
+    },
+    "place:440792366cd64b9d": {
+      "aliases": [
+        "place:440792366cd64b9d",
+        "Страна Воды, Киригакуре, гостевой дом №7, гостиная",
+        "Страна Воды",
+        "Киригакуре",
+        "гостевой дом №7",
+        "гостиная"
+      ],
+      "facts": [],
+      "id": "place:440792366cd64b9d",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, гостевой дом №7, гостиная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.160"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -23378,13 +23399,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 189,
+      "mention_count": 190,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23392,13 +23414,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T18:44:00",
-          "excerpt": "а. За портовыми укреплениями виднелись многоярусные здания Киригакуре, соединённые мостами и переходами. Коюки с любопытством рассматривала город. Из ближайшей харчевни доносился запах жареной рыбы. Змейка повернула голову в ту сторону и несколько раз высунула",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.157"
         },
         {
           "at": "0010-05-20T18:47:00",
@@ -23413,11 +23428,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.159"
+        },
+        {
+          "at": "0010-05-20T19:06:00",
+          "excerpt": "</text> ### Киригакуре. Гостевой дом № 7 **Мугами Шики:** — Лучше не стоит есть то, чего не знаешь. **Коюки:** — Хорошо. Тогда завтра поймаю себе рыбу в море. Шики открыл дверь гостевого дома. В прихожей пахло кедровым деревом и свежевыстиранным бельём. На низ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.160"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.159",
+          "seen": "s18.text.160",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23426,7 +23448,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.160"
       ]
     },
     "white_snake_sage": {
@@ -23996,5 +24019,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1794
+  "source_turns_indexed": 1795
 }
