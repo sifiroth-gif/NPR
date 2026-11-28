@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.138",
+  "cursor": "s18.text.139",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,13 +153,14 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s18.text.041",
+          "seen": "s18.text.139",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json"
+        "recovery/cast/ao.json",
+        "s18.text.139"
       ]
     },
     "arai_mitiko": {
@@ -3868,7 +3869,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -3907,12 +3909,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.082",
+          "seen": "s18.text.139",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s18.text.139"
       ]
     },
     "kiri_transfer_carrier": {
@@ -13283,7 +13286,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.138",
+        "s18.text.139",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -13304,7 +13307,8 @@
         "s18.text.049",
         "s18.text.078",
         "s18.text.079",
-        "s18.text.137"
+        "s18.text.137",
+        "s18.text.138"
       ]
     },
     "place:8bf2702ed9c6fbda": {
@@ -23038,7 +23042,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 169,
+      "mention_count": 170,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23046,13 +23050,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T12:35:00",
-          "excerpt": "Коюки, наверное тебе стоит держаться за мою шею, мы вернёмся домой нестандартным способом <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 12:35</text> ### Сунага",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.136"
         },
         {
           "at": "0010-05-16T12:35:05",
@@ -23067,17 +23064,28 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.138"
+        },
+        {
+          "at": "0010-05-16T17:48:00",
+          "excerpt": "ndary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 17:48</text> ### Страна Рек. Убежище Шики К вечеру Коюки вернулась из нижних пещер. За время её отсутствия один из детёнышей завершил линьку. Белая змейка принесла с собой фрагмент сброшенной кожи и оставила его",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.139"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.138",
+          "seen": "s18.text.139",
+          "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
+        },
+        {
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "s18.text.138"
+        "recovery/HOT.json",
+        "s18.text.139"
       ]
     },
     "white_snake_sage": {
@@ -23619,5 +23627,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1773
+  "source_turns_indexed": 1774
 }
