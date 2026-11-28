@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.009",
+  "cursor": "s19.text.010",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.009",
+          "seen": "s19.text.010",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.009"
+        "s19.text.010"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T09:53:00",
-          "excerpt": "Тёдзюро рад знакомству, Мугами Шики. #прохожу в кабинет# <text color=\"secondary\" size=\"xs\">Пятница, 21 мая 1287 года · 09:53</text> ### Киригакуре. Кабинет Мидзукагэ **Мугами Шик",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.007"
         },
         {
           "at": "0010-05-21T09:56:00",
@@ -855,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.009"
+        },
+        {
+          "at": "0010-05-21T09:58:00",
+          "excerpt": "когда Шики вновь появился возле кресла и поймал его. Три соглашения легли на стол Мидзукагэ. В кабинете наступила тишина. Тёдзюро резко отступил от кресла Мэй, едва не задев рукоятью оружия книжный шкаф. Его пальцы замерли возле плеча. Он несколько раз посмотр",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.010"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.009",
+          "seen": "s19.text.010",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -870,7 +870,7 @@
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s19.text.009"
+        "s19.text.010"
       ]
     },
     "clinic_assistant": {
@@ -4036,7 +4036,7 @@
       "id": "kiri_research_chief",
       "kind": "npc",
       "label": "Начальник исследовательского отдела",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-21T09:30:00",
@@ -4044,13 +4044,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.005"
-        },
-        {
-          "at": "0010-05-21T09:53:00",
-          "excerpt": "йчас он требует, чтобы его показания рассматривались отдельно от показаний старшего. Начальник отдела шумно вдохнул. **Начальник исследовательского отдела:** — Мидзукагэ-сама, обстоятельства операции… **Мэй:** — Я ещё не закончила. Мужчина замолчал. За окнами ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.007"
         },
         {
           "at": "0010-05-21T09:56:00",
@@ -4065,12 +4058,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.009"
+        },
+        {
+          "at": "0010-05-21T09:58:00",
+          "excerpt": "имеете право требовать их раскрытия? Я нахожусь в вашей юрисдикции? Начальник отдела приоткрыл рот. **Начальник исследовательского отдела:** — В пределах территории Киригакуре… **Ао:** — На условиях подписанного нами соглашения. Ветеран достал из папки экземпл",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.010"
         }
       ],
       "projections": [
         {
           "role": "Руководитель исследовательского отдела Кири.",
-          "seen": "s19.text.009"
+          "seen": "s19.text.010"
         },
         {
           "role": "Руководитель исследовательского отдела Кири."
@@ -4079,7 +4079,7 @@
       "sources": [
         "recovery/cast/kiri_research_chief.json",
         "recovery/HOT.json",
-        "s19.text.009"
+        "s19.text.010"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -17558,9 +17558,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.009",
+        "s19.text.010",
         "s19.text.007",
-        "s19.text.008"
+        "s19.text.008",
+        "s19.text.009"
       ]
     },
     "place:d3745c6077f59194": {
@@ -21731,6 +21732,28 @@
         "s12.text.055"
       ]
     },
+    "shiki_kiri_coin_s19": {
+      "aliases": [
+        "shiki kiri coin s19",
+        "Монета с физической меткой Хирайшина"
+      ],
+      "facts": [],
+      "id": "shiki_kiri_coin_s19",
+      "kind": "item",
+      "label": "Монета с физической меткой Хирайшина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s19.text.010",
+          "turn": "s19.text.010"
+        }
+      ],
+      "sources": [
+        "s19.text.010"
+      ]
+    },
     "shiki_light_kote_s16": {
       "aliases": [
         "shiki light kote s16",
@@ -23201,7 +23224,7 @@
       "id": "terumi_mei",
       "kind": "npc",
       "label": "Тэруми Мэй",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-04-27T12:00:00",
@@ -23209,13 +23232,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.076"
-        },
-        {
-          "at": "0010-05-16T17:48:00",
-          "excerpt": "тствующих покинуть помещение. Через несколько мгновений закрылась дверь. **Офицер корабельной охраны:** — Тэруми Мэй приглашает вас в Киригакуре в качестве своего личного гостя. Она готова провести переговоры девятнадцатого мая. Ваше пребывание до окончания де",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.139"
         },
         {
           "at": "0010-05-20T19:07:34",
@@ -23230,12 +23246,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.007"
+        },
+        {
+          "at": "0010-05-21T09:58:00",
+          "excerpt": "и три соединённые между собой ромбовидные области. Пространственная формула замкнулась. Ао наклонился вперёд. Тэруми Мэй перестала перелистывать договор. **Мугами Шики:** — Секунду. Шики подбросил монету. **Хирайшин.** *** На мгновение перед глазами возникла с",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.010"
         }
       ],
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.009",
+          "seen": "s19.text.010",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23245,7 +23268,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.009"
+        "s19.text.010"
       ]
     },
     "tetsu": {
@@ -24307,8 +24330,15 @@
       "status": "projected",
       "to": "terumi_mei",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_kiri_coin_s19",
+      "source": "s19.text.010",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1812
+  "source_turns_indexed": 1813
 }
