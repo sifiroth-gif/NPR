@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.026",
+  "cursor": "s19.text.028",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.026",
+          "seen": "s19.text.028",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.026"
+        "s19.text.028"
       ]
     },
     "arai_mitiko": {
@@ -4161,6 +4161,28 @@
       ],
       "sources": [
         "recovery/cast/kiri_ship_security_officer.json"
+      ]
+    },
+    "kiri_training_hall_key_s19": {
+      "aliases": [
+        "kiri training hall key s19",
+        "Ключ закрытого тренировочного зала при резиденции"
+      ],
+      "facts": [],
+      "id": "kiri_training_hall_key_s19",
+      "kind": "item",
+      "label": "Ключ закрытого тренировочного зала при резиденции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "terumi_mei",
+          "since": "s19.text.028",
+          "turn": "s19.text.028"
+        }
+      ],
+      "sources": [
+        "s19.text.028"
       ]
     },
     "kiri_transfer_carrier": {
@@ -17547,7 +17569,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.026",
+        "s19.text.028",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17566,7 +17588,9 @@
         "s19.text.022",
         "s19.text.023",
         "s19.text.024",
-        "s19.text.025"
+        "s19.text.025",
+        "s19.text.026",
+        "s19.text.027"
       ]
     },
     "place:d3745c6077f59194": {
@@ -21737,6 +21761,28 @@
         "s12.text.055"
       ]
     },
+    "shiki_hyuga_biopsy_ao": {
+      "aliases": [
+        "shiki hyuga biopsy ao",
+        "Жизнеспособный биоптат донорского Бьякугана Ао"
+      ],
+      "facts": [],
+      "id": "shiki_hyuga_biopsy_ao",
+      "kind": "item",
+      "label": "Жизнеспособный биоптат донорского Бьякугана Ао",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s19.text.027",
+          "turn": "s19.text.027"
+        }
+      ],
+      "sources": [
+        "s19.text.027"
+      ]
+    },
     "shiki_kiri_coin_s19": {
       "aliases": [
         "shiki kiri coin s19",
@@ -21837,11 +21883,11 @@
         {
           "holder": "shiki",
           "since": "s10.text.102",
-          "turn": "s14.text.023"
+          "turn": "s19.text.027"
         }
       ],
       "sources": [
-        "s14.text.023"
+        "s19.text.027"
       ]
     },
     "shiki_nail_sample_1287": {
@@ -23285,7 +23331,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.026",
+          "seen": "s19.text.028",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23295,7 +23341,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.026"
+        "s19.text.028"
       ]
     },
     "tetsu": {
@@ -24080,7 +24126,7 @@
     },
     {
       "from": "shiki_medical_kit",
-      "source": "s14.text.023",
+      "source": "s19.text.027",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -24378,8 +24424,22 @@
       "status": "projected",
       "to": "terumi_mei",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_hyuga_biopsy_ao",
+      "source": "s19.text.027",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "kiri_training_hall_key_s19",
+      "source": "s19.text.028",
+      "status": "projected",
+      "to": "terumi_mei",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1829
+  "source_turns_indexed": 1831
 }
