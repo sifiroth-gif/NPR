@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.007",
+  "cursor": "s19.text.008",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.007",
+          "seen": "s19.text.008",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -164,7 +164,8 @@
       ],
       "sources": [
         "recovery/cast/ao.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.008"
       ]
     },
     "arai_mitiko": {
@@ -825,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -840,12 +841,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.007"
+        },
+        {
+          "at": "0010-05-21T09:56:00",
+          "excerpt": "нас неизвестным. И я хотел выяснить, способны ли вы приобретать новые кэккэй гэнкай. В коридоре послышались шаги. Тёдзюро прикрыл дверь, после чего переместился ближе к креслу Мидзукагэ. Молодой мечник теперь следил не только за Шики, но и за начальником отдел",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.008"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.007",
+          "seen": "s19.text.008",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -854,7 +862,8 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.008"
       ]
     },
     "clinic_assistant": {
@@ -3742,8 +3751,7 @@
     "kiri_guest_visitor": {
       "aliases": [
         "kiri guest visitor",
-        "Неизвестный",
-        "kiri_guest_visitor"
+        "Неизвестный"
       ],
       "facts": [],
       "id": "kiri_guest_visitor",
@@ -3787,15 +3795,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_guest_visitor.json",
-        "s19.text.007"
+        "recovery/cast/kiri_guest_visitor.json"
       ]
     },
     "kiri_guest_visitor_second": {
       "aliases": [
         "kiri guest visitor second",
-        "Второй неизвестный",
-        "kiri_guest_visitor_second"
+        "Второй неизвестный"
       ],
       "facts": [],
       "id": "kiri_guest_visitor_second",
@@ -3839,8 +3845,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_guest_visitor_second.json",
-        "s19.text.007"
+        "recovery/cast/kiri_guest_visitor_second.json"
       ]
     },
     "kiri_hunter_man": {
@@ -4017,13 +4022,14 @@
     "kiri_research_chief": {
       "aliases": [
         "kiri research chief",
-        "Начальник исследовательского отдела"
+        "Начальник исследовательского отдела",
+        "kiri_research_chief"
       ],
       "facts": [],
       "id": "kiri_research_chief",
       "kind": "npc",
       "label": "Начальник исследовательского отдела",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-21T09:30:00",
@@ -4045,12 +4051,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.007"
+        },
+        {
+          "at": "0010-05-21T09:56:00",
+          "excerpt": "му нормы. Однако встретившись с холодно-синими глазами отшельника, он опустил взгляд на собственные руки. **Начальник исследовательского отдела:** — Я руководствовался интересами Киригакуре. **Мэй:** — Это не ответ на вопрос. Мужчина сжал губы. **Начальник исс",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.008"
         }
       ],
       "projections": [
         {
           "role": "Руководитель исследовательского отдела Кири.",
-          "seen": "s19.text.007"
+          "seen": "s19.text.008"
         },
         {
           "role": "Руководитель исследовательского отдела Кири."
@@ -4059,7 +4072,7 @@
       "sources": [
         "recovery/cast/kiri_research_chief.json",
         "recovery/HOT.json",
-        "s19.text.007"
+        "s19.text.008"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -17538,6 +17551,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.008",
         "s19.text.007"
       ]
     },
@@ -22664,7 +22678,8 @@
     "suna_mark_courtyard_guard_chief": {
       "aliases": [
         "suna mark courtyard guard chief",
-        "Начальник караула"
+        "Начальник караула",
+        "suna_mark_courtyard_guard_chief"
       ],
       "facts": [],
       "id": "suna_mark_courtyard_guard_chief",
@@ -22703,17 +22718,19 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.002"
+          "seen": "s19.text.008"
         }
       ],
       "sources": [
-        "recovery/cast/suna_mark_courtyard_guard_chief.json"
+        "recovery/cast/suna_mark_courtyard_guard_chief.json",
+        "s19.text.008"
       ]
     },
     "suna_night_gate_guard": {
       "aliases": [
         "suna night gate guard",
-        "Шиноби Песка"
+        "Шиноби Песка",
+        "suna_night_gate_guard"
       ],
       "facts": [],
       "id": "suna_night_gate_guard",
@@ -22752,11 +22769,12 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.002"
+          "seen": "s19.text.008"
         }
       ],
       "sources": [
-        "recovery/cast/suna_night_gate_guard.json"
+        "recovery/cast/suna_night_gate_guard.json",
+        "s19.text.008"
       ]
     },
     "suna_shiki_nonaggression_copy": {
@@ -23172,7 +23190,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -23212,7 +23231,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.007",
+          "seen": "s19.text.008",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23222,7 +23241,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.007"
+        "s19.text.008"
       ]
     },
     "tetsu": {
@@ -24287,5 +24306,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1810
+  "source_turns_indexed": 1811
 }
