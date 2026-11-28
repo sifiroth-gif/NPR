@@ -1,9 +1,5 @@
 # Вещь `shiki_upper_clothing`
 
-- since: s08.text.002
-- holder: shiki
-- turn: s13.text.077
-- state: Шики собственноручно зашивает порез пелерины плотным стежком; последний участок ещё открыт. Рассечённая обмотка и прежний порез предплечья пока остаются.
 
 ## Изменения по ходам
 - s08.text.002: was: holder: shiki; worn: True; now: holder: shiki; worn: ; location: в отведённом месте у палаты №6
