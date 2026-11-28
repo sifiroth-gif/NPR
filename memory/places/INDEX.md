@@ -252,6 +252,7 @@
 - Кусагакуре, Внутренний двор исследовательского корпуса № 3 · `places/kusagakure-vnutrenniy-dvor-issledovatelskogo-korpusa-n-3` · 1 ход(ов), s02–s02
 - Кусагакуре, внутри дома Магами Шики · `places/kusagakure-vnutri-doma-magami-shiki` · 1 ход(ов), s04–s04
 - Кусагакуре, Восточная хозяйственная калитка школы · `places/kusagakure-vostochnaya-khozyaystvennaya-kalitka-shkoly` · 1 ход(ов), s03–s03
+- Кусагакуре, восточный коллектор · `places/kusagakure-vostochnyy-kollektor` · 1 ход(ов), s19–s19
 - Кусагакуре, Восточный смотровой колодец старого коллектора · `places/kusagakure-vostochnyy-smotrovoy-kolodets-starogo-kollektora` · 1 ход(ов), s03–s03
 - Кусагакуре, южная часть деревни · `places/kusagakure-yuzhnaya-chast-derevni` · 1 ход(ов), s08–s08
 - Кусагакуре, южные кварталы · `places/kusagakure-yuzhnye-kvartaly` · 1 ход(ов), s11–s11
