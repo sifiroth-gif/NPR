@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.010",
+  "cursor": "s19.text.011",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.010",
+          "seen": "s19.text.011",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.010"
+        "s19.text.011"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T09:56:00",
-          "excerpt": "нас неизвестным. И я хотел выяснить, способны ли вы приобретать новые кэккэй гэнкай. В коридоре послышались шаги. Тёдзюро прикрыл дверь, после чего переместился ближе к креслу Мидзукагэ. Молодой мечник теперь следил не только за Шики, но и за начальником отдел",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.008"
         },
         {
           "at": "0010-05-21T09:57:00",
@@ -855,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.010"
+        },
+        {
+          "at": "0010-05-21T10:04:00",
+          "excerpt": "второй и пятый пункты. Затем придвинула соглашение Суны, сопоставляя формулировки. За дверью появился служащий. Тёдзюро вышел к нему, тихо попросил перенести следующие приёмы Мидзукагэ и вернулся. Теперь он оставался возле двери, откуда мог наблюдать за всеми ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.011"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.010",
+          "seen": "s19.text.011",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -870,7 +870,7 @@
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s19.text.010"
+        "s19.text.011"
       ]
     },
     "clinic_assistant": {
@@ -1999,7 +1999,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 86,
+      "mention_count": 87,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2007,13 +2007,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-05-16T08:00:00",
-          "excerpt": "ния резиденции, ближайшего перекрёстка и обозначенного Кадзекагэ сада. **Коюки:** — Кажется, запомнила. Гаара наблюдал за ней с некоторым любопытством. Когда Коюки приблизилась к краю стола, он подставил ладонь, помогая ей перебраться на соседнее кресло. Змейк",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.093"
         },
         {
           "at": "0010-05-16T08:12:00",
@@ -2028,6 +2021,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.115"
+        },
+        {
+          "at": "0010-05-21T10:04:00",
+          "excerpt": "ольное сотрудничество и неприкосновенность вашего организма. Она посмотрела на Шики. **Мэй:** — Причём ни Цунадэ, ни Гаара не потребовали от вас отказа от уже приобретённых наследственных способностей. Начальник отдела медленно перевернул последний лист. В его",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.011"
         }
       ],
       "projections": [
@@ -4036,7 +4036,7 @@
       "id": "kiri_research_chief",
       "kind": "npc",
       "label": "Начальник исследовательского отдела",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-05-21T09:30:00",
@@ -4044,13 +4044,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.005"
-        },
-        {
-          "at": "0010-05-21T09:56:00",
-          "excerpt": "му нормы. Однако встретившись с холодно-синими глазами отшельника, он опустил взгляд на собственные руки. **Начальник исследовательского отдела:** — Я руководствовался интересами Киригакуре. **Мэй:** — Это не ответ на вопрос. Мужчина сжал губы. **Начальник исс",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.008"
         },
         {
           "at": "0010-05-21T09:57:00",
@@ -4065,12 +4058,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.010"
+        },
+        {
+          "at": "0010-05-21T10:04:00",
+          "excerpt": "эй приняла соглашения. Ао вернулся на своё место, хотя ещё несколько мгновений смотрел на монету Шики. Начальник исследовательского отдела надел очки. Дужка зацепилась за волосы возле виска, и ему пришлось поправить её обеими руками. **Начальник исследовательс",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.011"
         }
       ],
       "projections": [
         {
           "role": "Руководитель исследовательского отдела Кири.",
-          "seen": "s19.text.010"
+          "seen": "s19.text.011"
         },
         {
           "role": "Руководитель исследовательского отдела Кири."
@@ -4079,7 +4079,7 @@
       "sources": [
         "recovery/cast/kiri_research_chief.json",
         "recovery/HOT.json",
-        "s19.text.010"
+        "s19.text.011"
       ]
     },
     "kiri_sample_receipt_s16": {
@@ -17558,10 +17558,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.010",
+        "s19.text.011",
         "s19.text.007",
         "s19.text.008",
-        "s19.text.009"
+        "s19.text.009",
+        "s19.text.010"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23258,7 +23259,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.010",
+          "seen": "s19.text.011",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23268,7 +23269,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.010"
+        "s19.text.011"
       ]
     },
     "tetsu": {
@@ -23398,7 +23399,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 153,
+      "mention_count": 154,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23406,13 +23407,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-17T20:36:00",
-          "excerpt": "ных попыток добраться до носа корабля она вернулась на плечо Шики. Личная пластина связи подала сигнал. **Цунадэ:** — Шики, у тебя есть несколько минут? На другом конце канала послышался знакомый звук разбитой посуды. **Джирайя:** — Да не разбил я её! Она сама",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.145"
         },
         {
           "at": "0010-05-17T21:27:00",
@@ -23427,6 +23421,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.002"
+        },
+        {
+          "at": "0010-05-21T10:04:00",
+          "excerpt": "ние, добровольное сотрудничество и неприкосновенность вашего организма. Она посмотрела на Шики. **Мэй:** — Причём ни Цунадэ, ни Гаара не потребовали от вас отказа от уже приобретённых наследственных способностей. Начальник отдела медленно перевернул последний ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.011"
         }
       ],
       "projections": [
@@ -24340,5 +24341,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1813
+  "source_turns_indexed": 1814
 }
