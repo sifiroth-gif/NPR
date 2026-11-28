@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.128: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`), Канкуро (`npc/kankuro`)
 - s18.text.127: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.126: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
 - s18.text.125: Тиё (`npc/chiyo`), Эбидзо (`npc/ebizo`)
@@ -60,4 +61,3 @@
 - s18.text.071: Асума Сарутоби (`npc/asuma`), Ино Яманака (`npc/ino`), Шикамару Нара (`npc/shikamaru`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.070: Асума Сарутоби (`npc/asuma`), Шикамару Нара (`npc/shikamaru`), Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.069: Тёдзи Акимичи (`npc/choji`), Ино Яманака (`npc/ino`), Шикамару Нара (`npc/shikamaru`), Асума Сарутоби (`npc/asuma`)
-- s18.text.068: Ино Яманака (`npc/ino`), Тёдзи Акимичи (`npc/choji`), Шикамару Нара (`npc/shikamaru`), Асума Сарутоби (`npc/asuma`)
