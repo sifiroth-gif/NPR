@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.144",
+  "cursor": "s18.text.145",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -525,6 +525,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s18.text.145:0": {
+      "aliases": [
+        "canon:s18.text.145:0",
+        "s18.text.145: обращение игрока к ведущему «событийность важна, добавляй событий». Приоритет событий, самостоятельных поступков NPC и причинно связанных последствий над бытовым запо"
+      ],
+      "facts": [],
+      "id": "canon:s18.text.145:0",
+      "kind": "canon",
+      "label": "s18.text.145: обращение игрока к ведущему «событийность важна, добавляй событий». Приоритет событий, самостоятельных поступков NPC и причинно связанных последствий над бытовым запо",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.145"
       ]
     },
     "captive_guard": {
@@ -1118,11 +1134,12 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.128"
+          "seen": "s18.text.145"
         }
       ],
       "sources": [
-        "recovery/cast/ebizo.json"
+        "recovery/cast/ebizo.json",
+        "s18.text.145"
       ]
     },
     "endo_hajime": {
@@ -1206,8 +1223,7 @@
     "fire_port_official": {
       "aliases": [
         "fire port official",
-        "Портовый чиновник",
-        "fire_port_official"
+        "Портовый чиновник"
       ],
       "facts": [],
       "id": "fire_port_official",
@@ -1251,8 +1267,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_port_official.json",
-        "s18.text.144"
+        "recovery/cast/fire_port_official.json"
       ]
     },
     "fire_port_security_staff": {
@@ -2316,7 +2331,7 @@
       "id": "hidan",
       "kind": "npc",
       "label": "Хидан",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0010-04-24T07:38:15",
@@ -2324,13 +2339,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.169"
-        },
-        {
-          "at": "0010-05-14T13:04:00",
-          "excerpt": "знакомую, сохраняющуюся в анатомически разобщённых частях организма. Оттуда донёсся раздражённый голос пленника. **Хидан:** — Опять припёрлись?! Хоть тело мне верните, ублюдки! Данзо повернулся на звук. Несколько секунд он смотрел в сторону камеры, после чего ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.009"
         },
         {
           "at": "0010-05-14T13:05:00",
@@ -2345,6 +2353,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.019"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": "ирайя связались после встречи с Орочимару. Подтверждены осмотр восстановленного тела, сведения о бывших убежищах, уход Саске. Хидан: отбор не разрешён. Цунадэ спрашивает о Саске.",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
@@ -2816,7 +2831,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 158,
+      "mention_count": 159,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -2824,13 +2839,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-05-14T12:36:00",
-          "excerpt": "енно иного рода. Она откинулась в кресле и несколько секунд рассматривала потолок кабинета. Вчера, когда Джирайя согласился на встречу, Цунадэ действительно не высказала своего отношения к Орочимару. Она лишь предостерегла старого товарища от очередного необду",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.006"
         },
         {
           "at": "0010-05-15T08:57:00",
@@ -2845,16 +2853,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.140"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": ":** — Шики, у тебя есть несколько минут? На другом конце канала послышался знакомый звук разбитой посуды. **Джирайя:** — Да не разбил я её! Она сама упала! **Цунадэ:** — Заткнись. Наступила короткая тишина. **Цунадэ:** — Мы встретились с Орочимару. Она произне",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
         {
-          "seen": "s17.text.115",
+          "seen": "s18.text.145",
           "state": "Запросил исторические архивы Дождя."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s18.text.145"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -3910,13 +3926,13 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.144",
+          "seen": "s18.text.145",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
         "recovery/cast/kiri_ship_security_officer.json",
-        "s18.text.144"
+        "s18.text.145"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5936,7 +5952,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 246,
+      "mention_count": 247,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -5944,13 +5960,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-16T17:51:00",
-          "excerpt": "спустилась навстречу старшей змее. Они обменялись коротким шипением, после чего Сирамэ поднялась к Шики. **Сирамэ:** — Орочимару и Джирайя договорились о встрече. Завтра утром, на старой переправе. Цунадэ тоже приглашена. Она остановилась возле стола. **Сирамэ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.140"
         },
         {
           "at": "0010-05-16T17:55:00",
@@ -5965,6 +5974,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.142"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": "азбил я её! Она сама упала! **Цунадэ:** — Заткнись. Наступила короткая тишина. **Цунадэ:** — Мы встретились с Орочимару. Она произнесла его имя без прежней резкости. **Цунадэ:** — Он действительно живёт в собственном теле. Я обследовала его. Признаться, до пос",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
@@ -12617,6 +12633,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s18.text.145",
         "s18.text.144"
       ]
     },
@@ -21543,14 +21560,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s18.text.142",
+          "seen": "s18.text.145",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s18.text.145"
       ]
     },
     "shiranami": {
@@ -21613,7 +21631,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -21621,13 +21639,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-14T13:19:00",
-          "excerpt": "распоряжения о передаче Хидана. Старик попросил приложить к ней письменные условия согласованного допроса. Шизунэ занялась документами, однако продолжала прислушиваться к разговору. Дежурный медик, стоявший возле неё, с нескрываемым любопытством посмотрел на Ш",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.017"
         },
         {
           "at": "0010-05-14T13:21:00",
@@ -21642,6 +21653,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.019"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": "тачи. **Цунадэ:** — Я собираюсь отправить поисковый отряд. Она ненадолго замолчала. **Цунадэ:** — Что касается Хидана, Шизунэ не смогла подтвердить безопасность отбора тканей. Данзо пока ничего не получит. Вдалеке над морем вспыхнул сигнальный огонь другого су",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
@@ -22726,7 +22744,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 150,
+      "mention_count": 151,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -22734,13 +22752,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-16T07:37:00",
-          "excerpt": "тором пункте соглашения с Конохой. Прочитав его, вернулся к началу документа и ещё раз посмотрел на подпись Цунадэ. **Гаара:** — Значит, Трава прекратила собственный розыск, а Лист официально отказался содействовать Туману. Он положил оба соглашения рядом, соп",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.084"
         },
         {
           "at": "0010-05-16T07:57:00",
@@ -22755,16 +22766,24 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.140"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": "ных попыток добраться до носа корабля она вернулась на плечо Шики. Личная пластина связи подала сигнал. **Цунадэ:** — Шики, у тебя есть несколько минут? На другом конце канала послышался знакомый звук разбитой посуды. **Джирайя:** — Да не разбил я её! Она сама",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.019",
+          "seen": "s18.text.145",
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s18.text.145"
       ]
     },
     "unknown_masked_prisoner": {
@@ -23061,7 +23080,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 175,
+      "mention_count": 176,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23069,13 +23088,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T18:12:00",
-          "excerpt": "ов. **Сирамэ:** — Запомнила. Тогда встретимся на причале. Она разомкнула кольца своего тела, позволив Коюки спуститься на пол. Молодая змейка направилась к лестнице, однако Сирамэ окликнула её и коротко зашипела. Коюки ответила и скрылась в нижних помещениях. ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.142"
         },
         {
           "at": "0010-05-17T16:42:00",
@@ -23090,11 +23102,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.144"
+        },
+        {
+          "at": "0010-05-17T20:36:00",
+          "excerpt": "е С наступлением темноты на мачтах зажглись фонари. Вода за бортом приобрела густой чернильный оттенок. Коюки обнаружила, что морская качка мешает ей свободно передвигаться по палубе. После нескольких неудачных попыток добраться до носа корабля она вернулась н",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.145"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.144",
+          "seen": "s18.text.145",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23104,7 +23123,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s18.text.144"
+        "s18.text.145"
       ]
     },
     "white_snake_sage": {
@@ -23646,5 +23665,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1779
+  "source_turns_indexed": 1780
 }

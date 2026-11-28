@@ -2,15 +2,19 @@
   "current_focus": [
     "western_nest_young_courier",
     "place:7a057e7b1a4e0eb6",
-    "shirame"
+    "jiraiya",
+    "orochimaru",
+    "shizune",
+    "tsunade"
   ],
-  "cursor": "s18.text.144",
+  "cursor": "s18.text.145",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1243,
-  "index_entities": 944,
-  "index_source_records": 1779,
-  "indexed_cursor": "s18.text.144",
+  "focus_bytes": 2273,
+  "index_entities": 945,
+  "index_source_records": 1780,
+  "indexed_cursor": "s18.text.145",
   "kinds": {
+    "canon": 1,
     "clock": 1,
     "entity": 1,
     "item": 51,
@@ -25,6 +29,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s18.text.145:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -483,9 +493,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
