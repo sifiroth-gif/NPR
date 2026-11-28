@@ -17,10 +17,15 @@ from . import cognition, continuity_guard, fight, hot, overlay, prose_lint
 # Player's binding instruction s17.text.110; do not retroactively judge old turns.
 DESCRIPTION_FROM = (17, 111)
 DESCRIPTION_180_FROM = (17, 114)
+SENSORY_PRIORITY_FROM = (19, 64)
 DESCRIPTION_RULE = (
     "Описания: каждый игровой ход, даже диалог — предметная среда, доступная Шики "
     "сенсорика, конкретное действие, видимые реакции NPC. Минимум 3 абзаца "
     "повествования по ≥8 слов, всего ≥180 слов вне реплик и шапок; нижний порог, не цель. "
+    "Сангэнган: при людях приоритет их наблюдаемым физиологии, мимике, микродвижениям, "
+    "изменениям чакры и поступкам; предметы — по значимости, без утраты важных сенсорных данных. "
+    "При первом видимом открытии кожи для свидетеля учитывай чёрные древовидные линии "
+    "на пальцах, кистях, предплечьях и других участках тела, не на голове; реакция по контексту, не обязательный страх. "
     "Не набивай объём повторами или чужими мыслями. Если не выполнено, допиши весь "
     "черновик до публикации даже первой строки. OOC/технические записи исключены."
 )
@@ -51,6 +56,53 @@ def description_errors(turn):
         return [f"Описания: только {len(lengths)} содержательных абзацев, {sum(lengths)} слов; "
                 f"нужно ≥3 абзацев по ≥8 слов и ≥{minimum} слов повествования. Допиши сцену до публикации."]
     return []
+
+
+# Conservative lexical review: flags omissions, not semantic proof or a word quota.
+# Accept diverse physical and behavioural evidence; no mandatory repeated motifs.
+REACTION_CUE = re.compile(
+    r"\b(?:взгляд\w*|зрач\w*|ве[кч]\w*|морг\w*|бров\w*|губ\w*|лиц[оаеу]\w*|мимик\w*|"
+    r"дыхани\w*|вдох\w*|выдох\w*|пульс\w*|сердц\w*|мышц\w*|напряг\w*|расслаб\w*|"
+    r"дрог\w*|замер\w*|отступ\w*|отшат\w*|отверн\w*|наклони\w*|улыб\w*|"
+    r"прерва\w*|замолч\w*|поклони\w*|сжал\w*|разжал\w*|опустил\w*|приподня\w*|"
+    r"пальц\w*|кист[ьи]\w*|плеч\w*|голос\w*|интонац\w*|чакр\w*|"
+    r"отложил\w*|придвин\w*|встал\w*|сел\w*|подош\w*|помедл\w*|"
+    r"пауза\w*|сглот\w*|побледн\w*|покрасн\w*|отд[её]рн\w*)\b", re.I
+)
+HAND_REVEAL = re.compile(
+    r"\b(?:снял[аи]?|снима(?:ю|ет|л[аи]?))\s+(?:\w+\s+){0,3}(?:котэ|перчатк\w*)\b", re.I
+)
+ROOT_CUE = re.compile(r"\b(?:древовид\w*|ветв\w*|разветв\w*|корн\w*)\b", re.I)
+BLACK_CUE = re.compile(r"\b(?:ч[её]рн\w*|угольн\w*|угольно-ч[её]рн\w*)\b", re.I)
+
+
+def sensory_review_notes(turn, present=None):
+    """Diagnostic prompts, not automatic claims about intent, quality or anatomy."""
+    if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    if hot.turn_number(turn["id"]) < SENSORY_PRIORITY_FROM:
+        return []
+    scene = (turn.get("d") or {}).get("scene") or {}
+    actors = scene.get("present")
+    if actors is None:
+        actors = present or ()
+    if not (set(actors) - {"shiki", "nemera"}):
+        return []
+    gm = turn.get("gm", "")
+    prose = "\n".join(line for line in gm.splitlines()
+                      if line.strip() and not line.lstrip().startswith(
+                          ("#", "**", "—", "–", "-", ">", "<", "[")))
+    notes = []
+    if not REACTION_CUE.search(prose):
+        notes.append("Описания/Сангэнган: при людях не найден явный наблюдаемый "
+                     "человеческий сигнал в повествовании; проверь реакции, "
+                     "физиологию, микродвижения, чакру и поступки вместо перечня предметов.")
+    # Only flag an actual narrated reveal, not a player's unsuccessful attempt.
+    if HAND_REVEAL.search(prose) and not (ROOT_CUE.search(prose) and BLACK_CUE.search(prose)):
+        notes.append("Описания/Сангэнган: сняты котэ/перчатки при людях; проверь, "
+                     "видит ли свидетель впервые чёрные древовидные линии открытой кожи "
+                     "и показана ли уместная реакция. Не повторяй уже увиденное без повода.")
+    return notes
 
 
 CHECKLIST = (
@@ -206,6 +258,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
         errors.append("Запиши актуальный состав d.scene.present, не наследуй молча.")
     gm = turn["gm"]
     errors.extend(description_errors(turn))
+    cues.extend(sensory_review_notes(turn, packet.get("present")))
     errors.extend(cognition.inspect(packet, turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
@@ -278,7 +331,7 @@ def postcheck(turn):
         return []
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))
-    errors = description_errors(turn)
+    errors = description_errors(turn) + sensory_review_notes(turn)
     if speech and len(speech.split()) >= 4 and speech not in lines:
         errors.append("Предпроверка: дословная речь Шики не найдена под его подписью; сверить исходный текст.")
     return errors
