@@ -159,3 +159,44 @@ class DescriptionGateTest(unittest.TestCase):
         self.assertTrue(any("180" in x for x in preflight.description_errors(t)))
         t["gm"] = "\n\n".join([narration] * 4)
         self.assertEqual(preflight.description_errors(t), [])
+
+
+class SensoryPriorityTest(unittest.TestCase):
+    def scene(self, gm, **extra):
+        return draft(id="s19.text.064", gm=gm,
+                     d={"scene": {"present": ["shiki", "seina"]}}, **extra)
+
+    def test_rule_is_in_generated_preflight(self):
+        for phrase in ("приоритет их наблюдаемым физиологии", "микродвижениям",
+                       "предметы — по значимости", "чёрные древовидные линии"):
+            self.assertIn(phrase, preflight.RULE)
+        self.assertIn("≥180", preflight.RULE)
+
+    def test_object_inventory_flags_review(self):
+        t = self.scene("На столе лежали книги, инструменты и листы бумаги.")
+        self.assertTrue(any("человеческий сигнал" in x
+                            for x in preflight.sensory_review_notes(t)))
+        self.assertTrue(any("человеческий сигнал" in x
+                            for x in preflight.postcheck(t)))
+
+    def test_concrete_reaction_is_not_flagged(self):
+        t = self.scene("Сэйна замолчала. Её зрачки сузились, а пальцы перестали двигаться.")
+        self.assertEqual(preflight.sensory_review_notes(t), [])
+
+    def test_reveal_requires_review_without_visible_pattern(self):
+        t = self.scene("Шики снял перчатки. Сэйна замерла.")
+        self.assertTrue(any("древовидные линии" in x
+                            for x in preflight.sensory_review_notes(t)))
+        t["gm"] += "\nНа его пальцах были видны чёрные древовидные линии."
+        self.assertEqual(preflight.sensory_review_notes(t), [])
+
+    def test_no_retroactive_or_solitary_or_ooc_warnings(self):
+        t = self.scene("Шики снял котэ.")
+        t["id"] = "s19.text.063"
+        self.assertEqual(preflight.sensory_review_notes(t), [])
+        t["id"] = "s19.text.064"
+        t["d"]["scene"]["present"] = ["shiki"]
+        self.assertEqual(preflight.sensory_review_notes(t), [])
+        t["d"]["scene"]["present"] = ["seina"]
+        t["kind"] = "ooc"
+        self.assertEqual(preflight.sensory_review_notes(t), [])
