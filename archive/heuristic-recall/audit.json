@@ -1,8 +1,8 @@
 {
-  "documents": 3820,
+  "documents": 3821,
   "generic_probe_count": 19,
   "generic_probe_hit_at_10": 18,
-  "groups": 21,
+  "groups": 20,
   "indexed_sessions": [
     1,
     2,
@@ -29,125 +29,125 @@
     "Source recall is not semantic entailment or NPC witnessed knowledge",
     "Benchmark is warmed local file/cache timing, not remote GitHub network latency"
   ],
-  "load_ms": 164.27,
+  "load_ms": 192.18,
   "probes": [
     {
-      "query_ms": 124.9,
+      "query_ms": 150.63,
       "query_terms": 1,
       "session": 1,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.1,
+      "query_ms": 150.17,
       "query_terms": 1,
       "session": 2,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 124.7,
+      "query_ms": 151.59,
       "query_terms": 1,
       "session": 3,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 135.11,
+      "query_ms": 162.5,
       "query_terms": 1,
       "session": 4,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 223.81,
+      "query_ms": 254.71,
       "query_terms": 1,
       "session": 5,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 124.71,
+      "query_ms": 153.37,
       "query_terms": 1,
       "session": 6,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 124.06,
+      "query_ms": 150.02,
       "query_terms": 1,
       "session": 7,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 128.34,
+      "query_ms": 153.77,
       "query_terms": 1,
       "session": 8,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.61,
+      "query_ms": 148.26,
       "query_terms": 1,
       "session": 9,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 129.32,
+      "query_ms": 154.44,
       "query_terms": 1,
       "session": 10,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.1,
+      "query_ms": 147.99,
       "query_terms": 1,
       "session": 11,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 124.06,
+      "query_ms": 149.36,
       "query_terms": 1,
       "session": 12,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.39,
+      "query_ms": 149.16,
       "query_terms": 1,
       "session": 13,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.75,
+      "query_ms": 151.45,
       "query_terms": 1,
       "session": 14,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.97,
+      "query_ms": 164.87,
       "query_terms": 1,
       "session": 15,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 125.0,
+      "query_ms": 154.51,
       "query_terms": 1,
       "session": 16,
       "source_hit_at_10": false
     },
     {
-      "query_ms": 124.33,
+      "query_ms": 148.39,
       "query_terms": 1,
       "session": 17,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 123.37,
+      "query_ms": 158.39,
       "query_terms": 1,
       "session": 18,
       "source_hit_at_10": true
     },
     {
-      "query_ms": 125.06,
+      "query_ms": 157.87,
       "query_terms": 1,
       "session": 19,
       "source_hit_at_10": true
     }
   ],
   "schema": "npr-recall-audit/1",
-  "shards": 126,
+  "shards": 125,
   "source_coverage_ok": true,
   "source_sessions": [
     1,
@@ -171,6 +171,6 @@
     19
   ],
   "unindexed_source_sessions": [],
-  "warm_query_median_ms": 124.33,
-  "warm_query_p95_ms": 223.81
+  "warm_query_median_ms": 151.59,
+  "warm_query_p95_ms": 254.71
 }
