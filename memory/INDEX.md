@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s19.text.051`
+# Карта мира NPR · на ходе `s19.text.052`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,6 +7,7 @@
 
 ## Персонажи (276)
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina` · в сцене
+- Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro` · в сцене
 - Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao` · в сцене
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
 - Тиё — сопровождающая каравана «Северный тростник» · `npc/chiyo`
@@ -76,7 +77,6 @@
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Старший пограничник Конохи — Шиноби в форме Листа, дежурит у каменного моста. · `npc/fire_west_border_senior`
 - Хаясэ Рэн — генин, напарник (на 1283, экзамен) · `npc/ren`
-- Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Итикисимахимэ — Женщина в длинном светлом одеянии, волосы собраны высоко, н… · `npc/ryuchido_gate_woman`
 - Какудзу — Акацуки, нукенин Такигакуре · `npc/kakuzu`
@@ -290,7 +290,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (126)
+## Вещи (127)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
@@ -401,6 +401,7 @@
 - `shiki_private_line_gaara_plate` · `items/shiki_private_line_gaara_plate`
 - `shiki_private_line_kiri_plate` · `items/shiki_private_line_kiri_plate`
 - `shiki_s17_report_folder` · `items/shiki_s17_report_folder`
+- `shiki_seina_coin_s19` · `items/shiki_seina_coin_s19`
 - `shiki_shelter_hiraishin_mark_s17` · `items/shiki_shelter_hiraishin_mark_s17`
 - `shiki_spare_coin_s18` · `items/shiki_spare_coin_s18`
 - `shiki_spare_communication_plate` · `items/shiki_spare_communication_plate`
