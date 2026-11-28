@@ -49,8 +49,11 @@ def reconcile_shiki(state_dir, hot, source_root=None):
     if config.get("schema") != "npr-source-state-fixes/1":
         return []
     changed = []
-    shiki = hot.get("shiki") or {}
     for fix in config.get("fixes") or []:
+        section = fix.get("section", "shiki")
+        if section not in ("shiki", "scene"):
+            continue
+        shiki = hot.get(section) or {}
         if (hot.get("cursor") or {}).get("id") != fix["cursor"]:
             continue
         if not all(shiki.get(key) == value for key, value in fix["expected"].items()):
