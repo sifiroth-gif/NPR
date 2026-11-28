@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.141: Сирамэ (`npc/shirame`), линия `shiki_promise_nemera`, план сюжета, поправки игрока: 1
 - s18.text.140: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s18.text.139: Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Ао (`npc/ao`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.138: Коюки (`npc/western_nest_young_courier`)
@@ -60,4 +61,3 @@
 - s18.text.084: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`), Шиноби Песка (`npc/suna_night_gate_guard`), Тёдзи Акимичи (`npc/choji`)
 - s18.text.083: Гаара (`npc/gaara`), Коюки (`npc/western_nest_young_courier`), Шикамару Нара (`npc/shikamaru`), Асума Сарутоби (`npc/asuma`)
 - s18.text.082: Шиноби Песка (`npc/suna_night_gate_guard`), Коюки (`npc/western_nest_young_courier`), Гаара (`npc/gaara`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
-- s18.text.081: Шиноби Песка (`npc/suna_night_gate_guard`), Коюки (`npc/western_nest_young_courier`)

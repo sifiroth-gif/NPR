@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s18.text.140",
+  "cursor": "s18.text.141",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -525,6 +525,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s18.text.141:0": {
+      "aliases": [
+        "canon:s18.text.141:0",
+        "Исправление s18.text.140: реплика Сирамэ «И Кабуто просил передать тебе, что готов исполнить своё обещание. То, которое касается имени Немеры» отменена после проверки первоисточник"
+      ],
+      "facts": [],
+      "id": "canon:s18.text.141:0",
+      "kind": "canon",
+      "label": "Исправление s18.text.140: реплика Сирамэ «И Кабуто просил передать тебе, что готов исполнить своё обещание. То, которое касается имени Немеры» отменена после проверки первоисточник",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s18.text.141"
       ]
     },
     "captive_guard": {
@@ -3868,8 +3884,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -3913,8 +3928,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s18.text.140"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5934,7 +5948,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 244,
+      "mention_count": 245,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -5942,13 +5956,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-14T13:21:00",
-          "excerpt": "Да #мастеру: найди точные слова о том что бы Орочимару не использовал змей насильственно и вставь их в прямую речь шики# <text color=\"secondary\" size=\"xs\">Пятница, 14 мая 1287 года · 13:21</text> ### Конохагакуре. Подземный",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.018"
         },
         {
           "at": "0010-05-14T13:22:00",
@@ -5963,6 +5970,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.140"
+        },
+        {
+          "at": "0010-05-16T17:55:00",
+          "excerpt": "одвижным, затем она приблизилась и спокойно коснулась мордой его открытых пальцев. После пережитого в лаборатории Орочимару она больше не пыталась определить, где заканчивается знакомый ей лекарь и начинается то существо, которое прежде жило отдельно от него. ",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.141"
         }
       ],
       "projections": [
@@ -13285,7 +13299,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s18.text.140",
+        "s18.text.141",
         "s17.text.066",
         "s17.text.120",
         "s17.text.121",
@@ -21469,7 +21483,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 107,
+      "mention_count": 108,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -21477,13 +21491,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-13T11:38:00",
-          "excerpt": "Орочимару жив, а Сирамэ, она помогает Орочимару связаться со старым .....другом <text color=\"secondary\" size=\"xs\">Четверг, 13 мая 1287 года · 11:38</text> **Мугами Шики:** — Орочимару жив, а Сирам",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.121"
         },
         {
           "at": "0010-05-14T17:54:00",
@@ -21498,12 +21505,19 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.140"
+        },
+        {
+          "at": "0010-05-16T17:55:00",
+          "excerpt": "Хорошо Сирамэ. Пусть встречаются, спасибо. Кстати, хочешь с нами в страну воды? <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 17:55</text> ### Страна Рек. Убежище Шик",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.141"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s18.text.140",
+          "seen": "s18.text.141",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -21516,7 +21530,8 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s18.text.141"
       ]
     },
     "shiranami": {
@@ -22654,13 +22669,9 @@
       "label": "shiki promise nemera",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "state": "Сирамэ передала вопрос Кабуто; он подтвердил прежнее знание имени и обещал остальное рассказать лично."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "s15.text.004"
+        "s18.text.141"
       ]
     },
     "thread:shiki_underground_career": {
@@ -23041,14 +23052,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 171,
+      "mention_count": 172,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -23056,13 +23066,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-16T12:38:00",
-          "excerpt": "могу переместиться только к печатям, но теперь я одну там оставил. Это пространственное перемещение Коюки <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 12:38</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Нет, на такие расстояния я ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.138"
         },
         {
           "at": "0010-05-16T17:48:00",
@@ -23077,11 +23080,18 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.140"
+        },
+        {
+          "at": "0010-05-16T17:55:00",
+          "excerpt": "го тела ещё лежали на нижних ступенях лестницы. **Сирамэ:** — В Страну Воды? Зачем ты туда собрался? **Коюки:** — Его пригласила Мидзукагэ! Мы поплывём на корабле. Сирамэ повернулась к молодой змейке. Та заметно оживилась и принялась ползать вокруг старшей, пе",
+          "source": "archive/session-018-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s18.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s18.text.140",
+          "seen": "s18.text.141",
           "state": "Наблюдала лечение, передала благодарность и вопрос тёмной змеи."
         },
         {
@@ -23090,8 +23100,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s18.text.140"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -23633,5 +23642,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1775
+  "source_turns_indexed": 1776
 }
