@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.073",
+  "cursor": "s19.text.074",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.073:0": {
+    "canon:s19.text.074:0": {
       "aliases": [
-        "canon:s19.text.073:0",
-        "s19.text.073: раненый после лечения самостоятельно встал и направился к выходу, сохраняется нарушение координации, эвакуация не подтверждена. Источник чакры обнаружен Шики в распре"
+        "canon:s19.text.074:0",
+        "s19.text.074: неизвестный назвался Хирано Дзюном, бывшим чунином Травы, пятый год без протектора. Слова о перекрытии коллектора не подтверждены. Наблюдаемы давнее поражение ног, ме"
       ],
       "facts": [],
-      "id": "canon:s19.text.073:0",
+      "id": "canon:s19.text.074:0",
       "kind": "canon",
-      "label": "s19.text.073: раненый после лечения самостоятельно встал и направился к выходу, сохраняется нарушение координации, эвакуация не подтверждена. Источник чакры обнаружен Шики в распре",
+      "label": "s19.text.074: неизвестный назвался Хирано Дзюном, бывшим чунином Травы, пятый год без протектора. Слова о перекрытии коллектора не подтверждены. Наблюдаемы давнее поражение ног, ме",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.073"
+        "s19.text.074"
       ]
     },
     "captive_guard": {
@@ -903,27 +903,35 @@
     "collector_controller_s19": {
       "aliases": [
         "collector controller s19",
-        "Неизвестный в коллекторе"
+        "Хирано Дзюн"
       ],
       "facts": [],
       "id": "collector_controller_s19",
       "kind": "npc",
-      "label": "Неизвестный в коллекторе",
-      "mention_count": 0,
-      "mentions": [],
+      "label": "Хирано Дзюн",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "уре **Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повисли на стене. Оста",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
+        }
+      ],
       "projections": [
         {
-          "seen": "s19.text.073",
-          "state": "Сидит в распределительной камере, держит нити правой кистью; левая движется к груди, конструкции направлены к проходу."
+          "seen": "s19.text.074",
+          "state": "Поднялся на механических опорах и начал отход к боковому тоннелю, сохраняет часть управляемых конструкций в боевом положении."
         },
         {
-          "state": "Сидит в распределительной камере, держит нити правой кистью; левая движется к груди, конструкции направлены к проходу."
+          "state": "Поднялся на механических опорах и начал отход к боковому тоннелю, сохраняет часть управляемых конструкций в боевом положении."
         }
       ],
       "sources": [
         "recovery/cast/collector_controller_s19.json",
         "recovery/HOT.json",
-        "s19.text.073"
+        "s19.text.074"
       ]
     },
     "contract_1184_docs": {
@@ -1105,7 +1113,7 @@
       "id": "dzyun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1113,13 +1121,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-22T17:24:00",
-          "excerpt": "приподнял руку на прощание. **Сэйдзи:** — Если будете в храме, спросите меня. Я часто вожу туда припасы. Дзюн продолжал разгружать повозку, время от времени поглядывая вслед удаляющемуся отшельнику. *** <text color=\"secondary\" size=\"xs\">13:16</text> Широкая до",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.115"
         },
         {
           "at": "0010-04-23T16:48:00",
@@ -1134,6 +1135,13 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.167"
+        },
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повисли на стене. Остальные ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
         }
       ],
       "projections": [
@@ -1664,7 +1672,7 @@
       "id": "fire_temple_travel_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1672,13 +1680,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-22T17:24:00",
-          "excerpt": "приподнял руку на прощание. **Сэйдзи:** — Если будете в храме, спросите меня. Я часто вожу туда припасы. Дзюн продолжал разгружать повозку, время от времени поглядывая вслед удаляющемуся отшельнику. *** <text color=\"secondary\" size=\"xs\">13:16</text> Широкая до",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.115"
         },
         {
           "at": "0010-04-23T16:48:00",
@@ -1693,6 +1694,13 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.167"
+        },
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повисли на стене. Остальные ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
         }
       ],
       "projections": [
@@ -2332,7 +2340,7 @@
       "id": "haru_brother_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -2340,13 +2348,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0010-04-22T17:24:00",
-          "excerpt": "приподнял руку на прощание. **Сэйдзи:** — Если будете в храме, спросите меня. Я часто вожу туда припасы. Дзюн продолжал разгружать повозку, время от времени поглядывая вслед удаляющемуся отшельнику. *** <text color=\"secondary\" size=\"xs\">13:16</text> Широкая до",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.115"
         },
         {
           "at": "0010-04-23T16:48:00",
@@ -2361,6 +2362,13 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.167"
+        },
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повисли на стене. Остальные ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
         }
       ],
       "projections": [
@@ -2435,7 +2443,7 @@
       "id": "hirano",
       "kind": "npc",
       "label": "Хирано",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0006-09-22T21:18:52",
@@ -2443,13 +2451,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.106"
-        },
-        {
-          "at": "0010-03-12T18:11:00",
-          "excerpt": "ержал паузу. **Аракава Дзюн:** — В известных мне документах согласования шли через Центральное управление, людей Хирано и снабженческие подразделения. Международные отправки утверждались на этом уровне. Подписи главы под соглашением с «Кэйсин» я не видел. Он ч",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.016"
         },
         {
           "at": "0010-03-12T20:14:00",
@@ -2464,6 +2465,13 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.020"
+        },
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "уре **Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повисли на стене. Оста",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
         }
       ],
       "projections": [
@@ -3772,7 +3780,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 147,
+      "mention_count": 148,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -3780,13 +3788,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-20T19:07:28",
-          "excerpt": "нтом. Ему удалось лишь ухватиться за край плаща. Заметив неподвижность напарника, он резко окликнул его. **Неизвестный:** — Эй! Сбрось гендзюцу! Ответа не последовало. Взгляд младшего оставался устремлённым на Шики. Влажные от пота пальцы сохраняли прежнее пол",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.167"
         },
         {
           "at": "0010-05-20T19:24:00",
@@ -3801,6 +3802,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.073"
+        },
+        {
+          "at": "0010-05-22T08:50:30",
+          "excerpt": "коллектор Кусагакуре **Мугами Шики:** — Вижу и я нункенин. Ты кто? У мужчины дрогнула нижняя губа. **Неизвестный:** — Хирано Дзюн. Когда-то чунин Травы. Он опустил левую руку. Часть управляющих нитей ослабла, и две сегментированные конструкции неподвижно повис",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.074"
         }
       ],
       "projections": [
@@ -8318,6 +8326,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.074",
         "s19.text.073"
       ]
     },
@@ -24664,5 +24673,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1868
+  "source_turns_indexed": 1869
 }
