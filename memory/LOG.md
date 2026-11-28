@@ -59,4 +59,3 @@
 - s18.text.160: Коюки (`npc/western_nest_young_courier`), Портовый чиновник (`npc/fire_port_official`)
 - s18.text.159: Ао (`npc/ao`)
 - s18.text.158: Ао (`npc/ao`), Коюки (`npc/western_nest_young_courier`), Цунадэ (`npc/tsunade`), вещь `kiri_sample_research_report`, вещь `kiri_guest_house_keys`
-- s18.text.157: Ао (`npc/ao`), Эбидзо (`npc/ebizo`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`)
