@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.025",
+  "cursor": "s19.text.026",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.025",
+          "seen": "s19.text.026",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.025"
+        "s19.text.026"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T10:20:00",
-          "excerpt": "ыв приказа. Не приостановление, не временное исключение. Прекращение розыска. **Ао:** — Будет исполнено. Тёдзюро подошёл к столу. **Тёдзюро:** — Мидзукагэ-сама, разрешите один вопрос? Получив её согласие, молодой мечник повернулся к Шики. Он говорил заметно ос",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.015"
         },
         {
           "at": "0010-05-21T10:22:00",
@@ -855,6 +848,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.017"
+        },
+        {
+          "at": "0010-05-21T11:02:00",
+          "excerpt": "значенных встреч появились новые отметки. **Мэй:** — До часа дня я освобожу кабинет. Подготовку хранилища Тёдзюро сможет проконтролировать без тебя. Само уничтожение проведёшь после процедуры. Ао поднялся и снял жилет. Аккуратно сложил его на соседнем кресле в",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.026"
         }
       ],
       "projections": [
@@ -17547,7 +17547,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.025",
+        "s19.text.026",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17565,7 +17565,8 @@
         "s19.text.021",
         "s19.text.022",
         "s19.text.023",
-        "s19.text.024"
+        "s19.text.024",
+        "s19.text.025"
       ]
     },
     "place:d3745c6077f59194": {
@@ -23284,7 +23285,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.025",
+          "seen": "s19.text.026",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23294,7 +23295,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.025"
+        "s19.text.026"
       ]
     },
     "tetsu": {
@@ -24380,5 +24381,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1828
+  "source_turns_indexed": 1829
 }
