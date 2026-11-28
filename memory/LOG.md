@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.042: поправки игрока: 1
 - s19.text.041: Тиё (`npc/chiyo`)
 - s19.text.040: Служащий западной почты (`npc/west_siran_mail_clerk`), поправки игрока: 1
 - s19.text.039: Начальник исследовательского отдела (`npc/kiri_research_chief`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s18.text.154: Коюки (`npc/western_nest_young_courier`)
 - s18.text.153: Матрос (`npc/matros`), Коюки (`npc/western_nest_young_courier`)
 - s18.text.152: Коюки (`npc/western_nest_young_courier`)
-- s18.text.150: Рыбак (`npc/rybak`), вещь `shiki_cigarette_pack`, вещь `shiki_lighter`
