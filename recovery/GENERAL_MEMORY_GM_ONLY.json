@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.086",
+  "cursor": "s19.text.087",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.086:0": {
+    "canon:s19.text.087:0": {
       "aliases": [
-        "canon:s19.text.086:0",
-        "s19.text.086: прямая поправка игрока — Сангэнган состоит из ВМШ, Риннегана и Тенсейгана, а не отдельного Бьякугана. Бьякуган существовал как промежуточная стадия интеграции 21.05, "
+        "canon:s19.text.087:0",
+        "s19.text.087: прямая поправка игрока — выраженная напряжённая периорбитальная сосудистая сеть Сангэнгана (вокруг глаз и на висках) остаётся постоянной морфологической особенностью,"
       ],
       "facts": [],
-      "id": "canon:s19.text.086:0",
+      "id": "canon:s19.text.087:0",
       "kind": "canon",
-      "label": "s19.text.086: прямая поправка игрока — Сангэнган состоит из ВМШ, Риннегана и Тенсейгана, а не отдельного Бьякугана. Бьякуган существовал как промежуточная стадия интеграции 21.05, ",
+      "label": "s19.text.087: прямая поправка игрока — выраженная напряжённая периорбитальная сосудистая сеть Сангэнгана (вокруг глаз и на висках) остаётся постоянной морфологической особенностью,",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.086"
+        "s19.text.087"
       ]
     },
     "captive_guard": {
@@ -11006,7 +11006,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.086",
+        "s19.text.087",
         "s15.text.193",
         "s15.text.194",
         "s15.text.195",
@@ -22534,7 +22534,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -22542,13 +22542,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:16:00",
-          "excerpt": "бится вся ваша чакра. Наруто хотел возразить, однако встретился взглядом с Цунадэ и передумал. После их ухода Шизунэ собрала документы операции. Хокагэ откинулась на спинку кресла, провожая взглядом закрывшуюся дверь. На её лице проступили признаки накопившейс",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.084"
         },
         {
           "at": "0010-05-22T09:16:40",
@@ -22563,11 +22556,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.086"
+        },
+        {
+          "at": "0010-05-22T09:20:00",
+          "excerpt": "ала, какое значение имели физические метки для техники Четвёртого Хокагэ. **Цунадэ:** — По воспоминанию… Шизунэ перестала собирать документы. Её взгляд переместился на металлическую пластину, хранившуюся у Цунадэ. Она сопоставила слова Шики с его недавним приб",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.087"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.086",
+          "seen": "s19.text.087",
           "state": "Вручила подписанный допуск, организован проводник."
         },
         {
@@ -22577,7 +22577,7 @@
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s19.text.086"
+        "s19.text.087"
       ]
     },
     "signalshchik": {
@@ -23703,7 +23703,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 165,
+      "mention_count": 166,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -23711,13 +23711,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T09:16:00",
-          "excerpt": "редупреди Сакуру. Завтра нам понадобится вся ваша чакра. Наруто хотел возразить, однако встретился взглядом с Цунадэ и передумал. После их ухода Шизунэ собрала документы операции. Хокагэ откинулась на спинку кресла, провожая взглядом закрывшуюся дверь. На её л",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.084"
         },
         {
           "at": "0010-05-22T09:16:40",
@@ -23732,11 +23725,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.086"
+        },
+        {
+          "at": "0010-05-22T09:20:00",
+          "excerpt": "меститься без метки а по воспоминанию. В связи с этим, хоть это и опасно я хотел бы поговорить с Хьюга. Цунадэ резко подняла голову. На мгновение её внимание полностью переключилось с анатомических особенностей глаз Шики на описанный результат пространственног",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.087"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.086",
+          "seen": "s19.text.087",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -23746,7 +23746,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s19.text.086"
+        "s19.text.087"
       ]
     },
     "unknown_masked_prisoner": {
@@ -24685,5 +24685,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1881
+  "source_turns_indexed": 1882
 }
