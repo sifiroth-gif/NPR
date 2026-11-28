@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.036",
+  "cursor": "s19.text.037",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,13 +153,19 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.029",
+          "seen": "s19.text.037",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
+          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
+        },
+        {
+          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json"
+        "recovery/cast/ao.json",
+        "recovery/HOT.json",
+        "s19.text.037"
       ]
     },
     "arai_mitiko": {
@@ -525,6 +531,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s19.text.037:0": {
+      "aliases": [
+        "canon:s19.text.037:0",
+        "s19.text.037: прямая поправка игрока — итоговый резерв после интеграции 5/600 вместо 388; тяжёлая временная слабость, сознание сохранено. Деактивация невозможна, попытка неудачна. "
+      ],
+      "facts": [],
+      "id": "canon:s19.text.037:0",
+      "kind": "canon",
+      "label": "s19.text.037: прямая поправка игрока — итоговый резерв после интеграции 5/600 вместо 388; тяжёлая временная слабость, сознание сохранено. Деактивация невозможна, попытка неудачна. ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.037"
       ]
     },
     "captive_guard": {
@@ -4110,7 +4132,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4149,12 +4172,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.012",
+          "seen": "s19.text.037",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s19.text.037"
       ]
     },
     "kiri_training_hall_key_s19": {
@@ -15687,7 +15711,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.036",
+        "s19.text.037",
         "s19.text.030",
         "s19.text.031"
       ]
@@ -23285,7 +23309,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -23325,7 +23350,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.036",
+          "seen": "s19.text.037",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23334,7 +23359,8 @@
       ],
       "sources": [
         "recovery/cast/terumi_mei.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.037"
       ]
     },
     "tetsu": {
@@ -24427,5 +24453,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1834
+  "source_turns_indexed": 1835
 }
