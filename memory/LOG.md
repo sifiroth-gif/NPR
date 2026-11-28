@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.068: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s19.text.067: Кирисава Сэйна (`npc/seina`), вещь `shiki_light_kote_s16`, поправки игрока: 1
 - s19.text.066: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), поправки игрока: 1
 - s19.text.065: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s19.text.011: Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Тёдзюро (`npc/chojuro`)
 - s19.text.010: Ао (`npc/ao`), Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), вещь `shiki_kiri_coin_s19`
 - s19.text.009: Начальник исследовательского отдела (`npc/kiri_research_chief`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Тёдзюро (`npc/chojuro`)
-- s19.text.008: Тёдзюро (`npc/chojuro`), Тэруми Мэй (`npc/terumi_mei`), Начальник исследовательского отдела (`npc/kiri_research_chief`), Ао (`npc/ao`), Шиноби Песка (`npc/suna_night_gate_guard`), Начальник караула (`npc/suna_mark_courtyard_guard_chief`)
