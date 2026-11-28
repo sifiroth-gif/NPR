@@ -248,6 +248,7 @@
 - Кусагакуре, Управление безопасности · `places/kusagakure-upravlenie-bezopasnosti` · 1 ход(ов), s02–s02
 - Кусагакуре, Управление оперативной службы · `places/kusagakure-upravlenie-operativnoy-sluzhby` · 1 ход(ов), s02–s02
 - Кусагакуре, В-7 · `places/kusagakure-v-7` · 1 ход(ов), s06–s06
+- Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 1 ход(ов), s19–s19
 - Кусагакуре, Внутренний двор исследовательского корпуса № 3 · `places/kusagakure-vnutrenniy-dvor-issledovatelskogo-korpusa-n-3` · 1 ход(ов), s02–s02
 - Кусагакуре, внутри дома Магами Шики · `places/kusagakure-vnutri-doma-magami-shiki` · 1 ход(ов), s04–s04
 - Кусагакуре, Восточная хозяйственная калитка школы · `places/kusagakure-vostochnaya-khozyaystvennaya-kalitka-shkoly` · 1 ход(ов), s03–s03
