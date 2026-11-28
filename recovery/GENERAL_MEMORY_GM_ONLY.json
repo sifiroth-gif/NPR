@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.015",
+  "cursor": "s19.text.016",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,7 +153,7 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.015",
+          "seen": "s19.text.016",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         },
@@ -165,7 +165,7 @@
       "sources": [
         "recovery/cast/ao.json",
         "recovery/HOT.json",
-        "s19.text.015"
+        "s19.text.016"
       ]
     },
     "arai_mitiko": {
@@ -826,7 +826,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -834,13 +834,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0010-05-21T10:10:00",
-          "excerpt": "сть Мэй остановилась над бумагой. С её кончика сорвалась капля чернил, оставив небольшое чёрное пятно. Тёдзюро посмотрел на Шики. После увиденного несколько минут назад исчезновения слова о возможности убивать уже не могли восприниматься им как обычное предост",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.013"
         },
         {
           "at": "0010-05-21T10:19:00",
@@ -855,12 +848,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.015"
+        },
+        {
+          "at": "0010-05-21T10:22:00",
+          "excerpt": "Тёдзюро-сан давайте поступим так #достаю монету и протягиваю ему# вы прикопаете ее у ворот. Я могу перемещаться только к печатям, а следовательно появлюсь у ворот и караульные меня",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.016"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s19.text.015",
+          "seen": "s19.text.016",
           "voice": "Вежливый, слегка смущённый."
         },
         {
@@ -870,7 +870,7 @@
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s19.text.015"
+        "s19.text.016"
       ]
     },
     "clinic_assistant": {
@@ -893,23 +893,6 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
-      ]
-    },
-    "clock:kiri_sample_agreement_expiry_s16": {
-      "aliases": [
-        "clock:kiri sample agreement expiry s16",
-        "kiri sample agreement expiry s16",
-        "kiri_sample_agreement_expiry_s16"
-      ],
-      "facts": [],
-      "id": "clock:kiri_sample_agreement_expiry_s16",
-      "kind": "clock",
-      "label": "kiri sample agreement expiry s16",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s19.text.015"
       ]
     },
     "contract_1184_docs": {
@@ -17569,7 +17552,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.015",
+        "s19.text.016",
         "s19.text.007",
         "s19.text.008",
         "s19.text.009",
@@ -17577,7 +17560,8 @@
         "s19.text.011",
         "s19.text.012",
         "s19.text.013",
-        "s19.text.014"
+        "s19.text.014",
+        "s19.text.015"
       ]
     },
     "place:d3745c6077f59194": {
@@ -21761,13 +21745,35 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "chojuro",
           "since": "s19.text.010",
-          "turn": "s19.text.010"
+          "turn": "s19.text.016"
         }
       ],
       "sources": [
-        "s19.text.010"
+        "s19.text.016"
+      ]
+    },
+    "shiki_kiri_emergency_coin": {
+      "aliases": [
+        "shiki kiri emergency coin",
+        "Экстренная монета Хирайшина для Мэй"
+      ],
+      "facts": [],
+      "id": "shiki_kiri_emergency_coin",
+      "kind": "item",
+      "label": "Экстренная монета Хирайшина для Мэй",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "terumi_mei",
+          "since": "s19.text.016",
+          "turn": "s19.text.016"
+        }
+      ],
+      "sources": [
+        "s19.text.016"
       ]
     },
     "shiki_light_kote_s16": {
@@ -23274,7 +23280,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.015",
+          "seen": "s19.text.016",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
         {
@@ -23284,7 +23290,7 @@
       "sources": [
         "recovery/cast/terumi_mei.json",
         "recovery/HOT.json",
-        "s19.text.015"
+        "s19.text.016"
       ]
     },
     "tetsu": {
@@ -24349,9 +24355,9 @@
     },
     {
       "from": "shiki_kiri_coin_s19",
-      "source": "s19.text.010",
+      "source": "s19.text.016",
       "status": "projected",
-      "to": "shiki",
+      "to": "chojuro",
       "type": "held_by"
     },
     {
@@ -24360,8 +24366,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_kiri_emergency_coin",
+      "source": "s19.text.016",
+      "status": "projected",
+      "to": "terumi_mei",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1818
+  "source_turns_indexed": 1819
 }

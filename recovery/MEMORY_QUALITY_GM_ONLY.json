@@ -4,18 +4,19 @@
     "terumi_mei",
     "ao",
     "place:d3735f04be22c2af",
-    "kiri_guest_order"
+    "kiri_guest_order",
+    "shiki_kiri_coin_s19",
+    "shiki_kiri_emergency_coin"
   ],
-  "cursor": "s19.text.015",
+  "cursor": "s19.text.016",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1446,
+  "focus_bytes": 2095,
   "index_entities": 966,
-  "index_source_records": 1818,
-  "indexed_cursor": "s19.text.015",
+  "index_source_records": 1819,
+  "indexed_cursor": "s19.text.016",
   "kinds": {
-    "clock": 1,
     "entity": 1,
-    "item": 56,
+    "item": 57,
     "npc": 235,
     "place": 671,
     "thread": 2
@@ -27,12 +28,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "clock:kiri_sample_agreement_expiry_s16",
-      "kind": "clock"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -485,9 +480,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
