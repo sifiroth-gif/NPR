@@ -2356,28 +2356,6 @@
         "recovery/cast/hidan.json"
       ]
     },
-    "hiraishin_mark_suna_courtyard": {
-      "aliases": [
-        "hiraishin mark suna courtyard",
-        "Физическая метка Хирайшина в Сунагакуре"
-      ],
-      "facts": [],
-      "id": "hiraishin_mark_suna_courtyard",
-      "kind": "item",
-      "label": "Физическая метка Хирайшина в Сунагакуре",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "suna_mark_courtyard_guard_chief",
-          "since": "s18.text.095",
-          "turn": "s18.text.095"
-        }
-      ],
-      "sources": [
-        "s18.text.095"
-      ]
-    },
     "hirano": {
       "aliases": [
         "hirano",
@@ -3795,10 +3773,14 @@
         {
           "seen": "s18.text.168",
           "state": "Под зрительным гендзюцу, произвольные движения остановлены, витальные функции сохранены."
+        },
+        {
+          "state": "Под зрительным гендзюцу, произвольные движения остановлены, витальные функции сохранены."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
+        "recovery/HOT.json",
         "s18.text.168"
       ]
     },
@@ -21046,28 +21028,6 @@
         "recovery/cast/sasori.json"
       ]
     },
-    "sasori_puppet_body": {
-      "aliases": [
-        "sasori puppet body",
-        "Кукольное тело Сасори"
-      ],
-      "facts": [],
-      "id": "sasori_puppet_body",
-      "kind": "item",
-      "label": "Кукольное тело Сасори",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "kankuro",
-          "since": "s18.text.097",
-          "turn": "s18.text.097"
-        }
-      ],
-      "sources": [
-        "s18.text.097"
-      ]
-    },
     "sasuke": {
       "aliases": [
         "sasuke",
@@ -24081,20 +24041,6 @@
       "source": "s18.text.091",
       "status": "projected",
       "to": "gaara",
-      "type": "held_by"
-    },
-    {
-      "from": "hiraishin_mark_suna_courtyard",
-      "source": "s18.text.095",
-      "status": "projected",
-      "to": "suna_mark_courtyard_guard_chief",
-      "type": "held_by"
-    },
-    {
-      "from": "sasori_puppet_body",
-      "source": "s18.text.097",
-      "status": "projected",
-      "to": "kankuro",
       "type": "held_by"
     },
     {
