@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.004",
+  "cursor": "s19.text.006",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -153,14 +153,18 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.004",
+          "seen": "s19.text.006",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
+          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
+        },
+        {
+          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
         "recovery/cast/ao.json",
-        "s19.text.004"
+        "recovery/HOT.json"
       ]
     },
     "arai_mitiko": {
@@ -433,8 +437,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/asuma.json",
-        "s19.text.004"
+        "recovery/cast/asuma.json"
       ]
     },
     "baki": {
@@ -810,8 +813,42 @@
         }
       ],
       "sources": [
-        "recovery/cast/choji.json",
-        "s19.text.004"
+        "recovery/cast/choji.json"
+      ]
+    },
+    "chojuro": {
+      "aliases": [
+        "chojuro",
+        "Тёдзюро"
+      ],
+      "facts": [],
+      "id": "chojuro",
+      "kind": "npc",
+      "label": "Тёдзюро",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-21T09:52:00",
+          "excerpt": "— Мидзукагэ-сама уже готова принять вас. Он посмотрел на Шики и несколько смущённо поклонился. **Ао:** — Мугами-сан, это Тёдзюро. Молодой мечник поправил очки. **Тёдзюро:** — Рад знакомству. Из-за закрытых дверей доносились приглушённые мужские голоса. Один из",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.006"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Шиноби Киригакуре при Мидзукагэ.",
+          "seen": "s19.text.006",
+          "voice": "Вежливый, слегка смущённый."
+        },
+        {
+          "role": "Шиноби Киригакуре при Мидзукагэ."
+        }
+      ],
+      "sources": [
+        "recovery/cast/chojuro.json",
+        "recovery/HOT.json",
+        "s19.text.006"
       ]
     },
     "clinic_assistant": {
@@ -1973,7 +2010,7 @@
       ],
       "projections": [
         {
-          "seen": "s18.text.093",
+          "seen": "s19.text.005",
           "state": "Шики сообщил о своей неопределённости относительно мотивов помощи Наруто, предположении об охоте Акацуки, двух гипотезах о преследовании Кири ради интегрированных генов; Гаара не принял версии за факты, не стал задерживать Шики, попрощался, оставив в силе прик"
         }
       ],
@@ -3739,13 +3776,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.004",
-          "state": "Без сознания, вынесен на носилках под охраной Ао; госпитализация ещё не подтверждена."
+          "seen": "s19.text.006",
+          "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor.json",
-        "s19.text.004"
+        "s19.text.006"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -3791,13 +3828,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.004",
-          "state": "Гендзюцу снято, в сознании, руки связаны; покинул дом под охраной, испуган."
+          "seen": "s19.text.006",
+          "state": "По сообщению Ао, ночью дал показания; их проверяют."
         }
       ],
       "sources": [
         "recovery/cast/kiri_guest_visitor_second.json",
-        "s19.text.004"
+        "s19.text.006"
       ]
     },
     "kiri_hunter_man": {
@@ -9621,7 +9658,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.004",
         "s18.text.160",
         "s18.text.161",
         "s18.text.162",
@@ -9633,7 +9669,9 @@
         "s18.text.168",
         "s19.text.001",
         "s19.text.002",
-        "s19.text.003"
+        "s19.text.003",
+        "s19.text.004",
+        "s19.text.005"
       ]
     },
     "place:44808f5d62a4d9a8": {
@@ -14321,6 +14359,26 @@
       "projections": [],
       "sources": [
         "s06.text.030"
+      ]
+    },
+    "place:9613d6010e37b7ba": {
+      "aliases": [
+        "place:9613d6010e37b7ba",
+        "Страна Воды, Киригакуре, резиденция Мидзукагэ, коридор перед залом переговоров",
+        "Страна Воды",
+        "Киригакуре",
+        "резиденция Мидзукагэ",
+        "коридор перед залом переговоров"
+      ],
+      "facts": [],
+      "id": "place:9613d6010e37b7ba",
+      "kind": "place",
+      "label": "Страна Воды, Киригакуре, резиденция Мидзукагэ, коридор перед залом переговоров",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.006"
       ]
     },
     "place:962be2353e9396b1": {
@@ -21470,8 +21528,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json",
-        "s19.text.004"
+        "recovery/cast/shikamaru.json"
       ]
     },
     "shiki_arm_wraps": {
@@ -24101,5 +24158,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1807
+  "source_turns_indexed": 1809
 }
