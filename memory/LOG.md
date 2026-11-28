@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s18.text.161: Коюки (`npc/western_nest_young_courier`), Канкуро (`npc/kankuro`), Сирамэ (`npc/shirame`)
 - s18.text.160: Коюки (`npc/western_nest_young_courier`), Портовый чиновник (`npc/fire_port_official`)
 - s18.text.159: Ао (`npc/ao`)
 - s18.text.158: Ао (`npc/ao`), Коюки (`npc/western_nest_young_courier`), Цунадэ (`npc/tsunade`), вещь `kiri_sample_research_report`, вещь `kiri_guest_house_keys`
@@ -60,4 +61,3 @@
 - s18.text.104: Канкуро (`npc/kankuro`)
 - s18.text.103: Канкуро (`npc/kankuro`)
 - s18.text.102: Канкуро (`npc/kankuro`)
-- s18.text.101: поправки игрока: 1
