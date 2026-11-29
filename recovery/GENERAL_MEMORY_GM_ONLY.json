@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.133",
+  "cursor": "s20.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,22 +623,6 @@
       ],
       "sources": [
         "s09.text.067"
-      ]
-    },
-    "canon:s19.text.133:0": {
-      "aliases": [
-        "canon:s19.text.133:0",
-        "s19.133: Орочимару сказал, что встреча саннинов прошла без попытки убить друг друга. Шики надел маску, капюшон и котэ, добрался быстрым обычным ходом к указанному на карте убежищу "
-      ],
-      "facts": [],
-      "id": "canon:s19.text.133:0",
-      "kind": "canon",
-      "label": "s19.133: Орочимару сказал, что встреча саннинов прошла без попытки убить друг друга. Шики надел маску, капюшон и котэ, добрался быстрым обычным ходом к указанному на карте убежищу ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s19.text.133"
       ]
     },
     "captive_guard": {
@@ -2485,11 +2469,12 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.115"
+          "seen": "s20.text.001"
         }
       ],
       "sources": [
-        "recovery/cast/hiashi.json"
+        "recovery/cast/hiashi.json",
+        "s20.text.001"
       ]
     },
     "hidan": {
@@ -2885,7 +2870,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2893,13 +2878,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-21T10:39:00",
-          "excerpt": "ого из листов сохранилась выцветшая печать подразделения, которого уже не существовало. **Мугами Шики:** — Итачи Учиха. Длинные чёрные волосы, Шаринган, перечёркнутый протектор Конохи. Кисамэ — выходец из Тумана, синеватая кожа, жаброподобные отметины на лице,",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.019"
         },
         {
           "at": "0010-05-23T09:19:00",
@@ -2914,17 +2892,23 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.133"
+        },
+        {
+          "at": "0010-05-23T12:08:30",
+          "excerpt": "от сидящего внутри человека, но для Сангэнгана оставались различимы его тело, разветвления чакропроводящей системы и движения грудной клетки. Лицо, принадлежавшее Итачи Учиха, сохраняло почти неподвижное выражение. Под закрытыми веками едва заметно двигались г",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.133"
+          "seen": "s20.text.001"
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s19.text.133"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -16989,6 +16973,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.001",
         "s19.text.133"
       ]
     },
@@ -25117,5 +25102,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1928
+  "source_turns_indexed": 1929
 }
