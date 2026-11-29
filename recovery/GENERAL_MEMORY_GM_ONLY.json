@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.004",
+  "cursor": "s21.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2969,7 +2969,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 75,
+      "mention_count": 76,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2977,13 +2977,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-27T06:35:00",
-          "excerpt": "вспомогательной мускулатуры. Он положил листы на свободный край стола, отдельно от медицинских записей. **Итачи Учиха:** — Вчера я попросил Аоду передать Саске, что начал лечение. Теперь всё зависит от того, захочет ли он ответить. Взяв верхний лист, Итачи про",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.001"
         },
         {
           "at": "0010-05-27T10:10:00",
@@ -2998,20 +2991,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.003"
+        },
+        {
+          "at": "0010-05-27T17:50:00",
+          "excerpt": ". Теперь никаких самостоятельных изменений дозировки. Даже если тебе покажется, что болезнь отступила. **Итачи Учиха:** — Договорились. ## 11:10. Начало индукционной терапии После контрольного обследования Шики установил периферический венозный доступ и начал ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.004",
-          "state": "Масса 58 кг. Выслушал объяснение почечного поражения и лечебный протокол; согласился начать. День рождения 9 июня подтверждён репликой."
+          "seen": "s21.text.005",
+          "state": "Первую инфузию перенёс с кратким разрешившимся ознобом. Согласен с режимом приёма, хочет самостоятельно вручить письмо Саске."
         },
         {
-          "state": "Масса 58 кг. Выслушал объяснение почечного поражения и лечебный протокол; согласился начать. День рождения 9 июня подтверждён репликой."
+          "state": "Первую инфузию перенёс с кратким разрешившимся ознобом. Согласен с режимом приёма, хочет самостоятельно вручить письмо Саске."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.005"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3029,11 +3030,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.131",
-          "turn": "s20.text.132"
+          "turn": "s21.text.005"
         }
       ],
       "sources": [
-        "s20.text.132"
+        "s21.text.005"
       ]
     },
     "itachi_lab_results_s20": {
@@ -3095,11 +3096,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.054",
-          "turn": "s20.text.055"
+          "turn": "s21.text.005"
         }
       ],
       "sources": [
-        "s20.text.055"
+        "s21.text.005"
       ]
     },
     "itachi_old_medicine_case_s20": {
@@ -3160,11 +3161,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s20.text.142"
+          "turn": "s21.text.005"
         }
       ],
       "sources": [
-        "s20.text.142"
+        "s21.text.005"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -3190,11 +3191,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s21.text.003"
+          "turn": "s21.text.005"
         }
       ],
       "sources": [
-        "s21.text.003"
+        "s21.text.005"
       ]
     },
     "iwashi": {
@@ -19590,7 +19591,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.004",
+        "s21.text.005",
         "s20.text.142",
         "s20.text.143",
         "s20.text.144",
@@ -23004,7 +23005,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 47,
+      "mention_count": 48,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -23012,13 +23013,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-04-22T06:45:00",
-          "excerpt": "рекращении внутреннего розыска остановилась. Вернулась к началу документа, проверила подписи и печать. **Кирисава Сэйна:** — Взаимное ненападение… С одним человеком. Она продолжила чтение. Особенно долго задержалась на положении о медицинской практике. Губы её",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.108"
         },
         {
           "at": "0010-04-22T11:38:00",
@@ -23033,16 +23027,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.141"
+        },
+        {
+          "at": "0010-05-27T17:50:00",
+          "excerpt": "какое-нибудь занятие. Не могу же я всё это время лежать здесь. Он потянулся за одеждой. В этот момент на столе ожил коммуникатор. **Кирисава Сэйна:** — Шики, ты на связи? Поставщик привёз авакопан. Прежде чем оформлять покупку, решила уточнить, нужен ли он теб",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.178",
-          "state": "Вернулась в свой кабинет после визита в убежище."
+          "seen": "s21.text.005",
+          "state": "Связалась с Шики: поставщик доставил авакопан, покупку ещё не оформляла."
+        },
+        {
+          "state": "Связалась с Шики: поставщик доставил авакопан, покупку ещё не оформляла."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "recovery/HOT.json",
+        "s21.text.005"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -24050,7 +24056,8 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища"
+        "Безымянный обитатель святилища",
+        "shrine_dweller_s20"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24060,12 +24067,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.174",
+          "seen": "s21.text.005",
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json"
+        "recovery/cast/shrine_dweller_s20.json",
+        "s21.text.005"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25267,12 +25275,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.180",
+          "seen": "s21.text.005",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s21.text.005"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26106,7 +26115,7 @@
     },
     {
       "from": "itachi_medicine_s20",
-      "source": "s20.text.055",
+      "source": "s21.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26127,7 +26136,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s21.text.003",
+      "source": "s21.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26169,7 +26178,7 @@
     },
     {
       "from": "itachi_induction_meds_s20",
-      "source": "s20.text.132",
+      "source": "s21.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26183,7 +26192,7 @@
     },
     {
       "from": "itachi_rituximab_s20",
-      "source": "s20.text.142",
+      "source": "s21.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26232,5 +26241,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2106
+  "source_turns_indexed": 2107
 }

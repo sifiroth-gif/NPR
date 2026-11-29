@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.005: Итачи Учиха (`npc/itachi`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Цунадэ (`npc/tsunade`), Кирисава Сэйна (`npc/seina`), вещь `itachi_rituximab_s20`, вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_treatment_protocol_s20`, план сюжета
 - s21.text.004: поправки игрока: 1
 - s21.text.003: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.002: Итачи Учиха (`npc/itachi`), вещь `itachi_letter_sasuke_s21`, вещь `itachi_lab_results_s20`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.130: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`)
 - s20.text.129: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s20.text.128: Кирисава Сэйна (`npc/seina`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), поправки игрока: 1
-- s20.text.127: Минаги Дзэн (`npc/minagi_zen`), вещь `shiki_minagi_marker_s20`, поправки игрока: 3
