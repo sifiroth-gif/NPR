@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.161",
+  "cursor": "s20.text.162",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.161:0": {
+    "canon:s20.text.162:0": {
       "aliases": [
-        "canon:s20.text.161:0",
-        "Исправление s20.161 по прямому возражению игрока: отменены внезапное узнавание брата, имя Хисато, крик женщины и ответ «Сестра». Не связывать безымянного обитателя с существующим N"
+        "canon:s20.text.162:0",
+        "s20.162: отсутствие раннего обнаружения обитателей в сценах s20.159–161 признано недочётом ведущего, не доказательством способности скрывать чакру. Обитатели доступны сенсорике Шик"
       ],
       "facts": [],
-      "id": "canon:s20.text.161:0",
+      "id": "canon:s20.text.162:0",
       "kind": "canon",
-      "label": "Исправление s20.161 по прямому возражению игрока: отменены внезапное узнавание брата, имя Хисато, крик женщины и ответ «Сестра». Не связывать безымянного обитателя с существующим N",
+      "label": "s20.162: отсутствие раннего обнаружения обитателей в сценах s20.159–161 признано недочётом ведущего, не доказательством способности скрывать чакру. Обитатели доступны сенсорике Шик",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.161"
+        "s20.text.162"
       ]
     },
     "captive_guard": {
@@ -2496,7 +2496,8 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)"
+        "Хару (сын Мицу)",
+        "haru_rivers_child_s20"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2506,12 +2507,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.128",
+          "seen": "s20.text.162",
           "state": "Спит, температура 36,4 °C, дыхание ровное, инфузия завершена; чешуевидные участки сохраняются."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_child_s20.json"
+        "recovery/cast/haru_rivers_child_s20.json",
+        "s20.text.162"
       ]
     },
     "haru_rivers_father_s20": {
@@ -4233,7 +4235,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.161",
+          "seen": "s20.text.162",
           "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
         },
         {
@@ -17441,6 +17443,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.162",
         "s20.text.161"
       ]
     },
@@ -23753,7 +23756,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 155,
+      "mention_count": 156,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23761,13 +23764,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T13:19:00",
-          "excerpt": "го, как люди построили первые деревни. Все змеи — его дети. Она произнесла имя негромко, почти шёпотом. Сирамэ приподняла голову над травой, прислушиваясь к человеческой речи. **Старуха:** — Он не трогает тех, кто не трогает его детей. Но убивать змей весной, ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.159"
         },
         {
           "at": "0010-05-26T13:27:00",
@@ -23782,12 +23778,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.161"
+        },
+        {
+          "at": "0010-05-26T13:33:00",
+          "excerpt": "ани оставались жизнеспособными, а кровоснабжение изменённых участков не демонстрировало заметных нарушений. Сирамэ приблизилась к сидящему человеку. Тот протянул ей раскрытую ладонь, не пытаясь схватить змею. Белая посланница обнюхала его пальцы и осталась ряд",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.162"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.161",
+          "seen": "s20.text.162",
           "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23800,8 +23803,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s20.text.161"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -23908,7 +23910,8 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища"
+        "Безымянный обитатель святилища",
+        "shrine_dweller_s20"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -23918,20 +23921,19 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.161",
-          "state": "Стоит в первой пещере перед тремя другими изменёнными обитателями."
+          "seen": "s20.text.162",
+          "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.161"
+        "s20.text.162"
       ]
     },
     "shrine_elder_visitor_s20": {
       "aliases": [
         "shrine elder visitor s20",
-        "Пожилая посетительница святилища",
-        "shrine_elder_visitor_s20"
+        "Пожилая посетительница святилища"
       ],
       "facts": [],
       "id": "shrine_elder_visitor_s20",
@@ -23946,8 +23948,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_elder_visitor_s20.json",
-        "s20.text.161"
+        "recovery/cast/shrine_elder_visitor_s20.json"
       ]
     },
     "shrine_hiraishin_coin_s20": {
@@ -26070,5 +26071,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2082
+  "source_turns_indexed": 2083
 }
