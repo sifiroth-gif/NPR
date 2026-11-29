@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.006",
+  "cursor": "s21.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2969,7 +2969,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 77,
+      "mention_count": 78,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2977,13 +2977,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-27T10:45:00",
-          "excerpt": "ы, есть основания рассчитывать на существенное улучшение. Итачи опустил взгляд на собственные ладони. **Итачи Учиха:** — Значит, дело уже не только в лёгких… Он некоторое время молчал, затем раскрыл дневник и записал название заболевания. На этот раз без сокра",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.003"
         },
         {
           "at": "0010-05-27T17:50:00",
@@ -2998,17 +2991,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.006"
+        },
+        {
+          "at": "0010-05-30T10:00:00",
+          "excerpt": "обах. --- <text color=\"secondary\" size=\"xs\">Воскресенье, 30 мая 1287 года · 10:00</text> ### Медицинское крыло Итачи Учиха — динамика лечения, 27–30 мая. Креатинин 186→172 мкмоль/л; СРБ 47→29 мг/л; гемоглобин 94→93 г/л; белок/креатинин 1,4→1,2 г/г. Пульс-терап",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.007"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.006",
-          "state": "После инфузии оделся, встал, пульс умеренно участился и успокоился за полминуты; направился на кухню готовить ужин."
+          "seen": "s21.text.007",
+          "state": "30.05: три пульса MP перенёс, частично улучшена переносимость ходьбы, одышка при длительной нагрузке. Готовить и вести дневник может самостоятельно. Предлагает самостоятельно принимать таблетки при отсутствии Шики."
+        },
+        {
+          "state": "30.05: три пульса MP перенёс, частично улучшена переносимость ходьбы, одышка при длительной нагрузке. Готовить и вести дневник может самостоятельно. Предлагает самостоятельно принимать таблетки при отсутствии Шики."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "s21.text.006"
+        "recovery/HOT.json",
+        "s21.text.007"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3026,11 +3030,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.131",
-          "turn": "s21.text.005"
+          "turn": "s21.text.007"
         }
       ],
       "sources": [
-        "s21.text.005"
+        "s21.text.007"
       ]
     },
     "itachi_lab_results_s20": {
@@ -3048,11 +3052,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.182",
-          "turn": "s21.text.002"
+          "turn": "s21.text.007"
         }
       ],
       "sources": [
-        "s21.text.002"
+        "s21.text.007"
       ]
     },
     "itachi_letter_sasuke_s21": {
@@ -3092,11 +3096,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.054",
-          "turn": "s21.text.005"
+          "turn": "s21.text.007"
         }
       ],
       "sources": [
-        "s21.text.005"
+        "s21.text.007"
       ]
     },
     "itachi_old_medicine_case_s20": {
@@ -3187,11 +3191,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s21.text.005"
+          "turn": "s21.text.007"
         }
       ],
       "sources": [
-        "s21.text.005"
+        "s21.text.007"
       ]
     },
     "iwashi": {
@@ -19587,7 +19591,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.006",
+        "s21.text.007",
         "s20.text.142",
         "s20.text.143",
         "s20.text.144",
@@ -19600,7 +19604,8 @@
         "s20.text.151",
         "s20.text.152",
         "s21.text.003",
-        "s21.text.005"
+        "s21.text.005",
+        "s21.text.006"
       ]
     },
     "place:df76bfeb21c9ce15": {
@@ -23002,7 +23007,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -23010,13 +23015,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-05-25T19:20:00",
-          "excerpt": "а постепенно брала верх над первым потрясением, хотя напряжение нижней челюсти ещё сохранялось. **Сэйна:** — Я Кирисава Сэйна. Медицинский шиноби. Шики учился у меня с детства. Итачи слегка наклонил голову в знак приветствия. Его плечи опустились, но прежняя н",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.141"
         },
         {
           "at": "0010-05-27T17:50:00",
@@ -23031,21 +23029,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.006"
+        },
+        {
+          "at": "0010-05-30T10:00:00",
+          "excerpt": "### Страна Рек. Убежище Шики **Мугами Шики:** — Стабильно. Первый этап лечения начат. И спасибо. **Кирисава Сэйна:** — Хорошо. Тогда следи за ним. И сам не забывай отдыхать. Связь прервалась. Из кухни уже доносился стук ножа о разделочную доску. Итачи готовил ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.007"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.006",
-          "state": "Получила отказ от авакопана, предложила возврат поставщику и сообщить о возможных расходах. Подготовила список оборудования, предложила помощь, спросила о начале индукции."
-        },
-        {
-          "state": "Получила отказ от авакопана, предложила возврат поставщику и сообщить о возможных расходах. Подготовила список оборудования, предложила помощь, спросила о начале индукции."
+          "seen": "s21.text.007",
+          "state": "27.05 услышала от Шики, что состояние пациента стабильно и лечение начато. Завершила разговор; возврат авакопана пока не сообщён."
         }
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json",
-        "s21.text.006"
+        "s21.text.007"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23905,7 +23906,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 176,
+      "mention_count": 177,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23913,13 +23914,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-27T06:30:00",
-          "excerpt": "=\"xs\">Четверг, 27 мая 1287 года · 06:30</text> В жилом крыле послышались шаги. Итачи проснулся и направился на кухню. Сирамэ устроилась возле входа в лабораторию, где каменный пол сохранял тепло работающего оборудования. За ночь она несколько раз покидала поме",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.182"
         },
         {
           "at": "0010-05-27T06:35:00",
@@ -23934,6 +23928,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.006"
+        },
+        {
+          "at": "0010-05-30T10:00:00",
+          "excerpt": "ь. Связь прервалась. Из кухни уже доносился стук ножа о разделочную доску. Итачи готовил овощи и рыбу. Сирамэ устроилась возле входа, где нагретые воздухом камни ещё сохраняли тепло. --- <text color=\"secondary\" size=\"xs\">28–29 мая 1287 года</text> Два следующи",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.007"
         }
       ],
       "projections": [
@@ -23946,8 +23947,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s21.text.006"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -26110,7 +26110,7 @@
     },
     {
       "from": "itachi_medicine_s20",
-      "source": "s21.text.005",
+      "source": "s21.text.007",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26131,7 +26131,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s21.text.005",
+      "source": "s21.text.007",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26173,7 +26173,7 @@
     },
     {
       "from": "itachi_induction_meds_s20",
-      "source": "s21.text.005",
+      "source": "s21.text.007",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26222,7 +26222,7 @@
     },
     {
       "from": "itachi_lab_results_s20",
-      "source": "s21.text.002",
+      "source": "s21.text.007",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26236,5 +26236,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2108
+  "source_turns_indexed": 2109
 }
