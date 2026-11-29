@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.083",
+  "cursor": "s20.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.084:0": {
+      "aliases": [
+        "canon:s20.text.084:0",
+        "s20.084: со слов неизвестной посетительницы, её восьмилетний сын пропал ночью около 15.05, дверь была открыта, утром сандалия найдена у ручья; муж собирал змей с другими мужчинами "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.084:0",
+      "kind": "canon",
+      "label": "s20.084: со слов неизвестной посетительницы, её восьмилетний сын пропал ночью около 15.05, дверь была открыта, утром сандалия найдена у ручья; муж собирал змей с другими мужчинами ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.084"
       ]
     },
     "captive_guard": {
@@ -9440,7 +9456,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.083",
+        "s20.text.084",
         "s16.text.094",
         "s16.text.095",
         "s16.text.096",
@@ -21819,7 +21835,7 @@
       "id": "ryuchi_west_elder",
       "kind": "npc",
       "label": "Старая змея",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0010-03-04T07:30:00",
@@ -21827,13 +21843,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.042"
-        },
-        {
-          "at": "0010-05-24T17:38:00",
-          "excerpt": "святилище **Мугами Шики:** — Скажи ей, что да, но не всех удалось спасти. Сирамэ передала его слова. Старая змея медленно опустила голову на камень. Некоторое время она оставалась неподвижной, лишь изредка пробуя языком вечерний воздух. Затем ответила. **Сирам",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.080"
         },
         {
           "at": "0010-05-24T17:44:00",
@@ -21848,6 +21857,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.082"
+        },
+        {
+          "at": "0010-05-24T17:47:00",
+          "excerpt": "с другими мужчинами. Продавал их лекарям. Они нашли здесь кладки. Я не знала, что он приходил именно сюда. Старая змея при звуке её голоса скрылась между камнями. Сирамэ осталась возле Шики, внимательно слушая рассказ. **Незнакомка:** — Бабушка всегда говорила",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.084"
         }
       ],
       "projections": [
@@ -23220,7 +23236,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 127,
+      "mention_count": 128,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23228,13 +23244,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-24T17:38:00",
-          "excerpt": "> ### Страна Рек. Древнее святилище **Мугами Шики:** — Скажи ей, что да, но не всех удалось спасти. Сирамэ передала его слова. Старая змея медленно опустила голову на камень. Некоторое время она оставалась неподвижной, лишь изредка пробуя языком вечерний возду",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.080"
         },
         {
           "at": "0010-05-24T17:44:00",
@@ -23249,25 +23258,27 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.082"
+        },
+        {
+          "at": "0010-05-24T17:47:00",
+          "excerpt": "сь кладки. Я не знала, что он приходил именно сюда. Старая змея при звуке её голоса скрылась между камнями. Сирамэ осталась возле Шики, внимательно слушая рассказ. **Незнакомка:** — Бабушка всегда говорила, что нельзя убивать змей в этом ущелье. Особенно весно",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.084"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.083",
+          "seen": "s20.text.084",
           "state": "Во дворе за изваянием, сопровождает Шики и старшую.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Во дворе за изваянием, сопровождает Шики и старшую.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "s20.text.084"
       ]
     },
     "shiranami": {
@@ -25492,5 +25503,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2005
+  "source_turns_indexed": 2006
 }
