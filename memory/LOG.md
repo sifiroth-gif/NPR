@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.020: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.019: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.018: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), поправки игрока: 1
 - s21.text.017: Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s20.text.145: Кирисава Сэйна (`npc/seina`)
 - s20.text.144: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`)
 - s20.text.143: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
-- s20.text.142: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), вещь `itachi_rituximab_s20`, поправки игрока: 1
