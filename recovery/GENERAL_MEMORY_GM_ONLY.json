@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.169",
+  "cursor": "s20.text.170",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.169:0": {
+    "canon:s20.text.170:0": {
       "aliases": [
-        "canon:s20.text.169:0",
-        "s20.169: игрок требует обыгрывать хтоническую энергию и влияние в лавкрафтовском регистре (оговорка «хроническую»). При контакте с Йигом по согласию Шики впервые испытал нечакровый"
+        "canon:s20.text.170:0",
+        "s20.170: Йиг знает имя Мугами Шики. Его сравнение Шики с местом соприкосновения миров — интерпретация, не доказанная новая механика. Йиг предложил встречу Хару на поверхности до су"
       ],
       "facts": [],
-      "id": "canon:s20.text.169:0",
+      "id": "canon:s20.text.170:0",
       "kind": "canon",
-      "label": "s20.169: игрок требует обыгрывать хтоническую энергию и влияние в лавкрафтовском регистре (оговорка «хроническую»). При контакте с Йигом по согласию Шики впервые испытал нечакровый",
+      "label": "s20.170: Йиг знает имя Мугами Шики. Его сравнение Шики с местом соприкосновения миров — интерпретация, не доказанная новая механика. Йиг предложил встречу Хару на поверхности до су",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.169"
+        "s20.text.170"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T13:57:00",
-          "excerpt": "ерез край каменного сосуда. **Йиг:** — Ты желаешь, чтобы он остался человеком? **Ход Шики.** Йиг связал изменение Хару с разрушением кладок его отцом, назвал превращение принятием в свои дети, предсказал изменения образа жизни и спросил, желает ли Шики сохрани",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.164"
         },
         {
           "at": "0010-05-26T13:59:00",
@@ -2430,6 +2423,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.166"
+        },
+        {
+          "at": "0010-05-26T14:15:00",
+          "excerpt": "мальчика будет решено. **Ход Шики.** Йиг узнал имя Шики, изложил собственное понимание его природы, предложил встретить Хару наверху до сумерек и разрешил Шики последующие визиты.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.170"
         }
       ],
       "projections": [
@@ -4200,7 +4200,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 151,
+      "mention_count": 152,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -4208,13 +4208,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-25T16:32:00",
-          "excerpt": "ителей торгового дома и присвоении груза. Заказчик требует подтверждения личности. Допускается захват живым. **Неизвестный отступник из Киригакурэ**, предположительно специалист по Суйтону — 18 млн рё. Захват живым. Личность не установлена. Имеются показания о",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.123"
         },
         {
           "at": "0010-05-26T13:27:00",
@@ -4229,6 +4222,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.161"
+        },
+        {
+          "at": "0010-05-26T14:15:00",
+          "excerpt": "ревнего изображения на стене. На нём человек стоял среди извивающихся тел, держа над головой сосуд. За его спиной неизвестный резчик изобразил ещё одну фигуру, значительно превосходившую человека размерами. Её лицо отсутствовало: поверхность камня на этом учас",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.170"
         }
       ],
       "projections": [
@@ -17437,7 +17437,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.169",
+        "s20.text.170",
         "s20.text.161",
         "s20.text.162",
         "s20.text.163",
@@ -17445,7 +17445,8 @@
         "s20.text.165",
         "s20.text.166",
         "s20.text.167",
-        "s20.text.168"
+        "s20.text.168",
+        "s20.text.169"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -23757,7 +23758,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 162,
+      "mention_count": 163,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23765,13 +23766,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T14:06:00",
-          "excerpt": "че, чем принадлежат ему люди. Уничтожение тела и прекращение существования для нас не обязательно одно и то же. Сирамэ подползла ближе к ногам Шики. При последних словах Йига она приподняла голову и замерла. Чешуйчатый мужчина возле кладок перестал перекладыва",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.167"
         },
         {
           "at": "0010-05-26T14:09:00",
@@ -23786,20 +23780,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.169"
+        },
+        {
+          "at": "0010-05-26T14:15:00",
+          "excerpt": "ринадлежат земле. Пещере, источнику, лесу, могиле. Он поднял голову. **Йиг:** — Ты носишь такое место в себе. Сирамэ медленно повернулась к Шики. Её язык на мгновение показался между сомкнутыми челюстями. Она не приближалась к Йигу, хотя прежде свободно переме",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.170"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.169",
+          "seen": "s20.text.170",
           "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s20.text.169"
+        "recovery/HOT.json",
+        "s20.text.170"
       ]
     },
     "shiranami": {
@@ -23906,8 +23913,7 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища",
-        "shrine_dweller_s20"
+        "Безымянный обитатель святилища"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -23922,8 +23928,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.169"
+        "recovery/cast/shrine_dweller_s20.json"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25620,7 +25625,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.169",
+          "seen": "s20.text.170",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -25630,7 +25635,7 @@
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s20.text.169"
+        "s20.text.170"
       ]
     },
     "zhaba": {
@@ -26093,5 +26098,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2090
+  "source_turns_indexed": 2091
 }

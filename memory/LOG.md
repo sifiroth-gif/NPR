@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.170: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.169: Йиг (`npc/yig`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.168: Йиг (`npc/yig`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.167: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.113: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Сирамэ (`npc/shirame`)
 - s20.text.112: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Сирамэ (`npc/shirame`)
 - s20.text.111: поправки игрока: 1
-- s20.text.110: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Сирамэ (`npc/shirame`), поправки игрока: 1
