@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s20.text.172",
+ "cursor": "s20.text.173",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s20.text.170",
-   "kind": "review",
-   "text": "Описания: только 7 содержательных абзацев, 147 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
-  },
   {
    "turn": "s20.text.171",
    "kind": "cognition",
@@ -25,13 +20,38 @@
   },
   {
    "turn": "s20.text.172",
-   "kind": "will",
-   "text": "«Хару» появляется уже 8 раз, а воли у него нет: задай d.cast.haru.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
-  },
-  {
-   "turn": "s20.text.172",
    "kind": "read",
    "text": "«Хару» вернулся в сцену, а его страница `npc/haru` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/haru.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "cognition",
+   "text": "yig: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "drift",
+   "text": "haru_rivers_child_s20: psyche.decides переписана без why"
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "drift",
+   "text": "haru_rivers_child_s20: psyche.deep_fear переписана без why"
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "drift",
+   "text": "haru_rivers_child_s20: psyche.boundary переписана без why"
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "will",
+   "text": "«Йиг» появляется уже 10 раз, а воли у него нет: задай d.cast.yig.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+  },
+  {
+   "turn": "s20.text.173",
+   "kind": "will",
+   "text": "«Хару» появляется уже 9 раз, а воли у него нет: задай d.cast.haru.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
