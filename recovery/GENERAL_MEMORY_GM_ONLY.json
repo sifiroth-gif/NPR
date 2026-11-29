@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.153",
+  "cursor": "s20.text.154",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -581,22 +581,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s20.text.153:0": {
-      "aliases": [
-        "canon:s20.text.153:0",
-        "s20.153: Сэйна осмотрела внутреннюю жилую и хозяйственную часть убежища по приглашению Шики. Географические ориентиры, выходы, карты и адрес не раскрыты; местоположение ей неизвест"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.153:0",
-      "kind": "canon",
-      "label": "s20.153: Сэйна осмотрела внутреннюю жилую и хозяйственную часть убежища по приглашению Шики. Географические ориентиры, выходы, карты и адрес не раскрыты; местоположение ей неизвест",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.153"
       ]
     },
     "captive_guard": {
@@ -9424,6 +9408,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.154",
         "s20.text.116",
         "s20.text.140",
         "s20.text.141"
@@ -13056,7 +13041,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.153",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13071,7 +13055,8 @@
         "s20.text.072",
         "s20.text.073",
         "s20.text.074",
-        "s20.text.075"
+        "s20.text.075",
+        "s20.text.153"
       ]
     },
     "place:6f129332a8747c06": {
@@ -22725,7 +22710,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.153",
+          "seen": "s20.text.154",
           "state": "Впервые прибыла в убежище Шики, видела Итачи без представления."
         },
         {
@@ -22735,7 +22720,7 @@
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s20.text.153"
+        "s20.text.154"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25901,5 +25886,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2074
+  "source_turns_indexed": 2075
 }
