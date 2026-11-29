@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.005",
+  "cursor": "s21.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2969,7 +2969,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2977,13 +2977,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-27T10:10:00",
-          "excerpt": "на сложенном письме, провёл большим пальцем по сгибу бумаги и убрал его во внутренний карман одежды. **Итачи Учиха:** — Буду рад, если ты окажешься прав. Следующие несколько часов Шики посвятил лабораторным исследованиям. Мерное вращение центрифуги сменялось щ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.002"
         },
         {
           "at": "0010-05-27T10:45:00",
@@ -2998,21 +2991,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.005"
+        },
+        {
+          "at": "0010-05-27T17:54:00",
+          "excerpt": "е положение. Через полминуты пульс постепенно успокоился. Итачи направился к выходу, прихватив дневник. **Итачи Учиха:** — Пойду приготовлю ужин. Если понадоблюсь, я на кухне. Из нижней части убежища донеслось негромкое шуршание. Природная сенсорика Шики разли",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.005",
-          "state": "Первую инфузию перенёс с кратким разрешившимся ознобом. Согласен с режимом приёма, хочет самостоятельно вручить письмо Саске."
-        },
-        {
-          "state": "Первую инфузию перенёс с кратким разрешившимся ознобом. Согласен с режимом приёма, хочет самостоятельно вручить письмо Саске."
+          "seen": "s21.text.006",
+          "state": "После инфузии оделся, встал, пульс умеренно участился и успокоился за полминуты; направился на кухню готовить ужин."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s21.text.005"
+        "s21.text.006"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -19591,7 +19587,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.005",
+        "s21.text.006",
         "s20.text.142",
         "s20.text.143",
         "s20.text.144",
@@ -19603,7 +19599,8 @@
         "s20.text.150",
         "s20.text.151",
         "s20.text.152",
-        "s21.text.003"
+        "s21.text.003",
+        "s21.text.005"
       ]
     },
     "place:df76bfeb21c9ce15": {
@@ -23005,7 +23002,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -23013,13 +23010,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-04-22T11:38:00",
-          "excerpt": "ики:** — Да, а теперь мне всё же нужно двигаться в Страну Огня. До скорого, учитель. Сэйна кивнула. **Кирисава Сэйна:** — До скорого, ученик. Она осталась стоять возле открытой двери клиники. За её спиной виднелись стеллажи с лекарственными препаратами, старые",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.109"
         },
         {
           "at": "0010-05-25T19:20:00",
@@ -23034,21 +23024,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.005"
+        },
+        {
+          "at": "0010-05-27T17:54:00",
+          "excerpt": "о секунд отложила коммуникатор; послышался её приглушённый разговор с кем-то из сотрудников клиники. **Кирисава Сэйна:** — Не торопись платить. Поставка согласована, но накладную я ещё не подписала. Попробуем вернуть препарат. Если возникнут расходы за доставк",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.005",
-          "state": "Связалась с Шики: поставщик доставил авакопан, покупку ещё не оформляла."
+          "seen": "s21.text.006",
+          "state": "Получила отказ от авакопана, предложила возврат поставщику и сообщить о возможных расходах. Подготовила список оборудования, предложила помощь, спросила о начале индукции."
         },
         {
-          "state": "Связалась с Шики: поставщик доставил авакопан, покупку ещё не оформляла."
+          "state": "Получила отказ от авакопана, предложила возврат поставщику и сообщить о возможных расходах. Подготовила список оборудования, предложила помощь, спросила о начале индукции."
         }
       ],
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s21.text.005"
+        "s21.text.006"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23908,7 +23905,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 175,
+      "mention_count": 176,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23916,13 +23913,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T20:51:00",
-          "excerpt": "лёные глаза следили за отростками, изгибавшимися под углами, невозможными для обычных живых конечностей. Сирамэ, напротив, уже привыкла к этому зрелищу и оставалась совершенно спокойной. Когда последний контур замкнулся, отростки исчезли, не оставив на коже ни",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.181"
         },
         {
           "at": "0010-05-27T06:30:00",
@@ -23937,19 +23927,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.001"
+        },
+        {
+          "at": "0010-05-27T17:54:00",
+          "excerpt": "е. Природная сенсорика Шики различала движение нескольких змей возле подземного ручья. Среди них находилась Сирамэ, возвращавшаяся из нижних пещер. Сэйна вновь взяла коммуникатор. По её голосу было слышно, что рабочий день в клинике подходит к концу. **Кирисав",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.006"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.001",
-          "state": "Направилась к подземному ручью для осмотра мест кладок.",
+          "seen": "s21.text.006",
+          "state": "Возвращается из нижних пещер после осмотра мест у ручья.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s21.text.006"
       ]
     },
     "shiranami": {
@@ -24056,8 +24054,7 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища",
-        "shrine_dweller_s20"
+        "Безымянный обитатель святилища"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24072,8 +24069,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json",
-        "s21.text.005"
+        "recovery/cast/shrine_dweller_s20.json"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25280,8 +25276,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s21.text.005"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26241,5 +26236,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2107
+  "source_turns_indexed": 2108
 }
