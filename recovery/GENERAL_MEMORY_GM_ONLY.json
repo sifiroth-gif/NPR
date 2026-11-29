@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.158",
+  "cursor": "s20.text.159",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -613,36 +613,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.158:0": {
+    "canon:s20.text.159:0": {
       "aliases": [
-        "canon:s20.text.158:0",
-        "s20.158: повторная настойчивая прямая директива игрока — ускорить игровое время, не дробить бытовые действия, повторное лечение, дорогу и ожидание на отдельные ходы, объединять их "
+        "canon:s20.text.159:0",
+        "s20.159: по свидетельству пожилой посетительницы, её бабушка называла Отца змей Йигом. Старший брат посетительницы пропал приблизительно в 1244 году, вернулся через месяц с изменён"
       ],
       "facts": [],
-      "id": "canon:s20.text.158:0",
+      "id": "canon:s20.text.159:0",
       "kind": "canon",
-      "label": "s20.158: повторная настойчивая прямая директива игрока — ускорить игровое время, не дробить бытовые действия, повторное лечение, дорогу и ожидание на отдельные ходы, объединять их ",
+      "label": "s20.159: по свидетельству пожилой посетительницы, её бабушка называла Отца змей Йигом. Старший брат посетительницы пропал приблизительно в 1244 году, вернулся через месяц с изменён",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.158"
-      ]
-    },
-    "canon:s20.text.158:1": {
-      "aliases": [
-        "canon:s20.text.158:1",
-        "26.05: проведён третий цикл прежних восстановительных процедур Итачи; индукция ещё не начата. У святилища обнаружена пожилая посетительница, лично оставляющая молоко; её имя и исто"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.158:1",
-      "kind": "canon",
-      "label": "26.05: проведён третий цикл прежних восстановительных процедур Итачи; индукция ещё не начата. У святилища обнаружена пожилая посетительница, лично оставляющая молоко; её имя и исто",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.158"
+        "s20.text.159"
       ]
     },
     "captive_guard": {
@@ -3010,8 +2994,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "s20.text.158"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5209,7 +5192,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.158",
+          "seen": "s20.text.159",
           "state": "Покинул дом Мугами после отсрочки встречи команды."
         },
         {
@@ -19840,6 +19823,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.159",
         "s20.text.158"
       ]
     },
@@ -23721,7 +23705,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 152,
+      "mention_count": 153,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23729,13 +23713,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-25T18:47:00",
-          "excerpt": "Говори Сирамэ, что случилось? <text color=\"secondary\" size=\"xs\">Вторник, 25 мая 1287 года · 18:47</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Говори, Сирамэ. Что случилось?",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.136"
         },
         {
           "at": "0010-05-25T19:12:00",
@@ -23750,12 +23727,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.158"
+        },
+        {
+          "at": "0010-05-26T13:19:00",
+          "excerpt": "го, как люди построили первые деревни. Все змеи — его дети. Она произнесла имя негромко, почти шёпотом. Сирамэ приподняла голову над травой, прислушиваясь к человеческой речи. **Старуха:** — Он не трогает тех, кто не трогает его детей. Но убивать змей весной, ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.159"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.158",
+          "seen": "s20.text.159",
           "state": "Сопроводила Шики к святилищу после утренних процедур.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23769,7 +23753,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.158"
+        "s20.text.159"
       ]
     },
     "shiranami": {
@@ -23876,7 +23860,8 @@
     "shrine_elder_visitor_s20": {
       "aliases": [
         "shrine elder visitor s20",
-        "Пожилая посетительница святилища"
+        "Пожилая посетительница святилища",
+        "shrine_elder_visitor_s20"
       ],
       "facts": [],
       "id": "shrine_elder_visitor_s20",
@@ -23886,13 +23871,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.158",
+          "seen": "s20.text.159",
+          "state": "Оставила чашу в проходе, встретила Шики."
+        },
+        {
           "state": "Оставила чашу в проходе, встретила Шики."
         }
       ],
       "sources": [
         "recovery/cast/shrine_elder_visitor_s20.json",
-        "s20.text.158"
+        "recovery/HOT.json",
+        "s20.text.159"
       ]
     },
     "signalshchik": {
@@ -25994,5 +25983,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2079
+  "source_turns_indexed": 2080
 }
