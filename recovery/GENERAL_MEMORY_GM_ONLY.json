@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.116",
+  "cursor": "s19.text.117",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.116:0": {
+    "canon:s19.text.117:0": {
       "aliases": [
-        "canon:s19.text.116:0",
-        "s19.116: Шики пешком достиг свободной тренировочной площадки на окраине Конохи в 14:36, рядом ручей и каменистый склон. Какаши и Ямато остались у резиденции, монеты у обоих. Тренир"
+        "canon:s19.text.117:0",
+        "s19.117: Сирамэ призвана на площадку, впервые видит Сангэнган, название и происхождение не сообщены. Вспоминает своё посредничество при переговорах саннинов s17.111–114. Расход при"
       ],
       "facts": [],
-      "id": "canon:s19.text.116:0",
+      "id": "canon:s19.text.117:0",
       "kind": "canon",
-      "label": "s19.116: Шики пешком достиг свободной тренировочной площадки на окраине Конохи в 14:36, рядом ручей и каменистый склон. Какаши и Ямато остались у резиденции, монеты у обоих. Тренир",
+      "label": "s19.117: Сирамэ призвана на площадку, впервые видит Сангэнган, название и происхождение не сообщены. Вспоминает своё посредничество при переговорах саннинов s17.111–114. Расход при",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.116"
+        "s19.text.117"
       ]
     },
     "captive_guard": {
@@ -3306,8 +3306,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s19.text.116"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -11734,6 +11733,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.117",
         "s19.text.116"
       ]
     },
@@ -22644,7 +22644,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 111,
+      "mention_count": 112,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -22652,13 +22652,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-16T18:12:00",
-          "excerpt": "Хорошо Сирамэ восточная гавань страны огня, отплытие в 18:00 <text color=\"secondary\" size=\"xs\">Воскресенье, 16 мая 1287 года · 18:12</text> ### Страна Рек. Убежище Шики **Мугами Шики:**",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.142"
         },
         {
           "at": "0010-05-17T16:42:00",
@@ -22673,19 +22666,33 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.144"
+        },
+        {
+          "at": "0010-05-22T14:36:20",
+          "excerpt": "#призыа сирамэ# <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:36</text> ### Конохагакуре. Лесная тренировочная площадка Шики сложил печати Кабана, Собаки, Птицы, Обезь",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.117"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s18.text.161",
+          "seen": "s19.text.117",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s19.text.117"
       ]
     },
     "shiranami": {
@@ -24426,8 +24433,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yamato.json",
-        "s19.text.116"
+        "recovery/cast/yamato.json"
       ]
     },
     "zhaba": {
@@ -24890,5 +24896,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1911
+  "source_turns_indexed": 1912
 }
