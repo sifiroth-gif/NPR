@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.056",
+  "cursor": "s20.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s20.text.056:0": {
+    "canon:s20.text.057:0": {
       "aliases": [
-        "canon:s20.text.056:0",
-        "s20.056: начало длительного лечения назначено Шики на завтра, 24.05.1287; план ещё не составлен. Итачи добровольно предоставил открытый футляр прежних лекарств, по его словам прини"
+        "canon:s20.text.057:0",
+        "s20.057: письменный рабочий протокол лечения Итачи создан. Все семь предлагаемых чакровых техник — исследовательские гипотезы, не освоенные способности. Сроки условны, требуются пр"
       ],
       "facts": [],
-      "id": "canon:s20.text.056:0",
+      "id": "canon:s20.text.057:0",
       "kind": "canon",
-      "label": "s20.056: начало длительного лечения назначено Шики на завтра, 24.05.1287; план ещё не составлен. Итачи добровольно предоставил открытый футляр прежних лекарств, по его словам прини",
+      "label": "s20.057: письменный рабочий протокол лечения Итачи создан. Все семь предлагаемых чакровых техник — исследовательские гипотезы, не освоенные способности. Сроки условны, требуются пр",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.056"
+        "s20.text.057"
       ]
     },
     "captive_guard": {
@@ -2914,7 +2914,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 54,
+      "mention_count": 55,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2922,13 +2922,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T21:29:00",
-          "excerpt": "ой стабилизации пока не наблюдалось. Увидев количество приобретённых продуктов, Итачи приподнял бровь. **Итачи Учиха:** — Ты рассчитываешь, что Саске останется здесь надолго? Он подошёл ближе, рассматривая покупки. **Итачи Учиха:** — Помочь разобрать? --- **Ма",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.054"
         },
         {
           "at": "0010-05-23T21:43:00",
@@ -2943,21 +2936,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.056"
+        },
+        {
+          "at": "0010-05-23T22:38:00",
+          "excerpt": "Ага #начинаю писать Обработка заняла 20s ### Комплексный протокол лечения Итачи Учиха Предлагаю объединить четыре направления: фармакотерапию, медицинское ниндзюцу, экспериментальное применение Бётона для коррекции иммунитета и Шитона для удаления пато",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.056",
-          "state": "Сидит за кухонным столом, стабилен в покое; готовит ужин."
+          "seen": "s20.text.057",
+          "state": "За кухонным столом, поужинал, наблюдает за планом Шики."
         },
         {
-          "state": "Сидит за кухонным столом, стабилен в покое; готовит ужин."
+          "state": "За кухонным столом, поужинал, наблюдает за планом Шики."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.056"
+        "s20.text.057"
       ]
     },
     "itachi_medicine_s20": {
@@ -3001,6 +3001,35 @@
       ],
       "sources": [
         "recovery/cast/itachi_puppet.json"
+      ]
+    },
+    "itachi_treatment_protocol_s20": {
+      "aliases": [
+        "itachi treatment protocol s20",
+        "Комплексный протокол лечения Итачи Учиха"
+      ],
+      "facts": [],
+      "id": "itachi_treatment_protocol_s20",
+      "kind": "item",
+      "label": "Комплексный протокол лечения Итачи Учиха",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-23T22:38:00",
+          "excerpt": "Ага #начинаю писать Обработка заняла 20s ### Комплексный протокол лечения Итачи Учиха Предлагаю объединить четыре направления: фармакотерапию, медицинское ниндзюцу, экспериментальное применение Бётона для коррекции иммуните",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.057"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.057"
+        }
+      ],
+      "sources": [
+        "s20.text.057"
       ]
     },
     "iwashi": {
@@ -12808,6 +12837,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.057",
         "s20.text.056"
       ]
     },
@@ -21502,27 +21532,6 @@
         "recovery/cast/road_warden_seidzo.json"
       ]
     },
-    "rokuto_bounty_payment": {
-      "aliases": [
-        "rokuto bounty payment"
-      ],
-      "facts": [],
-      "id": "rokuto_bounty_payment",
-      "kind": "item",
-      "label": "rokuto bounty payment",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.067",
-          "turn": "s09.text.067"
-        }
-      ],
-      "sources": [
-        "s09.text.067"
-      ]
-    },
     "root_compulsory_coupling_scroll": {
       "aliases": [
         "root compulsory coupling scroll"
@@ -24995,13 +25004,6 @@
   },
   "links": [
     {
-      "from": "rokuto_bounty_payment",
-      "source": "s09.text.067",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "bounty_notices",
       "source": "s09.text.067",
       "status": "projected",
@@ -25413,8 +25415,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_treatment_protocol_s20",
+      "source": "s20.text.057",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1979
+  "source_turns_indexed": 1980
 }

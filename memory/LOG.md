@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.057: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s20.text.056: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.055: Итачи Учиха (`npc/itachi`), вещь `groceries_s20`, вещь `itachi_medicine_s20`, поправки игрока: 1
 - s20.text.054: Итачи Учиха (`npc/itachi`), Какаши Хатакэ (`npc/kakashi`), вещь `cash_1184`, вещь `groceries_s20`, вещь `itachi_medicine_s20`, вещь `treprostinil_order_s20`, вещь `refuge_refrigerator_s20`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s19.text.133: Итачи Учиха (`npc/itachi`), вещь `shiki_light_kote_s16`, поправки игрока: 1
 - s19.text.132: Орочимару (`npc/orochimaru`), поправки игрока: 1
 - s19.text.131: Орочимару (`npc/orochimaru`), Тёдзюро (`npc/chojuro`), поправки игрока: 1
-- s19.text.130: Какаши Хатакэ (`npc/kakashi`), Сай (`npc/sai`), Акамару (`npc/akamaru`), Орочимару (`npc/orochimaru`), поправки игрока: 1
