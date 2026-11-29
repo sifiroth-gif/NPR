@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.015",
+  "cursor": "s21.text.016",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -283,12 +283,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.182",
+          "seen": "s21.text.016",
           "state": "Завершил призыв, принял пластину для доставки Саске."
         }
       ],
       "sources": [
-        "recovery/cast/aoda.json"
+        "recovery/cast/aoda.json",
+        "s21.text.016"
       ]
     },
     "arai_mitiko": {
@@ -2480,7 +2481,8 @@
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья"
+        "Отец ребёнка из ущелья",
+        "haru_rivers_father_s20"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2490,12 +2492,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.177",
+          "seen": "s21.text.016",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json"
+        "recovery/cast/haru_rivers_father_s20.json",
+        "s21.text.016"
       ]
     },
     "haru_travel_funds_s20": {
@@ -3418,7 +3421,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3426,13 +3429,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T13:31:00",
-          "excerpt": "я из-за стола и теперь стоял возле раковины, задумчиво вращая флягу в руках. Карин заняла место ближе к коридору. Джуго наблюдал за Сирамэ, которая перебралась со стула на тёплый каменный выступ возле стены. При появлении Шики Суйгецу поставил флягу на стол. *",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.013"
         },
         {
           "at": "0010-05-31T13:32:00",
@@ -3447,21 +3443,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.015"
+        },
+        {
+          "at": "0010-05-31T13:36:00",
+          "excerpt": "а Шики, затем откинулась на спинку стула. **Карин Узумаки:** — Даже кровь не нужна? **Мугами Шики:** — Джуго, моё тело как таковое не превращается. Меняются гены, и только тогда, когда я сам это делаю. При этом, чтобы освоить эту способность, я штудировал гене",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.016"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.015",
-          "state": "Сел рядом с Сирамэ, предложил дать Саске время для беседы."
+          "seen": "s21.text.016",
+          "state": "Сообщил об исследованиях Орочимару, проклятых печатях и сохраняющихся приступах, попросил мнение Шики."
         },
         {
-          "state": "Сел рядом с Сирамэ, предложил дать Саске время для беседы."
+          "state": "Сообщил об исследованиях Орочимару, проклятых печатях и сохраняющихся приступах, попросил мнение Шики."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.015"
+        "s21.text.016"
       ]
     },
     "kabuto": {
@@ -3877,7 +3880,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3885,13 +3888,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T13:26:00",
-          "excerpt": "ум подземного ручья. **Суйгецу Ходзуки:** — А я-то думал, мы будем сидеть на камнях и есть сырых мышей. **Карин Узумаки:** — Тебе никто не мешает. На кухне ещё сохранялся запах приготовленного Итачи завтрака. Возле раковины сушилась вымытая посуда. На столе ст",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.012"
         },
         {
           "at": "0010-05-31T13:32:00",
@@ -3906,21 +3902,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.015"
+        },
+        {
+          "at": "0010-05-31T13:36:00",
+          "excerpt": "енно выпустила край рукава. Она несколько секунд смотрела на Шики, затем откинулась на спинку стула. **Карин Узумаки:** — Даже кровь не нужна? **Мугами Шики:** — Джуго, моё тело как таковое не превращается. Меняются гены, и только тогда, когда я сам это делаю.",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.016"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.015",
-          "state": "Села на кухне, сняла сумку, беспокоится о возможной ссоре братьев."
+          "seen": "s21.text.016",
+          "state": "Несколько успокоилась после рассказа о волосе, уточнила необходимость крови и спросила о еде."
         },
         {
-          "state": "Села на кухне, сняла сумку, беспокоится о возможной ссоре братьев."
+          "state": "Несколько успокоилась после рассказа о волосе, уточнила необходимость крови и спросила о еде."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s21.text.015"
+        "s21.text.016"
       ]
     },
     "kase": {
@@ -6862,7 +6865,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 260,
+      "mention_count": 261,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6870,13 +6873,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-23T18:25:00",
-          "excerpt": "зь меча и проверил крепление подсумка, словно готовясь к продолжению пути. **Саске Учиха:** — Сначала я найду Орочимару. Хочу услышать от него лично, что ему известно о Данзо и этих глазах. На каменном столе лежало кольцо Акацуки. Саске задержал на нём взгляд,",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.045"
         },
         {
           "at": "0010-05-24T08:51:00",
@@ -6891,6 +6887,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.013"
+        },
+        {
+          "at": "0010-05-31T13:36:00",
+          "excerpt": ". Сирамэ устроилась возле его плеча. Когда мужчина заговорил, она немного приподняла голову. **Джуго:** — Орочимару тоже изучал моё тело. Ему удалось использовать мою способность для создания проклятых печатей. Но избавить меня от приступов он так и не смог. О",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.016"
         }
       ],
       "projections": [
@@ -13380,7 +13383,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.015",
+        "s21.text.016",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13399,7 +13402,8 @@
         "s20.text.153",
         "s21.text.012",
         "s21.text.013",
-        "s21.text.014"
+        "s21.text.014",
+        "s21.text.015"
       ]
     },
     "place:6f129332a8747c06": {
@@ -23028,8 +23032,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s21.text.015"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24055,7 +24058,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 185,
+      "mention_count": 186,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24063,13 +24066,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T13:31:00",
-          "excerpt": "перь стоял возле раковины, задумчиво вращая флягу в руках. Карин заняла место ближе к коридору. Джуго наблюдал за Сирамэ, которая перебралась со стула на тёплый каменный выступ возле стены. При появлении Шики Суйгецу поставил флягу на стол. **Суйгецу Ходзуки:*",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.013"
         },
         {
           "at": "0010-05-31T13:32:00",
@@ -24084,12 +24080,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.015"
+        },
+        {
+          "at": "0010-05-31T13:36:00",
+          "excerpt": "тику, биологию, анатомию, физиологию, медицину. Джуго выслушал объяснение, положив обе ладони на колени. Сирамэ устроилась возле его плеча. Когда мужчина заговорил, она немного приподняла голову. **Джуго:** — Орочимару тоже изучал моё тело. Ему удалось использ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.016"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.015",
+          "seen": "s21.text.016",
           "state": "Перебралась со стула на каменный выступ кухни.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24102,8 +24105,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s21.text.015"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -24623,7 +24625,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24631,13 +24633,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T13:31:00",
-          "excerpt": "Я шантажом выменял у беглого архивариуса биологический материал Гэнгэцу. Суйгецу перестал улыбаться. **Суйгецу Ходзуки:** — Гэнгэцу? Второго Мидзукагэ? Шики извлёк кунай и направил его остриё в собственную ладонь. Кожа и подлежащие ткани приобрели текучесть. М",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.013"
         },
         {
           "at": "0010-05-31T13:32:00",
@@ -24652,21 +24647,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.015"
+        },
+        {
+          "at": "0010-05-31T13:36:00",
+          "excerpt": "сные кэккэй гэнкай, но уже мои, и внимание сместилось к ним. Суйгецу рассмеялся и хлопнул ладонью по столу. **Суйгецу Ходзуки:** — Самостоятельно? Без наставника? Неплохо. Но ты бросил самое интересное на половине пути! Он поднялся, снял с запястья повязку и п",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.016"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.015",
-          "state": "Удивлён рассказом о Гэнгэцу и демонстрацией; сам показал гидратацию кисти, спросил о механизме."
+          "seen": "s21.text.016",
+          "state": "Показал управляемую гидратацию целой руки и предложил начальные упражнения."
         },
         {
-          "state": "Удивлён рассказом о Гэнгэцу и демонстрацией; сам показал гидратацию кисти, спросил о механизме."
+          "state": "Показал управляемую гидратацию целой руки и предложил начальные упражнения."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.015"
+        "s21.text.016"
       ]
     },
     "sumi": {
@@ -26447,5 +26449,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2117
+  "source_turns_indexed": 2118
 }

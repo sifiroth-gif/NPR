@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.016: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Аода (`npc/aoda`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`)
 - s21.text.015: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s21.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
 - s21.text.013: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Итачи Учиха (`npc/itachi`), Цунадэ (`npc/tsunade`), Сирамэ (`npc/shirame`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.141: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.140: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.139: Кирисава Сэйна (`npc/seina`), вещь `cash_1184`, вещь `shiki_seina_coin_s19`, вещь `itachi_rituximab_s20`
-- s20.text.138: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), вещь `shiki_seina_coin_s19`, поправки игрока: 1

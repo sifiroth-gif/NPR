@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 579.33
-- at: 0010-05-31T13:34:00
+- value: 579.66
+- at: 0010-05-31T13:36:00
 - state: готов
 - why: 
 - last: turn: s21.text.014; spent: 0.5; what: Хётон: локальное замораживание воды в кружке
