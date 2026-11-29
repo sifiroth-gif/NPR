@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.130",
+  "cursor": "s20.text.131",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -180,7 +180,7 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.130",
+          "seen": "s20.text.131",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
@@ -196,8 +196,7 @@
       ],
       "sources": [
         "recovery/cast/akihiro.json",
-        "recovery/HOT.json",
-        "s20.text.130"
+        "recovery/HOT.json"
       ]
     },
     "ao": {
@@ -592,6 +591,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s20.text.131:0": {
+      "aliases": [
+        "canon:s20.text.131:0",
+        "s20.131: приобретены метилпреднизолон (16000), преднизолон (4800), циклофосфамид (32000) за 52800 рё; остаток 524200. Упаковки внешне целы, приложены инструкции и документы поставщ"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.131:0",
+      "kind": "canon",
+      "label": "s20.131: приобретены метилпреднизолон (16000), преднизолон (4800), циклофосфамид (32000) за 52800 рё; остаток 524200. Упаковки внешне целы, приложены инструкции и документы поставщ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.131"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -670,53 +685,17 @@
     },
     "cash_1184": {
       "aliases": [
-        "cash 1184",
-        "Дорожная наличность"
+        "cash 1184"
       ],
       "facts": [],
       "id": "cash_1184",
       "kind": "item",
-      "label": "Дорожная наличность",
-      "mention_count": 4,
-      "mentions": [
-        {
-          "at": "0010-05-23T06:55:00",
-          "excerpt": "двигаться вместе с нами или вести самостоятельный поиск, поддерживая связь с обеими группами? <caption>Чакра: 600/600. Дорожная наличность: 198 000 рё.</caption> **Ход Шики.** Шики нашёл ночлег в знакомой гостинице за 600 рё; ночь без происшествий. По согласов",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.126"
-        },
-        {
-          "at": "0010-05-23T21:25:00",
-          "excerpt": "атов ещё не означает начала терапии. Шики предстоит определить последовательность вмешательств с учётом активного аутоиммунного процесса. <box gap=1> <caption>Дорожная наличность после покупок</caption> <title size=\"xl\" tabularNums={true}>137 000 рё</title> <c",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.052"
-        },
-        {
-          "at": "0010-05-25T16:14:00",
-          "excerpt": "од после предыдущей сверки: +151 200 рё. Доступно к немедленному получению из резерва и дохода: 19 852 000 рё. Дорожная наличность Шики — 77 000 рё отдельно. Минаги сделал контрольную отметку на обеих расписках и вернул их Шики. Затем сложил документы по дейст",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.122"
-        },
-        {
-          "at": "0010-05-25T16:32:00",
-          "excerpt": "и. | Финансы Шики | Рё | |---|---:| | Полученные проценты | 252 000 | | Изъято из резерва | 248 000 | | Дорожная наличность после выдачи | **577 000** | | Остаток капитала у Минаги | **77 352 000** | Ростовщик дождался ухода кассира и подошёл к стоявшему возле",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.123"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.096",
-          "turn": "s20.text.123"
-        }
-      ],
+      "label": "cash 1184",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
       "sources": [
-        "s20.text.123"
+        "s20.text.131"
       ]
     },
     "chelovek_v_maske": {
@@ -3009,6 +2988,27 @@
       ],
       "sources": [
         "recovery/cast/itachi.json"
+      ]
+    },
+    "itachi_induction_meds_s20": {
+      "aliases": [
+        "itachi induction meds s20",
+        "Метилпреднизолон, преднизолон и циклофосфамид для лечения Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_induction_meds_s20",
+      "kind": "item",
+      "label": "Метилпреднизолон, преднизолон и циклофосфамид для лечения Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.131"
+        }
+      ],
+      "sources": [
+        "s20.text.131"
       ]
     },
     "itachi_medicine_s20": {
@@ -10219,10 +10219,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.130",
+        "s20.text.131",
         "s20.text.127",
         "s20.text.128",
-        "s20.text.129"
+        "s20.text.129",
+        "s20.text.130"
       ]
     },
     "place:426dadbce9ab70d0": {
@@ -22662,7 +22663,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.130",
+          "seen": "s20.text.131",
           "state": "На связи с Шики из частной клиники, предложила проверить госпитальный запас ритуксимаба."
         },
         {
@@ -22671,8 +22672,7 @@
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json",
-        "s20.text.130"
+        "recovery/HOT.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25438,13 +25438,6 @@
   },
   "links": [
     {
-      "from": "cash_1184",
-      "source": "s20.text.123",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "contract_1184_docs",
       "source": "s09.text.096",
       "status": "projected",
@@ -25856,8 +25849,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_induction_meds_s20",
+      "source": "s20.text.131",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2051
+  "source_turns_indexed": 2052
 }

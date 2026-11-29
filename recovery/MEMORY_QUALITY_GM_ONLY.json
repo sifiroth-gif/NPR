@@ -5,15 +5,16 @@
     "place:41fa5c04cf38d380",
     "shiki_seina_coin_s19"
   ],
-  "cursor": "s20.text.130",
+  "cursor": "s20.text.131",
   "focus_byte_limit": 6600,
   "focus_bytes": 1857,
-  "index_entities": 1018,
-  "index_source_records": 2051,
-  "indexed_cursor": "s20.text.130",
+  "index_entities": 1020,
+  "index_source_records": 2052,
+  "indexed_cursor": "s20.text.131",
   "kinds": {
+    "canon": 1,
     "entity": 1,
-    "item": 60,
+    "item": 61,
     "npc": 247,
     "place": 708,
     "thread": 2
@@ -25,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.131:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -77,6 +84,12 @@
       "at_1": true,
       "at_5": true,
       "id": "groceries_s20",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "itachi_induction_meds_s20",
       "kind": "item"
     },
     {
@@ -167,12 +180,6 @@
       "at_1": true,
       "at_5": true,
       "id": "nemera_document",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "orochimaru_original_matrix_s17",
       "kind": "item"
     },
     {
@@ -477,9 +484,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
