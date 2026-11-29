@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.054",
+  "cursor": "s20.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s20.text.054:0": {
+    "canon:s20.text.055:0": {
       "aliases": [
-        "canon:s20.text.054:0",
-        "s20.054: прямая поправка игрока — в мире существуют электричество, холодильники и бытовое оборудование; холодильник есть в убежище Шики. Шики вернулся с покупками в убежище, Итачи "
+        "canon:s20.text.055:0",
+        "s20.055: продукты размещены Итачи на кухне, скоропортящиеся в холодильнике. Шики разместил четыре приобретённых вида лекарств в медицинском шкафу согласно маркировке, отдельно от р"
       ],
       "facts": [],
-      "id": "canon:s20.text.054:0",
+      "id": "canon:s20.text.055:0",
       "kind": "canon",
-      "label": "s20.054: прямая поправка игрока — в мире существуют электричество, холодильники и бытовое оборудование; холодильник есть в убежище Шики. Шики вернулся с покупками в убежище, Итачи ",
+      "label": "s20.055: продукты размещены Итачи на кухне, скоропортящиеся в холодильнике. Шики разместил четыре приобретённых вида лекарств в медицинском шкафу согласно маркировке, отдельно от р",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.054"
+        "s20.text.055"
       ]
     },
     "captive_guard": {
@@ -2407,11 +2407,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.054"
+          "since": "s20.text.054",
+          "turn": "s20.text.055"
         }
       ],
       "sources": [
-        "s20.text.054"
+        "s20.text.055"
       ]
     },
     "guard_senior": {
@@ -2913,7 +2914,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 52,
+      "mention_count": 53,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2921,13 +2922,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T18:33:00",
-          "excerpt": ". Учиха осмотрелся. Его внимание привлекли каменные своды, освещение и уходящие вглубь горы коридоры. **Итачи Учиха:** — Так вот где ты живёшь. Пока Итачи знакомился с окружающей обстановкой, Шики воспользовался коммуникатором. **Мугами Шики:** — Господа капит",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.050"
         },
         {
           "at": "0010-05-23T18:47:00",
@@ -2942,21 +2936,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.054"
+        },
+        {
+          "at": "0010-05-23T21:43:00",
+          "excerpt": "хание несколько участилось после хозяйственных дел, однако кашля и видимых признаков ухудшения не возникло. **Итачи Учиха:** — Продукты разобрал. Приготовлю себе ужин, если ты не возражаешь. Его взгляд переместился на медицинский шкаф. **Итачи Учиха:** — Когда",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.054",
-          "state": "В жилом коридоре, стабилен в покое, усталость сохраняется."
+          "seen": "s20.text.055",
+          "state": "У двери медицинского блока, умеренное учащение дыхания после хозяйственных дел, без кашля, стабилен."
         },
         {
-          "state": "В жилом коридоре, стабилен в покое, усталость сохраняется."
+          "state": "У двери медицинского блока, умеренное учащение дыхания после хозяйственных дел, без кашля, стабилен."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.054"
+        "s20.text.055"
       ]
     },
     "itachi_medicine_s20": {
@@ -2973,11 +2974,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.054"
+          "since": "s20.text.054",
+          "turn": "s20.text.055"
         }
       ],
       "sources": [
-        "s20.text.054"
+        "s20.text.055"
       ]
     },
     "itachi_puppet": {
@@ -3517,8 +3519,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s20.text.054"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -17273,6 +17274,25 @@
         "s01.text.130"
       ]
     },
+    "place:c0da90cbf803a7d5": {
+      "aliases": [
+        "place:c0da90cbf803a7d5",
+        "Страна Рек, убежище Шики, медицинский блок",
+        "Страна Рек",
+        "убежище Шики",
+        "медицинский блок"
+      ],
+      "facts": [],
+      "id": "place:c0da90cbf803a7d5",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, медицинский блок",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.055"
+      ]
+    },
     "place:c0ebd8ab930e175d": {
       "aliases": [
         "place:c0ebd8ab930e175d",
@@ -21098,7 +21118,7 @@
       "id": "refuge_refrigerator_s20",
       "kind": "item",
       "label": "Холодильник",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0006-10-02T12:46:31",
@@ -21106,13 +21126,6 @@
           "source": "archive/session-006-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s06.text.033"
-        },
-        {
-          "at": "0010-03-12T15:46:00",
-          "excerpt": "ого предплечья инспектора. Под манжетой шевелилась ткань мундира. Аракава медленно убрал удостоверение. **Аракава Дзюн:** — Откройте холодильник. Служащий остался сидеть. **Аракава Дзюн:** — Это распоряжение инспектора Центрального управления. Служащий поднялс",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.007"
         },
         {
           "at": "0010-04-23T15:10:00",
@@ -21127,6 +21140,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.054"
+        },
+        {
+          "at": "0010-05-23T21:43:00",
+          "excerpt": "и доносились звуки открывающихся шкафов и шелест упаковочной бумаги. Итачи убрал скоропортящиеся продукты в холодильник, а рис, чай и остальные сухие запасы разместил на полках. Закончив, он поставил воду нагреваться. Через некоторое время в коридоре появился ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.055"
         }
       ],
       "projections": [
@@ -25350,14 +25370,14 @@
     },
     {
       "from": "groceries_s20",
-      "source": "s20.text.054",
+      "source": "s20.text.055",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "itachi_medicine_s20",
-      "source": "s20.text.054",
+      "source": "s20.text.055",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -25378,5 +25398,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1977
+  "source_turns_indexed": 1978
 }
