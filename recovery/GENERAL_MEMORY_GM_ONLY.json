@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.179",
+  "cursor": "s20.text.180",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -250,7 +250,7 @@
       "id": "aoda",
       "kind": "npc",
       "label": "Аода",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-05-22T14:37:00",
@@ -258,13 +258,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.118"
-        },
-        {
-          "at": "0010-05-22T14:45:00",
-          "excerpt": "ми ради задержания я не стану. Но и смирно стоять, если кто-то попытается кого-то убить, тоже не буду. Аода выслушал Шики до конца. Его зрачок немного сузился, однако массивное тело оставалось неподвижным. **Аода:** — Хорошо. Я передам Саске-сама именно ваши с",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.122"
         },
         {
           "at": "0010-05-23T18:31:00",
@@ -279,15 +272,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.179"
+        },
+        {
+          "at": "0010-05-26T20:49:00",
+          "excerpt": "#прищыв аода# <text color=\"secondary\" size=\"xs\">Среда, 26 мая 1287 года · 20:49</text> ### Страна Рек. Горная долина Чёрные линии формулы Кучиёсэ разошлись по земле. Сирамэ помогла напра",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.180"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.077"
+          "seen": "s20.text.180",
+          "state": "Призван на свободную площадку, согласился передать просьбу Итачи Саске."
+        },
+        {
+          "state": "Призван на свободную площадку, согласился передать просьбу Итачи Саске."
         }
       ],
       "sources": [
-        "recovery/cast/aoda.json"
+        "recovery/cast/aoda.json",
+        "recovery/HOT.json",
+        "s20.text.180"
       ]
     },
     "arai_mitiko": {
@@ -590,6 +596,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s20.text.180:0": {
+      "aliases": [
+        "canon:s20.text.180:0",
+        "s20.180: Аода добровольно призван за 6.25 фактической чакры; сообщил, что Саске рассказал ему о встрече братьев. Согласился передать просьбу Итачи о добровольной встрече и известие"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.180:0",
+      "kind": "canon",
+      "label": "s20.180: Аода добровольно призван за 6.25 фактической чакры; сообщил, что Саске рассказал ему о встрече братьев. Согласился передать просьбу Итачи о добровольной встрече и известие",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.180"
       ]
     },
     "captive_guard": {
@@ -2418,12 +2440,11 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.179"
+          "seen": "s20.text.180"
         }
       ],
       "sources": [
-        "recovery/cast/haru.json",
-        "recovery/HOT.json"
+        "recovery/cast/haru.json"
       ]
     },
     "haru_brother_jun": {
@@ -3024,7 +3045,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.179",
+          "seen": "s20.text.180",
           "state": "На краю площадки для призыва Аоды; после спокойной ходьбы учащение дыхания разрешилось в покое."
         },
         {
@@ -3034,7 +3055,7 @@
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.179"
+        "s20.text.180"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -6096,7 +6117,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.179",
+          "seen": "s20.text.180",
           "state": "Задремала на стуле рядом с сыном."
         },
         {
@@ -6917,15 +6938,11 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.179"
-        },
-        {
-          "role": "по подписи в сцене"
+          "seen": "s20.text.180"
         }
       ],
       "sources": [
-        "recovery/cast/otets_kharu.json",
-        "recovery/HOT.json"
+        "recovery/cast/otets_kharu.json"
       ]
     },
     "p4_archivist_matsuda": {
@@ -10195,6 +10212,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.180",
         "s20.text.179"
       ]
     },
@@ -22998,14 +23016,10 @@
         {
           "seen": "s20.text.178",
           "state": "Вернулась в свой кабинет после визита в убежище."
-        },
-        {
-          "state": "Вернулась в свой кабинет после визита в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "recovery/HOT.json"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23907,7 +23921,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 171,
+      "mention_count": 172,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23915,13 +23929,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T19:45:00",
-          "excerpt": "у отцу. Снаружи окончательно стемнело. В соседних домах зажигались лампы, с улицы доносился скрип деревянных ставен. Сирамэ выползла за порог и остановилась возле ступеней, ожидая дальнейших действий Шики. <caption>Передано семье: 50 000 рё. Мать и сын намерен",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.177"
         },
         {
           "at": "0010-05-26T20:25:00",
@@ -23936,12 +23943,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.179"
+        },
+        {
+          "at": "0010-05-26T20:49:00",
+          "excerpt": "года · 20:49</text> ### Страна Рек. Горная долина Чёрные линии формулы Кучиёсэ разошлись по земле. Сирамэ помогла направить призыв к Аоде. Долину огласил глухой хлопок. Облако дыма рассеялось между известняковыми склонами, обнажив огромное тело, покрытое иссин",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.180"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.179",
+          "seen": "s20.text.180",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23955,7 +23969,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.179"
+        "s20.text.180"
       ]
     },
     "shiranami": {
@@ -25279,16 +25293,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.179",
-          "state": "Завершила разговор, обещала сообщить результаты после осмотра."
-        },
-        {
+          "seen": "s20.text.180",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26248,5 +26258,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2100
+  "source_turns_indexed": 2101
 }

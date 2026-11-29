@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.180: Аода (`npc/aoda`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.179: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `treprostinil_order_s20`
 - s20.text.178: Мицу (`npc/mitsu`), Итачи Учиха (`npc/itachi`), Кирисава Сэйна (`npc/seina`), вещь `treprostinil_order_s20`, вещь `shiki_minagi_marker_s20`, поправки игрока: 1
 - s20.text.177: Мицу (`npc/mitsu`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Цунадэ (`npc/tsunade`), Сирамэ (`npc/shirame`), вещь `cash_1184`, вещь `haru_travel_funds_s20`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.123: Минаги Дзэн (`npc/minagi_zen`), Сирамэ (`npc/shirame`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), вещь `cash_1184`, вещь `minagi_receipts`, поправки игрока: 2
 - s20.text.122: Минаги Дзэн (`npc/minagi_zen`), Итачи Учиха (`npc/itachi`), Мицу (`npc/mitsu`), вещь `minagi_receipts`, поправки игрока: 1
 - s20.text.121: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
-- s20.text.120: Итачи Учиха (`npc/itachi`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`)
