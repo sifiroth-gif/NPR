@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.120",
+  "cursor": "s19.text.121",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -171,7 +171,7 @@
       "id": "aoda",
       "kind": "npc",
       "label": "Аода",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-22T14:37:00",
@@ -193,16 +193,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.120"
+        },
+        {
+          "at": "0010-05-22T14:42:00",
+          "excerpt": "Страны Рек, но точный район поиска ещё не определён. Две поисковые группы и я. Наруто тоже участвует. Аода неподвижно слушал Шики. Его нижняя челюсть лежала на земле, а зелёный глаз внимательно следил за лицом собеседника. При упоминании поисковой операции мыш",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.120"
+          "seen": "s19.text.121"
         }
       ],
       "sources": [
         "recovery/cast/aoda.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.121"
       ]
     },
     "arai_mitiko": {
@@ -570,20 +578,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.120:0": {
+    "canon:s19.text.121:0": {
       "aliases": [
-        "canon:s19.text.120:0",
-        "s19.120: игрок уточнил вне игры, что в оригинальном бою Саске с Дейдарой был призван Манда, а не Аода; отменил предположение о связи знакомства с Аодой с уже состоявшимся боем. В к"
+        "canon:s19.text.121:0",
+        "s19.121: Шики добровольно сообщил Аоде и Сирамэ сведения об операции Конохи и попросил передать Саске; исправлено по s19.083: северная граница Страны Рек — последнее известное мест"
       ],
       "facts": [],
-      "id": "canon:s19.text.120:0",
+      "id": "canon:s19.text.121:0",
       "kind": "canon",
-      "label": "s19.120: игрок уточнил вне игры, что в оригинальном бою Саске с Дейдарой был призван Манда, а не Аода; отменил предположение о связи знакомства с Аодой с уже состоявшимся боем. В к",
+      "label": "s19.121: Шики добровольно сообщил Аоде и Сирамэ сведения об операции Конохи и попросил передать Саске; исправлено по s19.083: северная граница Страны Рек — последнее известное мест",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.120"
+        "s19.text.121"
       ]
     },
     "captive_guard": {
@@ -6413,7 +6421,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 249,
+      "mention_count": 250,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6421,13 +6429,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-17T20:36:00",
-          "excerpt": "азбил я её! Она сама упала! **Цунадэ:** — Заткнись. Наступила короткая тишина. **Цунадэ:** — Мы встретились с Орочимару. Она произнесла его имя без прежней резкости. **Цунадэ:** — Он действительно живёт в собственном теле. Я обследовала его. Признаться, до пос",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.145"
         },
         {
           "at": "0010-05-22T09:15:00",
@@ -6442,6 +6443,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.119"
+        },
+        {
+          "at": "0010-05-22T14:42:00",
+          "excerpt": "а и повернулась к Аоде. **Сирамэ:** — Они знакомы давно. Я сама видела, как Саске приходил к нему в убежище Орочимару. Аода слегка приподнял голову над землёй. Он посмотрел на Сирамэ, затем снова на Шики. Его первоначальная сдержанность постепенно уступала вни",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.121"
         }
       ],
       "projections": [
@@ -11776,11 +11784,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.120",
+        "s19.text.121",
         "s19.text.116",
         "s19.text.117",
         "s19.text.118",
-        "s19.text.119"
+        "s19.text.119",
+        "s19.text.120"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -22690,7 +22699,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 115,
+      "mention_count": 116,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -22698,13 +22707,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-22T14:37:00",
-          "excerpt": "а, 22 мая 1287 года · 14:37</text> ### Конохагакуре. Лесная тренировочная площадка Шики сел рядом с Сирамэ и негромко спросил: **Мугами Шики:** — Ты не знаешь змей, знакомых с Саске? Сирамэ повернула голову. **Сирамэ:** — Знаю. Хотя бы себя. Она расправила нес",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.118"
         },
         {
           "at": "0010-05-22T14:39:00",
@@ -22719,12 +22721,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.120"
+        },
+        {
+          "at": "0010-05-22T14:42:00",
+          "excerpt": "поисковой операции мышцы вдоль его шеи напряглись. **Аода:** — Саске-сама будет полезно об этом знать. Сирамэ подняла голову. **Сирамэ:** — Шики, а зачем тогда ты сам идёшь с ними? Она не стала дожидаться ответа и повернулась к Аоде. **Сирамэ:** — Они знакомы ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.121"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s19.text.120",
+          "seen": "s19.text.121",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -22737,7 +22746,8 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.121"
       ]
     },
     "shiranami": {
@@ -24941,5 +24951,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1915
+  "source_turns_indexed": 1916
 }
