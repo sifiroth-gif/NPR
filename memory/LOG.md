@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.119: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.118: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.117: поправки игрока: 1
 - s20.text.116: поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.062: Коюки (`npc/western_nest_young_courier`), вещь `itachi_old_medicine_case_s20`, вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s20.text.061: вещь `itachi_old_medicine_case_s20`, вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s20.text.060: Итачи Учиха (`npc/itachi`), вещь `itachi_old_medicine_case_s20`, поправки игрока: 1
-- s20.text.059: Итачи Учиха (`npc/itachi`), поправки игрока: 1
