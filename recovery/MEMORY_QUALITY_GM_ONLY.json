@@ -1,20 +1,20 @@
 {
   "current_focus": [
     "minagi_zen",
-    "place:5a6c5cc4d2a4b674"
+    "place:41fa5c04cf38d380"
   ],
-  "cursor": "s20.text.126",
+  "cursor": "s20.text.127",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1044,
-  "index_entities": 1018,
-  "index_source_records": 2047,
-  "indexed_cursor": "s20.text.126",
+  "focus_bytes": 1016,
+  "index_entities": 1021,
+  "index_source_records": 2048,
+  "indexed_cursor": "s20.text.127",
   "kinds": {
-    "canon": 1,
+    "canon": 3,
     "entity": 1,
     "item": 60,
     "npc": 247,
-    "place": 707,
+    "place": 708,
     "thread": 2
   },
   "missing_critical": [],
@@ -27,7 +27,19 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s20.text.126:0",
+      "id": "canon:s20.text.127:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.127:1",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.127:2",
       "kind": "canon"
     },
     {
@@ -40,12 +52,6 @@
       "at_1": true,
       "at_5": true,
       "id": "arakawa_transport_copy",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "black_caravan_contract",
       "kind": "item"
     },
     {
@@ -178,6 +184,12 @@
       "at_1": true,
       "at_5": true,
       "id": "nemera_document",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "orochimaru_original_matrix_s17",
       "kind": "item"
     },
     {
@@ -482,9 +494,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

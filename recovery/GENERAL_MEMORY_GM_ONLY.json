@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.126",
+  "cursor": "s20.text.127",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -583,41 +583,52 @@
         "recovery/cast/baki.json"
       ]
     },
-    "black_caravan_contract": {
+    "canon:s20.text.127:0": {
       "aliases": [
-        "black caravan contract"
+        "canon:s20.text.127:0",
+        "s20.127: Шики нанёс личную физическую метку Хирайшина на каменную колонну отдельного приёмного склада Минаги, Нижний Сиран, с разрешения s20.126. Переход не испытан, никаких сражен"
       ],
       "facts": [],
-      "id": "black_caravan_contract",
-      "kind": "item",
-      "label": "black caravan contract",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.075",
-          "turn": "s09.text.075"
-        }
-      ],
-      "sources": [
-        "s09.text.075"
-      ]
-    },
-    "canon:s20.text.126:0": {
-      "aliases": [
-        "canon:s20.text.126:0",
-        "s20.126: контракт Гэнго принят 25.05.1287, срок 30 дней до 24.06.1287, 38 млн до комиссии 5%, чистыми 36.1 млн, условия s20.124–125. Договор, карта и портрет переданы Шики. Минаги "
-      ],
-      "facts": [],
-      "id": "canon:s20.text.126:0",
+      "id": "canon:s20.text.127:0",
       "kind": "canon",
-      "label": "s20.126: контракт Гэнго принят 25.05.1287, срок 30 дней до 24.06.1287, 38 млн до комиссии 5%, чистыми 36.1 млн, условия s20.124–125. Договор, карта и портрет переданы Шики. Минаги ",
+      "label": "s20.127: Шики нанёс личную физическую метку Хирайшина на каменную колонну отдельного приёмного склада Минаги, Нижний Сиран, с разрешения s20.126. Переход не испытан, никаких сражен",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.126"
+        "s20.text.127"
+      ]
+    },
+    "canon:s20.text.127:1": {
+      "aliases": [
+        "canon:s20.text.127:1",
+        "s20.127: торговец лекарствами сообщил, что трепростинил ожидается 26.05 вечером; метилпреднизолон 16000 и преднизолон 4800 в наличии; циклофосфамид 32000 с другого склада сегодня; "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.127:1",
+      "kind": "canon",
+      "label": "s20.127: торговец лекарствами сообщил, что трепростинил ожидается 26.05 вечером; метилпреднизолон 16000 и преднизолон 4800 в наличии; циклофосфамид 32000 с другого склада сегодня; ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.127"
+      ]
+    },
+    "canon:s20.text.127:2": {
+      "aliases": [
+        "canon:s20.text.127:2",
+        "s20.127 OOC: ориентировочный путь от Нижнего Сирана до южной границы Камня обычным пешим темпом 12–16 суток, шиноби 5–7, Шики ускоренно 2–3 суток; поиск Гэнго дополнительно. Это ус"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.127:2",
+      "kind": "canon",
+      "label": "s20.127 OOC: ориентировочный путь от Нижнего Сирана до южной границы Камня обычным пешим темпом 12–16 суток, шиноби 5–7, Шики ускоренно 2–3 суток; поиск Гэнго дополнительно. Это ус",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.127"
       ]
     },
     "captive_guard": {
@@ -5907,7 +5918,7 @@
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -5915,13 +5926,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-05-25T16:36:00",
-          "excerpt": ". Его пальцы сомкнулись на деревянной раме счётов. Взгляд переместился с лица Шики на реестр МД-091. **Минаги Дзэн:** — В феврале мне уже предлагали пять миллионов за сведения о вашем местонахождении. Тогда я отказался, если помните. Он откинулся на спинку сту",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.124"
         },
         {
           "at": "0010-05-25T16:39:00",
@@ -5936,12 +5940,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.126"
+        },
+        {
+          "at": "0010-05-25T17:21:00",
+          "excerpt": "появлением печати. Когда формула завершилась, он приблизился к колонне, но не стал прикасаться к ней. **Минаги Дзэн:** — Предупрежу служащих, чтобы оставили это место свободным. Возвращаясь в контору, ростовщик дважды проверил замок приёмного помещения. Затем ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.127"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s20.text.126",
+          "seen": "s20.text.127",
           "state": "14.04 продал Шики участок и хранилище за 8 млн, оформил передачу и списание; ещё 2.4 млн выданы на обстановку, обе учётные стороны отмечены. Знает место, не знает внутреннего устройства после обстановки.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
@@ -5955,7 +5966,7 @@
       "sources": [
         "recovery/cast/minagi_zen.json",
         "recovery/HOT.json",
-        "s20.text.126"
+        "s20.text.127"
       ]
     },
     "minase": {
@@ -10237,6 +10248,25 @@
       "projections": [],
       "sources": [
         "s03.text.036"
+      ]
+    },
+    "place:41fa5c04cf38d380": {
+      "aliases": [
+        "place:41fa5c04cf38d380",
+        "Страна Рек, Нижний Сиран, чёрный рынок",
+        "Страна Рек",
+        "Нижний Сиран",
+        "чёрный рынок"
+      ],
+      "facts": [],
+      "id": "place:41fa5c04cf38d380",
+      "kind": "place",
+      "label": "Страна Рек, Нижний Сиран, чёрный рынок",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.127"
       ]
     },
     "place:426dadbce9ab70d0": {
@@ -23216,6 +23246,27 @@
         "s19.text.027"
       ]
     },
+    "shiki_minagi_marker_s20": {
+      "aliases": [
+        "shiki minagi marker s20",
+        "Личная метка Хирайшина в приёмном складе Минаги"
+      ],
+      "facts": [],
+      "id": "shiki_minagi_marker_s20",
+      "kind": "item",
+      "label": "Личная метка Хирайшина в приёмном складе Минаги",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.127"
+        }
+      ],
+      "sources": [
+        "s20.text.127"
+      ]
+    },
     "shiki_nail_sample_1287": {
       "aliases": [
         "shiki nail sample 1287",
@@ -25425,13 +25476,6 @@
   },
   "links": [
     {
-      "from": "black_caravan_contract",
-      "source": "s09.text.075",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "cash_1184",
       "source": "s20.text.123",
       "status": "projected",
@@ -25843,8 +25887,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_minagi_marker_s20",
+      "source": "s20.text.127",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2047
+  "source_turns_indexed": 2048
 }

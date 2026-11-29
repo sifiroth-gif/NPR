@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.127: Минаги Дзэн (`npc/minagi_zen`), вещь `shiki_minagi_marker_s20`, поправки игрока: 3
 - s20.text.126: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_contract_s20`, поправки игрока: 1
 - s20.text.125: поправки игрока: 1
 - s20.text.124: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 2
@@ -61,4 +62,3 @@
 - s20.text.070: Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.069: Итачи Учиха (`npc/itachi`)
 - s20.text.068: Итачи Учиха (`npc/itachi`), Коюки (`npc/western_nest_young_courier`)
-- s20.text.067: Итачи Учиха (`npc/itachi`), поправки игрока: 1
