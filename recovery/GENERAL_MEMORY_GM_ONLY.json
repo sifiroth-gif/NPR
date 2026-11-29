@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.111",
+  "cursor": "s20.text.112",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3990,7 +3990,7 @@
       "id": "khakudzya_sennin",
       "kind": "npc",
       "label": "Хакудзя-сэннин",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0010-03-04T07:29:25",
@@ -3998,13 +3998,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.041"
-        },
-        {
-          "at": "0010-05-25T00:10:00",
-          "excerpt": "мая 1287 года · 00:10</text> ### Рьючидо. Внутреннее святилище **Мугами Шики:** — А каким он был? **Хакудзя-сэннин:** — Мир? Гораздо менее человеческим, Шики. Она отложила трубку. Её огромное тело медленно вытянулось вдоль каменного возвышения. Сирамэ устроила",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.108"
         },
         {
           "at": "0010-05-25T00:11:00",
@@ -4019,6 +4012,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.110"
+        },
+        {
+          "at": "0010-05-25T00:17:00",
+          "excerpt": "### Рьючидо. Внутреннее святилище **Мугами Шики:** — Нового ничего не находил. Всё старое на месте. Хакудзя-сэннин задумчиво прищурилась. Кончик её хвоста медленно скользнул по каменному возвышению. **Хакудзя-сэннин:** — Любопытно. После последней линьки ты то",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.112"
         }
       ],
       "projections": [
@@ -18796,7 +18796,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.111",
+        "s20.text.112",
         "s10.text.063",
         "s10.text.064",
         "s10.text.065",
@@ -23498,7 +23498,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 146,
+      "mention_count": 147,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23506,13 +23506,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-25T00:04:00",
-          "excerpt": "акудзя-сэннин:** — Всё такой же. Столько столетий прошло, а он по-прежнему опасается недовольства Шимы. Сирамэ удивлённо посмотрела на старшую. Прежде она не слышала, чтобы владычица Рьючидо отзывалась о жабах с подобным расположением. Хакудзя-сэннин взяла тру",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.107"
         },
         {
           "at": "0010-05-25T00:10:00",
@@ -23527,19 +23520,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.110"
+        },
+        {
+          "at": "0010-05-25T00:17:00",
+          "excerpt": "н:** — Впрочем, отсутствие новых способностей тоже возможно. Не всякое преобразование должно давать силу. Сирамэ тем временем направилась к боковому проходу. Оттуда донёсся негромкий шорох. Её сородичи пробирались между каменными выступами, возвращаясь из даль",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.112"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.110",
-          "state": "Присутствует при беседе, внимательно слушает рассказ Сеннин-сама.",
+          "seen": "s20.text.112",
+          "state": "У входа в зал, намерена вернуться к змеям святилища.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "У входа в зал, намерена вернуться к змеям святилища.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s20.text.112"
       ]
     },
     "shiranami": {
@@ -25143,7 +25150,8 @@
     "white_snake_sage": {
       "aliases": [
         "white snake sage",
-        "Белая Змея / Хакудзя-сэннин"
+        "Белая Змея / Хакудзя-сэннин",
+        "white_snake_sage"
       ],
       "facts": [],
       "id": "white_snake_sage",
@@ -25154,12 +25162,17 @@
       "projections": [
         {
           "body": "s14.text.047: кратковременное локальное поражение слизистой у основания клыков кровью Шики после укуса; направленное лечение прекратило поражение, цвет ткани восстановлен, боль исчезла по её словам. Некроза или системного поражения не установлено.",
-          "seen": "s20.text.110",
+          "seen": "s20.text.112",
+          "state": "Продолжает беседу, спрашивает о воле ребёнка."
+        },
+        {
           "state": "Продолжает беседу, спрашивает о воле ребёнка."
         }
       ],
       "sources": [
-        "recovery/cast/white_snake_sage.json"
+        "recovery/cast/white_snake_sage.json",
+        "recovery/HOT.json",
+        "s20.text.112"
       ]
     },
     "willow_dispatch": {
@@ -25742,5 +25755,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2032
+  "source_turns_indexed": 2033
 }
