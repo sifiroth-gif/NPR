@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.102",
+  "cursor": "s19.text.103",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.102:0": {
+    "canon:s19.text.103:0": {
       "aliases": [
-        "canon:s19.text.102:0",
-        "s19.text.102: прямая поправка игрока — сцена s19.101 действительна только до фразы «Торговец тканями, напротив, с нескрываемым профессиональным интересом рассматривал змеиную вышив"
+        "canon:s19.text.103:0",
+        "s19.text.103: замечание игрока о чрезмерной частоте возвращения Кэйдзи (s08, s13, s19 после s01). Ведущий признал смещение выбора исторического эха к хорошо документированному NPC;"
       ],
       "facts": [],
-      "id": "canon:s19.text.102:0",
+      "id": "canon:s19.text.103:0",
       "kind": "canon",
-      "label": "s19.text.102: прямая поправка игрока — сцена s19.101 действительна только до фразы «Торговец тканями, напротив, с нескрываемым профессиональным интересом рассматривал змеиную вышив",
+      "label": "s19.text.103: замечание игрока о чрезмерной частоте возвращения Кэйдзи (s08, s13, s19 после s01). Ведущий признал смещение выбора исторического эха к хорошо документированному NPC;",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.102"
+        "s19.text.103"
       ]
     },
     "captive_guard": {
@@ -824,8 +824,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/choji.json",
-        "s19.text.102"
+        "recovery/cast/choji.json"
       ]
     },
     "chojuro": {
@@ -3526,7 +3525,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3534,13 +3533,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-04-25T20:59:00",
-          "excerpt": "на на тюнина, он подозревал Шики в намерении завладеть их свитком. Шики оказал медицинскую помощь его товарищу Кэйдзи и ушёл, ничего не потребовав взамен. Такэру посмотрел на приближающегося путника, затем сверился с журналом. Его губы беззвучно повторили напи",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.066"
         },
         {
           "at": "0010-04-25T20:59:45",
@@ -3555,11 +3547,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.102"
+        },
+        {
+          "at": "0010-05-22T11:46:00",
+          "excerpt": "старыми людьми он появляется достаточно часто. По игре: #нужно ответит торговцу прямой речью, потом Кэйдзи# привет Кэйдзи *Мастеру:* Кэйдзи действительно возвращается уже в третий раз после первоначального знакомства: в восьмой, тринадцатой и девятнадцатой сес",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.103"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.102",
+          "seen": "s19.text.103",
           "state": "Ушёл с группой искать отряд Ямато, дополнив донесение сообщением о раненых и времени расставания."
         },
         {
@@ -3569,7 +3568,7 @@
       "sources": [
         "recovery/cast/keiji.json",
         "recovery/HOT.json",
-        "s19.text.102"
+        "s19.text.103"
       ]
     },
     "khaguro": {
@@ -8467,6 +8466,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.103",
         "s19.text.102"
       ]
     },
@@ -21957,8 +21957,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json",
-        "s19.text.102"
+        "recovery/cast/shikamaru.json"
       ]
     },
     "shiki_arm_wraps": {
@@ -24771,5 +24770,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1897
+  "source_turns_indexed": 1898
 }
