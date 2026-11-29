@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s20.text.156`
+# Карта мира NPR · на ходе `s20.text.157`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -9,12 +9,12 @@
 - Асумага Тосэ (Асумага, Тосэ) — дзёнин-руководитель группы (на 1283, экзамен) · `npc/kusa_leader` · в сцене
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina` · в сцене
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro` · в сцене
+- Отец ребёнка из ущелья — Широкоплечий мужчина около сорока лет, рабочая одежда, кожа… · `npc/haru_rivers_father_s20`
 - Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu`
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
 - Хару (сын Мицу) — Восьмилетний мальчик, истощённый, чешуевидные участки на бо… · `npc/haru_rivers_child_s20`
-- Отец ребёнка из ущелья — Широкоплечий мужчина около сорока лет, рабочая одежда, кожа… · `npc/haru_rivers_father_s20`
 - Молодая змея — по подписи в сцене · `npc/molodaya_zmeya`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru`
@@ -297,8 +297,9 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (145)
+## Вещи (146)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
+- `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
 - `black_caravan_contract` · `items/black_caravan_contract`

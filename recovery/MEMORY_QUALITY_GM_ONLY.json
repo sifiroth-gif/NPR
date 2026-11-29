@@ -4,16 +4,16 @@
     "kusa_leader",
     "seina",
     "place:4625a0286d35e2db",
+    "aki_letter_s19",
     "shiki_seina_coin_s19"
   ],
-  "cursor": "s20.text.156",
+  "cursor": "s20.text.157",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2152,
-  "index_entities": 1022,
-  "index_source_records": 2077,
-  "indexed_cursor": "s20.text.156",
+  "focus_bytes": 2447,
+  "index_entities": 1021,
+  "index_source_records": 2078,
+  "indexed_cursor": "s20.text.157",
   "kinds": {
-    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 247,
@@ -30,14 +30,14 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s20.text.156:0",
-      "kind": "canon"
+      "id": "recipient6",
+      "kind": "entity"
     },
     {
       "at_1": true,
       "at_5": true,
-      "id": "recipient6",
-      "kind": "entity"
+      "id": "aki_letter_s19",
+      "kind": "item"
     },
     {
       "at_1": true,
@@ -163,12 +163,6 @@
       "at_1": true,
       "at_5": true,
       "id": "market_consumables_25mar",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "minagi_receipts",
       "kind": "item"
     },
     {
@@ -485,9 +479,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

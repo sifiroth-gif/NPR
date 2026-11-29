@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.156",
+  "cursor": "s20.text.157",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -135,6 +135,35 @@
         "recovery/cast/aki.json"
       ]
     },
+    "aki_letter_s19": {
+      "aliases": [
+        "aki letter s19",
+        "Письмо Мидзухары Аки"
+      ],
+      "facts": [],
+      "id": "aki_letter_s19",
+      "kind": "item",
+      "label": "Письмо Мидзухары Аки",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-25T21:35:00",
+          "excerpt": "трещины. Комната старела вместе с домом, хотя её обстановка почти не менялась. На письменном столе лежало письмо Мидзухары Аки, оставленное матерью несколько дней назад. Конверт оставался запечатанным. Внизу раздался стук в дверь. Природная сенсорика позволила",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.156"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.157"
+        }
+      ],
+      "sources": [
+        "s20.text.157"
+      ]
+    },
     "akihiro": {
       "aliases": [
         "akihiro",
@@ -180,7 +209,7 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.156",
+          "seen": "s20.text.157",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
@@ -196,8 +225,7 @@
       ],
       "sources": [
         "recovery/cast/akihiro.json",
-        "recovery/HOT.json",
-        "s20.text.156"
+        "recovery/HOT.json"
       ]
     },
     "ao": {
@@ -590,22 +618,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s20.text.156:0": {
-      "aliases": [
-        "canon:s20.text.156:0",
-        "s20.156: игрок прямо требует дальше проматывать рутинные события до интересных и значимых событий, без решений за Шики. Сохранять минимум 180 слов повествования для значимой сцены,"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.156:0",
-      "kind": "canon",
-      "label": "s20.156: игрок прямо требует дальше проматывать рутинные события до интересных и значимых событий, без решений за Шики. Сохранять минимум 180 слов повествования для значимой сцены,",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.156"
       ]
     },
     "captive_guard": {
@@ -2517,7 +2529,8 @@
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья"
+        "Отец ребёнка из ущелья",
+        "haru_rivers_father_s20"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2527,12 +2540,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.123",
+          "seen": "s20.text.157",
+          "state": "Ушёл домой за вещами для ночлега."
+        },
+        {
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json"
+        "recovery/cast/haru_rivers_father_s20.json",
+        "recovery/HOT.json",
+        "s20.text.157"
       ]
     },
     "hiashi": {
@@ -5139,7 +5157,7 @@
       "id": "kusa_leader",
       "kind": "npc",
       "label": "Асумага Тосэ",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0001-08-07T12:38:00",
@@ -5147,13 +5165,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.053"
-        },
-        {
-          "at": "0010-04-22T05:16:00",
-          "excerpt": "э несколько секунд смотрел на Шики, затем вынул блокнот и перечеркнул сделанную минуту назад запись. **Асумага Тосэ:** — Хорошо. Это твоё дело. Нао разливала чай. Услышав последние слова сына, она подняла голову. Горячая струйка перелилась через край чашки, и ",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.098"
         },
         {
           "at": "0010-04-22T06:00:00",
@@ -5168,21 +5179,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.156"
+        },
+        {
+          "at": "0010-05-25T21:38:00",
+          "excerpt": "прашивать, кого именно лечит Шики. Вместо этого его внимание привлёк конверт в руках бывшего ученика. **Асумага Тосэ:** — Разумеется. Напиши мне, когда освободишься. Остальных я предупрежу. Командир застегнул дорожный плащ. По старой привычке он проверил крепл",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.157"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.156",
-          "state": "Пришёл частным лицом в дом Мугами в 21:35."
+          "seen": "s20.text.157",
+          "state": "Покинул дом Мугами после отсрочки встречи команды."
         },
         {
-          "state": "Пришёл частным лицом в дом Мугами в 21:35."
+          "state": "Покинул дом Мугами после отсрочки встречи команды."
         }
       ],
       "sources": [
         "recovery/cast/kusa_leader.json",
         "recovery/HOT.json",
-        "s20.text.156"
+        "s20.text.157"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -5862,27 +5880,6 @@
       ],
       "sources": [
         "recovery/cast/messenger_injured.json"
-      ]
-    },
-    "minagi_receipts": {
-      "aliases": [
-        "minagi receipts"
-      ],
-      "facts": [],
-      "id": "minagi_receipts",
-      "kind": "item",
-      "label": "minagi receipts",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s10.text.106",
-          "turn": "s20.text.123"
-        }
-      ],
-      "sources": [
-        "s20.text.123"
       ]
     },
     "minagi_zen": {
@@ -10544,6 +10541,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.157",
         "s20.text.156"
       ]
     },
@@ -22759,7 +22757,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.156",
+          "seen": "s20.text.157",
           "state": "Вернулась в свой кабинет после визита в убежище."
         },
         {
@@ -25513,13 +25511,6 @@
   },
   "links": [
     {
-      "from": "minagi_receipts",
-      "source": "s20.text.123",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "arakawa_transport_copy",
       "source": "s11.text.018",
       "status": "projected",
@@ -25931,8 +25922,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "aki_letter_s19",
+      "source": "s20.text.157",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2077
+  "source_turns_indexed": 2078
 }
