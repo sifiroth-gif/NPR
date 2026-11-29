@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.066",
+  "cursor": "s20.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.067:0": {
+      "aliases": [
+        "canon:s20.text.067:0",
+        "s20.067: со слов Итачи, прежние таблетки по 5 мг, приём около двух лет: первый год 15 мг/сут (10 утром, 5 вечером), следующие 8 месяцев 20 мг/сут, последние 4 месяца 30 мг/сут (15 "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.067:0",
+      "kind": "canon",
+      "label": "s20.067: со слов Итачи, прежние таблетки по 5 мг, приём около двух лет: первый год 15 мг/сут (10 утром, 5 вечером), следующие 8 месяцев 20 мг/сут, последние 4 месяца 30 мг/сут (15 ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.067"
       ]
     },
     "captive_guard": {
@@ -2877,7 +2893,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2885,13 +2901,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T22:42:00",
-          "excerpt": "мышц плечевого пояса постепенно уменьшилось. Он поднял руку и осторожно положил ладонь на спину Шики. **Итачи Учиха:** — Не извиняйся. Голос его прозвучал непривычно тихо. На кухне продолжал работать холодильник. За стеной мерно шумела вентиляция. Среди этих о",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.059"
         },
         {
           "at": "0010-05-23T22:45:00",
@@ -2906,11 +2915,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.066"
+        },
+        {
+          "at": "0010-05-24T08:28:00",
+          "excerpt": "чиха отложил палочки. Прежде чем ответить, он проглотил остатки пищи и сделал несколько глотков чая. **Итачи Учиха:** — Пять миллиграммов в одной таблетке. Первоначально принимал две утром и одну вечером. Примерно год назад увеличил количество до четырёх табле",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.066",
+          "seen": "s20.text.067",
           "state": "На кухне, готовит завтрак, умеренная утомляемость, мелкий тремор без явного функционального дефицита рук; субъективно лучше спал."
         },
         {
@@ -2920,7 +2936,7 @@
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.066"
+        "s20.text.067"
       ]
     },
     "itachi_medicine_s20": {
@@ -12823,12 +12839,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.066",
+        "s20.text.067",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
         "s20.text.059",
-        "s20.text.060"
+        "s20.text.060",
+        "s20.text.066"
       ]
     },
     "place:6f129332a8747c06": {
@@ -24806,14 +24823,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 198,
+      "mention_count": 199,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24821,13 +24837,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T00:07:00",
-          "excerpt": "ерное, спать. Про змей я предупредил, но им тоже нужно сказать, что какое-то время здесь будет людно. Коюки расправила кольца своего тела и приподнялась над подушкой. **Коюки:** — Тогда я сейчас схожу к ним. Мать малышей может испугаться, если утром почувствуе",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.064"
         },
         {
           "at": "0010-05-24T08:12:00",
@@ -24842,11 +24851,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.066"
+        },
+        {
+          "at": "0010-05-24T08:28:00",
+          "excerpt": "а пропускал приём во время заданий. Тогда возвращалась лихорадка, усиливались боли в суставах и слабость. Коюки прислушивалась к разговору, положив голову на собственный хвост. **Итачи Учиха:** — Последние три таблетки принял вчера утром. После твоей процедуры",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.066",
+          "seen": "s20.text.067",
           "state": "На кухонном столе, познакомилась с Итачи."
         },
         {
@@ -24855,8 +24871,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s20.text.066"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -25461,5 +25476,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1989
+  "source_turns_indexed": 1990
 }
