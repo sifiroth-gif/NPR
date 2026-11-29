@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.101",
+  "cursor": "s19.text.102",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.101:0": {
+    "canon:s19.text.102:0": {
       "aliases": [
-        "canon:s19.text.101:0",
-        "s19.text.101: Шики завершил визит к Хиаши без нового обещания, снял маску (в медицинской сумке), капюшон и котэ сохранены. В 11:43 встретил Шикамару и Тёдзи на торговой улице при п"
+        "canon:s19.text.102:0",
+        "s19.text.102: прямая поправка игрока — сцена s19.101 действительна только до фразы «Торговец тканями, напротив, с нескрываемым профессиональным интересом рассматривал змеиную вышив"
       ],
       "facts": [],
-      "id": "canon:s19.text.101:0",
+      "id": "canon:s19.text.102:0",
       "kind": "canon",
-      "label": "s19.text.101: Шики завершил визит к Хиаши без нового обещания, снял маску (в медицинской сумке), капюшон и котэ сохранены. В 11:43 встретил Шикамару и Тёдзи на торговой улице при п",
+      "label": "s19.text.102: прямая поправка игрока — сцена s19.101 действительна только до фразы «Торговец тканями, напротив, с нескрываемым профессиональным интересом рассматривал змеиную вышив",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.101"
+        "s19.text.102"
       ]
     },
     "captive_guard": {
@@ -820,13 +820,12 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.101"
+          "seen": "s19.text.102"
         }
       ],
       "sources": [
         "recovery/cast/choji.json",
-        "recovery/HOT.json",
-        "s19.text.101"
+        "s19.text.102"
       ]
     },
     "chojuro": {
@@ -2384,8 +2383,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiashi.json",
-        "s19.text.101"
+        "recovery/cast/hiashi.json"
       ]
     },
     "hidan": {
@@ -3528,7 +3526,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3536,13 +3534,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-03-29T16:21:00",
-          "excerpt": "сли когда-то Шики был с кем-то в хороших отношениях это не значит что со временем это не поменялось Кэйдзи вообще вышел без характерным в сцене. Это на будущее. По игре: а что если я не хочу? И вообще зачем это тебе? *Мастеру: принято. Прошлые отношения — част",
-          "source": "archive/session-013-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s13.text.014"
         },
         {
           "at": "0010-04-25T20:59:00",
@@ -3557,16 +3548,28 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.067"
+        },
+        {
+          "at": "0010-05-22T11:45:00",
+          "excerpt": "ми мужчины. При длительном стоянии тот преимущественно опирался на правую ногу, периодически разгружая левую. Кэйдзи. Девять лет назад, второго июля 1278 года, Шики лечил его повреждённое колено у центральной башни Леса смерти. Позднее они встретились в клиник",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.102"
         }
       ],
       "projections": [
         {
-          "seen": "s13.text.013",
+          "seen": "s19.text.102",
+          "state": "Ушёл с группой искать отряд Ямато, дополнив донесение сообщением о раненых и времени расставания."
+        },
+        {
           "state": "Ушёл с группой искать отряд Ямато, дополнив донесение сообщением о раненых и времени расставания."
         }
       ],
       "sources": [
-        "recovery/cast/keiji.json"
+        "recovery/cast/keiji.json",
+        "recovery/HOT.json",
+        "s19.text.102"
       ]
     },
     "khaguro": {
@@ -8446,6 +8449,25 @@
       "projections": [],
       "sources": [
         "s02.text.035"
+      ]
+    },
+    "place:2794a0e3e11bd8a6": {
+      "aliases": [
+        "place:2794a0e3e11bd8a6",
+        "Конохагакуре, торговая улица, лавка тканей",
+        "Конохагакуре",
+        "торговая улица",
+        "лавка тканей"
+      ],
+      "facts": [],
+      "id": "place:2794a0e3e11bd8a6",
+      "kind": "place",
+      "label": "Конохагакуре, торговая улица, лавка тканей",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.102"
       ]
     },
     "place:27acca5c545fbc5f": {
@@ -21930,17 +21952,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.101",
-          "state": "Остался на поверхности наблюдать за отделённым телом Хидана."
-        },
-        {
+          "seen": "s19.text.102",
           "state": "Остался на поверхности наблюдать за отделённым телом Хидана."
         }
       ],
       "sources": [
         "recovery/cast/shikamaru.json",
-        "recovery/HOT.json",
-        "s19.text.101"
+        "s19.text.102"
       ]
     },
     "shiki_arm_wraps": {
@@ -24753,5 +24771,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1896
+  "source_turns_indexed": 1897
 }
