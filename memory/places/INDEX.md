@@ -7,7 +7,7 @@
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 57 ход(ов), s15–s19
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
-- Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 53 ход(ов), s20–s21
+- Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 55 ход(ов), s20–s21
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20

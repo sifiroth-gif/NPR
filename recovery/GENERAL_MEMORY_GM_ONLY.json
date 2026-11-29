@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.001",
+  "cursor": "s21.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2969,7 +2969,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 73,
+      "mention_count": 75,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2979,40 +2979,39 @@
           "turn": "s11.text.045"
         },
         {
-          "at": "0010-05-24T14:02:00",
-          "excerpt": "х запоров и запомнил её. Он самостоятельно повторил показанное. Металлический механизм негромко щёлкнул. **Итачи Учиха:** — Если Саске придёт в твоё отсутствие, я встречу его. За наружной дверью шумел лес. Солнечный свет проникал между ветвями, освещая заросши",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.078"
-        },
-        {
-          "at": "0010-05-24T17:36:00",
-          "excerpt": "и:** — Итачи, в случае чего пропусти чакру через метку, к которой мы переместились. Пойдём, Сирамэ. **Итачи Учиха:** — Хорошо. Если понадобится, воспользуюсь ею. Он проводил Шики взглядом и вернулся внутрь убежища. Сирамэ двигалась впереди, выбирая участки с п",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.079"
-        },
-        {
           "at": "0010-05-27T06:35:00",
           "excerpt": "вспомогательной мускулатуры. Он положил листы на свободный край стола, отдельно от медицинских записей. **Итачи Учиха:** — Вчера я попросил Аоду передать Саске, что начал лечение. Теперь всё зависит от того, захочет ли он ответить. Взяв верхний лист, Итачи про",
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.001"
+        },
+        {
+          "at": "0010-05-27T10:10:00",
+          "excerpt": "на сложенном письме, провёл большим пальцем по сгибу бумаги и убрал его во внутренний карман одежды. **Итачи Учиха:** — Буду рад, если ты окажешься прав. Следующие несколько часов Шики посвятил лабораторным исследованиям. Мерное вращение центрифуги сменялось щ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.002"
+        },
+        {
+          "at": "0010-05-27T10:45:00",
+          "excerpt": "ы, есть основания рассчитывать на существенное улучшение. Итачи опустил взгляд на собственные ладони. **Итачи Учиха:** — Значит, дело уже не только в лёгких… Он некоторое время молчал, затем раскрыл дневник и записал название заболевания. На этот раз без сокра",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.001",
-          "state": "Написал письмо Саске, оставил его на столе и попросил Шики передать при невозможности говорить."
+          "seen": "s21.text.004",
+          "state": "Масса 58 кг. Выслушал объяснение почечного поражения и лечебный протокол; согласился начать. День рождения 9 июня подтверждён репликой."
         },
         {
-          "state": "Написал письмо Саске, оставил его на столе и попросил Шики передать при невозможности говорить."
+          "state": "Масса 58 кг. Выслушал объяснение почечного поражения и лечебный протокол; согласился начать. День рождения 9 июня подтверждён репликой."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s21.text.001"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3051,11 +3050,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.182"
+          "since": "s20.text.182",
+          "turn": "s21.text.002"
         }
       ],
       "sources": [
-        "s20.text.182"
+        "s21.text.002"
       ]
     },
     "itachi_letter_sasuke_s21": {
@@ -3072,11 +3072,12 @@
       "projections": [
         {
           "holder": "itachi",
-          "since": "s21.text.001"
+          "since": "s21.text.001",
+          "turn": "s21.text.002"
         }
       ],
       "sources": [
-        "s21.text.001"
+        "s21.text.002"
       ]
     },
     "itachi_medicine_s20": {
@@ -3189,11 +3190,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s20.text.076"
+          "turn": "s21.text.003"
         }
       ],
       "sources": [
-        "s20.text.076"
+        "s21.text.003"
       ]
     },
     "iwashi": {
@@ -14425,10 +14426,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.001",
         "s20.text.061",
         "s20.text.062",
-        "s20.text.182"
+        "s20.text.182",
+        "s21.text.001",
+        "s21.text.002"
       ]
     },
     "place:80b8defee89e09eb": {
@@ -19588,6 +19590,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.004",
         "s20.text.142",
         "s20.text.143",
         "s20.text.144",
@@ -19598,7 +19601,8 @@
         "s20.text.149",
         "s20.text.150",
         "s20.text.151",
-        "s20.text.152"
+        "s20.text.152",
+        "s21.text.003"
       ]
     },
     "place:df76bfeb21c9ce15": {
@@ -23939,8 +23943,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s21.text.001"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -26124,7 +26127,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s20.text.076",
+      "source": "s21.text.003",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26215,19 +26218,19 @@
     },
     {
       "from": "itachi_lab_results_s20",
-      "source": "s20.text.182",
+      "source": "s21.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "itachi_letter_sasuke_s21",
-      "source": "s21.text.001",
+      "source": "s21.text.002",
       "status": "projected",
       "to": "itachi",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2104
+  "source_turns_indexed": 2106
 }

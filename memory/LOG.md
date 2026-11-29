@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.004: поправки игрока: 1
+- s21.text.003: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
+- s21.text.002: Итачи Учиха (`npc/itachi`), вещь `itachi_letter_sasuke_s21`, вещь `itachi_lab_results_s20`, поправки игрока: 1
 - s21.text.001: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `itachi_letter_sasuke_s21`, план сюжета
 - s20.text.182: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `itachi_lab_results_s20`, поправки игрока: 1
 - s20.text.181: Аода (`npc/aoda`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), вещь `sasuke_comm_plate_s20`, поправки игрока: 1
@@ -59,6 +62,3 @@
 - s20.text.129: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s20.text.128: Кирисава Сэйна (`npc/seina`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), поправки игрока: 1
 - s20.text.127: Минаги Дзэн (`npc/minagi_zen`), вещь `shiki_minagi_marker_s20`, поправки игрока: 3
-- s20.text.126: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_contract_s20`, поправки игрока: 1
-- s20.text.125: поправки игрока: 1
-- s20.text.124: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 2
