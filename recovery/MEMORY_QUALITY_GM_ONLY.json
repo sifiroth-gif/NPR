@@ -1,15 +1,17 @@
 {
   "current_focus": [
     "itachi",
-    "place:c0da90cbf803a7d5"
+    "minagi_zen",
+    "place:e5c06329829b6da7"
   ],
-  "cursor": "s20.text.120",
+  "cursor": "s20.text.121",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1026,
-  "index_entities": 1016,
-  "index_source_records": 2041,
-  "indexed_cursor": "s20.text.120",
+  "focus_bytes": 1594,
+  "index_entities": 1017,
+  "index_source_records": 2042,
+  "indexed_cursor": "s20.text.121",
   "kinds": {
+    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 247,
@@ -23,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.121:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -475,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

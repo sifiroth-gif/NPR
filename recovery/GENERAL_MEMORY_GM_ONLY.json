@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.120",
+  "cursor": "s20.text.121",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.121:0": {
+      "aliases": [
+        "canon:s20.text.121:0",
+        "s20.121: Шики вновь полностью экипирован, маска и капюшон надеты, Суми в ножнах за поясницей. Обе расписки МД-091 при нём. Прибыл к Минаги Дзэну в Нижний Сиран в 15:52 25.05. Минаг"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.121:0",
+      "kind": "canon",
+      "label": "s20.121: Шики вновь полностью экипирован, маска и капюшон надеты, Суми в ножнах за поясницей. Обе расписки МД-091 при нём. Прибыл к Минаги Дзэну в Нижний Сиран в 15:52 25.05. Минаг",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.121"
       ]
     },
     "captive_guard": {
@@ -2508,8 +2524,7 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)",
-        "haru_rivers_child_s20"
+        "Хару (сын Мицу)"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2524,8 +2539,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.120"
+        "recovery/cast/haru_rivers_child_s20.json"
       ]
     },
     "haru_rivers_father_s20": {
@@ -3003,7 +3017,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.120",
+          "seen": "s20.text.121",
           "state": "Завершил второй сеанс; дышит свободнее, перенёс лучше первого; сохраняются фиброз, активный васкулит, вероятная лёгочная гипертензия. Предложил кровь для исследований."
         },
         {
@@ -3012,8 +3026,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s20.text.120"
+        "recovery/HOT.json"
       ]
     },
     "itachi_medicine_s20": {
@@ -5877,13 +5890,14 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -5891,13 +5905,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-04-13T08:40:00",
-          "excerpt": "жчина с глубоким ожогом на левой стороне шеи. Деревянные счёты лежали возле раскрытой книги. Минаги поднял глаза. **Минаги Дзэн:** — Господин… Мугами? Он узнал Шики, но не сразу убрал руку с книги. Затем закрыл её и перевернул лежавшую рядом расписку текстом в",
-          "source": "archive/session-014-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s14.text.056"
         },
         {
           "at": "0010-04-13T08:49:00",
@@ -5912,19 +5919,33 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.058"
+        },
+        {
+          "at": "0010-05-25T15:52:00",
+          "excerpt": "тороне шеи, деревянные счёты возле раскрытой учётной книги. Увидев посетителя, Минаги прекратил считать. **Минаги Дзэн:** — Господин Мугами. Давно не виделись. Его взгляд остановился на глазах Шики. Большой палец замер между костяшками счётов. Затем Минаги ост",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.121"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s14.text.059",
+          "seen": "s20.text.121",
           "state": "14.04 продал Шики участок и хранилище за 8 млн, оформил передачу и списание; ещё 2.4 млн выданы на обстановку, обе учётные стороны отмечены. Знает место, не знает внутреннего устройства после обстановки.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
+          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
+        },
+        {
+          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
+          "state": "14.04 продал Шики участок и хранилище за 8 млн, оформил передачу и списание; ещё 2.4 млн выданы на обстановку, обе учётные стороны отмечены. Знает место, не знает внутреннего устройства после обстановки.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json"
+        "recovery/cast/minagi_zen.json",
+        "recovery/HOT.json",
+        "s20.text.121"
       ]
     },
     "minase": {
@@ -17653,11 +17674,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.120",
         "s20.text.055",
         "s20.text.076",
         "s20.text.077",
-        "s20.text.119"
+        "s20.text.119",
+        "s20.text.120"
       ]
     },
     "place:c0ebd8ab930e175d": {
@@ -19667,6 +19688,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.121",
         "s09.text.095"
       ]
     },
@@ -25791,5 +25813,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2041
+  "source_turns_indexed": 2042
 }
