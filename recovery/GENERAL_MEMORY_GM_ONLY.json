@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.122",
+  "cursor": "s19.text.123",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -208,8 +208,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/aoda.json",
-        "s19.text.122"
+        "recovery/cast/aoda.json"
       ]
     },
     "arai_mitiko": {
@@ -577,20 +576,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.122:0": {
+    "canon:s19.text.123:0": {
       "aliases": [
-        "canon:s19.text.122:0",
-        "s19.122: Шики передал Аоде уточнение для Саске, решение о встрече оставил ему. Цель Шики — разговор с Итачи, не его убийство; участие с Конохой добровольное, бой и задержание осуще"
+        "canon:s19.text.123:0",
+        "s19.123: Шики временно не берёт Коюки с собой из-за опасности, просил Сирамэ сообщить ей при встрече. Сирамэ согласилась, коснулась голой кисти без вреда, самостоятельно вернулась "
       ],
       "facts": [],
-      "id": "canon:s19.text.122:0",
+      "id": "canon:s19.text.123:0",
       "kind": "canon",
-      "label": "s19.122: Шики передал Аоде уточнение для Саске, решение о встрече оставил ему. Цель Шики — разговор с Итачи, не его убийство; участие с Конохой добровольное, бой и задержание осуще",
+      "label": "s19.123: Шики временно не берёт Коюки с собой из-за опасности, просил Сирамэ сообщить ей при встрече. Сирамэ согласилась, коснулась голой кисти без вреда, самостоятельно вернулась ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.122"
+        "s19.text.123"
       ]
     },
     "captive_guard": {
@@ -11783,13 +11782,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.122",
+        "s19.text.123",
         "s19.text.116",
         "s19.text.117",
         "s19.text.118",
         "s19.text.119",
         "s19.text.120",
-        "s19.text.121"
+        "s19.text.121",
+        "s19.text.122"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -22699,7 +22699,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 117,
+      "mention_count": 118,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -22707,13 +22707,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-22T14:39:40",
-          "excerpt": "глаз почти к уровню его лица. Теперь ему не требовалось повышать голос, чтобы отшельник мог его услышать. Сирамэ переместилась ближе, устроившись между Шики и головой своего сородича. На соседней площадке инструктор возобновил занятие. Двое учеников продолжали",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.120"
         },
         {
           "at": "0010-05-22T14:42:00",
@@ -22728,26 +22721,27 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.122"
+        },
+        {
+          "at": "0010-05-22T14:47:00",
+          "excerpt": "Да, Сирамэ, спасибо. И если встретишь коюки, пока я не смогу брать её с собой, сильно опасно <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:47</text> ### Конохагаку",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.123"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s19.text.122",
+          "seen": "s19.text.123",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s19.text.122"
+        "s19.text.123"
       ]
     },
     "shiranami": {
@@ -24308,7 +24302,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 192,
+      "mention_count": 193,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24316,13 +24310,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T19:06:00",
-          "excerpt": "</text> ### Киригакуре. Гостевой дом № 7 **Мугами Шики:** — Лучше не стоит есть то, чего не знаешь. **Коюки:** — Хорошо. Тогда завтра поймаю себе рыбу в море. Шики открыл дверь гостевого дома. В прихожей пахло кедровым деревом и свежевыстиранным бельём. На низ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.160"
         },
         {
           "at": "0010-05-20T19:06:30",
@@ -24337,6 +24324,13 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.162"
+        },
+        {
+          "at": "0010-05-22T14:47:00",
+          "excerpt": "Да, Сирамэ, спасибо. И если встретишь коюки, пока я не смогу брать её с собой, сильно опасно <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:47</text> ### Конохагакуре. Лесная тренировочная площадка",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.123"
         }
       ],
       "projections": [
@@ -24951,5 +24945,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1917
+  "source_turns_indexed": 1918
 }
