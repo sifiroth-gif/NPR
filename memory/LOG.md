@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.097: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), вещь `refuge_oxygen_kit_s20`, поправки игрока: 1
 - s20.text.096: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), вещь `refuge_oxygen_kit_s20`, поправки игрока: 1
 - s20.text.095: Мицу (`npc/mitsu`), поправки игрока: 1
 - s20.text.094: Сирамэ (`npc/shirame`), Мицу (`npc/mitsu`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.040: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.039: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.038: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s20.text.037: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), поправки игрока: 1

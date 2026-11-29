@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.096",
+  "cursor": "s20.text.097",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.096:0": {
+    "canon:s20.text.097:0": {
       "aliases": [
-        "canon:s20.text.096:0",
-        "s20.096: Хару, восьмилетний сын Мицу, отдельный персонаж haru_rivers_child_s20; не бывший генин Конохи haru, ошибочно объединённый при индексации s20.095. Старые записи о генине не"
+        "canon:s20.text.097:0",
+        "s20.097: после 40 мин кислородной поддержки, согревания, инфузий и медчакры Хару доступен контакту, ЧСС 78–84, ЧДД 17–19, восстановлена дрожь, температура по доступному термометру "
       ],
       "facts": [],
-      "id": "canon:s20.text.096:0",
+      "id": "canon:s20.text.097:0",
       "kind": "canon",
-      "label": "s20.096: Хару, восьмилетний сын Мицу, отдельный персонаж haru_rivers_child_s20; не бывший генин Конохи haru, ошибочно объединённый при индексации s20.095. Старые записи о генине не",
+      "label": "s20.097: после 40 мин кислородной поддержки, согревания, инфузий и медчакры Хару доступен контакту, ЧСС 78–84, ЧДД 17–19, восстановлена дрожь, температура по доступному термометру ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.096"
+        "s20.text.097"
       ]
     },
     "captive_guard": {
@@ -2429,7 +2429,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2437,13 +2437,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-24T19:12:00",
-          "excerpt": "Только не знаю, захочет ли она говорить об этом. Она приблизилась к кушетке, в последний раз посмотрела на Хару и вернулась в Рьючидо, исчезнув в небольшом облачке дыма. Лекарь замер с флаконом в руке. Несколько секунд он смотрел на место, где только что наход",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.094"
         },
         {
           "at": "0010-05-24T19:32:00",
@@ -2458,11 +2451,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.096"
+        },
+        {
+          "at": "0010-05-24T20:15:00",
+          "excerpt": "инский кабинет Шики подключил кислородное оборудование и осторожно наложил дыхательную маску на лицо Хару. Мальчик попытался отвернуться, но Мицу успокоила его, негромко заговорив с ним. Лекарь продолжил контролируемое введение согретых растворов. Шики возобно",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.097"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.096"
+          "seen": "s20.text.097"
         }
       ],
       "sources": [
@@ -2525,7 +2525,8 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)"
+        "Хару (сын Мицу)",
+        "haru_rivers_child_s20"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2535,17 +2536,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.096",
-          "state": "На кушетке, заторможен, открывает глаза на голос матери, спросил о Шики."
-        },
-        {
-          "state": "На кушетке, заторможен, открывает глаза на голос матери, спросил о Шики."
+          "seen": "s20.text.097",
+          "state": "В сознании, контакт доступен, на кислородной поддержке; испуган сохраняющимися чешуевидными участками."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_child_s20.json",
-        "recovery/HOT.json",
-        "s20.text.096"
+        "s20.text.097"
       ]
     },
     "hiashi": {
@@ -6012,7 +6009,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6020,13 +6017,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-24T19:12:00",
-          "excerpt": "лько секунд он смотрел на место, где только что находилась Сирамэ. Затем вернулся к приготовлению растворов. Мицу сидела возле изголовья кушетки. Она осторожно держала ладонь сына между своими ладонями. Услышав очередной слабый вдох, женщина наклонилась к нему",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.094"
         },
         {
           "at": "0010-05-24T19:32:00",
@@ -6041,21 +6031,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.096"
+        },
+        {
+          "at": "0010-05-24T20:15:00",
+          "excerpt": "ое оборудование и осторожно наложил дыхательную маску на лицо Хару. Мальчик попытался отвернуться, но Мицу успокоила его, негромко заговорив с ним. Лекарь продолжил контролируемое введение согретых растворов. Шики возобновил поддержку медицинской чакрой, наблю",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.097"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.096",
-          "state": "У кушетки, меняла одеяла, сын отозвался на её присутствие."
+          "seen": "s20.text.097",
+          "state": "У кушетки, успокаивает сына."
         },
         {
-          "state": "У кушетки, меняла одеяла, сын отозвался на её присутствие."
+          "state": "У кушетки, успокаивает сына."
         }
       ],
       "sources": [
         "recovery/cast/mitsu.json",
         "recovery/HOT.json",
-        "s20.text.096"
+        "s20.text.097"
       ]
     },
     "miura_tomo": {
@@ -17036,10 +17033,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.096",
+        "s20.text.097",
         "s20.text.093",
         "s20.text.094",
-        "s20.text.095"
+        "s20.text.095",
+        "s20.text.096"
       ]
     },
     "place:b5569561296c9e28": {
@@ -21462,11 +21460,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.096"
+          "since": "s20.text.096",
+          "turn": "s20.text.097"
         }
       ],
       "sources": [
-        "s20.text.096"
+        "s20.text.097"
       ]
     },
     "refuge_refrigerator_s20": {
@@ -23506,20 +23505,14 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.096",
+          "seen": "s20.text.097",
           "state": "Вернулась в Рьючидо для разговора с Сеннин-сама.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вернулась в Рьючидо для разговора с Сеннин-сама.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -25715,12 +25708,12 @@
     },
     {
       "from": "refuge_oxygen_kit_s20",
-      "source": "s20.text.096",
+      "source": "s20.text.097",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2018
+  "source_turns_indexed": 2019
 }
