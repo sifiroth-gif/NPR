@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 579.33
-- at: 0010-05-31T13:31:00
+- value: 579.0
+- at: 0010-05-31T13:32:00
 - state: готов
 - why: 
-- last: turn: s21.text.013; spent: 10.0; what: Нулевой Геном: Текучая ткань, локальная демонстрация ладони
+- last: turn: s21.text.014; spent: 0.5; what: Хётон: локальное замораживание воды в кружке
 - max: 600.0
 
 ## Knows_plus

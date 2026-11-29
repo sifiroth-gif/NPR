@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.013",
+  "cursor": "s21.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s21.text.013:0": {
-      "aliases": [
-        "canon:s21.text.013:0",
-        "Прямая поправка игрока после s21.text.013: снять верхнюю одежду и экипировку означает снять наружный слой и снаряжение, а не обнажить торс или раздеться догола. При отсутствии прям"
-      ],
-      "facts": [],
-      "id": "canon:s21.text.013:0",
-      "kind": "canon",
-      "label": "Прямая поправка игрока после s21.text.013: снять верхнюю одежду и экипировку означает снять наружный слой и снаряжение, а не обнажить торс или раздеться догола. При отсутствии прям",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s21.text.013"
       ]
     },
     "captive_guard": {
@@ -3023,8 +3007,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "s21.text.013"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3435,7 +3418,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3443,13 +3426,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T13:24:00",
-          "excerpt": "мых. Карин толкнула его локтем. **Карин Узумаки:** — Он только что предложил нам гостеприимство, придурок. Джуго первым переступил порог. Возле стены лежала небольшая бурая змея. Он заметил её и изменил направление шага, обходя животное по широкой дуге. Змея п",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.011"
         },
         {
           "at": "0010-05-31T13:26:00",
@@ -3464,11 +3440,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.013"
+        },
+        {
+          "at": "0010-05-31T13:32:00",
+          "excerpt": "повернулась к нему. **Карин Узумаки:** — Суйгецу! **Суйгецу Ходзуки:** — Что? Мне теперь даже спросить нельзя? Джуго посмотрел на собственную ладонь. Под кожей его предплечья Шики заметил кратковременное изменение циркуляции чакры. Природная энергия продолжала",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.014"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.013",
+          "seen": "s21.text.014",
           "state": "Сел рядом с Сирамэ, предложил дать Саске время для беседы."
         },
         {
@@ -3478,7 +3461,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.013"
+        "s21.text.014"
       ]
     },
     "kabuto": {
@@ -3894,7 +3877,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3916,11 +3899,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.012"
+        },
+        {
+          "at": "0010-05-31T13:32:00",
+          "excerpt": "**Суйгецу Ходзуки:** — Слушай, а тебе обязательно нужен мертвец для этого? Карин резко повернулась к нему. **Карин Узумаки:** — Суйгецу! **Суйгецу Ходзуки:** — Что? Мне теперь даже спросить нельзя? Джуго посмотрел на собственную ладонь. Под кожей его предплечь",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.014"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.013",
+          "seen": "s21.text.014",
           "state": "Села на кухне, сняла сумку, беспокоится о возможной ссоре братьев."
         },
         {
@@ -3930,7 +3920,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s21.text.013"
+        "s21.text.014"
       ]
     },
     "kase": {
@@ -13390,7 +13380,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.013",
+        "s21.text.014",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13407,7 +13397,8 @@
         "s20.text.074",
         "s20.text.075",
         "s20.text.153",
-        "s21.text.012"
+        "s21.text.012",
+        "s21.text.013"
       ]
     },
     "place:6f129332a8747c06": {
@@ -24062,7 +24053,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 183,
+      "mention_count": 184,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24070,13 +24061,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T13:24:00",
-          "excerpt": "точного отдыха. У Саске сохранялись остаточные повреждения после недавних событий. Из глубины коридора выползла Сирамэ. Суйгецу отступил на полшага, освобождая дорогу крупной белой змее. **Сирамэ:** — Четверо. Много. Суйгецу замер. **Суйгецу Ходзуки:** — Она е",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.011"
         },
         {
           "at": "0010-05-31T13:26:00",
@@ -24091,12 +24075,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.013"
+        },
+        {
+          "at": "0010-05-31T13:32:00",
+          "excerpt": "организм Джуго независимо от его сознательных действий. **Джуго:** — Значит, ты можешь изменять собственное тело? Сирамэ спустилась с каменного выступа и приблизилась к Шики. Её голова показалась над краем стола. Змея коснулась языком холодной поверхности круж",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.014"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.013",
+          "seen": "s21.text.014",
           "state": "Перебралась со стула на каменный выступ кухни.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24110,7 +24101,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s21.text.013"
+        "s21.text.014"
       ]
     },
     "shiranami": {
@@ -24630,7 +24621,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24638,13 +24629,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T13:24:00",
-          "excerpt": "дел хозяина убежища. Его взгляд задержался на вертикальных зрачках, а затем переместился на меч «Суми». **Суйгецу Ходзуки:** — Змеи, пещеры, странные глаза… Саске, у тебя своеобразный круг знакомых. Карин толкнула его локтем. **Карин Узумаки:** — Он только что",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.011"
         },
         {
           "at": "0010-05-31T13:26:00",
@@ -24659,11 +24643,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.013"
+        },
+        {
+          "at": "0010-05-31T13:32:00",
+          "excerpt": "у взял кружку. Перевернул её над столом, убедившись, что вода действительно замёрзла, и поставил обратно. **Суйгецу Ходзуки:** — Хётон тоже… Вот дерьмо. Он откинулся на спинку стула. Усмешка вернулась, но мышцы вокруг рта оставались напряжёнными. **Суйгецу Ход",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.014"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.013",
+          "seen": "s21.text.014",
           "state": "Удивлён рассказом о Гэнгэцу и демонстрацией; сам показал гидратацию кисти, спросил о механизме."
         },
         {
@@ -24673,7 +24664,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.013"
+        "s21.text.014"
       ]
     },
     "sumi": {
@@ -25494,8 +25485,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s21.text.013"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26455,5 +26445,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2115
+  "source_turns_indexed": 2116
 }
