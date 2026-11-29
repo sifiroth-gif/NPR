@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.079",
+  "cursor": "s20.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -45,11 +45,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.052"
+          "seen": "s20.text.080"
         }
       ],
       "sources": [
-        "recovery/cast/akamaru.json"
+        "recovery/cast/akamaru.json",
+        "s20.text.080"
       ]
     },
     "akatsuki": {
@@ -604,20 +605,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.079:0": {
+    "canon:s20.text.080:0": {
       "aliases": [
-        "canon:s20.text.079:0",
-        "s20.079: Итачи получил разрешение сигналить через домашнюю метку Хирайшина. Шики вернулся в святилище 24.05 17:36. Обнаружены пять куриных яиц, чашка воды, убранный мусор, скоплени"
+        "canon:s20.text.080:0",
+        "s20.080: у основания изваяния древнего святилища обнаружены углубления с остатками скорлупы и ниша с деревянными фигурками; свежая фигурка изображает коленопреклонённого человека с"
       ],
       "facts": [],
-      "id": "canon:s20.text.079:0",
+      "id": "canon:s20.text.080:0",
       "kind": "canon",
-      "label": "s20.079: Итачи получил разрешение сигналить через домашнюю метку Хирайшина. Шики вернулся в святилище 24.05 17:36. Обнаружены пять куриных яиц, чашка воды, убранный мусор, скоплени",
+      "label": "s20.080: у основания изваяния древнего святилища обнаружены углубления с остатками скорлупы и ниша с деревянными фигурками; свежая фигурка изображает коленопреклонённого человека с",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.079"
+        "s20.text.080"
       ]
     },
     "captive_guard": {
@@ -2926,7 +2927,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.079",
+          "seen": "s20.text.080",
           "state": "Вернулся внутрь убежища."
         },
         {
@@ -2935,8 +2936,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s20.text.079"
+        "recovery/HOT.json"
       ]
     },
     "itachi_medicine_s20": {
@@ -3550,8 +3550,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s20.text.079"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -9462,12 +9461,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.079",
+        "s20.text.080",
         "s16.text.094",
         "s16.text.095",
         "s16.text.096",
         "s16.text.097",
-        "s16.text.098"
+        "s16.text.098",
+        "s20.text.079"
       ]
     },
     "place:3641cb3273b1ad66": {
@@ -21476,14 +21476,14 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.079",
-          "state": "У основания изваяния, приветствовала Шики и спрашивает о спасённых детях.",
+          "seen": "s20.text.080",
+          "state": "У основания изваяния, показывает нишу с подношениями.",
           "wants": "Сохранить уцелевшие кладки и безопасное место для местных змей."
         }
       ],
       "sources": [
         "recovery/cast/river_shrine_elder_snake_s16.json",
-        "s20.text.079"
+        "s20.text.080"
       ]
     },
     "road_armorer_s16": {
@@ -21839,7 +21839,7 @@
       "id": "ryuchi_west_elder",
       "kind": "npc",
       "label": "Старая змея",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0010-03-04T07:30:00",
@@ -21847,13 +21847,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.042"
-        },
-        {
-          "at": "0010-04-30T02:10:00",
-          "excerpt": "Страна Рек. Нижнее ущелье Шики осторожно уложил уцелевшие яйца в мягкую ткань, сохранив их положение. Старая змея проводила переселенцев до края святилища. На прощание она коснулась головой руки Шики, после чего вернулась к каменному изваянию. Коюки возглавила",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.099"
         },
         {
           "at": "0010-05-24T14:02:00",
@@ -21868,6 +21861,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.079"
+        },
+        {
+          "at": "0010-05-24T17:38:00",
+          "excerpt": "святилище **Мугами Шики:** — Скажи ей, что да, но не всех удалось спасти. Сирамэ передала его слова. Старая змея медленно опустила голову на камень. Некоторое время она оставалась неподвижной, лишь изредка пробуя языком вечерний воздух. Затем ответила. **Сирам",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.080"
         }
       ],
       "projections": [
@@ -23240,7 +23240,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 124,
+      "mention_count": 125,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23248,13 +23248,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-24T13:51:00",
-          "excerpt": "ть. Думаю, тебе пригодятся эти сведения. Из коридора донёсся знакомый шелест. В дверном проёме показалась Сирамэ. **Сирамэ:** — Саске ещё нет. Я проверила подходы к входу. Пока никого. Змея вползла в смотровую, но остановилась, заметив медицинские инструменты ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.077"
         },
         {
           "at": "0010-05-24T14:02:00",
@@ -23269,12 +23262,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.079"
+        },
+        {
+          "at": "0010-05-24T17:38:00",
+          "excerpt": "> ### Страна Рек. Древнее святилище **Мугами Шики:** — Скажи ей, что да, но не всех удалось спасти. Сирамэ передала его слова. Старая змея медленно опустила голову на камень. Некоторое время она оставалась неподвижной, лишь изредка пробуя языком вечерний возду",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.080"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.079",
+          "seen": "s20.text.080",
           "state": "Провела Шики к святилищу, переводит старую змею.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23288,7 +23288,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.079"
+        "s20.text.080"
       ]
     },
     "shiranami": {
@@ -25513,5 +25513,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2002
+  "source_turns_indexed": 2003
 }

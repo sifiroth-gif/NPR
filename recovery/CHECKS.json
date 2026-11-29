@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s20.text.079",
+ "cursor": "s20.text.080",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s20.text.077",
-   "kind": "review",
-   "text": "Описания: только 5 содержательных абзацев, 76 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
-  },
   {
    "turn": "s20.text.078",
    "kind": "cognition",
@@ -24,6 +19,16 @@
    "kind": "cognition",
    "text": "shirame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s20.text.078"
+  },
+  {
+   "turn": "s20.text.080",
+   "kind": "review",
+   "text": "river_shrine_elder_snake_s16: offscreen knows+ requires knowledge_events with source/channel"
+  },
+  {
+   "turn": "s20.text.080",
+   "kind": "review",
+   "text": "Описания: только 6 содержательных абзацев, 144 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
