@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.059",
+  "cursor": "s20.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,41 +604,20 @@
         "s09.text.075"
       ]
     },
-    "bounty_notices": {
+    "canon:s20.text.060:0": {
       "aliases": [
-        "bounty notices"
+        "canon:s20.text.060:0",
+        "s20.060: Шики предложил Итачи пока не решать дальнейшую судьбу. Итачи успокоился, сам завершил объятие, оставил Шики прежние лекарства для изучения и направился отдыхать. Лечение н"
       ],
       "facts": [],
-      "id": "bounty_notices",
-      "kind": "item",
-      "label": "bounty notices",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.067",
-          "turn": "s09.text.067"
-        }
-      ],
-      "sources": [
-        "s09.text.067"
-      ]
-    },
-    "canon:s20.text.059:0": {
-      "aliases": [
-        "canon:s20.text.059:0",
-        "s20.059: Шики обнял Итачи, извинился за неприятные слова и высказал предположение о прощении Саске. Итачи ответил объятием, признал, что не знает, простил ли его брат, заплакал и в"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.059:0",
+      "id": "canon:s20.text.060:0",
       "kind": "canon",
-      "label": "s20.059: Шики обнял Итачи, извинился за неприятные слова и высказал предположение о прощении Саске. Итачи ответил объятием, признал, что не знает, простил ли его брат, заплакал и в",
+      "label": "s20.060: Шики предложил Итачи пока не решать дальнейшую судьбу. Итачи успокоился, сам завершил объятие, оставил Шики прежние лекарства для изучения и направился отдыхать. Лечение н",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.059"
+        "s20.text.060"
       ]
     },
     "captive_guard": {
@@ -2914,7 +2893,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2922,13 +2901,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T22:38:00",
-          "excerpt": "Ага #начинаю писать Обработка заняла 20s ### Комплексный протокол лечения Итачи Учиха Предлагаю объединить четыре направления: фармакотерапию, медицинское ниндзюцу, экспериментальное применение Бётона для коррекции иммунитета и Шитона для удаления пато",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.057"
         },
         {
           "at": "0010-05-23T22:41:00",
@@ -2943,21 +2915,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.059"
+        },
+        {
+          "at": "0010-05-23T22:45:00",
+          "excerpt": "р лицо рукавом и посмотрел на Шики. Покрасневшие глаза оставались обычными — Шаринган не активировался. **Итачи Учиха:** — Странный ты человек, Шики. На его лице появилась слабая, усталая улыбка. **Итачи Учиха:** — Сегодня я пришёл в то убежище, чтобы умереть.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.060"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.059",
-          "state": "Стоит, отвечает на объятие Шики, плачет, дыхание неровное."
+          "seen": "s20.text.060",
+          "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
         },
         {
-          "state": "Стоит, отвечает на объятие Шики, плачет, дыхание неровное."
+          "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.059"
+        "s20.text.060"
       ]
     },
     "itachi_medicine_s20": {
@@ -2980,6 +2959,27 @@
       ],
       "sources": [
         "s20.text.055"
+      ]
+    },
+    "itachi_old_medicine_case_s20": {
+      "aliases": [
+        "itachi old medicine case s20",
+        "Личный лекарственный футляр Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_old_medicine_case_s20",
+      "kind": "item",
+      "label": "Личный лекарственный футляр Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.060"
+        }
+      ],
+      "sources": [
+        "s20.text.060"
       ]
     },
     "itachi_puppet": {
@@ -12837,10 +12837,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.059",
+        "s20.text.060",
         "s20.text.056",
         "s20.text.057",
-        "s20.text.058"
+        "s20.text.058",
+        "s20.text.059"
       ]
     },
     "place:6f129332a8747c06": {
@@ -25006,13 +25007,6 @@
   },
   "links": [
     {
-      "from": "bounty_notices",
-      "source": "s09.text.067",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "sumi_sword",
       "source": "s13.text.070",
       "status": "projected",
@@ -25424,8 +25418,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_old_medicine_case_s20",
+      "source": "s20.text.060",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1982
+  "source_turns_indexed": 1983
 }
