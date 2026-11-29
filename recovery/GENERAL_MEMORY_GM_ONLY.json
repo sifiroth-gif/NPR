@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.165",
+  "cursor": "s20.text.166",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,36 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.165:0": {
+    "canon:s20.text.166:0": {
       "aliases": [
-        "canon:s20.text.165:0",
-        "s20.165: прямая OOC-поправка игрока: Немера — хтоническая сущность того же онтологического порядка, что Йиг (оговорка «хронической» понята как «хтонической»). После необратимого сл"
+        "canon:s20.text.166:0",
+        "s20.166: Йиг отдельно определил долг отца Хару — охранять места размножения змей и предотвращать их убийство другими людьми до конца осени. Обещал остановить изменение тела Хару, е"
       ],
       "facts": [],
-      "id": "canon:s20.text.165:0",
+      "id": "canon:s20.text.166:0",
       "kind": "canon",
-      "label": "s20.165: прямая OOC-поправка игрока: Немера — хтоническая сущность того же онтологического порядка, что Йиг (оговорка «хронической» понята как «хтонической»). После необратимого сл",
+      "label": "s20.166: Йиг отдельно определил долг отца Хару — охранять места размножения змей и предотвращать их убийство другими людьми до конца осени. Обещал остановить изменение тела Хару, е",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.165"
-      ]
-    },
-    "canon:s20.text.165:1": {
-      "aliases": [
-        "canon:s20.text.165:1",
-        "Йиг утверждает, что может остановить превращение Хару, признал его своим ребёнком, предложил восстановление разрушенного отцом и самостоятельный выбор мальчика. Прекращение и обрат"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.165:1",
-      "kind": "canon",
-      "label": "Йиг утверждает, что может остановить превращение Хару, признал его своим ребёнком, предложил восстановление разрушенного отцом и самостоятельный выбор мальчика. Прекращение и обрат",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.165"
+        "s20.text.166"
       ]
     },
     "captive_guard": {
@@ -2417,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2425,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-25T00:01:00",
-          "excerpt": "святилища. Узнай, кто его построил и почему люди перестали приносить туда подношения. **Ход Шики.** Шики не спрашивал Хару о желании остаться человеком. Хакудзя-сэннин советует выяснить состояние разума, сообщает, что не все семьи древней долины изменились; ре",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.106"
         },
         {
           "at": "0010-05-26T13:57:00",
@@ -2446,6 +2423,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.165"
+        },
+        {
+          "at": "0010-05-26T14:02:00",
+          "excerpt": "еделил долг отца: охрана мест размножения и предотвращение убийства змей до конца осени. Отделил этот долг от решения Хару, обещал остановить изменение при его собственном желании. Спросил Шики о его выборе.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.166"
         }
       ],
       "projections": [
@@ -17453,11 +17437,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.165",
+        "s20.text.166",
         "s20.text.161",
         "s20.text.162",
         "s20.text.163",
-        "s20.text.164"
+        "s20.text.164",
+        "s20.text.165"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -23928,7 +23913,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.165",
+          "seen": "s20.text.166",
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         },
         {
@@ -23938,7 +23923,7 @@
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
         "recovery/HOT.json",
-        "s20.text.165"
+        "s20.text.166"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25635,7 +25620,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.165",
+          "seen": "s20.text.166",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -25645,7 +25630,7 @@
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s20.text.165"
+        "s20.text.166"
       ]
     },
     "zhaba": {
@@ -26108,5 +26093,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2086
+  "source_turns_indexed": 2087
 }
