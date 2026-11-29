@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.067",
+  "cursor": "s20.text.068",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,22 +602,6 @@
       ],
       "sources": [
         "s09.text.075"
-      ]
-    },
-    "canon:s20.text.067:0": {
-      "aliases": [
-        "canon:s20.text.067:0",
-        "s20.067: со слов Итачи, прежние таблетки по 5 мг, приём около двух лет: первый год 15 мг/сут (10 утром, 5 вечером), следующие 8 месяцев 20 мг/сут, последние 4 месяца 30 мг/сут (15 "
-      ],
-      "facts": [],
-      "id": "canon:s20.text.067:0",
-      "kind": "canon",
-      "label": "s20.067: со слов Итачи, прежние таблетки по 5 мг, приём около двух лет: первый год 15 мг/сут (10 утром, 5 вечером), следующие 8 месяцев 20 мг/сут, последние 4 месяца 30 мг/сут (15 ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.067"
       ]
     },
     "captive_guard": {
@@ -2893,7 +2877,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2901,13 +2885,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T22:45:00",
-          "excerpt": "р лицо рукавом и посмотрел на Шики. Покрасневшие глаза оставались обычными — Шаринган не активировался. **Итачи Учиха:** — Странный ты человек, Шики. На его лице появилась слабая, усталая улыбка. **Итачи Учиха:** — Сегодня я пришёл в то убежище, чтобы умереть.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.060"
         },
         {
           "at": "0010-05-24T08:26:00",
@@ -2922,21 +2899,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.067"
+        },
+        {
+          "at": "0010-05-24T08:29:00",
+          "excerpt": "честве и стоит ли вообще. Ладно, пока спокойно завтракай. В десять начнём обследование, там и решу. **Итачи Учиха:** — Понял. Он придвинул тарелку и продолжил завтракать. Ел небольшими порциями, тщательно пережёвывая пищу. После вчерашней стабилизации лёгочной",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.068"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.067",
-          "state": "На кухне, готовит завтрак, умеренная утомляемость, мелкий тремор без явного функционального дефицита рук; субъективно лучше спал."
+          "seen": "s20.text.068",
+          "state": "Завтракает, умеренная дыхательная недостаточность сохраняется без явной острой декомпенсации."
         },
         {
-          "state": "На кухне, готовит завтрак, умеренная утомляемость, мелкий тремор без явного функционального дефицита рук; субъективно лучше спал."
+          "state": "Завтракает, умеренная дыхательная недостаточность сохраняется без явной острой декомпенсации."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.067"
+        "s20.text.068"
       ]
     },
     "itachi_medicine_s20": {
@@ -12839,13 +12823,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.067",
+        "s20.text.068",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
         "s20.text.059",
         "s20.text.060",
-        "s20.text.066"
+        "s20.text.066",
+        "s20.text.067"
       ]
     },
     "place:6f129332a8747c06": {
@@ -24823,13 +24808,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 199,
+      "mention_count": 200,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24837,13 +24823,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T08:12:00",
-          "excerpt": "а. Ночь прошла без происшествий, способных потревожить сон Шики. *** Утром рядом с его подушкой лежала Коюки. Белая змейка свернулась плотными кольцами, спрятав голову между ними. Почувствовав движение, она медленно расправила тело. **Коюки:** — Доброе утро. О",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.065"
         },
         {
           "at": "0010-05-24T08:26:00",
@@ -24858,20 +24837,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.067"
+        },
+        {
+          "at": "0010-05-24T08:29:00",
+          "excerpt": "между вдохами. Тем не менее даже при разговоре сохранялись признаки ограниченного дыхательного резерва. Коюки проводила взглядом очередной кусочек рыбы. **Коюки:** — Шики, я схожу к ручью. Может быть, поймаю себе завтрак. Она спустилась по ножке стола и самост",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.068"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.067",
-          "state": "На кухонном столе, познакомилась с Итачи."
+          "seen": "s20.text.068",
+          "state": "Самостоятельно направилась к ручью за пищей."
         },
         {
-          "state": "На кухонном столе, познакомилась с Итачи."
+          "state": "Самостоятельно направилась к ручью за пищей."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s20.text.068"
       ]
     },
     "white_snake_sage": {
@@ -25476,5 +25463,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1990
+  "source_turns_indexed": 1991
 }
