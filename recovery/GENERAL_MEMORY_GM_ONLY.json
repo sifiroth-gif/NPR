@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.072",
+  "cursor": "s20.text.073",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.073:0": {
+      "aliases": [
+        "canon:s20.text.073:0",
+        "s20.073: прямая поправка игрока — перед сном 24.05 Шики снял верхнюю одежду, маску и котэ; они оставлены в спальне, утром Шики без них. Итачи увидел открытые линии кожи, спросил о "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.073:0",
+      "kind": "canon",
+      "label": "s20.073: прямая поправка игрока — перед сном 24.05 Шики снял верхнюю одежду, маску и котэ; они оставлены в спальне, утром Шики без них. Итачи увидел открытые линии кожи, спросил о ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.073"
       ]
     },
     "captive_guard": {
@@ -2877,7 +2893,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 65,
+      "mention_count": 66,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2885,13 +2901,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-24T08:33:00",
-          "excerpt": "ирамэ сохраняла расстояние и не позволяла ему оказаться за своей спиной. Несколько мгновений никто не говорил. **Итачи Учиха:** — Полагаю, вы знакомы с моим братом? **Сирамэ:** — Да. Она не стала продолжать разговор. Вместо этого змея приблизилась к Шики, оста",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.070"
         },
         {
           "at": "0010-05-24T08:35:00",
@@ -2906,21 +2915,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.072"
+        },
+        {
+          "at": "0010-05-24T08:39:00",
+          "excerpt": "и Шики:** — Ага. Такой вот интересный эффект сопротивления ядам. Итачи удивлённо посмотрел на него. **Итачи Учиха:** — Даже алкоголю? Без маски, верхней одежды и котэ, оставленных ещё с вечера в спальне, Шики выглядел менее привычно для Учиха. Открытые предпле",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.073"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.072",
-          "state": "Закончил завтрак, стоит в кухне; при смехе сдержал кашель."
+          "seen": "s20.text.073",
+          "state": "Стоит с опорой на стол, сохраняется утомляемость."
         },
         {
-          "state": "Закончил завтрак, стоит в кухне; при смехе сдержал кашель."
+          "state": "Стоит с опорой на стол, сохраняется утомляемость."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.072"
+        "s20.text.073"
       ]
     },
     "itachi_medicine_s20": {
@@ -12823,7 +12839,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.072",
+        "s20.text.073",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -12834,7 +12850,8 @@
         "s20.text.068",
         "s20.text.069",
         "s20.text.070",
-        "s20.text.071"
+        "s20.text.071",
+        "s20.text.072"
       ]
     },
     "place:6f129332a8747c06": {
@@ -23229,7 +23246,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.072",
+          "seen": "s20.text.073",
           "state": "Направилась к входу убежища для встречи Саске и спутников.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25467,5 +25484,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1995
+  "source_turns_indexed": 1996
 }
