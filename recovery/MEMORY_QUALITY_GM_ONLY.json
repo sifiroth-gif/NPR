@@ -1,22 +1,22 @@
 {
   "current_focus": [
     "jugo",
-    "karin",
     "suigetsu",
-    "place:6e00741dc13ba584",
+    "place:11014cbdb7475554",
     "shirame"
   ],
-  "cursor": "s21.text.021",
+  "cursor": "s21.text.022",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1918,
-  "index_entities": 1038,
-  "index_source_records": 2123,
-  "indexed_cursor": "s21.text.021",
+  "focus_bytes": 1635,
+  "index_entities": 1040,
+  "index_source_records": 2124,
+  "indexed_cursor": "s21.text.022",
   "kinds": {
+    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 255,
-    "place": 720,
+    "place": 721,
     "thread": 2
   },
   "missing_critical": [],
@@ -26,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s21.text.022:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -478,9 +484,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
