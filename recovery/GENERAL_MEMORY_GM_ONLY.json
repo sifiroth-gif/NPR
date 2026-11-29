@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.063",
+  "cursor": "s20.text.064",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -13208,6 +13208,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.064",
         "s20.text.063"
       ]
     },
@@ -24805,7 +24806,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 195,
+      "mention_count": 196,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24813,13 +24814,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-22T14:47:00",
-          "excerpt": "Да, Сирамэ, спасибо. И если встретишь коюки, пока я не смогу брать её с собой, сильно опасно <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:47</text> ### Конохагакуре. Лесная тренировочная площадка",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.123"
         },
         {
           "at": "0010-05-24T00:01:00",
@@ -24834,21 +24828,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.063"
+        },
+        {
+          "at": "0010-05-24T00:07:00",
+          "excerpt": "ерное, спать. Про змей я предупредил, но им тоже нужно сказать, что какое-то время здесь будет людно. Коюки расправила кольца своего тела и приподнялась над подушкой. **Коюки:** — Тогда я сейчас схожу к ним. Мать малышей может испугаться, если утром почувствуе",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.064"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.063",
-          "state": "В спальне Шики, свернулась на кровати."
+          "seen": "s20.text.064",
+          "state": "Покинула спальню, направилась к местным змеям."
         },
         {
-          "state": "В спальне Шики, свернулась на кровати."
+          "state": "Покинула спальню, направилась к местным змеям."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s20.text.063"
+        "s20.text.064"
       ]
     },
     "white_snake_sage": {
@@ -25453,5 +25454,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1986
+  "source_turns_indexed": 1987
 }
