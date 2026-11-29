@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.119",
+  "cursor": "s19.text.120",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -171,7 +171,7 @@
       "id": "aoda",
       "kind": "npc",
       "label": "Аода",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-22T14:37:00",
@@ -186,17 +186,23 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.119"
+        },
+        {
+          "at": "0010-05-22T14:39:40",
+          "excerpt": "там у тебя запланировано. Отбой я спутал змею он для дейдара призвал Манду По игре: рад знакомству Аода, прошу, давай говорить тише, можешь наклониться? *Мастеру:* Да, в бою с Дейдарой Саске призвал Манду. Аода появился значительно позднее. В нашей истории зна",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.120"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.119"
+          "seen": "s19.text.120"
         }
       ],
       "sources": [
         "recovery/cast/aoda.json",
-        "recovery/HOT.json",
-        "s19.text.119"
+        "recovery/HOT.json"
       ]
     },
     "arai_mitiko": {
@@ -564,20 +570,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.119:0": {
+    "canon:s19.text.120:0": {
       "aliases": [
-        "canon:s19.text.119:0",
-        "s19.119: Аода впервые лично представлен Шики при посредничестве Сирамэ, успешно призван по договору Рьючидо за 6.25 фактической чакры; разместился кольцами на свободной поляне, точ"
+        "canon:s19.text.120:0",
+        "s19.120: игрок уточнил вне игры, что в оригинальном бою Саске с Дейдарой был призван Манда, а не Аода; отменил предположение о связи знакомства с Аодой с уже состоявшимся боем. В к"
       ],
       "facts": [],
-      "id": "canon:s19.text.119:0",
+      "id": "canon:s19.text.120:0",
       "kind": "canon",
-      "label": "s19.119: Аода впервые лично представлен Шики при посредничестве Сирамэ, успешно призван по договору Рьючидо за 6.25 фактической чакры; разместился кольцами на свободной поляне, точ",
+      "label": "s19.120: игрок уточнил вне игры, что в оригинальном бою Саске с Дейдарой был призван Манда, а не Аода; отменил предположение о связи знакомства с Аодой с уже состоявшимся боем. В к",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.119"
+        "s19.text.120"
       ]
     },
     "captive_guard": {
@@ -1095,7 +1101,7 @@
       "id": "deidara",
       "kind": "npc",
       "label": "Дейдара",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-03-12T14:10:00",
@@ -1103,13 +1109,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.129"
-        },
-        {
-          "at": "0010-03-15T08:43:21",
-          "excerpt": "xt color=\"secondary\" size=\"xs\">15 марта 1287 года · 08:43:21</text> ### Страна Рек. Северное ущелье Дейдара смотрел вниз. Птица несла его над противоположным склоном, поднимаясь на восходящих потоках воздуха. Светлые волосы трепал ветер. Под полурасстёгнутым п",
-          "source": "archive/session-011-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s11.text.070"
         },
         {
           "at": "0010-03-15T08:44:02",
@@ -1124,6 +1123,13 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.038"
+        },
+        {
+          "at": "0010-05-22T14:39:40",
+          "excerpt": "ий, то бой скорее всего не прошел. Не знаю как там у тебя запланировано. Отбой я спутал змею он для дейдара призвал Манду По игре: рад знакомству Аода, прошу, давай говорить тише, можешь наклониться? *Мастеру:* Да, в бою с Дейдарой Саске призвал Манду. Аода по",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.120"
         }
       ],
       "projections": [
@@ -11770,10 +11776,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.119",
+        "s19.text.120",
         "s19.text.116",
         "s19.text.117",
-        "s19.text.118"
+        "s19.text.118",
+        "s19.text.119"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -22683,7 +22690,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 114,
+      "mention_count": 115,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -22691,13 +22698,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-22T14:36:20",
-          "excerpt": "#призыа сирамэ# <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:36</text> ### Конохагакуре. Лесная тренировочная площадка Шики сложил печати Кабана, Собаки, Птицы, Обезь",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.117"
         },
         {
           "at": "0010-05-22T14:37:00",
@@ -22712,12 +22712,19 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.119"
+        },
+        {
+          "at": "0010-05-22T14:39:40",
+          "excerpt": "глаз почти к уровню его лица. Теперь ему не требовалось повышать голос, чтобы отшельник мог его услышать. Сирамэ переместилась ближе, устроившись между Шики и головой своего сородича. На соседней площадке инструктор возобновил занятие. Двое учеников продолжали",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.120"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s19.text.119",
+          "seen": "s19.text.120",
           "state": "Вышла из комнаты, намерена передать известие западным гнёздам.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24934,5 +24941,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1914
+  "source_turns_indexed": 1915
 }
