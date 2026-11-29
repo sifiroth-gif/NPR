@@ -105,6 +105,41 @@
         "bounty_ryo": 0,
         "status": "independent_shinobi; former Kusa nukenin, Kiri K-0418 revoked s19.015; four nonaggression agreements"
       }
+    },
+    {
+      "id": "scene-present-s20-182",
+      "cursor": "s20.text.182",
+      "section": "scene",
+      "sources": [
+        {
+          "path": "archive/turns/s20/s20.text.181.md",
+          "contains": [
+            "Аода склонился в знак прощания.",
+            "Найду Саске-сама при первой возможности."
+          ]
+        },
+        {
+          "path": "archive/turns/s20/s20.text.182.md",
+          "contains": [
+            "Итачи проснулся и направился на кухню.",
+            "Сирамэ устроилась возле входа в лабораторию"
+          ]
+        }
+      ],
+      "expected": {
+        "present": [
+          "shiki",
+          "itachi",
+          "aoda"
+        ]
+      },
+      "replacement": {
+        "present": [
+          "shiki",
+          "itachi",
+          "shirame"
+        ]
+      }
     }
   ]
 }
