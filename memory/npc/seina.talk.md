@@ -1,4 +1,4 @@
-# Кирисава Сэйна · разговоры с Шики (78 ходов)
+# Кирисава Сэйна · разговоры с Шики (79 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -9,4 +9,4 @@
 - s08: 1 ходов, s08.text.030–s08.text.030 → `memory/npc/seina.talk.s08.md`
 - s15: 20 ходов, s15.text.053–s15.text.109 → `memory/npc/seina.talk.s15.md`
 - s19: 20 ходов, s19.text.050–s19.text.079 → `memory/npc/seina.talk.s19.md`
-- s20: 12 ходов, s20.text.128–s20.text.143 → `memory/npc/seina.talk.s20.md`
+- s20: 13 ходов, s20.text.128–s20.text.144 → `memory/npc/seina.talk.s20.md`
