@@ -1,18 +1,18 @@
 {
   "current_focus": [
     "itachi",
-    "sasuke",
-    "place:a4e55201b1d76753",
     "shirame",
+    "place:a4e55201b1d76753",
     "itachi_letter_sasuke_s21"
   ],
-  "cursor": "s21.text.008",
+  "cursor": "s21.text.009",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2110,
-  "index_entities": 1034,
-  "index_source_records": 2110,
-  "indexed_cursor": "s21.text.008",
+  "focus_bytes": 1617,
+  "index_entities": 1035,
+  "index_source_records": 2111,
+  "indexed_cursor": "s21.text.009",
   "kinds": {
+    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 252,
@@ -26,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s21.text.009:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -478,9 +484,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.009: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Мицу (`npc/mitsu`), Асумага Тосэ (`npc/kusa_leader`), план сюжета, поправки игрока: 1
 - s21.text.008: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кирисава Сэйна (`npc/seina`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), вещь `itachi_treatment_protocol_s20`, план сюжета
 - s21.text.007: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_lab_results_s20`, вещь `itachi_treatment_protocol_s20`
 - s21.text.006: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s20.text.134: Итачи Учиха (`npc/itachi`)
 - s20.text.133: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`)
 - s20.text.132: Кирисава Сэйна (`npc/seina`), вещь `itachi_induction_meds_s20`, поправки игрока: 1
-- s20.text.131: вещь `cash_1184`, вещь `itachi_induction_meds_s20`, поправки игрока: 1
