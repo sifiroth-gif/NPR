@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.170",
+  "cursor": "s20.text.171",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -590,22 +590,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s20.text.170:0": {
-      "aliases": [
-        "canon:s20.text.170:0",
-        "s20.170: Йиг знает имя Мугами Шики. Его сравнение Шики с местом соприкосновения миров — интерпретация, не доказанная новая механика. Йиг предложил встречу Хару на поверхности до су"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.170:0",
-      "kind": "canon",
-      "label": "s20.170: Йиг знает имя Мугами Шики. Его сравнение Шики с местом соприкосновения миров — интерпретация, не доказанная новая механика. Йиг предложил встречу Хару на поверхности до су",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.170"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2385,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2393,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T13:59:00",
-          "excerpt": "Пусть его отец восстановит то, что разрушил. А мальчик сам скажет, чьим сыном хочет остаться. **Ход Шики.** Йиг признал Хару своим ребёнком, распознал родственную нечеловеческую природу Шики. Утверждает, что может остановить превращение; требует восстановления",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.165"
         },
         {
           "at": "0010-05-26T14:02:00",
@@ -2430,6 +2407,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.170"
+        },
+        {
+          "at": "0010-05-26T14:18:00",
+          "excerpt": "есь. Я пойду с тобой к мальчику, если ты не против. До сумерек оставалось несколько часов. Йиг согласился встретить Хару на поверхности святилища и предоставить ему возможность самому решить свою судьбу. **Ход Шики.** Шики вышел через монету физическим Хирайши",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.171"
         }
       ],
       "projections": [
@@ -17437,7 +17421,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.170",
         "s20.text.161",
         "s20.text.162",
         "s20.text.163",
@@ -17446,7 +17429,8 @@
         "s20.text.166",
         "s20.text.167",
         "s20.text.168",
-        "s20.text.169"
+        "s20.text.169",
+        "s20.text.170"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -19875,6 +19859,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.171",
         "s20.text.158",
         "s20.text.159",
         "s20.text.160"
@@ -23758,7 +23743,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 163,
+      "mention_count": 164,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23766,13 +23751,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T14:09:00",
-          "excerpt": "у. Ты не знаешь, кто перед тобой. Я тоже не знаю. Мужчина подчинился, но больше не возвращался к своим занятиям. Сирамэ устроилась кольцами возле ног Шики. Её светлая голова оставалась приподнятой, обращённой к Отцу змей. Она присутствовала при прежних изменен",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.168"
         },
         {
           "at": "0010-05-26T14:12:00",
@@ -23787,26 +23765,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.170"
+        },
+        {
+          "at": "0010-05-26T14:18:00",
+          "excerpt": "снаружи на влажную землю. Пространственная формула замкнулась, и Хирайшин перенёс его на поверхность. Сирамэ самостоятельно выбралась через расщелину вслед за ним. Пожилая женщина всё ещё находилась возле семи столбов. Услышав движение, она поднялась с каменно",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.171"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.170",
-          "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
+          "seen": "s20.text.171",
+          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
+          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.170"
+        "s20.text.171"
       ]
     },
     "shiranami": {
@@ -23934,7 +23919,8 @@
     "shrine_elder_visitor_s20": {
       "aliases": [
         "shrine elder visitor s20",
-        "Пожилая посетительница святилища"
+        "Пожилая посетительница святилища",
+        "shrine_elder_visitor_s20"
       ],
       "facts": [],
       "id": "shrine_elder_visitor_s20",
@@ -23944,12 +23930,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.161",
-          "state": "Оставила чашу в проходе, встретила Шики."
+          "seen": "s20.text.171",
+          "state": "Завершила подношение и ушла по лесной тропе."
+        },
+        {
+          "state": "Завершила подношение и ушла по лесной тропе."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_elder_visitor_s20.json"
+        "recovery/cast/shrine_elder_visitor_s20.json",
+        "recovery/HOT.json",
+        "s20.text.171"
       ]
     },
     "shrine_hiraishin_coin_s20": {
@@ -23966,11 +23957,12 @@
       "projections": [
         {
           "holder": "world",
-          "since": "s20.text.161"
+          "since": "s20.text.161",
+          "turn": "s20.text.171"
         }
       ],
       "sources": [
-        "s20.text.161"
+        "s20.text.171"
       ]
     },
     "signalshchik": {
@@ -25625,7 +25617,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.170",
+          "seen": "s20.text.171",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -25634,8 +25626,7 @@
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s20.text.170"
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -26091,12 +26082,12 @@
     },
     {
       "from": "shrine_hiraishin_coin_s20",
-      "source": "s20.text.161",
+      "source": "s20.text.171",
       "status": "projected",
       "to": "world",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2091
+  "source_turns_indexed": 2092
 }
