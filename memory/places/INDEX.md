@@ -104,6 +104,7 @@
 - Сунагакуре, северный жилой квартал · `places/sunagakure-severnyy-zhiloy-kvartal` · 5 ход(ов), s18–s18
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
+- Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19
 - Кусагакуре, северный проезд УВБ у повозки · `places/kusagakure-severnyy-proezd-uvb-u-povozki` · 4 ход(ов), s05–s05
 - Кусагакуре, служебный двор под верхним архивом старого административного крыла · `places/kusagakure-sluzhebnyy-dvor-pod-verkhnim-arkhivom-starogo-adm` · 4 ход(ов), s06–s06
 - Кусагакуре, торговая улица у восточного перекрёстка · `places/kusagakure-torgovaya-ulitsa-u-vostochnogo-perekrestka` · 4 ход(ов), s15–s15
@@ -122,7 +123,6 @@
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакуре, Центральный госпитальный блок · `places/konokhagakure-tsentralnyy-gospitalnyy-blok` · 3 ход(ов), s02–s02
-- Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 3 ход(ов), s19–s19
 - Конохагакуре, Восточный госпиталь · `places/konokhagakure-vostochnyy-gospital` · 3 ход(ов), s01–s01
 - Кусагакуре, Дом Хасэ · `places/kusagakure-dom-khase` · 3 ход(ов), s03–s03
 - Кусагакуре, дом Магами Шики · `places/kusagakure-dom-magami-shiki` · 3 ход(ов), s04–s04

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.114",
+  "cursor": "s19.text.115",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.114:0": {
+    "canon:s19.text.115:0": {
       "aliases": [
-        "canon:s19.text.114:0",
-        "s19.114: разговор по связи завершён благодарностью Шики; Какаши показал книгу Джирайи из серии «Ича Ича», развернул копию карты поиска, запросил сведения из личного опыта Шики о ге"
+        "canon:s19.text.115:0",
+        "s19.115: Шики сообщил Какаши ограниченность опыта боя с носителем Итачи 15.03 (s11.045–050), не раскрыл механизм техники как установленный факт. Какаши не считает прежний бой мерой"
       ],
       "facts": [],
-      "id": "canon:s19.text.114:0",
+      "id": "canon:s19.text.115:0",
       "kind": "canon",
-      "label": "s19.114: разговор по связи завершён благодарностью Шики; Какаши показал книгу Джирайи из серии «Ича Ича», развернул копию карты поиска, запросил сведения из личного опыта Шики о ге",
+      "label": "s19.115: Шики сообщил Какаши ограниченность опыта боя с носителем Итачи 15.03 (s11.045–050), не раскрыл механизм техники как установленный факт. Какаши не считает прежний бой мерой",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.114"
+        "s19.text.115"
       ]
     },
     "captive_guard": {
@@ -2378,11 +2378,12 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.101"
+          "seen": "s19.text.115"
         }
       ],
       "sources": [
-        "recovery/cast/hiashi.json"
+        "recovery/cast/hiashi.json",
+        "s19.text.115"
       ]
     },
     "hidan": {
@@ -3301,7 +3302,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.114",
+          "seen": "s19.text.115",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         },
         {
@@ -3310,7 +3311,8 @@
       ],
       "sources": [
         "recovery/cast/kakashi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s19.text.115"
       ]
     },
     "kakuzu": {
@@ -8482,9 +8484,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.114",
+        "s19.text.115",
         "s19.text.112",
-        "s19.text.113"
+        "s19.text.113",
+        "s19.text.114"
       ]
     },
     "place:276d4dd340be9bee": {
@@ -22501,23 +22504,23 @@
     "shiki_yamato_coin_s19": {
       "aliases": [
         "shiki yamato coin s19",
-        "Вторая монета с индивидуальной меткой Хирайшина Шики"
+        "Монета с меткой Хирайшина для Ямато"
       ],
       "facts": [],
       "id": "shiki_yamato_coin_s19",
       "kind": "item",
-      "label": "Вторая монета с индивидуальной меткой Хирайшина Шики",
+      "label": "Монета с меткой Хирайшина для Ямато",
       "mention_count": 0,
       "mentions": [],
       "projections": [
         {
-          "holder": "kakashi",
+          "holder": "yamato",
           "since": "s19.text.084",
-          "turn": "s19.text.084"
+          "turn": "s19.text.115"
         }
       ],
       "sources": [
-        "s19.text.084"
+        "s19.text.115"
       ]
     },
     "shima": {
@@ -24370,7 +24373,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24378,13 +24381,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.039"
-        },
-        {
-          "at": "0010-05-22T09:16:00",
-          "excerpt": "ики оставил ему во время совместного изучения Хирайшина. **Какаши:** — Одну оставлю себе. Вторую получит Ямато. Дзёнин убрал монеты в отдельные отделения жилета, после чего сделал соответствующие пометки на карте поисковой операции. Теперь при разделении отряд",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.084"
         },
         {
           "at": "0010-05-22T14:00:00",
@@ -24399,18 +24395,31 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.113"
+        },
+        {
+          "at": "0010-05-22T14:09:00",
+          "excerpt": "о по себе не гарантирует защиты. При столкновении с Итачи будем прикрывать друг друга. Из резиденции вышел Ямато. В руках он держал несколько листов, скреплённых металлическим зажимом. Заметив Шики, он приветственно кивнул. Какаши извлёк одну из двух полученны",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.115"
         }
       ],
       "projections": [
         {
           "fears": "Раскрытие подмены до получения сведений, потеря контроля над миссией.",
-          "seen": "s13.text.013",
+          "seen": "s19.text.115",
+          "state": "Его деревянный разведчик обнаружил встречу Шики с Кабуто и передал короткий сигнал до уничтожения.",
+          "wants": "Провести скрытую встречу с агентом Сасори, сохранив боеспособность команды и контроль над Наруто."
+        },
+        {
+          "fears": "Раскрытие подмены до получения сведений, потеря контроля над миссией.",
           "state": "Его деревянный разведчик обнаружил встречу Шики с Кабуто и передал короткий сигнал до уничтожения.",
           "wants": "Провести скрытую встречу с агентом Сасори, сохранив боеспособность команды и контроль над Наруто."
         }
       ],
       "sources": [
-        "recovery/cast/yamato.json"
+        "recovery/cast/yamato.json",
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -24866,12 +24875,12 @@
     },
     {
       "from": "shiki_yamato_coin_s19",
-      "source": "s19.text.084",
+      "source": "s19.text.115",
       "status": "projected",
-      "to": "kakashi",
+      "to": "yamato",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1909
+  "source_turns_indexed": 1910
 }
