@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.100",
+  "cursor": "s19.text.101",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.100:0": {
+    "canon:s19.text.101:0": {
       "aliases": [
-        "canon:s19.text.100:0",
-        "s19.text.100: Шики прямо назвал исследовательский интерес и необходимость защиты себя и близких мотивами преобразований; при отказе Ао не искал бы альтернативного способа получения"
+        "canon:s19.text.101:0",
+        "s19.text.101: Шики завершил визит к Хиаши без нового обещания, снял маску (в медицинской сумке), капюшон и котэ сохранены. В 11:43 встретил Шикамару и Тёдзи на торговой улице при п"
       ],
       "facts": [],
-      "id": "canon:s19.text.100:0",
+      "id": "canon:s19.text.101:0",
       "kind": "canon",
-      "label": "s19.text.100: Шики прямо назвал исследовательский интерес и необходимость защиты себя и близких мотивами преобразований; при отказе Ао не искал бы альтернативного способа получения",
+      "label": "s19.text.101: Шики завершил визит к Хиаши без нового обещания, снял маску (в медицинской сумке), капюшон и котэ сохранены. В 11:43 встретил Шикамару и Тёдзи на торговой улице при п",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.100"
+        "s19.text.101"
       ]
     },
     "captive_guard": {
@@ -820,11 +820,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.004"
+          "seen": "s19.text.101"
         }
       ],
       "sources": [
-        "recovery/cast/choji.json"
+        "recovery/cast/choji.json",
+        "recovery/HOT.json",
+        "s19.text.101"
       ]
     },
     "chojuro": {
@@ -2378,13 +2380,12 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.100"
+          "seen": "s19.text.101"
         }
       ],
       "sources": [
         "recovery/cast/hiashi.json",
-        "recovery/HOT.json",
-        "s19.text.100"
+        "s19.text.101"
       ]
     },
     "hidan": {
@@ -12997,6 +12998,24 @@
         "s16.text.121"
       ]
     },
+    "place:7853025dceff5ecd": {
+      "aliases": [
+        "place:7853025dceff5ecd",
+        "Конохагакуре, торговая улица",
+        "Конохагакуре",
+        "торговая улица"
+      ],
+      "facts": [],
+      "id": "place:7853025dceff5ecd",
+      "kind": "place",
+      "label": "Конохагакуре, торговая улица",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.101"
+      ]
+    },
     "place:789863bd5f678e3c": {
       "aliases": [
         "place:789863bd5f678e3c",
@@ -16927,12 +16946,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.100",
         "s19.text.095",
         "s19.text.096",
         "s19.text.097",
         "s19.text.098",
-        "s19.text.099"
+        "s19.text.099",
+        "s19.text.100"
       ]
     },
     "place:c260bf06d3c7477d": {
@@ -21911,12 +21930,17 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.004",
+          "seen": "s19.text.101",
+          "state": "Остался на поверхности наблюдать за отделённым телом Хидана."
+        },
+        {
           "state": "Остался на поверхности наблюдать за отделённым телом Хидана."
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json"
+        "recovery/cast/shikamaru.json",
+        "recovery/HOT.json",
+        "s19.text.101"
       ]
     },
     "shiki_arm_wraps": {
@@ -24729,5 +24753,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1895
+  "source_turns_indexed": 1896
 }
