@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.113",
+  "cursor": "s20.text.114",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.114:0": {
+      "aliases": [
+        "canon:s20.text.114:0",
+        "s20.114: Хакудзя-сэннин разрешила Шики оставить личную физическую метку Хирайшина на небольшой свободной каменной площадке за западной галереей Рьючидо, не в самом внутреннем святи"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.114:0",
+      "kind": "canon",
+      "label": "s20.114: Хакудзя-сэннин разрешила Шики оставить личную физическую метку Хирайшина на небольшой свободной каменной площадке за западной галереей Рьючидо, не в самом внутреннем святи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.114"
       ]
     },
     "captive_guard": {
@@ -3990,7 +4006,7 @@
       "id": "khakudzya_sennin",
       "kind": "npc",
       "label": "Хакудзя-сэннин",
-      "mention_count": 55,
+      "mention_count": 56,
       "mentions": [
         {
           "at": "0010-03-04T07:29:25",
@@ -3998,13 +4014,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.041"
-        },
-        {
-          "at": "0010-05-25T00:14:00",
-          "excerpt": "и Бьякуган. Хотя в отношении последнего есть подозрения, что это Тенсейган. При упоминании Риннегана Хакудзя-сэннин перестала покачивать кончиком хвоста. Она отложила трубку и приблизилась настолько, что её голова оказалась на одном уровне с головой Шики. **Ха",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.110"
         },
         {
           "at": "0010-05-25T00:17:00",
@@ -4019,6 +4028,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.113"
+        },
+        {
+          "at": "0010-05-25T00:23:00",
+          "excerpt": "ин-сама, можно я оставлю метку Хирайшина в Рьючидо, чтобы иметь возможность быстро перемещаться сюда? Хакудзя-сэннин отложила трубку. Её голова немного приподнялась над каменным возвышением. **Хакудзя-сэннин:** — Хирайшин? Искусство Второго Хокагэ? Старая змея",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.114"
         }
       ],
       "projections": [
@@ -18796,7 +18812,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.113",
+        "s20.text.114",
         "s10.text.063",
         "s10.text.064",
         "s10.text.065",
@@ -18810,7 +18826,8 @@
         "s20.text.108",
         "s20.text.109",
         "s20.text.110",
-        "s20.text.112"
+        "s20.text.112",
+        "s20.text.113"
       ]
     },
     "place:d643ebbca231a7b4": {
@@ -22098,7 +22115,7 @@
       "id": "ryuchi_west_elder",
       "kind": "npc",
       "label": "Старая змея",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0010-03-04T07:30:00",
@@ -22106,13 +22123,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.042"
-        },
-        {
-          "at": "0010-05-25T00:10:00",
-          "excerpt": "о любопытен. Мы могли спорить целыми днями о природе живого. Он искал сходство между существами, я — различия. Старая змея немного помолчала. Вода, просачивавшаяся через свод пещеры, падала в небольшое углубление возле стены. За долгие годы капли выточили в ка",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.108"
         },
         {
           "at": "0010-05-25T00:11:00",
@@ -22127,6 +22137,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.110"
+        },
+        {
+          "at": "0010-05-25T00:23:00",
+          "excerpt": "много приподнялась над каменным возвышением. **Хакудзя-сэннин:** — Хирайшин? Искусство Второго Хокагэ? Старая змея некоторое время рассматривала Шики. Её интерес сменился сосредоточенностью. По длинному телу прошла волна мышечных сокращений, когда она разверну",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.114"
         }
       ],
       "projections": [
@@ -23533,7 +23550,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.113",
+          "seen": "s20.text.114",
           "state": "Покинула внутреннее святилище, направляется в Страну Рек для расспросов; прибытие не подтверждено.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23546,8 +23563,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s20.text.113"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -25163,7 +25179,7 @@
       "projections": [
         {
           "body": "s14.text.047: кратковременное локальное поражение слизистой у основания клыков кровью Шики после укуса; направленное лечение прекратило поражение, цвет ткани восстановлен, боль исчезла по её словам. Некроза или системного поражения не установлено.",
-          "seen": "s20.text.113",
+          "seen": "s20.text.114",
           "state": "Продолжает беседу, спрашивает о воле ребёнка."
         },
         {
@@ -25173,7 +25189,7 @@
       "sources": [
         "recovery/cast/white_snake_sage.json",
         "recovery/HOT.json",
-        "s20.text.113"
+        "s20.text.114"
       ]
     },
     "willow_dispatch": {
@@ -25756,5 +25772,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2034
+  "source_turns_indexed": 2035
 }
