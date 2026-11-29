@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.114",
+  "cursor": "s20.text.115",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.114:0": {
+    "canon:s20.text.115:0": {
       "aliases": [
-        "canon:s20.text.114:0",
-        "s20.114: Хакудзя-сэннин разрешила Шики оставить личную физическую метку Хирайшина на небольшой свободной каменной площадке за западной галереей Рьючидо, не в самом внутреннем святи"
+        "canon:s20.text.115:0",
+        "s20.115: личная физическая метка Хирайшина Шики нанесена на устойчивый известняк площадки за западной галереей Рьючидо (около 7 м в поперечнике, два прохода), с разрешения Хакудзя-"
       ],
       "facts": [],
-      "id": "canon:s20.text.114:0",
+      "id": "canon:s20.text.115:0",
       "kind": "canon",
-      "label": "s20.114: Хакудзя-сэннин разрешила Шики оставить личную физическую метку Хирайшина на небольшой свободной каменной площадке за западной галереей Рьючидо, не в самом внутреннем святи",
+      "label": "s20.115: личная физическая метка Хирайшина Шики нанесена на устойчивый известняк площадки за западной галереей Рьючидо (около 7 м в поперечнике, два прохода), с разрешения Хакудзя-",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.114"
+        "s20.text.115"
       ]
     },
     "captive_guard": {
@@ -4006,7 +4006,7 @@
       "id": "khakudzya_sennin",
       "kind": "npc",
       "label": "Хакудзя-сэннин",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0010-03-04T07:29:25",
@@ -4014,13 +4014,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.041"
-        },
-        {
-          "at": "0010-05-25T00:17:00",
-          "excerpt": "### Рьючидо. Внутреннее святилище **Мугами Шики:** — Нового ничего не находил. Всё старое на месте. Хакудзя-сэннин задумчиво прищурилась. Кончик её хвоста медленно скользнул по каменному возвышению. **Хакудзя-сэннин:** — Любопытно. После последней линьки ты то",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.112"
         },
         {
           "at": "0010-05-25T00:20:00",
@@ -4035,6 +4028,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.114"
+        },
+        {
+          "at": "0010-05-25T00:28:00",
+          "excerpt": "## Рьючидо. Западная галерея **Мугами Шики:** — Хорошо. Но я учился по остаткам знаний Четвёртого. **Хакудзя-сэннин:** — Намикадзэ Минато. Пожалуй, немногие люди за столь короткую жизнь успели приобрести такую известность. Бурая змея повела Шики вдоль западной",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.115"
         }
       ],
       "projections": [
@@ -6164,12 +6164,17 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s13.text.058",
+          "seen": "s20.text.115",
+          "state": "То же животное, что western_nest_young_courier; отдельная карточка возникла из подписи «Молодая змея» и не означает третьей змеи. Ушла вместе со взрослой."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "То же животное, что western_nest_young_courier; отдельная карточка возникла из подписи «Молодая змея» и не означает третьей змеи. Ушла вместе со взрослой."
         }
       ],
       "sources": [
-        "recovery/cast/molodaya_zmeya.json"
+        "recovery/cast/molodaya_zmeya.json",
+        "recovery/HOT.json"
       ]
     },
     "morioka_escort_leader": {
@@ -16608,6 +16613,23 @@
         "s19.text.041"
       ]
     },
+    "place:ae7ace4e19815508": {
+      "aliases": [
+        "place:ae7ace4e19815508",
+        "Рьючидо, площадка за западной галереей",
+        "площадка за западной галереей"
+      ],
+      "facts": [],
+      "id": "place:ae7ace4e19815508",
+      "kind": "place",
+      "label": "Рьючидо, площадка за западной галереей",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.115"
+      ]
+    },
     "place:ae853e75dcce0956": {
       "aliases": [
         "place:ae853e75dcce0956",
@@ -18812,7 +18834,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.114",
         "s10.text.063",
         "s10.text.064",
         "s10.text.065",
@@ -18827,7 +18848,8 @@
         "s20.text.109",
         "s20.text.110",
         "s20.text.112",
-        "s20.text.113"
+        "s20.text.113",
+        "s20.text.114"
       ]
     },
     "place:d643ebbca231a7b4": {
@@ -22979,27 +23001,6 @@
         "s15.text.070"
       ]
     },
-    "shiki_finances": {
-      "aliases": [
-        "shiki finances"
-      ],
-      "facts": [],
-      "id": "shiki_finances",
-      "kind": "item",
-      "label": "shiki finances",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.068",
-          "turn": "s16.text.140"
-        }
-      ],
-      "sources": [
-        "s16.text.140"
-      ]
-    },
     "shiki_hair_markers": {
       "aliases": [
         "shiki hair markers"
@@ -23234,6 +23235,27 @@
       ],
       "sources": [
         "s16.text.068"
+      ]
+    },
+    "shiki_ryuchido_marker_s20": {
+      "aliases": [
+        "shiki ryuchido marker s20",
+        "Личная метка Хирайшина в Рьючидо"
+      ],
+      "facts": [],
+      "id": "shiki_ryuchido_marker_s20",
+      "kind": "item",
+      "label": "Личная метка Хирайшина в Рьючидо",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.115"
+        }
+      ],
+      "sources": [
+        "s20.text.115"
       ]
     },
     "shiki_s17_report_folder": {
@@ -23550,7 +23572,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.114",
+          "seen": "s20.text.115",
           "state": "Покинула внутреннее святилище, направляется в Страну Рек для расспросов; прибытие не подтверждено.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25167,8 +25189,7 @@
     "white_snake_sage": {
       "aliases": [
         "white snake sage",
-        "Белая Змея / Хакудзя-сэннин",
-        "white_snake_sage"
+        "Белая Змея / Хакудзя-сэннин"
       ],
       "facts": [],
       "id": "white_snake_sage",
@@ -25188,8 +25209,7 @@
       ],
       "sources": [
         "recovery/cast/white_snake_sage.json",
-        "recovery/HOT.json",
-        "s20.text.114"
+        "recovery/HOT.json"
       ]
     },
     "willow_dispatch": {
@@ -25350,13 +25370,6 @@
     }
   },
   "links": [
-    {
-      "from": "shiki_finances",
-      "source": "s16.text.140",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "inquiry_contact_token",
       "source": "s09.text.073",
@@ -25769,8 +25782,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_ryuchido_marker_s20",
+      "source": "s20.text.115",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2035
+  "source_turns_indexed": 2036
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.115: вещь `shiki_ryuchido_marker_s20`, поправки игрока: 1
 - s20.text.114: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), поправки игрока: 1
 - s20.text.113: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Сирамэ (`npc/shirame`)
 - s20.text.112: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s20.text.058: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.057: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s20.text.056: Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s20.text.055: Итачи Учиха (`npc/itachi`), вещь `groceries_s20`, вещь `itachi_medicine_s20`, поправки игрока: 1

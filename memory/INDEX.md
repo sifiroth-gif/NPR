@@ -1,11 +1,12 @@
-# Карта мира NPR · на ходе `s20.text.114`
+# Карта мира NPR · на ходе `s20.text.115`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (380) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (381) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (283)
+- Молодая змея — по подписи в сцене · `npc/molodaya_zmeya` · в сцене
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu`
@@ -122,7 +123,6 @@
 - western_nest_adult_courier —  · `npc/western_nest_adult_courier`
 - Второй шиноби Тумана — Младший из двух проверяющих у трапа; индивидуальные приметы… · `npc/kiri_port_guard_junior`
 - Неизвестный наблюдатель за ивами — Скрыто наблюдал заставный мост до тех пор, пока Шики не снял капюшон. · `npc/willow_observer`
-- Молодая змея — по подписи в сцене · `npc/molodaya_zmeya`
 - Неизвестный связной в маске АНБУ — Связной, пришедший на назначенную передачу отчёта независимого наблюдателя. · `npc/root_wayhouse_liaison`
 - Сиранами — Призыв Орочимару, ранее временно подчинённый обычным Шаринганом Шики. · `npc/shiranami`
 - Коричневая змея-наблюдатель — Небольшая коричневая змея, чужеродный чакровый контур печат… · `npc/orochimaru_scout_snake`
@@ -297,7 +297,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (140)
+## Вещи (141)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
@@ -418,6 +418,7 @@
 - `shiki_new_refuge` · `items/shiki_new_refuge`
 - `shiki_private_line_gaara_plate` · `items/shiki_private_line_gaara_plate`
 - `shiki_private_line_kiri_plate` · `items/shiki_private_line_kiri_plate`
+- `shiki_ryuchido_marker_s20` · `items/shiki_ryuchido_marker_s20`
 - `shiki_s17_report_folder` · `items/shiki_s17_report_folder`
 - `shiki_seina_coin_s19` · `items/shiki_seina_coin_s19`
 - `shiki_shelter_hiraishin_mark_s17` · `items/shiki_shelter_hiraishin_mark_s17`
