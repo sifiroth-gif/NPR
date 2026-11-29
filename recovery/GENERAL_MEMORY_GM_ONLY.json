@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.178",
+  "cursor": "s20.text.179",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -250,7 +250,7 @@
       "id": "aoda",
       "kind": "npc",
       "label": "Аода",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-05-22T14:37:00",
@@ -258,13 +258,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.118"
-        },
-        {
-          "at": "0010-05-22T14:42:00",
-          "excerpt": "Страны Рек, но точный район поиска ещё не определён. Две поисковые группы и я. Наруто тоже участвует. Аода неподвижно слушал Шики. Его нижняя челюсть лежала на земле, а зелёный глаз внимательно следил за лицом собеседника. При упоминании поисковой операции мыш",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.121"
         },
         {
           "at": "0010-05-22T14:45:00",
@@ -279,6 +272,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.048"
+        },
+        {
+          "at": "0010-05-26T20:48:00",
+          "excerpt": "ого пространства. Она приподняла голову, определяя направление ветра и осматривая ближайшие склоны. **Сирамэ:** — Аода сможет здесь разместиться. Я помогу с адресацией призыва, как тогда, в Конохе. Итачи отошёл немного дальше, оставив Шики пространство для вып",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.179"
         }
       ],
       "projections": [
@@ -590,22 +590,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s20.text.178:0": {
-      "aliases": [
-        "canon:s20.text.178:0",
-        "s20.178: заказ трепростинила с устройством получен вечером 26.05 без доплаты; препарат не применён. Переход к метке склада Минаги успешно испытан. Итачи попросил Шики связаться с А"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.178:0",
-      "kind": "canon",
-      "label": "s20.178: заказ трепростинила с устройством получен вечером 26.05 без доплаты; препарат не применён. Переход к метке склада Минаги успешно испытан. Итачи попросил Шики связаться с А",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.178"
       ]
     },
     "captive_guard": {
@@ -2434,7 +2418,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.178"
+          "seen": "s20.text.179"
         }
       ],
       "sources": [
@@ -3040,17 +3024,17 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.178",
-          "state": "В жилой части убежища, читает; попросил Шики связаться с Аодой."
+          "seen": "s20.text.179",
+          "state": "На краю площадки для призыва Аоды; после спокойной ходьбы учащение дыхания разрешилось в покое."
         },
         {
-          "state": "В жилой части убежища, читает; попросил Шики связаться с Аодой."
+          "state": "На краю площадки для призыва Аоды; после спокойной ходьбы учащение дыхания разрешилось в покое."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.178"
+        "s20.text.179"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -6112,7 +6096,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.178",
+          "seen": "s20.text.179",
           "state": "Задремала на стуле рядом с сыном."
         },
         {
@@ -6121,8 +6105,7 @@
       ],
       "sources": [
         "recovery/cast/mitsu.json",
-        "recovery/HOT.json",
-        "s20.text.178"
+        "recovery/HOT.json"
       ]
     },
     "miura_tomo": {
@@ -6934,7 +6917,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.178"
+          "seen": "s20.text.179"
         },
         {
           "role": "по подписи в сцене"
@@ -10195,6 +10178,24 @@
       "projections": [],
       "sources": [
         "s02.text.117"
+      ]
+    },
+    "place:3dd1265732ade7f4": {
+      "aliases": [
+        "place:3dd1265732ade7f4",
+        "Страна Рек, горная долина неподалёку от убежища Шики",
+        "Страна Рек",
+        "горная долина неподалёку от убежища Шики"
+      ],
+      "facts": [],
+      "id": "place:3dd1265732ade7f4",
+      "kind": "place",
+      "label": "Страна Рек, горная долина неподалёку от убежища Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.179"
       ]
     },
     "place:3e2434ad55e1bb66": {
@@ -23004,8 +23005,7 @@
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json",
-        "s20.text.178"
+        "recovery/HOT.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23907,7 +23907,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 170,
+      "mention_count": 171,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23915,13 +23915,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T19:38:00",
-          "excerpt": "сходной анатомии. Медицинская чакра тоже может принять изменённое строение за нормальное и поддерживать именно его. Сирамэ подползла к столу, возле которого сидел Хару. Мальчик отложил зеркало и осторожно погладил её по спине. **Цунадэ:** — До выяснения механи",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.175"
         },
         {
           "at": "0010-05-26T19:45:00",
@@ -23936,19 +23929,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.178"
+        },
+        {
+          "at": "0010-05-26T20:48:00",
+          "excerpt": "жную одежду и собрал длинные чёрные волосы. Покинув Акацуки, он больше не носил её отличительного плаща. Сирамэ согласилась сопровождать обоих. --- ### Горная долина Для призыва Аоды подошёл широкий участок открытой местности неподалёку от убежища, достаточно ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.179"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.177",
+          "seen": "s20.text.179",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s20.text.179"
       ]
     },
     "shiranami": {
@@ -25223,11 +25230,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.054",
-          "turn": "s20.text.178"
+          "turn": "s20.text.179"
         }
       ],
       "sources": [
-        "s20.text.178"
+        "s20.text.179"
       ]
     },
     "tsunade": {
@@ -25272,7 +25279,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.178",
+          "seen": "s20.text.179",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         },
         {
@@ -26143,7 +26150,7 @@
     },
     {
       "from": "treprostinil_order_s20",
-      "source": "s20.text.178",
+      "source": "s20.text.179",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26241,5 +26248,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2099
+  "source_turns_indexed": 2100
 }
