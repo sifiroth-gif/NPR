@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.106",
+  "cursor": "s19.text.107",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.106:0": {
+    "canon:s19.text.107:0": {
       "aliases": [
-        "canon:s19.text.106:0",
-        "s19.text.106: по заявке Шики простыми словами объяснил Кэйдзи и присутствующей матери старую рубцовую связку, дефект мениска и износ хряща, предпочёл операцию, но с согласием Кэйдз"
+        "canon:s19.text.107:0",
+        "s19.text.107: Кэйдзи лёг на спину, вытянул ноги, остаточный дефект мениска сохраняется, дополнительное лечение не начато. Мать услышала, что чёрный цвет медицинской чакры сейчас са"
       ],
       "facts": [],
-      "id": "canon:s19.text.106:0",
+      "id": "canon:s19.text.107:0",
       "kind": "canon",
-      "label": "s19.text.106: по заявке Шики простыми словами объяснил Кэйдзи и присутствующей матери старую рубцовую связку, дефект мениска и износ хряща, предпочёл операцию, но с согласием Кэйдз",
+      "label": "s19.text.107: Кэйдзи лёг на спину, вытянул ноги, остаточный дефект мениска сохраняется, дополнительное лечение не начато. Мать услышала, что чёрный цвет медицинской чакры сейчас са",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.106"
+        "s19.text.107"
       ]
     },
     "captive_guard": {
@@ -3525,7 +3525,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-05-22T11:58:00",
-          "excerpt": "ся, так что не беспокойся. А ещё я мог бы осмотреть твоё колено. Возможно, удастся что-нибудь сделать. Кэйдзи посмотрел на собственную ногу. **Кэйдзи:** — Даже спустя столько лет? Он несколько секунд молчал, затем вновь протянул руку, на этот раз не отдёргивая",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.104"
         },
         {
           "at": "0010-05-22T12:07:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.106"
+        },
+        {
+          "at": "0010-05-22T12:25:00",
+          "excerpt": "ь? <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 12:25</text> ### Конохагакуре. Дом Кэйдзи **Мугами Шики:** — Да, госпожа. Это всего лишь цвет. Во всяком случае, сейчас. Хм… Кэйдзи, можешь лечь? Женщина ещё некоторое время рассматривала руки Ши",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.107"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.106",
+          "seen": "s19.text.107",
           "state": "После лечения s19.106: уменьшены рубцовое утолщение LCL, выпот, отёк и боль; мениск и хрящ восстановлены частично. Самостоятельное движение и частичная опора подтверждены, боевая нагрузка нет."
         },
         {
@@ -3568,7 +3568,7 @@
       "sources": [
         "recovery/cast/keiji.json",
         "recovery/HOT.json",
-        "s19.text.106"
+        "s19.text.107"
       ]
     },
     "keiji_mother": {
@@ -3581,7 +3581,7 @@
       "id": "keiji_mother",
       "kind": "npc",
       "label": "Мать Кэйдзи",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-05-22T11:58:00",
@@ -3603,17 +3603,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.106"
+        },
+        {
+          "at": "0010-05-22T12:25:00",
+          "excerpt": "сяком случае, сейчас. Хм… Кэйдзи, можешь лечь? Женщина ещё некоторое время рассматривала руки Шики. **Мать Кэйдзи:** — Никогда прежде такого не видела. Но главное, что сыну стало лучше. Кэйдзи послушно опустился на кушетку. Прежде чем лечь, он ещё раз согнул к",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.107"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.106"
+          "seen": "s19.text.107"
         }
       ],
       "sources": [
         "recovery/cast/keiji_mother.json",
         "recovery/HOT.json",
-        "s19.text.106"
+        "s19.text.107"
       ]
     },
     "khaguro": {
@@ -12279,9 +12286,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.106",
+        "s19.text.107",
         "s19.text.104",
-        "s19.text.105"
+        "s19.text.105",
+        "s19.text.106"
       ]
     },
     "place:6ba4d3b4450270f7": {
@@ -24836,5 +24844,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1901
+  "source_turns_indexed": 1902
 }
