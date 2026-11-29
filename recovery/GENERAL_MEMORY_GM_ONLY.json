@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.064",
+  "cursor": "s20.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,6 +602,22 @@
       ],
       "sources": [
         "s09.text.075"
+      ]
+    },
+    "canon:s20.text.065:0": {
+      "aliases": [
+        "canon:s20.text.065:0",
+        "s20.065: Шики спал до 08:12 24.05. Коюки сообщила о доставке предупреждения местным змеям; по её словам мать допускает присутствие людей при условии непосещения гнезда, пока не выв"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.065:0",
+      "kind": "canon",
+      "label": "s20.065: Шики спал до 08:12 24.05. Коюки сообщила о доставке предупреждения местным змеям; по её словам мать допускает присутствие людей при условии непосещения гнезда, пока не выв",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.065"
       ]
     },
     "captive_guard": {
@@ -2910,12 +2926,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.063",
-          "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
+          "seen": "s20.text.065",
+          "state": "Утром на кухне, готовит завтрак, умеренная дыхательная нагрузка, явной острой декомпенсации не обнаружено."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s20.text.065"
       ]
     },
     "itachi_medicine_s20": {
@@ -13208,8 +13225,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.064",
-        "s20.text.063"
+        "s20.text.065",
+        "s20.text.063",
+        "s20.text.064"
       ]
     },
     "place:75ebd6ee01dbbcd8": {
@@ -24806,7 +24824,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 196,
+      "mention_count": 197,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24814,13 +24832,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T00:01:00",
-          "excerpt": "#план лечения и лекарства складываю,призыв коюки# <text color=\"secondary\" size=\"xs\">Понедельник, 24 мая 1287 года · 00:01</text> ### Страна Рек. Убежище Мугами Шики Шики сложил медицинский протокол и убрал лекарственный ф",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.062"
         },
         {
           "at": "0010-05-24T00:04:00",
@@ -24835,21 +24846,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.064"
+        },
+        {
+          "at": "0010-05-24T08:12:00",
+          "excerpt": "а. Ночь прошла без происшествий, способных потревожить сон Шики. *** Утром рядом с его подушкой лежала Коюки. Белая змейка свернулась плотными кольцами, спрятав голову между ними. Почувствовав движение, она медленно расправила тело. **Коюки:** — Доброе утро. О",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.064",
-          "state": "Покинула спальню, направилась к местным змеям."
+          "seen": "s20.text.065",
+          "state": "Вернулась в спальню, рядом с Шики."
         },
         {
-          "state": "Покинула спальню, направилась к местным змеям."
+          "state": "Вернулась в спальню, рядом с Шики."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s20.text.064"
+        "s20.text.065"
       ]
     },
     "white_snake_sage": {
@@ -25454,5 +25472,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1987
+  "source_turns_indexed": 1988
 }
