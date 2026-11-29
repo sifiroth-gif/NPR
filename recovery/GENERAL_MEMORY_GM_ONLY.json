@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.081",
+  "cursor": "s20.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.081:0": {
+    "canon:s20.text.082:0": {
       "aliases": [
-        "canon:s20.text.081:0",
-        "s20.081: за изваянием святилища обнаружен небольшой двор у скалы, семь старых каменных столбиков с изображениями змей, свежие цветы. Читаемые фрагменты древней надписи: «…Отец змей"
+        "canon:s20.text.082:0",
+        "s20.082: посетительница святилища принесла молоко, варёные яйца и детскую сандалию с красной нитью; увидев Шики и Сирамэ, осталась на коленях, сказала, что исполнила указания бабуш"
       ],
       "facts": [],
-      "id": "canon:s20.text.081:0",
+      "id": "canon:s20.text.082:0",
       "kind": "canon",
-      "label": "s20.081: за изваянием святилища обнаружен небольшой двор у скалы, семь старых каменных столбиков с изображениями змей, свежие цветы. Читаемые фрагменты древней надписи: «…Отец змей",
+      "label": "s20.082: посетительница святилища принесла молоко, варёные яйца и детскую сандалию с красной нитью; увидев Шики и Сирамэ, осталась на коленях, сказала, что исполнила указания бабуш",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.081"
+        "s20.text.082"
       ]
     },
     "captive_guard": {
@@ -2926,16 +2926,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.081",
-          "state": "Вернулся внутрь убежища."
-        },
-        {
+          "seen": "s20.text.082",
           "state": "Вернулся внутрь убежища."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_medicine_s20": {
@@ -9460,14 +9456,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.081",
+        "s20.text.082",
         "s16.text.094",
         "s16.text.095",
         "s16.text.096",
         "s16.text.097",
         "s16.text.098",
         "s20.text.079",
-        "s20.text.080"
+        "s20.text.080",
+        "s20.text.081"
       ]
     },
     "place:3641cb3273b1ad66": {
@@ -21465,8 +21462,7 @@
     "river_shrine_elder_snake_s16": {
       "aliases": [
         "river shrine elder snake s16",
-        "Старая змея святилища",
-        "river_shrine_elder_snake_s16"
+        "Старая змея святилища"
       ],
       "facts": [],
       "id": "river_shrine_elder_snake_s16",
@@ -21482,8 +21478,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/river_shrine_elder_snake_s16.json",
-        "s20.text.081"
+        "recovery/cast/river_shrine_elder_snake_s16.json"
       ]
     },
     "road_armorer_s16": {
@@ -21839,7 +21834,7 @@
       "id": "ryuchi_west_elder",
       "kind": "npc",
       "label": "Старая змея",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-03-04T07:30:00",
@@ -21847,13 +21842,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.042"
-        },
-        {
-          "at": "0010-05-24T17:36:00",
-          "excerpt": "блюдалось. Сирамэ остановилась перед входом. **Сирамэ:** — Дальше сам посмотри. Из-под каменного изваяния выползла старая змея с потускневшей чешуёй. Та самая, которая отказалась покидать святилище двадцать пять дней назад. Она приблизилась к Шики и коснулась ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.079"
         },
         {
           "at": "0010-05-24T17:38:00",
@@ -21868,6 +21856,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.081"
+        },
+        {
+          "at": "0010-05-24T17:45:00",
+          "excerpt": "шка. Я больше никому не позволю трогать кладки. Она говорила торопливо, с трудом набирая воздух между фразами. Старая змея наблюдала за ней с каменного уступа. Несколько молодых ужей приблизились к разлитому молоку, но пить не стали. Женщина вынула из корзины ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.082"
         }
       ],
       "projections": [
@@ -23240,7 +23235,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 126,
+      "mention_count": 127,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23248,13 +23243,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-24T17:36:00",
-          "excerpt": "Итачи, в случае чего пропути чакру по метке к которой мы переместились. Пойдем Сирамэ <text color=\"secondary\" size=\"xs\">Понедельник, 24 мая 1287 года · 14:02–17:36</text> ### Страна Рек. Южные предгорья **Мугами Шики:** — Итачи, в случае чего пропусти чакру",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.079"
         },
         {
           "at": "0010-05-24T17:38:00",
@@ -23269,12 +23257,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.081"
+        },
+        {
+          "at": "0010-05-24T17:45:00",
+          "excerpt": "ев. Чакра принадлежала обычному человеку, не обученному искусствам шиноби. При ней не обнаруживалось оружия. Сирамэ выползла следом за Шики. Женщина увидела взрослую белую змею и окончательно перестала пытаться подняться. **Незнакомка:** — Я принесла всё, как ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.082"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.081",
+          "seen": "s20.text.082",
           "state": "Во дворе за изваянием, сопровождает Шики и старшую.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23288,7 +23283,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.081"
+        "s20.text.082"
       ]
     },
     "shiranami": {
@@ -25513,5 +25508,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2004
+  "source_turns_indexed": 2005
 }
