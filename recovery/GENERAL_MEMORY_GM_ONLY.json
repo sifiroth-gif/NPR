@@ -1,8 +1,58 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.125",
+  "cursor": "s19.text.127",
   "entities": {
+    "akamaru": {
+      "aliases": [
+        "akamaru",
+        "Акамару"
+      ],
+      "facts": [],
+      "id": "akamaru",
+      "kind": "npc",
+      "label": "Акамару",
+      "mention_count": 8,
+      "mentions": [
+        {
+          "at": "0001-07-02T15:08:00",
+          "excerpt": "ись вдоль заросшего оврага. Впереди шёл Киба Инузука. Его куртка промокла на плечах, а сидевший за пазухой Акамару время от времени поднимал голову и принюхивался. За ним следовала Хината Хьюга. Замыкал движение Шино Абураме. Оба необходимых свитка были у них ",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.068"
+        },
+        {
+          "at": "0010-05-22T09:15:00",
+          "excerpt": "— боевая поддержка; Сакура — медицинское сопровождение; Сай — воздушная разведка; Хината — Бьякуган; Киба и Акамару — поиск по запаху; Шино — распределённая разведка; Шики — независимый союзник, сенсорная и боевая поддержка. Предполагаемые этапы: выдвижение в ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.083"
+        },
+        {
+          "at": "0010-05-23T06:55:00",
+          "excerpt": "авные ворота Конохагакуре У ворот собирался поисковый отряд. Киба проверял крепления дорожного снаряжения Акамару. Хината беседовала с Сакурой, Шино стоял немного поодаль, укрыв нижнюю часть лица высоким воротником. Сай закончил укладывать принадлежности для р",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.126"
+        },
+        {
+          "at": "0010-05-23T06:57:00",
+          "excerpt": "дзюцу. Однако задавать вопросы перед выступлением не стала. Киба тем временем закончил проверять снаряжение Акамару. Выросший за прошедшие годы белый пёс теперь был достаточно крупным, чтобы нести своего хозяина. Он несколько раз втянул воздух, различая запахи",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.127"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "recovery/cast/akamaru.json",
+        "recovery/HOT.json"
+      ]
+    },
     "akatsuki": {
       "aliases": [
         "akatsuki"
@@ -159,8 +209,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ao.json",
-        "s19.text.125"
+        "recovery/cast/ao.json"
       ]
     },
     "aoda": {
@@ -577,20 +626,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.125:0": {
+    "canon:s19.text.127:0": {
       "aliases": [
-        "canon:s19.text.125:0",
-        "s19.125: игрок исправил темп: при продолжении свободной прогулки не останавливать сцену на произвольном времени без значимого события или решения; сжимать пустые интервалы. 18:24 п"
+        "canon:s19.text.127:0",
+        "s19.127: Шики выбрал совместное первоначальное движение и самостоятельный поиск после рассредоточения. Ямато передал две незадействованные пластины связи из запаса, они у Шики, пок"
       ],
       "facts": [],
-      "id": "canon:s19.text.125:0",
+      "id": "canon:s19.text.127:0",
       "kind": "canon",
-      "label": "s19.125: игрок исправил темп: при продолжении свободной прогулки не останавливать сцену на произвольном времени без значимого события или решения; сжимать пустые интервалы. 18:24 п",
+      "label": "s19.127: Шики выбрал совместное первоначальное движение и самостоятельный поиск после рассредоточения. Ямато передал две незадействованные пластины связи из запаса, они у Шики, пок",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.125"
+        "s19.text.127"
       ]
     },
     "captive_guard": {
@@ -671,23 +720,32 @@
     },
     "cash_1184": {
       "aliases": [
-        "cash 1184"
+        "cash 1184",
+        "Дорожная наличность"
       ],
       "facts": [],
       "id": "cash_1184",
       "kind": "item",
-      "label": "cash 1184",
-      "mention_count": 0,
-      "mentions": [],
+      "label": "Дорожная наличность",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-23T06:55:00",
+          "excerpt": "двигаться вместе с нами или вести самостоятельный поиск, поддерживая связь с обеими группами? <caption>Чакра: 600/600. Дорожная наличность: 198 000 рё.</caption> **Ход Шики.** Шики нашёл ночлег в знакомой гостинице за 600 рё; ночь без происшествий. По согласов",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.126"
+        }
+      ],
       "projections": [
         {
           "holder": "shiki",
           "since": "s09.text.096",
-          "turn": "s16.text.140"
+          "turn": "s19.text.126"
         }
       ],
       "sources": [
-        "s16.text.140"
+        "s19.text.126"
       ]
     },
     "chelovek_v_maske": {
@@ -2486,6 +2544,57 @@
         "recovery/cast/hidan.json"
       ]
     },
+    "hinata": {
+      "aliases": [
+        "hinata",
+        "Хината Хьюга"
+      ],
+      "facts": [],
+      "id": "hinata",
+      "kind": "npc",
+      "label": "Хината Хьюга",
+      "mention_count": 4,
+      "mentions": [
+        {
+          "at": "0001-07-02T15:08:00",
+          "excerpt": "на плечах, а сидевший за пазухой Акамару время от времени поднимал голову и принюхивался. За ним следовала Хината Хьюга. Замыкал движение Шино Абураме. Оба необходимых свитка были у них уже давно. Проблема заключалась в пути к башне. После того как они увидели",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.068"
+        },
+        {
+          "at": "0001-07-02T21:45:00",
+          "excerpt": "пешно завершивших второй этап по-прежнему числились три команды: Песок, Трава и команда Курэнай из Конохи. Рядом с доской стояла Хината Хьюга. Она изучала расписание медицинского отделения. Заметив приближение Шики, девушка повернулась. Её взгляд на мгновение ",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.075"
+        },
+        {
+          "at": "0001-07-07T07:52:00",
+          "excerpt": "продолжение разговора. Внизу как раз начиналось нечто гораздо более существенное. --- ### Третий поединок. Хината Хьюга против Гаары Предыдущий бой завершился победой Тэнтэн над Мисуми Цуруги. Её противник долго избегал открытого столкновения, используя необыч",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.105"
+        },
+        {
+          "at": "0001-07-28T18:21:00",
+          "excerpt": "аки поднял подсумок, медленно затянул ремень. Потом повернулся к Шики уже всем корпусом. **Рок Ли\\:** — Хината Хьюга. Да, я помню её бой. Он запнулся. Взгляд на мгновение ушёл к лесу; пальцы всё ещё держали ремень слишком крепко. **Рок Ли\\:** — После остановки",
+          "source": "archive/session-002-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s02.text.009"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "recovery/cast/hinata.json",
+        "recovery/HOT.json",
+        "s19.text.127"
+      ]
+    },
     "hirano": {
       "aliases": [
         "hirano",
@@ -3351,12 +3460,16 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.116",
+          "seen": "s19.text.127",
+          "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
+        },
+        {
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "recovery/HOT.json"
       ]
     },
     "kakuzu": {
@@ -3767,6 +3880,42 @@
         "recovery/cast/khakudzya_sennin.json"
       ]
     },
+    "kiba": {
+      "aliases": [
+        "kiba",
+        "Киба Инудзука"
+      ],
+      "facts": [],
+      "id": "kiba",
+      "kind": "npc",
+      "label": "Киба Инудзука",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0001-07-01T14:35:00",
+          "excerpt": "экзамен на тюнина. Тишина возникла не сразу. Сначала раздался нервный смешок. Затем несколько голосов заговорили одновременно. **Киба Инудзука\\:** — Что за бред?\\! **Генин из задних рядов\\:** — Вы не имеете права\\! **Морино Ибики\\:** — Я главный экзаменатор. П",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.014"
+        },
+        {
+          "at": "0001-07-01T15:08:00",
+          "excerpt": "авшиеся... Он выдержал паузу. **Морино Ибики\\:** — Сдали первый этап. Несколько секунд аудитория молчала. **Киба Инудзука\\:** — Чего?\\! **Морино Ибики\\:** — Десятый вопрос состоял в выборе. Принимать риск или отступить. Шиноби, который не способен принять реше",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.015"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "recovery/cast/kiba.json",
+        "recovery/HOT.json"
+      ]
+    },
     "kiri_archive_observer_s16": {
       "aliases": [
         "kiri archive observer s16",
@@ -3808,27 +3957,6 @@
       ],
       "sources": [
         "recovery/cast/kiri_archive_observer_s16.json"
-      ]
-    },
-    "kiri_bingo_book": {
-      "aliases": [
-        "kiri bingo book"
-      ],
-      "facts": [],
-      "id": "kiri_bingo_book",
-      "kind": "item",
-      "label": "kiri bingo book",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.029",
-          "turn": "s09.text.030"
-        }
-      ],
-      "sources": [
-        "s09.text.030"
       ]
     },
     "kiri_guest_house_keys": {
@@ -6168,12 +6296,16 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.083",
+          "seen": "s19.text.127",
+          "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
+        },
+        {
           "state": "После предупреждения Шики покинул опасный участок с Сакурой и Ямато; стремится догнать Сая и Саске."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -11516,6 +11648,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.127",
         "s15.text.123",
         "s15.text.124",
         "s15.text.189",
@@ -11524,7 +11657,8 @@
         "s16.text.067",
         "s16.text.105",
         "s16.text.109",
-        "s16.text.135"
+        "s16.text.135",
+        "s19.text.126"
       ]
     },
     "place:5af726c25b70b51c": {
@@ -20450,27 +20584,6 @@
         "s09.text.063"
       ]
     },
-    "private_bounty_announcements": {
-      "aliases": [
-        "private bounty announcements"
-      ],
-      "facts": [],
-      "id": "private_bounty_announcements",
-      "kind": "item",
-      "label": "private bounty announcements",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.033",
-          "turn": "s09.text.033"
-        }
-      ],
-      "sources": [
-        "s09.text.033"
-      ]
-    },
     "quay_cloaked_hunter": {
       "aliases": [
         "quay cloaked hunter",
@@ -21607,13 +21720,19 @@
       "projections": [
         {
           "fears": "Провал скрытого поручения при расхождении с действиями основной группы.",
-          "seen": "s13.text.013",
+          "seen": "s19.text.127",
+          "state": "Ушёл с Орочимару; его записку захватила разведывательная змея Кабуто.",
+          "wants": "Выполнить официальное задание команды и скрытое поручение Данзо."
+        },
+        {
+          "fears": "Провал скрытого поручения при расхождении с действиями основной группы.",
           "state": "Ушёл с Орочимару; его записку захватила разведывательная змея Кабуто.",
           "wants": "Выполнить официальное задание команды и скрытое поручение Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/sai.json"
+        "recovery/cast/sai.json",
+        "recovery/HOT.json"
       ]
     },
     "sakura": {
@@ -21658,12 +21777,16 @@
       ],
       "projections": [
         {
-          "seen": "s12.text.083",
+          "seen": "s19.text.127",
+          "state": "Отступила по приказу Ямато, несёт подготовленное донесение, следует за Саем с отрядом и следит за состоянием Наруто."
+        },
+        {
           "state": "Отступила по приказу Ямато, несёт подготовленное донесение, следует за Саем с отрядом и следит за состоянием Наруто."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json"
+        "recovery/cast/sakura.json",
+        "recovery/HOT.json"
       ]
     },
     "sasori": {
@@ -22184,6 +22307,50 @@
         "s13.text.015"
       ]
     },
+    "shiki_blank_plate_1_s19": {
+      "aliases": [
+        "shiki blank plate 1 s19",
+        "Незадействованная пластина связи №1"
+      ],
+      "facts": [],
+      "id": "shiki_blank_plate_1_s19",
+      "kind": "item",
+      "label": "Незадействованная пластина связи №1",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s19.text.127",
+          "turn": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "s19.text.127"
+      ]
+    },
+    "shiki_blank_plate_2_s19": {
+      "aliases": [
+        "shiki blank plate 2 s19",
+        "Незадействованная пластина связи №2"
+      ],
+      "facts": [],
+      "id": "shiki_blank_plate_2_s19",
+      "kind": "item",
+      "label": "Незадействованная пластина связи №2",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s19.text.127",
+          "turn": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "s19.text.127"
+      ]
+    },
     "shiki_cigarette_pack": {
       "aliases": [
         "shiki cigarette pack"
@@ -22696,6 +22863,42 @@
       ],
       "sources": [
         "s16.text.017"
+      ]
+    },
+    "shino": {
+      "aliases": [
+        "shino",
+        "Шино Абураме"
+      ],
+      "facts": [],
+      "id": "shino",
+      "kind": "npc",
+      "label": "Шино Абураме",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0001-07-02T15:08:00",
+          "excerpt": "ой Акамару время от времени поднимал голову и принюхивался. За ним следовала Хината Хьюга. Замыкал движение Шино Абураме. Оба необходимых свитка были у них уже давно. Проблема заключалась в пути к башне. После того как они увидели, что красноволосый шиноби Пес",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.068"
+        },
+        {
+          "at": "0001-07-02T20:28:00",
+          "excerpt": "**Киба\\:** — О, ещё одна команда. Акамару выглянул из-за ворота его куртки, коротко тявкнул и снова спрятался. **Шино Абураме\\:** — Кусагакуре. Вторая команда по времени прохождения. **Киба\\:** — Я умею читать доску, Шино. Хината стояла немного позади них. При",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.070"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.127"
+        }
+      ],
+      "sources": [
+        "recovery/cast/shino.json",
+        "recovery/HOT.json"
       ]
     },
     "shiozaki_masaaki": {
@@ -23829,8 +24032,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -23870,13 +24072,12 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.125",
+          "seen": "s19.text.126",
           "voice": "Мягкая, властная, не терпит перебиваний."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "s19.text.125"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "tetsu": {
@@ -24480,7 +24681,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 42,
+      "mention_count": 44,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24490,37 +24691,43 @@
           "turn": "s12.text.039"
         },
         {
-          "at": "0010-05-22T14:01:00",
-          "excerpt": "оложной стороне улицы Какаши прислонился к ограждению, достал книгу и открыл её на заложенной странице. Ямато тем временем поднялся на второй этаж резиденции, где находились служебные помещения. **Офицер:** — Ао распорядился разослать окончательный отзыв награ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.113"
-        },
-        {
-          "at": "0010-05-22T14:09:00",
-          "excerpt": "о по себе не гарантирует защиты. При столкновении с Итачи будем прикрывать друг друга. Из резиденции вышел Ямато. В руках он держал несколько листов, скреплённых металлическим зажимом. Заметив Шики, он приветственно кивнул. Какаши извлёк одну из двух полученны",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.115"
-        },
-        {
           "at": "0010-05-22T14:36:00",
           "excerpt": "года · 14:09–14:36</text> ### Конохагакуре. Окраина тренировочного комплекса Шики оставил Какаши и Ямато возле резиденции и направился к окраине деревни. Ямато проводил его взглядом, машинально проверив застёжку кармана с полученной монетой Хирайшина. Затем ве",
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.116"
+        },
+        {
+          "at": "0010-05-23T06:55:00",
+          "excerpt": "ени. Его обычная непоседливость сегодня почти исчезла. Он внимательно следил за Какаши, ожидая распоряжений. Ямато держал свёрнутую карту. Обе монеты с пространственными формулами Шики находились у своих владельцев. Какаши дождался, пока участники соберутся, и",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.126"
+        },
+        {
+          "at": "0010-05-23T06:57:00",
+          "excerpt": "ики:** — Пока с вами, дальше самостоятельно. Есть у кого-нибудь пустые пластины связи? Мне нужны две. Ямато открыл боковое отделение походной сумки и перебрал запасные принадлежности. Среди свитков и печатей находился небольшой футляр с пластинами. **Ямато:** ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.127"
         }
       ],
       "projections": [
         {
           "fears": "Раскрытие подмены до получения сведений, потеря контроля над миссией.",
-          "seen": "s19.text.116",
+          "seen": "s19.text.127",
+          "state": "Его деревянный разведчик обнаружил встречу Шики с Кабуто и передал короткий сигнал до уничтожения.",
+          "wants": "Провести скрытую встречу с агентом Сасори, сохранив боеспособность команды и контроль над Наруто."
+        },
+        {
+          "fears": "Раскрытие подмены до получения сведений, потеря контроля над миссией.",
           "state": "Его деревянный разведчик обнаружил встречу Шики с Кабуто и передал короткий сигнал до уничтожения.",
           "wants": "Провести скрытую встречу с агентом Сасори, сохранив боеспособность команды и контроль над Наруто."
         }
       ],
       "sources": [
-        "recovery/cast/yamato.json"
+        "recovery/cast/yamato.json",
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -24561,20 +24768,6 @@
     }
   },
   "links": [
-    {
-      "from": "kiri_bingo_book",
-      "source": "s09.text.030",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "private_bounty_announcements",
-      "source": "s09.text.033",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "private_bounties",
       "source": "s09.text.063",
@@ -24626,7 +24819,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s16.text.140",
+      "source": "s19.text.126",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -24980,8 +25173,22 @@
       "status": "projected",
       "to": "yamato",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_blank_plate_1_s19",
+      "source": "s19.text.127",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_blank_plate_2_s19",
+      "source": "s19.text.127",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1920
+  "source_turns_indexed": 1922
 }
