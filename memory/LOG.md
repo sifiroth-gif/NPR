@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.109: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
 - s19.text.108: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), бой, поправки игрока: 1
 - s19.text.107: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
 - s19.text.106: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1

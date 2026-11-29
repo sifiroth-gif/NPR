@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.108",
+  "cursor": "s19.text.109",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.108:0": {
+    "canon:s19.text.109:0": {
       "aliases": [
-        "canon:s19.text.108:0",
-        "s19.text.108: по делегированной медицинской заявке Шики провёл закрытое комбинированное восстановление левого колена Кэйдзи. Скальпель внутри тела без кожного разреза, строго локал"
+        "canon:s19.text.109:0",
+        "s19.text.109: Кэйдзи вспомнил рекомендации Шики на экзамене 02.07.1278 (s01.054), самостоятельно сформулировал необходимость избегать прыжков, резких поворотов и тренировок даже пр"
       ],
       "facts": [],
-      "id": "canon:s19.text.108:0",
+      "id": "canon:s19.text.109:0",
       "kind": "canon",
-      "label": "s19.text.108: по делегированной медицинской заявке Шики провёл закрытое комбинированное восстановление левого колена Кэйдзи. Скальпель внутри тела без кожного разреза, строго локал",
+      "label": "s19.text.109: Кэйдзи вспомнил рекомендации Шики на экзамене 02.07.1278 (s01.054), самостоятельно сформулировал необходимость избегать прыжков, резких поворотов и тренировок даже пр",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.108"
+        "s19.text.109"
       ]
     },
     "captive_guard": {
@@ -3525,7 +3525,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-05-22T12:24:00",
-          "excerpt": "xt color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 12:07–12:24</text> ### Конохагакуре. Дом Кэйдзи **Мугами Шики:** — Вообще, варианты есть. Давай попробую помочь тебе медицинской чакрой, хотя предпочтительнее было бы провести операцию. Шики указал на ",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.106"
         },
         {
           "at": "0010-05-22T12:25:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.108"
+        },
+        {
+          "at": "0010-05-22T13:13:00",
+          "excerpt": "Кэйдзи, ткани новые, ты только после лечения, а это значит что? <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 13:13</text> ### Конохагакуре. Дом Кэйдзи **Мугами Ш",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.109"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.108",
+          "seen": "s19.text.109",
           "state": "s19.108: после закрытой комбинированной операции клинически восстановлен левый коленный сустав; без боли полные движения, ходьба, глубокое приседание; длительная прочность и боевые нагрузки не проверены."
         },
         {
@@ -3568,7 +3568,7 @@
       "sources": [
         "recovery/cast/keiji.json",
         "recovery/HOT.json",
-        "s19.text.108"
+        "s19.text.109"
       ]
     },
     "keiji_mother": {
@@ -3581,7 +3581,7 @@
       "id": "keiji_mother",
       "kind": "npc",
       "label": "Мать Кэйдзи",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-22T11:58:00",
@@ -3589,13 +3589,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.104"
-        },
-        {
-          "at": "0010-05-22T12:24:00",
-          "excerpt": "при боевых нагрузках ещё не проверена. Операция остаётся обоснованным вариантом окончательной коррекции дефекта мениска. Мать Кэйдзи поднялась со стула. Её взгляд задержался на почерневших узорах рук Шики. **Мать Кэйдзи:** — Такая страшная на вид чакра… и ею м",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.106"
         },
         {
           "at": "0010-05-22T12:25:00",
@@ -3610,17 +3603,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.108"
+        },
+        {
+          "at": "0010-05-22T13:13:00",
+          "excerpt": "у. **Кэйдзи:** — Ты мне практически то же самое говорил девять лет назад. Его мать упёрла руки в бока. **Мать Кэйдзи:** — И в этот раз ты послушаешь врача. Завтра же поговоришь со своим командиром. Кэйдзи открыл рот, собираясь возразить, но посмотрел на колено",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.109"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.108"
+          "seen": "s19.text.109"
         }
       ],
       "sources": [
         "recovery/cast/keiji_mother.json",
         "recovery/HOT.json",
-        "s19.text.108"
+        "s19.text.109"
       ]
     },
     "khaguro": {
@@ -4219,8 +4219,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4264,8 +4263,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s19.text.108"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_training_hall_key_s19": {
@@ -12288,11 +12286,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.108",
+        "s19.text.109",
         "s19.text.104",
         "s19.text.105",
         "s19.text.106",
-        "s19.text.107"
+        "s19.text.107",
+        "s19.text.108"
       ]
     },
     "place:6ba4d3b4450270f7": {
@@ -24855,5 +24854,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1903
+  "source_turns_indexed": 1904
 }
