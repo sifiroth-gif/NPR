@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.011",
+  "cursor": "s21.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -218,8 +218,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/akihiro.json",
-        "s21.text.011"
+        "recovery/cast/akihiro.json"
       ]
     },
     "ao": {
@@ -3008,8 +3007,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "s21.text.011"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3420,7 +3418,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3435,21 +3433,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.011"
+        },
+        {
+          "at": "0010-05-31T13:26:00",
+          "excerpt": "товленного Итачи завтрака. Возле раковины сушилась вымытая посуда. На столе стояли чайник и несколько чашек. Джуго задержался у входа, пропуская Сирамэ. Белая змея заползла на свободный стул и расположилась на нём, свесив часть тела к полу. Джуго выбрал соседн",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.011",
-          "state": "Вошёл, обошёл бурую змею, согласился соблюдать условие Шики; присел около Сирамэ."
+          "seen": "s21.text.012",
+          "state": "Сел рядом с Сирамэ, предложил дать Саске время для беседы."
         },
         {
-          "state": "Вошёл, обошёл бурую змею, согласился соблюдать условие Шики; присел около Сирамэ."
+          "state": "Сел рядом с Сирамэ, предложил дать Саске время для беседы."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.011"
+        "s21.text.012"
       ]
     },
     "kabuto": {
@@ -3865,7 +3870,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3880,21 +3885,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.011"
+        },
+        {
+          "at": "0010-05-31T13:26:00",
+          "excerpt": "ум подземного ручья. **Суйгецу Ходзуки:** — А я-то думал, мы будем сидеть на камнях и есть сырых мышей. **Карин Узумаки:** — Тебе никто не мешает. На кухне ещё сохранялся запах приготовленного Итачи завтрака. Возле раковины сушилась вымытая посуда. На столе ст",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.011",
-          "state": "Вошла, одёрнула Суйгецу за неуместную шутку; ждёт с группой."
+          "seen": "s21.text.012",
+          "state": "Села на кухне, сняла сумку, беспокоится о возможной ссоре братьев."
         },
         {
-          "state": "Вошла, одёрнула Суйгецу за неуместную шутку; ждёт с группой."
+          "state": "Села на кухне, сняла сумку, беспокоится о возможной ссоре братьев."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s21.text.011"
+        "s21.text.012"
       ]
     },
     "kase": {
@@ -13354,6 +13366,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.012",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -22998,8 +23011,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s21.text.011"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24025,7 +24037,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24033,13 +24045,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T08:42:00",
-          "excerpt": "вленное несколько дней назад. Осмотрел его, после чего убрал обратно во внутренний карман. Из коридора появилась Сирамэ. На её белых чешуйках блестели капли воды. Змея устроилась возле ножки стола, поглядывая на Учиху. **Итачи Учиха:** — Значит, всё-таки придё",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.009"
         },
         {
           "at": "0010-05-31T13:20:00",
@@ -24054,25 +24059,33 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.011"
+        },
+        {
+          "at": "0010-05-31T13:26:00",
+          "excerpt": "овины сушилась вымытая посуда. На столе стояли чайник и несколько чашек. Джуго задержался у входа, пропуская Сирамэ. Белая змея заползла на свободный стул и расположилась на нём, свесив часть тела к полу. Джуго выбрал соседнее место. Суйгецу снял меч и осторож",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.012"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.011",
-          "state": "Внутри у коридора, заметила гостей через доступное восприятие и спросила о них.",
+          "seen": "s21.text.012",
+          "state": "Расположилась на стуле в кухне.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Внутри у коридора, заметила гостей через доступное восприятие и спросила о них.",
+          "state": "Расположилась на стуле в кухне.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.012"
       ]
     },
     "shiranami": {
@@ -24200,8 +24213,7 @@
     "shrine_elder_visitor_s20": {
       "aliases": [
         "shrine elder visitor s20",
-        "Пожилая посетительница святилища",
-        "shrine_elder_visitor_s20"
+        "Пожилая посетительница святилища"
       ],
       "facts": [],
       "id": "shrine_elder_visitor_s20",
@@ -24216,8 +24228,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_elder_visitor_s20.json",
-        "s21.text.011"
+        "recovery/cast/shrine_elder_visitor_s20.json"
       ]
     },
     "shrine_hiraishin_coin_s20": {
@@ -24594,7 +24605,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24616,21 +24627,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.011"
+        },
+        {
+          "at": "0010-05-31T13:26:00",
+          "excerpt": "ым освещением, водоснабжением и вентиляцией. Из глубины горы доносился отдалённый шум подземного ручья. **Суйгецу Ходзуки:** — А я-то думал, мы будем сидеть на камнях и есть сырых мышей. **Карин Узумаки:** — Тебе никто не мешает. На кухне ещё сохранялся запах ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.011",
-          "state": "Вошёл, удивился речи Сирамэ, спросил о происхождении способностей клана."
+          "seen": "s21.text.012",
+          "state": "Сел на кухне, прислонил меч к стене, пил из фляги; спросил, нет ли у него родства с Шики."
         },
         {
-          "state": "Вошёл, удивился речи Сирамэ, спросил о происхождении способностей клана."
+          "state": "Сел на кухне, прислонил меч к стене, пил из фляги; спросил, нет ли у него родства с Шики."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.011"
+        "s21.text.012"
       ]
     },
     "sumi": {
@@ -26411,5 +26429,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2113
+  "source_turns_indexed": 2114
 }
