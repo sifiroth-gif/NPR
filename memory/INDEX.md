@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s20.text.180`
+# Карта мира NPR · на ходе `s20.text.181`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -8,8 +8,8 @@
 ## Персонажи (287)
 - Аода — внешность: Огромная разумная змея с иссиня-фиолетовой чешуё… · `npc/aoda` · в сцене
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi` · в сцене
-- Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu` · в сцене
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
+- Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu`
 - Отец Хару (Отец) — по подписи в сцене · `npc/otets_kharu`
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru`
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
@@ -301,7 +301,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (148)
+## Вещи (149)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -403,6 +403,7 @@
 - `s17_early_shiki_aliquot` · `items/s17_early_shiki_aliquot`
 - `sai_note` · `items/sai_note`
 - `sasori_puppet_body` · `items/sasori_puppet_body`
+- `sasuke_comm_plate_s20` · `items/sasuke_comm_plate_s20`
 - `seal_boot_scrap` · `items/seal_boot_scrap`
 - `sealing_cloth_scrap` · `items/sealing_cloth_scrap`
 - `seina_clinic_spare_key_s19` · `items/seina_clinic_spare_key_s19`
