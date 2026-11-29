@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.141",
+  "cursor": "s20.text.142",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -583,20 +583,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.141:0": {
+    "canon:s20.text.142:0": {
       "aliases": [
-        "canon:s20.text.141:0",
-        "s20.141: Сэйна впервые узнала, что пациент Шики — Итачи Учиха, непосредственно встретила его и подтвердила договорённость о конфиденциальности. Итачи узнал, что она медицинская нас"
+        "canon:s20.text.142:0",
+        "s20.142: Итачи добровольно согласился на осмотр Сэйной и ознакомление с дневником. Сэйна осмотрела медицинские помещения, спросила о готовности к инфузионным реакциям и о диагнозе/"
       ],
       "facts": [],
-      "id": "canon:s20.text.141:0",
+      "id": "canon:s20.text.142:0",
       "kind": "canon",
-      "label": "s20.141: Сэйна впервые узнала, что пациент Шики — Итачи Учиха, непосредственно встретила его и подтвердила договорённость о конфиденциальности. Итачи узнал, что она медицинская нас",
+      "label": "s20.142: Итачи добровольно согласился на осмотр Сэйной и ознакомление с дневником. Сэйна осмотрела медицинские помещения, спросила о готовности к инфузионным реакциям и о диагнозе/",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.141"
+        "s20.text.142"
       ]
     },
     "captive_guard": {
@@ -2959,7 +2959,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.141",
+          "seen": "s20.text.142",
           "state": "Дышит спокойно после краткой бытовой нагрузки; спросил о действии ритуксимаба, сообщил об отсутствии Саске."
         },
         {
@@ -2969,7 +2969,7 @@
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.141"
+        "s20.text.142"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3073,11 +3073,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.139"
+          "since": "s20.text.139",
+          "turn": "s20.text.142"
         }
       ],
       "sources": [
-        "s20.text.139"
+        "s20.text.142"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -9424,9 +9425,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.141",
         "s20.text.116",
-        "s20.text.140"
+        "s20.text.140",
+        "s20.text.141"
       ]
     },
     "place:2fd004c1aa5b52bd": {
@@ -19306,6 +19307,25 @@
         "s03.text.025"
       ]
     },
+    "place:df7076b0b0dd97ee": {
+      "aliases": [
+        "place:df7076b0b0dd97ee",
+        "Страна Рек, убежище Шики, медицинское крыло",
+        "Страна Рек",
+        "убежище Шики",
+        "медицинское крыло"
+      ],
+      "facts": [],
+      "id": "place:df7076b0b0dd97ee",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, медицинское крыло",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.142"
+      ]
+    },
     "place:df76bfeb21c9ce15": {
       "aliases": [
         "place:df76bfeb21c9ce15",
@@ -22695,7 +22715,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.141",
+          "seen": "s20.text.142",
           "state": "Впервые прибыла в убежище Шики, видела Итачи без представления."
         },
         {
@@ -22705,7 +22725,7 @@
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s20.text.141"
+        "s20.text.142"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25864,12 +25884,12 @@
     },
     {
       "from": "itachi_rituximab_s20",
-      "source": "s20.text.139",
+      "source": "s20.text.142",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2062
+  "source_turns_indexed": 2063
 }
