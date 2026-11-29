@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.156: Мугами Акихиро (`npc/akihiro`), Асумага Тосэ (`npc/kusa_leader`), поправки игрока: 1
 - s20.text.155: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Мицу (`npc/mitsu`)
 - s20.text.154: Кирисава Сэйна (`npc/seina`)
 - s20.text.153: Кирисава Сэйна (`npc/seina`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.099: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.098: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), поправки игрока: 1
 - s20.text.097: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), вещь `refuge_oxygen_kit_s20`, поправки игрока: 1
-- s20.text.096: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), вещь `refuge_oxygen_kit_s20`, поправки игрока: 1

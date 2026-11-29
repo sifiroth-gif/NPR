@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.155",
+  "cursor": "s20.text.156",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -180,7 +180,7 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.155",
+          "seen": "s20.text.156",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
@@ -197,7 +197,7 @@
       "sources": [
         "recovery/cast/akihiro.json",
         "recovery/HOT.json",
-        "s20.text.155"
+        "s20.text.156"
       ]
     },
     "ao": {
@@ -590,6 +590,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s20.text.156:0": {
+      "aliases": [
+        "canon:s20.text.156:0",
+        "s20.156: игрок прямо требует дальше проматывать рутинные события до интересных и значимых событий, без решений за Шики. Сохранять минимум 180 слов повествования для значимой сцены,"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.156:0",
+      "kind": "canon",
+      "label": "s20.156: игрок прямо требует дальше проматывать рутинные события до интересных и значимых событий, без решений за Шики. Сохранять минимум 180 слов повествования для значимой сцены,",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.156"
       ]
     },
     "captive_guard": {
@@ -5116,13 +5132,14 @@
     "kusa_leader": {
       "aliases": [
         "kusa leader",
-        "Асумага Тосэ"
+        "Асумага Тосэ",
+        "kusa_leader"
       ],
       "facts": [],
       "id": "kusa_leader",
       "kind": "npc",
       "label": "Асумага Тосэ",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0001-08-07T12:38:00",
@@ -5130,13 +5147,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.053"
-        },
-        {
-          "at": "0010-04-22T05:15:00",
-          "excerpt": "ученик закрепил протектор сбоку на поясе, под полой чёрного плаща. Ткань почти полностью скрыла металл. **Асумага Тосэ:** — Для объявления нукенином — да. Для сорока девяти миллионов и категории S — маловато. Я всё-таки проверю. Акихиро появился в дверях гости",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.097"
         },
         {
           "at": "0010-04-22T05:16:00",
@@ -5151,15 +5161,28 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.099"
+        },
+        {
+          "at": "0010-05-25T21:35:00",
+          "excerpt": "сенсорика позволила Шики ощутить знакомую чакру ещё до того, как Акихиро впустил посетителя. На пороге стоял Асумага Тосэ — его прежний командир. Дорожный плащ с заплатами, привычно закреплённое оружие, экономные движения опытного дзёнина. Отец всё-таки успел ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.156"
         }
       ],
       "projections": [
         {
-          "seen": "s15.text.102"
+          "seen": "s20.text.156",
+          "state": "Пришёл частным лицом в дом Мугами в 21:35."
+        },
+        {
+          "state": "Пришёл частным лицом в дом Мугами в 21:35."
         }
       ],
       "sources": [
-        "recovery/cast/kusa_leader.json"
+        "recovery/cast/kusa_leader.json",
+        "recovery/HOT.json",
+        "s20.text.156"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -6044,8 +6067,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json",
-        "s20.text.155"
+        "recovery/cast/mitsu.json"
       ]
     },
     "miura_tomo": {
@@ -10503,6 +10525,26 @@
       "projections": [],
       "sources": [
         "s12.text.052"
+      ]
+    },
+    "place:4625a0286d35e2db": {
+      "aliases": [
+        "place:4625a0286d35e2db",
+        "Страна Травы, Кусагакуре, дом семьи Мугами, комната Шики",
+        "Страна Травы",
+        "Кусагакуре",
+        "дом семьи Мугами",
+        "комната Шики"
+      ],
+      "facts": [],
+      "id": "place:4625a0286d35e2db",
+      "kind": "place",
+      "label": "Страна Травы, Кусагакуре, дом семьи Мугами, комната Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.156"
       ]
     },
     "place:4625fb246d87defa": {
@@ -19034,9 +19076,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.155",
         "s20.text.138",
-        "s20.text.139"
+        "s20.text.139",
+        "s20.text.155"
       ]
     },
     "place:da00b0909feaafbe": {
@@ -22717,7 +22759,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.155",
+          "seen": "s20.text.156",
           "state": "Вернулась в свой кабинет после визита в убежище."
         },
         {
@@ -22726,8 +22768,7 @@
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json",
-        "s20.text.155"
+        "recovery/HOT.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25893,5 +25934,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2076
+  "source_turns_indexed": 2077
 }
