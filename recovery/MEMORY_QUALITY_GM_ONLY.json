@@ -1,18 +1,17 @@
 {
   "current_focus": [
     "itachi",
-    "seina",
     "shirame",
-    "place:c0da90cbf803a7d5",
-    "shiki_seina_coin_s19"
+    "place:c0da90cbf803a7d5"
   ],
-  "cursor": "s20.text.135",
+  "cursor": "s20.text.136",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2122,
-  "index_entities": 1018,
-  "index_source_records": 2056,
-  "indexed_cursor": "s20.text.135",
+  "focus_bytes": 1353,
+  "index_entities": 1019,
+  "index_source_records": 2057,
+  "indexed_cursor": "s20.text.136",
   "kinds": {
+    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 247,
@@ -26,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.136:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -478,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
