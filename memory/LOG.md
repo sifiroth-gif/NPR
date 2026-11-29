@@ -2,7 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s20.text.161: Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Сирамэ (`npc/shirame`), hisato_shrine_s20 (`npc/hisato_shrine_s20`), вещь `shrine_hiraishin_coin_s20`, поправки игрока: 1
+- s20.text.161: Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), вещь `shrine_hiraishin_coin_s20`, поправки игрока: 1
 - s20.text.160: Сирамэ (`npc/shirame`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.159: Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.158: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), вещь `aki_letter_s19`, поправки игрока: 2
