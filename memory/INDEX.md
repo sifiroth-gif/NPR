@@ -1,17 +1,18 @@
-# Карта мира NPR · на ходе `s20.text.160`
+# Карта мира NPR · на ходе `s20.text.161`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (382) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (383) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (284)
 - Неизвестный — Мужчина около 45 лет, короткие чёрные волосы с проседью, ру… · `npc/kiri_guest_visitor` · в сцене
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
+- Пожилая посетительница святилища — Пожилая женщина в простой дорожной одежде, руки испачканы з… · `npc/shrine_elder_visitor_s20`
+- Хисато — Взрослый шиноби Листа, нёс Маю на спине. · `npc/fire_road_hisato`
 - Асумага Тосэ (Асумага, Тосэ) — дзёнин-руководитель группы (на 1283, экзамен) · `npc/kusa_leader`
 - Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu`
 - Отец ребёнка из ущелья — Широкоплечий мужчина около сорока лет, рабочая одежда, кожа… · `npc/haru_rivers_father_s20`
-- Пожилая посетительница святилища — Пожилая женщина в простой дорожной одежде, руки испачканы з… · `npc/shrine_elder_visitor_s20`
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi`
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
@@ -84,7 +85,6 @@
 - Путник из Дождя — Мужчина в непромокаемом плаще с перевязанной левой рукой. · `npc/rain_drain_worker_s16`
 - Оружейник — Пожилой мужчина с широкими пальцами, покрытыми мелкими ожог… · `npc/road_armorer_s16`
 - Маю — Подросток около тринадцати лет, каштановые волосы, веснушки… · `npc/fire_road_mayu`
-- Хисато — Взрослый шиноби Листа, нёс Маю на спине. · `npc/fire_road_hisato`
 - Второй шиноби в комнате — Шиноби без знака подразделения. · `npc/leaf_gate_inspector_aide_2_s16`
 - Первый шиноби в комнате — Шиноби без знака подразделения. · `npc/leaf_gate_inspector_aide_1_s16`
 - Приёмщик тел — Сотрудник подпольного пункта выплаты наград · `npc/fire_bounty_station_trader`
@@ -298,7 +298,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (146)
+## Вещи (147)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -434,6 +434,7 @@
 - `shiki_wraps` · `items/shiki_wraps`
 - `shiki_yamato_coin_s19` · `items/shiki_yamato_coin_s19`
 - `shima_food_s16` · `items/shima_food_s16`
+- `shrine_hiraishin_coin_s20` · `items/shrine_hiraishin_coin_s20`
 - `signaller_contract_tube` · `items/signaller_contract_tube`
 - `sluice_saboteur_remains` · `items/sluice_saboteur_remains`
 - `stolen_house_plan` · `items/stolen_house_plan`
