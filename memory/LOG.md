@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.131: Орочимару (`npc/orochimaru`), Тёдзюро (`npc/chojuro`), поправки игрока: 1
 - s19.text.130: Какаши Хатакэ (`npc/kakashi`), Сай (`npc/sai`), Акамару (`npc/akamaru`), Орочимару (`npc/orochimaru`), поправки игрока: 1
 - s19.text.129: Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s19.text.128: Ямато (`npc/yamato`), Шино Абураме (`npc/shino`), Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), вещь `shiki_blank_plate_1_s19`, вещь `shiki_blank_plate_2_s19`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s19.text.074: Хирано Дзюн (`npc/collector_controller_s19`), поправки игрока: 1
 - s19.text.073: Хирано Дзюн (`npc/collector_controller_s19`), поправки игрока: 1
 - s19.text.072: поправки игрока: 1
-- s19.text.071: бой, поправки игрока: 1
