@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 570.5
-- at: 0010-05-31T13:41:00
+- value: 570.67
+- at: 0010-05-31T13:42:00
 - state: готов
 - why: 
 - last: turn: s21.text.019; spent: 10.0; what: Полная гидратация — первая проба и обратное восстановление
