@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.002",
+  "cursor": "s20.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,6 +623,22 @@
       ],
       "sources": [
         "s09.text.067"
+      ]
+    },
+    "canon:s20.text.003:0": {
+      "aliases": [
+        "canon:s20.text.003:0",
+        "s20.003: Итачи лично сообщил Шики, что Данзо отнял правый глаз Шисуи до гибели клана, Шисуи пытался предотвратить переворот. Это свидетельство Итачи, не независимое доказательство "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.003:0",
+      "kind": "canon",
+      "label": "s20.003: Итачи лично сообщил Шики, что Данзо отнял правый глаз Шисуи до гибели клана, Шисуи пытался предотвратить переворот. Это свидетельство Итачи, не независимое доказательство ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.003"
       ]
     },
     "captive_guard": {
@@ -2869,7 +2885,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2877,13 +2893,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T12:08:00",
-          "excerpt": "я, опираясь спиной на колонну. Длинные чёрные волосы, перечёркнутый протектор Конохи, плащ с красными облаками. **Итачи Учиха.** В отличие от противника, встреченного Шики в марте, его лицо не скрывалось за чакровым наложением другой внешности. Однако окончате",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.133"
         },
         {
           "at": "0010-05-23T12:08:30",
@@ -2898,21 +2907,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.002"
+        },
+        {
+          "at": "0010-05-23T12:10:00",
+          "excerpt": "овоснабжения лицевых мышц. Даже дыхание, до этого затруднённое болезнью, на несколько секунд замерло. **Итачи Учиха:** — Одиннадцать?.. Он повторил число почти шёпотом. Снаружи ветер шевелил молодую листву. Солнечный свет проникал через повреждённую кладку, ос",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.002",
-          "state": "Шаринган активен; сохраняет дистанцию. Неровное дыхание, подавленный кашель."
+          "seen": "s20.text.003",
+          "state": "Шаринган активен; выраженное удивление при числе 11, учащение сердцебиения, дыхательные затруднения сохраняются."
         },
         {
-          "state": "Шаринган активен; сохраняет дистанцию. Неровное дыхание, подавленный кашель."
+          "state": "Шаринган активен; выраженное удивление при числе 11, учащение сердцебиения, дыхательные затруднения сохраняются."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.002"
+        "s20.text.003"
       ]
     },
     "itachi_puppet": {
@@ -3715,7 +3731,8 @@
     "keiji_mother": {
       "aliases": [
         "keiji mother",
-        "Мать Кэйдзи"
+        "Мать Кэйдзи",
+        "keiji_mother"
       ],
       "facts": [],
       "id": "keiji_mother",
@@ -3754,12 +3771,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.111",
+          "seen": "s20.text.003",
           "state": "Присоединилась к обеду, угостила Шики, рассказала о прежних болях сына. Видимое напряжение при приближении к Шики уменьшилось."
         }
       ],
       "sources": [
-        "recovery/cast/keiji_mother.json"
+        "recovery/cast/keiji_mother.json",
+        "s20.text.003"
       ]
     },
     "khaguro": {
@@ -17934,6 +17952,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.003",
         "s20.text.002"
       ]
     },
@@ -25124,5 +25143,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1930
+  "source_turns_indexed": 1931
 }
