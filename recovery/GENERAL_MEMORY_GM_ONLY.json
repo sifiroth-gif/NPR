@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.138",
+  "cursor": "s20.text.139",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -196,8 +196,7 @@
       ],
       "sources": [
         "recovery/cast/akihiro.json",
-        "recovery/HOT.json",
-        "s20.text.138"
+        "recovery/HOT.json"
       ]
     },
     "ao": {
@@ -592,22 +591,6 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.138:0": {
-      "aliases": [
-        "canon:s20.text.138:0",
-        "s20.138: успешный физический Хирайшин из убежища к монете Сэйны в её кабинете Кусагакуре (база25, фактически6.25). Монета на столе у Сэйны. Ритуксимаб в термоконтейнере с инструкци"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.138:0",
-      "kind": "canon",
-      "label": "s20.138: успешный физический Хирайшин из убежища к монете Сэйны в её кабинете Кусагакуре (база25, фактически6.25). Монета на столе у Сэйны. Ритуксимаб в термоконтейнере с инструкци",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.138"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -682,6 +665,27 @@
       ],
       "sources": [
         "recovery/cast/caravan_prisoner.json"
+      ]
+    },
+    "cash_1184": {
+      "aliases": [
+        "cash 1184"
+      ],
+      "facts": [],
+      "id": "cash_1184",
+      "kind": "item",
+      "label": "cash 1184",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.139",
+          "turn": "s20.text.139"
+        }
+      ],
+      "sources": [
+        "s20.text.139"
       ]
     },
     "chelovek_v_maske": {
@@ -971,27 +975,6 @@
       ],
       "sources": [
         "recovery/cast/collector_controller_s19.json"
-      ]
-    },
-    "contract_1184_docs": {
-      "aliases": [
-        "contract 1184 docs"
-      ],
-      "facts": [],
-      "id": "contract_1184_docs",
-      "kind": "item",
-      "label": "contract 1184 docs",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.096",
-          "turn": "s09.text.096"
-        }
-      ],
-      "sources": [
-        "s09.text.096"
       ]
     },
     "courier_unknown": {
@@ -2968,7 +2951,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.138",
+          "seen": "s20.text.139",
           "state": "Дышит спокойно после краткой бытовой нагрузки; спросил о действии ритуксимаба, сообщил об отсутствии Саске."
         },
         {
@@ -3065,6 +3048,27 @@
       ],
       "sources": [
         "recovery/cast/itachi_puppet.json"
+      ]
+    },
+    "itachi_rituximab_s20": {
+      "aliases": [
+        "itachi rituximab s20",
+        "Ритуксимаб, полный курс индукции Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_rituximab_s20",
+      "kind": "item",
+      "label": "Ритуксимаб, полный курс индукции Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.139"
+        }
+      ],
+      "sources": [
+        "s20.text.139"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -19027,6 +19031,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.139",
         "s20.text.138"
       ]
     },
@@ -22679,7 +22684,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.138",
+          "seen": "s20.text.139",
           "state": "На связи с Шики из частной клиники, предложила проверить госпитальный запас ритуксимаба."
         },
         {
@@ -22689,7 +22694,7 @@
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s20.text.138"
+        "s20.text.139"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23204,27 +23209,6 @@
         "s18.text.150"
       ]
     },
-    "shiki_medical_kit": {
-      "aliases": [
-        "shiki medical kit"
-      ],
-      "facts": [],
-      "id": "shiki_medical_kit",
-      "kind": "item",
-      "label": "shiki medical kit",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s10.text.102",
-          "turn": "s19.text.027"
-        }
-      ],
-      "sources": [
-        "s19.text.027"
-      ]
-    },
     "shiki_minagi_marker_s20": {
       "aliases": [
         "shiki minagi marker s20",
@@ -23388,11 +23372,11 @@
         {
           "holder": "seina",
           "since": "s19.text.052",
-          "turn": "s20.text.138"
+          "turn": "s20.text.139"
         }
       ],
       "sources": [
-        "s20.text.138"
+        "s20.text.139"
       ]
     },
     "shiki_spare_coin_s18": {
@@ -23666,7 +23650,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.138",
+          "seen": "s20.text.139",
           "state": "Вернулась после расспросов; передала свидетельства и описание прохода, глубже не обследовала, отдыхает.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25461,20 +25445,6 @@
   },
   "links": [
     {
-      "from": "contract_1184_docs",
-      "source": "s09.text.096",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "shiki_medical_kit",
-      "source": "s19.text.027",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "minagi_receipts",
       "source": "s20.text.123",
       "status": "projected",
@@ -25763,7 +25733,7 @@
     },
     {
       "from": "shiki_seina_coin_s19",
-      "source": "s20.text.138",
+      "source": "s20.text.139",
       "status": "projected",
       "to": "seina",
       "type": "held_by"
@@ -25879,8 +25849,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "cash_1184",
+      "source": "s20.text.139",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "itachi_rituximab_s20",
+      "source": "s20.text.139",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2059
+  "source_turns_indexed": 2060
 }
