@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.078",
+  "cursor": "s20.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.078:0": {
+    "canon:s20.text.079:0": {
       "aliases": [
-        "canon:s20.text.078:0",
-        "s20.078: Шики показал Итачи открытие обычных дверных запоров своего убежища. Сирамэ согласилась провести Шики к святилищу, которое он посещал 29.04 (s16.094–099). Итачи предложил в"
+        "canon:s20.text.079:0",
+        "s20.079: Итачи получил разрешение сигналить через домашнюю метку Хирайшина. Шики вернулся в святилище 24.05 17:36. Обнаружены пять куриных яиц, чашка воды, убранный мусор, скоплени"
       ],
       "facts": [],
-      "id": "canon:s20.text.078:0",
+      "id": "canon:s20.text.079:0",
       "kind": "canon",
-      "label": "s20.078: Шики показал Итачи открытие обычных дверных запоров своего убежища. Сирамэ согласилась провести Шики к святилищу, которое он посещал 29.04 (s16.094–099). Итачи предложил в",
+      "label": "s20.079: Итачи получил разрешение сигналить через домашнюю метку Хирайшина. Шики вернулся в святилище 24.05 17:36. Обнаружены пять куриных яиц, чашка воды, убранный мусор, скоплени",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.078"
+        "s20.text.079"
       ]
     },
     "captive_guard": {
@@ -2893,7 +2893,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 71,
+      "mention_count": 72,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2901,13 +2901,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-24T13:47:00",
-          "excerpt": "пришёл в медицинский блок. На нём была лёгкая одежда, не препятствующая обследованию грудной клетки. **Итачи Учиха:** — Я готов. Он разделся до пояса и лёг на смотровую кушетку. ## 10:00–10:55. Контрольное обследование Сангэнган позволил сопоставить сегодняшне",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.076"
         },
         {
           "at": "0010-05-24T13:51:00",
@@ -2922,21 +2915,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.078"
+        },
+        {
+          "at": "0010-05-24T17:36:00",
+          "excerpt": "и:** — Итачи, в случае чего пропусти чакру через метку, к которой мы переместились. Пойдём, Сирамэ. **Итачи Учиха:** — Хорошо. Если понадобится, воспользуюсь ею. Он проводил Шики взглядом и вернулся внутрь убежища. Сирамэ двигалась впереди, выбирая участки с п",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.078",
-          "state": "У входа убежища, знает дверные запоры, после ходьбы умеренная одышка, быстро уменьшается."
+          "seen": "s20.text.079",
+          "state": "Вернулся внутрь убежища."
         },
         {
-          "state": "У входа убежища, знает дверные запоры, после ходьбы умеренная одышка, быстро уменьшается."
+          "state": "Вернулся внутрь убежища."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.078"
+        "s20.text.079"
       ]
     },
     "itachi_medicine_s20": {
@@ -3545,12 +3545,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.054",
+          "seen": "s20.text.079",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s20.text.079"
       ]
     },
     "kakuzu": {
@@ -9461,6 +9462,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.079",
         "s16.text.094",
         "s16.text.095",
         "s16.text.096",
@@ -21463,7 +21465,8 @@
     "river_shrine_elder_snake_s16": {
       "aliases": [
         "river shrine elder snake s16",
-        "Старая змея святилища"
+        "Старая змея святилища",
+        "river_shrine_elder_snake_s16"
       ],
       "facts": [],
       "id": "river_shrine_elder_snake_s16",
@@ -21473,12 +21476,14 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s16.text.099",
+          "seen": "s20.text.079",
+          "state": "У основания изваяния, приветствовала Шики и спрашивает о спасённых детях.",
           "wants": "Сохранить уцелевшие кладки и безопасное место для местных змей."
         }
       ],
       "sources": [
-        "recovery/cast/river_shrine_elder_snake_s16.json"
+        "recovery/cast/river_shrine_elder_snake_s16.json",
+        "s20.text.079"
       ]
     },
     "road_armorer_s16": {
@@ -21834,7 +21839,7 @@
       "id": "ryuchi_west_elder",
       "kind": "npc",
       "label": "Старая змея",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0010-03-04T07:30:00",
@@ -21842,13 +21847,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.042"
-        },
-        {
-          "at": "0010-04-29T19:45:00",
-          "excerpt": "продолжительный разговор. **Коюки:** — Она согласна переселиться с детёнышами. Но старшая останется здесь. Старая змея медленно обвилась вокруг основания каменного изваяния. Её потускневшая чешуя почти сливалась с древним камнем. **Коюки:** — Она говорит, что ",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.098"
         },
         {
           "at": "0010-04-30T02:10:00",
@@ -21863,6 +21861,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.078"
+        },
+        {
+          "at": "0010-05-24T17:36:00",
+          "excerpt": "блюдалось. Сирамэ остановилась перед входом. **Сирамэ:** — Дальше сам посмотри. Из-под каменного изваяния выползла старая змея с потускневшей чешуёй. Та самая, которая отказалась покидать святилище двадцать пять дней назад. Она приблизилась к Шики и коснулась ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.079"
         }
       ],
       "projections": [
@@ -23235,7 +23240,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 123,
+      "mention_count": 124,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23243,13 +23248,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-24T08:35:00",
-          "excerpt": "Да Сирамэ побудь немного тут. Сегодня должен прибыть Саскэ и есть вероятность что он с его друзьями попадут ко входу на момент осмотра и мед процедур Итачи, я хотел бы что бы в случае",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.071"
         },
         {
           "at": "0010-05-24T13:51:00",
@@ -23264,26 +23262,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.078"
+        },
+        {
+          "at": "0010-05-24T17:36:00",
+          "excerpt": "Итачи, в случае чего пропути чакру по метке к которой мы переместились. Пойдем Сирамэ <text color=\"secondary\" size=\"xs\">Понедельник, 24 мая 1287 года · 14:02–17:36</text> ### Страна Рек. Южные предгорья **Мугами Шики:** — Итачи, в случае чего пропусти чакру",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.079"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.078",
-          "state": "У наружного входа, готова показать дорогу в нижнее ущелье.",
+          "seen": "s20.text.079",
+          "state": "Провела Шики к святилищу, переводит старую змею.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "У наружного входа, готова показать дорогу в нижнее ущелье.",
+          "state": "Провела Шики к святилищу, переводит старую змею.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.078"
+        "s20.text.079"
       ]
     },
     "shiranami": {
@@ -25508,5 +25513,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2001
+  "source_turns_indexed": 2002
 }
