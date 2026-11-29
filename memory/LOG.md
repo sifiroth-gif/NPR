@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.108: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), бой, поправки игрока: 1
 - s19.text.107: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
 - s19.text.106: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
 - s19.text.105: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), вещь `shiki_light_kote_s16`, поправки игрока: 1
@@ -60,4 +61,3 @@
 - s19.text.052: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `shiki_seina_coin_s19`, поправки игрока: 1
 - s19.text.051: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
 - s19.text.050: Кирисава Сэйна (`npc/seina`)
-- s19.text.048: поправки игрока: 1
