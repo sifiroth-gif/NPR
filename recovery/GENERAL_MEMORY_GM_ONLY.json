@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.098",
+  "cursor": "s20.text.099",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.098:0": {
+    "canon:s20.text.099:0": {
       "aliases": [
-        "canon:s20.text.098:0",
-        "s20.098: Хару (haru_rivers_child_s20) сообщил, что ночью дома начались зуд и затвердение кожи, слышал ползание под полом, испытал сильную жажду, вышел к ручью. Дальнейшие воспомина"
+        "canon:s20.text.099:0",
+        "s20.099: Хару просит не срезать чешую; лекарь заверил, что этого не собирается делать. Пришёл отец ребёнка, спросил Шики, он ли нашёл сына. Имя отца пока не известно. Не смешивать "
       ],
       "facts": [],
-      "id": "canon:s20.text.098:0",
+      "id": "canon:s20.text.099:0",
       "kind": "canon",
-      "label": "s20.098: Хару (haru_rivers_child_s20) сообщил, что ночью дома начались зуд и затвердение кожи, слышал ползание под полом, испытал сильную жажду, вышел к ручью. Дальнейшие воспомина",
+      "label": "s20.099: Хару просит не срезать чешую; лекарь заверил, что этого не собирается делать. Пришёл отец ребёнка, спросил Шики, он ли нашёл сына. Имя отца пока не известно. Не смешивать ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.098"
+        "s20.text.099"
       ]
     },
     "captive_guard": {
@@ -2429,7 +2429,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 29,
+      "mention_count": 30,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2437,13 +2437,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-24T19:35:00",
-          "excerpt": "ременную пространственную метку. Чёрные знаки исчезли с деревянной стены. За время его отсутствия кровообращение Хару существенно не ухудшилось. Мальчик оставался заторможенным, однако теперь открывал глаза при обращении матери. Дыхание всё ещё было недостаточ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.096"
         },
         {
           "at": "0010-05-24T20:15:00",
@@ -2458,11 +2451,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.098"
+        },
+        {
+          "at": "0010-05-24T20:23:00",
+          "excerpt": "инский кабинет **Мугами Шики:** — Никогда о таком не слышал. Лекарь придвинул лампу и наклонился над Хару. Он внимательно рассмотрел несколько чешуйчатых пластинок под нижней челюстью, не прикасаясь к ним инструментами. **Лекарь:** — За тридцать лет практики я",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.099"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.098"
+          "seen": "s20.text.099"
         }
       ],
       "sources": [
@@ -2536,17 +2536,35 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.098",
-          "state": "Контактен, утомлён, рассказывает отрывочные воспоминания, на кислородной поддержке."
-        },
-        {
-          "state": "Контактен, утомлён, рассказывает отрывочные воспоминания, на кислородной поддержке."
+          "seen": "s20.text.099",
+          "state": "Контактен, утомлён, на кислороде, просит не срезать чешую."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_child_s20.json",
-        "recovery/HOT.json",
-        "s20.text.098"
+        "s20.text.099"
+      ]
+    },
+    "haru_rivers_father_s20": {
+      "aliases": [
+        "haru rivers father s20",
+        "Отец ребёнка из ущелья"
+      ],
+      "facts": [],
+      "id": "haru_rivers_father_s20",
+      "kind": "npc",
+      "label": "Отец ребёнка из ущелья",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s20.text.099",
+          "state": "Пришёл в кабинет, остановился по просьбе жены, поклонился Шики и спросил о спасении сына."
+        }
+      ],
+      "sources": [
+        "recovery/cast/haru_rivers_father_s20.json",
+        "s20.text.099"
       ]
     },
     "hiashi": {
@@ -6013,7 +6031,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6021,13 +6039,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-24T19:35:00",
-          "excerpt": "сть оборудования и наличие кислорода, он вновь активировал Хирайшин. *** ### Страна Рек. Медицинский кабинет Мицу вздрогнула от внезапного появления Шики. Лекарь удивлённо посмотрел на принесённое оборудование и поспешил освободить пространство возле кушетки. ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.096"
         },
         {
           "at": "0010-05-24T20:15:00",
@@ -6042,11 +6053,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.098"
+        },
+        {
+          "at": "0010-05-24T20:23:00",
+          "excerpt": "*Хару:** — Не срезайте их. Пожалуйста. Лекарь убрал руки. **Лекарь:** — Никто не собирается этого делать. Мицу погладила сына по волосам. Мышечная дрожь постепенно становилась менее выраженной, дыхание сохраняло относительно устойчивый ритм. Учащение сердцебие",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.099"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.098",
+          "seen": "s20.text.099",
           "state": "У кушетки, слушает рассказ сына."
         },
         {
@@ -6056,7 +6074,7 @@
       "sources": [
         "recovery/cast/mitsu.json",
         "recovery/HOT.json",
-        "s20.text.098"
+        "s20.text.099"
       ]
     },
     "miura_tomo": {
@@ -17037,12 +17055,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.098",
+        "s20.text.099",
         "s20.text.093",
         "s20.text.094",
         "s20.text.095",
         "s20.text.096",
-        "s20.text.097"
+        "s20.text.097",
+        "s20.text.098"
       ]
     },
     "place:b5569561296c9e28": {
@@ -25720,5 +25739,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2020
+  "source_turns_indexed": 2021
 }
