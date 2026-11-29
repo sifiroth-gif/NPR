@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.081: Сирамэ (`npc/shirame`), Старая змея святилища (`npc/river_shrine_elder_snake_s16`), поправки игрока: 1
 - s20.text.080: Сирамэ (`npc/shirame`), Старая змея святилища (`npc/river_shrine_elder_snake_s16`), Акамару (`npc/akamaru`), поправки игрока: 1
 - s20.text.079: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Старая змея святилища (`npc/river_shrine_elder_snake_s16`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s20.text.078: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.024: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.023: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.022: Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s20.text.021: Итачи Учиха (`npc/itachi`), поправки игрока: 1
