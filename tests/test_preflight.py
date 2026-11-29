@@ -33,7 +33,7 @@ class DraftPreflightTest(unittest.TestCase):
         self.assertTrue(result["mechanical_ok"], result)
         self.assertEqual(len(result["checklist"]), 7)
         self.assertEqual((p, t), old)
-        self.assertFalse(any("дословную" in x for x in result["review"]))
+        self.assertFalse(any("литературно отредактированную" in x for x in result["review"]))
 
     def test_stale_predecessor_and_blocked_packet(self):
         p = packet()
@@ -67,7 +67,7 @@ class DraftPreflightTest(unittest.TestCase):
         result = preflight.inspect(packet(), draft(gm="— Где врач?\nШики потратил 10 единиц чакры."))
         self.assertFalse(result["mechanical_ok"])
         self.assertTrue(any("реплик без подписи" in x for x in result["errors"]))
-        self.assertTrue(any("дословную" in x for x in result["review"]))
+        self.assertTrue(any("литературно отредактированную" in x for x in result["review"]))
 
     def test_ooc_stops_clock(self):
         result = preflight.inspect(packet(), draft(kind="ooc", at="0010-04-11T21:31:00", player="Мастеру: вопрос"))

@@ -66,5 +66,22 @@ class ContextOptimizationTests(unittest.TestCase):
         hot["cursor"]["at"] = "0010-04-22T14:09:00"
         self.assertEqual(capabilities.registry_path(hot), capabilities.FUSION_PATH)
 
+    def test_sangengan_registry_preserves_historical_profile_and_experiment_limit(self):
+        root = Path(__file__).resolve().parents[1]
+        hot = {"cursor": {"at": "0010-05-21T17:45:59"},
+               "shiki": {"fusion_profile": {"id": fusion.PROFILE}}}
+        self.assertEqual(capabilities.registry_path(hot), capabilities.FINAL_PATH)
+        self.assertEqual(capabilities.resolve(capabilities.load(root, "shiki", hot), "риннешаринган")["activation"], "declared")
+        hot["cursor"]["at"] = "0010-05-21T17:46:00"
+        data = capabilities.load(root, "shiki", hot)
+        self.assertEqual(capabilities.registry_path(hot), capabilities.SANGENGAN_PATH)
+        self.assertEqual(capabilities.resolve(data, "сангэнган")["activation"], "passive")
+        self.assertIsNone(capabilities.resolve(data, "хирайшин по памяти"))
+        hot["cursor"]["at"] = "0010-05-22T07:27:00"
+        data = capabilities.load(root, "shiki", hot)
+        self.assertEqual(capabilities.resolve(data, "хирайшин по памяти")["status"], "experimental")
+        self.assertEqual(capabilities.resolve(data, "хирайшин по памяти")["activation"], "unavailable")
+        self.assertIn("Сангэнган постоянно активен", fusion.passives(hot))
+
 if __name__ == "__main__":
     unittest.main()
