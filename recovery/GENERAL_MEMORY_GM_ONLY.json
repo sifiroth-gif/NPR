@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.010",
+  "cursor": "s21.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -210,7 +210,7 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.158",
+          "seen": "s21.text.011",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
@@ -218,7 +218,8 @@
         }
       ],
       "sources": [
-        "recovery/cast/akihiro.json"
+        "recovery/cast/akihiro.json",
+        "s21.text.011"
       ]
     },
     "ao": {
@@ -2969,7 +2970,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 80,
+      "mention_count": 81,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2977,13 +2978,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-30T10:00:00",
-          "excerpt": "обах. --- <text color=\"secondary\" size=\"xs\">Воскресенье, 30 мая 1287 года · 10:00</text> ### Медицинское крыло Итачи Учиха — динамика лечения, 27–30 мая. Креатинин 186→172 мкмоль/л; СРБ 47→29 мг/л; гемоглобин 94→93 г/л; белок/креатинин 1,4→1,2 г/г. Пульс-терап",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.007"
         },
         {
           "at": "0010-05-31T08:40:00",
@@ -2998,21 +2992,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.009"
+        },
+        {
+          "at": "0010-05-31T13:24:00",
+          "excerpt": "тачи слегка напряглись мышцы нижней челюсти. Саске выпустил ремень подсумка, который до этого удерживал левой рукой. **Итачи Учиха:** — Здравствуй, Саске. **Саске Учиха:** — Здравствуй. Суйгецу перестал улыбаться. Карин молча перевела взгляд с одного брата на ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "Плановое лечение утром 31.05, после обследования вымылся и переоделся, ждёт брата."
-        },
-        {
-          "state": "Плановое лечение утром 31.05, после обследования вымылся и переоделся, ждёт брата."
+          "seen": "s21.text.011",
+          "state": "Встретил Саске, приветствовал, предложил уединиться; оба ушли в жилое крыло."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s21.text.010"
+        "s21.text.011"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3423,7 +3420,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3431,17 +3428,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
+        },
+        {
+          "at": "0010-05-31T13:24:00",
+          "excerpt": "мых. Карин толкнула его локтем. **Карин Узумаки:** — Он только что предложил нам гостеприимство, придурок. Джуго первым переступил порог. Возле стены лежала небольшая бурая змея. Он заметил её и изменил направление шага, обходя животное по широкой дуге. Змея п",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "На тропе с группой Саске, высокий широкоплечий оранжевоволосый мужчина; Сангэнган замечает необычную чакровую циркуляцию и взаимодействие с природной энергией."
+          "seen": "s21.text.011",
+          "state": "Вошёл, обошёл бурую змею, согласился соблюдать условие Шики; присел около Сирамэ."
+        },
+        {
+          "state": "Вошёл, обошёл бурую змею, согласился соблюдать условие Шики; присел около Сирамэ."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "s21.text.010"
+        "recovery/HOT.json",
+        "s21.text.011"
       ]
     },
     "kabuto": {
@@ -3857,7 +3865,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3865,17 +3873,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
+        },
+        {
+          "at": "0010-05-31T13:24:00",
+          "excerpt": ":** — Змеи, пещеры, странные глаза… Саске, у тебя своеобразный круг знакомых. Карин толкнула его локтем. **Карин Узумаки:** — Он только что предложил нам гостеприимство, придурок. Джуго первым переступил порог. Возле стены лежала небольшая бурая змея. Он замет",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "На тропе с Саске, рыжие волосы, очки; остановилась, сосредоточилась на окружающем пространстве, сказала Саске что-то неразличимое."
+          "seen": "s21.text.011",
+          "state": "Вошла, одёрнула Суйгецу за неуместную шутку; ждёт с группой."
+        },
+        {
+          "state": "Вошла, одёрнула Суйгецу за неуместную шутку; ждёт с группой."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "s21.text.010"
+        "recovery/HOT.json",
+        "s21.text.011"
       ]
     },
     "kase": {
@@ -15841,8 +15860,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.010",
-        "s20.text.178"
+        "s20.text.178",
+        "s21.text.010"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -16231,6 +16250,25 @@
       "projections": [],
       "sources": [
         "s11.text.059"
+      ]
+    },
+    "place:a4134f29686c5889": {
+      "aliases": [
+        "place:a4134f29686c5889",
+        "Страна Рек, убежище Шики, входной коридор",
+        "Страна Рек",
+        "убежище Шики",
+        "входной коридор"
+      ],
+      "facts": [],
+      "id": "place:a4134f29686c5889",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, входной коридор",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.011"
       ]
     },
     "place:a417a47e1b183a4d": {
@@ -22955,17 +22993,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "Фактически прибыл с тремя спутниками к подходам убежища. Связался с Шики, попросил встретить."
-        },
-        {
-          "state": "Фактически прибыл с тремя спутниками к подходам убежища. Связался с Шики, попросил встретить."
+          "seen": "s21.text.011",
+          "state": "Пришёл, представил Шики спутникам, согласился на разговор с Итачи наедине и попросил спутников подождать."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s21.text.010"
+        "s21.text.011"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -23131,8 +23165,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s21.text.010"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23992,7 +24025,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 180,
+      "mention_count": 181,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24000,13 +24033,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T08:40:00",
-          "excerpt": "=\"xs\">Понедельник, 31 мая 1287 года · 08:40</text> За ночь уровень воды в подземном ручье немного поднялся. Сирамэ перебралась на выступающий из воды камень, обвив его двумя кольцами своего длинного тела. В жилом крыле Итачи уже закончил завтрак. Возле его тар",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.008"
         },
         {
           "at": "0010-05-31T08:42:00",
@@ -24021,12 +24047,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
+        },
+        {
+          "at": "0010-05-31T13:24:00",
+          "excerpt": "точного отдыха. У Саске сохранялись остаточные повреждения после недавних событий. Из глубины коридора выползла Сирамэ. Суйгецу отступил на полшага, освобождая дорогу крупной белой змее. **Сирамэ:** — Четверо. Много. Суйгецу замер. **Суйгецу Ходзуки:** — Она е",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.011"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.010",
+          "seen": "s21.text.011",
           "state": "Внутри у коридора, заметила гостей через доступное восприятие и спросила о них.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24039,8 +24072,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s21.text.010"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -24147,8 +24179,7 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища",
-        "shrine_dweller_s20"
+        "Безымянный обитатель святилища"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24163,14 +24194,14 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json",
-        "s21.text.010"
+        "recovery/cast/shrine_dweller_s20.json"
       ]
     },
     "shrine_elder_visitor_s20": {
       "aliases": [
         "shrine elder visitor s20",
-        "Пожилая посетительница святилища"
+        "Пожилая посетительница святилища",
+        "shrine_elder_visitor_s20"
       ],
       "facts": [],
       "id": "shrine_elder_visitor_s20",
@@ -24180,12 +24211,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.172",
+          "seen": "s21.text.011",
           "state": "Завершила подношение и ушла по лесной тропе."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_elder_visitor_s20.json"
+        "recovery/cast/shrine_elder_visitor_s20.json",
+        "s21.text.011"
       ]
     },
     "shrine_hiraishin_coin_s20": {
@@ -24562,7 +24594,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24577,17 +24609,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
+        },
+        {
+          "at": "0010-05-31T13:24:00",
+          "excerpt": "дел хозяина убежища. Его взгляд задержался на вертикальных зрачках, а затем переместился на меч «Суми». **Суйгецу Ходзуки:** — Змеи, пещеры, странные глаза… Саске, у тебя своеобразный круг знакомых. Карин толкнула его локтем. **Карин Узумаки:** — Он только что",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "Снаружи убежища, прибыл с Саске; белые волосы, острые зубы, большой меч за спиной, характерная физиология Ходзуки."
+          "seen": "s21.text.011",
+          "state": "Вошёл, удивился речи Сирамэ, спросил о происхождении способностей клана."
+        },
+        {
+          "state": "Вошёл, удивился речи Сирамэ, спросил о происхождении способностей клана."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "s21.text.010"
+        "recovery/HOT.json",
+        "s21.text.011"
       ]
     },
     "sumi": {
@@ -26368,5 +26411,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2112
+  "source_turns_indexed": 2113
 }
