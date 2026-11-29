@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s19.text.129: Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
+- s19.text.128: Ямато (`npc/yamato`), Шино Абураме (`npc/shino`), Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), вещь `shiki_blank_plate_1_s19`, вещь `shiki_blank_plate_2_s19`, поправки игрока: 1
 - s19.text.127: Хината Хьюга (`npc/hinata`), вещь `shiki_blank_plate_1_s19`, вещь `shiki_blank_plate_2_s19`, поправки игрока: 1
 - s19.text.126: Тэруми Мэй (`npc/terumi_mei`), Хината Хьюга (`npc/hinata`), Киба Инудзука (`npc/kiba`), Акамару (`npc/akamaru`), Шино Абураме (`npc/shino`), вещь `cash_1184`, поправки игрока: 1
 - s19.text.125: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s19.text.072: поправки игрока: 1
 - s19.text.071: бой, поправки игрока: 1
 - s19.text.070: вещь `shiki_light_kote_s16`, поправки игрока: 1
-- s19.text.069: Кирисава Сэйна (`npc/seina`), вещь `shiki_light_kote_s16`, вещь `kusa_collector_fragment_s19`, поправки игрока: 1
-- s19.text.068: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
