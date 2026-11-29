@@ -3974,27 +3974,6 @@
         "s18.text.158"
       ]
     },
-    "kiri_guest_order": {
-      "aliases": [
-        "kiri guest order"
-      ],
-      "facts": [],
-      "id": "kiri_guest_order",
-      "kind": "item",
-      "label": "kiri guest order",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "terumi_mei",
-          "since": "s19.text.003",
-          "turn": "s19.text.007"
-        }
-      ],
-      "sources": [
-        "s19.text.007"
-      ]
-    },
     "kiri_guest_visitor": {
       "aliases": [
         "kiri guest visitor",
@@ -4429,28 +4408,6 @@
       ],
       "sources": [
         "recovery/cast/kiri_ship_security_officer.json"
-      ]
-    },
-    "kiri_training_hall_key_s19": {
-      "aliases": [
-        "kiri training hall key s19",
-        "Ключ закрытого тренировочного зала при резиденции"
-      ],
-      "facts": [],
-      "id": "kiri_training_hall_key_s19",
-      "kind": "item",
-      "label": "Ключ закрытого тренировочного зала при резиденции",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "terumi_mei",
-          "since": "s19.text.028",
-          "turn": "s19.text.030"
-        }
-      ],
-      "sources": [
-        "s19.text.030"
       ]
     },
     "kiri_transfer_carrier": {
@@ -4925,28 +4882,6 @@
       ],
       "sources": [
         "recovery/cast/kusa_border_pursuer.json"
-      ]
-    },
-    "kusa_collector_fragment_s19": {
-      "aliases": [
-        "kusa collector fragment s19",
-        "Чёрный фрагмент из тканей пострадавшего шиноби Кусы"
-      ],
-      "facts": [],
-      "id": "kusa_collector_fragment_s19",
-      "kind": "item",
-      "label": "Чёрный фрагмент из тканей пострадавшего шиноби Кусы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "seina",
-          "since": "s19.text.069",
-          "turn": "s19.text.069"
-        }
-      ],
-      "sources": [
-        "s19.text.069"
       ]
     },
     "kusa_family_visit_permit_s15": {
@@ -25118,13 +25053,6 @@
       "type": "held_by"
     },
     {
-      "from": "kiri_guest_order",
-      "source": "s19.text.007",
-      "status": "projected",
-      "to": "terumi_mei",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_kiri_coin_s19",
       "source": "s19.text.016",
       "status": "projected",
@@ -25146,13 +25074,6 @@
       "type": "held_by"
     },
     {
-      "from": "kiri_training_hall_key_s19",
-      "source": "s19.text.030",
-      "status": "projected",
-      "to": "terumi_mei",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_seina_coin_s19",
       "source": "s19.text.054",
       "status": "projected",
@@ -25164,13 +25085,6 @@
       "source": "s19.text.056",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "kusa_collector_fragment_s19",
-      "source": "s19.text.069",
-      "status": "projected",
-      "to": "seina",
       "type": "held_by"
     },
     {
