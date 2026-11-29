@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.164",
+  "cursor": "s20.text.165",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,36 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.164:0": {
+    "canon:s20.text.165:0": {
       "aliases": [
-        "canon:s20.text.164:0",
-        "s20.164: Йиг лично сказал о Хару: его отец разбил яйца, мальчик станет одним из детей Йига, изменятся кожа, пища, место сна и представление о родных. Спросил, желает ли Шики сохран"
+        "canon:s20.text.165:0",
+        "s20.165: прямая OOC-поправка игрока: Немера — хтоническая сущность того же онтологического порядка, что Йиг (оговорка «хронической» понята как «хтонической»). После необратимого сл"
       ],
       "facts": [],
-      "id": "canon:s20.text.164:0",
+      "id": "canon:s20.text.165:0",
       "kind": "canon",
-      "label": "s20.164: Йиг лично сказал о Хару: его отец разбил яйца, мальчик станет одним из детей Йига, изменятся кожа, пища, место сна и представление о родных. Спросил, желает ли Шики сохран",
+      "label": "s20.165: прямая OOC-поправка игрока: Немера — хтоническая сущность того же онтологического порядка, что Йиг (оговорка «хронической» понята как «хтонической»). После необратимого сл",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.164"
+        "s20.text.165"
+      ]
+    },
+    "canon:s20.text.165:1": {
+      "aliases": [
+        "canon:s20.text.165:1",
+        "Йиг утверждает, что может остановить превращение Хару, признал его своим ребёнком, предложил восстановление разрушенного отцом и самостоятельный выбор мальчика. Прекращение и обрат"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.165:1",
+      "kind": "canon",
+      "label": "Йиг утверждает, что может остановить превращение Хару, признал его своим ребёнком, предложил восстановление разрушенного отцом и самостоятельный выбор мальчика. Прекращение и обрат",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.165"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2417,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2425,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-24T23:57:00",
-          "excerpt": "и гнёзд, изменении жителей долины и личной встрече с Йигом, назвавшим изменённых своим потомством. Спросила, хочет ли Хару остаться человеком.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.105"
         },
         {
           "at": "0010-05-25T00:01:00",
@@ -2430,6 +2439,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.164"
+        },
+        {
+          "at": "0010-05-26T13:59:00",
+          "excerpt": "Пусть его отец восстановит то, что разрушил. А мальчик сам скажет, чьим сыном хочет остаться. **Ход Шики.** Йиг признал Хару своим ребёнком, распознал родственную нечеловеческую природу Шики. Утверждает, что может остановить превращение; требует восстановления",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.165"
         }
       ],
       "projections": [
@@ -17437,10 +17453,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.164",
+        "s20.text.165",
         "s20.text.161",
         "s20.text.162",
-        "s20.text.163"
+        "s20.text.163",
+        "s20.text.164"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -23752,7 +23769,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 158,
+      "mention_count": 159,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23760,13 +23777,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T13:33:00",
-          "excerpt": "ани оставались жизнеспособными, а кровоснабжение изменённых участков не демонстрировало заметных нарушений. Сирамэ приблизилась к сидящему человеку. Тот протянул ей раскрытую ладонь, не пытаясь схватить змею. Белая посланница обнюхала его пальцы и осталась ряд",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.162"
         },
         {
           "at": "0010-05-26T13:54:00",
@@ -23781,6 +23791,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.164"
+        },
+        {
+          "at": "0010-05-26T13:59:00",
+          "excerpt": "ишь смерть, но не являешься мёртвым. Болезнь принадлежит тебе, но не пожирает тебя. Он медленно обошёл лекаря. Сирамэ следила за его движением, оставаясь неподалёку. Ни одна из местных змей не препятствовала его приближению. **Йиг:** — Нет. Ты ничего не носишь",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.165"
         }
       ],
       "projections": [
@@ -23793,8 +23810,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s20.text.164"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -23912,13 +23928,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.164",
+          "seen": "s20.text.165",
+          "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
+        },
+        {
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.164"
+        "recovery/HOT.json",
+        "s20.text.165"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25615,7 +25635,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.164",
+          "seen": "s20.text.165",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -25625,7 +25645,7 @@
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s20.text.164"
+        "s20.text.165"
       ]
     },
     "zhaba": {
@@ -26088,5 +26108,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2085
+  "source_turns_indexed": 2086
 }
