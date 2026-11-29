@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.111",
+  "cursor": "s19.text.112",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.111:0": {
+    "canon:s19.text.112:0": {
       "aliases": [
-        "canon:s19.text.111:0",
-        "s19.text.111: Шики пообедал у Кэйдзи. На семейных фотографиях видны юные Кэйдзи, Такэру и Хару, позднее Кэйдзи в жилете тюнина. Со слов матери Кэйдзи после экзамена спал с повязкой"
+        "canon:s19.text.112:0",
+        "s19.text.112: игрок делегировал завершение бытового разговора, просит ускорить темп ввиду ограниченного времени игры. Приоритет существующим главным линиям Акацуки/Итачи/Саске и по"
       ],
       "facts": [],
-      "id": "canon:s19.text.111:0",
+      "id": "canon:s19.text.112:0",
       "kind": "canon",
-      "label": "s19.text.111: Шики пообедал у Кэйдзи. На семейных фотографиях видны юные Кэйдзи, Такэру и Хару, позднее Кэйдзи в жилете тюнина. Со слов матери Кэйдзи после экзамена спал с повязкой",
+      "label": "s19.text.112: игрок делегировал завершение бытового разговора, просит ускорить темп ввиду ограниченного времени игры. Приоритет существующим главным линиям Акацуки/Итачи/Саске и по",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.111"
+        "s19.text.112"
       ]
     },
     "captive_guard": {
@@ -3301,12 +3301,16 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.084",
+          "seen": "s19.text.112",
+          "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
+        },
+        {
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "recovery/HOT.json"
       ]
     },
     "kakuzu": {
@@ -3525,7 +3529,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3533,13 +3537,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-05-22T13:13:00",
-          "excerpt": "Кэйдзи, ткани новые, ты только после лечения, а это значит что? <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 13:13</text> ### Конохагакуре. Дом Кэйдзи **Мугами Ш",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.109"
         },
         {
           "at": "0010-05-22T13:16:00",
@@ -3554,28 +3551,29 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.111"
+        },
+        {
+          "at": "0010-05-22T14:00:00",
+          "excerpt": ", что Хару нашёл своё призвание. Передавай ему привет. Шики поблагодарил хозяйку за обед и попрощался с Кэйдзи, ещё раз напомнив о необходимости беречь колено. В прихожей он забрал оставленные котэ. Кэйдзи проводил его до двери. На этот раз молодой шиноби не п",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.112"
         }
       ],
       "projections": [
         {
           "seen": "s19.text.111",
           "state": "Пообедал без заметного дискомфорта в колене; показал семейные фотографии, рассказал о Хару."
-        },
-        {
-          "state": "Пообедал без заметного дискомфорта в колене; показал семейные фотографии, рассказал о Хару."
         }
       ],
       "sources": [
-        "recovery/cast/keiji.json",
-        "recovery/HOT.json",
-        "s19.text.111"
+        "recovery/cast/keiji.json"
       ]
     },
     "keiji_mother": {
       "aliases": [
         "keiji mother",
-        "Мать Кэйдзи",
-        "keiji_mother"
+        "Мать Кэйдзи"
       ],
       "facts": [],
       "id": "keiji_mother",
@@ -3616,15 +3614,10 @@
         {
           "seen": "s19.text.111",
           "state": "Присоединилась к обеду, угостила Шики, рассказала о прежних болях сына. Видимое напряжение при приближении к Шики уменьшилось."
-        },
-        {
-          "state": "Присоединилась к обеду, угостила Шики, рассказала о прежних болях сына. Видимое напряжение при приближении к Шики уменьшилось."
         }
       ],
       "sources": [
-        "recovery/cast/keiji_mother.json",
-        "recovery/HOT.json",
-        "s19.text.111"
+        "recovery/cast/keiji_mother.json"
       ]
     },
     "khaguro": {
@@ -4223,7 +4216,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4262,12 +4256,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.110",
+          "seen": "s19.text.112",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s19.text.112"
       ]
     },
     "kiri_training_hall_key_s19": {
@@ -8474,6 +8469,24 @@
         "s01.text.096"
       ]
     },
+    "place:2752672b7aa198c9": {
+      "aliases": [
+        "place:2752672b7aa198c9",
+        "Конохагакуре, улица у резиденции Хокагэ",
+        "Конохагакуре",
+        "улица у резиденции Хокагэ"
+      ],
+      "facts": [],
+      "id": "place:2752672b7aa198c9",
+      "kind": "place",
+      "label": "Конохагакуре, улица у резиденции Хокагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.112"
+      ]
+    },
     "place:276d4dd340be9bee": {
       "aliases": [
         "place:276d4dd340be9bee",
@@ -12290,14 +12303,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.111",
         "s19.text.104",
         "s19.text.105",
         "s19.text.106",
         "s19.text.107",
         "s19.text.108",
         "s19.text.109",
-        "s19.text.110"
+        "s19.text.110",
+        "s19.text.111"
       ]
     },
     "place:6ba4d3b4450270f7": {
@@ -22236,11 +22249,11 @@
         {
           "holder": "shiki",
           "since": "s16.text.140",
-          "turn": "s19.text.105"
+          "turn": "s19.text.112"
         }
       ],
       "sources": [
-        "s19.text.105"
+        "s19.text.112"
       ]
     },
     "shiki_lighter": {
@@ -24357,7 +24370,7 @@
       "id": "yamato",
       "kind": "npc",
       "label": "Ямато",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0010-03-25T11:54:00",
@@ -24365,13 +24378,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.039"
-        },
-        {
-          "at": "0010-05-22T09:07:00",
-          "excerpt": "чил пальцем предполагаемое направление движения отряда. **Какаши:** — Хината, Киба и Шино обеспечат поиск. Ямато будет контролировать состояние Наруто. Сакура отвечает за медицинское сопровождение. Сай — за воздушную разведку. Шизунэ подготовила дополнительную",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.081"
         },
         {
           "at": "0010-05-22T09:15:00",
@@ -24386,6 +24392,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.084"
+        },
+        {
+          "at": "0010-05-22T14:00:00",
+          "excerpt": "тивными зданиями. У резиденции Хокагэ Шики обнаружил знакомую чакровую сигнатуру Какаши. Тот разговаривал с Ямато у входа, держа в руках сложенную карту. Оба были заняты подготовкой к завтрашней поисковой операции. Какаши передал Ямато карту и указал на нескол",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.112"
         }
       ],
       "projections": [
@@ -24727,7 +24740,7 @@
     },
     {
       "from": "shiki_light_kote_s16",
-      "source": "s19.text.105",
+      "source": "s19.text.112",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -24860,5 +24873,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1906
+  "source_turns_indexed": 1907
 }
