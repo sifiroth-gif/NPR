@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.060",
+  "cursor": "s20.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.060:0": {
+    "canon:s20.text.061:0": {
       "aliases": [
-        "canon:s20.text.060:0",
-        "s20.060: Шики предложил Итачи пока не решать дальнейшую судьбу. Итачи успокоился, сам завершил объятие, оставил Шики прежние лекарства для изучения и направился отдыхать. Лечение н"
+        "canon:s20.text.061:0",
+        "s20.061: исследование старых таблеток Итачи в лаборатории заняло 73 минуты. Маркировка соответствует преднизолону, функциональный тест совместим с глюкокортикоидным действием; моле"
       ],
       "facts": [],
-      "id": "canon:s20.text.060:0",
+      "id": "canon:s20.text.061:0",
       "kind": "canon",
-      "label": "s20.060: Шики предложил Итачи пока не решать дальнейшую судьбу. Итачи успокоился, сам завершил объятие, оставил Шики прежние лекарства для изучения и направился отдыхать. Лечение н",
+      "label": "s20.061: исследование старых таблеток Итачи в лаборатории заняло 73 минуты. Маркировка соответствует преднизолону, функциональный тест совместим с глюкокортикоидным действием; моле",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.060"
+        "s20.text.061"
       ]
     },
     "captive_guard": {
@@ -2926,7 +2926,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.060",
+          "seen": "s20.text.061",
           "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
         },
         {
@@ -2935,8 +2935,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s20.text.060"
+        "recovery/HOT.json"
       ]
     },
     "itachi_medicine_s20": {
@@ -2975,11 +2974,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.060"
+          "since": "s20.text.060",
+          "turn": "s20.text.061"
         }
       ],
       "sources": [
-        "s20.text.060"
+        "s20.text.061"
       ]
     },
     "itachi_puppet": {
@@ -3025,11 +3025,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.057"
+          "since": "s20.text.057",
+          "turn": "s20.text.061"
         }
       ],
       "sources": [
-        "s20.text.057"
+        "s20.text.061"
       ]
     },
     "iwashi": {
@@ -12837,11 +12838,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.060",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
-        "s20.text.059"
+        "s20.text.059",
+        "s20.text.060"
       ]
     },
     "place:6f129332a8747c06": {
@@ -13919,6 +13920,25 @@
         "s03.text.031",
         "s03.text.032",
         "s03.text.034"
+      ]
+    },
+    "place:80b2ed1f3327fbca": {
+      "aliases": [
+        "place:80b2ed1f3327fbca",
+        "Страна Рек, убежище Шики, лаборатория",
+        "Страна Рек",
+        "убежище Шики",
+        "лаборатория"
+      ],
+      "facts": [],
+      "id": "place:80b2ed1f3327fbca",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, лаборатория",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.061"
       ]
     },
     "place:80b8defee89e09eb": {
@@ -25414,19 +25434,19 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s20.text.057",
+      "source": "s20.text.061",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "itachi_old_medicine_case_s20",
-      "source": "s20.text.060",
+      "source": "s20.text.061",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1983
+  "source_turns_indexed": 1984
 }
