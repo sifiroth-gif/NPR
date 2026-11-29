@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.053",
+  "cursor": "s20.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s20.text.053:0": {
+    "canon:s20.text.054:0": {
       "aliases": [
-        "canon:s20.text.053:0",
-        "s20.053: Шики полностью оплатил заказ ингаляционного трепростинила с устройством за 60000 рё, получил расписку. Ожидаемая поставка вечером 26.05.1287, не гарантирована. Дорожная на"
+        "canon:s20.text.054:0",
+        "s20.054: прямая поправка игрока — в мире существуют электричество, холодильники и бытовое оборудование; холодильник есть в убежище Шики. Шики вернулся с покупками в убежище, Итачи "
       ],
       "facts": [],
-      "id": "canon:s20.text.053:0",
+      "id": "canon:s20.text.054:0",
       "kind": "canon",
-      "label": "s20.053: Шики полностью оплатил заказ ингаляционного трепростинила с устройством за 60000 рё, получил расписку. Ожидаемая поставка вечером 26.05.1287, не гарантирована. Дорожная на",
+      "label": "s20.054: прямая поправка игрока — в мире существуют электричество, холодильники и бытовое оборудование; холодильник есть в убежище Шики. Шики вернулся с покупками в убежище, Итачи ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.053"
+        "s20.text.054"
       ]
     },
     "captive_guard": {
@@ -747,12 +747,11 @@
         {
           "holder": "shiki",
           "since": "s09.text.096",
-          "turn": "s19.text.126"
+          "turn": "s20.text.054"
         }
       ],
       "sources": [
-        "s19.text.126",
-        "s20.text.053"
+        "s20.text.054"
       ]
     },
     "chelovek_v_maske": {
@@ -2394,6 +2393,27 @@
         "recovery/cast/grey_escort_leader.json"
       ]
     },
+    "groceries_s20": {
+      "aliases": [
+        "groceries s20",
+        "Продовольствие для гостей убежища"
+      ],
+      "facts": [],
+      "id": "groceries_s20",
+      "kind": "item",
+      "label": "Продовольствие для гостей убежища",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.054"
+        }
+      ],
+      "sources": [
+        "s20.text.054"
+      ]
+    },
     "guard_senior": {
       "aliases": [
         "guard senior",
@@ -2893,7 +2913,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2901,13 +2921,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T18:32:00",
-          "excerpt": "оверил внутренние карманы одежды и поясной подсумок. Лекарства, свиток и личное оружие были при нём. **Итачи Учиха:** — Да. Здесь больше нет ничего, что мне необходимо. Он в последний раз посмотрел на кольцо Акацуки. **Итачи Учиха:** — Когда Кисамэ обнаружит и",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.049"
         },
         {
           "at": "0010-05-23T18:33:00",
@@ -2922,20 +2935,49 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.051"
+        },
+        {
+          "at": "0010-05-23T21:29:00",
+          "excerpt": "ой стабилизации пока не наблюдалось. Увидев количество приобретённых продуктов, Итачи приподнял бровь. **Итачи Учиха:** — Ты рассчитываешь, что Саске останется здесь надолго? Он подошёл ближе, рассматривая покупки. **Итачи Учиха:** — Помочь разобрать? --- **Ма",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.053",
-          "state": "Расположился в жилой комнате около медицинских помещений, вещи на столе, сидит на кровати; умеренная усталость после ходьбы."
+          "seen": "s20.text.054",
+          "state": "В жилом коридоре, стабилен в покое, усталость сохраняется."
         },
         {
-          "state": "Расположился в жилой комнате около медицинских помещений, вещи на столе, сидит на кровати; умеренная усталость после ходьбы."
+          "state": "В жилом коридоре, стабилен в покое, усталость сохраняется."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s20.text.054"
+      ]
+    },
+    "itachi_medicine_s20": {
+      "aliases": [
+        "itachi medicine s20",
+        "Лекарства для Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_medicine_s20",
+      "kind": "item",
+      "label": "Лекарства для Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.054"
+        }
+      ],
+      "sources": [
+        "s20.text.054"
       ]
     },
     "itachi_puppet": {
@@ -3470,12 +3512,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.053",
+          "seen": "s20.text.054",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s20.text.054"
       ]
     },
     "kakuzu": {
@@ -8984,8 +9027,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.053",
-        "s20.text.052"
+        "s20.text.052",
+        "s20.text.053"
       ]
     },
     "place:2bd9c75bda3f000a": {
@@ -11777,6 +11820,24 @@
       "projections": [],
       "sources": [
         "s09.text.091"
+      ]
+    },
+    "place:5dfd6588fbd52721": {
+      "aliases": [
+        "place:5dfd6588fbd52721",
+        "Страна Рек, подземное убежище Шики",
+        "Страна Рек",
+        "подземное убежище Шики"
+      ],
+      "facts": [],
+      "id": "place:5dfd6588fbd52721",
+      "kind": "place",
+      "label": "Страна Рек, подземное убежище Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.054"
       ]
     },
     "place:5e4c8ce72dede2f4": {
@@ -20657,27 +20718,6 @@
         "recovery/cast/prinimayushchiy_sluzhashchiy.json"
       ]
     },
-    "private_bounties": {
-      "aliases": [
-        "private bounties"
-      ],
-      "facts": [],
-      "id": "private_bounties",
-      "kind": "item",
-      "label": "private bounties",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.063",
-          "turn": "s09.text.063"
-        }
-      ],
-      "sources": [
-        "s09.text.063"
-      ]
-    },
     "quay_cloaked_hunter": {
       "aliases": [
         "quay cloaked hunter",
@@ -21047,6 +21087,56 @@
       "sources": [
         "archive/shiki-canon.jsonl:s08.text.005",
         "archive/session-005-source.md:L3057"
+      ]
+    },
+    "refuge_refrigerator_s20": {
+      "aliases": [
+        "refuge refrigerator s20",
+        "Холодильник"
+      ],
+      "facts": [],
+      "id": "refuge_refrigerator_s20",
+      "kind": "item",
+      "label": "Холодильник",
+      "mention_count": 8,
+      "mentions": [
+        {
+          "at": "0006-10-02T12:46:31",
+          "excerpt": "от здесь проблема. Ключ делает две вещи одновременно: разрешает открытие и удерживает питание. Если подделать только разрешение, холодильник остановится. Если подать чакру в обход, защита может принять это за вмешательство. **Такаги:** — Значит, нам нужен наст",
+          "source": "archive/session-006-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s06.text.033"
+        },
+        {
+          "at": "0010-03-12T15:46:00",
+          "excerpt": "ого предплечья инспектора. Под манжетой шевелилась ткань мундира. Аракава медленно убрал удостоверение. **Аракава Дзюн:** — Откройте холодильник. Служащий остался сидеть. **Аракава Дзюн:** — Это распоряжение инспектора Центрального управления. Служащий поднялс",
+          "source": "archive/session-011-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s11.text.007"
+        },
+        {
+          "at": "0010-04-23T15:10:00",
+          "excerpt": "7 года · 15:10</text> ### Квартира Наруто Наруто поставил продукты на кухонный стол. Убрал молоко в холодильник, бросил связку ключей рядом с пустой чашкой и поспешно сгрёб со стула несколько свитков. **Наруто:** — Договорился с бабулей Цунадэ? Здорово! Значит",
+          "source": "archive/session-015-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s15.text.139"
+        },
+        {
+          "at": "0010-05-23T21:29:00",
+          "excerpt": "и домой Хирайшином. Итачи стабилен, предложил помочь. Поправка игрока: электричество и холодильники существуют, холодильник в убежище.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.054"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.054"
+        }
+      ],
+      "sources": [
+        "s20.text.054"
       ]
     },
     "ren": {
@@ -24284,17 +24374,22 @@
     "treprostinil_order_s20": {
       "aliases": [
         "treprostinil order s20",
-        "Расписка о заказе ингаляционного трепростинила"
+        "Расписка о заказе трепростинила"
       ],
       "facts": [],
       "id": "treprostinil_order_s20",
       "kind": "item",
-      "label": "Расписка о заказе ингаляционного трепростинила",
+      "label": "Расписка о заказе трепростинила",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.054"
+        }
+      ],
       "sources": [
-        "s20.text.053"
+        "s20.text.054"
       ]
     },
     "tsunade": {
@@ -24862,13 +24957,6 @@
   },
   "links": [
     {
-      "from": "private_bounties",
-      "source": "s09.text.063",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "rokuto_bounty_payment",
       "source": "s09.text.067",
       "status": "projected",
@@ -24912,7 +25000,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s19.text.126",
+      "source": "s20.text.054",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -25259,8 +25347,36 @@
       "status": "projected",
       "to": "kakashi",
       "type": "held_by"
+    },
+    {
+      "from": "groceries_s20",
+      "source": "s20.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "itachi_medicine_s20",
+      "source": "s20.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "treprostinil_order_s20",
+      "source": "s20.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "refuge_refrigerator_s20",
+      "source": "s20.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1976
+  "source_turns_indexed": 1977
 }

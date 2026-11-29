@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.054: Итачи Учиха (`npc/itachi`), Какаши Хатакэ (`npc/kakashi`), вещь `cash_1184`, вещь `groceries_s20`, вещь `itachi_medicine_s20`, вещь `treprostinil_order_s20`, вещь `refuge_refrigerator_s20`, поправки игрока: 1
 - s20.text.053: вещь `cash_1184`, вещь `treprostinil_order_s20`, поправки игрока: 1
 - s20.text.052: Акамару (`npc/akamaru`), вещь `cash_1184`, вещь `groceries_s20`, вещь `itachi_medicine_s20`, поправки игрока: 1
 - s20.text.051: Итачи Учиха (`npc/itachi`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s19.text.130: Какаши Хатакэ (`npc/kakashi`), Сай (`npc/sai`), Акамару (`npc/akamaru`), Орочимару (`npc/orochimaru`), поправки игрока: 1
 - s19.text.129: Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s19.text.128: Ямато (`npc/yamato`), Шино Абураме (`npc/shino`), Хината Хьюга (`npc/hinata`), Какаши Хатакэ (`npc/kakashi`), вещь `shiki_blank_plate_1_s19`, вещь `shiki_blank_plate_2_s19`, поправки игрока: 1
-- s19.text.127: Хината Хьюга (`npc/hinata`), вещь `shiki_blank_plate_1_s19`, вещь `shiki_blank_plate_2_s19`, поправки игрока: 1
