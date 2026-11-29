@@ -16,8 +16,8 @@
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
+- Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 25 ход(ов), s10–s20
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
-- Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 24 ход(ов), s10–s20
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 24 ход(ов), s20–s20
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
