@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.102",
+  "cursor": "s20.text.103",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.102:0": {
+    "canon:s20.text.103:0": {
       "aliases": [
-        "canon:s20.text.102:0",
-        "s20.102: в 23:46 Сирамэ вернулась из Рьючидо. По её передаче, Сеннин-сама знает древнее человеческое имя Йиг, утверждает, что он никогда не принадлежал Рьючидо, помнит уход и скопл"
+        "canon:s20.text.103:0",
+        "s20.103: лекарь согласился не уничтожать изменённые ткани Хару, записал указание. Сирамэ осуществила обратный призыв Шики в Рьючидо; началась личная встреча с Хакудзя-сэннин. Она с"
       ],
       "facts": [],
-      "id": "canon:s20.text.102:0",
+      "id": "canon:s20.text.103:0",
       "kind": "canon",
-      "label": "s20.102: в 23:46 Сирамэ вернулась из Рьючидо. По её передаче, Сеннин-сама знает древнее человеческое имя Йиг, утверждает, что он никогда не принадлежал Рьючидо, помнит уход и скопл",
+      "label": "s20.103: лекарь согласился не уничтожать изменённые ткани Хару, записал указание. Сирамэ осуществила обратный призыв Шики в Рьючидо; началась личная встреча с Хакудзя-сэннин. Она с",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.102"
+        "s20.text.103"
       ]
     },
     "captive_guard": {
@@ -2429,7 +2429,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2437,13 +2437,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-24T20:25:00",
-          "excerpt": "повернулась к окну, прижав ладонь ко лбу. Мужчина попытался продолжить, но заметил, что сын смотрит на него. Хару лежал под одеялом, придерживая дыхательную маску обеими руками. Изменённая кожа под его подбородком была хорошо видна в свете лампы. Отец всмотрел",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.100"
         },
         {
           "at": "0010-05-24T21:17:00",
@@ -2458,6 +2451,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.102"
+        },
+        {
+          "at": "0010-05-24T23:48:00",
+          "excerpt": "тетрадь и записал это указание под результатами последнего обследования. Затем проверил дыхание спящего Хару. Мицу ненадолго проснулась. Убедившись, что сын по-прежнему лежит рядом, она поправила его одеяло и снова опустила голову. Сирамэ направилась к выходу.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.103"
         }
       ],
       "projections": [
@@ -2524,8 +2524,7 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)",
-        "haru_rivers_child_s20"
+        "Хару (сын Мицу)"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2540,15 +2539,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.102"
+        "recovery/cast/haru_rivers_child_s20.json"
       ]
     },
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья",
-        "haru_rivers_father_s20"
+        "Отец ребёнка из ущелья"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2563,8 +2560,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json",
-        "s20.text.102"
+        "recovery/cast/haru_rivers_father_s20.json"
       ]
     },
     "hiashi": {
@@ -4010,7 +4006,7 @@
       "id": "khakudzya_sennin",
       "kind": "npc",
       "label": "Хакудзя-сэннин",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0010-03-04T07:29:25",
@@ -4018,13 +4014,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.041"
-        },
-        {
-          "at": "0010-04-24T12:38:00",
-          "excerpt": "и:** — Хороший вопрос. Ответа я не знаю, но они не показали, что заметили что-то кроме отшельника. **Хакудзя-сэннин:** — Не стоит недооценивать их наблюдательность. Старые существа умеют молчать о том, что увидели. Белая Змея медленно уложила голову на камень.",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.188"
         },
         {
           "at": "0010-04-24T19:10:00",
@@ -4039,6 +4028,13 @@
           "source": "archive/session-017-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s17.text.094"
+        },
+        {
+          "at": "0010-05-24T23:48:00",
+          "excerpt": "нергии. Из многочисленных расщелин доносилось тихое шуршание чешуи. Сирамэ ожидала Шики возле прохода к обители Хакудзя-сэннин. Она повела его по знакомому пути, минуя боковые ответвления пещеры. В главном зале горели светильники. Их отражения мерцали на гладк",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.103"
         }
       ],
       "projections": [
@@ -6031,7 +6027,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6039,13 +6035,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-24T20:25:00",
-          "excerpt": "л различить внезапное учащение сердцебиения и напряжение жевательной мускулатуры. Он посмотрел на жену. Мицу не отвела глаз. **Мужчина:** — Да. Я был там. Его правая рука машинально потянулась к оставленным на столе перчаткам. Он остановился на полпути, сжал п",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.100"
         },
         {
           "at": "0010-05-24T21:17:00",
@@ -6060,11 +6049,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.102"
+        },
+        {
+          "at": "0010-05-24T23:48:00",
+          "excerpt": "ь и записал это указание под результатами последнего обследования. Затем проверил дыхание спящего Хару. Мицу ненадолго проснулась. Убедившись, что сын по-прежнему лежит рядом, она поправила его одеяло и снова опустила голову. Сирамэ направилась к выходу. За дв",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.103"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.102",
+          "seen": "s20.text.103",
           "state": "Задремала на стуле рядом с сыном."
         },
         {
@@ -6073,8 +6069,7 @@
       ],
       "sources": [
         "recovery/cast/mitsu.json",
-        "recovery/HOT.json",
-        "s20.text.102"
+        "recovery/HOT.json"
       ]
     },
     "miura_tomo": {
@@ -17055,7 +17050,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.102",
         "s20.text.093",
         "s20.text.094",
         "s20.text.095",
@@ -17064,7 +17058,8 @@
         "s20.text.098",
         "s20.text.099",
         "s20.text.100",
-        "s20.text.101"
+        "s20.text.101",
+        "s20.text.102"
       ]
     },
     "place:b5569561296c9e28": {
@@ -19554,6 +19549,23 @@
       "projections": [],
       "sources": [
         "s01.text.019"
+      ]
+    },
+    "place:e43377954c8b1fd3": {
+      "aliases": [
+        "place:e43377954c8b1fd3",
+        "Рьючидо, обитель Хакудзя-сэннин",
+        "обитель Хакудзя-сэннин"
+      ],
+      "facts": [],
+      "id": "place:e43377954c8b1fd3",
+      "kind": "place",
+      "label": "Рьючидо, обитель Хакудзя-сэннин",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.103"
       ]
     },
     "place:e44b02117a377683": {
@@ -23498,7 +23510,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 139,
+      "mention_count": 140,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23506,13 +23518,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-24T19:12:00",
-          "excerpt": "ктролитных нарушений и жизнеугрожающих аритмий. Чешуевидная трансформация кожи неизвестной этиологи Сирамэ, можешь спросить у сеннин-сама про отца змей? <text color=\"secondary\" size=\"xs\">Понедельник, 24 мая 1287 года · 19:12</text> ### Страна Рек. Медицинский ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.094"
         },
         {
           "at": "0010-05-24T21:17:00",
@@ -23527,26 +23532,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.102"
+        },
+        {
+          "at": "0010-05-24T23:48:00",
+          "excerpt": "Лекарь вы слышали? Если глава пещеры Рьючидо говорит не уничтожать ткани, не делайте этого. Сирамэ, мы идём в Рьючидо <text color=\"secondary\" size=\"xs\">Понедельник, 24 мая 1287 года · 23:48</text> ### Страна Рек. Медицинский кабинет **Мугами Шики:** — Лекарь, ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.103"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.102",
-          "state": "Вернулась в кабинет, передала ответ Сеннин-сама и просьбу о личной встрече.",
+          "seen": "s20.text.103",
+          "state": "Сопроводила Шики в обитель Хакудзя-сэннин посредством обратного призыва.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вернулась в кабинет, передала ответ Сеннин-сама и просьбу о личной встрече.",
+          "state": "Сопроводила Шики в обитель Хакудзя-сэннин посредством обратного призыва.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.102"
+        "s20.text.103"
       ]
     },
     "shiranami": {
@@ -25749,5 +25761,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2024
+  "source_turns_indexed": 2025
 }
