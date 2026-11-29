@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.104",
+  "cursor": "s19.text.105",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.104:0": {
+    "canon:s19.text.105:0": {
       "aliases": [
-        "canon:s19.text.104:0",
-        "s19.text.104: Шики принял приглашение Кэйдзи пообедать, сообщил ему о безопасности обычного касания при контроле (не отменяет опасности крови), предложил осмотр колена. Кэйдзи согл"
+        "canon:s19.text.105:0",
+        "s19.text.105: осмотр левого колена Кэйдзи Сангэнганом, без активной техники и расхода. Старая малоберцовая коллатеральная связка после лечения s01.053 непрерывна, локальное рубцово"
       ],
       "facts": [],
-      "id": "canon:s19.text.104:0",
+      "id": "canon:s19.text.105:0",
       "kind": "canon",
-      "label": "s19.text.104: Шики принял приглашение Кэйдзи пообедать, сообщил ему о безопасности обычного касания при контроле (не отменяет опасности крови), предложил осмотр колена. Кэйдзи согл",
+      "label": "s19.text.105: осмотр левого колена Кэйдзи Сангэнганом, без активной техники и расхода. Старая малоберцовая коллатеральная связка после лечения s01.053 непрерывна, локальное рубцово",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.104"
+        "s19.text.105"
       ]
     },
     "captive_guard": {
@@ -3525,7 +3525,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-05-22T11:45:00",
-          "excerpt": "ми мужчины. При длительном стоянии тот преимущественно опирался на правую ногу, периодически разгружая левую. Кэйдзи. Девять лет назад, второго июля 1278 года, Шики лечил его повреждённое колено у центральной башни Леса смерти. Позднее они встретились в клиник",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.102"
         },
         {
           "at": "0010-05-22T11:46:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.104"
+        },
+        {
+          "at": "0010-05-22T12:07:00",
+          "excerpt": "к себе, не переживайте, сам по себе он не несёт опасности. #снимаю коте и кладу их в прихожей иду к Кэйдзи и осмотр четко сангэнган# <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 11:58–12:07</text> ### Конохагакуре. Дом Кэйдзи **Мугами Шики:** ",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.104",
+          "seen": "s19.text.105",
           "state": "Ушёл с группой искать отряд Ямато, дополнив донесение сообщением о раненых и времени расставания."
         },
         {
@@ -3568,19 +3568,20 @@
       "sources": [
         "recovery/cast/keiji.json",
         "recovery/HOT.json",
-        "s19.text.104"
+        "s19.text.105"
       ]
     },
     "keiji_mother": {
       "aliases": [
         "keiji mother",
-        "Мать Кэйдзи"
+        "Мать Кэйдзи",
+        "keiji_mother"
       ],
       "facts": [],
       "id": "keiji_mother",
       "kind": "npc",
       "label": "Мать Кэйдзи",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-05-22T11:58:00",
@@ -3588,16 +3589,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.104"
+        },
+        {
+          "at": "0010-05-22T12:07:00",
+          "excerpt": "необычно, но не беспокойтесь: сама по себе моя внешность не означает, что я представляю опасность. **Мать Кэйдзи:** — Простите, я просто не ожидала… Шики снял кожаные котэ, положив их в прихожей. Женщина невольно посмотрела на его обнажённые кисти. Угольно-чёр",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.104"
+          "seen": "s19.text.105"
         }
       ],
       "sources": [
         "recovery/cast/keiji_mother.json",
-        "s19.text.104"
+        "recovery/HOT.json",
+        "s19.text.105"
       ]
     },
     "khaguro": {
@@ -12263,6 +12272,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s19.text.105",
         "s19.text.104"
       ]
     },
@@ -22194,11 +22204,11 @@
         {
           "holder": "shiki",
           "since": "s16.text.140",
-          "turn": "s19.text.070"
+          "turn": "s19.text.105"
         }
       ],
       "sources": [
-        "s19.text.070"
+        "s19.text.105"
       ]
     },
     "shiki_lighter": {
@@ -24685,7 +24695,7 @@
     },
     {
       "from": "shiki_light_kote_s16",
-      "source": "s19.text.070",
+      "source": "s19.text.105",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -24818,5 +24828,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1899
+  "source_turns_indexed": 1900
 }
