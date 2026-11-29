@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.163",
+  "cursor": "s20.text.164",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.163:0": {
+    "canon:s20.text.164:0": {
       "aliases": [
-        "canon:s20.text.163:0",
-        "s20.163: Йиг лично вышел к Шики в подземелье. Обитатель назвал его Отцом. Шики наблюдает широкие человеческие кисти, массивное гуманоидное тело и змеиную голову; привычная чакровая"
+        "canon:s20.text.164:0",
+        "s20.164: Йиг лично сказал о Хару: его отец разбил яйца, мальчик станет одним из детей Йига, изменятся кожа, пища, место сна и представление о родных. Спросил, желает ли Шики сохран"
       ],
       "facts": [],
-      "id": "canon:s20.text.163:0",
+      "id": "canon:s20.text.164:0",
       "kind": "canon",
-      "label": "s20.163: Йиг лично вышел к Шики в подземелье. Обитатель назвал его Отцом. Шики наблюдает широкие человеческие кисти, массивное гуманоидное тело и змеиную голову; привычная чакровая",
+      "label": "s20.164: Йиг лично сказал о Хару: его отец разбил яйца, мальчик станет одним из детей Йига, изменятся кожа, пища, место сна и представление о родных. Спросил, желает ли Шики сохран",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.163"
+        "s20.text.164"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-24T23:48:00",
-          "excerpt": "тетрадь и записал это указание под результатами последнего обследования. Затем проверил дыхание спящего Хару. Мицу ненадолго проснулась. Убедившись, что сын по-прежнему лежит рядом, она поправила его одеяло и снова опустила голову. Сирамэ направилась к выходу.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.103"
         },
         {
           "at": "0010-05-24T23:57:00",
@@ -2430,6 +2423,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.106"
+        },
+        {
+          "at": "0010-05-26T13:57:00",
+          "excerpt": "ерез край каменного сосуда. **Йиг:** — Ты желаешь, чтобы он остался человеком? **Ход Шики.** Йиг связал изменение Хару с разрушением кладок его отцом, назвал превращение принятием в свои дети, предсказал изменения образа жизни и спросил, желает ли Шики сохрани",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.164"
         }
       ],
       "projections": [
@@ -4233,16 +4233,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.163",
-          "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
-        },
-        {
+          "seen": "s20.text.164",
           "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_guest_visitor.json",
-        "recovery/HOT.json"
+        "recovery/cast/kiri_guest_visitor.json"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -17441,9 +17437,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.163",
+        "s20.text.164",
         "s20.text.161",
-        "s20.text.162"
+        "s20.text.162",
+        "s20.text.163"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -23755,7 +23752,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 157,
+      "mention_count": 158,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23763,13 +23760,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T13:30:00",
-          "excerpt": "Монета упала на свободную ступень. Хирайшин перенёс Шики внутрь, оставив каменную преграду нетронутой. Сирамэ ожидала его внизу лестницы. За её спиной открывалась естественная пещера, уходящая несколькими рукавами глубоко в горную породу. Здесь жили давно. В к",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.161"
         },
         {
           "at": "0010-05-26T13:33:00",
@@ -23784,12 +23774,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.163"
+        },
+        {
+          "at": "0010-05-26T13:57:00",
+          "excerpt": "косновение змеи к его руке не вызвало никакого заметного изменения в окружающем энергетическом пространстве. Сирамэ подалась вперёд, но не приблизилась к существу. Её светлые глаза следили за движениями его пальцев. **Йиг:** — Мальчик будет жить. Его кожа изме",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.164"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.163",
+          "seen": "s20.text.164",
           "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23797,7 +23794,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s20.text.163"
+        "s20.text.164"
       ]
     },
     "shiranami": {
@@ -23915,13 +23912,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.163",
+          "seen": "s20.text.164",
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.163"
+        "s20.text.164"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25605,6 +25602,32 @@
         "recovery/cast/yamato.json"
       ]
     },
+    "yig": {
+      "aliases": [
+        "yig",
+        "Йиг"
+      ],
+      "facts": [],
+      "id": "yig",
+      "kind": "npc",
+      "label": "Йиг",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s20.text.164",
+          "state": "Разговаривает с Шики у кладок."
+        },
+        {
+          "state": "Разговаривает с Шики у кладок."
+        }
+      ],
+      "sources": [
+        "recovery/cast/yig.json",
+        "recovery/HOT.json",
+        "s20.text.164"
+      ]
+    },
     "zhaba": {
       "aliases": [
         "zhaba",
@@ -26065,5 +26088,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2084
+  "source_turns_indexed": 2085
 }
