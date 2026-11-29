@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.009",
+  "cursor": "s21.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s21.text.009:0": {
-      "aliases": [
-        "canon:s21.text.009:0",
-        "Уточнение источника s20.text.048: Саске знает местоположение убежища Шики и подходы по предоставленной карте. Точное текущее положение Саске неизвестно Шики; прежняя формулировка s"
-      ],
-      "facts": [],
-      "id": "canon:s21.text.009:0",
-      "kind": "canon",
-      "label": "Уточнение источника s20.text.048: Саске знает местоположение убежища Шики и подходы по предоставленной карте. Точное текущее положение Саске неизвестно Шики; прежняя формулировка s",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s21.text.009"
       ]
     },
     "captive_guard": {
@@ -3018,17 +3002,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.009",
-          "state": "Услышал обещание Саске прийти, заметно участился пульс при сохранённом ровном дыхании; достал и убрал письмо, попросил разговора с братом наедине."
+          "seen": "s21.text.010",
+          "state": "Плановое лечение утром 31.05, после обследования вымылся и переоделся, ждёт брата."
         },
         {
-          "state": "Услышал обещание Саске прийти, заметно участился пульс при сохранённом ровном дыхании; достал и убрал письмо, попросил разговора с братом наедине."
+          "state": "Плановое лечение утром 31.05, после обследования вымылся и переоделся, ждёт брата."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s21.text.009"
+        "s21.text.010"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3046,11 +3030,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.131",
-          "turn": "s21.text.007"
+          "turn": "s21.text.010"
         }
       ],
       "sources": [
-        "s21.text.007"
+        "s21.text.010"
       ]
     },
     "itachi_lab_results_s20": {
@@ -3112,11 +3096,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.054",
-          "turn": "s21.text.007"
+          "turn": "s21.text.010"
         }
       ],
       "sources": [
-        "s21.text.007"
+        "s21.text.010"
       ]
     },
     "itachi_old_medicine_case_s20": {
@@ -3207,11 +3191,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s21.text.008"
+          "turn": "s21.text.010"
         }
       ],
       "sources": [
-        "s21.text.008"
+        "s21.text.010"
       ]
     },
     "iwashi": {
@@ -3428,6 +3412,36 @@
       ],
       "sources": [
         "recovery/cast/jiro_caravan_guard.json"
+      ]
+    },
+    "jugo": {
+      "aliases": [
+        "jugo",
+        "Джуго"
+      ],
+      "facts": [],
+      "id": "jugo",
+      "kind": "npc",
+      "label": "Джуго",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-31T13:20:00",
+          "excerpt": "* Красноволосая девушка в очках. Периодически останавливалась, сосредоточивая внимание на окружающем пространстве. **Джуго** Высокий широкоплечий мужчина с оранжевыми волосами. Особый интерес представляла его необычная чакровая циркуляция и взаимодействие орга",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.010"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s21.text.010",
+          "state": "На тропе с группой Саске, высокий широкоплечий оранжевоволосый мужчина; Сангэнган замечает необычную чакровую циркуляцию и взаимодействие с природной энергией."
+        }
+      ],
+      "sources": [
+        "recovery/cast/jugo.json",
+        "s21.text.010"
       ]
     },
     "kabuto": {
@@ -3832,6 +3846,36 @@
       ],
       "sources": [
         "recovery/cast/kankuro.json"
+      ]
+    },
+    "karin": {
+      "aliases": [
+        "karin",
+        "Карин Узумаки"
+      ],
+      "facts": [],
+      "id": "karin",
+      "kind": "npc",
+      "label": "Карин Узумаки",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-31T13:20:00",
+          "excerpt": "стрые зубы и огромный меч за спиной. В его организме Шики различал знакомые особенности физиологии клана Ходзуки. **Карин Узумаки** Красноволосая девушка в очках. Периодически останавливалась, сосредоточивая внимание на окружающем пространстве. **Джуго** Высок",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.010"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s21.text.010",
+          "state": "На тропе с Саске, рыжие волосы, очки; остановилась, сосредоточилась на окружающем пространстве, сказала Саске что-то неразличимое."
+        }
+      ],
+      "sources": [
+        "recovery/cast/karin.json",
+        "s21.text.010"
       ]
     },
     "kase": {
@@ -5231,8 +5275,7 @@
     "kusa_leader": {
       "aliases": [
         "kusa leader",
-        "Асумага Тосэ",
-        "kusa_leader"
+        "Асумага Тосэ"
       ],
       "facts": [],
       "id": "kusa_leader",
@@ -5276,8 +5319,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kusa_leader.json",
-        "s21.text.009"
+        "recovery/cast/kusa_leader.json"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -6141,8 +6183,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json",
-        "s21.text.009"
+        "recovery/cast/mitsu.json"
       ]
     },
     "miura_tomo": {
@@ -15800,6 +15841,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.010",
         "s20.text.178"
       ]
     },
@@ -16244,8 +16286,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.009",
-        "s21.text.008"
+        "s21.text.008",
+        "s21.text.009"
       ]
     },
     "place:a57fd659a4f14a77": {
@@ -22913,13 +22955,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.009",
-          "state": "Подтвердил, что группа из четырёх недалеко от обозначенной на карте точки, заявил намерение прийти сегодня. По его словам, предупредил Суйгецу о линии Ходзуки; тот хочет разговора."
+          "seen": "s21.text.010",
+          "state": "Фактически прибыл с тремя спутниками к подходам убежища. Связался с Шики, попросил встретить."
+        },
+        {
+          "state": "Фактически прибыл с тремя спутниками к подходам убежища. Связался с Шики, попросил встретить."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "s21.text.009"
+        "recovery/HOT.json",
+        "s21.text.010"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -23047,7 +23093,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -23055,13 +23101,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-05-27T17:50:00",
-          "excerpt": "какое-нибудь занятие. Не могу же я всё это время лежать здесь. Он потянулся за одеждой. В этот момент на столе ожил коммуникатор. **Кирисава Сэйна:** — Шики, ты на связи? Поставщик привёз авакопан. Прежде чем оформлять покупку, решила уточнить, нужен ли он теб",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.005"
         },
         {
           "at": "0010-05-27T17:54:00",
@@ -23076,16 +23115,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.007"
+        },
+        {
+          "at": "0010-05-31T13:20:00",
+          "excerpt": "плащ Акацуки по-прежнему оставался среди его вещей. Около полудня пришло короткое сообщение от Сэйны. **Кирисава Сэйна:** — Возврат авакопана согласовали. Платить ничего не нужно. --- <text color=\"secondary\" size=\"xs\">13:20</text> Четыре незнакомых обитателям ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.008",
-          "state": "27.05 услышала от Шики, что состояние пациента стабильно и лечение начато. Завершила разговор; возврат авакопана пока не сообщён."
+          "seen": "s21.text.010",
+          "state": "Сообщила Шики о согласованном возврате авакопана без оплаты."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "s21.text.010"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23945,7 +23992,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 179,
+      "mention_count": 180,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23953,13 +24000,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-30T10:00:00",
-          "excerpt": "ь. Связь прервалась. Из кухни уже доносился стук ножа о разделочную доску. Итачи готовил овощи и рыбу. Сирамэ устроилась возле входа, где нагретые воздухом камни ещё сохраняли тепло. --- <text color=\"secondary\" size=\"xs\">28–29 мая 1287 года</text> Два следующи",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.007"
         },
         {
           "at": "0010-05-31T08:40:00",
@@ -23974,25 +24014,33 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.009"
+        },
+        {
+          "at": "0010-05-31T13:20:00",
+          "excerpt": "ли. Ты встретишь нас? В соседней комнате Итачи поднялся со стула. Отодвинул тетрадь, поправил ворот одежды и остался ждать. Сирамэ высунула голову из коридора. Её раздвоенный язык несколько раз рассёк воздух. **Сирамэ:** — Госс-сти? **Ход Шики.** Шики провёл п",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.010"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.009",
-          "state": "Возвращается из нижних пещер после осмотра мест у ручья.",
+          "seen": "s21.text.010",
+          "state": "Внутри у коридора, заметила гостей через доступное восприятие и спросила о них.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Возвращается из нижних пещер после осмотра мест у ручья.",
+          "state": "Внутри у коридора, заметила гостей через доступное восприятие и спросила о них.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.010"
       ]
     },
     "shiranami": {
@@ -24099,7 +24147,8 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища"
+        "Безымянный обитатель святилища",
+        "shrine_dweller_s20"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24109,12 +24158,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.005",
+          "seen": "s21.text.010",
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json"
+        "recovery/cast/shrine_dweller_s20.json",
+        "s21.text.010"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -24501,6 +24551,43 @@
       ],
       "sources": [
         "recovery/cast/south_signaller.json"
+      ]
+    },
+    "suigetsu": {
+      "aliases": [
+        "suigetsu",
+        "Суйгецу Ходзуки"
+      ],
+      "facts": [],
+      "id": "suigetsu",
+      "kind": "npc",
+      "label": "Суйгецу Ходзуки",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0006-09-19T07:23:00",
+          "excerpt": "е воспроизведение ледяной стихии. Для неё Шики отдельно освоил Футон и сочетание чакры воды и ветра. --- [![Download Suigetsu Hōzuki Anime Naruto HD Wallpaper by しう | 2715x2143 | Wallpaper Abyss](https://images.openai.com/static-rsc-4/3pto572OIRpBf76J-SDqMvDfT",
+          "source": "archive/session-002-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s02.text.068"
+        },
+        {
+          "at": "0010-05-31T13:20:00",
+          "excerpt": "Белая одежда с открытым воротом, тёмные волосы, меч за поясом. Его движения оставались собранными и экономными. **Суйгецу Ходзуки** Белые волосы, характерные острые зубы и огромный меч за спиной. В его организме Шики различал знакомые особенности физиологии кл",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.010"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s21.text.010",
+          "state": "Снаружи убежища, прибыл с Саске; белые волосы, острые зубы, большой меч за спиной, характерная физиология Ходзуки."
+        }
+      ],
+      "sources": [
+        "recovery/cast/suigetsu.json",
+        "s21.text.010"
       ]
     },
     "sumi": {
@@ -26155,7 +26242,7 @@
     },
     {
       "from": "itachi_medicine_s20",
-      "source": "s21.text.007",
+      "source": "s21.text.010",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26176,7 +26263,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s21.text.008",
+      "source": "s21.text.010",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26218,7 +26305,7 @@
     },
     {
       "from": "itachi_induction_meds_s20",
-      "source": "s21.text.007",
+      "source": "s21.text.010",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26281,5 +26368,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2111
+  "source_turns_indexed": 2112
 }
