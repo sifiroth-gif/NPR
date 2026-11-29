@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.181",
+  "cursor": "s20.text.182",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -283,7 +283,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.181",
+          "seen": "s20.text.182",
           "state": "Завершил призыв, принял пластину для доставки Саске."
         },
         {
@@ -292,8 +292,7 @@
       ],
       "sources": [
         "recovery/cast/aoda.json",
-        "recovery/HOT.json",
-        "s20.text.181"
+        "recovery/HOT.json"
       ]
     },
     "arai_mitiko": {
@@ -598,20 +597,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.181:0": {
+    "canon:s20.text.182:0": {
       "aliases": [
-        "canon:s20.text.181:0",
-        "s20.181: индивидуальная пластина прямой двусторонней связи с Шики изготовлена и передана Аоде для Саске, координаты по каналу недоступны; не Хирайшин. Аода ушёл для доставки пласти"
+        "canon:s20.text.182:0",
+        "s20.182: ночь 26–27.05 — исследования крови и мочи Итачи с согласия. Качественная анемия, повышенная доля нейтрофилов, сниженная доля лимфоцитов; дисморфные эритроциты и эритроцита"
       ],
       "facts": [],
-      "id": "canon:s20.text.181:0",
+      "id": "canon:s20.text.182:0",
       "kind": "canon",
-      "label": "s20.181: индивидуальная пластина прямой двусторонней связи с Шики изготовлена и передана Аоде для Саске, координаты по каналу недоступны; не Хирайшин. Аода ушёл для доставки пласти",
+      "label": "s20.182: ночь 26–27.05 — исследования крови и мочи Итачи с согласия. Качественная анемия, повышенная доля нейтрофилов, сниженная доля лимфоцитов; дисморфные эритроциты и эритроцита",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.181"
+        "s20.text.182"
       ]
     },
     "captive_guard": {
@@ -2080,28 +2079,6 @@
         "recovery/cast/gaara.json"
       ]
     },
-    "gaara_private_letter": {
-      "aliases": [
-        "gaara private letter",
-        "Личное запечатанное письмо Гаары"
-      ],
-      "facts": [],
-      "id": "gaara_private_letter",
-      "kind": "item",
-      "label": "Личное запечатанное письмо Гаары",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s12.text.019",
-          "turn": "s12.text.025"
-        }
-      ],
-      "sources": [
-        "s12.text.025"
-      ]
-    },
     "gai": {
       "aliases": [
         "gai",
@@ -3045,17 +3022,17 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.181",
-          "state": "На краю площадки для призыва Аоды; после спокойной ходьбы учащение дыхания разрешилось в покое."
+          "seen": "s20.text.182",
+          "state": "Добровольно предоставил образцы, спал ночью, утром вышел на кухню."
         },
         {
-          "state": "На краю площадки для призыва Аоды; после спокойной ходьбы учащение дыхания разрешилось в покое."
+          "state": "Добровольно предоставил образцы, спал ночью, утром вышел на кухню."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.181"
+        "s20.text.182"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3078,6 +3055,27 @@
       ],
       "sources": [
         "s20.text.132"
+      ]
+    },
+    "itachi_lab_results_s20": {
+      "aliases": [
+        "itachi lab results s20",
+        "Результаты ночного исследования крови и мочи Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_lab_results_s20",
+      "kind": "item",
+      "label": "Результаты ночного исследования крови и мочи Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.182"
+        }
+      ],
+      "sources": [
+        "s20.text.182"
       ]
     },
     "itachi_medicine_s20": {
@@ -6119,14 +6117,10 @@
         {
           "seen": "s20.text.181",
           "state": "Задремала на стуле рядом с сыном."
-        },
-        {
-          "state": "Задремала на стуле рядом с сыном."
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json",
-        "recovery/HOT.json"
+        "recovery/cast/mitsu.json"
       ]
     },
     "miura_tomo": {
@@ -10212,9 +10206,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.181",
         "s20.text.179",
-        "s20.text.180"
+        "s20.text.180",
+        "s20.text.181"
       ]
     },
     "place:3e2434ad55e1bb66": {
@@ -14430,6 +14424,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.182",
         "s20.text.061",
         "s20.text.062"
       ]
@@ -23922,7 +23917,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 173,
+      "mention_count": 174,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23930,13 +23925,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T20:48:00",
-          "excerpt": "жную одежду и собрал длинные чёрные волосы. Покинув Акацуки, он больше не носил её отличительного плаща. Сирамэ согласилась сопровождать обоих. --- ### Горная долина Для призыва Аоды подошёл широкий участок открытой местности неподалёку от убежища, достаточно ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.179"
         },
         {
           "at": "0010-05-26T20:49:00",
@@ -23951,26 +23939,27 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.181"
+        },
+        {
+          "at": "0010-05-27T06:30:00",
+          "excerpt": "=\"xs\">Четверг, 27 мая 1287 года · 06:30</text> В жилом крыле послышались шаги. Итачи проснулся и направился на кухню. Сирамэ устроилась возле входа в лабораторию, где каменный пол сохранял тепло работающего оборудования. За ночь она несколько раз покидала поме",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.182"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.181",
+          "seen": "s20.text.182",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s20.text.181"
+        "s20.text.182"
       ]
     },
     "shiranami": {
@@ -25838,13 +25827,6 @@
   },
   "links": [
     {
-      "from": "gaara_private_letter",
-      "source": "s12.text.025",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_hair_markers",
       "source": "s12.text.055",
       "status": "projected",
@@ -26256,8 +26238,15 @@
       "status": "projected",
       "to": "aoda",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_lab_results_s20",
+      "source": "s20.text.182",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2102
+  "source_turns_indexed": 2103
 }
