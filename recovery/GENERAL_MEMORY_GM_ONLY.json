@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.175",
+  "cursor": "s20.text.176",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.175:0": {
+    "canon:s20.text.176:0": {
       "aliases": [
-        "canon:s20.text.175:0",
-        "s20.175: Цунадэ по голосовому коммуникатору узнала о случае предполагаемого проклятия древнего божества и заявленном прекращении распространения, но ещё не знает о Хару, Йиге, чешу"
+        "canon:s20.text.176:0",
+        "s20.176: прямая поправка игрока — семья должна реагировать на прямой контакт Шики с Хокагэ; реакция отнесена к началу звонка в s20.175, не меняет его содержания. Цунадэ согласилась"
       ],
       "facts": [],
-      "id": "canon:s20.text.175:0",
+      "id": "canon:s20.text.176:0",
       "kind": "canon",
-      "label": "s20.175: Цунадэ по голосовому коммуникатору узнала о случае предполагаемого проклятия древнего божества и заявленном прекращении распространения, но ещё не знает о Хару, Йиге, чешу",
+      "label": "s20.176: прямая поправка игрока — семья должна реагировать на прямой контакт Шики с Хокагэ; реакция отнесена к началу звонка в s20.175, не меняет его содержания. Цунадэ согласилась",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.175"
+        "s20.text.176"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T18:40:00",
-          "excerpt": "Да, вы разгневали старого бога. Хару пойдет со мной к святилищу сегодня мы должны там быть с наступлением сумерек. Вас не звали и я не готов ссорится. А #мастеру забыл что именно Йиг поручил ему в подробностях, в",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.173"
         },
         {
           "at": "0010-05-26T19:35:00",
@@ -2430,11 +2423,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.175"
+        },
+        {
+          "at": "0010-05-26T19:41:00",
+          "excerpt": "<text color=\"secondary\" size=\"xs\">Среда, 26 мая 1287 года · 19:41</text> ### Страна Рек. Дом семьи Хару При обращении к Цунадэ Мицу застыла с детской рубашкой в руках. Её муж поднял голову. Оба переглянулись, когда из коммуникатора действительно ответил женски",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.176"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.175"
+          "seen": "s20.text.176"
         }
       ],
       "sources": [
@@ -2508,13 +2508,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.175",
+          "seen": "s20.text.176",
           "state": "Дома, ощупывает чешую под челюстью без заметной болевой реакции; способ восстановления не определён."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.175"
+        "s20.text.176"
       ]
     },
     "haru_rivers_father_s20": {
@@ -2531,13 +2531,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.175",
+          "seen": "s20.text.176",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_father_s20.json",
-        "s20.text.175"
+        "s20.text.176"
       ]
     },
     "hiashi": {
@@ -6057,7 +6057,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6065,13 +6065,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-26T14:55:00",
-          "excerpt": "нормальное кровоснабжение и собственная чакровая сеть мальчика. Признаков разрушения тканей не наблюдалось. Мицу сидела рядом. Тёмные волосы с проседью были небрежно собраны на затылке. Заметив Сирамэ, женщина придвинула стул ближе к сыну. **Мицу:** — Доктор, ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.172"
         },
         {
           "at": "0010-05-26T18:40:00",
@@ -6086,16 +6079,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.174"
+        },
+        {
+          "at": "0010-05-26T19:41:00",
+          "excerpt": "e=\"xs\">Среда, 26 мая 1287 года · 19:41</text> ### Страна Рек. Дом семьи Хару При обращении к Цунадэ Мицу застыла с детской рубашкой в руках. Её муж поднял голову. Оба переглянулись, когда из коммуникатора действительно ответил женский голос. **Мугами Шики:** —",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.176"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.175",
+          "seen": "s20.text.176",
+          "state": "Задремала на стуле рядом с сыном."
+        },
+        {
           "state": "Задремала на стуле рядом с сыном."
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json"
+        "recovery/cast/mitsu.json",
+        "recovery/HOT.json",
+        "s20.text.176"
       ]
     },
     "miura_tomo": {
@@ -6873,7 +6878,7 @@
       "id": "otets_kharu",
       "kind": "npc",
       "label": "Отец Хару",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-05-24T20:23:00",
@@ -6881,13 +6886,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.099"
-        },
-        {
-          "at": "0010-05-26T18:40:00",
-          "excerpt": "ие перчатки. На правом предплечье проступили старые рубцы. Он посмотрел на них, затем на чешую сына. **Отец Хару:** — Хорошо. Я сделаю это. Мицу восприняла известие значительно тяжелее. Она долго не отпускала руку ребёнка и согласилась на его уход лишь после т",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.173"
         },
         {
           "at": "0010-05-26T19:35:00",
@@ -6902,12 +6900,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.175"
+        },
+        {
+          "at": "0010-05-26T19:41:00",
+          "excerpt": "Коноху? Отец выпрямился и низко поклонился Шики. Старые рубцы на его предплечьях побелели от напряжения мышц. **Отец Хару:** — Я даже не знаю, как вас благодарить. Мы никогда не смогли бы добиться такого приёма самостоятельно. Мицу придвинулась к сыну и положи",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.176"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.175"
+          "seen": "s20.text.176"
         },
         {
           "role": "по подписи в сцене"
@@ -7481,8 +7486,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.175",
-        "s20.text.174"
+        "s20.text.176",
+        "s20.text.174",
+        "s20.text.175"
       ]
     },
     "place:05fe7ba0295f8ea0": {
@@ -23909,14 +23915,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.174",
+          "seen": "s20.text.176",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s20.text.176"
       ]
     },
     "shiranami": {
@@ -23979,7 +23986,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -23987,13 +23994,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:48:00",
-          "excerpt": "взгляд оставался настороженным. Он не стал оспаривать сказанное Шики о невозможности трансплантации. **Шизунэ:** — Обыкновенное прикосновение при этом безопасно. Мы уже имели возможность убедиться в этом. Она придвинула чашку к Хиаши. Тот поблагодарил её, но к",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.092"
         },
         {
           "at": "0010-05-22T09:52:00",
@@ -24008,6 +24008,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.175"
+        },
+        {
+          "at": "0010-05-26T19:41:00",
+          "excerpt": "ану и госпиталь. За первичное обследование платить не придётся. Послышался скрип кресла. Цунадэ окликнула Шизунэ и коротко распорядилась подготовить разрешение на приём двух граждан Страны Рек. **Цунадэ:** — Только предупреди мать: без её согласия никаких эксп",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.176"
         }
       ],
       "projections": [
@@ -25206,7 +25213,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 177,
+      "mention_count": 178,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -25214,13 +25221,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-23T12:21:00",
-          "excerpt": "хватит сил что бы развязать ради этого войну. Но самое приятное, новое время не терпит таких людей. Цунадэ не понравиться эта история настолько что бы она стала авангардом обвинений и преследования <text color=\"secondary\" size=\"xs\">Воскресенье, 23 мая 1287 год",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.011"
         },
         {
           "at": "0010-05-23T12:22:00",
@@ -25235,11 +25235,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.175"
+        },
+        {
+          "at": "0010-05-26T19:41:00",
+          "excerpt": "ry\" size=\"xs\">Среда, 26 мая 1287 года · 19:41</text> ### Страна Рек. Дом семьи Хару При обращении к Цунадэ Мицу застыла с детской рубашкой в руках. Её муж поднял голову. Оба переглянулись, когда из коммуникатора действительно ответил женский голос. **Мугами Ши",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.176"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.175",
+          "seen": "s20.text.176",
           "state": "Распорядилась выдать допуск и проводника."
         },
         {
@@ -25249,7 +25256,7 @@
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s20.text.175"
+        "s20.text.176"
       ]
     },
     "unknown_masked_prisoner": {
@@ -25741,7 +25748,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.175",
+          "seen": "s20.text.176",
           "state": "Вернулся к святилищу."
         },
         {
@@ -26213,5 +26220,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2096
+  "source_turns_indexed": 2097
 }
