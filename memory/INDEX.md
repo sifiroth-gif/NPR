@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s20.text.176`
+# Карта мира NPR · на ходе `s20.text.177`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,11 +6,11 @@
 - места · `places/INDEX` (384) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (287)
-- Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig` · в сцене
 - Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu` · в сцене
 - Отец Хару (Отец) — по подписи в сцене · `npc/otets_kharu` · в сцене
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru` · в сцене
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
+- Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig`
 - Отец ребёнка из ущелья — Широкоплечий мужчина около сорока лет, рабочая одежда, кожа… · `npc/haru_rivers_father_s20`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Хару (сын Мицу) — Восьмилетний мальчик, истощённый, чешуевидные участки на бо… · `npc/haru_rivers_child_s20`
@@ -301,7 +301,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (147)
+## Вещи (148)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -324,6 +324,7 @@
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
 - `gengo_contract_s20` · `items/gengo_contract_s20`
 - `groceries_s20` · `items/groceries_s20`
+- `haru_travel_funds_s20` · `items/haru_travel_funds_s20`
 - `hiraishin_mark_orochimaru_lab_s17` · `items/hiraishin_mark_orochimaru_lab_s17`
 - `hiraishin_mark_suna_courtyard` · `items/hiraishin_mark_suna_courtyard`
 - `hoshina_journal_1184` · `items/hoshina_journal_1184`

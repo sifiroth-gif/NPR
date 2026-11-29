@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.176",
+  "cursor": "s20.text.177",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.176:0": {
+    "canon:s20.text.177:0": {
       "aliases": [
-        "canon:s20.text.176:0",
-        "s20.176: прямая поправка игрока — семья должна реагировать на прямой контакт Шики с Хокагэ; реакция отнесена к началу звонка в s20.175, не меняет его содержания. Цунадэ согласилась"
+        "canon:s20.text.177:0",
+        "s20.177: Шики передал Мицу 50000 рё на дорогу и лечение Хару. Мицу намерена утром 27.05 взять записи лекаря, найти повозку и отправиться с сыном в Коноху. Отец остаётся исполнять д"
       ],
       "facts": [],
-      "id": "canon:s20.text.176:0",
+      "id": "canon:s20.text.177:0",
       "kind": "canon",
-      "label": "s20.176: прямая поправка игрока — семья должна реагировать на прямой контакт Шики с Хокагэ; реакция отнесена к началу звонка в s20.175, не меняет его содержания. Цунадэ согласилась",
+      "label": "s20.177: Шики передал Мицу 50000 рё на дорогу и лечение Хару. Мицу намерена утром 27.05 взять записи лекаря, найти повозку и отправиться с сыном в Коноху. Отец остаётся исполнять д",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.176"
+        "s20.text.177"
       ]
     },
     "captive_guard": {
@@ -698,11 +698,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s20.text.139"
+          "turn": "s20.text.177"
         }
       ],
       "sources": [
-        "s20.text.139"
+        "s20.text.177"
       ]
     },
     "chelovek_v_maske": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T19:35:00",
-          "excerpt": "личимым. Змеи, собравшиеся возле древних столбов, последовали за ним, постепенно исчезая между камнями. Хару долго смотрел ему вслед. Затем опустил рукава и подошёл к Шики. --- ### Предгорная деревня. Дом семьи Хару Обратная дорога прошла спокойно. После кратк",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.174"
         },
         {
           "at": "0010-05-26T19:38:00",
@@ -2430,11 +2423,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.176"
+        },
+        {
+          "at": "0010-05-26T19:45:00",
+          "excerpt": "лжно хватить на дорогу и на лечение. #к отцу# вас прийдётся остаться у вас есть работа. А вы Мицу и Хару отправляетесь в коноху. Возьмите все записи медика и на входе назовите мое имя Хокагэ известит караульных. Имя божества Йиг, Отец змей. А мне нужно идти. В",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.177"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.176"
+          "seen": "s20.text.177"
         }
       ],
       "sources": [
@@ -2508,13 +2508,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.176",
+          "seen": "s20.text.177",
           "state": "Дома, ощупывает чешую под челюстью без заметной болевой реакции; способ восстановления не определён."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.176"
+        "s20.text.177"
       ]
     },
     "haru_rivers_father_s20": {
@@ -2531,13 +2531,34 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.176",
+          "seen": "s20.text.177",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_father_s20.json",
-        "s20.text.176"
+        "s20.text.177"
+      ]
+    },
+    "haru_travel_funds_s20": {
+      "aliases": [
+        "haru travel funds s20",
+        "Средства на дорогу и лечение Хару"
+      ],
+      "facts": [],
+      "id": "haru_travel_funds_s20",
+      "kind": "item",
+      "label": "Средства на дорогу и лечение Хару",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "mitsu",
+          "since": "s20.text.177"
+        }
+      ],
+      "sources": [
+        "s20.text.177"
       ]
     },
     "hiashi": {
@@ -6057,7 +6078,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6065,13 +6086,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-26T18:40:00",
-          "excerpt": "ступили старые рубцы. Он посмотрел на них, затем на чешую сына. **Отец Хару:** — Хорошо. Я сделаю это. Мицу восприняла известие значительно тяжелее. Она долго не отпускала руку ребёнка и согласилась на его уход лишь после того, как сам Хару выразил желание отп",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.173"
         },
         {
           "at": "0010-05-26T19:35:00",
@@ -6086,11 +6100,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.176"
+        },
+        {
+          "at": "0010-05-26T19:45:00",
+          "excerpt": "того должно хватить на дорогу и на лечение. #к отцу# вас прийдётся остаться у вас есть работа. А вы Мицу и Хару отправляетесь в коноху. Возьмите все записи медика и на входе назовите мое имя Хокагэ известит караульных. Имя божества Йиг, Отец змей. А мне нужно ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.177"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.176",
+          "seen": "s20.text.177",
           "state": "Задремала на стуле рядом с сыном."
         },
         {
@@ -6100,7 +6121,7 @@
       "sources": [
         "recovery/cast/mitsu.json",
         "recovery/HOT.json",
-        "s20.text.176"
+        "s20.text.177"
       ]
     },
     "miura_tomo": {
@@ -6878,7 +6899,7 @@
       "id": "otets_kharu",
       "kind": "npc",
       "label": "Отец Хару",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-05-24T20:23:00",
@@ -6886,13 +6907,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.099"
-        },
-        {
-          "at": "0010-05-26T19:35:00",
-          "excerpt": "тки и впервые за время знакомства с Шики осторожно прикоснулся к изменённой коже сына. Хару не отстранился. **Отец Хару:** — Завтра начну обходить гнёзда. Те двое, которые согласились прекратить промысел, помогут мне. Мицу усадила мальчика возле стола и принес",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.174"
         },
         {
           "at": "0010-05-26T19:38:00",
@@ -6907,12 +6921,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.176"
+        },
+        {
+          "at": "0010-05-26T19:45:00",
+          "excerpt": "назовите моё имя. Хокагэ известит караульных. Имя божества — Йиг, Отец змей. А мне нужно идти. Всё поняли? **Отец Хару:** — Понял. За гнёзда теперь отвечаю я. Мужчина взял со спинки стула рабочую куртку. Из внутреннего кармана он достал небольшой кожаный кошел",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.177"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.176"
+          "seen": "s20.text.177"
         },
         {
           "role": "по подписи в сцене"
@@ -7486,9 +7507,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.176",
+        "s20.text.177",
         "s20.text.174",
-        "s20.text.175"
+        "s20.text.175",
+        "s20.text.176"
       ]
     },
     "place:05fe7ba0295f8ea0": {
@@ -23601,27 +23623,6 @@
         "s20.text.115"
       ]
     },
-    "shiki_s17_report_folder": {
-      "aliases": [
-        "shiki s17 report folder"
-      ],
-      "facts": [],
-      "id": "shiki_s17_report_folder",
-      "kind": "item",
-      "label": "shiki s17 report folder",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Глава Кусагакуре, запертый личный ящик в кабинете резиденции",
-          "since": "s11.text.019",
-          "turn": "s11.text.020"
-        }
-      ],
-      "sources": [
-        "s11.text.020"
-      ]
-    },
     "shiki_seina_coin_s19": {
       "aliases": [
         "shiki seina coin s19",
@@ -23881,7 +23882,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 168,
+      "mention_count": 169,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23889,13 +23890,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T18:40:00",
-          "excerpt": "стать обычным. --- ### Святилище Отца змей. Сумерки <text color=\"secondary\" size=\"sm\">18:40</text> Шики и Сирамэ привели мальчика к святилищу. С наступлением сумерек змеи начали выползать из расщелин. Они собирались у основания семи древних столбов, оставляя с",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.173"
         },
         {
           "at": "0010-05-26T19:35:00",
@@ -23910,12 +23904,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.175"
+        },
+        {
+          "at": "0010-05-26T19:45:00",
+          "excerpt": "у отцу. Снаружи окончательно стемнело. В соседних домах зажигались лампы, с улицы доносился скрип деревянных ставен. Сирамэ выползла за порог и остановилась возле ступеней, ожидая дальнейших действий Шики. <caption>Передано семье: 50 000 рё. Мать и сын намерен",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.177"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.176",
+          "seen": "s20.text.177",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23923,7 +23924,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s20.text.176"
+        "s20.text.177"
       ]
     },
     "shiranami": {
@@ -25213,7 +25214,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 178,
+      "mention_count": 179,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -25221,13 +25222,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-23T12:22:00",
-          "excerpt": "сить тебя об обещании. Но если после встречи с Саске я останусь жив, я готов обсуждать возможность дать показания Цунадэ. Он сел, положив ладони на колени. **Итачи Учиха:** — Сначала я должен встретиться с братом. **Ход Шики.** Шики не дал гарантий чужих решен",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.017"
         },
         {
           "at": "0010-05-26T19:38:00",
@@ -25242,21 +25236,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.176"
+        },
+        {
+          "at": "0010-05-26T19:45:00",
+          "excerpt": "Хорошо Цунадэ-сама и спасибо. Я отправлю их. #прекращаю связь# так #достаю отсчитываю 50 тысяч ре, кладу на стол# этого должно хватить на дорогу и на лечение. #к отцу# вас прийдётся остат",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.177"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.176",
-          "state": "Распорядилась выдать допуск и проводника."
+          "seen": "s20.text.177",
+          "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         },
         {
-          "state": "Распорядилась выдать допуск и проводника."
+          "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s20.text.176"
+        "s20.text.177"
       ]
     },
     "unknown_masked_prisoner": {
@@ -25748,16 +25749,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.176",
-          "state": "Вернулся к святилищу."
-        },
-        {
+          "seen": "s20.text.177",
           "state": "Вернулся к святилищу."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/cast/yig.json"
       ]
     },
     "zhaba": {
@@ -25798,13 +25795,6 @@
     }
   },
   "links": [
-    {
-      "from": "shiki_s17_report_folder",
-      "source": "s11.text.020",
-      "status": "projected",
-      "to": "Глава Кусагакуре, запертый личный ящик в кабинете резиденции",
-      "type": "held_by"
-    },
     {
       "from": "shiki_wraps",
       "source": "s12.text.004",
@@ -26192,7 +26182,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s20.text.139",
+      "source": "s20.text.177",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26217,8 +26207,15 @@
       "status": "projected",
       "to": "world",
       "type": "held_by"
+    },
+    {
+      "from": "haru_travel_funds_s20",
+      "source": "s20.text.177",
+      "status": "projected",
+      "to": "mitsu",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2097
+  "source_turns_indexed": 2098
 }
