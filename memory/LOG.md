@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.123: Минаги Дзэн (`npc/minagi_zen`), Сирамэ (`npc/shirame`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), вещь `cash_1184`, вещь `minagi_receipts`, поправки игрока: 2
 - s20.text.122: Минаги Дзэн (`npc/minagi_zen`), Итачи Учиха (`npc/itachi`), Мицу (`npc/mitsu`), вещь `minagi_receipts`, поправки игрока: 1
 - s20.text.121: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
 - s20.text.120: Итачи Учиха (`npc/itachi`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`)
@@ -61,4 +62,3 @@
 - s20.text.066: Итачи Учиха (`npc/itachi`), Коюки (`npc/western_nest_young_courier`)
 - s20.text.065: Коюки (`npc/western_nest_young_courier`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.064: Коюки (`npc/western_nest_young_courier`)
-- s20.text.063: Коюки (`npc/western_nest_young_courier`)

@@ -20,8 +20,8 @@
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
+- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 22 ход(ов), s09–s20
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
-- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 21 ход(ов), s09–s20
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Страна Рек, Седьмой колодец · `places/strana-rek-sedmoy-kolodets` · 20 ход(ов), s10–s10
