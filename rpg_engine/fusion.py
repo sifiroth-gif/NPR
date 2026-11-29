@@ -34,7 +34,14 @@ FINAL_EFFECTIVE = {"speed": 6.25, "shunshin": 6.25, "reaction": 5.95,
 def final_profile(hot):
     return active(hot) and str((hot.get("cursor") or {}).get("at") or "") >= FINAL_AT
 
+SANGENGAN_AT = "0010-05-21T17:46:00"
+
+def sangengan(hot):
+    return final_profile(hot) and str((hot.get("cursor") or {}).get("at") or "") >= SANGENGAN_AT
+
 def passives(hot):
+    if sangengan(hot):
+        return PASSIVES.replace("риск только прямого контакта кожи либо свежей крови с раной/слизистой.", "обычное касание в покое при контроле безопасно; кровь и утрата контроля остаются риском.").replace("ВМШ лишь по заявке: красная радужка, чёрные склеры, вертикальный зрачок и узор 2900.jpg.", "Сангэнган постоянно активен: ВМШ, Риннеган, Тенсейган со свойствами Бьякугана; почти круговой и проникающий обзор, чакропути/тенкецу, микродвижения. Активные техники только по заявке. Без деактивации и пассивного расхода; Тенсейган улучшает только пространственную адресацию. Сосудистая сеть едва выражена.")
     if not final_profile(hot):
         return PASSIVES
     return (PASSIVES.replace("риск только прямого контакта кожи либо свежей крови с раной/слизистой.",

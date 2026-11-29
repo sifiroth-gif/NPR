@@ -10,6 +10,7 @@ from . import fusion
 PATH = "campaigns/shiki/ref/CAPABILITIES.json"
 FUSION_PATH = "campaigns/shiki/ref/FUSION_CAPABILITIES.json"
 FINAL_PATH = "campaigns/shiki/ref/FINAL_CAPABILITIES.json"
+SANGENGAN_PATH = "campaigns/shiki/ref/SANGENGAN_CAPABILITIES.json"
 STATUSES = {"mastered", "experimental", "learning", "retired", "unlearned"}
 ACTIVATIONS = {"passive", "declared", "conditional", "autonomous", "unavailable"}
 TURN_ID = re.compile(r"s\d+\.(?:text|played)\.\d+")
@@ -72,6 +73,8 @@ def validate(data, root):
 
 
 def registry_path(hot):
+    if fusion.sangengan(hot or {}):
+        return SANGENGAN_PATH
     return FINAL_PATH if fusion.final_profile(hot or {}) else (FUSION_PATH if fusion.active(hot or {}) else PATH)
 
 

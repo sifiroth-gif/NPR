@@ -78,6 +78,33 @@
           "kiri_guest_visitor_second"
         ]
       }
+    },
+    {
+      "id": "shiki-bounty-s19-133",
+      "cursor": "s19.text.133",
+      "sources": [
+        {
+          "path": "archive/turns/s19/s19.text.015.md",
+          "contains": [
+            "48 000 000 рё",
+            "Рассылка распоряжений об отмене розыска"
+          ]
+        },
+        {
+          "path": "archive/turns/s19/s19.text.113.md",
+          "contains": [
+            "Прежние указания о задержании отменены."
+          ]
+        }
+      ],
+      "expected": {
+        "bounty_ryo": 48000000,
+        "status": "wanted_s_rank_nukenin"
+      },
+      "replacement": {
+        "bounty_ryo": 0,
+        "status": "independent_shinobi; former Kusa nukenin, Kiri K-0418 revoked s19.015; four nonaggression agreements"
+      }
     }
   ]
 }
