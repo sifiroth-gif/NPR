@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.035: Итачи Учиха (`npc/itachi`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s20.text.034: Итачи Учиха (`npc/itachi`), Акамару (`npc/akamaru`), поправки игрока: 1
 - s20.text.033: Итачи Учиха (`npc/itachi`), поправки игрока: 5
 - s20.text.032: Итачи Учиха (`npc/itachi`), поправки игрока: 2
@@ -61,4 +62,3 @@
 - s19.text.111: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
 - s19.text.110: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), поправки игрока: 1
 - s19.text.109: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), поправки игрока: 1
-- s19.text.108: Кэйдзи (`npc/keiji`), Мать Кэйдзи (`npc/keiji_mother`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), бой, поправки игрока: 1
