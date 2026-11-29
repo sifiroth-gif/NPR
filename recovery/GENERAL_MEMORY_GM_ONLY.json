@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.182",
+  "cursor": "s21.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -285,14 +285,10 @@
         {
           "seen": "s20.text.182",
           "state": "Завершил призыв, принял пластину для доставки Саске."
-        },
-        {
-          "state": "Завершил призыв, принял пластину для доставки Саске."
         }
       ],
       "sources": [
-        "recovery/cast/aoda.json",
-        "recovery/HOT.json"
+        "recovery/cast/aoda.json"
       ]
     },
     "arai_mitiko": {
@@ -595,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s20.text.182:0": {
-      "aliases": [
-        "canon:s20.text.182:0",
-        "s20.182: ночь 26–27.05 — исследования крови и мочи Итачи с согласия. Качественная анемия, повышенная доля нейтрофилов, сниженная доля лимфоцитов; дисморфные эритроциты и эритроцита"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.182:0",
-      "kind": "canon",
-      "label": "s20.182: ночь 26–27.05 — исследования крови и мочи Итачи с согласия. Качественная анемия, повышенная доля нейтрофилов, сниженная доля лимфоцитов; дисморфные эритроциты и эритроцита",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.182"
       ]
     },
     "captive_guard": {
@@ -2989,7 +2969,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 72,
+      "mention_count": 73,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2997,13 +2977,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-24T13:51:00",
-          "excerpt": "овершать резких движений. Застегнув ворот, Учиха некоторое время прислушивался к собственному дыханию. **Итачи Учиха:** — Начну записывать, когда появляется кашель и после какой нагрузки становится трудно дышать. Думаю, тебе пригодятся эти сведения. Из коридор",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.077"
         },
         {
           "at": "0010-05-24T14:02:00",
@@ -3018,21 +2991,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.079"
+        },
+        {
+          "at": "0010-05-27T06:35:00",
+          "excerpt": "вспомогательной мускулатуры. Он положил листы на свободный край стола, отдельно от медицинских записей. **Итачи Учиха:** — Вчера я попросил Аоду передать Саске, что начал лечение. Теперь всё зависит от того, захочет ли он ответить. Взяв верхний лист, Итачи про",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.182",
-          "state": "Добровольно предоставил образцы, спал ночью, утром вышел на кухню."
+          "seen": "s21.text.001",
+          "state": "Написал письмо Саске, оставил его на столе и попросил Шики передать при невозможности говорить."
         },
         {
-          "state": "Добровольно предоставил образцы, спал ночью, утром вышел на кухню."
+          "state": "Написал письмо Саске, оставил его на столе и попросил Шики передать при невозможности говорить."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.182"
+        "s21.text.001"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3076,6 +3056,27 @@
       ],
       "sources": [
         "s20.text.182"
+      ]
+    },
+    "itachi_letter_sasuke_s21": {
+      "aliases": [
+        "itachi letter sasuke s21",
+        "Письмо Итачи Саске"
+      ],
+      "facts": [],
+      "id": "itachi_letter_sasuke_s21",
+      "kind": "item",
+      "label": "Письмо Итачи Саске",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "itachi",
+          "since": "s21.text.001"
+        }
+      ],
+      "sources": [
+        "s21.text.001"
       ]
     },
     "itachi_medicine_s20": {
@@ -14424,9 +14425,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.182",
+        "s21.text.001",
         "s20.text.061",
-        "s20.text.062"
+        "s20.text.062",
+        "s20.text.182"
       ]
     },
     "place:80b8defee89e09eb": {
@@ -23421,27 +23423,6 @@
         "s15.text.070"
       ]
     },
-    "shiki_hair_markers": {
-      "aliases": [
-        "shiki hair markers"
-      ],
-      "facts": [],
-      "id": "shiki_hair_markers",
-      "kind": "item",
-      "label": "shiki hair markers",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "bridge_rail_tenchi",
-          "since": "s12.text.054",
-          "turn": "s12.text.055"
-        }
-      ],
-      "sources": [
-        "s12.text.055"
-      ]
-    },
     "shiki_kakashi_coin_s19": {
       "aliases": [
         "shiki kakashi coin s19",
@@ -23917,7 +23898,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 174,
+      "mention_count": 175,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23925,13 +23906,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T20:49:00",
-          "excerpt": "года · 20:49</text> ### Страна Рек. Горная долина Чёрные линии формулы Кучиёсэ разошлись по земле. Сирамэ помогла направить призыв к Аоде. Долину огласил глухой хлопок. Облако дыма рассеялось между известняковыми склонами, обнажив огромное тело, покрытое иссин",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.180"
         },
         {
           "at": "0010-05-26T20:51:00",
@@ -23946,26 +23920,27 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.182"
+        },
+        {
+          "at": "0010-05-27T06:35:00",
+          "excerpt": "нь, годами отнимавшая у Учихи зрение, дыхание и физические силы, постепенно обнаруживала свою анатомию. Сирамэ медленно переползла через порог лаборатории. Белые чешуйки на её боках поблёскивали от влаги подземного ручья. Устроившись возле стены, она приподнял",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.001"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.182",
-          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
+          "seen": "s21.text.001",
+          "state": "Направилась к подземному ручью для осмотра мест кладок.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s20.text.182"
+        "s21.text.001"
       ]
     },
     "shiranami": {
@@ -25833,13 +25808,6 @@
   },
   "links": [
     {
-      "from": "shiki_hair_markers",
-      "source": "s12.text.055",
-      "status": "projected",
-      "to": "bridge_rail_tenchi",
-      "type": "held_by"
-    },
-    {
       "from": "seal_boot_scrap",
       "source": "s12.text.077",
       "status": "projected",
@@ -26251,8 +26219,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_letter_sasuke_s21",
+      "source": "s21.text.001",
+      "status": "projected",
+      "to": "itachi",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2103
+  "source_turns_indexed": 2104
 }

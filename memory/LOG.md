@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.001: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `itachi_letter_sasuke_s21`, план сюжета
 - s20.text.182: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `itachi_lab_results_s20`, поправки игрока: 1
 - s20.text.181: Аода (`npc/aoda`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), вещь `sasuke_comm_plate_s20`, поправки игрока: 1
 - s20.text.180: Аода (`npc/aoda`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.126: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_contract_s20`, поправки игрока: 1
 - s20.text.125: поправки игрока: 1
 - s20.text.124: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 2
-- s20.text.123: Минаги Дзэн (`npc/minagi_zen`), Сирамэ (`npc/shirame`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), вещь `cash_1184`, вещь `minagi_receipts`, поправки игрока: 2

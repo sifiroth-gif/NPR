@@ -1,17 +1,17 @@
 {
   "current_focus": [
     "itachi",
+    "place:80b2ed1f3327fbca",
     "shirame",
-    "place:80b2ed1f3327fbca"
+    "itachi_letter_sasuke_s21"
   ],
-  "cursor": "s20.text.182",
+  "cursor": "s21.text.001",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1177,
-  "index_entities": 1034,
-  "index_source_records": 2103,
-  "indexed_cursor": "s20.text.182",
+  "focus_bytes": 1523,
+  "index_entities": 1033,
+  "index_source_records": 2104,
+  "indexed_cursor": "s21.text.001",
   "kinds": {
-    "canon": 1,
     "entity": 1,
     "item": 60,
     "npc": 252,
@@ -25,12 +25,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s20.text.182:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -89,6 +83,12 @@
       "at_1": true,
       "at_5": true,
       "id": "itachi_lab_results_s20",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "itachi_letter_sasuke_s21",
       "kind": "item"
     },
     {
@@ -173,12 +173,6 @@
       "at_1": true,
       "at_5": true,
       "id": "myoboku_route_sketch_s16",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "nemera_document",
       "kind": "item"
     },
     {
@@ -483,9 +477,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
