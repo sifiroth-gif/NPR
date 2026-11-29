@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.051",
+  "cursor": "s20.text.053",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -45,7 +45,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.034"
+          "seen": "s20.text.052"
         }
       ],
       "sources": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s20.text.051:0": {
+    "canon:s20.text.053:0": {
       "aliases": [
-        "canon:s20.text.051:0",
-        "s20.051: Итачи ознакомлен с устройством убежища Шики, добровольно принял запрет вредить живущим здесь змеям под условием прекращения соглашения. Выбрал небольшую жилую комнату возл"
+        "canon:s20.text.053:0",
+        "s20.053: Шики полностью оплатил заказ ингаляционного трепростинила с устройством за 60000 рё, получил расписку. Ожидаемая поставка вечером 26.05.1287, не гарантирована. Дорожная на"
       ],
       "facts": [],
-      "id": "canon:s20.text.051:0",
+      "id": "canon:s20.text.053:0",
       "kind": "canon",
-      "label": "s20.051: Итачи ознакомлен с устройством убежища Шики, добровольно принял запрет вредить живущим здесь змеям под условием прекращения соглашения. Выбрал небольшую жилую комнату возл",
+      "label": "s20.053: Шики полностью оплатил заказ ингаляционного трепростинила с устройством за 60000 рё, получил расписку. Ожидаемая поставка вечером 26.05.1287, не гарантирована. Дорожная на",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.051"
+        "s20.text.053"
       ]
     },
     "captive_guard": {
@@ -726,7 +726,7 @@
       "id": "cash_1184",
       "kind": "item",
       "label": "Дорожная наличность",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-05-23T06:55:00",
@@ -734,6 +734,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.126"
+        },
+        {
+          "at": "0010-05-23T21:25:00",
+          "excerpt": "атов ещё не означает начала терапии. Шики предстоит определить последовательность вмешательств с учётом активного аутоиммунного процесса. <box gap=1> <caption>Дорожная наличность после покупок</caption> <title size=\"xl\" tabularNums={true}>137 000 рё</title> <c",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.052"
         }
       ],
       "projections": [
@@ -744,7 +751,8 @@
         }
       ],
       "sources": [
-        "s19.text.126"
+        "s19.text.126",
+        "s20.text.053"
       ]
     },
     "chelovek_v_maske": {
@@ -2918,7 +2926,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.051",
+          "seen": "s20.text.053",
           "state": "Расположился в жилой комнате около медицинских помещений, вещи на столе, сидит на кровати; умеренная усталость после ходьбы."
         },
         {
@@ -2927,8 +2935,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s20.text.051"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -3463,16 +3470,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.051",
-          "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
-        },
-        {
+          "seen": "s20.text.053",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "recovery/HOT.json"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -8963,6 +8966,26 @@
         "s14.text.064",
         "s14.text.065",
         "s16.text.099"
+      ]
+    },
+    "place:2bd1d11afe572db0": {
+      "aliases": [
+        "place:2bd1d11afe572db0",
+        "Страна Рек, торговый квартал, чёрный рынок",
+        "Страна Рек",
+        "торговый квартал",
+        "чёрный рынок"
+      ],
+      "facts": [],
+      "id": "place:2bd1d11afe572db0",
+      "kind": "place",
+      "label": "Страна Рек, торговый квартал, чёрный рынок",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.053",
+        "s20.text.052"
       ]
     },
     "place:2bd9c75bda3f000a": {
@@ -20989,7 +21012,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -20997,13 +21020,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0010-03-07T20:57:00",
-          "excerpt": "эйка поворачивается к Шики. **Тамура Рэйка:** — Я не знала, что там находишься ты. И не знала, что именно произойдёт шестого марта. Пауза. — Но я знала, что они собираются взорвать затвор. Поэтому мои слова о том, что мне ничего не было известно, — ложь. Она н",
-          "source": "archive/session-010-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s10.text.096"
         },
         {
           "at": "0010-03-09T17:18:00",
@@ -21018,6 +21034,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.038"
+        },
+        {
+          "at": "0010-05-23T21:28:00",
+          "excerpt": "аз, принял оплату и передал Шики расписку с номером партии. **Торговец:** — Приходите вечером двадцать шестого мая. Препарат и ингаляционное устройство должны поступить вместе. <box gap=1> **Заказ оформлен** - Ингаляционный трепростинил с устройством. - Оплаче",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.053"
         }
       ],
       "projections": [],
@@ -24258,6 +24281,22 @@
         "recovery/cast/tikhiy_porog_seller.json"
       ]
     },
+    "treprostinil_order_s20": {
+      "aliases": [
+        "treprostinil order s20",
+        "Расписка о заказе ингаляционного трепростинила"
+      ],
+      "facts": [],
+      "id": "treprostinil_order_s20",
+      "kind": "item",
+      "label": "Расписка о заказе ингаляционного трепростинила",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.053"
+      ]
+    },
     "tsunade": {
       "aliases": [
         "tsunade",
@@ -25223,5 +25262,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1974
+  "source_turns_indexed": 1976
 }
