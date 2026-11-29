@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.113",
+  "cursor": "s19.text.114",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.113:0": {
+    "canon:s19.text.114:0": {
       "aliases": [
-        "canon:s19.text.113:0",
-        "s19.113: получено служебное подтверждение постоянного допуска в Кири и отмены указаний о задержании, распоряжения Ао об отзыве награды у зарегистрированных посредников. Внешнее рас"
+        "canon:s19.text.114:0",
+        "s19.114: разговор по связи завершён благодарностью Шики; Какаши показал книгу Джирайи из серии «Ича Ича», развернул копию карты поиска, запросил сведения из личного опыта Шики о ге"
       ],
       "facts": [],
-      "id": "canon:s19.text.113:0",
+      "id": "canon:s19.text.114:0",
       "kind": "canon",
-      "label": "s19.113: получено служебное подтверждение постоянного допуска в Кири и отмены указаний о задержании, распоряжения Ао об отзыве награды у зарегистрированных посредников. Внешнее рас",
+      "label": "s19.114: разговор по связи завершён благодарностью Шики; Какаши показал книгу Джирайи из серии «Ича Ича», развернул копию карты поиска, запросил сведения из личного опыта Шики о ге",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.113"
+        "s19.text.114"
       ]
     },
     "captive_guard": {
@@ -3301,7 +3301,7 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.113",
+          "seen": "s19.text.114",
           "state": "Покинул полигон, разрешил Шики остаться до утра; намерен предупредить дежурных и зайти утром."
         },
         {
@@ -4216,8 +4216,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4261,8 +4260,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s19.text.113"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_training_hall_key_s19": {
@@ -8484,8 +8482,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.113",
-        "s19.text.112"
+        "s19.text.114",
+        "s19.text.112",
+        "s19.text.113"
       ]
     },
     "place:276d4dd340be9bee": {
@@ -24874,5 +24873,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1908
+  "source_turns_indexed": 1909
 }
