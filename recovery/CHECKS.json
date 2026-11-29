@@ -1,18 +1,12 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s20.text.099",
+ "cursor": "s20.text.100",
  "fold_errors": [],
  "checks": [
   {
    "turn": "s20.text.098",
    "kind": "review",
    "text": "Описания: только 8 содержательных абзацев, 147 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
-  },
-  {
-   "turn": "s20.text.099",
-   "kind": "cognition",
-   "text": "mitsu: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s20.text.092"
   },
   {
    "turn": "s20.text.099",
@@ -25,9 +19,20 @@
    "text": "haru_rivers_father_s20: примета «старые неровные рубцы на правом предплечье» уже есть у Курихара Наото (kurihara_naoto). Один человек — веди как kurihara_naoto; другой — дай ему свои приметы."
   },
   {
-   "turn": "s20.text.099",
+   "turn": "s20.text.100",
+   "kind": "cognition",
+   "text": "mitsu: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s20.text.092"
+  },
+  {
+   "turn": "s20.text.100",
+   "kind": "look",
+   "text": "внешность Шики описана 3 раза (капюшон, волосы, глаза). Ужас — в чужом поступке и последствии, а не в облике"
+  },
+  {
+   "turn": "s20.text.100",
    "kind": "will",
-   "text": "«Хару» появляется уже 5 раз, а воли у него нет: задай d.cast.haru.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«Хару» появляется уже 6 раз, а воли у него нет: задай d.cast.haru.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
