@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.102: Сирамэ (`npc/shirame`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.101: Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`)
 - s20.text.100: Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Мицу (`npc/mitsu`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), поправки игрока: 1
 - s20.text.099: Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.045: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Аода (`npc/aoda`), поправки игрока: 1
 - s20.text.044: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.043: поправки игрока: 1
-- s20.text.042: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
