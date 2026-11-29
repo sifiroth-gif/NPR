@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.003",
+  "cursor": "s20.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s20.text.003:0": {
+    "canon:s20.text.004:0": {
       "aliases": [
-        "canon:s20.text.003:0",
-        "s20.003: Итачи лично сообщил Шики, что Данзо отнял правый глаз Шисуи до гибели клана, Шисуи пытался предотвратить переворот. Это свидетельство Итачи, не независимое доказательство "
+        "canon:s20.text.004:0",
+        "s20.004: Шики разграничил наблюдение очагов чакры и подтверждение типа глаз Орочимару. Итачи сообщил, что Данзо заранее знал о готовящемся уничтожении Учиха и считал его необходимы"
       ],
       "facts": [],
-      "id": "canon:s20.text.003:0",
+      "id": "canon:s20.text.004:0",
       "kind": "canon",
-      "label": "s20.003: Итачи лично сообщил Шики, что Данзо отнял правый глаз Шисуи до гибели клана, Шисуи пытался предотвратить переворот. Это свидетельство Итачи, не независимое доказательство ",
+      "label": "s20.004: Шики разграничил наблюдение очагов чакры и подтверждение типа глаз Орочимару. Итачи сообщил, что Данзо заранее знал о готовящемся уничтожении Учиха и считал его необходимы",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.003"
+        "s20.text.004"
       ]
     },
     "captive_guard": {
@@ -2885,7 +2885,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2893,13 +2893,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T12:08:30",
-          "excerpt": "от сидящего внутри человека, но для Сангэнгана оставались различимы его тело, разветвления чакропроводящей системы и движения грудной клетки. Лицо, принадлежавшее Итачи Учиха, сохраняло почти неподвижное выражение. Под закрытыми веками едва заметно двигались г",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.001"
         },
         {
           "at": "0010-05-23T12:09:00",
@@ -2914,21 +2907,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.003"
+        },
+        {
+          "at": "0010-05-23T12:11:00",
+          "excerpt": "ётливых следов. Он посмотрел на них, потёр большой палец об указательный, стряхивая приставшую пыль. **Итачи Учиха:** — Орочимару… Уголок его рта едва заметно приподнялся. Лицевые мышцы оставались напряжёнными, отчего это выражение почти не походило на улыбку.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.003",
-          "state": "Шаринган активен; выраженное удивление при числе 11, учащение сердцебиения, дыхательные затруднения сохраняются."
+          "seen": "s20.text.004",
+          "state": "Сидит, Шаринган активен, кашель и неровное дыхание сохраняются."
         },
         {
-          "state": "Шаринган активен; выраженное удивление при числе 11, учащение сердцебиения, дыхательные затруднения сохраняются."
+          "state": "Сидит, Шаринган активен, кашель и неровное дыхание сохраняются."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.003"
+        "s20.text.004"
       ]
     },
     "itachi_puppet": {
@@ -3731,8 +3731,7 @@
     "keiji_mother": {
       "aliases": [
         "keiji mother",
-        "Мать Кэйдзи",
-        "keiji_mother"
+        "Мать Кэйдзи"
       ],
       "facts": [],
       "id": "keiji_mother",
@@ -3776,8 +3775,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/keiji_mother.json",
-        "s20.text.003"
+        "recovery/cast/keiji_mother.json"
       ]
     },
     "khaguro": {
@@ -6483,7 +6481,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 254,
+      "mention_count": 255,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6491,13 +6489,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-23T09:19:00",
-          "excerpt": "xt color=\"secondary\" size=\"xs\">Воскресенье, 23 мая 1287 года · 09:19</text> ### Страна Рек. Убежище Орочимару **Мугами Шики:** — Я называю это Сангэнган. Это синтез Шарингана, Риннегана и… Хм. Сначала я думал, что Бьякугана, но теперь подозреваю, что Тенсейган",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.131"
         },
         {
           "at": "0010-05-23T09:22:00",
@@ -6512,6 +6503,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.133"
+        },
+        {
+          "at": "0010-05-23T12:11:00",
+          "excerpt": "Не этими и я видел только очаги чакры, это были глаза, а то что это Шаринганы мне прямо подтвердил Орочимару <text color=\"secondary\" size=\"xs\">Воскресенье, 23 мая 1287 года · 12:11</text> ### Страна Огня. Убежище клана Учиха **Мугами Шики:** — Не этими. Я виде",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.004"
         }
       ],
       "projections": [
@@ -17952,8 +17950,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.003",
-        "s20.text.002"
+        "s20.text.004",
+        "s20.text.002",
+        "s20.text.003"
       ]
     },
     "place:cfb3fc9292ae1959": {
@@ -25143,5 +25142,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1931
+  "source_turns_indexed": 1932
 }
