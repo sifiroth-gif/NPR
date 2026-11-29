@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.131",
+  "cursor": "s20.text.133",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -180,7 +180,7 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.131",
+          "seen": "s20.text.132",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
@@ -591,22 +591,6 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.131:0": {
-      "aliases": [
-        "canon:s20.text.131:0",
-        "s20.131: приобретены метилпреднизолон (16000), преднизолон (4800), циклофосфамид (32000) за 52800 рё; остаток 524200. Упаковки внешне целы, приложены инструкции и документы поставщ"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.131:0",
-      "kind": "canon",
-      "label": "s20.131: приобретены метилпреднизолон (16000), преднизолон (4800), циклофосфамид (32000) за 52800 рё; остаток 524200. Упаковки внешне целы, приложены инструкции и документы поставщ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.131"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -681,21 +665,6 @@
       ],
       "sources": [
         "recovery/cast/caravan_prisoner.json"
-      ]
-    },
-    "cash_1184": {
-      "aliases": [
-        "cash 1184"
-      ],
-      "facts": [],
-      "id": "cash_1184",
-      "kind": "item",
-      "label": "cash 1184",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.131"
       ]
     },
     "chelovek_v_maske": {
@@ -2982,12 +2951,17 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.123",
-          "state": "Завершил второй сеанс; дышит свободнее, перенёс лучше первого; сохраняются фиброз, активный васкулит, вероятная лёгочная гипертензия. Предложил кровь для исследований."
+          "seen": "s20.text.133",
+          "state": "Дышит спокойно после краткой бытовой нагрузки; спросил о действии ритуксимаба, сообщил об отсутствии Саске."
+        },
+        {
+          "state": "Дышит спокойно после краткой бытовой нагрузки; спросил о действии ритуксимаба, сообщил об отсутствии Саске."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s20.text.133"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3004,11 +2978,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.131"
+          "since": "s20.text.131",
+          "turn": "s20.text.132"
         }
       ],
       "sources": [
-        "s20.text.131"
+        "s20.text.132"
       ]
     },
     "itachi_medicine_s20": {
@@ -10219,11 +10194,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.131",
         "s20.text.127",
         "s20.text.128",
         "s20.text.129",
-        "s20.text.130"
+        "s20.text.130",
+        "s20.text.131"
       ]
     },
     "place:426dadbce9ab70d0": {
@@ -17690,11 +17665,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.133",
         "s20.text.055",
         "s20.text.076",
         "s20.text.077",
         "s20.text.119",
-        "s20.text.120"
+        "s20.text.120",
+        "s20.text.132"
       ]
     },
     "place:c0ebd8ab930e175d": {
@@ -21595,7 +21572,7 @@
       "id": "refuge_refrigerator_s20",
       "kind": "item",
       "label": "Холодильник",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0006-10-02T12:46:31",
@@ -21603,13 +21580,6 @@
           "source": "archive/session-006-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s06.text.033"
-        },
-        {
-          "at": "0010-05-23T21:29:00",
-          "excerpt": "и домой Хирайшином. Итачи стабилен, предложил помочь. Поправка игрока: электричество и холодильники существуют, холодильник в убежище.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.054"
         },
         {
           "at": "0010-05-23T21:43:00",
@@ -21624,6 +21594,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.059"
+        },
+        {
+          "at": "0010-05-25T18:19:00",
+          "excerpt": "и препараты для экстренной помощи. Он последовательно осмотрел маркировку упаковок, проверил лекарственный холодильник и закрытые отделения медицинского шкафа. **Авакопан среди имеющихся запасов не обнаружен.** Фармакологическое обеспечение лечения Итачи: в на",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.132"
         }
       ],
       "projections": [
@@ -22663,7 +22640,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.131",
+          "seen": "s20.text.133",
           "state": "На связи с Шики из частной клиники, предложила проверить госпитальный запас ритуксимаба."
         },
         {
@@ -22672,7 +22649,8 @@
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s20.text.133"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25852,12 +25830,12 @@
     },
     {
       "from": "itachi_induction_meds_s20",
-      "source": "s20.text.131",
+      "source": "s20.text.132",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2052
+  "source_turns_indexed": 2054
 }
