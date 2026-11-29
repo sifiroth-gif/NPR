@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.160: Сирамэ (`npc/shirame`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.159: Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.158: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), вещь `aki_letter_s19`, поправки игрока: 2
 - s20.text.157: Асумага Тосэ (`npc/kusa_leader`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), вещь `aki_letter_s19`
@@ -61,4 +62,3 @@
 - s20.text.103: Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.102: Сирамэ (`npc/shirame`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.101: Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`)
-- s20.text.100: Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Мицу (`npc/mitsu`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), поправки игрока: 1

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.159",
+  "cursor": "s20.text.160",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -613,20 +613,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.159:0": {
+    "canon:s20.text.160:0": {
       "aliases": [
-        "canon:s20.text.159:0",
-        "s20.159: по свидетельству пожилой посетительницы, её бабушка называла Отца змей Йигом. Старший брат посетительницы пропал приблизительно в 1244 году, вернулся через месяц с изменён"
+        "canon:s20.text.160:0",
+        "s20.160: пожилая посетительница утверждает, что проход под святилище намеренно завалили мужчины её деревни после исчезновения людей. Шики лично видит позднюю кладку под сохранившей"
       ],
       "facts": [],
-      "id": "canon:s20.text.159:0",
+      "id": "canon:s20.text.160:0",
       "kind": "canon",
-      "label": "s20.159: по свидетельству пожилой посетительницы, её бабушка называла Отца змей Йигом. Старший брат посетительницы пропал приблизительно в 1244 году, вернулся через месяц с изменён",
+      "label": "s20.160: пожилая посетительница утверждает, что проход под святилище намеренно завалили мужчины её деревни после исчезновения людей. Шики лично видит позднюю кладку под сохранившей",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.159"
+        "s20.text.160"
       ]
     },
     "captive_guard": {
@@ -2538,7 +2538,8 @@
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья"
+        "Отец ребёнка из ущелья",
+        "haru_rivers_father_s20"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2548,12 +2549,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.157",
+          "seen": "s20.text.160",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json"
+        "recovery/cast/haru_rivers_father_s20.json",
+        "s20.text.160"
       ]
     },
     "hiashi": {
@@ -4171,7 +4173,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 149,
+      "mention_count": 150,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -4179,13 +4181,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-22T08:49:50",
-          "excerpt": "чности, суставные соединения, чёрные игольчатые пластинки. Некоторые из них продолжали двигаться по стенам камеры. **Неизвестный:** — Ты видишь нити? Он резко изменил положение указательного пальца. Шики различил, как натянулись чакровые связи, уходящие в боко",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.073"
         },
         {
           "at": "0010-05-22T08:50:30",
@@ -4200,16 +4195,27 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.123"
+        },
+        {
+          "at": "0010-05-26T13:27:00",
+          "excerpt": "средственной близости от неё прекратилось. Из темноты вновь донёсся голос. На этот раз слова оказались различимы. **Неизвестный:** — Не ломайте камни. Здесь дети. **Ход Шики.** Сирамэ согласилась, проникла сквозь завал. Женщина сообщила о намеренном перекрытии",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.160"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.038",
+          "seen": "s20.text.160",
+          "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
+        },
+        {
           "state": "По сообщению Ао, пришёл в сознание ночью, показания проверяются."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_guest_visitor.json"
+        "recovery/cast/kiri_guest_visitor.json",
+        "recovery/HOT.json"
       ]
     },
     "kiri_guest_visitor_second": {
@@ -5192,16 +5198,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.159",
-          "state": "Покинул дом Мугами после отсрочки встречи команды."
-        },
-        {
+          "seen": "s20.text.160",
           "state": "Покинул дом Мугами после отсрочки встречи команды."
         }
       ],
       "sources": [
-        "recovery/cast/kusa_leader.json",
-        "recovery/HOT.json"
+        "recovery/cast/kusa_leader.json"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -6060,12 +6062,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.155",
+          "seen": "s20.text.160",
           "state": "Задремала на стуле рядом с сыном."
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json"
+        "recovery/cast/mitsu.json",
+        "s20.text.160"
       ]
     },
     "miura_tomo": {
@@ -19823,8 +19826,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.159",
-        "s20.text.158"
+        "s20.text.160",
+        "s20.text.158",
+        "s20.text.159"
       ]
     },
     "place:e5c79e312d4dffac": {
@@ -23705,7 +23709,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 153,
+      "mention_count": 154,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23713,13 +23717,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-25T19:12:00",
-          "excerpt": "е Шики **Мугами Шики:** — Давай сходим завтра, после того как я осмотрю Итачи и проведу процедуры. **Сирамэ:** — Хорошо. Я останусь здесь до утра. Белая змея спустилась со стола и направилась к нижним пещерам. У порога она ненадолго задержалась, повернув голов",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.137"
         },
         {
           "at": "0010-05-26T13:15:00",
@@ -23734,26 +23731,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.159"
+        },
+        {
+          "at": "0010-05-26T13:27:00",
+          "excerpt": "В каком-то смысле. Значит святилище не было завалено. Сирамэ, может нам его открыть? <text color=\"secondary\" size=\"xs\">Среда, 26 мая 1287 года · 13:27</text> ### Страна Рек. Святилище Отца змей **Мугами Шики:** — В каком-то смысле.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.160"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.159",
-          "state": "Сопроводила Шики к святилищу после утренних процедур.",
+          "seen": "s20.text.160",
+          "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Сопроводила Шики к святилищу после утренних процедур.",
+          "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.159"
+        "s20.text.160"
       ]
     },
     "shiranami": {
@@ -23871,17 +23875,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.159",
-          "state": "Оставила чашу в проходе, встретила Шики."
-        },
-        {
+          "seen": "s20.text.160",
           "state": "Оставила чашу в проходе, встретила Шики."
         }
       ],
       "sources": [
         "recovery/cast/shrine_elder_visitor_s20.json",
-        "recovery/HOT.json",
-        "s20.text.159"
+        "s20.text.160"
       ]
     },
     "signalshchik": {
@@ -25983,5 +25983,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2080
+  "source_turns_indexed": 2081
 }
