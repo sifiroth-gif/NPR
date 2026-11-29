@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.011: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.010: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.009: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.008: Итачи Учиха (`npc/itachi`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s19.text.087: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s19.text.086: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s19.text.085: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
-- s19.text.084: Какаши Хатакэ (`npc/kakashi`), Хирано Дзюн (`npc/collector_controller_s19`), вещь `shiki_kakashi_coin_s19`, вещь `shiki_yamato_coin_s19`, поправки игрока: 1
