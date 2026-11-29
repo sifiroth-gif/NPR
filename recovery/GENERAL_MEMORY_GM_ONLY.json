@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.142",
+  "cursor": "s20.text.143",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -583,20 +583,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.142:0": {
+    "canon:s20.text.143:0": {
       "aliases": [
-        "canon:s20.text.142:0",
-        "s20.142: Итачи добровольно согласился на осмотр Сэйной и ознакомление с дневником. Сэйна осмотрела медицинские помещения, спросила о готовности к инфузионным реакциям и о диагнозе/"
+        "canon:s20.text.143:0",
+        "s20.143: Сэйна получила клинический доклад Шики, включая рабочий МПА без лабораторного подтверждения MPO-ANCA, прежний прогноз, лечение и план исследований. С согласия Итачи провел"
       ],
       "facts": [],
-      "id": "canon:s20.text.142:0",
+      "id": "canon:s20.text.143:0",
       "kind": "canon",
-      "label": "s20.142: Итачи добровольно согласился на осмотр Сэйной и ознакомление с дневником. Сэйна осмотрела медицинские помещения, спросила о готовности к инфузионным реакциям и о диагнозе/",
+      "label": "s20.143: Сэйна получила клинический доклад Шики, включая рабочий МПА без лабораторного подтверждения MPO-ANCA, прежний прогноз, лечение и план исследований. С согласия Итачи провел",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.142"
+        "s20.text.143"
       ]
     },
     "captive_guard": {
@@ -2959,7 +2959,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.142",
+          "seen": "s20.text.143",
           "state": "Дышит спокойно после краткой бытовой нагрузки; спросил о действии ритуксимаба, сообщил об отсутствии Саске."
         },
         {
@@ -2968,8 +2968,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s20.text.142"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -19323,6 +19322,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.143",
         "s20.text.142"
       ]
     },
@@ -22715,7 +22715,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.142",
+          "seen": "s20.text.143",
           "state": "Впервые прибыла в убежище Шики, видела Итачи без представления."
         },
         {
@@ -22725,7 +22725,7 @@
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s20.text.142"
+        "s20.text.143"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25891,5 +25891,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2063
+  "source_turns_indexed": 2064
 }
