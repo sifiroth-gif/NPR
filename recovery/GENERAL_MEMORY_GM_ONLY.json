@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.070",
+  "cursor": "s20.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.070:0": {
+    "canon:s20.text.071:0": {
       "aliases": [
-        "canon:s20.text.070:0",
-        "s20.070: Сирамэ добровольно прибыла по призыву в убежище, впервые встретила Итачи здесь; подтвердила знакомство с Саске. Уточнение предыдущей проверки возраста: 4–5 лет в s20.069 —"
+        "canon:s20.text.071:0",
+        "s20.071: Сирамэ добровольно согласилась встретить Саске и его спутников при их фактическом прибытии, если Шики занят лечением; незнакомых без Саске не проводит внутрь. Направилась "
       ],
       "facts": [],
-      "id": "canon:s20.text.070:0",
+      "id": "canon:s20.text.071:0",
       "kind": "canon",
-      "label": "s20.070: Сирамэ добровольно прибыла по призыву в убежище, впервые встретила Итачи здесь; подтвердила знакомство с Саске. Уточнение предыдущей проверки возраста: 4–5 лет в s20.069 —",
+      "label": "s20.071: Сирамэ добровольно согласилась встретить Саске и его спутников при их фактическом прибытии, если Шики занят лечением; незнакомых без Саске не проводит внутрь. Направилась ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.070"
+        "s20.text.071"
       ]
     },
     "captive_guard": {
@@ -2893,7 +2893,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2901,13 +2901,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-24T08:29:00",
-          "excerpt": "честве и стоит ли вообще. Ладно, пока спокойно завтракай. В десять начнём обследование, там и решу. **Итачи Учиха:** — Понял. Он придвинул тарелку и продолжил завтракать. Ел небольшими порциями, тщательно пережёвывая пищу. После вчерашней стабилизации лёгочной",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.068"
         },
         {
           "at": "0010-05-24T08:32:00",
@@ -2922,11 +2915,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.070"
+        },
+        {
+          "at": "0010-05-24T08:35:00",
+          "excerpt": "н задумчиво провёл пальцем по краю чашки. Дыхание после завтрака постепенно возвращалось к спокойному ритму. **Итачи Учиха:** — Надеюсь, его товарищи не будут возражать против моего присутствия. Он произнёс это без улыбки. **Ход Шики.** Сирамэ добровольно согл",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.071"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.070",
+          "seen": "s20.text.071",
           "state": "На кухне за столом, настороженно наблюдает за Сирамэ."
         },
         {
@@ -2936,7 +2936,7 @@
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.070"
+        "s20.text.071"
       ]
     },
     "itachi_medicine_s20": {
@@ -12839,7 +12839,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.070",
+        "s20.text.071",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -12848,7 +12848,8 @@
         "s20.text.066",
         "s20.text.067",
         "s20.text.068",
-        "s20.text.069"
+        "s20.text.069",
+        "s20.text.070"
       ]
     },
     "place:6f129332a8747c06": {
@@ -23209,7 +23210,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 120,
+      "mention_count": 121,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23217,13 +23218,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-22T14:47:00",
-          "excerpt": "Да, Сирамэ, спасибо. И если встретишь коюки, пока я не смогу брать её с собой, сильно опасно <text color=\"secondary\" size=\"xs\">Суббота, 22 мая 1287 года · 14:47</text> ### Конохагаку",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.123"
         },
         {
           "at": "0010-05-24T00:01:00",
@@ -23238,26 +23232,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.070"
+        },
+        {
+          "at": "0010-05-24T08:35:00",
+          "excerpt": "Да Сирамэ побудь немного тут. Сегодня должен прибыть Саскэ и есть вероятность что он с его друзьями попадут ко входу на момент осмотра и мед процедур Итачи, я хотел бы что бы в случае",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.071"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.070",
-          "state": "Добровольно прибыла по призыву, расположилась рядом с Шики на кухне.",
+          "seen": "s20.text.071",
+          "state": "Направилась к входу убежища для встречи Саске и спутников.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Добровольно прибыла по призыву, расположилась рядом с Шики на кухне.",
+          "state": "Направилась к входу убежища для встречи Саске и спутников.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.070"
+        "s20.text.071"
       ]
     },
     "shiranami": {
@@ -24872,16 +24873,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.070",
-          "state": "Самостоятельно направилась к ручью за пищей."
-        },
-        {
+          "seen": "s20.text.071",
           "state": "Самостоятельно направилась к ручью за пищей."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -25486,5 +25483,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1993
+  "source_turns_indexed": 1994
 }

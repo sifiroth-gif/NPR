@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.071: Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.070: Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.069: Итачи Учиха (`npc/itachi`)
 - s20.text.068: Итачи Учиха (`npc/itachi`), Коюки (`npc/western_nest_young_courier`)
@@ -61,4 +62,3 @@
 - s20.text.014: поправки игрока: 2
 - s20.text.013: Кабуто Якуши (`npc/kabuto`), Пэйн (`npc/pain`), план сюжета, поправки игрока: 2
 - s20.text.012: Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), akatsuki (`npc/akatsuki`), Данзо Шимура (`npc/danzo`), Пэйн (`npc/pain`), план сюжета, поправки игрока: 4
-- s20.text.011: Итачи Учиха (`npc/itachi`), поправки игрока: 1
