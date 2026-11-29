@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.065",
+  "cursor": "s20.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,22 +602,6 @@
       ],
       "sources": [
         "s09.text.075"
-      ]
-    },
-    "canon:s20.text.065:0": {
-      "aliases": [
-        "canon:s20.text.065:0",
-        "s20.065: Шики спал до 08:12 24.05. Коюки сообщила о доставке предупреждения местным змеям; по её словам мать допускает присутствие людей при условии непосещения гнезда, пока не выв"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.065:0",
-      "kind": "canon",
-      "label": "s20.065: Шики спал до 08:12 24.05. Коюки сообщила о доставке предупреждения местным змеям; по её словам мать допускает присутствие людей при условии непосещения гнезда, пока не выв",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.065"
       ]
     },
     "captive_guard": {
@@ -2893,7 +2877,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2901,13 +2885,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T22:41:00",
-          "excerpt": "Итачи ещё раз посмотрел на исписанные листы. Он аккуратно выровнял их края, прежде чем вернуть Шики. **Итачи Учиха:** — Природы Болезни и Смерти… Никогда не встречал подобной классификации чакры. Мне будет интересно узнать, как ты пришёл к их освоению. Он прои",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.058"
         },
         {
           "at": "0010-05-23T22:42:00",
@@ -2922,17 +2899,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.060"
+        },
+        {
+          "at": "0010-05-24T08:26:00",
+          "excerpt": ". Итачи стоял возле плиты. Волосы он собрал в привычный низкий хвост. **Мугами Шики:** — Доброе утро. **Итачи Учиха:** — Доброе. Он повернулся к Шики и заметил Коюки. Рука с деревянной лопаткой остановилась над сковородой. Белая змейка тоже замерла. Несколько ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.065",
-          "state": "Утром на кухне, готовит завтрак, умеренная дыхательная нагрузка, явной острой декомпенсации не обнаружено."
+          "seen": "s20.text.066",
+          "state": "На кухне, готовит завтрак, умеренная утомляемость, мелкий тремор без явного функционального дефицита рук; субъективно лучше спал."
+        },
+        {
+          "state": "На кухне, готовит завтрак, умеренная утомляемость, мелкий тремор без явного функционального дефицита рук; субъективно лучше спал."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "s20.text.065"
+        "recovery/HOT.json",
+        "s20.text.066"
       ]
     },
     "itachi_medicine_s20": {
@@ -12835,6 +12823,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.066",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13225,9 +13214,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.065",
         "s20.text.063",
-        "s20.text.064"
+        "s20.text.064",
+        "s20.text.065"
       ]
     },
     "place:75ebd6ee01dbbcd8": {
@@ -24824,7 +24813,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 197,
+      "mention_count": 198,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24832,13 +24821,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T00:04:00",
-          "excerpt": "Рек. Убежище Мугами Шики **Мугами Шики:** — Да. И думаю, к утру прибудут ещё четверо. Шики протянул Коюки руку. Белая змейка переползла на его предплечье, обвилась вокруг запястья и устроила голову между большим и указательным пальцами. **Мугами Шики:** — Один",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.063"
         },
         {
           "at": "0010-05-24T00:07:00",
@@ -24853,21 +24835,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.065"
+        },
+        {
+          "at": "0010-05-24T08:26:00",
+          "excerpt": "Страна Рек. Убежище Мугами Шики Закончив утренние гигиенические процедуры, Шики направился на кухню. Коюки последовала за ним, устроившись на плече. В коридорах стояла прохлада. За ночь на известняковых стенах возле естественных пещер осели мелкие капли влаги.",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.065",
-          "state": "Вернулась в спальню, рядом с Шики."
+          "seen": "s20.text.066",
+          "state": "На кухонном столе, познакомилась с Итачи."
         },
         {
-          "state": "Вернулась в спальню, рядом с Шики."
+          "state": "На кухонном столе, познакомилась с Итачи."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s20.text.065"
+        "s20.text.066"
       ]
     },
     "white_snake_sage": {
@@ -25472,5 +25461,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1988
+  "source_turns_indexed": 1989
 }
