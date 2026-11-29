@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.125",
+  "cursor": "s20.text.126",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -604,20 +604,20 @@
         "s09.text.075"
       ]
     },
-    "canon:s20.text.125:0": {
+    "canon:s20.text.126:0": {
       "aliases": [
-        "canon:s20.text.125:0",
-        "s20.125: условия заказа Гэнго по предъявленному Минаги приложению с тремя печатями: доставка живого или достоверно опознаваемого тела, личные вещи недостаточны; опознание заказчика"
+        "canon:s20.text.126:0",
+        "s20.126: контракт Гэнго принят 25.05.1287, срок 30 дней до 24.06.1287, 38 млн до комиссии 5%, чистыми 36.1 млн, условия s20.124–125. Договор, карта и портрет переданы Шики. Минаги "
       ],
       "facts": [],
-      "id": "canon:s20.text.125:0",
+      "id": "canon:s20.text.126:0",
       "kind": "canon",
-      "label": "s20.125: условия заказа Гэнго по предъявленному Минаги приложению с тремя печатями: доставка живого или достоверно опознаваемого тела, личные вещи недостаточны; опознание заказчика",
+      "label": "s20.126: контракт Гэнго принят 25.05.1287, срок 30 дней до 24.06.1287, 38 млн до комиссии 5%, чистыми 36.1 млн, условия s20.124–125. Договор, карта и портрет переданы Шики. Минаги ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.125"
+        "s20.text.126"
       ]
     },
     "captive_guard": {
@@ -2285,6 +2285,27 @@
         "s16.text.003"
       ]
     },
+    "gengo_contract_s20": {
+      "aliases": [
+        "gengo contract s20",
+        "Контракт Сайдзэн Гэнго с картой и портретом"
+      ],
+      "facts": [],
+      "id": "gengo_contract_s20",
+      "kind": "item",
+      "label": "Контракт Сайдзэн Гэнго с картой и портретом",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s20.text.126"
+        }
+      ],
+      "sources": [
+        "s20.text.126"
+      ]
+    },
     "genma": {
       "aliases": [
         "genma",
@@ -2966,27 +2987,6 @@
       ],
       "sources": [
         "recovery/cast/ino.json"
-      ]
-    },
-    "inquiry_contact_token": {
-      "aliases": [
-        "inquiry contact token"
-      ],
-      "facts": [],
-      "id": "inquiry_contact_token",
-      "kind": "item",
-      "label": "inquiry contact token",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s09.text.073",
-          "turn": "s09.text.073"
-        }
-      ],
-      "sources": [
-        "s09.text.073"
       ]
     },
     "itachi": {
@@ -5900,13 +5900,14 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -5914,13 +5915,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-05-25T16:32:00",
-          "excerpt": "оявшему возле стены шкафу. За его дверцами обнаружились небольшие отделения с пронумерованными папками. **Минаги Дзэн:** — С февраля многое изменилось. Некоторые заказчики отозвали свои предложения. Другие перестали выходить на связь. Но кое-что осталось. Он р",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.123"
         },
         {
           "at": "0010-05-25T16:36:00",
@@ -5935,12 +5929,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.125"
+        },
+        {
+          "at": "0010-05-25T16:48:00",
+          "excerpt": "его рука остановилась. Он посмотрел на стены кабинета, затем на дверь, за которой работали служащие. **Минаги Дзэн:** — Пространственно-временное ниндзюцу? Значит, теперь вы можете перемещаться и на такие расстояния… Ростовщик несколько раз постучал ногтем по ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.126"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s20.text.125",
+          "seen": "s20.text.126",
           "state": "14.04 продал Шики участок и хранилище за 8 млн, оформил передачу и списание; ещё 2.4 млн выданы на обстановку, обе учётные стороны отмечены. Знает место, не знает внутреннего устройства после обстановки.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
@@ -5953,7 +5954,8 @@
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s20.text.126"
       ]
     },
     "minase": {
@@ -11845,6 +11847,25 @@
       "projections": [],
       "sources": [
         "s01.text.151"
+      ]
+    },
+    "place:5a6c5cc4d2a4b674": {
+      "aliases": [
+        "place:5a6c5cc4d2a4b674",
+        "Страна Рек, Нижний Сиран, приёмный склад Минаги Дзэна",
+        "Страна Рек",
+        "Нижний Сиран",
+        "приёмный склад Минаги Дзэна"
+      ],
+      "facts": [],
+      "id": "place:5a6c5cc4d2a4b674",
+      "kind": "place",
+      "label": "Страна Рек, Нижний Сиран, приёмный склад Минаги Дзэна",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.126"
       ]
     },
     "place:5a7d140d365f22ed": {
@@ -19696,12 +19717,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.125",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
         "s20.text.123",
-        "s20.text.124"
+        "s20.text.124",
+        "s20.text.125"
       ]
     },
     "place:e5c79e312d4dffac": {
@@ -25404,13 +25425,6 @@
   },
   "links": [
     {
-      "from": "inquiry_contact_token",
-      "source": "s09.text.073",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "black_caravan_contract",
       "source": "s09.text.075",
       "status": "projected",
@@ -25822,8 +25836,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "gengo_contract_s20",
+      "source": "s20.text.126",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2046
+  "source_turns_indexed": 2047
 }
