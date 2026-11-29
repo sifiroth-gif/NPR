@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.001",
+  "cursor": "s20.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2473,8 +2473,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiashi.json",
-        "s20.text.001"
+        "recovery/cast/hiashi.json"
       ]
     },
     "hidan": {
@@ -2870,7 +2869,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -2878,13 +2877,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-23T09:19:00",
-          "excerpt": "последнем? Это первый вопрос которых хотел задать. А второй. Есть идеи где сейчас может находиться Итачи Учиха? <text color=\"secondary\" size=\"xs\">Воскресенье, 23 мая 1287 года · 09:19</text> ### Страна Рек. Убежище Орочимару **Мугами Шики:** — Я называю это Са",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.131"
         },
         {
           "at": "0010-05-23T12:08:00",
@@ -2899,16 +2891,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.001"
+        },
+        {
+          "at": "0010-05-23T12:09:00",
+          "excerpt": "ись. Несколько мгновений он рассматривал незнакомое сочетание концентрических колец и рисунка Мангекё. **Итачи Учиха:** — Мугами… Шики? Шики пересёк каменный порог. Итачи отступил в сторону, освобождая проход, и повернулся следом за ним всем корпусом, сохраняя",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.001"
+          "seen": "s20.text.002",
+          "state": "Шаринган активен; сохраняет дистанцию. Неровное дыхание, подавленный кашель."
+        },
+        {
+          "state": "Шаринган активен; сохраняет дистанцию. Неровное дыхание, подавленный кашель."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s20.text.002"
       ]
     },
     "itachi_puppet": {
@@ -16973,8 +16977,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.001",
-        "s19.text.133"
+        "s19.text.133",
+        "s20.text.001"
       ]
     },
     "place:bb89e3edf8204443": {
@@ -17913,6 +17917,24 @@
       "sources": [
         "s07.text.035",
         "s07.text.037"
+      ]
+    },
+    "place:cfae5d5236c0a20d": {
+      "aliases": [
+        "place:cfae5d5236c0a20d",
+        "Страна Огня, старое убежище Учиха",
+        "Страна Огня",
+        "старое убежище Учиха"
+      ],
+      "facts": [],
+      "id": "place:cfae5d5236c0a20d",
+      "kind": "place",
+      "label": "Страна Огня, старое убежище Учиха",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.002"
       ]
     },
     "place:cfb3fc9292ae1959": {
@@ -25102,5 +25124,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1929
+  "source_turns_indexed": 1930
 }

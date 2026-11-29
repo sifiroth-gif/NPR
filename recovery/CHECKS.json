@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s20.text.001",
+ "cursor": "s20.text.002",
  "fold_errors": [],
  "checks": [
   {
@@ -12,6 +12,11 @@
    "turn": "s20.text.001",
    "kind": "write",
    "text": "Запись хода: повторно открыты campaigns/shiki/ref/TECHNIQUES.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s20.text.002",
+   "kind": "cognition",
+   "text": "itachi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
