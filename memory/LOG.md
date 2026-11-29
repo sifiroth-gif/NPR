@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s20.text.175: Цунадэ (`npc/tsunade`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.174: Йиг (`npc/yig`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), поправки игрока: 1
 - s20.text.173: Йиг (`npc/yig`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.172: Сирамэ (`npc/shirame`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.118: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.117: поправки игрока: 1
 - s20.text.116: поправки игрока: 1
-- s20.text.115: вещь `shiki_ryuchido_marker_s20`, поправки игрока: 1

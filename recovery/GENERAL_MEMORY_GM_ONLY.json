@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.174",
+  "cursor": "s20.text.175",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.174:0": {
+    "canon:s20.text.175:0": {
       "aliases": [
-        "canon:s20.text.174:0",
-        "s20.174: Хару возвращён домой после разрешения местного лекаря. За обратную дорогу нет новых видимых участков чешуи; окончательная стабильность не подтверждена. Хару сам просит узн"
+        "canon:s20.text.175:0",
+        "s20.175: Цунадэ по голосовому коммуникатору узнала о случае предполагаемого проклятия древнего божества и заявленном прекращении распространения, но ещё не знает о Хару, Йиге, чешу"
       ],
       "facts": [],
-      "id": "canon:s20.text.174:0",
+      "id": "canon:s20.text.175:0",
       "kind": "canon",
-      "label": "s20.174: Хару возвращён домой после разрешения местного лекаря. За обратную дорогу нет новых видимых участков чешуи; окончательная стабильность не подтверждена. Хару сам просит узн",
+      "label": "s20.175: Цунадэ по голосовому коммуникатору узнала о случае предполагаемого проклятия древнего божества и заявленном прекращении распространения, но ещё не знает о Хару, Йиге, чешу",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.174"
+        "s20.text.175"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T14:55:00",
-          "excerpt": "к не так уж и долго. Путь до деревни занял немногим более получаса. Местный лекарь по-прежнему держал Хару под наблюдением. Мальчик уже самостоятельно передвигался по комнате и сидел возле окна, рассматривая улицу. Увидев Шики, он заметно оживился. **Хару:** —",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.172"
         },
         {
           "at": "0010-05-26T18:40:00",
@@ -2430,11 +2423,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.174"
+        },
+        {
+          "at": "0010-05-26T19:38:00",
+          "excerpt": "Я не знаю Хару. Я подумаю #по коммуникатору# Цунаде сама, есть минута? У меня тут что-то на манер проклятия древнего божества. Распространение прекращено, но что делать дальше, я ума не прил",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.175"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.174"
+          "seen": "s20.text.175"
         }
       ],
       "sources": [
@@ -2508,13 +2508,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.174",
-          "state": "Дома с родителями, остаточная чешуя, за обратную дорогу новых видимых участков нет."
+          "seen": "s20.text.175",
+          "state": "Дома, ощупывает чешую под челюстью без заметной болевой реакции; способ восстановления не определён."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.174"
+        "s20.text.175"
       ]
     },
     "haru_rivers_father_s20": {
@@ -2531,13 +2531,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.174",
+          "seen": "s20.text.175",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
         "recovery/cast/haru_rivers_father_s20.json",
-        "s20.text.174"
+        "s20.text.175"
       ]
     },
     "hiashi": {
@@ -6090,16 +6090,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.174",
-          "state": "Задремала на стуле рядом с сыном."
-        },
-        {
+          "seen": "s20.text.175",
           "state": "Задремала на стуле рядом с сыном."
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json",
-        "recovery/HOT.json"
+        "recovery/cast/mitsu.json"
       ]
     },
     "miura_tomo": {
@@ -6877,7 +6873,7 @@
       "id": "otets_kharu",
       "kind": "npc",
       "label": "Отец Хару",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-05-24T20:23:00",
@@ -6885,13 +6881,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.099"
-        },
-        {
-          "at": "0010-05-26T14:55:00",
-          "excerpt": "дился во дворе. Услышав голос Шики, он вошёл в комнату. На его рабочих перчатках остались следы свежей земли. **Отец Хару:** — Я говорил с остальными. Двое согласились прекратить сбор змей. Другие сказали, что не намерены лишаться заработка из-за моего сына. М",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.172"
         },
         {
           "at": "0010-05-26T18:40:00",
@@ -6906,12 +6895,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.174"
+        },
+        {
+          "at": "0010-05-26T19:38:00",
+          "excerpt": "ринесла ему чистую одежду, стараясь не задевать изменённые участки кожи. Отец задержался возле Шики. **Отец Хару:** — Я так и не смог убедить всех остальных. Но за свои поступки отвечу. Шики активировал коммуникатор. **Мугами Шики:** — Цунадэ-сама, есть минута",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.175"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.174"
+          "seen": "s20.text.175"
         },
         {
           "role": "по подписи в сцене"
@@ -7485,6 +7481,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s20.text.175",
         "s20.text.174"
       ]
     },
@@ -23878,7 +23875,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 167,
+      "mention_count": 168,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23886,13 +23883,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T14:55:00",
-          "excerpt": "каней не наблюдалось. Мицу сидела рядом. Тёмные волосы с проседью были небрежно собраны на затылке. Заметив Сирамэ, женщина придвинула стул ближе к сыну. **Мицу:** — Доктор, он почти не спит ночью. А вчера попросил открыть окно, хотя на улице было холодно. На ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.172"
         },
         {
           "at": "0010-05-26T18:40:00",
@@ -23907,6 +23897,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.174"
+        },
+        {
+          "at": "0010-05-26T19:38:00",
+          "excerpt": "сходной анатомии. Медицинская чакра тоже может принять изменённое строение за нормальное и поддерживать именно его. Сирамэ подползла к столу, возле которого сидел Хару. Мальчик отложил зеркало и осторожно погладил её по спине. **Цунадэ:** — До выяснения механи",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.175"
         }
       ],
       "projections": [
@@ -23982,7 +23979,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 75,
+      "mention_count": 76,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -23990,13 +23987,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:46:00",
-          "excerpt": "раз моргнул. **Хиаши:** — Простите, сколько? Цунадэ прикрыла глаза и медленно провела ладонью по лбу. Шизунэ посмотрела на неё, словно ожидая подтверждения того, что правильно расслышала сказанное. **Цунадэ:** — Хиаши, я уже наблюдала, как Мугами изменяет собс",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.091"
         },
         {
           "at": "0010-05-22T09:48:00",
@@ -24011,6 +24001,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.094"
+        },
+        {
+          "at": "0010-05-26T19:38:00",
+          "excerpt": "аторе послышалось движение бумаг, затем голос Пятой Хокагэ, обращённый к кому-то рядом с ней. **Цунадэ:** — Шизунэ, оставь документы здесь. Раздался стук закрывшейся двери. **Цунадэ:** — Проклятие древнего божества? От тебя я уже готова услышать что угодно. Да",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.175"
         }
       ],
       "projections": [
@@ -24026,8 +24023,7 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища",
-        "shrine_dweller_s20"
+        "Безымянный обитатель святилища"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24042,8 +24038,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.174"
+        "recovery/cast/shrine_dweller_s20.json"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25211,7 +25206,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 176,
+      "mention_count": 177,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -25219,13 +25214,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-22T10:24:00",
-          "excerpt": "Хьюга **Мугами Шики:** — Понятно. Благодарю за объяснение. И да, я хотел бы ознакомиться с записями. Цунадэ убрала сравнительные схемы в отдельную папку, закрыла её и положила в запирающийся ящик стола. **Цунадэ:** — Хиаши, прошу пока сохранить содержание наше",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.095"
         },
         {
           "at": "0010-05-23T12:21:00",
@@ -25240,16 +25228,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.017"
+        },
+        {
+          "at": "0010-05-26T19:38:00",
+          "excerpt": "ог убедить всех остальных. Но за свои поступки отвечу. Шики активировал коммуникатор. **Мугами Шики:** — Цунадэ-сама, есть минута? У меня тут что-то на манер проклятия древнего божества. Распространение прекращено, но что делать дальше, я ума не приложу. В ком",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.175"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.095",
+          "seen": "s20.text.175",
+          "state": "Распорядилась выдать допуск и проводника."
+        },
+        {
           "state": "Распорядилась выдать допуск и проводника."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "recovery/HOT.json",
+        "s20.text.175"
       ]
     },
     "unknown_masked_prisoner": {
@@ -25741,7 +25741,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.174",
+          "seen": "s20.text.175",
           "state": "Вернулся к святилищу."
         },
         {
@@ -25750,8 +25750,7 @@
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s20.text.174"
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -26214,5 +26213,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2095
+  "source_turns_indexed": 2096
 }
