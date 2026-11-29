@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.157",
+  "cursor": "s20.text.158",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -157,11 +157,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.157"
+          "since": "s20.text.157",
+          "turn": "s20.text.158"
         }
       ],
       "sources": [
-        "s20.text.157"
+        "s20.text.158"
       ]
     },
     "akihiro": {
@@ -209,23 +210,15 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s20.text.157",
+          "seen": "s20.text.158",
           "stance": "Встревожен, не знает причин",
           "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
           "voice": "Сдержанная речь, срыв при волнении",
           "wants": "Сохранить спокойствие семьи и работу клиники"
-        },
-        {
-          "fears": "Резкие изменения облика сына и возможная беда",
-          "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "stance": "Встревожен, не знает причин",
-          "state": "01:02 остался с женой в родительском доме; утром 04.10 намерен переместить оригиналы аптечных записей под опись, при существенных находках известит сына.",
-          "wants": "Сохранить спокойствие семьи и работу клиники"
         }
       ],
       "sources": [
-        "recovery/cast/akihiro.json",
-        "recovery/HOT.json"
+        "recovery/cast/akihiro.json"
       ]
     },
     "ao": {
@@ -618,6 +611,38 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s20.text.158:0": {
+      "aliases": [
+        "canon:s20.text.158:0",
+        "s20.158: повторная настойчивая прямая директива игрока — ускорить игровое время, не дробить бытовые действия, повторное лечение, дорогу и ожидание на отдельные ходы, объединять их "
+      ],
+      "facts": [],
+      "id": "canon:s20.text.158:0",
+      "kind": "canon",
+      "label": "s20.158: повторная настойчивая прямая директива игрока — ускорить игровое время, не дробить бытовые действия, повторное лечение, дорогу и ожидание на отдельные ходы, объединять их ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.158"
+      ]
+    },
+    "canon:s20.text.158:1": {
+      "aliases": [
+        "canon:s20.text.158:1",
+        "26.05: проведён третий цикл прежних восстановительных процедур Итачи; индукция ещё не начата. У святилища обнаружена пожилая посетительница, лично оставляющая молоко; её имя и исто"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.158:1",
+      "kind": "canon",
+      "label": "26.05: проведён третий цикл прежних восстановительных процедур Итачи; индукция ещё не начата. У святилища обнаружена пожилая посетительница, лично оставляющая молоко; её имя и исто",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.158"
       ]
     },
     "captive_guard": {
@@ -2529,8 +2554,7 @@
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья",
-        "haru_rivers_father_s20"
+        "Отец ребёнка из ущелья"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2542,15 +2566,10 @@
         {
           "seen": "s20.text.157",
           "state": "Ушёл домой за вещами для ночлега."
-        },
-        {
-          "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json",
-        "recovery/HOT.json",
-        "s20.text.157"
+        "recovery/cast/haru_rivers_father_s20.json"
       ]
     },
     "hiashi": {
@@ -2986,12 +3005,13 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.150",
-          "state": "Завершил осмотр Сэйны, забрал дневник, ушёл к ужину."
+          "seen": "s20.text.158",
+          "state": "Третий цикл восстановительных процедур 26.05 завершён, дыхательная функция постепенно улучшается; васкулит и фиброз остаются, индукция ещё не начата. Остался в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s20.text.158"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5150,8 +5170,7 @@
     "kusa_leader": {
       "aliases": [
         "kusa leader",
-        "Асумага Тосэ",
-        "kusa_leader"
+        "Асумага Тосэ"
       ],
       "facts": [],
       "id": "kusa_leader",
@@ -5190,7 +5209,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.157",
+          "seen": "s20.text.158",
           "state": "Покинул дом Мугами после отсрочки встречи команды."
         },
         {
@@ -5199,8 +5218,7 @@
       ],
       "sources": [
         "recovery/cast/kusa_leader.json",
-        "recovery/HOT.json",
-        "s20.text.157"
+        "recovery/HOT.json"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -10541,8 +10559,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.157",
-        "s20.text.156"
+        "s20.text.156",
+        "s20.text.157"
       ]
     },
     "place:4625fb246d87defa": {
@@ -19806,6 +19824,25 @@
         "s20.text.125"
       ]
     },
+    "place:e5c5a9f41fa4fc95": {
+      "aliases": [
+        "place:e5c5a9f41fa4fc95",
+        "Страна Рек, святилище Отца змей, задний двор семи столбов",
+        "Страна Рек",
+        "святилище Отца змей",
+        "задний двор семи столбов"
+      ],
+      "facts": [],
+      "id": "place:e5c5a9f41fa4fc95",
+      "kind": "place",
+      "label": "Страна Рек, святилище Отца змей, задний двор семи столбов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.158"
+      ]
+    },
     "place:e5c79e312d4dffac": {
       "aliases": [
         "place:e5c79e312d4dffac",
@@ -22757,16 +22794,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.157",
-          "state": "Вернулась в свой кабинет после визита в убежище."
-        },
-        {
+          "seen": "s20.text.158",
           "state": "Вернулась в свой кабинет после визита в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "recovery/HOT.json"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23688,7 +23721,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 151,
+      "mention_count": 152,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23696,13 +23729,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-25T18:39:00",
-          "excerpt": "камню. В проёме показалась голова белой змеи с бледными глазами. Шрам на её теле позволял безошибочно узнать Сирамэ. Она остановилась возле порога медицинского блока и несколько раз высунула язык. **Сирамэ:** — Шики. Я вернулась к старой змее. Мы нашли тех, кт",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.135"
         },
         {
           "at": "0010-05-25T18:47:00",
@@ -23717,19 +23743,33 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.137"
+        },
+        {
+          "at": "0010-05-26T13:15:00",
+          "excerpt": "не начата: необходимы предварительные исследования. После завершения лечения Шики отправился вместе с Сирамэ к святилищу. --- Белая змея скользила между корнями деревьев, выбирая знакомую дорогу. После недавних дождей лес наполнился запахом влажной коры и пере",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.158"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.140",
-          "state": "Вернулась после расспросов; передала свидетельства и описание прохода, глубже не обследовала, отдыхает.",
+          "seen": "s20.text.158",
+          "state": "Сопроводила Шики к святилищу после утренних процедур.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Сопроводила Шики к святилищу после утренних процедур.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s20.text.158"
       ]
     },
     "shiranami": {
@@ -23831,6 +23871,28 @@
       ],
       "sources": [
         "recovery/cast/shizune.json"
+      ]
+    },
+    "shrine_elder_visitor_s20": {
+      "aliases": [
+        "shrine elder visitor s20",
+        "Пожилая посетительница святилища"
+      ],
+      "facts": [],
+      "id": "shrine_elder_visitor_s20",
+      "kind": "npc",
+      "label": "Пожилая посетительница святилища",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s20.text.158",
+          "state": "Оставила чашу в проходе, встретила Шики."
+        }
+      ],
+      "sources": [
+        "recovery/cast/shrine_elder_visitor_s20.json",
+        "s20.text.158"
       ]
     },
     "signalshchik": {
@@ -25925,12 +25987,12 @@
     },
     {
       "from": "aki_letter_s19",
-      "source": "s20.text.157",
+      "source": "s20.text.158",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2078
+  "source_turns_indexed": 2079
 }

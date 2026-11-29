@@ -1,23 +1,21 @@
 {
   "current_focus": [
-    "akihiro",
     "kusa_leader",
-    "seina",
-    "place:4625a0286d35e2db",
-    "aki_letter_s19",
-    "shiki_seina_coin_s19"
+    "shirame",
+    "place:e5c5a9f41fa4fc95"
   ],
-  "cursor": "s20.text.157",
+  "cursor": "s20.text.158",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2447,
-  "index_entities": 1021,
-  "index_source_records": 2078,
-  "indexed_cursor": "s20.text.157",
+  "focus_bytes": 1195,
+  "index_entities": 1025,
+  "index_source_records": 2079,
+  "indexed_cursor": "s20.text.158",
   "kinds": {
+    "canon": 2,
     "entity": 1,
     "item": 60,
-    "npc": 247,
-    "place": 711,
+    "npc": 248,
+    "place": 712,
     "thread": 2
   },
   "missing_critical": [],
@@ -27,6 +25,18 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.158:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s20.text.158:1",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -479,9 +489,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
