@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.103",
+  "cursor": "s19.text.104",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -527,20 +527,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.103:0": {
+    "canon:s19.text.104:0": {
       "aliases": [
-        "canon:s19.text.103:0",
-        "s19.text.103: замечание игрока о чрезмерной частоте возвращения Кэйдзи (s08, s13, s19 после s01). Ведущий признал смещение выбора исторического эха к хорошо документированному NPC;"
+        "canon:s19.text.104:0",
+        "s19.text.104: Шики принял приглашение Кэйдзи пообедать, сообщил ему о безопасности обычного касания при контроле (не отменяет опасности крови), предложил осмотр колена. Кэйдзи согл"
       ],
       "facts": [],
-      "id": "canon:s19.text.103:0",
+      "id": "canon:s19.text.104:0",
       "kind": "canon",
-      "label": "s19.text.103: замечание игрока о чрезмерной частоте возвращения Кэйдзи (s08, s13, s19 после s01). Ведущий признал смещение выбора исторического эха к хорошо документированному NPC;",
+      "label": "s19.text.104: Шики принял приглашение Кэйдзи пообедать, сообщил ему о безопасности обычного касания при контроле (не отменяет опасности крови), предложил осмотр колена. Кэйдзи согл",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.103"
+        "s19.text.104"
       ]
     },
     "captive_guard": {
@@ -3525,7 +3525,7 @@
       "id": "keiji",
       "kind": "npc",
       "label": "Кэйдзи",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0001-07-02T12:57:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.049"
-        },
-        {
-          "at": "0010-04-25T20:59:45",
-          "excerpt": "Приветствую. Я помню и встречал Кэйдзи пару раз за это время. Много чего произошло, но сейчас это форма отшельника драконов ну и последствия одного неприятного контракта <text color=\"secondary\" size=\"xs\">Воскресе",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.067"
         },
         {
           "at": "0010-05-22T11:45:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.103"
+        },
+        {
+          "at": "0010-05-22T11:58:00",
+          "excerpt": "ся, так что не беспокойся. А ещё я мог бы осмотреть твоё колено. Возможно, удастся что-нибудь сделать. Кэйдзи посмотрел на собственную ногу. **Кэйдзи:** — Даже спустя столько лет? Он несколько секунд молчал, затем вновь протянул руку, на этот раз не отдёргивая",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.104"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.103",
+          "seen": "s19.text.104",
           "state": "Ушёл с группой искать отряд Ямато, дополнив донесение сообщением о раненых и времени расставания."
         },
         {
@@ -3568,7 +3568,36 @@
       "sources": [
         "recovery/cast/keiji.json",
         "recovery/HOT.json",
-        "s19.text.103"
+        "s19.text.104"
+      ]
+    },
+    "keiji_mother": {
+      "aliases": [
+        "keiji mother",
+        "Мать Кэйдзи"
+      ],
+      "facts": [],
+      "id": "keiji_mother",
+      "kind": "npc",
+      "label": "Мать Кэйдзи",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-22T11:58:00",
+          "excerpt": "ко секунд она пыталась соотнести стоявшего перед ней человека с рассказом о пятнадцатилетнем мальчике из Травы. **Мать Кэйдзи:** — Так это вы… Она низко поклонилась. **Мать Кэйдзи:** — Давно хотела вас поблагодарить. Проходите, пожалуйста. Кэйдзи оставил свёрт",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.104"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s19.text.104"
+        }
+      ],
+      "sources": [
+        "recovery/cast/keiji_mother.json",
+        "s19.text.104"
       ]
     },
     "khaguro": {
@@ -8466,8 +8495,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.103",
-        "s19.text.102"
+        "s19.text.102",
+        "s19.text.103"
       ]
     },
     "place:27acca5c545fbc5f": {
@@ -12216,6 +12245,25 @@
         "s13.text.063",
         "s13.text.064",
         "s13.text.065"
+      ]
+    },
+    "place:6b921a0f727b0d8c": {
+      "aliases": [
+        "place:6b921a0f727b0d8c",
+        "Конохагакуре, жилой квартал, дом Кэйдзи",
+        "Конохагакуре",
+        "жилой квартал",
+        "дом Кэйдзи"
+      ],
+      "facts": [],
+      "id": "place:6b921a0f727b0d8c",
+      "kind": "place",
+      "label": "Конохагакуре, жилой квартал, дом Кэйдзи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.104"
       ]
     },
     "place:6ba4d3b4450270f7": {
@@ -24770,5 +24818,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1898
+  "source_turns_indexed": 1899
 }
