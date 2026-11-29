@@ -1,14 +1,15 @@
-# Карта мира NPR · на ходе `s20.text.095`
+# Карта мира NPR · на ходе `s20.text.096`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (379) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (281)
+## Персонажи (282)
 - Мицу — Женщина средних лет, тёмные волосы с сединой у висков, осун… · `npc/mitsu` · в сцене
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru` · в сцене
+- Хару (сын Мицу) — Восьмилетний мальчик, истощённый, чешуевидные участки на бо… · `npc/haru_rivers_child_s20`
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi`
 - Старая змея святилища — Старая змея с потускневшей чешуёй. · `npc/river_shrine_elder_snake_s16`
 - Акамару — ниндзюкэн, напарник Кибы (на 1283, экзамен) · `npc/akamaru`
@@ -295,7 +296,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (139)
+## Вещи (140)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
@@ -380,6 +381,7 @@
 - `rain_drain_plan_copy_s17` · `items/rain_drain_plan_copy_s17`
 - `recipient6_airway_cast_followup` · `items/recipient6_airway_cast_followup`
 - `recipient6_airway_cast_sample` · `items/recipient6_airway_cast_sample`
+- `refuge_oxygen_kit_s20` · `items/refuge_oxygen_kit_s20`
 - `refuge_refrigerator_s20` · `items/refuge_refrigerator_s20`
 - `reika_1285_receipt_copy` · `items/reika_1285_receipt_copy`
 - `reika_direct_comm_plate` · `items/reika_direct_comm_plate`
