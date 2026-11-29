@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.147",
+  "cursor": "s20.text.148",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -581,6 +581,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s20.text.148:0": {
+      "aliases": [
+        "canon:s20.text.148:0",
+        "s20.148: Шики сообщает, что привык к постоянному комбинированному восприятию; мозг отсекает многое вне направленного внимания. Сэйна услышала описание интегрированных чувств Немеры"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.148:0",
+      "kind": "canon",
+      "label": "s20.148: Шики сообщает, что привык к постоянному комбинированному восприятию; мозг отсекает многое вне направленного внимания. Сэйна услышала описание интегрированных чувств Немеры",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.148"
       ]
     },
     "captive_guard": {
@@ -2943,7 +2959,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.147",
+          "seen": "s20.text.148",
           "state": "Завершил осмотр Сэйны, забрал дневник, ушёл к ужину."
         },
         {
@@ -2953,7 +2969,7 @@
       "sources": [
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s20.text.147"
+        "s20.text.148"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -19307,12 +19323,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.147",
+        "s20.text.148",
         "s20.text.142",
         "s20.text.143",
         "s20.text.144",
         "s20.text.145",
-        "s20.text.146"
+        "s20.text.146",
+        "s20.text.147"
       ]
     },
     "place:df76bfeb21c9ce15": {
@@ -22704,7 +22721,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.147",
+          "seen": "s20.text.148",
           "state": "Впервые прибыла в убежище Шики, видела Итачи без представления."
         },
         {
@@ -22714,7 +22731,7 @@
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s20.text.147"
+        "s20.text.148"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25880,5 +25897,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2068
+  "source_turns_indexed": 2069
 }
