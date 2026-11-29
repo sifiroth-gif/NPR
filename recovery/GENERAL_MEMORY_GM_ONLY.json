@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.168",
+  "cursor": "s20.text.169",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.168:0": {
+    "canon:s20.text.169:0": {
       "aliases": [
-        "canon:s20.text.168:0",
-        "s20.168: Йигу прямо сообщено о слиянии Шики с Немерой и природной энергией змей Рьючидо. По словам Йига, он наблюдал ранее людей, отдававших тела сущностям, принимавших их кровь и "
+        "canon:s20.text.169:0",
+        "s20.169: игрок требует обыгрывать хтоническую энергию и влияние в лавкрафтовском регистре (оговорка «хроническую»). При контакте с Йигом по согласию Шики впервые испытал нечакровый"
       ],
       "facts": [],
-      "id": "canon:s20.text.168:0",
+      "id": "canon:s20.text.169:0",
       "kind": "canon",
-      "label": "s20.168: Йигу прямо сообщено о слиянии Шики с Немерой и природной энергией змей Рьючидо. По словам Йига, он наблюдал ранее людей, отдававших тела сущностям, принимавших их кровь и ",
+      "label": "s20.169: игрок требует обыгрывать хтоническую энергию и влияние в лавкрафтовском регистре (оговорка «хроническую»). При контакте с Йигом по согласию Шики впервые испытал нечакровый",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.168"
+        "s20.text.169"
       ]
     },
     "captive_guard": {
@@ -17437,14 +17437,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.168",
+        "s20.text.169",
         "s20.text.161",
         "s20.text.162",
         "s20.text.163",
         "s20.text.164",
         "s20.text.165",
         "s20.text.166",
-        "s20.text.167"
+        "s20.text.167",
+        "s20.text.168"
       ]
     },
     "place:ba25e758716bfc5b": {
@@ -23756,7 +23757,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 161,
+      "mention_count": 162,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23764,13 +23765,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T13:59:00",
-          "excerpt": "ишь смерть, но не являешься мёртвым. Болезнь принадлежит тебе, но не пожирает тебя. Он медленно обошёл лекаря. Сирамэ следила за его движением, оставаясь неподалёку. Ни одна из местных змей не препятствовала его приближению. **Йиг:** — Нет. Ты ничего не носишь",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.165"
         },
         {
           "at": "0010-05-26T14:06:00",
@@ -23785,12 +23779,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.168"
+        },
+        {
+          "at": "0010-05-26T14:12:00",
+          "excerpt": "лся о стену. **Йиг:** — Невозможно… Один из подземных обитателей испуганно произнёс имя Отца. Тот не ответил. Сирамэ распрямила кольца своего тела и приблизилась к лестнице, откуда могла наблюдать за обоими существами. Йиг осмотрел собственную ладонь. На ней н",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.169"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.168",
+          "seen": "s20.text.169",
           "state": "Проникла на лестницу за завалом, остановилась при звуке голоса.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23798,7 +23799,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s20.text.168"
+        "s20.text.169"
       ]
     },
     "shiranami": {
@@ -23916,13 +23917,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.168",
+          "seen": "s20.text.169",
           "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
         }
       ],
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
-        "s20.text.168"
+        "s20.text.169"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25619,7 +25620,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.168",
+          "seen": "s20.text.169",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -25629,7 +25630,7 @@
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s20.text.168"
+        "s20.text.169"
       ]
     },
     "zhaba": {
@@ -26092,5 +26093,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2089
+  "source_turns_indexed": 2090
 }
