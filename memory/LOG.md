@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.013: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Итачи Учиха (`npc/itachi`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s21.text.012: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
 - s21.text.011: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Мугами Акихиро (`npc/akihiro`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), план сюжета
 - s21.text.010: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Кирисава Сэйна (`npc/seina`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_treatment_protocol_s20`, план сюжета
@@ -61,4 +62,3 @@
 - s20.text.138: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), вещь `shiki_seina_coin_s19`, поправки игрока: 1
 - s20.text.137: Сирамэ (`npc/shirame`), Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Итачи Учиха (`npc/itachi`), поправки игрока: 3
 - s20.text.136: Сирамэ (`npc/shirame`), поправки игрока: 1
-- s20.text.135: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
