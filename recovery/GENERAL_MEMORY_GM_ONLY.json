@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.177",
+  "cursor": "s20.text.178",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -592,20 +592,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s20.text.177:0": {
+    "canon:s20.text.178:0": {
       "aliases": [
-        "canon:s20.text.177:0",
-        "s20.177: Шики передал Мицу 50000 рё на дорогу и лечение Хару. Мицу намерена утром 27.05 взять записи лекаря, найти повозку и отправиться с сыном в Коноху. Отец остаётся исполнять д"
+        "canon:s20.text.178:0",
+        "s20.178: заказ трепростинила с устройством получен вечером 26.05 без доплаты; препарат не применён. Переход к метке склада Минаги успешно испытан. Итачи попросил Шики связаться с А"
       ],
       "facts": [],
-      "id": "canon:s20.text.177:0",
+      "id": "canon:s20.text.178:0",
       "kind": "canon",
-      "label": "s20.177: Шики передал Мицу 50000 рё на дорогу и лечение Хару. Мицу намерена утром 27.05 взять записи лекаря, найти повозку и отправиться с сыном в Коноху. Отец остаётся исполнять д",
+      "label": "s20.178: заказ трепростинила с устройством получен вечером 26.05 без доплаты; препарат не применён. Переход к метке склада Минаги успешно испытан. Итачи попросил Шики связаться с А",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.177"
+        "s20.text.178"
       ]
     },
     "captive_guard": {
@@ -2401,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 47,
+      "mention_count": 48,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2409,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T19:38:00",
-          "excerpt": "Я не знаю Хару. Я подумаю #по коммуникатору# Цунаде сама, есть минута? У меня тут что-то на манер проклятия древнего божества. Распространение прекращено, но что делать дальше, я ума не прил",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.175"
         },
         {
           "at": "0010-05-26T19:41:00",
@@ -2430,11 +2423,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.177"
+        },
+        {
+          "at": "0010-05-26T20:25:00",
+          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 26 мая 1287 года · 19:46–20:25</text> ### Страна Рек. Дом семьи Хару **Мугами Шики:** — Да уж, вы, видно, сильно ошарашены. Бывает, что люди добрые. Вы не спросили имя. Меня зовут Мугами Шики. Доброго вечера. **Мицу:** — Добр",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.178"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.177"
+          "seen": "s20.text.178"
         }
       ],
       "sources": [
@@ -2497,8 +2497,7 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)",
-        "haru_rivers_child_s20"
+        "Хару (сын Мицу)"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2513,15 +2512,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_child_s20.json",
-        "s20.text.177"
+        "recovery/cast/haru_rivers_child_s20.json"
       ]
     },
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья",
-        "haru_rivers_father_s20"
+        "Отец ребёнка из ущелья"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2536,8 +2533,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json",
-        "s20.text.177"
+        "recovery/cast/haru_rivers_father_s20.json"
       ]
     },
     "haru_travel_funds_s20": {
@@ -3044,12 +3040,17 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.158",
-          "state": "Третий цикл восстановительных процедур 26.05 завершён, дыхательная функция постепенно улучшается; васкулит и фиброз остаются, индукция ещё не начата. Остался в убежище."
+          "seen": "s20.text.178",
+          "state": "В жилой части убежища, читает; попросил Шики связаться с Аодой."
+        },
+        {
+          "state": "В жилой части убежища, читает; попросил Шики связаться с Аодой."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s20.text.178"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -6078,7 +6079,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6086,13 +6087,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-26T19:35:00",
-          "excerpt": "спокойно. После краткого осмотра местный лекарь разрешил мальчику вернуться домой под наблюдение родителей. Мицу встретила сына на пороге. Она обняла его, не обращая внимания на сохранившуюся чешую. Несколько мгновений женщина держала ребёнка молча, прижавшись",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.174"
         },
         {
           "at": "0010-05-26T19:41:00",
@@ -6107,11 +6101,18 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.177"
+        },
+        {
+          "at": "0010-05-26T20:25:00",
+          "excerpt": "ьно ошарашены. Бывает, что люди добрые. Вы не спросили имя. Меня зовут Мугами Шики. Доброго вечера. **Мицу:** — Доброго вечера, Мугами-сама. Мы этого не забудем. Хару улыбнулся. Его отец ещё раз поклонился, уже не пытаясь подобрать подходящие слова благодарнос",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.178"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.177",
+          "seen": "s20.text.178",
           "state": "Задремала на стуле рядом с сыном."
         },
         {
@@ -6121,7 +6122,7 @@
       "sources": [
         "recovery/cast/mitsu.json",
         "recovery/HOT.json",
-        "s20.text.177"
+        "s20.text.178"
       ]
     },
     "miura_tomo": {
@@ -6933,7 +6934,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.177"
+          "seen": "s20.text.178"
         },
         {
           "role": "по подписи в сцене"
@@ -7507,10 +7508,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.177",
         "s20.text.174",
         "s20.text.175",
-        "s20.text.176"
+        "s20.text.176",
+        "s20.text.177"
       ]
     },
     "place:05fe7ba0295f8ea0": {
@@ -15745,6 +15746,24 @@
         "s10.text.057"
       ]
     },
+    "place:9bd2f960c7d27280": {
+      "aliases": [
+        "place:9bd2f960c7d27280",
+        "Страна Рек, убежище Шики",
+        "Страна Рек",
+        "убежище Шики"
+      ],
+      "facts": [],
+      "id": "place:9bd2f960c7d27280",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.178"
+      ]
+    },
     "place:9c5db58e22d7f1b5": {
       "aliases": [
         "place:9c5db58e22d7f1b5",
@@ -22976,12 +22995,17 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.158",
+          "seen": "s20.text.178",
+          "state": "Вернулась в свой кабинет после визита в убежище."
+        },
+        {
           "state": "Вернулась в свой кабинет после визита в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "recovery/HOT.json",
+        "s20.text.178"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -23510,11 +23534,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.127"
+          "since": "s20.text.127",
+          "turn": "s20.text.178"
         }
       ],
       "sources": [
-        "s20.text.127"
+        "s20.text.178"
       ]
     },
     "shiki_nail_sample_1287": {
@@ -23882,7 +23907,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 169,
+      "mention_count": 170,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23890,13 +23915,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T19:35:00",
-          "excerpt": "ль короткого наблюдения было недостаточно, чтобы окончательно подтвердить прекращение морфологических изменений. Сирамэ расположилась возле порога. Хару заметил её и впервые самостоятельно протянул руку в сторону змеи. Мать хотела остановить его, но воздержала",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.174"
         },
         {
           "at": "0010-05-26T19:38:00",
@@ -23911,6 +23929,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.177"
+        },
+        {
+          "at": "0010-05-26T20:25:00",
+          "excerpt": "подобрать подходящие слова благодарности. Пространственная формула Хирайшина перенесла Шики в убежище. Сирамэ, находившаяся рядом, вернулась вместе с ним. ### Нижний Сиран. Чёрный рынок Второй перенос привёл Шики к каменной колонне приёмного склада Минаги. Про",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.178"
         }
       ],
       "projections": [
@@ -23923,8 +23948,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s20.text.177"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -25198,11 +25222,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s20.text.054"
+          "since": "s20.text.054",
+          "turn": "s20.text.178"
         }
       ],
       "sources": [
-        "s20.text.054"
+        "s20.text.178"
       ]
     },
     "tsunade": {
@@ -25247,7 +25272,7 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.177",
+          "seen": "s20.text.178",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         },
         {
@@ -25256,8 +25281,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s20.text.177"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26119,7 +26143,7 @@
     },
     {
       "from": "treprostinil_order_s20",
-      "source": "s20.text.054",
+      "source": "s20.text.178",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26168,7 +26192,7 @@
     },
     {
       "from": "shiki_minagi_marker_s20",
-      "source": "s20.text.127",
+      "source": "s20.text.178",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26217,5 +26241,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2098
+  "source_turns_indexed": 2099
 }
