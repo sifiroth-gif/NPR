@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.123",
+  "cursor": "s19.text.124",
   "entities": {
     "akatsuki": {
       "aliases": [
@@ -576,20 +576,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.123:0": {
+    "canon:s19.text.124:0": {
       "aliases": [
-        "canon:s19.text.123:0",
-        "s19.123: Шики временно не берёт Коюки с собой из-за опасности, просил Сирамэ сообщить ей при встрече. Сирамэ согласилась, коснулась голой кисти без вреда, самостоятельно вернулась "
+        "canon:s19.text.124:0",
+        "s19.124: прогулка 14:47–17:40 без обнаруженных препятствий. Шики возле родительского дома, не вошёл. Письмо Аки не вскрыто. Коюки в Рьючидо, доставка посланий Сирамэ и Аодой не под"
       ],
       "facts": [],
-      "id": "canon:s19.text.123:0",
+      "id": "canon:s19.text.124:0",
       "kind": "canon",
-      "label": "s19.123: Шики временно не берёт Коюки с собой из-за опасности, просил Сирамэ сообщить ей при встрече. Сирамэ согласилась, коснулась голой кисти без вреда, самостоятельно вернулась ",
+      "label": "s19.124: прогулка 14:47–17:40 без обнаруженных препятствий. Шики возле родительского дома, не вошёл. Письмо Аки не вскрыто. Коюки в Рьючидо, доставка посланий Сирамэ и Аодой не под",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.123"
+        "s19.text.124"
       ]
     },
     "captive_guard": {
@@ -11782,14 +11782,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.123",
         "s19.text.116",
         "s19.text.117",
         "s19.text.118",
         "s19.text.119",
         "s19.text.120",
         "s19.text.121",
-        "s19.text.122"
+        "s19.text.122",
+        "s19.text.123"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -14086,6 +14086,24 @@
       "sources": [
         "s08.text.026",
         "s08.text.027"
+      ]
+    },
+    "place:8a0b07ac0c84c5e5": {
+      "aliases": [
+        "place:8a0b07ac0c84c5e5",
+        "Конохагакуре, жилой квартал неподалёку от родительского дома",
+        "Конохагакуре",
+        "жилой квартал неподалёку от родительского дома"
+      ],
+      "facts": [],
+      "id": "place:8a0b07ac0c84c5e5",
+      "kind": "place",
+      "label": "Конохагакуре, жилой квартал неподалёку от родительского дома",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s19.text.124"
       ]
     },
     "place:8a8e066cba5f074c": {
@@ -22740,8 +22758,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s19.text.123"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -24945,5 +24962,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1918
+  "source_turns_indexed": 1919
 }
