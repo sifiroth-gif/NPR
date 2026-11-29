@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.062",
+  "cursor": "s20.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -602,22 +602,6 @@
       ],
       "sources": [
         "s09.text.075"
-      ]
-    },
-    "canon:s20.text.062:0": {
-      "aliases": [
-        "canon:s20.text.062:0",
-        "s20.062: Коюки добровольно прибыла по призыву Шики, подтвердила получение предупреждения от Сирамэ s19.123. Обнаружила незнакомый человеческий запах, но ещё не знает, что гость Ита"
-      ],
-      "facts": [],
-      "id": "canon:s20.text.062:0",
-      "kind": "canon",
-      "label": "s20.062: Коюки добровольно прибыла по призыву Шики, подтвердила получение предупреждения от Сирамэ s19.123. Обнаружила незнакомый человеческий запах, но ещё не знает, что гость Ита",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s20.text.062"
       ]
     },
     "captive_guard": {
@@ -2926,16 +2910,12 @@
       ],
       "projections": [
         {
-          "seen": "s20.text.062",
-          "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
-        },
-        {
+          "seen": "s20.text.063",
           "state": "Направился отдыхать, эмоциональное напряжение уменьшилось; краткий сухой кашель после смеха без крови."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_medicine_s20": {
@@ -13213,6 +13193,24 @@
         "s02.text.153"
       ]
     },
+    "place:74a2d2e66325932b": {
+      "aliases": [
+        "place:74a2d2e66325932b",
+        "Страна Рек, убежище Шики, спальня",
+        "Страна Рек",
+        "убежище Шики"
+      ],
+      "facts": [],
+      "id": "place:74a2d2e66325932b",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, спальня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.063"
+      ]
+    },
     "place:75ebd6ee01dbbcd8": {
       "aliases": [
         "place:75ebd6ee01dbbcd8",
@@ -13938,8 +13936,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.062",
-        "s20.text.061"
+        "s20.text.061",
+        "s20.text.062"
       ]
     },
     "place:80b8defee89e09eb": {
@@ -24807,7 +24805,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -24815,13 +24813,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-20T19:07:00",
-          "excerpt": "и остановился возле окна гостиной. Сквозь стекло был виден его тёмный силуэт. Первый посетитель заметил отсутствие Коюки. Он окинул комнату быстрым взглядом, после чего вновь обратился к Шики. **Неизвестный:** — Начальник отдела хотел бы поговорить с вами личн",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.162"
         },
         {
           "at": "0010-05-22T14:47:00",
@@ -24836,21 +24827,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.062"
+        },
+        {
+          "at": "0010-05-24T00:04:00",
+          "excerpt": "Рек. Убежище Мугами Шики **Мугами Шики:** — Да. И думаю, к утру прибудут ещё четверо. Шики протянул Коюки руку. Белая змейка переползла на его предплечье, обвилась вокруг запястья и устроила голову между большим и указательным пальцами. **Мугами Шики:** — Один",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.063"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.062",
-          "state": "Прибыла по добровольному призыву, на плече Шики."
+          "seen": "s20.text.063",
+          "state": "В спальне Шики, свернулась на кровати."
         },
         {
-          "state": "Прибыла по добровольному призыву, на плече Шики."
+          "state": "В спальне Шики, свернулась на кровати."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s20.text.062"
+        "s20.text.063"
       ]
     },
     "white_snake_sage": {
@@ -25455,5 +25453,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1985
+  "source_turns_indexed": 1986
 }
