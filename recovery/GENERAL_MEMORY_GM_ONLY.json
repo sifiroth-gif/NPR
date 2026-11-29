@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s20.text.171",
+  "cursor": "s20.text.172",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -590,6 +590,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s20.text.172:0": {
+      "aliases": [
+        "canon:s20.text.172:0",
+        "s20.172: 26.05 у Хару после согревания и ухода стабильное наблюдаемое состояние; новые участки чешуи вдоль позвоночника и предплечий без видимого некроза, ночное бодрствование и от"
+      ],
+      "facts": [],
+      "id": "canon:s20.text.172:0",
+      "kind": "canon",
+      "label": "s20.172: 26.05 у Хару после согревания и ухода стабильное наблюдаемое состояние; новые участки чешуи вдоль позвоночника и предплечий без видимого некроза, ночное бодрствование и от",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.172"
       ]
     },
     "captive_guard": {
@@ -2385,7 +2401,7 @@
       "id": "haru",
       "kind": "npc",
       "label": "Хару",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-07-02T13:01:00",
@@ -2393,13 +2409,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.051"
-        },
-        {
-          "at": "0010-05-26T14:02:00",
-          "excerpt": "еделил долг отца: охрана мест размножения и предотвращение убийства змей до конца осени. Отделил этот долг от решения Хару, обещал остановить изменение при его собственном желании. Спросил Шики о его выборе.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.166"
         },
         {
           "at": "0010-05-26T14:15:00",
@@ -2414,15 +2423,23 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.171"
+        },
+        {
+          "at": "0010-05-26T14:55:00",
+          "excerpt": "к не так уж и долго. Путь до деревни занял немногим более получаса. Местный лекарь по-прежнему держал Хару под наблюдением. Мальчик уже самостоятельно передвигался по комнате и сидел возле окна, рассматривая улицу. Увидев Шики, он заметно оживился. **Хару:** —",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.172"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.102"
+          "seen": "s20.text.172"
         }
       ],
       "sources": [
-        "recovery/cast/haru.json"
+        "recovery/cast/haru.json",
+        "recovery/HOT.json"
       ]
     },
     "haru_brother_jun": {
@@ -2480,7 +2497,8 @@
     "haru_rivers_child_s20": {
       "aliases": [
         "haru rivers child s20",
-        "Хару (сын Мицу)"
+        "Хару (сын Мицу)",
+        "haru_rivers_child_s20"
       ],
       "facts": [],
       "id": "haru_rivers_child_s20",
@@ -2490,18 +2508,20 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.162",
-          "state": "Спит, температура 36,4 °C, дыхание ровное, инфузия завершена; чешуевидные участки сохраняются."
+          "seen": "s20.text.172",
+          "state": "Ходит самостоятельно, гемодинамически стабилен по наблюдаемым признакам. Чешуя распространилась на спину и предплечья. Просит объяснения."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_child_s20.json"
+        "recovery/cast/haru_rivers_child_s20.json",
+        "s20.text.172"
       ]
     },
     "haru_rivers_father_s20": {
       "aliases": [
         "haru rivers father s20",
-        "Отец ребёнка из ущелья"
+        "Отец ребёнка из ущелья",
+        "haru_rivers_father_s20"
       ],
       "facts": [],
       "id": "haru_rivers_father_s20",
@@ -2511,12 +2531,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.160",
+          "seen": "s20.text.172",
           "state": "Ушёл домой за вещами для ночлега."
         }
       ],
       "sources": [
-        "recovery/cast/haru_rivers_father_s20.json"
+        "recovery/cast/haru_rivers_father_s20.json",
+        "s20.text.172"
       ]
     },
     "hiashi": {
@@ -6036,7 +6057,7 @@
       "id": "mitsu",
       "kind": "npc",
       "label": "Мицу",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-05-24T17:57:00",
@@ -6044,13 +6065,6 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.086"
-        },
-        {
-          "at": "0010-05-24T21:17:00",
-          "excerpt": "убже. Хару смог самостоятельно выпить немного тёплой воды. Выраженной мышечной дрожи больше не наблюдалось. Мицу принесла из дома чистую одежду и небольшой горшочек рисового отвара. Лекарь разрешил дать мальчику несколько ложек. Тот ел медленно, время от време",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.101"
         },
         {
           "at": "0010-05-24T23:46:00",
@@ -6065,16 +6079,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.103"
+        },
+        {
+          "at": "0010-05-26T14:55:00",
+          "excerpt": "нормальное кровоснабжение и собственная чакровая сеть мальчика. Признаков разрушения тканей не наблюдалось. Мицу сидела рядом. Тёмные волосы с проседью были небрежно собраны на затылке. Заметив Сирамэ, женщина придвинула стул ближе к сыну. **Мицу:** — Доктор, ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.172"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.160",
+          "seen": "s20.text.172",
+          "state": "Задремала на стуле рядом с сыном."
+        },
+        {
           "state": "Задремала на стуле рядом с сыном."
         }
       ],
       "sources": [
-        "recovery/cast/mitsu.json"
+        "recovery/cast/mitsu.json",
+        "recovery/HOT.json",
+        "s20.text.172"
       ]
     },
     "miura_tomo": {
@@ -8128,6 +8154,24 @@
       "sources": [
         "s10.text.042",
         "s10.text.056"
+      ]
+    },
+    "place:1616b1a4be54043d": {
+      "aliases": [
+        "place:1616b1a4be54043d",
+        "Страна Рек, кабинет лекаря предгорной деревни",
+        "Страна Рек",
+        "кабинет лекаря предгорной деревни"
+      ],
+      "facts": [],
+      "id": "place:1616b1a4be54043d",
+      "kind": "place",
+      "label": "Страна Рек, кабинет лекаря предгорной деревни",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s20.text.172"
       ]
     },
     "place:1644599f7ff5c658": {
@@ -19859,10 +19903,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s20.text.171",
         "s20.text.158",
         "s20.text.159",
-        "s20.text.160"
+        "s20.text.160",
+        "s20.text.171"
       ]
     },
     "place:e5c79e312d4dffac": {
@@ -23743,7 +23787,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 164,
+      "mention_count": 165,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -23751,13 +23795,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-26T14:12:00",
-          "excerpt": "лся о стену. **Йиг:** — Невозможно… Один из подземных обитателей испуганно произнёс имя Отца. Тот не ответил. Сирамэ распрямила кольца своего тела и приблизилась к лестнице, откуда могла наблюдать за обоими существами. Йиг осмотрел собственную ладонь. На ней н",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.169"
         },
         {
           "at": "0010-05-26T14:15:00",
@@ -23772,12 +23809,19 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.171"
+        },
+        {
+          "at": "0010-05-26T14:55:00",
+          "excerpt": "каней не наблюдалось. Мицу сидела рядом. Тёмные волосы с проседью были небрежно собраны на затылке. Заметив Сирамэ, женщина придвинула стул ближе к сыну. **Мицу:** — Доктор, он почти не спит ночью. А вчера попросил открыть окно, хотя на улице было холодно. На ",
+          "source": "archive/session-020-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s20.text.172"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s20.text.171",
+          "seen": "s20.text.172",
           "state": "Вышла самостоятельно, предложила сопровождение к Хару.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -23791,7 +23835,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s20.text.171"
+        "s20.text.172"
       ]
     },
     "shiranami": {
@@ -23930,17 +23974,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.171",
-          "state": "Завершила подношение и ушла по лесной тропе."
-        },
-        {
+          "seen": "s20.text.172",
           "state": "Завершила подношение и ушла по лесной тропе."
         }
       ],
       "sources": [
         "recovery/cast/shrine_elder_visitor_s20.json",
-        "recovery/HOT.json",
-        "s20.text.171"
+        "s20.text.172"
       ]
     },
     "shrine_hiraishin_coin_s20": {
@@ -25617,7 +25657,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.171",
+          "seen": "s20.text.172",
           "state": "Разговаривает с Шики у кладок."
         },
         {
@@ -26089,5 +26129,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2092
+  "source_turns_indexed": 2093
 }
