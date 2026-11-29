@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s19.text.131",
+  "cursor": "s19.text.132",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -625,20 +625,20 @@
         "s09.text.067"
       ]
     },
-    "canon:s19.text.131:0": {
+    "canon:s19.text.132:0": {
       "aliases": [
-        "canon:s19.text.131:0",
-        "s19.131: Орочимару услышал от Шики название Сангэнган и заявленные три составляющих, Тенсейган как подозрение; способ получения, донорство и эксперимент Хиаши не раскрыты. По слова"
+        "canon:s19.text.132:0",
+        "s19.132: Шики раскрыл Орочимару личную цель разговора с Итачи: мотив уничтожения Учиха и возможная связь с Данзо, исходя из обнаруженных глаз (предшествующая сенсорика s16.113–115,"
       ],
       "facts": [],
-      "id": "canon:s19.text.131:0",
+      "id": "canon:s19.text.132:0",
       "kind": "canon",
-      "label": "s19.131: Орочимару услышал от Шики название Сангэнган и заявленные три составляющих, Тенсейган как подозрение; способ получения, донорство и эксперимент Хиаши не раскрыты. По слова",
+      "label": "s19.132: Шики раскрыл Орочимару личную цель разговора с Итачи: мотив уничтожения Учиха и возможная связь с Данзо, исходя из обнаруженных глаз (предшествующая сенсорика s16.113–115,",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.131"
+        "s19.text.132"
       ]
     },
     "captive_guard": {
@@ -982,8 +982,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "s19.text.131"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -6541,7 +6540,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 252,
+      "mention_count": 253,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6549,13 +6548,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-22T14:42:00",
-          "excerpt": "а и повернулась к Аоде. **Сирамэ:** — Они знакомы давно. Я сама видела, как Саске приходил к нему в убежище Орочимару. Аода слегка приподнял голову над землёй. Он посмотрел на Сирамэ, затем снова на Шики. Его первоначальная сдержанность постепенно уступала вни",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.121"
         },
         {
           "at": "0010-05-23T09:15:15",
@@ -6570,11 +6562,18 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.131"
+        },
+        {
+          "at": "0010-05-23T09:22:00",
+          "excerpt": "xt color=\"secondary\" size=\"xs\">Воскресенье, 23 мая 1287 года · 09:22</text> ### Страна Рек. Убежище Орочимару **Мугами Шики:** — Данзо Шимура. В его тело встроены глаза. Много глаз. И что-то подсказывает мне, что это не Бьякуган и не Риннеган. Вариантов остаёт",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.132"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.131",
+          "seen": "s19.text.132",
           "state": "Принял лекарство; частичная временная компенсация ухудшения, причина не устранена."
         },
         {
@@ -6584,7 +6583,7 @@
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s19.text.131"
+        "s19.text.132"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -13862,7 +13861,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s19.text.131",
+        "s19.text.132",
         "s17.text.093",
         "s17.text.094",
         "s17.text.095",
@@ -13877,7 +13876,8 @@
         "s17.text.117",
         "s17.text.118",
         "s17.text.119",
-        "s19.text.130"
+        "s19.text.130",
+        "s19.text.131"
       ]
     },
     "place:810392b04745def4": {
@@ -25188,5 +25188,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 1926
+  "source_turns_indexed": 1927
 }
