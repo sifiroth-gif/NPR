@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.152",
+  "cursor": "s22.text.153",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.152:0": {
+    "canon:s22.text.153:0": {
       "aliases": [
-        "canon:s22.text.152:0",
-        "s22.text.152: Прямая воля игрока сохранить оговорку s22.149 как реальное игровое событие отменяет именно реткон фамилии s22.150–151. Карин никогда лично не встречала Сэйну и Шики п"
+        "canon:s22.text.153:0",
+        "s22.text.153: 29.09 Шики привёл Сэйну, Карин добровольно показала документ и назвала пациентку своей матерью. Сэйна лично подтвердила авторство ходатайства и отказ по потребностям "
       ],
       "facts": [],
-      "id": "canon:s22.text.152:0",
+      "id": "canon:s22.text.153:0",
       "kind": "canon",
-      "label": "s22.text.152: Прямая воля игрока сохранить оговорку s22.149 как реальное игровое событие отменяет именно реткон фамилии s22.150–151. Карин никогда лично не встречала Сэйну и Шики п",
+      "label": "s22.text.153: 29.09 Шики привёл Сэйну, Карин добровольно показала документ и назвала пациентку своей матерью. Сэйна лично подтвердила авторство ходатайства и отказ по потребностям ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.152"
+        "s22.text.153"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 244,
+      "mention_count": 245,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-09-06T14:10:00",
-          "excerpt": "Дальше и тренировки и лечение Итачи и обучение Карин 26 августа — 6 сентября 1287 года. Страна Рек. Убежище Шики. Начался период размеренной исследовательской и медицинской работы. Утром Шики занимался Итачи",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.147"
         },
         {
           "at": "0010-09-28T18:40:00",
@@ -3107,6 +3100,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.149"
+        },
+        {
+          "at": "0010-10-03T07:46:00",
+          "excerpt": "дома пожелтели листья. Саске закончил ремонт веранды, заменил повреждённые доски и привёл в порядок хозяйственную постройку. Итачи сидел у открытого окна с книгой. Он всё ещё оставался худощавым, но исчезла прежняя болезненная истощённость. Дыхание стало свобо",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.153"
         }
       ],
       "projections": [
@@ -3118,8 +3118,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s22.text.152"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3551,7 +3550,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 85,
+      "mention_count": 86,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3559,13 +3558,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-11T18:31:00",
-          "excerpt": "нный пол. Циркуляция прекратилась. Центральный узел распался, оставив после себя бесформенный кусок земли. Джуго подобрал его. Теперь в нём не было ничего необычного, кроме нескольких глубоких полостей, оставшихся на месте бывших чакропроводящих контуров. **Дж",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.145"
         },
         {
           "at": "0010-08-25T16:40:00",
@@ -3580,6 +3572,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.148"
+        },
+        {
+          "at": "0010-10-03T07:46:00",
+          "excerpt": "еперь называет себя драконом. Она недовольно шевельнула хвостом. **Сирамэ:** — Хотя мне кажется, он слишком много значения придаёт этому слову. Джуго продолжал собственное обучение. Его успехи были менее впечатляющими, но достигались без насильственного измене",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.153"
         }
       ],
       "projections": [
@@ -4005,7 +4004,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4013,13 +4012,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-09-28T18:44:00",
-          "excerpt": "ентября 1287 года · 18:44</text> **Мугами Шики:** — Карин, знаешь Сэйну? Карин отложила карандаш. **Карин Узумаки:** — Нет, лично не знакома. Ты ведь говоришь о враче из Кусагакуре? При упоминании родной деревни её плечи слегка напряглись. Девушка машинально п",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.150"
         },
         {
           "at": "0010-09-28T18:44:00",
@@ -4034,36 +4026,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.152"
+        },
+        {
+          "at": "0010-10-03T07:46:00",
+          "excerpt": "тишина. Сангэнган различал у обеих женщин учащённое сердцебиение. Сэйна сжала губы; Карин смотрела на её руки. **Карин Узумаки:** — Она была моей матерью. Наставница медленно подняла голову. Остаток вечера они провели вместе. Сэйна рассказала всё, что могла вс",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.153"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.152",
-          "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
-        },
-        {
+          "seen": "s22.text.153",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s22.text.152"
-      ]
-    },
-    "karin_mother_transfer_request_s22": {
-      "aliases": [
-        "karin mother transfer request s22"
-      ],
-      "facts": [],
-      "id": "karin_mother_transfer_request_s22",
-      "kind": "item",
-      "label": "karin mother transfer request s22",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.152"
+        "s22.text.153"
       ]
     },
     "kase": {
@@ -14797,6 +14777,25 @@
         "s01.text.073"
       ]
     },
+    "place:79fb2ba17ca346f4": {
+      "aliases": [
+        "place:79fb2ba17ca346f4",
+        "Страна Рек, святилище Отца змей, подземный проход",
+        "Страна Рек",
+        "святилище Отца змей",
+        "подземный проход"
+      ],
+      "facts": [],
+      "id": "place:79fb2ba17ca346f4",
+      "kind": "place",
+      "label": "Страна Рек, святилище Отца змей, подземный проход",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.153"
+      ]
+    },
     "place:7a057e7b1a4e0eb6": {
       "aliases": [
         "place:7a057e7b1a4e0eb6",
@@ -16656,7 +16655,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.152",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
@@ -16667,7 +16665,8 @@
         "s22.text.148",
         "s22.text.149",
         "s22.text.150",
-        "s22.text.151"
+        "s22.text.151",
+        "s22.text.152"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -24168,12 +24167,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.148",
+          "seen": "s22.text.153",
           "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s22.text.153"
       ]
     },
     "sayu": {
@@ -24238,7 +24238,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 52,
+      "mention_count": 53,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -24246,13 +24246,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-05-30T10:00:00",
-          "excerpt": "### Страна Рек. Убежище Шики **Мугами Шики:** — Стабильно. Первый этап лечения начат. И спасибо. **Кирисава Сэйна:** — Хорошо. Тогда следи за ним. И сам не забывай отдыхать. Связь прервалась. Из кухни уже доносился стук ножа о разделочную доску. Итачи готовил ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.007"
         },
         {
           "at": "0010-05-31T13:20:00",
@@ -24267,16 +24260,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.152"
+        },
+        {
+          "at": "0010-10-03T07:46:00",
+          "excerpt": "а регистрационный номер, затем приблизила бумагу к свету. Карин стояла напротив, не произнося ни слова. **Кирисава Сэйна:** — Я помню это ходатайство. Его составляла я. Карин вздрогнула. Сэйна положила документ на стол. **Кирисава Сэйна:** — Мне рассказывали о",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.153"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.010",
+          "seen": "s22.text.153",
           "state": "Сообщила Шики о согласованном возврате авакопана без оплаты."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "s22.text.153"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25103,7 +25104,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 252,
+      "mention_count": 253,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25111,13 +25112,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-09-28T18:40:00",
-          "excerpt": ". На столе лежали медицинский журнал Итачи, записи исследований Чёрного Генезиса и календарь предстоящих процедур. Сирамэ устроилась неподалёку, свернувшись несколькими широкими кольцами. За прошедший месяц она неоднократно наблюдала за тренировками Шики, одна",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.148"
         },
         {
           "at": "0010-09-28T18:43:00",
@@ -25132,12 +25126,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.152"
+        },
+        {
+          "at": "0010-10-03T07:46:00",
+          "excerpt": "**Учиха Итачи:** — Поэтому не беспокойся о нас. У тебя ведь тоже есть собственная жизнь. --- ## II. Последние вести 2 октября 1287 года. Сирамэ принесла известия из Рьючидо. По словам змей, наблюдавших обучение Кабуто, тот наконец достиг устойчивого состояния ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.153"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.152",
+          "seen": "s22.text.153",
           "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25145,7 +25146,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s22.text.152"
+        "s22.text.153"
       ]
     },
     "shiranami": {
@@ -27086,12 +27087,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s22.text.099",
+          "seen": "s22.text.153",
+          "state": "Предложил Шики прийти в начале октября; предварительно проверить возможность обратного перемещения. Ушёл во внутреннее святилище."
+        },
+        {
           "state": "Предложил Шики прийти в начале октября; предварительно проверить возможность обратного перемещения. Ушёл во внутреннее святилище."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -27533,5 +27538,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2333
+  "source_turns_indexed": 2334
 }
