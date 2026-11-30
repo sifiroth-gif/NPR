@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.040",
+  "cursor": "s22.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.040:0": {
+    "canon:s22.text.041:0": {
       "aliases": [
-        "canon:s22.text.040:0",
-        "s22.text.040: Шики допустил самостоятельную жизнь Итачи теоретически, рекомендовал закончить основное лечение в убежище; решение оставил братьям. Итачи добровольно согласился остат"
+        "canon:s22.text.041:0",
+        "s22.text.041: Шики сообщил Итачи, Саске и Карин, что человек, помогавший с убежищем, отказался от предложения 5 млн рё за информацию о Шики и хранит основную часть его денег. Имя, "
       ],
       "facts": [],
-      "id": "canon:s22.text.040:0",
+      "id": "canon:s22.text.041:0",
       "kind": "canon",
-      "label": "s22.text.040: Шики допустил самостоятельную жизнь Итачи теоретически, рекомендовал закончить основное лечение в убежище; решение оставил братьям. Итачи добровольно согласился остат",
+      "label": "s22.text.041: Шики сообщил Итачи, Саске и Карин, что человек, помогавший с убежищем, отказался от предложения 5 млн рё за информацию о Шики и хранит основную часть его денег. Имя, ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.040"
+        "s22.text.041"
       ]
     },
     "captive_guard": {
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 190,
+      "mention_count": 191,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-11T13:34:00",
-          "excerpt": "ла о дерево. Сангэнган различал Саске, упражнявшегося с мечом, и Карин, сидевшую неподалёку с раскрытой тетрадью. Итачи находился в гостиной. Его длинные чёрные волосы были собраны, рукава подаренной Шики одежды закатаны до локтей. Он перебирал записи о собств",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.038"
         },
         {
           "at": "0010-07-11T13:38:00",
@@ -3129,11 +3122,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.040"
+        },
+        {
+          "at": "0010-07-11T13:44:00",
+          "excerpt": ", сидевший рядом, заметно приподнял брови, но расспрашивать о размере состояния своего знакомого не стал. Итачи отодвинул чашку. Услышанная сумма, судя по выражению его лица, произвела на него меньшее впечатление, чем вторая часть сказанного. **Итачи Учиха:** ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.041"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.040",
+          "seen": "s22.text.041",
           "state": "Согласился остаться до завершения основного этапа лечения, хочет впоследствии обычный дом с окнами и садом; спрашивает о надёжности контакта."
         },
         {
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.040"
+        "s22.text.041"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -4104,7 +4104,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.040",
+          "seen": "s22.text.041",
           "state": "Передала устно результат наблюдения, ушла из медкабинета."
         },
         {
@@ -4113,7 +4113,8 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.041"
       ]
     },
     "kase": {
@@ -19993,7 +19994,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.040",
+        "s22.text.041",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20001,7 +20002,8 @@
         "s22.text.004",
         "s22.text.005",
         "s22.text.038",
-        "s22.text.039"
+        "s22.text.039",
+        "s22.text.040"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23713,7 +23715,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.040",
+          "seen": "s22.text.041",
           "state": "В гостиной после тренировки, намерен найти жильё с Итачи, не хочет возвращаться в Коноху при сохраняющемся влиянии Данзо."
         },
         {
@@ -23723,7 +23725,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.040"
+        "s22.text.041"
       ]
     },
     "sayu": {
@@ -27047,5 +27049,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2224
+  "source_turns_indexed": 2225
 }
