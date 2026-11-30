@@ -1078,6 +1078,30 @@ OBSOLETE_CHECKS = ("review.sources must refer", "missing earliest/latest prior N
                    "source-sensitive scene must provide review.sources", "requires source-bound novelty_contrast")
 
 
+def _acknowledge_closed_checks(state_dir, hot):
+    """Apply exact, sourced keeper dispositions only to the closed cursor.
+    
+    Historical diagnostics remain in the curated record and Git. Never clear
+    unrelated warnings, errors, or a later session's checks.
+    """
+    handoff = hot.get("handoff") or {}
+    cursor = (hot.get("cursor") or {}).get("id")
+    if handoff.get("last_turn") != cursor or not handoff.get("closed"):
+        return
+    path = Path(state_dir) / "memory/_curated/check_resolutions.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    if data.get("cursor") != cursor or data.get("closed_session") != handoff.get("closed"):
+        return
+    dispositions = {(row.get("kind"), row.get("text")) for row in data.get("checks", [])
+                    if isinstance(row, dict) and row.get("reason") and row.get("source")}
+    hot["_checks"] = [c for c in hot.get("_checks", [])
+                      if not (c.get("turn") == cursor
+                              and (c.get("kind"), c.get("text")) in dispositions)]
+
+
 def _tidy_checks(hot):
     """Повтор одного замечания — одна строка; старше трёх ходов — уходит из CHECKS."""
     cursor = hot.get("cursor") or {}
@@ -1624,6 +1648,7 @@ def fold(state_dir):
         aged["by_request"] = 1
     if aged:
         hot.setdefault("fold", {})["aged"] = aged
+    _acknowledge_closed_checks(state_dir, hot)
     _tidy_checks(hot)
     mark("turns")
     # Wiki, brief and NEXT must all consume the same accepted ledger revision.

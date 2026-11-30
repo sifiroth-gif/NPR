@@ -467,7 +467,7 @@ def age_of(entry, day):
         return low, (f"{low} (род. между {born:%d.%m} и {before:%d.%m}.{born.year}; {low + 1} — в этот промежуток, "
                      f"день не задан — спроси игрока)")
     turn = born.replace(year=day.year)
-    if turn < day:
+    if turn <= day:
         turn = born.replace(year=day.year + 1)
     note = f"{low} ({birth}; {low + 1} — с {turn:%d.%m}.{turn.year})"
     if entry.get("derived"):

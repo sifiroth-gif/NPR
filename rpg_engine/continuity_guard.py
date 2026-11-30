@@ -199,6 +199,11 @@ def _stem(word):
 def player_speech(text):
     """Прямая речь игрока без действий в #…#, скобок и обращений «Мастеру:»."""
     text = OOC.sub(" ", text or "")
+    # Explicit table-level pacing reminders are not spoken by the character.
+    # Keep mixed inputs with action delimiters or explicit quoted speech conservative.
+    if not any(mark in text for mark in ("#", "«", "»", "\"", "—", "–", "\n")) and re.match(
+            r"^\s*(?:(?:и\s+)?снова\s+)?(?:дальше\s+)?по игре\b.*\bне забывай\b", text, re.I):
+        return ""
     return ACTION.sub(" ", text)
 
 
