@@ -1,24 +1,28 @@
 {
   "current_focus": [
-    "shirame",
+    "itachi",
+    "sasuke",
     "western_nest_young_courier",
-    "place:a5d8c7b9a0b4e14d",
-    "evt_2377d120f7cd4c8b37c3",
-    "tsunade"
+    "place:d89123da3cc7a7a2",
+    "fukasaku",
+    "jugo",
+    "itachi_remission_plan_s22",
+    "itachi_shinobi_clothes_order_s21",
+    "kisame_contact_note_s22"
   ],
-  "cursor": "s22.text.128",
+  "cursor": "s22.text.129",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1731,
-  "index_entities": 1078,
-  "index_source_records": 2309,
-  "indexed_cursor": "s22.text.128",
+  "focus_bytes": 5272,
+  "index_entities": 1079,
+  "index_source_records": 2310,
+  "indexed_cursor": "s22.text.129",
   "kinds": {
+    "canon": 2,
     "entity": 2,
     "item": 57,
     "npc": 259,
     "place": 757,
-    "thread": 2,
-    "unresolved": 1
+    "thread": 2
   },
   "missing_critical": [],
   "notes": [
@@ -27,6 +31,18 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s22.text.129:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s22.text.129:1",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,18 +498,12 @@
       "at_5": true,
       "id": "thread:shiki_underground_career",
       "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "evt_2377d120f7cd4c8b37c3",
-      "kind": "unresolved"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.128",
+  "cursor": "s22.text.129",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,38 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s22.text.129:0": {
+      "aliases": [
+        "canon:s22.text.129:0",
+        "s22.text.129: 5.08 Джуго добровольно подписал доставленный Фукасаку контракт Мьёбокудзана; 6.08 первый успешный малый призыв жабы, полноценная боевая техника и режим отшельника не "
+      ],
+      "facts": [],
+      "id": "canon:s22.text.129:0",
+      "kind": "canon",
+      "label": "s22.text.129: 5.08 Джуго добровольно подписал доставленный Фукасаку контракт Мьёбокудзана; 6.08 первый успешный малый призыв жабы, полноценная боевая техника и режим отшельника не ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.129"
+      ]
+    },
+    "canon:s22.text.129:1": {
+      "aliases": [
+        "canon:s22.text.129:1",
+        "s22.text.129: 7.08 братья Учиха сообщили о покупке ранее выбранного дома в полудне пути от убежища, принесли документы и ключи; сад, колодец и хозяйственная постройка, ремонт ещё п"
+      ],
+      "facts": [],
+      "id": "canon:s22.text.129:1",
+      "kind": "canon",
+      "label": "s22.text.129: 7.08 братья Учиха сообщили о покупке ранее выбранного дома в полудне пути от убежища, принесли документы и ключи; сад, колодец и хозяйственная постройка, ремонт ещё п",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.129"
       ]
     },
     "captive_guard": {
@@ -1261,22 +1293,6 @@
       ],
       "sources": [
         "recovery/cast/endo_hajime.json"
-      ]
-    },
-    "evt_2377d120f7cd4c8b37c3": {
-      "aliases": [
-        "evt 2377d120f7cd4c8b37c3",
-        "evt_2377d120f7cd4c8b37c3"
-      ],
-      "facts": [],
-      "id": "evt_2377d120f7cd4c8b37c3",
-      "kind": "unresolved",
-      "label": "evt_2377d120f7cd4c8b37c3",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.128"
       ]
     },
     "fire_bounty_station_trader": {
@@ -1984,7 +2000,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 67,
+      "mention_count": 68,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +2008,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T09:47:00",
-          "excerpt": ":47</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Так мне проводить исследования, господа? Фукасаку повернулся к Джуго. **Фукасаку:** — Для меня было бы полезно знать, почему природная энергия накапливается в одних частях его тела сильнее, чем в други",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.124"
         },
         {
           "at": "0010-08-04T13:20:00",
@@ -2013,16 +2022,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.126"
+        },
+        {
+          "at": "0010-08-07T16:40:00",
+          "excerpt": "287 года</text> ### Страна Рек. Убежище Шики Последующие три дня прошли без серьёзных происшествий. Фукасаку занимался с Джуго по утрам и вечерам. Старейшина постепенно менял упражнения, отыскивая способы уменьшения локального избытка сенчакры. К концу третьег",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.129"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.126",
+          "seen": "s22.text.129",
           "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         }
       ],
       "sources": [
-        "recovery/cast/fukasaku.json"
+        "recovery/cast/fukasaku.json",
+        "s22.text.129"
       ]
     },
     "gaara": {
@@ -3078,7 +3095,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 235,
+      "mention_count": 236,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3103,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-08-03T10:13:00",
-          "excerpt": "старик! Я вообще-то уже освоил режим отшельника! **Ход Шики.** Шики передал Наруто разрешённые сведения о Саске, не раскрыл Итачи и адрес. Наруто возмущён отказом вернуться, но рад обещанию разговора. Коюки познакомилась с ним; Фукасаку зовёт обедать.",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.105"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -3107,18 +3117,30 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.120"
+        },
+        {
+          "at": "0010-08-07T16:40:00",
+          "excerpt": "амостоятельное изучение лабораторной диагностики. В её медицинских записях становилось меньше исправлений. Итачи сохранял прежний режим лечения и тренировок. *** <text color=\"secondary\" size=\"xs\">Суббота, 7 августа 1287 года · 16:40</text> Сангэнган различил в",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.129"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.100",
-          "state": "Ознакомился с календарём следующего месяца, продолжает согласованный режим."
+          "seen": "s22.text.129",
+          "state": "Вернулся с Саске, сообщил о приобретении дома; переносит дорогу без видимой одышки; согласен на метку."
+        },
+        {
+          "state": "Вернулся с Саске, сообщил о приобретении дома; переносит дорогу без видимой одышки; согласен на метку."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s22.text.129"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3550,7 +3572,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 74,
+      "mention_count": 75,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3558,13 +3580,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T09:47:00",
-          "excerpt": "Рек. Убежище Шики **Мугами Шики:** — Так мне проводить исследования, господа? Фукасаку повернулся к Джуго. **Фукасаку:** — Для меня было бы полезно знать, почему природная энергия накапливается в одних частях его тела сильнее, чем в других. Но решать не мне. Д",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.124"
         },
         {
           "at": "0010-08-04T13:20:00",
@@ -3579,16 +3594,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.126"
+        },
+        {
+          "at": "0010-08-07T16:40:00",
+          "excerpt": "Страна Рек. Убежище Шики Последующие три дня прошли без серьёзных происшествий. Фукасаку занимался с Джуго по утрам и вечерам. Старейшина постепенно менял упражнения, отыскивая способы уменьшения локального избытка сенчакры. К концу третьего дня Джуго уже дост",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.129"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.125",
-          "state": "Первичное совместное исследование завершено; 7/9 распознаваний, два неоднозначных уменьшения накопления, произвольный контроль не доказан."
+          "seen": "s22.text.129",
+          "state": "5.08 подписал договор Мьёбоку, 6.08 первый малый призыв. Распознавание слабых колебаний в покое улучшилось, регуляция нестабильна."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "s22.text.129"
       ]
     },
     "kabuto": {
@@ -17166,7 +17189,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.128",
         "s22.text.076",
         "s22.text.126",
         "s22.text.127"
@@ -20321,6 +20343,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.129",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20343,8 +20366,7 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091",
-        "s22.text.092"
+        "s22.text.091"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -24127,12 +24149,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.099",
-          "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
+          "seen": "s22.text.129",
+          "state": "Вернулся с Итачи, сообщил о покупке выбранного дома, принёс документы."
+        },
+        {
+          "state": "Вернулся с Итачи, сообщил о покупке выбранного дома, принёс документы."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s22.text.129"
       ]
     },
     "sayu": {
@@ -25100,16 +25127,10 @@
           "state": "Вернулась в гостиную из нижнего коридора, расположилась у стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вернулась в гостиную из нижнего коридора, расположилась у стены.",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -26875,7 +26896,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 263,
+      "mention_count": 264,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26883,13 +26904,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T13:20:00",
-          "excerpt": "правильно определил место накопления энергии. В двух случаях удалось заметить её уменьшение после направленного расслабления, однако пока нельзя было исключить естественное рассеивание. Ни одного полноценного превращения не произошло. Коюки ожидала окончания з",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.125"
         },
         {
           "at": "0010-08-04T13:38:00",
@@ -26904,11 +26918,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.127"
+        },
+        {
+          "at": "0010-08-07T16:40:00",
+          "excerpt": "льшая жаба появилась перед Джуго, несколько секунд рассматривала его, а затем потребовала представиться. Коюки наблюдала за знакомством с заметным любопытством. Карин тем временем продолжала самостоятельное изучение лабораторной диагностики. В её медицинских з",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.129"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.128",
+          "seen": "s22.text.129",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
         },
         {
@@ -27501,5 +27522,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2309
+  "source_turns_indexed": 2310
 }
