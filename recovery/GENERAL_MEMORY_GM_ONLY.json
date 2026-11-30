@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.114",
+  "cursor": "s22.text.115",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.114:0": {
+    "canon:s22.text.115:0": {
       "aliases": [
-        "canon:s22.text.114:0",
-        "s22.text.114: Прямая поправка игрока — Шики испытывает настоящий голод примерно раз в 15 суток (подтверждённый предыдущий интервал s18.134 → s21.042–044: 15 суток 3 ч). Возможность"
+        "canon:s22.text.115:0",
+        "s22.text.115: Шики предложил Фукасаку Хирайшин до своего убежища и дальнейший пеший путь к святилищу Отца змей, где Джуго помогает с охраной. Фукасаку ранее не знал об Отце и святи"
       ],
       "facts": [],
-      "id": "canon:s22.text.114:0",
+      "id": "canon:s22.text.115:0",
       "kind": "canon",
-      "label": "s22.text.114: Прямая поправка игрока — Шики испытывает настоящий голод примерно раз в 15 суток (подтверждённый предыдущий интервал s18.134 → s21.042–044: 15 суток 3 ч). Возможность",
+      "label": "s22.text.115: Шики предложил Фукасаку Хирайшин до своего убежища и дальнейший пеший путь к святилищу Отца змей, где Джуго помогает с охраной. Фукасаку ранее не знал об Отце и святи",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.114"
+        "s22.text.115"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T11:01:00",
-          "excerpt": "тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову поверх собственных колец, ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.111"
         },
         {
           "at": "0010-08-03T11:04:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.114"
+        },
+        {
+          "at": "0010-08-03T17:28:00",
+          "excerpt": "ренести нас Хирайшином к себе, а потом мы дойдём до святилища Отца змей. Джуго помогает охранять его. Фукасаку удивлённо приподнял брови. **Фукасаку:** — Отца змей? Ты ведь не Хакудзя имеешь в виду? Старейшина присел на край циновки. Его пальцы медленно переби",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.115"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.114",
+          "seen": "s22.text.115",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.114"
+        "s22.text.115"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 64,
+      "mention_count": 65,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-03T10:32:00",
-          "excerpt": "воспринимать окружающее, а перестаёшь уделять этому внимание. Пожалуй, здесь есть над чем подумать и в отношении Джуго. Хотя ему предстоит научиться замечать опасные изменения, а не игнорировать их. За окном зашелестели листья. Коюки вернулась из сада и устрои",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.109"
         },
         {
           "at": "0010-08-03T11:00:00",
@@ -3584,6 +3577,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.114"
+        },
+        {
+          "at": "0010-08-03T17:28:00",
+          "excerpt": "Я могу перенести нас хирайшином к себе а потом мы дойдем до святилища отца змей Джуго помогает охранять его <text color=\"secondary\" size=\"xs\">Вторник, 3 августа 1287 года · 17:25</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — Я могу перенести нас",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.115"
         }
       ],
       "projections": [
@@ -16154,6 +16154,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.115",
         "s22.text.114"
       ]
     },
@@ -24851,7 +24852,7 @@
       "id": "shima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -24859,13 +24860,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T11:00:00",
-          "excerpt": "зиологической потребности в пище, Шики по-прежнему мог различать вкус и получать удовольствие от еды. Сима внимательно наблюдала за гостем. Убедившись, что тот спокойно ест приготовленное ею блюдо, она с удовлетворением посмотрела на Наруто. **Сима:** — Вот ви",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.110"
         },
         {
           "at": "0010-08-03T11:01:00",
@@ -24880,16 +24874,23 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.114"
+        },
+        {
+          "at": "0010-08-03T17:28:00",
+          "excerpt": "с. Фукасаку внимательно посмотрел на маленькую змею, но не стал расспрашивать её. Из соседней комнаты вышла Сима. Она принесла небольшую чашку чая супругу и выслушала его предложение относительно путешествия. **Сима:** — До завтрашнего утра я подготовлю тебе в",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.115"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.114"
+          "seen": "s22.text.115"
         }
       ],
       "sources": [
         "recovery/cast/shima.json",
-        "s22.text.114"
+        "s22.text.115"
       ]
     },
     "shima_food_s16": {
@@ -25261,7 +25262,7 @@
       "id": "sima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -25269,13 +25270,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T11:00:00",
-          "excerpt": "зиологической потребности в пище, Шики по-прежнему мог различать вкус и получать удовольствие от еды. Сима внимательно наблюдала за гостем. Убедившись, что тот спокойно ест приготовленное ею блюдо, она с удовлетворением посмотрела на Наруто. **Сима:** — Вот ви",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.110"
         },
         {
           "at": "0010-08-03T11:01:00",
@@ -25290,6 +25284,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.114"
+        },
+        {
+          "at": "0010-08-03T17:28:00",
+          "excerpt": "с. Фукасаку внимательно посмотрел на маленькую змею, но не стал расспрашивать её. Из соседней комнаты вышла Сима. Она принесла небольшую чашку чая супругу и выслушала его предложение относительно путешествия. **Сима:** — До завтрашнего утра я подготовлю тебе в",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.115"
         }
       ],
       "projections": [
@@ -26794,7 +26795,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 252,
+      "mention_count": 253,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26802,13 +26803,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T11:02:00",
-          "excerpt": "голосами молодых жаб. Джирайя прикрыл дверь гостевой комнаты, оставив её немного приоткрытой, чтобы не мешать Коюки. Змея приподняла голову, но вскоре снова улеглась на постель. **Джирайя:** — Допустим, ты помнишь комнату, в которой побывал год назад. За это в",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.112"
         },
         {
           "at": "0010-08-03T11:04:00",
@@ -26823,21 +26817,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.114"
+        },
+        {
+          "at": "0010-08-03T17:28:00",
+          "excerpt": "** — Признаться, я никогда не слышал, чтобы у змей существовало отдельное святилище за пределами Рьючидо. Коюки открыла глаза и высунула голову из-под покрывала. При упоминании Отца она окончательно проснулась, поднялась над постелью и повернулась к старому от",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.115"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.114",
-          "state": "Спит рядом с Шики на постели."
+          "seen": "s22.text.115",
+          "state": "Проснулась, на краю постели."
         },
         {
-          "state": "Спит рядом с Шики на постели."
+          "state": "Проснулась, на краю постели."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.114"
+        "s22.text.115"
       ]
     },
     "white_snake_sage": {
@@ -27421,5 +27422,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2297
+  "source_turns_indexed": 2298
 }
