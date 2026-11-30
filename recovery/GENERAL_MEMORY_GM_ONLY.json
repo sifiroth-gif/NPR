@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.079",
+  "cursor": "s22.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.079:0": {
+    "canon:s22.text.080:0": {
       "aliases": [
-        "canon:s22.text.079:0",
-        "s22.text.079: 13.07 вечером Коноха по коммуникатору подтвердила отправку предупреждения Райкагэ, офицер Кири — передачу Мэй; получение Райкагэ не подтверждено. 14.07 Итачи написал "
+        "canon:s22.text.080:0",
+        "s22.text.080: 14.07 контрольный осмотр по заявке игрока: остаточный лёгочный фиброз, регрессирующая стероидная миопатия; короткая физическая нагрузка без выраженной одышки, кровоха"
       ],
       "facts": [],
-      "id": "canon:s22.text.079:0",
+      "id": "canon:s22.text.080:0",
       "kind": "canon",
-      "label": "s22.text.079: 13.07 вечером Коноха по коммуникатору подтвердила отправку предупреждения Райкагэ, офицер Кири — передачу Мэй; получение Райкагэ не подтверждено. 14.07 Итачи написал ",
+      "label": "s22.text.080: 14.07 контрольный осмотр по заявке игрока: остаточный лёгочный фиброз, регрессирующая стероидная миопатия; короткая физическая нагрузка без выраженной одышки, кровоха",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.079"
+        "s22.text.080"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 213,
+      "mention_count": 214,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-13T07:54:00",
-          "excerpt": "сан, сообщение принято. Немедленно передам его Мидзукагэ. *** К тому времени Саске закончил основную часть рассказа. Итачи сидел, держа записку бывшего напарника обеими руками. Его длинные чёрные волосы свободно лежали на плечах тёмной одежды. **Итачи Учиха:**",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.077"
         },
         {
           "at": "0010-07-13T07:55:00",
@@ -3107,15 +3100,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.079"
+        },
+        {
+          "at": "0010-07-14T12:35:00",
+          "excerpt": "size=\"xs\">Среда, 14 июля 1287 года · 12:35</text> ### Страна Рек. Убежище Шики, медицинский кабинет Итачи снял верхнюю одежду и расположился на кушетке. Карин принесла журнал наблюдений за последние дни. Шики начал с оценки состояния сердечно-сосудистой и дыха",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.080"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.079",
-          "state": "В гостиной, просит обсудить постепенное возобновление тренировок и проверку ВМШ."
+          "seen": "s22.text.080",
+          "state": "Клиническая ремиссия, остаточный лёгочный фиброз и сниженная мышечная выносливость, лёгкая нагрузка и краткая активация ВМШ переносимы; просит проверить специфические техники под наблюдением."
         },
         {
-          "state": "В гостиной, просит обсудить постепенное возобновление тренировок и проверку ВМШ."
+          "state": "Клиническая ремиссия, остаточный лёгочный фиброз и сниженная мышечная выносливость, лёгкая нагрузка и краткая активация ВМШ переносимы; просит проверить специфические техники под наблюдением."
         }
       ],
       "sources": [
@@ -3123,7 +3123,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.079"
+        "s22.text.080"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4042,7 +4042,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.079",
+          "seen": "s22.text.080",
           "state": "В гостиной убежища, принесла воду и еду Саске."
         },
         {
@@ -4884,8 +4884,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4929,8 +4928,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s22.text.079"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -18827,6 +18825,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.080",
         "s22.text.016"
       ]
     },
@@ -20145,7 +20144,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.079",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20162,7 +20160,8 @@
         "s22.text.045",
         "s22.text.046",
         "s22.text.077",
-        "s22.text.078"
+        "s22.text.078",
+        "s22.text.079"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23881,7 +23880,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.079",
+          "seen": "s22.text.080",
           "state": "Отдохнул, получил письмо и адрес, собирается в дорогу, ещё не вышел."
         },
         {
@@ -23890,8 +23889,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s22.text.079"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -26282,8 +26280,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.079"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27251,5 +27248,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2263
+  "source_turns_indexed": 2264
 }
