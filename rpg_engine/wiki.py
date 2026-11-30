@@ -276,8 +276,9 @@ def _merge_canon_people(store, root):
             continue
         entity = store[key]
         if card.get("now"):   # первой строкой раздела
-            entity["stable"] = {"сейчас (канон 1287)": [{"v": card["now"], "src": CANON_PEOPLE}],
-                                **{k: v for k, v in entity["stable"].items() if k != "сейчас (канон 1287)"}}
+            entity["stable"] = {"исходный канон 1287 (история, не текущий статус)": [{"v": card["now"], "src": CANON_PEOPLE}],
+                                **{k: v for k, v in entity["stable"].items()
+                                   if k not in ("сейчас (канон 1287)", "исходный канон 1287 (история, не текущий статус)")}}
         if card.get("character"):
             entity["character"] = {"канон": [{"v": card["character"], "src": CANON_PEOPLE}],
                                    **{k: v for k, v in entity["character"].items() if k != "канон"}}
