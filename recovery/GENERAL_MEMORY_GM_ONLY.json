@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.023",
+  "cursor": "s22.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.023:0": {
+    "canon:s22.text.024:0": {
       "aliases": [
-        "canon:s22.text.023:0",
-        "s22.text.023: свидетельство мужчины, раздавившего яйцо: из Страны Рек, отрицает службу деревне, утверждает, что еженедельный скупщик покупает живых змей, яйца и иногда ядовитые жел"
+        "canon:s22.text.024:0",
+        "s22.text.024: просьба на змеином языке позвать Йига понята, коричневая змея отправилась к хранителю, началась передача по цепочке; прибытие Йига не подтверждено. Шики настиг беглог"
       ],
       "facts": [],
-      "id": "canon:s22.text.023:0",
+      "id": "canon:s22.text.024:0",
       "kind": "canon",
-      "label": "s22.text.023: свидетельство мужчины, раздавившего яйцо: из Страны Рек, отрицает службу деревне, утверждает, что еженедельный скупщик покупает живых змей, яйца и иногда ядовитые жел",
+      "label": "s22.text.024: просьба на змеином языке позвать Йига понята, коричневая змея отправилась к хранителю, началась передача по цепочке; прибытие Йига не подтверждено. Шики настиг беглог",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.023"
+        "s22.text.024"
       ]
     },
     "captive_guard": {
@@ -6491,12 +6491,17 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s20.text.118",
+          "seen": "s22.text.024",
+          "state": "То же животное, что western_nest_young_courier; отдельная карточка возникла из подписи «Молодая змея» и не означает третьей змеи. Ушла вместе со взрослой."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "То же животное, что western_nest_young_courier; отдельная карточка возникла из подписи «Молодая змея» и не означает третьей змеи. Ушла вместе со взрослой."
         }
       ],
       "sources": [
-        "recovery/cast/molodaya_zmeya.json"
+        "recovery/cast/molodaya_zmeya.json",
+        "recovery/HOT.json"
       ]
     },
     "morioka_escort_leader": {
@@ -7617,11 +7622,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.023",
+        "s22.text.024",
         "s22.text.019",
         "s22.text.020",
         "s22.text.021",
-        "s22.text.022"
+        "s22.text.022",
+        "s22.text.023"
       ]
     },
     "place:044ad4b26c25586d": {
@@ -26891,5 +26897,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2208
+  "source_turns_indexed": 2209
 }
