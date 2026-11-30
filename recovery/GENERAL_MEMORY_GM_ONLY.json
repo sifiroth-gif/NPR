@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.056",
+  "cursor": "s21.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.056:0": {
+    "canon:s21.text.057:0": {
       "aliases": [
-        "canon:s21.text.056:0",
-        "s21.text.056: Шики ушёл в полной экипировке, за двое суток достиг южных предгорий Страны Камня. Коюки дома. 2.06 получил сообщение Саске о стабильности Итачи. Новая местная зацепка"
+        "canon:s21.text.057:0",
+        "s21.text.057: по словам местного возчика старая гранитная каменоломня находится в 7 км к северо-западу, за раздвоенной скалой по сухому руслу; обход с востока. Вымогатели называют "
       ],
       "facts": [],
-      "id": "canon:s21.text.056:0",
+      "id": "canon:s21.text.057:0",
       "kind": "canon",
-      "label": "s21.text.056: Шики ушёл в полной экипировке, за двое суток достиг южных предгорий Страны Камня. Коюки дома. 2.06 получил сообщение Саске о стабильности Итачи. Новая местная зацепка",
+      "label": "s21.text.057: по словам местного возчика старая гранитная каменоломня находится в 7 км к северо-западу, за раздвоенной скалой по сухому руслу; обход с востока. Вымогатели называют ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.056"
+        "s21.text.057"
       ]
     },
     "captive_guard": {
@@ -3040,13 +3040,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.056",
+          "seen": "s21.text.057",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "s21.text.056"
+        "s21.text.057"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3490,12 +3490,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.055",
+          "seen": "s21.text.057",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "s21.text.057"
       ]
     },
     "kabuto": {
@@ -3949,8 +3950,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s21.text.056"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -18351,6 +18351,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.057",
         "s21.text.056"
       ]
     },
@@ -24775,8 +24776,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "s21.text.056"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -25753,7 +25753,7 @@
       "id": "vozchik",
       "kind": "npc",
       "label": "Возчик",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0007-12-18T18:20:00",
@@ -25761,13 +25761,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.037"
-        },
-        {
-          "at": "0010-03-25T14:06:20",
-          "excerpt": "дороге остановилась лошадь. Шики различил голоса двух мужчин возле ворот дальнего склада. **Неизвестный торговец:** — Откуда такая спешка? **Неизвестный возчик:** — С северного обхода. Там снова красная чакра. Люди с заставы говорят, деревья поломаны, будто по",
-          "source": "archive/session-012-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s12.text.085"
         },
         {
           "at": "0010-04-05T11:28:00",
@@ -25782,15 +25775,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.056"
+        },
+        {
+          "at": "0010-06-03T13:17:00",
+          "excerpt": "87 года · 13:17</text> ### Страна Камня. Южные предгорья **Мугами Шики:** — Где старая каменоломня? Возчик обернулся. Это был немолодой мужчина с обветренным лицом и серой от дорожной пыли одеждой. Он отложил моток верёвки, которым собирался закрепить груз, и ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.057"
         }
       ],
       "projections": [
+        {
+          "role": "по подписи в сцене",
+          "seen": "s21.text.057"
+        },
         {
           "role": "по подписи в сцене"
         }
       ],
       "sources": [
-        "recovery/cast/vozchik.json"
+        "recovery/cast/vozchik.json",
+        "recovery/HOT.json"
       ]
     },
     "wagon_guard_wounded": {
@@ -25936,8 +25941,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -25981,8 +25985,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s21.text.056"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -26608,5 +26611,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2158
+  "source_turns_indexed": 2159
 }
