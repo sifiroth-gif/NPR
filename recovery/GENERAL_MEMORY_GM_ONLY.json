@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.078",
+  "cursor": "s21.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.078:0": {
+    "canon:s21.text.079:0": {
       "aliases": [
-        "canon:s21.text.078:0",
-        "s21.text.078: сейф в гостиной существует по прямому указанию игрока. Суйгецу и Карин убрали туда 36 100 000 рё полученной награды. При Шики прежние 325 200, капитал у Минаги 77 352"
+        "canon:s21.text.079:0",
+        "s21.text.079: Шики сообщил Коюки и домашним змеям через её перевод, что Йиг признал его братом, шутливо назвал себя их дядей. Коюки объяснила обращение к принятому в семью родичу. "
       ],
       "facts": [],
-      "id": "canon:s21.text.078:0",
+      "id": "canon:s21.text.079:0",
       "kind": "canon",
-      "label": "s21.text.078: сейф в гостиной существует по прямому указанию игрока. Суйгецу и Карин убрали туда 36 100 000 рё полученной награды. При Шики прежние 325 200, капитал у Минаги 77 352",
+      "label": "s21.text.079: Шики сообщил Коюки и домашним змеям через её перевод, что Йиг признал его братом, шутливо назвал себя их дядей. Коюки объяснила обращение к принятому в семью родичу. ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.078"
+        "s21.text.079"
       ]
     },
     "captive_guard": {
@@ -3105,7 +3105,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.078",
+          "seen": "s21.text.079",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         },
         {
@@ -3525,7 +3525,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-01T12:40:00",
-          "excerpt": "287 года · 12:05–12:40</text> ### Страна Рек. Убежище Шики. Медицинский блок Шики пригласил Карин и Джуго присоединиться к братьям. **Мугами Шики:** — Господа, мне необходимо отлучиться на четыре-пять дней. У меня есть контракт, срок исполнения которого ограни",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.055"
         },
         {
           "at": "0010-06-04T11:15:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.076"
+        },
+        {
+          "at": "0010-06-04T14:48:00",
+          "excerpt": "ненадолго задумалась. **Коюки:** — А ведь тогда и Сеннин-сама приходится тебе племянницей! Из коридора вышел Джуго. Услышав оживлённое шипение, он остановился возле стены. Одна из змей узнала его и спокойно проползла между его ногами. Джуго дождался, пока она ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.078",
+          "seen": "s21.text.079",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         },
         {
@@ -3567,7 +3567,8 @@
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.079"
       ]
     },
     "kabuto": {
@@ -4016,7 +4017,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.078",
+          "seen": "s21.text.079",
           "state": "Продолжает согласованное наблюдение за Итачи."
         },
         {
@@ -4025,8 +4026,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s21.text.078"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -6400,7 +6400,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -6408,13 +6408,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0010-05-25T00:20:00",
-          "excerpt": "испытанием, чем само преобразование. Она опустила трубку. Между кольцами её массивного тела показалась молодая змея, прежде скрывавшаяся за каменным возвышением. Старшая позволила ей проползти мимо, слегка приподняв хвост. Сирамэ задержалась у выхода из святил",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.113"
         },
         {
           "at": "0010-05-31T18:25:00",
@@ -6429,6 +6422,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.056"
+        },
+        {
+          "at": "0010-06-04T14:48:00",
+          "excerpt": ". **Коюки:** — Дядя. Но именно тот, кто принят в семью, а не обязательно брат родителя по крови. Запомни разницу. Молодая змея на колене Шики попыталась воспроизвести это обращение. Получилось не сразу. Коюки поправила её с той же обстоятельностью, с какой нед",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.079"
         }
       ],
       "projections": [
@@ -15386,6 +15386,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.079",
         "s21.text.078"
       ]
     },
@@ -25044,7 +25045,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.078",
+          "seen": "s21.text.079",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         },
         {
@@ -25053,8 +25054,7 @@
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json",
-        "s21.text.078"
+        "recovery/HOT.json"
       ]
     },
     "sumi": {
@@ -26222,7 +26222,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 209,
+      "mention_count": 210,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26230,13 +26230,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T14:38:00",
-          "excerpt": "сь журчание подземного ручья. Среди камней, прогретых искусственным освещением, отдыхали молодые змеи. Коюки находилась среди них. Заметив возвращение Шики, она подняла голову и что-то прошипела соседней змее. В короткой последовательности звуков теперь можно ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.076"
         },
         {
           "at": "0010-06-04T14:39:00",
@@ -26251,11 +26244,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.078"
+        },
+        {
+          "at": "0010-06-04T14:48:00",
+          "excerpt": "ветствию ваш отец. А ещё он сам меня назвал братом. Получается теперь, — Шики улыбнулся, — я ваш дядя. Коюки застыла с приподнятой головой. **Коюки:** — Подожди… Ты встретил Отца всех змей? И он назвал тебя братом? Она поспешно повернулась к остальным и начала",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.078",
+          "seen": "s21.text.079",
           "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         },
         {
@@ -26265,7 +26265,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s21.text.078"
+        "s21.text.079"
       ]
     },
     "white_snake_sage": {
@@ -26870,5 +26870,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2180
+  "source_turns_indexed": 2181
 }
