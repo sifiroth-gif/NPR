@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.065: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_body_s21`, вещь `gengo_contract_s20`, поправки игрока: 1
+- s21.text.064: Сайдзэн Гэнго (`npc/saizen_gengo`), вещь `gengo_body_s21`, бой, поправки игрока: 1
 - s21.text.063: Сайдзэн Гэнго (`npc/saizen_gengo`), бой, поправки игрока: 1
 - s21.text.062: Сайдзэн Гэнго (`npc/saizen_gengo`), бой, поправки игрока: 1
 - s21.text.061: Сайдзэн Гэнго (`npc/saizen_gengo`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s21.text.008: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кирисава Сэйна (`npc/seina`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), вещь `itachi_treatment_protocol_s20`, план сюжета
 - s21.text.007: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_lab_results_s20`, вещь `itachi_treatment_protocol_s20`
 - s21.text.006: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
-- s21.text.005: Итачи Учиха (`npc/itachi`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Цунадэ (`npc/tsunade`), Кирисава Сэйна (`npc/seina`), вещь `itachi_rituximab_s20`, вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_treatment_protocol_s20`, план сюжета
-- s21.text.004: поправки игрока: 1

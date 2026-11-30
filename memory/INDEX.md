@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s21.text.063`
+# Карта мира NPR · на ходе `s21.text.065`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,7 +6,8 @@
 - места · `places/INDEX` (389) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (292)
-- Сайдзэн Гэнго (Сайдзэн, Гэнго) —  · `npc/saizen_gengo` · в сцене
+- Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen` · в сцене
+- Сайдзэн Гэнго (Сайдзэн, Гэнго) —  · `npc/saizen_gengo`
 - Возчик — по подписи в сцене · `npc/vozchik`
 - Джуго —  · `npc/jugo`
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi`
@@ -30,7 +31,6 @@
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru`
 - Неизвестный — Мужчина около 45 лет, короткие чёрные волосы с проседью, ру… · `npc/kiri_guest_visitor`
 - Хисато — Взрослый шиноби Листа, нёс Маю на спине. · `npc/fire_road_hisato`
-- Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
 - Молодая змея — по подписи в сцене · `npc/molodaya_zmeya`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Старая змея святилища — Старая змея с потускневшей чешуёй. · `npc/river_shrine_elder_snake_s16`
@@ -306,7 +306,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (155)
+## Вещи (156)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -328,6 +328,7 @@
 - `front_wagon_frame` · `items/front_wagon_frame`
 - `gaara_private_letter` · `items/gaara_private_letter`
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
+- `gengo_body_s21` · `items/gengo_body_s21`
 - `gengo_contract_s20` · `items/gengo_contract_s20`
 - `groceries_s20` · `items/groceries_s20`
 - `haru_travel_funds_s20` · `items/haru_travel_funds_s20`
