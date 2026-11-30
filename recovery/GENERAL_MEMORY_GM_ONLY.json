@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.127",
+  "cursor": "s22.text.128",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s22.text.127:0": {
-      "aliases": [
-        "canon:s22.text.127:0",
-        "s22.text.127: Шики отказался отправлять Кабуто сообщение через Сирамэ. Коюки добровольно попросилась с Сирамэ в западные гнёзда к семье; Сирамэ согласилась, отъезда пока нет. Цунад"
-      ],
-      "facts": [],
-      "id": "canon:s22.text.127:0",
-      "kind": "canon",
-      "label": "s22.text.127: Шики отказался отправлять Кабуто сообщение через Сирамэ. Коюки добровольно попросилась с Сирамэ в западные гнёзда к семье; Сирамэ согласилась, отъезда пока нет. Цунад",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.127"
       ]
     },
     "captive_guard": {
@@ -1277,6 +1261,22 @@
       ],
       "sources": [
         "recovery/cast/endo_hajime.json"
+      ]
+    },
+    "evt_2377d120f7cd4c8b37c3": {
+      "aliases": [
+        "evt 2377d120f7cd4c8b37c3",
+        "evt_2377d120f7cd4c8b37c3"
+      ],
+      "facts": [],
+      "id": "evt_2377d120f7cd4c8b37c3",
+      "kind": "unresolved",
+      "label": "evt_2377d120f7cd4c8b37c3",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.128"
       ]
     },
     "fire_bounty_station_trader": {
@@ -17166,9 +17166,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.127",
+        "s22.text.128",
         "s22.text.076",
-        "s22.text.126"
+        "s22.text.126",
+        "s22.text.127"
       ]
     },
     "place:a5dadaa0742fd2ab": {
@@ -25095,7 +25096,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.127",
+          "seen": "s22.text.128",
           "state": "Вернулась в гостиную из нижнего коридора, расположилась у стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25108,8 +25109,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s22.text.127"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -26869,8 +26869,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -26909,7 +26908,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.127",
+          "seen": "s22.text.128",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
         },
         {
@@ -26918,8 +26917,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s22.text.127"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {

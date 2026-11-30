@@ -3,22 +3,22 @@
     "shirame",
     "western_nest_young_courier",
     "place:a5d8c7b9a0b4e14d",
-    "fukasaku",
+    "evt_2377d120f7cd4c8b37c3",
     "tsunade"
   ],
-  "cursor": "s22.text.127",
+  "cursor": "s22.text.128",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1934,
+  "focus_bytes": 1731,
   "index_entities": 1078,
   "index_source_records": 2309,
-  "indexed_cursor": "s22.text.127",
+  "indexed_cursor": "s22.text.128",
   "kinds": {
-    "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 259,
     "place": 757,
-    "thread": 2
+    "thread": 2,
+    "unresolved": 1
   },
   "missing_critical": [],
   "notes": [
@@ -27,12 +27,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s22.text.127:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -488,6 +482,12 @@
       "at_5": true,
       "id": "thread:shiki_underground_career",
       "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "evt_2377d120f7cd4c8b37c3",
+      "kind": "unresolved"
     }
   ],
   "schema": "npr-memory-quality/1",
