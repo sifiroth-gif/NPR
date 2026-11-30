@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.012",
+  "cursor": "s22.text.013",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.012:0": {
+    "canon:s22.text.013:0": {
       "aliases": [
-        "canon:s22.text.012:0",
-        "s22.text.012: первоисточник s09.text.058–061 (archive/session-009.md, s9.played.058–061): Шики устранил патологию своего Мангекё изменением метаболизма сетчатки, ионного равновесия"
+        "canon:s22.text.013:0",
+        "s22.text.013: предложены два направления исследования Мангекё — неинвазивное обследование Саске с поиском стабилизации без пересадки и выращивание глаз из генетического материала б"
       ],
       "facts": [],
-      "id": "canon:s22.text.012:0",
+      "id": "canon:s22.text.013:0",
       "kind": "canon",
-      "label": "s22.text.012: первоисточник s09.text.058–061 (archive/session-009.md, s9.played.058–061): Шики устранил патологию своего Мангекё изменением метаболизма сетчатки, ионного равновесия",
+      "label": "s22.text.013: предложены два направления исследования Мангекё — неинвазивное обследование Саске с поиском стабилизации без пересадки и выращивание глаз из генетического материала б",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "captive_guard": {
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 177,
+      "mention_count": 178,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:43:00",
-          "excerpt": "порить не стал. Он взял палочки и принялся за завтрак. Напряжение в его кистях постепенно уменьшилось. Итачи сел напротив брата. Между ними стояли две одинаковые чашки, над которыми поднимались тонкие струйки пара. Сангэнган различал у старшего Учиха небольшое",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.010"
         },
         {
           "at": "0010-06-09T08:47:00",
@@ -3129,11 +3122,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.012"
+        },
+        {
+          "at": "0010-06-09T08:52:00",
+          "excerpt": "ым телом всё просто, но ваши глаза необычные, и в этом проблема. Нет никаких гарантий, что получится. Итачи положил ладони на стол. В его лице ещё сохранялось изумление, но при упоминании второго направления оно сменилось настороженностью. **Итачи Учиха:** — С",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.013"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.012",
+          "seen": "s22.text.013",
           "state": "Признаёт ухудшение зрения, готов рассмотреть альтернативу пересадке, Мангекё не активировал."
         },
         {
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3596,7 +3596,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3604,13 +3604,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-09T08:43:00",
-          "excerpt": "ать шесть. Суйгецу удивлённо приподнял брови. **Суйгецу Ходзуки:** — Всего-то? Карин толкнула его локтем. Джуго тихо улыбнулся, продолжая есть. На несколько минут разговор перешёл к совершенно обыденным вещам: запасам продовольствия, покупкам и температуре в ж",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.010"
         },
         {
           "at": "0010-06-09T08:47:00",
@@ -3625,11 +3618,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.012"
+        },
+        {
+          "at": "0010-06-09T08:52:00",
+          "excerpt": "тковременное усиление чакровой активности в зрительной системе младшего Учиха, однако додзюцу не активировалось. Джуго отложил палочки. Его массивная фигура почти полностью заслоняла свет от лампы, расположенной за спиной. Он долго рассматривал собственные рук",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.013"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.012",
+          "seen": "s22.text.013",
           "state": "Пришёл к завтраку и отодвинул стул Итачи."
         },
         {
@@ -3639,7 +3639,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "kabuto": {
@@ -4088,7 +4088,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.012",
+          "seen": "s22.text.013",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -4098,7 +4098,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "kase": {
@@ -13666,7 +13666,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.012",
+        "s22.text.013",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -23548,7 +23548,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.012",
+          "seen": "s22.text.013",
           "state": "Первое подтверждённое проявление Мангекё обоих глаз, краткая активация, сейчас обычный трёхтомоэ."
         },
         {
@@ -23558,7 +23558,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "sayu": {
@@ -25048,7 +25048,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -25056,13 +25056,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-06-04T14:46:00",
-          "excerpt": ":** — Суйгецу, в гостиной есть сейф. Положи туда деньги. Можете брать, если нужно, но сильно не наглейте. **Суйгецу Ходзуки:** — Вот это мне нравится. Он подхватил первый денежный ящик и понёс его в гостиную. Приподняв крышку для проверки содержимого, Ходзуки ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.078"
         },
         {
           "at": "0010-06-09T08:18:00",
@@ -25077,11 +25070,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.010"
+        },
+        {
+          "at": "0010-06-09T08:52:00",
+          "excerpt": "Итачи Учиха:** — Создать новые глаза?.. Наши собственные? Суйгецу медленно отодвинул от себя тарелку. **Суйгецу Ходзуки:** — Подождите. То есть мы сейчас совершенно серьёзно обсуждаем выращивание Шаринганов? Карин ничего не ответила. Она смотрела на Шики повер",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.013"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.012",
+          "seen": "s22.text.013",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -25091,7 +25091,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s22.text.012"
+        "s22.text.013"
       ]
     },
     "sumi": {
@@ -26852,5 +26852,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2198
+  "source_turns_indexed": 2199
 }
