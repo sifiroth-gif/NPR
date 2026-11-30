@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.106: Джирайя (`npc/jiraiya`), Сима (`npc/shima`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.105: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.104: Наруто Узумаки (`npc/naruto`), поправки игрока: 1
 - s22.text.103: Фукасаку (`npc/fukasaku`), Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s22.text.049: Минаги Дзэн (`npc/minagi_zen`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.048: Минаги Дзэн (`npc/minagi_zen`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.047: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
-- s22.text.046: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), поправки игрока: 1

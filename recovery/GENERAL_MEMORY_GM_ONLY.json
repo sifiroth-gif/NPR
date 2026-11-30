@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.105",
+  "cursor": "s22.text.106",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.105:0": {
+    "canon:s22.text.106:0": {
       "aliases": [
-        "canon:s22.text.105:0",
-        "s22.text.105: Шики сообщил Наруто при Джирайе и Фукасаку, что вышел из поисковой группы по срочным делам. Саске жив, здоров, не намерен вступать в Акацуки и возвращаться в Коноху, "
+        "canon:s22.text.106:0",
+        "s22.text.106: Прямая поправка игрока: Джирайя до этого момента не видел новые глаза Шики (Сангэнган); прежнее знание Риннешарингана не равно знанию Сангэнгана. 03.08 Шики снял капю"
       ],
       "facts": [],
-      "id": "canon:s22.text.105:0",
+      "id": "canon:s22.text.106:0",
       "kind": "canon",
-      "label": "s22.text.105: Шики сообщил Наруто при Джирайе и Фукасаку, что вышел из поисковой группы по срочным делам. Саске жив, здоров, не намерен вступать в Акацуки и возвращаться в Коноху, ",
+      "label": "s22.text.106: Прямая поправка игрока: Джирайя до этого момента не видел новые глаза Шики (Сангэнган); прежнее знание Риннешарингана не равно знанию Сангэнгана. 03.08 Шики снял капю",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.105"
+        "s22.text.106"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T10:00:00",
-          "excerpt": "**Мугами Шики:** — Не сохраняет, в этом-то и беда. Он хочет просто жить, не причиняя ненарочно вреда. Фукасаку опустил взгляд на каменные фигуры. Старый отшельник поднялся с корня и несколько раз медленно прошёлся перед Шики. Его лапы оставляли небольшие отпеч",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.102"
         },
         {
           "at": "0010-08-03T10:12:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.105"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "умку. Серебристые пряди свободно опустились вдоль лица. Джирайя, уже собиравшийся направиться вслед за Фукасаку, остановился. Его взгляд задержался на глазах Шики. Саннин слегка повернул голову, словно пытаясь рассмотреть их под другим углом. Чёрные склеры, лу",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.105",
+          "seen": "s22.text.106",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         },
         {
@@ -3411,7 +3411,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 164,
+      "mention_count": 165,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3419,13 +3419,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-05-31T15:27:00",
-          "excerpt": "а крайне небезопасна. **Джуго:** — Спасибо. Я пока продолжу упражнения с Карин. **Суйгецу Ходзуки:** — Джирайя? Ещё один из саннинов? У тебя действительно интересный круг знакомств. Карин развернула журнал к Суйгецу и принялась объяснять, чего удалось добиться",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.041"
         },
         {
           "at": "0010-08-03T10:12:00",
@@ -3440,11 +3433,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.105"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "капюшон, снял маску и убрал её в медицинскую сумку. Серебристые пряди свободно опустились вдоль лица. Джирайя, уже собиравшийся направиться вслед за Фукасаку, остановился. Его взгляд задержался на глазах Шики. Саннин слегка повернул голову, словно пытаясь расс",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.105",
+          "seen": "s22.text.106",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         },
         {
@@ -3454,7 +3454,7 @@
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s22.text.105"
+        "s22.text.106"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6858,7 +6858,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 77,
+      "mention_count": 78,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -6866,13 +6866,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-05-12T20:55:00",
-          "excerpt": "лекте, мастерстве ниндзюцу и контракте со змеями, а не на регенерации или чужих генах. [1] (https://naruto.fandom.com/wiki/Orochimaru), [2] (https://naruto.fandom.com/ru/wiki/%D0%9E%D1%80%D0%BE%D1%87%D0%B8%D0%BC%D0%B0%D1%80%D1%83) Ниндзюцу и владение стихиями ",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.083"
         },
         {
           "at": "0010-08-03T10:12:00",
@@ -6887,11 +6880,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.105"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "лись от знакомого ему Риннешарингана. **Джирайя:** — Погоди-ка… Когда это произошло? Наруто оглянулся. **Наруто Узумаки:** — А, ты про глаза? Они у него ещё перед нашим походом такими были! Джирайя не ответил ученику. Шики различил кратковременное напряжение м",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.105",
+          "seen": "s22.text.106",
           "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
         },
         {
@@ -6900,8 +6900,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s22.text.105"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -10107,8 +10106,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.105",
-        "s22.text.103"
+        "s22.text.103",
+        "s22.text.105"
       ]
     },
     "place:2ec0b66e4790cc23": {
@@ -22146,6 +22145,24 @@
         "s11.text.043"
       ]
     },
+    "place:f795c2f7fc5545a5": {
+      "aliases": [
+        "place:f795c2f7fc5545a5",
+        "Мьёбокудзан, дом Фукасаку и Симы",
+        "Мьёбокудзан",
+        "дом Фукасаку и Симы"
+      ],
+      "facts": [],
+      "id": "place:f795c2f7fc5545a5",
+      "kind": "place",
+      "label": "Мьёбокудзан, дом Фукасаку и Симы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.106"
+      ]
+    },
     "place:f7e1db85d2269c5f": {
       "aliases": [
         "place:f7e1db85d2269c5f",
@@ -24799,7 +24816,7 @@
       "id": "shima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -24807,13 +24824,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-04-25T10:52:00",
-          "excerpt": "тоном. За время упражнений Фукасаку успел подготовить возвращение. Возле крыльца лежал раскрытый свиток призыва. Сима вышла попрощаться, держа в лапах небольшой свёрток с едой. Она протянула его Шики, хотя уже знала, что тот совершенно в ней не нуждается. **Си",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.016"
         },
         {
           "at": "0010-04-25T10:54:00",
@@ -24828,15 +24838,24 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.018"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "ина с овощами и несколькими крупными личинками. Из открытого окна тянуло запахом горячего бульона и пряных трав. Сима вышла навстречу гостям, вытирая лапы полотенцем. При виде Коюки пожилая жаба остановилась и недовольно покосилась на супруга. **Сима:** — Папа",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s16.text.017"
+          "seen": "s22.text.106"
         }
       ],
       "sources": [
-        "recovery/cast/shima.json"
+        "recovery/cast/shima.json",
+        "recovery/HOT.json",
+        "s22.text.106"
       ]
     },
     "shima_food_s16": {
@@ -25208,7 +25227,7 @@
       "id": "sima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -25216,13 +25235,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-04-25T10:52:00",
-          "excerpt": "тоном. За время упражнений Фукасаку успел подготовить возвращение. Возле крыльца лежал раскрытый свиток призыва. Сима вышла попрощаться, держа в лапах небольшой свёрток с едой. Она протянула его Шики, хотя уже знала, что тот совершенно в ней не нуждается. **Си",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.016"
         },
         {
           "at": "0010-04-25T10:54:00",
@@ -25237,6 +25249,13 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.018"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "ина с овощами и несколькими крупными личинками. Из открытого окна тянуло запахом горячего бульона и пряных трав. Сима вышла навстречу гостям, вытирая лапы полотенцем. При виде Коюки пожилая жаба остановилась и недовольно покосилась на супруга. **Сима:** — Папа",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
@@ -26741,7 +26760,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 243,
+      "mention_count": 244,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26749,13 +26768,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T10:00:00",
-          "excerpt": "ь временное облегчение. Придётся учить его поддерживать равновесие, а возможно, и ограничивать сам приток. Коюки поднялась над травой. **Коюки:** — Джуго добрый. Он помогает нам охранять яйца и маленьких змей. Старейшина внимательно выслушал её. Маленькая змея",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.102"
         },
         {
           "at": "0010-08-03T10:12:00",
@@ -26770,21 +26782,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.105"
+        },
+        {
+          "at": "0010-08-03T10:20:00",
+          "excerpt": "на тянуло запахом горячего бульона и пряных трав. Сима вышла навстречу гостям, вытирая лапы полотенцем. При виде Коюки пожилая жаба остановилась и недовольно покосилась на супруга. **Сима:** — Папа, ты не говорил, что гостей будет двое! **Коюки:** — Здравствуй",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.105",
-          "state": "На камне рядом с Наруто."
+          "seen": "s22.text.106",
+          "state": "Поприветствовала Симу и согласилась не охотиться на её внуков."
         },
         {
-          "state": "На камне рядом с Наруто."
+          "state": "Поприветствовала Симу и согласилась не охотиться на её внуков."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.105"
+        "s22.text.106"
       ]
     },
     "white_snake_sage": {
@@ -27368,5 +27387,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2288
+  "source_turns_indexed": 2289
 }
