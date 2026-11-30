@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.059",
+  "cursor": "s21.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.059:0": {
+    "canon:s21.text.060:0": {
       "aliases": [
-        "canon:s21.text.059:0",
-        "s21.text.059: Шики поставил физическую метку Хирайшина в исходном укрытии над каменоломней и проник под Мэйсайгакурэ к трём пленникам. Не освобождал их и не лечил. Базовые расходы "
+        "canon:s21.text.060:0",
+        "s21.text.060: впервые успешно перенесены два взрослых пассажира одновременно физическим Хирайшином на короткую дистанцию, базовая цена60 (фактически15); предел массы и дальности с "
       ],
       "facts": [],
-      "id": "canon:s21.text.059:0",
+      "id": "canon:s21.text.060:0",
       "kind": "canon",
-      "label": "s21.text.059: Шики поставил физическую метку Хирайшина в исходном укрытии над каменоломней и проник под Мэйсайгакурэ к трём пленникам. Не освобождал их и не лечил. Базовые расходы ",
+      "label": "s21.text.060: впервые успешно перенесены два взрослых пассажира одновременно физическим Хирайшином на короткую дистанцию, базовая цена60 (фактически15); предел массы и дальности с ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.059"
+        "s21.text.060"
       ]
     },
     "captive_guard": {
@@ -2683,6 +2683,27 @@
       ],
       "sources": [
         "recovery/cast/hinata.json"
+      ]
+    },
+    "hiraishin_quarry_barracks_s21": {
+      "aliases": [
+        "hiraishin quarry barracks s21",
+        "Метка Хирайшина внутри барака"
+      ],
+      "facts": [],
+      "id": "hiraishin_quarry_barracks_s21",
+      "kind": "item",
+      "label": "Метка Хирайшина внутри барака",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.060"
+        }
+      ],
+      "sources": [
+        "s21.text.060"
       ]
     },
     "hiraishin_quarry_s21": {
@@ -5577,27 +5598,6 @@
       ],
       "sources": [
         "recovery/cast/lee.json"
-      ]
-    },
-    "market_consumables_25mar": {
-      "aliases": [
-        "market consumables 25mar"
-      ],
-      "facts": [],
-      "id": "market_consumables_25mar",
-      "kind": "item",
-      "label": "market consumables 25mar",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s12.text.091",
-          "turn": "s12.text.091"
-        }
-      ],
-      "sources": [
-        "s12.text.091"
       ]
     },
     "market_guard_lead": {
@@ -17041,6 +17041,25 @@
         "s10.text.053"
       ]
     },
+    "place:ad3ba552801d7ba2": {
+      "aliases": [
+        "place:ad3ba552801d7ba2",
+        "Страна Камня, старая гранитная каменоломня, опустевший барак пленников",
+        "Страна Камня",
+        "старая гранитная каменоломня",
+        "опустевший барак пленников"
+      ],
+      "facts": [],
+      "id": "place:ad3ba552801d7ba2",
+      "kind": "place",
+      "label": "Страна Камня, старая гранитная каменоломня, опустевший барак пленников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.060"
+      ]
+    },
     "place:ad75ccabbc7efec4": {
       "aliases": [
         "place:ad75ccabbc7efec4",
@@ -25822,7 +25841,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s21.text.059"
+          "seen": "s21.text.060"
         },
         {
           "role": "по подписи в сцене"
@@ -26224,13 +26243,6 @@
     }
   },
   "links": [
-    {
-      "from": "market_consumables_25mar",
-      "source": "s12.text.091",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "shiki_arm_wraps",
       "source": "s13.text.015",
@@ -26643,8 +26655,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "hiraishin_quarry_barracks_s21",
+      "source": "s21.text.060",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2161
+  "source_turns_indexed": 2162
 }
