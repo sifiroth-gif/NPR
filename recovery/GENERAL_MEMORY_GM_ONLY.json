@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.115",
+  "cursor": "s22.text.117",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.115:0": {
+    "canon:s22.text.117:0": {
       "aliases": [
-        "canon:s22.text.115:0",
-        "s22.text.115: Шики предложил Фукасаку Хирайшин до своего убежища и дальнейший пеший путь к святилищу Отца змей, где Джуго помогает с охраной. Фукасаку ранее не знал об Отце и святи"
+        "canon:s22.text.117:0",
+        "s22.text.117: Прямая поправка игрока: вопрос «А разве Джуго внутри святилища?» из s22.116 был произнесён Шики в игре, а не задан ведущему. Отыгран здесь. Коюки сообщила о наблюдавш"
       ],
       "facts": [],
-      "id": "canon:s22.text.115:0",
+      "id": "canon:s22.text.117:0",
       "kind": "canon",
-      "label": "s22.text.115: Шики предложил Фукасаку Хирайшин до своего убежища и дальнейший пеший путь к святилищу Отца змей, где Джуго помогает с охраной. Фукасаку ранее не знал об Отце и святи",
+      "label": "s22.text.117: Прямая поправка игрока: вопрос «А разве Джуго внутри святилища?» из s22.116 был произнесён Шики в игре, а не задан ведущему. Отыгран здесь. Коюки сообщила о наблюдавш",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.115"
+        "s22.text.117"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T11:04:00",
-          "excerpt": "и когда-нибудь захочешь сравнить свой метод с записями Минато, поговорим об этом отдельно. Из гостиной показался Фукасаку. Старейшина принёс чистое покрывало и положил его возле постели. Коюки немедленно забралась под один из его краёв, оставив снаружи только ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.113"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.115"
+        },
+        {
+          "at": "0010-08-03T17:30:00",
+          "excerpt": "ся к нам домой. Маленькая змея вытянулась на циновке, окончательно избавившись от остатков сонливости. Фукасаку перевёл взгляд с неё на Шики и негромко рассмеялся. **Фукасаку:** — А я уже решил, что ты собираешься представить меня вашему Отцу. Тогда всё горазд",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.117"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.115",
+          "seen": "s22.text.117",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.115"
+        "s22.text.117"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 65,
+      "mention_count": 66,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-03T11:00:00",
-          "excerpt": "аку:** — Располагайся, Шики-тян. Отдохни столько, сколько потребуется. А вечером обсудим, как мне лучше добраться до Джуго. Из гостиной послышался голос Джирайи, уже звавшего Наруто обратно на тренировочную площадку. **Ход Шики.** Шики пообедал. Джирайя и Фука",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.110"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -3584,6 +3577,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.115"
+        },
+        {
+          "at": "0010-08-03T17:30:00",
+          "excerpt": "ник, 3 августа 1287 года · 17:30</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — А разве Джуго внутри святилища? **Коюки:** — Нет, когда я видела его в последний раз, он обходил гнёзда вместе с Суйгецу. Иногда он возвращался к нам домой. Маленькая з",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.117"
         }
       ],
       "projections": [
@@ -16154,8 +16154,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.115",
-        "s22.text.114"
+        "s22.text.117",
+        "s22.text.114",
+        "s22.text.115"
       ]
     },
     "place:940d8fab17235733": {
@@ -24852,7 +24853,7 @@
       "id": "shima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -24860,13 +24861,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T11:01:00",
-          "excerpt": "те Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.111"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -24881,6 +24875,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.115"
+        },
+        {
+          "at": "0010-08-03T17:30:00",
+          "excerpt": "**Фукасаку:** — А я уже решил, что ты собираешься представить меня вашему Отцу. Тогда всё гораздо проще. Сима забрала опустевшую чашку супруга и направилась на кухню. **Фукасаку:** — Найдём Джуго и поговорим с ним там, где он привык находиться. Для первого зан",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.117"
         }
       ],
       "projections": [
@@ -24889,8 +24890,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shima.json",
-        "s22.text.115"
+        "recovery/cast/shima.json"
       ]
     },
     "shima_food_s16": {
@@ -25262,7 +25262,7 @@
       "id": "sima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -25270,13 +25270,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T11:01:00",
-          "excerpt": "те Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.111"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -25291,6 +25284,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.115"
+        },
+        {
+          "at": "0010-08-03T17:30:00",
+          "excerpt": "**Фукасаку:** — А я уже решил, что ты собираешься представить меня вашему Отцу. Тогда всё гораздо проще. Сима забрала опустевшую чашку супруга и направилась на кухню. **Фукасаку:** — Найдём Джуго и поговорим с ним там, где он привык находиться. Для первого зан",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.117"
         }
       ],
       "projections": [
@@ -26795,7 +26795,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 253,
+      "mention_count": 254,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26803,13 +26803,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T11:04:00",
-          "excerpt": "пробежала мимо открытого окна, неся связку тренировочных посохов. Джирайя проводил её взглядом и поднялся. Коюки тем временем выползла из гостевой комнаты. Услышав разговор о перемещениях, она приблизилась к ногам Шики и подняла голову. **Коюки:** — Только обр",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.113"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -26824,11 +26817,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.115"
+        },
+        {
+          "at": "0010-08-03T17:30:00",
+          "excerpt": "17:30</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — А разве Джуго внутри святилища? **Коюки:** — Нет, когда я видела его в последний раз, он обходил гнёзда вместе с Суйгецу. Иногда он возвращался к нам домой. Маленькая змея вытянулась на циновке, ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.117"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.115",
+          "seen": "s22.text.117",
           "state": "Проснулась, на краю постели."
         },
         {
@@ -26838,7 +26838,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.115"
+        "s22.text.117"
       ]
     },
     "white_snake_sage": {
@@ -27422,5 +27422,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2298
+  "source_turns_indexed": 2299
 }
