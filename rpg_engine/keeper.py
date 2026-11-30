@@ -73,6 +73,18 @@ def restore_rejected_things(state_dir, hot, rows):
         fixed["where"] = fixed.pop("place")
         continuity_guard.apply_things(hot, {"things": {key: {"new": fixed, "why": original["why"]}}}, source, at)
         if key in (hot.get("things") or {}):
+            # A later played confirmation can update the description only.
+            confirmation = row.get("confirmation") or {}
+            cited = confirmation.get("source")
+            needle = confirmation.get("contains")
+            value = confirmation.get("state")
+            if (isinstance(cited, str) and source <= cited <= cursor
+                    and isinstance(needle, str) and needle
+                    and isinstance(value, str) and value
+                    and any(r.get("id") == cited and any(
+                        needle in str(rule) for rule in (r.get("d") or {}).get("canon+", []))
+                        for r in records)):
+                continuity_guard.apply_things(hot, {"things": {key: {"now": {"state": value}}}}, cited, at)
             done.append(ident)
 
 

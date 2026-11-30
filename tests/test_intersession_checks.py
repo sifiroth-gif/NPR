@@ -32,14 +32,15 @@ class IntersessionChecksTest(unittest.TestCase):
             path = root / "memory/_curated/check_resolutions.json"
             path.parent.mkdir(parents=True)
             row = {"kind": "review", "text": "old", "source": "s21.text.084", "reason": "verified"}
+            prior = dict(row, turn="s21.text.083", text="prior")
             path.write_text(json.dumps({"closed_session": 21, "cursor": "s21.text.084",
-                                       "checks": [row]}), encoding="utf-8")
+                                       "checks": [row, prior]}), encoding="utf-8")
             old = {"turn": "s21.text.084", "kind": "review", "text": "old"}
             other = dict(old, text="unreviewed")
             later = dict(old, turn="s22.text.001")
             state = {"cursor": {"id": "s21.text.084"},
                      "handoff": {"closed": 21, "last_turn": "s21.text.084"},
-                     "_checks": [old, other, later]}
+                     "_checks": [old, other, later, dict(old, turn="s21.text.083", text="prior")]}
             hot._acknowledge_closed_checks(root, state)
             self.assertEqual(state["_checks"], [other, later])
             state["cursor"]["id"] = "s22.text.001"

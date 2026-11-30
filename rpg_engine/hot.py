@@ -1095,11 +1095,14 @@ def _acknowledge_closed_checks(state_dir, hot):
         return
     if data.get("cursor") != cursor or data.get("closed_session") != handoff.get("closed"):
         return
-    dispositions = {(row.get("kind"), row.get("text")) for row in data.get("checks", [])
-                    if isinstance(row, dict) and row.get("reason") and row.get("source")}
+    dispositions = {(row.get("turn", cursor), row.get("kind"), row.get("text"))
+                    for row in data.get("checks", [])
+                    if isinstance(row, dict) and row.get("reason") and row.get("source")
+                    and re.fullmatch(r"s\d+\.text\.\d+", str(row.get("turn", cursor)))
+                    and turn_number(row.get("turn", cursor))[0] == handoff.get("closed")
+                    and turn_number(row.get("turn", cursor)) <= turn_number(cursor)}
     hot["_checks"] = [c for c in hot.get("_checks", [])
-                      if not (c.get("turn") == cursor
-                              and (c.get("kind"), c.get("text")) in dispositions)]
+                      if (c.get("turn"), c.get("kind"), c.get("text")) not in dispositions]
 
 
 def _tidy_checks(hot):
