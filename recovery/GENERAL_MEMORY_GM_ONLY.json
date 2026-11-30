@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.093",
+  "cursor": "s22.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.093:0": {
+    "canon:s22.text.094:0": {
       "aliases": [
-        "canon:s22.text.093:0",
-        "s22.text.093: Метка на колонне приёмного склада Минаги удалена самим Шики 4.06.1287 (s21.text.075); при заявке на Хирайшин 19.07 адрес отсутствовал, техника не применена, расхода н"
+        "canon:s22.text.094:0",
+        "s22.text.094: Шики успешно вернулся Хирайшином к физической метке убежища (25 базовых, 6,25 фактических единиц чакры). Саске и Итачи намерены 20.07 осмотреть дом в щадящем темпе, п"
       ],
       "facts": [],
-      "id": "canon:s22.text.093:0",
+      "id": "canon:s22.text.094:0",
       "kind": "canon",
-      "label": "s22.text.093: Метка на колонне приёмного склада Минаги удалена самим Шики 4.06.1287 (s21.text.075); при заявке на Хирайшин 19.07 адрес отсутствовал, техника не применена, расхода н",
+      "label": "s22.text.094: Шики успешно вернулся Хирайшином к физической метке убежища (25 базовых, 6,25 фактических единиц чакры). Саске и Итачи намерены 20.07 осмотреть дом в щадящем темпе, п",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.093"
+        "s22.text.094"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 226,
+      "mention_count": 227,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-19T14:25:00",
-          "excerpt": "дельник, 19 июля 1287 года · 14:25</text> ### Страна Рек. Убежище Шики, гостиная **Мугами Шики:** — Итачи, два года поддерживающей терапии совершенно не означают, что ты должен провести их в моём убежище. Цель лечения заключается как раз в том, чтобы ты мог жи",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.090"
         },
         {
           "at": "0010-07-19T14:26:00",
@@ -3107,18 +3100,29 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.092"
+        },
+        {
+          "at": "0010-07-19T15:51:00",
+          "excerpt": "ежище Шики Прохладный воздух подземного коридора сменил влажное тепло речной пристани. Сангэнган различал Итачи и Саске в гостиной. Братья склонились над картой местности, обсуждая расположение будущего дома относительно ближайших поселений. Саске отмечал доро",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.094"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.092",
+          "seen": "s22.text.094",
+          "state": "Согласился с планом, намерен осмотреть дом с братом."
+        },
+        {
           "state": "Согласился с планом, намерен осмотреть дом с братом."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4037,12 +4041,16 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.092",
+          "seen": "s22.text.094",
+          "state": "Выполняет простые учебные лабораторные операции без постоянных подсказок, результаты требуют проверки Шики; спрашивает о будущем наблюдении Итачи."
+        },
+        {
           "state": "Выполняет простые учебные лабораторные операции без постоянных подсказок, результаты требуют проверки Шики; спрашивает о будущем наблюдении Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -6321,14 +6329,13 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн",
-        "minagi_zen"
+        "Минаги Дзэн"
       ],
       "facts": [],
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -6336,13 +6343,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-07-11T18:02:00",
-          "excerpt": "е у северной торговой дороги. Там, по его словам, находилась контора одного из его постоянных партнёров. **Минаги Дзэн:** — Сюда я смогу направлять поступающие сведения. Назову вам человека и условную фразу для получения сообщений. Посредник переписал адрес на",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.056"
         },
         {
           "at": "0010-07-11T18:03:00",
@@ -6357,6 +6357,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.093"
+        },
+        {
+          "at": "0010-07-19T15:51:00",
+          "excerpt": "ext> ### Страна Рек. Нижний Сиран **Мугами Шики:** — Да, он такой. Ладно, Минаги-сан, до скорого. **Минаги Дзэн:** — Удачи вам, Мугами-сан. Ростовщик привычно склонил голову. В тот миг, когда Шики активировал пространственную технику, служащий, принесший новые",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.094"
         }
       ],
       "projections": [
@@ -6366,17 +6373,10 @@
           "state": "Списал 40000 рё из капитала Шики, заверил расходную запись, подтвердил закрытие информационного заказа; обсудил Саске.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
-        },
-        {
-          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Списал 40000 рё из капитала Шики, заверил расходную запись, подтвердил закрытие информационного заказа; обсудил Саске.",
-          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json",
-        "s22.text.093"
+        "recovery/cast/minagi_zen.json"
       ]
     },
     "minase": {
@@ -16473,6 +16473,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.094",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
@@ -21002,13 +21003,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.093",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
         "s20.text.123",
         "s20.text.124",
-        "s20.text.125"
+        "s20.text.125",
+        "s22.text.093"
       ]
     },
     "place:e5c5a9f41fa4fc95": {
@@ -23913,12 +23914,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.092",
+          "seen": "s22.text.094",
+          "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
+        },
+        {
           "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s22.text.094"
       ]
     },
     "sayu": {
@@ -24848,7 +24854,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 238,
+      "mention_count": 239,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24856,13 +24862,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-07-19T14:25:00",
-          "excerpt": "и Учиха:** — Тогда договорились. Пока продолжим лечение здесь, а дом осмотрим вместе с Саске. Я не собираюсь торопиться. Из нижнего коридора появилась Сирамэ. Она сообщила, что обитатели пещер здоровы и новых тревожных сигналов не было. Найденной партией пойма",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.090"
         },
         {
           "at": "0010-07-19T14:26:00",
@@ -24877,20 +24876,33 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.092"
+        },
+        {
+          "at": "0010-07-19T15:51:00",
+          "excerpt": "оянием сада. Из медицинского кабинета доносился голос Карин. Она читала вслух названия отделов сердца, пока Сирамэ терпеливо слушала её объяснения. **Карин:** — У большинства змей желудочек не разделён полностью, как у человека. Хотя внутри него есть функциона",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.094"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.093",
+          "seen": "s22.text.094",
           "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s22.text.093"
+        "recovery/HOT.json",
+        "s22.text.094"
       ]
     },
     "shiranami": {
@@ -26650,14 +26662,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 233,
+      "mention_count": 234,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26665,13 +26676,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-19T14:26:00",
-          "excerpt": "Коюки, он не знает змеиного. Забыла? <text color=\"secondary\" size=\"xs\">Понедельник, 19 июля 1287 года · 14:26</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Коюки, он не",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.091"
         },
         {
           "at": "0010-07-19T14:27:00",
@@ -26686,17 +26690,27 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.093"
+        },
+        {
+          "at": "0010-07-19T15:51:00",
+          "excerpt": "азделение потоков крови. **Сирамэ:** — Значит, тебе придётся изучать нас отдельно? **Карин:** — Похоже на то. Коюки первой заметила возвращение Шики. Она оставила лежавшую возле кресла сброшенную змеиную кожу и поспешила к нему. **Коюки:** — Быстро ты! Саске п",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.094"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.093",
+          "seen": "s22.text.094",
+          "state": "Осталась в убежище по собственному выбору."
+        },
+        {
           "state": "Осталась в убежище по собственному выбору."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "s22.text.093"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -27280,5 +27294,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2277
+  "source_turns_indexed": 2278
 }

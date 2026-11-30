@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.094: Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s22.text.093: Минаги Дзэн (`npc/minagi_zen`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.092: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s22.text.091: Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Цунадэ (`npc/tsunade`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s22.text.037: Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.036: поправки игрока: 1
 - s22.text.035: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 2
-- s22.text.034: Кабуто Якуши (`npc/kabuto`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
