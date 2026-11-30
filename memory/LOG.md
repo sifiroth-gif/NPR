@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.074: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s21.text.073: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.072: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.071: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.017: Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
 - s21.text.016: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Аода (`npc/aoda`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s21.text.015: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
-- s21.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
