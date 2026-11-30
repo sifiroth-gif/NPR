@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.032: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`), поправки игрока: 4
 - s22.text.031: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s22.text.030: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.029: Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), вещь `shrine_keeper_signal_coin_s22`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.059: вещь `hiraishin_quarry_s21`, поправки игрока: 1
 - s21.text.058: поправки игрока: 1
 - s21.text.057: Джуго (`npc/jugo`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s21.text.056: Суйгецу Ходзуки (`npc/suigetsu`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
