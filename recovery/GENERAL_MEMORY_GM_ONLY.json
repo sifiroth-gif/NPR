@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.003",
+  "cursor": "s22.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,28 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "blank_metal_seals_s21": {
-      "aliases": [
-        "blank metal seals s21",
-        "Пять ключей-печатей убежища"
-      ],
-      "facts": [],
-      "id": "blank_metal_seals_s21",
-      "kind": "item",
-      "label": "Пять ключей-печатей убежища",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "guests",
-          "since": "s21.text.047",
-          "turn": "s21.text.051"
-        }
-      ],
-      "sources": [
-        "s21.text.051"
       ]
     },
     "captive_guard": {
@@ -2543,27 +2521,6 @@
         "recovery/cast/haru_rivers_father_s20.json"
       ]
     },
-    "haru_travel_funds_s20": {
-      "aliases": [
-        "haru travel funds s20",
-        "Средства на дорогу и лечение Хару"
-      ],
-      "facts": [],
-      "id": "haru_travel_funds_s20",
-      "kind": "item",
-      "label": "Средства на дорогу и лечение Хару",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "mitsu",
-          "since": "s20.text.177"
-        }
-      ],
-      "sources": [
-        "s20.text.177"
-      ]
-    },
     "hiashi": {
       "aliases": [
         "hiashi",
@@ -3127,7 +3084,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 170,
+      "mention_count": 171,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3135,13 +3092,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:00:00",
-          "excerpt": "озле тёплой трубы, другая медленно перемещалась вдоль стены, пробуя воздух раздвоенным языком. Сегодня Итачи исполнилось двадцать шесть лет. Он сидел в гостиной с раскрытой книгой. Длинные чёрные волосы свободно лежали на плечах. На столе рядом с чашкой чая на",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.001"
         },
         {
           "at": "0010-06-09T08:02:00",
@@ -3156,15 +3106,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.003"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": "Убежище Шики **Мугами Шики:** — Конечно. А о своём дне рождения ты оговорился один раз. Я запомнил. Итачи некоторое время смотрел на Шики, затем тихо усмехнулся. **Итачи Учиха:** — Выходит, мне следует осторожнее выбирать слова в твоём присутствии. Собрав одеж",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.003",
-          "state": "Принял подарок, распаковал комплект и спросил о примерке."
+          "seen": "s22.text.004",
+          "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
         },
         {
-          "state": "Принял подарок, распаковал комплект и спросил о примерке."
+          "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
         }
       ],
       "sources": [
@@ -3172,7 +3129,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.003"
+        "s22.text.004"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3383,11 +3340,11 @@
         {
           "holder": "itachi",
           "since": "s21.text.083",
-          "turn": "s22.text.003"
+          "turn": "s22.text.004"
         }
       ],
       "sources": [
-        "s22.text.003"
+        "s22.text.004"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -19913,10 +19870,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.003",
+        "s22.text.004",
         "s21.text.084",
         "s22.text.001",
-        "s22.text.002"
+        "s22.text.002",
+        "s22.text.003"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23593,27 +23551,6 @@
         "recovery/cast/sasuke.json"
       ]
     },
-    "sasuke_comm_plate_s20": {
-      "aliases": [
-        "sasuke comm plate s20",
-        "Индивидуальная пластина связи Шики для Саске"
-      ],
-      "facts": [],
-      "id": "sasuke_comm_plate_s20",
-      "kind": "item",
-      "label": "Индивидуальная пластина связи Шики для Саске",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "aoda",
-          "since": "s20.text.181"
-        }
-      ],
-      "sources": [
-        "s20.text.181"
-      ]
-    },
     "sayu": {
       "aliases": [
         "sayu",
@@ -24726,28 +24663,6 @@
       ],
       "sources": [
         "recovery/cast/shrine_elder_visitor_s20.json"
-      ]
-    },
-    "shrine_hiraishin_coin_s20": {
-      "aliases": [
-        "shrine hiraishin coin s20",
-        "Монета с меткой Хирайшина в подземелье святилища"
-      ],
-      "facts": [],
-      "id": "shrine_hiraishin_coin_s20",
-      "kind": "item",
-      "label": "Монета с меткой Хирайшина в подземелье святилища",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "world",
-          "since": "s20.text.161",
-          "turn": "s20.text.171"
-        }
-      ],
-      "sources": [
-        "s20.text.171"
       ]
     },
     "shrine_signal_marks_s21": {
@@ -26865,27 +26780,6 @@
       "type": "held_by"
     },
     {
-      "from": "shrine_hiraishin_coin_s20",
-      "source": "s20.text.171",
-      "status": "projected",
-      "to": "world",
-      "type": "held_by"
-    },
-    {
-      "from": "haru_travel_funds_s20",
-      "source": "s20.text.177",
-      "status": "projected",
-      "to": "mitsu",
-      "type": "held_by"
-    },
-    {
-      "from": "sasuke_comm_plate_s20",
-      "source": "s20.text.181",
-      "status": "projected",
-      "to": "aoda",
-      "type": "held_by"
-    },
-    {
       "from": "itachi_lab_results_s20",
       "source": "s21.text.053",
       "status": "projected",
@@ -26897,13 +26791,6 @@
       "source": "s21.text.002",
       "status": "projected",
       "to": "itachi",
-      "type": "held_by"
-    },
-    {
-      "from": "blank_metal_seals_s21",
-      "source": "s21.text.051",
-      "status": "projected",
-      "to": "guests",
       "type": "held_by"
     },
     {
@@ -26950,12 +26837,12 @@
     },
     {
       "from": "itachi_shinobi_clothes_order_s21",
-      "source": "s22.text.003",
+      "source": "s22.text.004",
       "status": "projected",
       "to": "itachi",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2189
+  "source_turns_indexed": 2190
 }
