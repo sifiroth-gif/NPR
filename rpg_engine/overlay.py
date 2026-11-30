@@ -10,7 +10,7 @@ import copy
 import hashlib
 import json
 
-from . import directives, fight, hot, fusion
+from . import directives, fight, hot, fusion, entity_memory
 
 
 def obligation_ids(cursor, items):
@@ -45,7 +45,7 @@ def project(packet, records):
     """
     result = copy.deepcopy(packet)
     if packet.get("fold_errors") or packet.get("state_errors"):
-        for field in ("dice", "chakra", "must", "must_ids", "turn_file", "scene_context", "state_sources", "medical", "must_pending", "news_id"):
+        for field in ("dice", "chakra", "must", "must_ids", "turn_file", "scene_context", "state_sources", "medical", "must_pending", "news_id", "present", "confirmed_current_facts"):
             result.pop(field, None)
         if result.get("capabilities"):
             result["capabilities"].pop("scene_hint", None)
@@ -73,6 +73,13 @@ def project(packet, records):
     inventory_changes = []
     errors = []
     projected_directives = result.get("directives")
+    # Verified entity facts are not stale NPC guesses. Project explicit
+    # supersessions from the same accepted receipts; never reconstruct from prose.
+    fact_views = {actor: person["current_facts"]
+                  for actor, person in (result.get("present") or {}).items()
+                  if isinstance(person, dict) and person.get("current_facts")}
+    fact_views.update(result.get("confirmed_current_facts") or {})
+    fact_ledger = {"entities": copy.deepcopy(fact_views), "conflicts": []}
     for rec in records:
         if not isinstance(rec, dict) or not isinstance(rec.get("turn"), dict) or not isinstance(rec.get("sha"), str) or not rec["sha"]:
             errors.append("missing confirmed receipt")
@@ -109,6 +116,14 @@ def project(packet, records):
             break
         pending.append(rec)
         delta = turn.get("d") or {}
+        try:
+            entity_memory._update(fact_ledger, turn)
+        except (ValueError, TypeError, KeyError) as exc:
+            errors.append("entity transition: " + str(exc))
+            break
+        if fact_ledger["conflicts"]:
+            errors.append("conflicting entity transition; verify source and supersession")
+            break
         from . import news
         try:
             delivered_news = news.validate_receipts(turn)
@@ -159,6 +174,7 @@ def project(packet, records):
     # Keep offscreen world facts, not their presumed delivery. Actor summaries
     # are stale until the fold's knowledge and presence calculations complete.
     result.pop("present", None)
+    result.pop("confirmed_current_facts", None)
     # B2: never carry old mutable context or a scene-derived topic across a
     # pending receipt. Permanent registry entries are not mutable state.
     result.pop("scene_context", None)
@@ -183,6 +199,9 @@ def project(packet, records):
         return result
     if projected_directives:
         result["directives"] = projected_directives
+    facts = entity_memory.current_view(fact_ledger, fact_ledger["entities"], at)
+    if facts:
+        result["confirmed_current_facts"] = facts
     if declared_scene is not None:
         result["scene_context"] = declared_scene
     if declared_present is not None:
