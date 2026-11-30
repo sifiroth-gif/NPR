@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.104",
+  "cursor": "s22.text.105",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s22.text.105:0": {
+      "aliases": [
+        "canon:s22.text.105:0",
+        "s22.text.105: Шики сообщил Наруто при Джирайе и Фукасаку, что вышел из поисковой группы по срочным делам. Саске жив, здоров, не намерен вступать в Акацуки и возвращаться в Коноху, "
+      ],
+      "facts": [],
+      "id": "canon:s22.text.105:0",
+      "kind": "canon",
+      "label": "s22.text.105: Шики сообщил Наруто при Джирайе и Фукасаку, что вышел из поисковой группы по срочным делам. Саске жив, здоров, не намерен вступать в Акацуки и возвращаться в Коноху, ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.105"
       ]
     },
     "captive_guard": {
@@ -1968,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 47,
+      "mention_count": 48,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1976,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T09:58:00",
-          "excerpt": "рого врождённое потребление природной энергии и изменения тела. Зовут Джуго. Ему бы освоить сэндзюцу. Фукасаку перестал улыбаться. Старый отшельник опёрся лапами на колени, внимательно всматриваясь в лицо Шики. Его густые белые брови сошлись над переносицей. *",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.101"
         },
         {
           "at": "0010-08-03T10:00:00",
@@ -1997,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.103"
+        },
+        {
+          "at": "0010-08-03T10:13:00",
+          "excerpt": "ки! Она самостоятельно перебралась на соседний камень, поближе к Узумаки. Тот присел перед ней, положив руки на колени. Фукасаку тем временем постучал посохом по земле, привлекая внимание присутствующих. От дома старейшин ветер уже приносил запах приготовленно",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.104",
+          "seen": "s22.text.105",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         },
         {
@@ -3066,7 +3082,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 232,
+      "mention_count": 233,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3074,13 +3090,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-19T21:00:00",
-          "excerpt": "быстро двигаться. И ещё Карин, по возвращению я покажу тебе как ввести препарат который понадобится Итачи 10 октября. Я в это время могу отсутствовать. #росле того как они выскажутся иду одеваться и в путь# <text color=\"secondary\" size=\"xs\">Понедельник, 19 июл",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.097"
         },
         {
           "at": "0010-07-20T07:15:00",
@@ -3095,6 +3104,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.099"
+        },
+        {
+          "at": "0010-08-03T10:13:00",
+          "excerpt": "старик! Я вообще-то уже освоил режим отшельника! **Ход Шики.** Шики передал Наруто разрешённые сведения о Саске, не раскрыл Итачи и адрес. Наруто возмущён отказом вернуться, но рад обещанию разговора. Коюки познакомилась с ним; Фукасаку зовёт обедать.",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.105"
         }
       ],
       "projections": [
@@ -3395,7 +3411,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 163,
+      "mention_count": 164,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3403,13 +3419,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-05-23T18:33:00",
-          "excerpt": "раздался голос Какаши. **Какаши:** — Принял. Мы продолжим самостоятельно. С поисками пока не слишком удачно. Джирайя забрал Наруто на Мьёбоку, поэтому пришлось перераспределить людей. **Какаши:** — Я передам Ямато. Если понадобится твоя помощь, свяжемся. На эт",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.050"
         },
         {
           "at": "0010-05-31T15:27:00",
@@ -3424,11 +3433,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.103"
+        },
+        {
+          "at": "0010-08-03T10:13:00",
+          "excerpt": "онь, которой ещё недавно удерживал Расенган. **Наруто Узумаки:** — Почему этот придурок всё решает один?! Джирайя положил руку ему на плечо. **Джирайя:** — А ты предпочёл бы услышать, что он погиб или присоединился к Акацуки? **Наруто Узумаки:** — Нет, конечно",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.104",
+          "seen": "s22.text.105",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         },
         {
@@ -3437,7 +3453,8 @@
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.105"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6841,7 +6858,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -6849,13 +6866,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-04-23T16:48:20",
-          "excerpt": "ся. Может, позже. Я знаком с монахами Храма Огня, не готов их оставить. Наруто на мгновение замер. **Наруто Узумаки:** — Хорошо. Я найду их обоих. Шики… Будь осторожен. Воздух всколыхнулся. Поднятые внезапным перемещением сухие листья рассыпались по мостовой. ",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.159"
         },
         {
           "at": "0010-05-12T20:55:00",
@@ -6870,11 +6880,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.103"
+        },
+        {
+          "at": "0010-08-03T10:13:00",
+          "excerpt": "метно оживилось, однако следующие слова вызвали совершенно иную реакцию. Брови сошлись, губы сжались. **Наруто Узумаки:** — Сам?.. Он действительно так сказал? Один из теневых клонов исчез. Второй рассеялся мгновением позже, возвращая накопленный опыт оригинал",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.104",
+          "seen": "s22.text.105",
           "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
         },
         {
@@ -6883,7 +6900,8 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.105"
       ]
     },
     "neji": {
@@ -10089,7 +10107,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.104",
+        "s22.text.105",
         "s22.text.103"
       ]
     },
@@ -26716,13 +26734,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 242,
+      "mention_count": 243,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26730,13 +26749,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T09:58:00",
-          "excerpt": "рции, другие уже почти полностью приобрели жабьи черты. В их телах Сангэнган не различал жизненных процессов. Коюки приблизилась к одной из статуй. Она коснулась языком каменной поверхности и поспешно отпрянула. **Коюки:** — Шики, они ведь раньше были живыми? ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.101"
         },
         {
           "at": "0010-08-03T10:00:00",
@@ -26751,20 +26763,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.103"
+        },
+        {
+          "at": "0010-08-03T10:13:00",
+          "excerpt": "а, но вскоре уголки губ приподнялись. **Наруто Узумаки:** — Ну и ладно. Пусть только попробует не сдержать слово. Коюки спустилась с плеча Шики на широкий лист папоротника. Под тяжестью её тела лист наклонился, и скопившаяся на нём вода пролилась на сандалии Н",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.105"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.104",
-          "state": "На земле возле Шики; впервые лично приветствовала Фукасаку на человеческом."
+          "seen": "s22.text.105",
+          "state": "На камне рядом с Наруто."
         },
         {
-          "state": "На земле возле Шики; впервые лично приветствовала Фукасаку на человеческом."
+          "state": "На камне рядом с Наруто."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.105"
       ]
     },
     "white_snake_sage": {
@@ -27348,5 +27368,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2287
+  "source_turns_indexed": 2288
 }
