@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.001",
+  "cursor": "s22.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3127,7 +3127,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 168,
+      "mention_count": 169,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3135,13 +3135,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-05T15:35:00",
-          "excerpt": "ходить. #собираюсь и иду на черный рынок заказывать одежду шиноби уплотненную отличного качества на Итачи полный комплект деньги беру из убежища, его имя не произношу# <text color=\"secondary\" size=\"xs\">Суббота, 5 июня 1287 года · 14:15–15:35</text> ### Страна ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.083"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -3156,11 +3149,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.001"
+        },
+        {
+          "at": "0010-06-09T08:02:00",
+          "excerpt": "Доброе утро Итачи. Не уходи никуда, я сейчас вернусь #иду в комнату забираю свёрток с подарком и иду назад к нему. Шики сейчас в домашней одежде# <text color=\"secondary\" size=\"xs\">Среда, 9 июн",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.001",
+          "seen": "s22.text.002",
           "state": "Утром 9.06 предъявил журнал, по его словам кашель уменьшился, сон спокойный. Остаточная бледность и дыхательный дефицит сохраняются."
         },
         {
@@ -3172,7 +3172,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.001"
+        "s22.text.002"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3383,11 +3383,11 @@
         {
           "holder": "shiki",
           "since": "s21.text.083",
-          "turn": "s21.text.084"
+          "turn": "s22.text.002"
         }
       ],
       "sources": [
-        "s21.text.084"
+        "s22.text.002"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -6267,8 +6267,7 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн",
-        "minagi_zen"
+        "Минаги Дзэн"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -6315,8 +6314,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json",
-        "s22.text.001"
+        "recovery/cast/minagi_zen.json"
       ]
     },
     "minase": {
@@ -19915,8 +19913,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.001",
-        "s21.text.084"
+        "s22.text.002",
+        "s21.text.084",
+        "s22.text.001"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -26950,12 +26949,12 @@
     },
     {
       "from": "itachi_shinobi_clothes_order_s21",
-      "source": "s21.text.084",
+      "source": "s22.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2187
+  "source_turns_indexed": 2188
 }
