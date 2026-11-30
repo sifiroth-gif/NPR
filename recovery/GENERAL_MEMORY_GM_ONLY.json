@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.134",
+  "cursor": "s22.text.135",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.134:0": {
+    "canon:s22.text.135:0": {
       "aliases": [
-        "canon:s22.text.134:0",
-        "s22.text.134: По прямой заявке игрока восстановлен момент s22.133 до промокания крови и распада следа; последующие действия Карин и оклик Фукасаку пока не произошли. Максимальная к"
+        "canon:s22.text.135:0",
+        "s22.text.135: По заявке игрока после максимальной концентрации s22.134 возникли резь в обоих глазах, отведение взгляда и небольшое кровотечение. Тонкое восприятие кратко снизилось,"
       ],
       "facts": [],
-      "id": "canon:s22.text.134:0",
+      "id": "canon:s22.text.135:0",
       "kind": "canon",
-      "label": "s22.text.134: По прямой заявке игрока восстановлен момент s22.133 до промокания крови и распада следа; последующие действия Карин и оклик Фукасаку пока не произошли. Максимальная к",
+      "label": "s22.text.135: По заявке игрока после максимальной концентрации s22.134 возникли резь в обоих глазах, отведение взгляда и небольшое кровотечение. Тонкое восприятие кратко снизилось,",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.134"
+        "s22.text.135"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-07T16:40:00",
-          "excerpt": "287 года</text> ### Страна Рек. Убежище Шики Последующие три дня прошли без серьёзных происшествий. Фукасаку занимался с Джуго по утрам и вечерам. Старейшина постепенно менял упражнения, отыскивая способы уменьшения локального избытка сенчакры. К концу третьег",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.129"
         },
         {
           "at": "0010-08-08T10:35:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.133"
+        },
+        {
+          "at": "0010-08-11T17:20:00",
+          "excerpt": ", держа за самый край. Собственный порез девушка совершенно оставила без внимания. В коридоре послышались шаги Фукасаку. Старейшина остановился у открытой двери лаборатории. Его посох негромко коснулся каменного пола. Он посмотрел на Карин, затем на Шики. Морщ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.135"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.134",
+          "seen": "s22.text.135",
           "state": "В гостиной, намерен вернуться на Мьёбоку; хочет согласовать продолжение обучения."
         },
         {
@@ -2026,8 +2026,7 @@
       ],
       "sources": [
         "recovery/cast/fukasaku.json",
-        "recovery/HOT.json",
-        "s22.text.134"
+        "recovery/HOT.json"
       ]
     },
     "gaara": {
@@ -4009,7 +4008,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4017,13 +4016,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T08:47:00",
-          "excerpt": "и достала из шкафа учебные принадлежности. Запечатанные флаконы ритуксимаба остались в холодильнике. **Карин Узумаки:** — Тогда начнём с обычного раствора. Для тренировки она подготовила систему с искусственным венозным контуром. На столе разместились инструме",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.121"
         },
         {
           "at": "0010-08-04T09:47:00",
@@ -4038,11 +4030,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.132"
+        },
+        {
+          "at": "0010-08-11T17:20:00",
+          "excerpt": "сь. Боль ощущалась глубже поверхности глаз, в области глазниц. Карин остановилась с салфеткой в руке. **Карин Узумаки:** — Шики?.. Она впервые за время работы в лаборатории отложила собственные инструменты прямо посреди процедуры. Подалась вперёд, но не прикос",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.135"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.134",
+          "seen": "s22.text.135",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4052,7 +4051,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.134"
+        "s22.text.135"
       ]
     },
     "kase": {
@@ -15040,9 +15039,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.134",
+        "s22.text.135",
         "s22.text.120",
-        "s22.text.133"
+        "s22.text.133",
+        "s22.text.134"
       ]
     },
     "place:7e4da4f8e2ac8e81": {
@@ -27503,5 +27503,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2315
+  "source_turns_indexed": 2316
 }

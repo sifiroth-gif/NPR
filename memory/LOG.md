@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.135: Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s22.text.134: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), поправки игрока: 1
 - s22.text.133: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), поправки игрока: 3
 - s22.text.132: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), вещь `uchiha_house_hiraishin_mark_s22`, поправки игрока: 2
@@ -61,4 +62,3 @@
 - s22.text.078: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.077: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Цунадэ (`npc/tsunade`), Гаара (`npc/gaara`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), вещь `kisame_contact_note_s22`, поправки игрока: 1
 - s22.text.076: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), вещь `kisame_contact_note_s22`, вещь `sumi_sword`, поправки игрока: 1
-- s22.text.075: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), вещь `kisame_contact_note_s22`, поправки игрока: 1
