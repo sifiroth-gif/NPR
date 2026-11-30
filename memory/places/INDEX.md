@@ -65,11 +65,11 @@
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
 - Кусагакуре, задний двор кабинета Кирисавы Сэйны · `places/kusagakure-zadniy-dvor-kabineta-kirisavy-seyny` · 9 ход(ов), s05–s05
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
+- Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 9 ход(ов), s22–s22
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
-- Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 8 ход(ов), s22–s22
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
 - Сунагакуре, центральный госпиталь · `places/sunagakure-tsentralnyy-gospital` · 8 ход(ов), s11–s11
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
