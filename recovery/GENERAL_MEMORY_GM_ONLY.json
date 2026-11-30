@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.079",
+  "cursor": "s21.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.079:0": {
+    "canon:s21.text.080:0": {
       "aliases": [
-        "canon:s21.text.079:0",
-        "Исправление s21.text.079 по замечанию игрока: происхождение змей от Йига не является общеизвестным в Рьючидо или среди обычных змей. Хакудзя знает Йига по личным встречам; Сирамэ у"
+        "canon:s21.text.080:0",
+        "s21.text.080: Коюки и домашние змеи впервые услышали имя Йига и рассказ о его отцовстве, самостоятельности Хакудзя и родстве Шики с Йигом от Шики; не имеют независимого подтвержден"
       ],
       "facts": [],
-      "id": "canon:s21.text.079:0",
+      "id": "canon:s21.text.080:0",
       "kind": "canon",
-      "label": "Исправление s21.text.079 по замечанию игрока: происхождение змей от Йига не является общеизвестным в Рьючидо или среди обычных змей. Хакудзя знает Йига по личным встречам; Сирамэ у",
+      "label": "s21.text.080: Коюки и домашние змеи впервые услышали имя Йига и рассказ о его отцовстве, самостоятельности Хакудзя и родстве Шики с Йигом от Шики; не имеют независимого подтвержден",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.079"
+        "s21.text.080"
       ]
     },
     "captive_guard": {
@@ -3105,7 +3105,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.079",
+          "seen": "s21.text.080",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         },
         {
@@ -3525,7 +3525,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3533,13 +3533,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-04T11:15:00",
-          "excerpt": "в в медицинском ниндзюцу не привёл к заметному регрессу достигнутых результатов. Карин передала также тетрадь Джуго. За время отсутствия Шики он продолжал упражнения по распознаванию изменений циркуляции природной энергии. --- <text color=\"secondary\" size=\"xs\"",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.066"
         },
         {
           "at": "0010-06-04T14:38:00",
@@ -3554,11 +3547,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.079"
+        },
+        {
+          "at": "0010-06-04T14:52:00",
+          "excerpt": "*Коюки:** — Я хочу сама его увидеть. И спросить у Сэннин-сама, почему она никогда нам о нём не рассказывала. Джуго, до этого молча слушавший беседу, опустился на соседний каменный выступ. Одна из молодых змей перебралась к нему. Он подставил ладонь, позволив е",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.080"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.079",
+          "seen": "s21.text.080",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         },
         {
@@ -3568,7 +3568,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.079"
+        "s21.text.080"
       ]
     },
     "kabuto": {
@@ -4017,7 +4017,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.079",
+          "seen": "s21.text.080",
           "state": "Продолжает согласованное наблюдение за Итачи."
         },
         {
@@ -15386,8 +15386,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.079",
-        "s21.text.078"
+        "s21.text.080",
+        "s21.text.078",
+        "s21.text.079"
       ]
     },
     "place:8dba4901e455de90": {
@@ -25045,7 +25046,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.079",
+          "seen": "s21.text.080",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         },
         {
@@ -26222,7 +26223,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 210,
+      "mention_count": 211,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26230,13 +26231,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T14:39:00",
-          "excerpt": "вуков, короткая пауза и протяжный выдох завершили приветствие, которому его научил Йиг. Змеи замерли. Коюки резко подняла голову. Её раздвоенный язык несколько раз коснулся воздуха. Она приблизилась к Шики, внимательно вслушиваясь в непривычное произношение. *",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.077"
         },
         {
           "at": "0010-06-04T14:46:00",
@@ -26251,11 +26245,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.079"
+        },
+        {
+          "at": "0010-06-04T14:52:00",
+          "excerpt": "ваш отец. А я… Хм-м-м. Во мне есть и змеиное, и нечто из его мира, поэтому он и назвал меня братом. **Коюки:** — Йиг… Она несколько раз повторила незнакомое имя, после чего попыталась воспроизвести его средствами змеиной речи. Получилось низкое, протяжное соче",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.080"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.079",
+          "seen": "s21.text.080",
           "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         },
         {
@@ -26265,7 +26266,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s21.text.079"
+        "s21.text.080"
       ]
     },
     "white_snake_sage": {
@@ -26870,5 +26871,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2181
+  "source_turns_indexed": 2182
 }
