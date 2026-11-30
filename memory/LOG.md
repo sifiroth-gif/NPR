@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.072: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.071: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), поправки игрока: 1
 - s21.text.070: Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Йиг (`npc/yig`), вещь `shrine_signal_marks_s21`, поправки игрока: 1
 - s21.text.069: Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Йиг (`npc/yig`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.015: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s21.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
 - s21.text.013: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Итачи Учиха (`npc/itachi`), Цунадэ (`npc/tsunade`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s21.text.012: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
