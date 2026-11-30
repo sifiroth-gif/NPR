@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.077: Коюки (`npc/western_nest_young_courier`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s21.text.076: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
 - s21.text.075: Минаги Дзэн (`npc/minagi_zen`), Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`), вещь `cash_1184`, вещь `gengo_contract_s20`, вещь `shiki_minagi_marker_s20`, поправки игрока: 1
 - s21.text.074: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.020: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.019: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.018: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), поправки игрока: 1
-- s21.text.017: Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)

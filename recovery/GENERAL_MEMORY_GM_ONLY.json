@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.076",
+  "cursor": "s21.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.076:0": {
+    "canon:s21.text.077:0": {
       "aliases": [
-        "canon:s21.text.076:0",
-        "s21.text.076: постоянная прямая директива игрока — изучение языка змей вести автоматически как рутину лечения Итачи, не затягивать. При доступных учителях и времени ускоренно прово"
+        "canon:s21.text.077:0",
+        "s21.text.077: первое приветствие Шики домашних змей на их языке понято; ошибка окончания дала оттенок «сородич из далёкого гнезда». Коюки добровольно предложила ежедневную практику"
       ],
       "facts": [],
-      "id": "canon:s21.text.076:0",
+      "id": "canon:s21.text.077:0",
       "kind": "canon",
-      "label": "s21.text.076: постоянная прямая директива игрока — изучение языка змей вести автоматически как рутину лечения Итачи, не затягивать. При доступных учителях и времени ускоренно прово",
+      "label": "s21.text.077: первое приветствие Шики домашних змей на их языке понято; ошибка окончания дала оттенок «сородич из далёкого гнезда». Коюки добровольно предложила ежедневную практику",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.076"
+        "s21.text.077"
       ]
     },
     "captive_guard": {
@@ -3105,7 +3105,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.076",
+          "seen": "s21.text.077",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         },
         {
@@ -3558,7 +3558,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.076",
+          "seen": "s21.text.077",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         },
         {
@@ -4016,7 +4016,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.076",
+          "seen": "s21.text.077",
           "state": "Продолжает согласованное наблюдение за Итачи."
         },
         {
@@ -6155,8 +6155,7 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн",
-        "minagi_zen"
+        "Минаги Дзэн"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -6203,8 +6202,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json",
-        "s21.text.076"
+        "recovery/cast/minagi_zen.json"
       ]
     },
     "minase": {
@@ -16129,9 +16127,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.076",
+        "s21.text.077",
         "s20.text.178",
-        "s21.text.010"
+        "s21.text.010",
+        "s21.text.076"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -25017,7 +25016,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.076",
+          "seen": "s21.text.077",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         },
         {
@@ -25026,7 +25025,8 @@
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.077"
       ]
     },
     "sumi": {
@@ -26187,13 +26187,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 207,
+      "mention_count": 208,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26201,13 +26202,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-03T13:15:00",
-          "excerpt": "нты по контракту, портрет Сайдзэна Гэнго и карту района поиска он взял с собой. У выхода его встретила Коюки. **Коюки:** — Уже уходишь? Ладно. Буду ждать тебя здесь. Молодая змея проводила его до каменной двери, после чего вернулась в жилое крыло. Суйгецу, узн",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.056"
         },
         {
           "at": "0010-06-04T11:15:00",
@@ -26222,20 +26216,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.076"
+        },
+        {
+          "at": "0010-06-04T14:39:00",
+          "excerpt": "вуков, короткая пауза и протяжный выдох завершили приветствие, которому его научил Йиг. Змеи замерли. Коюки резко подняла голову. Её раздвоенный язык несколько раз коснулся воздуха. Она приблизилась к Шики, внимательно вслушиваясь в непривычное произношение. *",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.076",
-          "state": "Проводила Шики к выходу, осталась в убежище."
+          "seen": "s21.text.077",
+          "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         },
         {
-          "state": "Проводила Шики к выходу, осталась в убежище."
+          "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.077"
       ]
     },
     "white_snake_sage": {
@@ -26840,5 +26842,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2178
+  "source_turns_indexed": 2179
 }
