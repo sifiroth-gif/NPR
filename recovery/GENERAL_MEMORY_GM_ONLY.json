@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.047",
+  "cursor": "s21.text.048",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,20 +623,20 @@
         "s21.text.047"
       ]
     },
-    "canon:s21.text.047:0": {
+    "canon:s21.text.048:0": {
       "aliases": [
-        "canon:s21.text.047:0",
-        "s21.text.047: Шики приобрёл 5 пустых металлических шаблонов за 2000 рё, наличные 337200 рё. NEXT отставал до s21.text.045, подтверждённый s21.text.046 учтён, CAS по последней SHA."
+        "canon:s21.text.048:0",
+        "s21.text.048: игрок разрешил перемещать Шики по рынку в пределах порученных закупок. Куплены 1,5 кг местной премиальной мраморной говядины, 200 г вырезки, 3 кг мяса про запас и соп"
       ],
       "facts": [],
-      "id": "canon:s21.text.047:0",
+      "id": "canon:s21.text.048:0",
       "kind": "canon",
-      "label": "s21.text.047: Шики приобрёл 5 пустых металлических шаблонов за 2000 рё, наличные 337200 рё. NEXT отставал до s21.text.045, подтверждённый s21.text.046 учтён, CAS по последней SHA.",
+      "label": "s21.text.048: игрок разрешил перемещать Шики по рынку в пределах порученных закупок. Куплены 1,5 кг местной премиальной мраморной говядины, 200 г вырезки, 3 кг мяса про запас и соп",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.047"
+        "s21.text.048"
       ]
     },
     "captive_guard": {
@@ -729,11 +729,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s21.text.047"
+          "turn": "s21.text.048"
         }
       ],
       "sources": [
-        "s21.text.047"
+        "s21.text.048"
       ]
     },
     "chelovek_v_maske": {
@@ -6014,6 +6014,27 @@
         "recovery/cast/matsuda_p4.json"
       ]
     },
+    "meat_purchase_s21": {
+      "aliases": [
+        "meat purchase s21",
+        "Мясо и продукты для стейков и тартара"
+      ],
+      "facts": [],
+      "id": "meat_purchase_s21",
+      "kind": "item",
+      "label": "Мясо и продукты для стейков и тартара",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.048"
+        }
+      ],
+      "sources": [
+        "s21.text.048"
+      ]
+    },
     "medical_panel_operator": {
       "aliases": [
         "medical panel operator",
@@ -6757,27 +6778,6 @@
       ],
       "sources": [
         "recovery/cast/nemera.json"
-      ]
-    },
-    "nemera_document": {
-      "aliases": [
-        "nemera document"
-      ],
-      "facts": [],
-      "id": "nemera_document",
-      "kind": "item",
-      "label": "nemera document",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s12.text.078",
-          "turn": "s12.text.084"
-        }
-      ],
-      "sources": [
-        "s12.text.084"
       ]
     },
     "night_icu_physician": {
@@ -19527,9 +19527,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.047",
+        "s21.text.048",
         "s21.text.045",
-        "s21.text.046"
+        "s21.text.046",
+        "s21.text.047"
       ]
     },
     "place:d92b23c6c2ed36b8": {
@@ -24720,7 +24721,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24728,13 +24729,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T15:51:00",
-          "excerpt": "исчезло. **Мугами Шики:** — Ладно, пойдём. Нужно будет купить ещё печатей, чтобы у вас были ключи. **Суйгецу Ходзуки:** — Удобно. Значит, сможем возвращаться самостоятельно. Пока Шики находился в своей комнате, Суйгецу убрал список покупок в сумку и закрепил К",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.044"
         },
         {
           "at": "0010-05-31T16:34:00",
@@ -24749,21 +24743,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.047"
+        },
+        {
+          "at": "0010-05-31T16:54:00",
+          "excerpt": "4</text> ### Страна Рек. Северный рынок **Мугами Шики:** — Нет. Я пойду пройдусь до мясной лавки. **Суйгецу Ходзуки:** — Тогда возьму большую кастрюлю. Мясная лавка располагалась в крытой части рынка. Здесь было прохладнее, а под деревянными прилавками стояли ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.048"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.047",
-          "state": "Купил рис, овощи, сушёную рыбу и три тетради за средства группы; выбирает посуду."
+          "seen": "s21.text.048",
+          "state": "Завершил закупки группы: рис, овощи, сушёная рыба, посуда, кастрюля, три тетради. Покупки при нём, оплата из средств группы."
         },
         {
-          "state": "Купил рис, овощи, сушёную рыбу и три тетради за средства группы; выбирает посуду."
+          "state": "Завершил закупки группы: рис, овощи, сушёная рыба, посуда, кастрюля, три тетради. Покупки при нём, оплата из средств группы."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.047"
+        "s21.text.048"
       ]
     },
     "sumi": {
@@ -26123,13 +26124,6 @@
   },
   "links": [
     {
-      "from": "nemera_document",
-      "source": "s12.text.084",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "sealing_cloth_scrap",
       "source": "s12.text.084",
       "status": "projected",
@@ -26481,7 +26475,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s21.text.047",
+      "source": "s21.text.048",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26541,8 +26535,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "meat_purchase_s21",
+      "source": "s21.text.048",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2149
+  "source_turns_indexed": 2150
 }
