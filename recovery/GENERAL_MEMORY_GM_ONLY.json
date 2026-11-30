@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.041",
+  "cursor": "s22.text.042",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.041:0": {
+    "canon:s22.text.042:0": {
       "aliases": [
-        "canon:s22.text.041:0",
-        "s22.text.041: Шики сообщил Итачи, Саске и Карин, что человек, помогавший с убежищем, отказался от предложения 5 млн рё за информацию о Шики и хранит основную часть его денег. Имя, "
+        "canon:s22.text.042:0",
+        "s22.text.042: Шики сообщил Итачи, Саске и Карин имя Минаги Дзэна, его независимую посредническую работу на речной пристани Нижнего Сирана и помощь в приобретении убежища (s14.059)."
       ],
       "facts": [],
-      "id": "canon:s22.text.041:0",
+      "id": "canon:s22.text.042:0",
       "kind": "canon",
-      "label": "s22.text.041: Шики сообщил Итачи, Саске и Карин, что человек, помогавший с убежищем, отказался от предложения 5 млн рё за информацию о Шики и хранит основную часть его денег. Имя, ",
+      "label": "s22.text.042: Шики сообщил Итачи, Саске и Карин имя Минаги Дзэна, его независимую посредническую работу на речной пристани Нижнего Сирана и помощь в приобретении убежища (s14.059).",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.041"
+        "s22.text.042"
       ]
     },
     "captive_guard": {
@@ -715,7 +715,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -723,13 +723,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-04-11T17:25:20",
-          "excerpt": "трудник безопасности порта:** — Всем стоять! Он узнал медика, затем посмотрел на разбитую маску лежащего шиноби. **Человек в маске:** — Мы действовали по приказу. Изымите нашу пластину. **Сотрудник безопасности порта:** — На территории Огня? Кто дал вам разреш",
-          "source": "archive/session-014-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s14.text.011"
         },
         {
           "at": "0010-04-11T17:28:15",
@@ -744,6 +737,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.008"
+        },
+        {
+          "at": "0010-07-11T13:48:00",
+          "excerpt": "тщательно выровняв его относительно края дневника. **Итачи Учиха:** — Я помню. Особенно меня беспокоит человек в маске. Он знает, почему я вступил в Акацуки, и понимает, насколько опасным для него может оказаться мой уход. Саске поднял глаза. **Саске Учиха:** ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.042"
         }
       ],
       "projections": [],
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 191,
+      "mention_count": 192,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-11T13:38:00",
-          "excerpt": "text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Да, давай поговорим. Кстати, я набросал план. Итачи принял протянутые листы и сел за стол. Он положил рядом свой дневник, после чего принялся внимательно изучать назначения. На календаре введения ритуксимаб",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.039"
         },
         {
           "at": "0010-07-11T13:42:00",
@@ -3129,11 +3122,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.041"
+        },
+        {
+          "at": "0010-07-11T13:48:00",
+          "excerpt": "#рассказываю прямой речью# и простите но не забывайте про Акацуки, Итачи ушел и его скорее всего ищут <text color=\"secondary\" size=\"xs\">Воскресенье, 11 июля 1287 года · 13:48</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Его зовут Минаг",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.042"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.041",
+          "seen": "s22.text.042",
           "state": "Согласился остаться до завершения основного этапа лечения, хочет впоследствии обычный дом с окнами и садом; спрашивает о надёжности контакта."
         },
         {
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.041"
+        "s22.text.042"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -4104,7 +4104,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.041",
+          "seen": "s22.text.042",
           "state": "Передала устно результат наблюдения, ушла из медкабинета."
         },
         {
@@ -4114,7 +4114,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.041"
+        "s22.text.042"
       ]
     },
     "kase": {
@@ -5937,7 +5937,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -5945,13 +5945,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-04-11T17:25:20",
-          "excerpt": "трудник безопасности порта:** — Всем стоять! Он узнал медика, затем посмотрел на разбитую маску лежащего шиноби. **Человек в маске:** — Мы действовали по приказу. Изымите нашу пластину. **Сотрудник безопасности порта:** — На территории Огня? Кто дал вам разреш",
-          "source": "archive/session-014-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s14.text.011"
         },
         {
           "at": "0010-04-11T17:28:15",
@@ -5966,6 +5959,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.008"
+        },
+        {
+          "at": "0010-07-11T13:48:00",
+          "excerpt": "тщательно выровняв его относительно края дневника. **Итачи Учиха:** — Я помню. Особенно меня беспокоит человек в маске. Он знает, почему я вступил в Акацуки, и понимает, насколько опасным для него может оказаться мой уход. Саске поднял глаза. **Саске Учиха:** ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.042"
         }
       ],
       "projections": [
@@ -6285,7 +6285,7 @@
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -6293,13 +6293,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-06-03T14:08:00",
-          "excerpt": "ть, но, заметив чёрные лепестки на одежде Гэнго, он удержал служащего от преждевременного осмотра тела. **Минаги Дзэн:** — С этим уже можно работать? Получив подтверждение безопасности, он разрешил служащему приступить к регистрации. **Мугами Шики:** — Вернусь",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.065"
         },
         {
           "at": "0010-06-04T11:15:00",
@@ -6314,6 +6307,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.075"
+        },
+        {
+          "at": "0010-07-11T13:48:00",
+          "excerpt": "ресенье, 11 июля 1287 года · 13:48</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Его зовут Минаги Дзэн. Независимый посредник, работает на речной пристани Нижнего Сирана. Он занимается заказами, хранением средств и располагает полезными связями. Именн",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.042"
         }
       ],
       "projections": [
@@ -19994,7 +19994,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.041",
+        "s22.text.042",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20003,7 +20003,8 @@
         "s22.text.005",
         "s22.text.038",
         "s22.text.039",
-        "s22.text.040"
+        "s22.text.040",
+        "s22.text.041"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23715,7 +23716,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.041",
+          "seen": "s22.text.042",
           "state": "В гостиной после тренировки, намерен найти жильё с Итачи, не хочет возвращаться в Коноху при сохраняющемся влиянии Данзо."
         },
         {
@@ -23725,7 +23726,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.041"
+        "s22.text.042"
       ]
     },
     "sayu": {
@@ -27049,5 +27050,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2225
+  "source_turns_indexed": 2226
 }
