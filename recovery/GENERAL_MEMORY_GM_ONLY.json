@@ -4003,6 +4003,28 @@
         "s22.text.153"
       ]
     },
+    "karin_mother_transfer_request_s22": {
+      "aliases": [
+        "karin mother transfer request s22",
+        "Старое ходатайство о переводе пациентки к Кирисаве Сэйне"
+      ],
+      "facts": [],
+      "id": "karin_mother_transfer_request_s22",
+      "kind": "item",
+      "label": "Старое ходатайство о переводе пациентки к Кирисаве Сэйне",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "karin",
+          "since": "s22.text.152",
+          "turn": "s22.text.153"
+        }
+      ],
+      "sources": [
+        "s22.text.153"
+      ]
+    },
     "kase": {
       "aliases": [
         "kase",
@@ -27391,6 +27413,13 @@
       "source": "s22.text.076",
       "status": "projected",
       "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "karin_mother_transfer_request_s22",
+      "source": "s22.text.153",
+      "status": "projected",
+      "to": "karin",
       "type": "held_by"
     }
   ],
