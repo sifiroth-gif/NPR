@@ -1256,11 +1256,23 @@ def _split_state(hot):
     return public, secret
 
 
+def _needs_tight_memory(hot):
+    """Apply the same byte budgets as the persisted public and private state.
+
+    The undo snapshot lives in its own file and must not trigger GM_ONLY pressure.
+    Private pressure is advisory, never a new fold gate.
+    """
+    public, secret = _split_state(hot)
+    secret.pop("undo", None)
+    return (len(_dump_hot(public).encode("utf-8")) > HOT_NORM or
+            len(_dump_hot(secret).encode("utf-8")) >= limits.GM_ONLY_NORM * 9 // 10)
+
+
 def _write_state(state_dir, hot, before=("", "")):
     state_dir = Path(state_dir)
     public, secret = _split_state(hot)
     undo_text = _dump({"schema": "npr-undo/1", "access": secret["access"], "undo": secret.pop("undo")})
-    texts = (_dump_hot(public), _dump(secret))
+    texts = (_dump_hot(public), _dump_hot(secret))
     for path, text, old in zip((HOT_PATH, SECRET_PATH), texts, before):
         if text != old:
             (state_dir / path).parent.mkdir(parents=True, exist_ok=True)
@@ -1640,10 +1652,9 @@ def fold(state_dir):
     hot["_checks"].extend(plot.schedule(hot))   # главы со сроком мира открываются сами
     _cap_cards(hot)
     # Давнее — из оперативной памяти в archive/aged/ (и на страницы вики); у предела — строже.
-    measure = lambda h: len(_dump_hot(_split_state(h)[0]).encode("utf-8"))
-    aged = aging.apply(state_dir, hot, size=measure, limit=HOT_NORM)
+    aged = aging.apply(state_dir, hot, needs_tight=_needs_tight_memory, compact_inactive=True)
     if limits.trim_requested(state_dir):   # игрок выбрал строгую разгрузку сейчас
-        extra = aging._pass(state_dir, hot, aging.TIGHT)
+        extra = aging._pass(state_dir, hot, aging.TIGHT, compact_inactive=True)
         aged = {k: aged.get(k, 0) + extra.get(k, 0) for k in set(aged) | set(extra) if aged.get(k, 0) + extra.get(k, 0)}
         aged["by_request"] = 1
     if aged:
