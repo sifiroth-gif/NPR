@@ -145,6 +145,7 @@
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
+- Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 3 ход(ов), s22–s22
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
@@ -333,7 +334,6 @@
 - Страна Рек, подземное убежище Шики в южных известняковых горах · `places/strana-rek-podzemnoe-ubezhishche-shiki-v-yuzhnykh-izvestnyak` · 1 ход(ов), s20–s20
 - Страна Рек, убежище Акацуки у озера · `places/strana-rek-ubezhishche-akatsuki-u-ozera` · 1 ход(ов), s11–s11
 - Страна Рек, убежище «Чёрный створ» · `places/strana-rek-ubezhishche-chernyy-stvor` · 1 ход(ов), s09–s09
-- Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 1 ход(ов), s22–s22
 - Страна Рек, южные предгорья · `places/strana-rek-yuzhnye-predgorya` · 1 ход(ов), s16–s16
 - Страна Рисовых Полей, северная окраина · `places/strana-risovykh-poley-severnaya-okraina` · 1 ход(ов), s08–s08
 - Страна Травы, лес у северных болот · `places/strana-travy-les-u-severnykh-bolot` · 1 ход(ов), s12–s12

@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 531.26
-- at: 0010-06-13T16:40:05
+- value: 531.46
+- at: 0010-06-13T16:41:18
 - state: готов
 - why: 
 - last: turn: s22.text.019; spent: 6.25; what: Физический Хирайшин к сигнальной метке старого дерева
