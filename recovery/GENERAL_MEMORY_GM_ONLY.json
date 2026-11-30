@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.074",
+  "cursor": "s21.text.075",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.074:0": {
+    "canon:s21.text.075:0": {
       "aliases": [
-        "canon:s21.text.074:0",
-        "s21.text.074: Шики принял обращение Йига «брат». Йиг согласился учить древней змеиной речи, Сирамэ — повседневной; продемонстрированы сигналы безопасности и осмотра окрестностей. Р"
+        "canon:s21.text.075:0",
+        "s21.text.075: первый урок змеиной речи завершён, базовое приветствие родича, предупреждение об опасности, безопасность и просьба о помощи освоены; понимание полноценной речи и своб"
       ],
       "facts": [],
-      "id": "canon:s21.text.074:0",
+      "id": "canon:s21.text.075:0",
       "kind": "canon",
-      "label": "s21.text.074: Шики принял обращение Йига «брат». Йиг согласился учить древней змеиной речи, Сирамэ — повседневной; продемонстрированы сигналы безопасности и осмотра окрестностей. Р",
+      "label": "s21.text.075: первый урок змеиной речи завершён, базовое приветствие родича, предупреждение об опасности, безопасность и просьба о помощи освоены; понимание полноценной речи и своб",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.074"
+        "s21.text.075"
       ]
     },
     "captive_guard": {
@@ -721,11 +721,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s21.text.048"
+          "turn": "s21.text.075"
         }
       ],
       "sources": [
-        "s21.text.048"
+        "s21.text.075"
       ]
     },
     "chelovek_v_maske": {
@@ -2260,11 +2260,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.126",
-          "turn": "s21.text.065"
+          "turn": "s21.text.075"
         }
       ],
       "sources": [
-        "s21.text.065"
+        "s21.text.075"
       ]
     },
     "genma": {
@@ -4013,8 +4013,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s21.text.074"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -6144,13 +6143,14 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -6158,13 +6158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-06-03T14:01:00",
-          "excerpt": "ку вошёл ростовщик. Он приблизился к телу, сверил особые приметы с портретом и внимательно осмотрел лицо погибшего. **Минаги Дзэн:** — Сайдзэн Гэнго. Предварительно совпадает. Я немедленно вызову представителей заказчиков для официального опознания. Он открыл ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.064"
         },
         {
           "at": "0010-06-03T14:08:00",
@@ -6179,19 +6172,33 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.066"
+        },
+        {
+          "at": "0010-06-04T14:37:00",
+          "excerpt": "Вместо него лежал документ с тремя свежими печатями. Минаги ожидал возле нескольких запечатанных денежных ящиков. **Минаги Дзэн:** — Добрый день, Мугами-сан. Заказчики подтвердили личность погибшего сегодня утром. Никаких претензий к исполнению контракта нет. ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.075"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s21.text.066",
-          "state": "Согласился сохранить метку до получения Шики выплаты.",
+          "seen": "s21.text.075",
+          "state": "Закрыл контракт Гэнго, выдал 36,1 млн наличными, принял удаление метки.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
+          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
+        },
+        {
+          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
+          "state": "Закрыл контракт Гэнго, выдал 36,1 млн наличными, принял удаление метки.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json"
+        "recovery/cast/minagi_zen.json",
+        "recovery/HOT.json",
+        "s21.text.075"
       ]
     },
     "minase": {
@@ -12341,6 +12348,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.075",
         "s20.text.126",
         "s21.text.064",
         "s21.text.065"
@@ -13044,9 +13052,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.074",
         "s21.text.072",
-        "s21.text.073"
+        "s21.text.073",
+        "s21.text.074"
       ]
     },
     "place:671c7a89453e2518": {
@@ -23419,12 +23427,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.055",
+          "seen": "s21.text.075",
           "state": "Согласился обеспечивать экстренную связь своей пластиной; намерен оставаться с братом."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s21.text.075"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24036,11 +24045,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.127",
-          "turn": "s20.text.178"
+          "turn": "s21.text.075"
         }
       ],
       "sources": [
-        "s20.text.178"
+        "s21.text.075"
       ]
     },
     "shiki_nail_sample_1287": {
@@ -24387,7 +24396,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 209,
+      "mention_count": 210,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24395,13 +24404,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T13:22:00",
-          "excerpt": "ляешься ли ты в том числе отцом змей Рьючидо? **Йиг:** — Да. Ответ прозвучал без малейшего колебания. Сирамэ медленно распрямила кольца своего тела. Её светлые глаза остановились на лице древнего существа. Йиг поднялся с каменной плиты и направился к одному из",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.072"
         },
         {
           "at": "0010-06-04T13:24:00",
@@ -24416,26 +24418,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.074"
+        },
+        {
+          "at": "0010-06-04T14:37:00",
+          "excerpt": "головы. Сангэнган позволял воспроизводить работу отдельных мышечных групп с исключительной точностью. Сирамэ исправляла ошибки произношения. Особую сложность представляли выражения, связанные с родством. В змеиной речи существовало несколько различных понятий ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.075"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.074",
-          "state": "Сопроводила Шики к святилищу, указала место исчезнувших кладок.",
+          "seen": "s21.text.075",
+          "state": "Осталась у святилища для проверки дежурств после помощи Шики с первым уроком.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Сопроводила Шики к святилищу, указала место исчезнувших кладок.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s21.text.074"
+        "s21.text.075"
       ]
     },
     "shiranami": {
@@ -26356,17 +26359,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.074",
-          "state": "Согласился обучать Шики древней змеиной речи."
-        },
-        {
+          "seen": "s21.text.075",
           "state": "Согласился обучать Шики древней змеиной речи."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s21.text.074"
+        "s21.text.075"
       ]
     },
     "zhaba": {
@@ -26710,14 +26709,14 @@
     },
     {
       "from": "gengo_contract_s20",
-      "source": "s21.text.065",
+      "source": "s21.text.075",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "shiki_minagi_marker_s20",
-      "source": "s20.text.178",
+      "source": "s21.text.075",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26731,7 +26730,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s21.text.048",
+      "source": "s21.text.075",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26829,5 +26828,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2176
+  "source_turns_indexed": 2177
 }
