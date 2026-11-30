@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.080",
+  "cursor": "s21.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.080:0": {
+    "canon:s21.text.081:0": {
       "aliases": [
-        "canon:s21.text.080:0",
-        "s21.text.080: Коюки и домашние змеи впервые услышали имя Йига и рассказ о его отцовстве, самостоятельности Хакудзя и родстве Шики с Йигом от Шики; не имеют независимого подтвержден"
+        "canon:s21.text.081:0",
+        "s21.text.081: Джуго лично услышал утверждение Шики о частично божественной природе самого Шики и отсутствии древнего внешнего божества в Джуго; не знает подробностей слияния и не п"
       ],
       "facts": [],
-      "id": "canon:s21.text.080:0",
+      "id": "canon:s21.text.081:0",
       "kind": "canon",
-      "label": "s21.text.080: Коюки и домашние змеи впервые услышали имя Йига и рассказ о его отцовстве, самостоятельности Хакудзя и родстве Шики с Йигом от Шики; не имеют независимого подтвержден",
+      "label": "s21.text.081: Джуго лично услышал утверждение Шики о частично божественной природе самого Шики и отсутствии древнего внешнего божества в Джуго; не знает подробностей слияния и не п",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.080"
+        "s21.text.081"
       ]
     },
     "captive_guard": {
@@ -3105,16 +3105,12 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.080",
-          "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
-        },
-        {
+          "seen": "s21.text.081",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3525,7 +3521,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3533,13 +3529,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-04T14:38:00",
-          "excerpt": "ению с первыми днями лечения, хотя остаточные изменения лёгочной ткани сохранялись. В тренировочном помещении Джуго продолжал упражнения по распознаванию природной энергии. Сангэнган различал неоднородное её распределение в тканях его организма. Пока Джуго огр",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.076"
         },
         {
           "at": "0010-06-04T14:48:00",
@@ -3554,11 +3543,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.080"
+        },
+        {
+          "at": "0010-06-04T14:55:00",
+          "excerpt": "самостоятельным. Но нужно разделять что вы видели, а что нет. Он вас защищает, я тому свидетель. #к джуго# Джуго тут сложнее в тебе точно нет древнего внешнего божества, а я частично им являюсь. Но не могу пока этого объяснить <text color=\"secondary\" size=\"xs\"",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.080",
+          "seen": "s21.text.081",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         },
         {
@@ -3568,7 +3564,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.080"
+        "s21.text.081"
       ]
     },
     "kabuto": {
@@ -4017,16 +4013,12 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.080",
-          "state": "Продолжает согласованное наблюдение за Итачи."
-        },
-        {
+          "seen": "s21.text.081",
           "state": "Продолжает согласованное наблюдение за Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -6400,7 +6392,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -6408,13 +6400,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0010-05-31T18:25:00",
-          "excerpt": "вободным участком каменного пола возникло небольшое облако белого дыма, из которого показалась знакомая молодая змея. **Коюки:** — Шики! Она быстро приблизилась к нему, поднялась по одежде и устроилась на плече, привычно обвив часть шеи. Несколько раз высунув ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.052"
         },
         {
           "at": "0010-06-03T13:15:00",
@@ -6429,6 +6414,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.079"
+        },
+        {
+          "at": "0010-06-04T14:55:00",
+          "excerpt": "чно нет древнего внешнего божества, а я частично им являюсь. Но не могу пока этого объяснить. Джуго замер. Молодая змея продолжала ползти по его предплечью. Достигнув локтевого сгиба, она остановилась, ощутив изменение положения руки. **Джуго:** — Божества?.. ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.081"
         }
       ],
       "projections": [
@@ -6948,7 +6940,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 270,
+      "mention_count": 271,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6956,13 +6948,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-31T15:20:00",
-          "excerpt": "я на стул, развернув его так, чтобы видеть одновременно Шики и выход из кухни. **Суйгецу Ходзуки:** — Мне Орочимару тоже много чего рассказывал о науке. Только из резервуара меня почему-то не выпускал. Улыбка, прежде почти постоянно присутствовавшая на лице ме",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.039"
         },
         {
           "at": "0010-06-01T11:20:00",
@@ -6977,6 +6962,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.054"
+        },
+        {
+          "at": "0010-06-04T14:55:00",
+          "excerpt": "оторую убирала Карин. Джуго посмотрел в сторону жилых помещений, затем вновь на Шики. **Джуго:** — Я думал, что Орочимару каким-то образом изменил тебя. Или ты сам нашёл способ изменить своё тело. Он подставил вторую ладонь, помогая змее спуститься на камень. ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.081"
         }
       ],
       "projections": [
@@ -15386,9 +15378,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.080",
+        "s21.text.081",
         "s21.text.078",
-        "s21.text.079"
+        "s21.text.079",
+        "s21.text.080"
       ]
     },
     "place:8dba4901e455de90": {
@@ -24431,7 +24424,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 211,
+      "mention_count": 212,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24439,13 +24432,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T13:27:00",
-          "excerpt": "чить меня языку твоих детей? **Йиг:** — Могу. Странно, что Белая Змея до сих пор не научила тебя ему. Сирамэ повернула голову к Шики. **Сирамэ:** — Действительно. Мы столько времени проводим вместе, а разговаривать продолжаем на человеческом языке. Йиг подозва",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.074"
         },
         {
           "at": "0010-06-04T14:37:00",
@@ -24460,6 +24446,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.076"
+        },
+        {
+          "at": "0010-06-04T14:55:00",
+          "excerpt": "ей постепенно покинули собравшуюся группу, возвращаясь в глубину расщелин. **Коюки:** — Тогда я дождусь Сирамэ. Может быть, она согласится отвести меня к нему. Шики повернулся к Джуго. **Мугами Шики:** — Джуго, тут сложнее. В тебе точно нет древнего внешнего б",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.081"
         }
       ],
       "projections": [
@@ -25046,16 +25039,12 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.080",
-          "state": "Получил ключ, проверил открытие двери, поужинал."
-        },
-        {
+          "seen": "s21.text.081",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "recovery/HOT.json"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -26223,7 +26212,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 211,
+      "mention_count": 212,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26231,13 +26220,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T14:46:00",
-          "excerpt": "xt> ### Страна Рек. Убежище Шики **Мугами Шики:** — Что-то вы очень оживлённо обсуждаете, друзья. **Коюки:** — Они спорят, кто тебя научил. Некоторые решили, что ты всегда понимал нашу речь, просто скрывал это. Из-за каменного выступа выползла тёмная змея. Она",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.078"
         },
         {
           "at": "0010-06-04T14:48:00",
@@ -26252,11 +26234,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.080"
+        },
+        {
+          "at": "0010-06-04T14:55:00",
+          "excerpt": "самостоятельным. Но нужно разделять то, что вы видели, а что нет. Он вас защищает, я тому свидетель. Коюки передала слова Шики остальным. Тёмная змея немного отодвинулась, освобождая место одному из своих детёнышей. Тот свернулся возле её головы. Ещё несколько",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.080",
+          "seen": "s21.text.081",
           "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         },
         {
@@ -26266,7 +26255,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s21.text.080"
+        "s21.text.081"
       ]
     },
     "white_snake_sage": {
@@ -26871,5 +26860,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2182
+  "source_turns_indexed": 2183
 }
