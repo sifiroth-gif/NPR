@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.022",
+  "cursor": "s22.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s22.text.023:0": {
+      "aliases": [
+        "canon:s22.text.023:0",
+        "s22.text.023: свидетельство мужчины, раздавившего яйцо: из Страны Рек, отрицает службу деревне, утверждает, что еженедельный скупщик покупает живых змей, яйца и иногда ядовитые жел"
+      ],
+      "facts": [],
+      "id": "canon:s22.text.023:0",
+      "kind": "canon",
+      "label": "s22.text.023: свидетельство мужчины, раздавившего яйцо: из Страны Рек, отрицает службу деревне, утверждает, что еженедельный скупщик покупает живых змей, яйца и иногда ядовитые жел",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.023"
       ]
     },
     "captive_guard": {
@@ -7601,10 +7617,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.022",
+        "s22.text.023",
         "s22.text.019",
         "s22.text.020",
-        "s22.text.021"
+        "s22.text.021",
+        "s22.text.022"
       ]
     },
     "place:044ad4b26c25586d": {
@@ -22804,7 +22821,7 @@
       "id": "river_herb_gatherer_s16",
       "kind": "npc",
       "label": "Сборщик",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-04-29T19:10:00",
@@ -22826,6 +22843,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.022"
+        },
+        {
+          "at": "0010-06-13T16:42:25",
+          "excerpt": "ие продолжало ухудшаться, пульс становился всё слабее. Выпавший клинок лежал возле раскрытой ладони. Другой сборщик медленно опустился на колени рядом с мешком. Он следил за Шики, не решаясь даже отползти в сторону. Третий продолжал убегать по лесной тропе; пр",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.023"
         }
       ],
       "projections": [
@@ -26867,5 +26891,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2207
+  "source_turns_indexed": 2208
 }

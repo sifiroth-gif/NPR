@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 521.58
-- at: 0010-06-13T16:42:00
+- value: 521.65
+- at: 0010-06-13T16:42:25
 - state: готов
 - why: 
 - last: turn: s22.text.022; spent: 10.0; what: Сэнпо: Багровая линька

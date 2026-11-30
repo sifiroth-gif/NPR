@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.023: поправки игрока: 1
 - s22.text.022: бой
 - s22.text.021: поправки игрока: 1
 - s22.text.020: Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`)
@@ -61,4 +62,3 @@
 - s21.text.050: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), вещь `blank_metal_seals_s21`, поправки игрока: 1
 - s21.text.049: Суйгецу Ходзуки (`npc/suigetsu`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s21.text.048: Суйгецу Ходзуки (`npc/suigetsu`), вещь `cash_1184`, вещь `meat_purchase_s21`, поправки игрока: 1
-- s21.text.047: Суйгецу Ходзуки (`npc/suigetsu`), вещь `cash_1184`, вещь `blank_metal_seals_s21`, поправки игрока: 1
