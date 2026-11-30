@@ -154,10 +154,90 @@ def prose_errors(ledger, turn):
     return sorted(set(errors))
 
 
+def transition_errors(ledger, turn):
+    """Literal, source-scoped guards for previously invalidated world facts.
+
+    A guard is authored with an explicit fact, never inferred from a search hit.
+    Only exact forbidden assertions in narrator paragraphs are errors. Other
+    mentions are review cues; dialogue and recollections are not world claims.
+    """
+    if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    # Apply explicitly declared new transitions first; a legitimate acquisition
+    # or other state change can supersede an earlier restriction.
+    import copy
+    current = copy.deepcopy(ledger)
+    entity_memory._update(current, turn)
+    scoped = set(((turn.get("d") or {}).get("scene") or {}).get("present") or [])
+    errors = []
+    at = turn.get("at")
+    for entity, card in current.get("entities", {}).items():
+        names = [entity, card.get("label", "")] + list(card.get("aliases", []))
+        for fact in card.get("facts", []):
+            guard = fact.get("narration_guard")
+            if not isinstance(guard, dict) or fact.get("superseded_by"):
+                continue
+            if at and ((fact.get("valid_from") and fact["valid_from"] > at)
+                       or (fact.get("valid_until") and fact["valid_until"] <= at)):
+                continue
+            # A source-confirmed forbidden assertion must be tied to the
+            # relevant entity, not an unrelated object/person in the scene.
+            phrases = guard.get("forbidden") or []
+            if not isinstance(phrases, list):
+                continue
+            for block in re.split(r"\n\s*\n", turn.get("gm") or ""):
+                if block.lstrip().startswith(("**", "—", "–", "«", ">", "#", "<")):
+                    continue
+                text = _clean(block)
+                if entity not in scoped and not any(
+                        entity_memory._match(text, n) for n in names if n):
+                    continue
+                if any(isinstance(phrase, str) and _clean(phrase) and _clean(phrase) in text
+                       for phrase in phrases):
+                    errors.append(f"{entity}.{fact['field']}: восстановлен отменённый факт; "
+                                  f"источник {fact['source']}; актуально {fact['value']!r}")
+    return sorted(set(errors))
+
+
+# These conservative cues catch omission of structured changes. They are
+# review prompts, NOT assertions or automatic updates from free prose.
+CHANGE_CUES = (
+    (re.compile(r"\b(?:оставил[аи]?|выбросил[аи]?|сж[её]г|уничтожил[аи]?|передал[аи]?|потерял[аи]?)\b", re.I),
+     re.compile(r"\b(?:плащ\w*|кольц\w*|оружи\w*|меч\w*|свит\w*|метк\w*|ключ\w*|документ\w*|деньг\w*|предмет\w*|экипиров\w*)\b", re.I),
+     ("things", "entity_facts"), "передача/утрата предмета"),
+    (re.compile(r"\b(?:покинул[аи]?|вышел|вышла|вступил[аи]?|исключ[её]н[аы]?|отр[её]кся|отреклась)\b", re.I),
+     re.compile(r"\b(?:организаци\w*|клан\w*|акацуки|отряд\w*|союз\w*|служб\w*)\b", re.I),
+     ("cast", "entity_facts"), "изменение принадлежности"),
+    (re.compile(r"\b(?:умер(?:ла|ли)?|погиб(?:ла|ли)?|убит(?:а|ы)?|казн[её]н(?:а|ы)?)\b", re.I),
+     None, ("body_status", "fight", "cast", "entity_facts"), "смерть/гибель"),
+    (re.compile(r"\b(?:сгорел[аио]?|разрушен[аоы]?|уничтожен[аоы]?)\b", re.I),
+     re.compile(r"\b(?:убежищ\w*|дом\w*|здани\w*|святилищ\w*|лаборатори\w*|деревн\w*|пещер\w*)\b", re.I),
+     ("things", "entity_facts", "scene"), "изменение места"),
+)
+
+
+def transition_cues(turn):
+    if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    d = turn.get("d") or {}
+    text = "\n".join(p for p in re.split(r"\n\s*\n", turn.get("gm") or "")
+                     if not p.lstrip().startswith(("**", "—", "–", "«", ">", "#", "<")))
+    notes = []
+    for verb, subject, fields, label in CHANGE_CUES:
+        for paragraph in text.splitlines():
+            if verb.search(paragraph) and (subject is None or subject.search(paragraph)):
+                if not any(d.get(field) for field in fields):
+                    notes.append(f"Переход состояния ({label}): проверь, что изменённый факт, "
+                                 "его источник и отсутствие прежнего состояния внесены в структурную дельту.")
+                break
+    return notes
+
+
 def review(ledger, turn):
     errors = entity_memory.claim_errors(ledger, turn)
     errors.extend(assertions_errors(ledger, turn))
     errors.extend(prose_errors(ledger, turn))
+    errors.extend(transition_errors(ledger, turn))
     return {"ok": not errors, "errors": sorted(set(errors)),
             "scope": "typed world assertions and limited literal narration only",
             "rule": "No result can certify every sentence of free prose."}
