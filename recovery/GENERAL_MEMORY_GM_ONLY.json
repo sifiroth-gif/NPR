@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.139",
+  "cursor": "s22.text.140",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.139:0": {
+    "canon:s22.text.140:0": {
       "aliases": [
-        "canon:s22.text.139:0",
-        "s22.text.139: По делегации Шики сообщил, что в четвёртой пробе s22.138 намеревался только рассмотреть организацию чакры, не задавал форму, движение, длительность и реакцию структур"
+        "canon:s22.text.140:0",
+        "s22.text.140: Шики предложил другую идею и переместился с Карин и Фукасаку на нижнюю площадку. Карин обработала собственный порез и намерена наблюдать за состоянием Шики; Джуго осв"
       ],
       "facts": [],
-      "id": "canon:s22.text.139:0",
+      "id": "canon:s22.text.140:0",
       "kind": "canon",
-      "label": "s22.text.139: По делегации Шики сообщил, что в четвёртой пробе s22.138 намеревался только рассмотреть организацию чакры, не задавал форму, движение, длительность и реакцию структур",
+      "label": "s22.text.140: Шики предложил другую идею и переместился с Карин и Фукасаку на нижнюю площадку. Карин обработала собственный порез и намерена наблюдать за состоянием Шики; Джуго осв",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.139"
+        "s22.text.140"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 75,
+      "mention_count": 76,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-11T17:27:00",
-          "excerpt": "а · 17:27</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Тогда, когда сосредоточил внимание. Фукасаку нахмурился. Старейшина несколько раз постучал пальцем по рукояти посоха. **Фукасаку:** — Но ты ведь сосредоточил внимание, а не направил туда чакру. Э",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.137"
         },
         {
           "at": "0010-08-11T18:15:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.139"
+        },
+        {
+          "at": "0010-08-11T18:20:00",
+          "excerpt": "енировочная площадка **Мугами Шики:** — Нет, у меня другая идея. Пойдёмте на тренировочную площадку. Фукасаку поднял посох. **Фукасаку:** — Хорошо. Посмотрим, что ты задумал. Карин тем временем достала из шкафа перевязочные принадлежности. Обработав собственны",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.140"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.139",
+          "seen": "s22.text.140",
           "state": "В гостиной, намерен вернуться на Мьёбоку; хочет согласовать продолжение обучения."
         },
         {
@@ -2026,8 +2026,7 @@
       ],
       "sources": [
         "recovery/cast/fukasaku.json",
-        "recovery/HOT.json",
-        "s22.text.139"
+        "recovery/HOT.json"
       ]
     },
     "gaara": {
@@ -3555,7 +3554,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 77,
+      "mention_count": 78,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3562,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-07T16:40:00",
-          "excerpt": "Страна Рек. Убежище Шики Последующие три дня прошли без серьёзных происшествий. Фукасаку занимался с Джуго по утрам и вечерам. Старейшина постепенно менял упражнения, отыскивая способы уменьшения локального избытка сенчакры. К концу третьего дня Джуго уже дост",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.129"
         },
         {
           "at": "0010-08-08T10:35:00",
@@ -3584,16 +3576,27 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.133"
+        },
+        {
+          "at": "0010-08-11T18:20:00",
+          "excerpt": "ли тренировочные манекены и деревянные мишени со следами многочисленных попаданий. На одной из циновок сидел Джуго. При появлении Шики он прекратил упражнение и поднялся. Фукасаку попросил его освободить площадку. Джуго собрал свои принадлежности и переместилс",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.140"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.133",
+          "seen": "s22.text.140",
+          "state": "В отдельных случаях уменьшает избыток сенчакры в покое; при движении не воспроизводит."
+        },
+        {
           "state": "В отдельных случаях уменьшает избыток сенчакры в покое; при движении не воспроизводит."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "recovery/HOT.json"
       ]
     },
     "kabuto": {
@@ -4009,7 +4012,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4017,13 +4020,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T09:47:00",
-          "excerpt": "сь передать другим. Карин медленно закрыла журнал и повернула его к Джуго, оставив перед ним чистую страницу. **Карин Узумаки:** — Тогда начнём с наблюдений. А если понадобится что-то ещё, сначала обсудим это с тобой. Фукасаку согласно кивнул. За стеной негром",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.124"
         },
         {
           "at": "0010-08-08T10:35:00",
@@ -4038,11 +4034,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.135"
+        },
+        {
+          "at": "0010-08-11T18:20:00",
+          "excerpt": "инадлежности. Обработав собственный порез, она забрала несколько чистых салфеток и медицинский журнал. **Карин Узумаки:** — Только на этот раз я буду следить ещё и за твоим состоянием. Она произнесла это без вопросительной интонации. *** Нижняя тренировочная п",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.140"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.139",
+          "seen": "s22.text.140",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4052,7 +4055,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.139"
+        "s22.text.140"
       ]
     },
     "kase": {
@@ -12478,6 +12481,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.140",
         "s22.text.125"
       ]
     },
@@ -15040,14 +15044,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.139",
         "s22.text.120",
         "s22.text.133",
         "s22.text.134",
         "s22.text.135",
         "s22.text.136",
         "s22.text.137",
-        "s22.text.138"
+        "s22.text.138",
+        "s22.text.139"
       ]
     },
     "place:7e4da4f8e2ac8e81": {
@@ -24144,12 +24148,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.132",
+          "seen": "s22.text.140",
           "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s22.text.140"
       ]
     },
     "sayu": {
@@ -27508,5 +27513,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2320
+  "source_turns_indexed": 2321
 }
