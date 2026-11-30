@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 171.84
-- at: 0010-07-11T13:56:00
+- value: 172.84
+- at: 0010-07-11T14:02:00
 - state: готов
 - why: 
 - last: turn: s22.text.038; spent: 6.25; what: Физический Хирайшин в убежище
