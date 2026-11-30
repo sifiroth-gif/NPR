@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.111",
+  "cursor": "s22.text.112",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.111:0": {
+    "canon:s22.text.112:0": {
       "aliases": [
-        "canon:s22.text.111:0",
-        "s22.text.111: Джирайя уже знал от Шики о разновидности Хирайшина без физических меток из личного разговора при Цунадэ и Шизунэ 9.05 s17.056–057. На сообщение об освоении неназванно"
+        "canon:s22.text.112:0",
+        "s22.text.112: Шики сообщил Джирайе о возможности очень сложного пространственного перемещения по памяти посредством Сангэнгана. Джирайя не знает пока подробностей первого успеха s1"
       ],
       "facts": [],
-      "id": "canon:s22.text.111:0",
+      "id": "canon:s22.text.112:0",
       "kind": "canon",
-      "label": "s22.text.111: Джирайя уже знал от Шики о разновидности Хирайшина без физических меток из личного разговора при Цунадэ и Шизунэ 9.05 s17.056–057. На сообщение об освоении неназванно",
+      "label": "s22.text.112: Шики сообщил Джирайе о возможности очень сложного пространственного перемещения по памяти посредством Сангэнгана. Джирайя не знает пока подробностей первого успеха s1",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.111"
+        "s22.text.112"
       ]
     },
     "captive_guard": {
@@ -3407,7 +3407,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 170,
+      "mention_count": 171,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3415,13 +3415,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-03T10:32:00",
-          "excerpt": ", сошёл бы с ума. Но тут как с волосами или одеждой: пока не обращаю внимания, не чувствую и не вижу. Джирайя медленно кивнул. **Мугами Шики:** — Наруто, ты ведь тоже, когда смотришь, не видишь свой нос. Узумаки замер с палочками в руке. Его глаза чуть заметно",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.109"
         },
         {
           "at": "0010-08-03T11:00:00",
@@ -3436,11 +3429,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.111"
+        },
+        {
+          "at": "0010-08-03T11:02:00",
+          "excerpt": "ремещаться по памяти. Это то, что отличает эти глаза. И само перемещение осуществляется с их помощью. Джирайя медленно распрямился. **Джирайя:** — По памяти? Он помолчал, словно проверяя, правильно ли услышал сказанное. **Джирайя:** — То есть тебе достаточно т",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.112"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.111",
+          "seen": "s22.text.112",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         },
         {
@@ -3450,7 +3450,7 @@
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s22.text.111"
+        "s22.text.112"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -14322,6 +14322,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.112",
         "s22.text.111"
       ]
     },
@@ -26765,13 +26766,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 249,
+      "mention_count": 250,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26779,13 +26781,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T10:32:00",
-          "excerpt": "жуго. Хотя ему предстоит научиться замечать опасные изменения, а не игнорировать их. За окном зашелестели листья. Коюки вернулась из сада и устроилась на нагретом солнцем подоконнике. На её мордочке осталась небольшая частичка земли, которую она безуспешно пыт",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.109"
         },
         {
           "at": "0010-08-03T11:00:00",
@@ -26800,20 +26795,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.111"
+        },
+        {
+          "at": "0010-08-03T11:02:00",
+          "excerpt": "голосами молодых жаб. Джирайя прикрыл дверь гостевой комнаты, оставив её немного приоткрытой, чтобы не мешать Коюки. Змея приподняла голову, но вскоре снова улеглась на постель. **Джирайя:** — Допустим, ты помнишь комнату, в которой побывал год назад. За это в",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.112"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.111",
-          "state": "Поохотилась в разрешённом саду, сыта, перебралась в гостевую комнату."
+          "seen": "s22.text.112",
+          "state": "Отдыхает на постели гостевой комнаты, не вмешивается в разговор."
         },
         {
-          "state": "Поохотилась в разрешённом саду, сыта, перебралась в гостевую комнату."
+          "state": "Отдыхает на постели гостевой комнаты, не вмешивается в разговор."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.112"
       ]
     },
     "white_snake_sage": {
@@ -27397,5 +27400,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2294
+  "source_turns_indexed": 2295
 }
