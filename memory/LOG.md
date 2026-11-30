@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.143: Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s22.text.142: Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), поправки игрока: 1
 - s22.text.141: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), Джуго (`npc/jugo`), поправки игрока: 1
 - s22.text.140: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s22.text.086: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s22.text.085: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), Гаара (`npc/gaara`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s22.text.084: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), koyuki (`npc/koyuki`), поправки игрока: 1
-- s22.text.083: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), поправки игрока: 1
