@@ -1,4 +1,4 @@
-# Саске Учиха · разговоры с Шики (75 ходов)
+# Саске Учиха · разговоры с Шики (76 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -10,4 +10,4 @@
 - s17: 4 ходов, s17.text.081–s17.text.084 → `memory/npc/sasuke.talk.s17.md`
 - s20: 11 ходов, s20.text.036–s20.text.048 → `memory/npc/sasuke.talk.s20.md`
 - s21: 13 ходов, s21.text.008–s21.text.056 → `memory/npc/sasuke.talk.s21.md`
-- s22: 5 ходов, s22.text.009–s22.text.013 → `memory/npc/sasuke.talk.s22.md`
+- s22: 6 ходов, s22.text.009–s22.text.014 → `memory/npc/sasuke.talk.s22.md`
