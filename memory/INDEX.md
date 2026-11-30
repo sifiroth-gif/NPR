@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s21.text.082`
+# Карта мира NPR · на ходе `s21.text.083`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,16 +6,16 @@
 - места · `places/INDEX` (389) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (292)
-- Джуго —  · `npc/jugo` · в сцене
+- Безымянный обитатель святилища — Мужчина в грубой ткани, перекрывающиеся чешуи, выступающая … · `npc/shrine_dweller_s20`
+- Джуго —  · `npc/jugo`
+- Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Итачи Учиха (Итачи, Учиха) — внешность: Длинные чёрные волосы, перечёркнутый протектор К… · `npc/itachi`
 - Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
-- Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu`
 - Карин Узумаки (Карин) —  · `npc/karin`
 - Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
 - Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
-- Безымянный обитатель святилища — Мужчина в грубой ткани, перекрывающиеся чешуи, выступающая … · `npc/shrine_dweller_s20`
 - Хранитель лабораторных пропусков госпиталя —  · `npc/hospital_pass_custodian`
 - Сайдзэн Гэнго (Сайдзэн, Гэнго) —  · `npc/saizen_gengo`
 - Возчик — по подписи в сцене · `npc/vozchik`
@@ -306,7 +306,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (158)
+## Вещи (159)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -345,6 +345,7 @@
 - `itachi_old_medicine_case_s20` · `items/itachi_old_medicine_case_s20`
 - `itachi_report_copies` · `items/itachi_report_copies`
 - `itachi_rituximab_s20` · `items/itachi_rituximab_s20`
+- `itachi_shinobi_clothes_order_s21` · `items/itachi_shinobi_clothes_order_s21`
 - `itachi_treatment_protocol_s20` · `items/itachi_treatment_protocol_s20`
 - `jiraiya_first_letter_s17` · `items/jiraiya_first_letter_s17`
 - `kabuto_letter_0416` · `items/kabuto_letter_0416`

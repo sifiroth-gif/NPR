@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.082",
+  "cursor": "s21.text.083",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.082:0": {
+    "canon:s21.text.083:0": {
       "aliases": [
-        "canon:s21.text.082:0",
-        "s21.text.082: прямое указание игрока — дальше сжимать рутину и проматывать более продолжительные периоды до значимых событий, сокращать малосодержательные разговоры. Тренировка с С"
+        "canon:s21.text.083:0",
+        "s21.text.083: анонимный заказ полного усиленного комплекта шиноби для Итачи, стоимость 78000 из сейфа, готовность 7.06 после 15:00; имя Итачи не произносилось. При Шики прежние 325"
       ],
       "facts": [],
-      "id": "canon:s21.text.082:0",
+      "id": "canon:s21.text.083:0",
       "kind": "canon",
-      "label": "s21.text.082: прямое указание игрока — дальше сжимать рутину и проматывать более продолжительные периоды до значимых событий, сокращать малосодержательные разговоры. Тренировка с С",
+      "label": "s21.text.083: анонимный заказ полного усиленного комплекта шиноби для Итачи, стоимость 78000 из сейфа, готовность 7.06 после 15:00; имя Итачи не произносилось. При Шики прежние 325",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.082"
+        "s21.text.083"
       ]
     },
     "captive_guard": {
@@ -3110,8 +3110,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "s21.text.082"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3265,6 +3264,27 @@
       ],
       "sources": [
         "s21.text.005"
+      ]
+    },
+    "itachi_shinobi_clothes_order_s21": {
+      "aliases": [
+        "itachi shinobi clothes order s21",
+        "Заказ усиленного комплекта одежды шиноби"
+      ],
+      "facts": [],
+      "id": "itachi_shinobi_clothes_order_s21",
+      "kind": "item",
+      "label": "Заказ усиленного комплекта одежды шиноби",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.083"
+        }
+      ],
+      "sources": [
+        "s21.text.083"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -3522,7 +3542,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 43,
+      "mention_count": 44,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3530,13 +3550,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-04T14:52:00",
-          "excerpt": "*Коюки:** — Я хочу сама его увидеть. И спросить у Сэннин-сама, почему она никогда нам о нём не рассказывала. Джуго, до этого молча слушавший беседу, опустился на соседний каменный выступ. Одна из молодых змей перебралась к нему. Он подставил ладонь, позволив е",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.080"
         },
         {
           "at": "0010-06-04T14:55:00",
@@ -3551,21 +3564,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.082"
+        },
+        {
+          "at": "0010-06-05T15:35:00",
+          "excerpt": ">Суббота, 5 июня 1287 года · 14:15–15:35</text> ### Страна Рек. Чёрный рынок Нижнего Сирана Оставив Джуго продолжать наблюдения за своим состоянием, Шики подготовился к выходу и взял из сейфа деньги. По дороге его ненадолго задержала Сирамэ. **Сирамэ:** — С кл",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.083"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.082",
-          "state": "5.06 распознал предвестник спонтанной локальной трансформации до внешних признаков, самостоятельно прервал пассивное упражнение, удалился от змей; трансформация прекратилась, сознание сохранено. Причинность неизвестна."
-        },
-        {
+          "seen": "s21.text.083",
           "state": "5.06 распознал предвестник спонтанной локальной трансформации до внешних признаков, самостоятельно прервал пассивное упражнение, удалился от змей; трансформация прекратилась, сознание сохранено. Причинность неизвестна."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "recovery/HOT.json",
-        "s21.text.082"
+        "s21.text.083"
       ]
     },
     "kabuto": {
@@ -20978,6 +20994,25 @@
         "s03.text.112"
       ]
     },
+    "place:ea78678f7e46ca0f": {
+      "aliases": [
+        "place:ea78678f7e46ca0f",
+        "Страна Рек, Нижний Сиран, мастерская чёрного рынка",
+        "Страна Рек",
+        "Нижний Сиран",
+        "мастерская чёрного рынка"
+      ],
+      "facts": [],
+      "id": "place:ea78678f7e46ca0f",
+      "kind": "place",
+      "label": "Страна Рек, Нижний Сиран, мастерская чёрного рынка",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.083"
+      ]
+    },
     "place:eac83ac84f150544": {
       "aliases": [
         "place:eac83ac84f150544",
@@ -22962,27 +22997,6 @@
         "recovery/cast/root_field_needle_man.json"
       ]
     },
-    "root_seal_needle": {
-      "aliases": [
-        "root seal needle"
-      ],
-      "facts": [],
-      "id": "root_seal_needle",
-      "kind": "item",
-      "label": "root seal needle",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "nemera",
-          "since": "s13.text.068",
-          "turn": "s13.text.068"
-        }
-      ],
-      "sources": [
-        "s13.text.068"
-      ]
-    },
     "root_wayhouse_liaison": {
       "aliases": [
         "root wayhouse liaison",
@@ -24071,11 +24085,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s21.text.078"
+          "since": "s21.text.078",
+          "turn": "s21.text.083"
         }
       ],
       "sources": [
-        "s21.text.078"
+        "s21.text.083"
       ]
     },
     "shiki_minagi_marker_s20": {
@@ -24444,7 +24459,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 213,
+      "mention_count": 214,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24452,13 +24467,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T14:38:00",
-          "excerpt": "* изучение змеиной речи переведено на автоматическое ведение, как и лечение Итачи. Повседневная практика с Коюки и Сирамэ, древняя речь — при встречах с Йигом. Отдельно буду показывать только существенные достижения. Без искусственного растягивания обучения. *",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.076"
         },
         {
           "at": "0010-06-04T14:55:00",
@@ -24473,12 +24481,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.082"
+        },
+        {
+          "at": "0010-06-05T15:35:00",
+          "excerpt": "воим состоянием, Шики подготовился к выходу и взял из сейфа деньги. По дороге его ненадолго задержала Сирамэ. **Сирамэ:** — С кладками пока спокойно. Но не возле каждого гнезда постоянно находится змея, способная активировать твою метку. Я попробую распределит",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.083"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.082",
+          "seen": "s21.text.083",
           "state": "Вернулась в убежище, подтвердила Коюки рассказ Йига.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24486,7 +24501,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s21.text.082"
+        "s21.text.083"
       ]
     },
     "shiranami": {
@@ -24593,7 +24608,8 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища"
+        "Безымянный обитатель святилища",
+        "shrine_dweller_s20"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24603,12 +24619,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.071",
+          "seen": "s21.text.083",
           "state": "Освоил подачу чакры в формулу, обучил способных обитателей и распределяет обязанности."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json"
+        "recovery/cast/shrine_dweller_s20.json",
+        "s21.text.083"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -25065,8 +25082,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "s21.text.082"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -26227,8 +26243,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -26272,8 +26287,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s21.text.082"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -26456,13 +26470,6 @@
     }
   },
   "links": [
-    {
-      "from": "root_seal_needle",
-      "source": "s13.text.068",
-      "status": "projected",
-      "to": "nemera",
-      "type": "held_by"
-    },
     {
       "from": "shiki_private_line_kiri_plate",
       "source": "s16.text.068",
@@ -26871,12 +26878,19 @@
     },
     {
       "from": "shiki_living_safe_s21",
-      "source": "s21.text.078",
+      "source": "s21.text.083",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "itachi_shinobi_clothes_order_s21",
+      "source": "s21.text.083",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2184
+  "source_turns_indexed": 2185
 }
