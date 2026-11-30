@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.004",
+  "cursor": "s22.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3084,7 +3084,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 171,
+      "mention_count": 172,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3092,13 +3092,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:02:00",
-          "excerpt": "Доброе утро Итачи. Не уходи никуда, я сейчас вернусь #иду в комнату забираю свёрток с подарком и иду назад к нему. Шики сейчас в домашней одежде# <text color=\"secondary\" size=\"xs\">Среда, 9 июн",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.002"
         },
         {
           "at": "0010-06-09T08:04:00",
@@ -3113,11 +3106,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.004"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": "=\"xs\">Среда, 9 июня 1287 года · 08:15</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Я рад. Итачи с улыбкой кивнул и начал поправлять застёжки наручей, подгоняя их под запястья. Одну из них пришлось немного ослабить: за время болезни объём его мышц уме",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.004",
+          "seen": "s22.text.005",
           "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
         },
         {
@@ -3129,7 +3129,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.004"
+        "s22.text.005"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3602,7 +3602,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3610,13 +3610,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-05T14:15:00",
-          "excerpt": "к следующему этапу терапии. ### 5 июня. 14:10 — тренировочный зал Во время очередного самостоятельного упражнения Джуго неожиданно прекратил медитацию. Он положил ладонь на левую сторону шеи. Под кожей начали проступать первые признаки трансформации: локальное",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.082"
         },
         {
           "at": "0010-06-05T15:35:00",
@@ -3631,16 +3624,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.084"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": "по интонации, споря с Карин. За стенами жилого крыла Сангэнган различал знакомые контуры чакры Саске и Джуго. У последнего сохранялись характерные колебания природной энергии, пока не переходившие в спонтанную трансформацию. В нижней части убежища среди обычны",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.083",
-          "state": "5.06 распознал предвестник спонтанной локальной трансформации до внешних признаков, самостоятельно прервал пассивное упражнение, удалился от змей; трансформация прекратилась, сознание сохранено. Причинность неизвестна."
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 в жилом крыле; колебания природной энергии без наблюдаемой трансформации."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "s22.text.005"
       ]
     },
     "kabuto": {
@@ -4089,12 +4090,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.081",
-          "state": "Продолжает согласованное наблюдение за Итачи."
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 на кухне убежища."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "s22.text.005"
       ]
     },
     "kase": {
@@ -7016,7 +7018,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 272,
+      "mention_count": 273,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7024,13 +7026,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-06-01T11:57:00",
-          "excerpt": "ился в Конохе. Люди Данзо пытались выяснить происхождение моего Шарингана и характер моих отношений с Орочимару. Я предложил им передать своему руководителю, что предпочитаю разговаривать с ним лично. Саске внимательно слушал. **Мугами Шики:** — Мы встретились",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.054"
         },
         {
           "at": "0010-06-04T14:55:00",
@@ -7045,6 +7040,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.084"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": "| Джуго | Жилое крыло | | Коюки | Нижние помещения | | Сирамэ | Нижние помещения | Саске подготовил вопросы к Орочимару, но ещё не отправился к нему. Остальные также не покидали убежище окончательно. У каждого из четырёх гостей есть собственный ключ. **Ход Шик",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.005"
         }
       ],
       "projections": [
@@ -19870,11 +19872,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.004",
+        "s22.text.005",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
-        "s22.text.003"
+        "s22.text.003",
+        "s22.text.004"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23543,12 +23546,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.084",
-          "state": "Согласился обеспечивать экстренную связь своей пластиной; намерен оставаться с братом."
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 в жилом крыле убежища; визит к Орочимару ещё впереди."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s22.text.005"
       ]
     },
     "sayu": {
@@ -24478,7 +24482,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 215,
+      "mention_count": 216,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24486,13 +24490,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-05T14:15:00",
-          "excerpt": "бственного оружия для следующего движения. К вечеру поединки завершились без травм. --- ### Следующие сутки Сирамэ вернулась из святилища. Коюки долго расспрашивала её о Йиге, получив наконец независимое подтверждение рассказа Шики. Изучение змеиной речи продо",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.082"
         },
         {
           "at": "0010-06-05T15:35:00",
@@ -24507,19 +24504,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.084"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": "е переходившие в спонтанную трансформацию. В нижней части убежища среди обычных змей находились Коюки и Сирамэ. Итачи ещё раз осмотрел рукава новой куртки, после чего перевёл взгляд в сторону кухни. **Итачи Учиха:** — Интересно, помнит ли Саске, какой сегодня ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.084",
-          "state": "Вернулась в убежище, подтвердила Коюки рассказ Йига.",
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 в нижних помещениях убежища.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s22.text.005"
       ]
     },
     "shiranami": {
@@ -25071,12 +25076,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.082",
-          "state": "Получил ключ, проверил открытие двери, поужинал."
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 на кухне убежища."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json"
+        "recovery/cast/suigetsu.json",
+        "s22.text.005"
       ]
     },
     "sumi": {
@@ -26237,13 +26243,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 214,
+      "mention_count": 215,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26251,13 +26258,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T14:55:00",
-          "excerpt": "самостоятельным. Но нужно разделять то, что вы видели, а что нет. Он вас защищает, я тому свидетель. Коюки передала слова Шики остальным. Тёмная змея немного отодвинулась, освобождая место одному из своих детёнышей. Тот свернулся возле её головы. Ещё несколько",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.081"
         },
         {
           "at": "0010-06-05T14:15:00",
@@ -26272,16 +26272,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.084"
+        },
+        {
+          "at": "0010-06-09T08:15:00",
+          "excerpt": ", пока не переходившие в спонтанную трансформацию. В нижней части убежища среди обычных змей находились Коюки и Сирамэ. Итачи ещё раз осмотрел рукава новой куртки, после чего перевёл взгляд в сторону кухни. **Итачи Учиха:** — Интересно, помнит ли Саске, какой ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.084",
-          "state": "Услышала независимый рассказ Сирамэ о Йиге; продолжает языковую практику."
+          "seen": "s22.text.005",
+          "state": "На 9.06 08:15 в нижних помещениях убежища."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "s22.text.005"
       ]
     },
     "white_snake_sage": {
@@ -26844,5 +26852,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2190
+  "source_turns_indexed": 2191
 }
