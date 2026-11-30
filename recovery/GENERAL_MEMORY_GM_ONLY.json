@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.051",
+  "cursor": "s21.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.051:0": {
+    "canon:s21.text.052:0": {
       "aliases": [
-        "canon:s21.text.051:0",
-        "s21.text.051: игрок временно разрешил действия и речь Шики только в пределах показа ключей, переодевания, приготовления тартара и ужина. Пять ключей проверены и выданы каждому из п"
+        "canon:s21.text.052:0",
+        "s21.text.052: Шики согласился обсудить Данзо с братьями завтра после медицинских процедур. Коюки добровольно призвана, на плече Шики. Подтверждённый s21.051 учтён при отставании NE"
       ],
       "facts": [],
-      "id": "canon:s21.text.051:0",
+      "id": "canon:s21.text.052:0",
       "kind": "canon",
-      "label": "s21.text.051: игрок временно разрешил действия и речь Шики только в пределах показа ключей, переодевания, приготовления тартара и ужина. Пять ключей проверены и выданы каждому из п",
+      "label": "s21.text.052: Шики согласился обсудить Данзо с братьями завтра после медицинских процедур. Коюки добровольно призвана, на плече Шики. Подтверждённый s21.051 учтён при отставании NE",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.051"
+        "s21.text.052"
       ]
     },
     "captive_guard": {
@@ -3007,7 +3007,7 @@
       "id": "itachi",
       "kind": "npc",
       "label": "Итачи Учиха",
-      "mention_count": 85,
+      "mention_count": 86,
       "mentions": [
         {
           "at": "0010-03-15T08:40:04",
@@ -3015,13 +3015,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.045"
-        },
-        {
-          "at": "0010-05-31T15:36:00",
-          "excerpt": "шки. За прошедшие дни он успел освоиться на кухне и теперь вполне уверенно ориентировался среди её содержимого. **Итачи Учиха:** — Нам понадобятся рис, овощи и рыба. Приготовлением пищи могу заниматься я. Саске поднял глаза на брата. Его лицо на мгновение утра",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.042"
         },
         {
           "at": "0010-05-31T17:16:00",
@@ -3036,11 +3029,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.051"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "кой белой змеёй, заметно отличавшейся размерами от Сирамэ. **Коюки:** — Здравствуй, Итачи. Тебе уже лучше? **Итачи Учиха:** — Значительно. Благодарю. Взгляд Коюки переместился на тарелки. Запах приготовленного мяса явно заинтересовал её, хотя сама она предпочи",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.051",
+          "seen": "s21.text.052",
           "state": "Получил ключ, приготовил стейки, попросил присутствовать при разговоре о Данзо."
         },
         {
@@ -3049,8 +3049,7 @@
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s21.text.051"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3461,7 +3460,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3469,13 +3468,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T16:40:00",
-          "excerpt": "дения караванов. Суйгецу тем временем обнаружил стопку простых тетрадей у торговца бумагой. Вспомнив просьбу Джуго, он добавил три штуки к своим покупкам. <caption>Приобретено: 5 пустых металлических шаблонов печати. Расход: 2 000 рё. Наличные: 337 200 рё.</ca",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.047"
         },
         {
           "at": "0010-05-31T17:03:00",
@@ -3490,11 +3482,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.051"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "ю сородичку. Коюки ответила ей коротким шипением, после чего вновь принялась рассматривать людей за столом. Джуго отложил палочки и немного отодвинулся, освобождая пространство рядом с Шики. Суйгецу с любопытством наблюдал за маленькой белой змеёй, заметно отл",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.051",
+          "seen": "s21.text.052",
           "state": "Получил ключ, ознакомился с входом, поужинал."
         },
         {
@@ -3503,8 +3502,7 @@
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "recovery/HOT.json",
-        "s21.text.051"
+        "recovery/HOT.json"
       ]
     },
     "kabuto": {
@@ -3953,7 +3951,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.051",
+          "seen": "s21.text.052",
           "state": "Получила ключ, ознакомилась с входом, помогла с ужином."
         },
         {
@@ -3962,8 +3960,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s21.text.051"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -6358,7 +6355,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -6366,13 +6363,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0010-05-10T12:05:00",
-          "excerpt": "прозрачная кожа. Из расщелины возле жилых помещений показалась белая головка. **Коюки:** — Шики! Ты вернулся. Молодая змея быстро спустилась с уступа, но вместо привычного стремления забраться на его плечо остановилась у ног. **Коюки:** — У нас кое-что случило",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.060"
         },
         {
           "at": "0010-05-14T15:14:00",
@@ -6387,6 +6377,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.113"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "вободным участком каменного пола возникло небольшое облако белого дыма, из которого показалась знакомая молодая змея. **Коюки:** — Шики! Она быстро приблизилась к нему, поднялась по одежде и устроилась на плече, привычно обвив часть шеи. Несколько раз высунув ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
@@ -13472,7 +13469,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.051",
+        "s21.text.052",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -23158,17 +23155,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.051",
-          "state": "Получил ключ, предложил завтра обсудить Данзо при Итачи."
+          "seen": "s21.text.052",
+          "state": "Согласился на разговор после завтрашних процедур Итачи."
         },
         {
-          "state": "Получил ключ, предложил завтра обсудить Данзо при Итачи."
+          "state": "Согласился на разговор после завтрашних процедур Итачи."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s21.text.051"
+        "s21.text.052"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24173,7 +24170,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 199,
+      "mention_count": 200,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24181,13 +24178,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T15:18:00",
-          "excerpt": "л оружия, но прежняя непринуждённость исчезла. **Суйгецу Ходзуки:** — Нет. Саске об этом ничего не говорил. Сирамэ спустилась на пол. Проходя возле мечника, она остановилась и подняла голову. **Сирамэ:** — Шики меня лечил. Суйгецу посмотрел на белую змею. На е",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.038"
         },
         {
           "at": "0010-05-31T15:20:00",
@@ -24202,12 +24192,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.051"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "еи. Несколько раз высунув раздвоенный язык, Коюки оглядела собравшихся. **Коюки:** — Ого! Все уже пришли? Сирамэ приподняла голову, приветствуя младшую сородичку. Коюки ответила ей коротким шипением, после чего вновь принялась рассматривать людей за столом. Дж",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.051",
+          "seen": "s21.text.052",
           "state": "Проверила нижние пещеры, сообщила об отсутствии замеченной опасности; намерена завтра посетить святилище.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24220,8 +24217,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s21.text.051"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -24741,7 +24737,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24749,13 +24745,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T17:03:00",
-          "excerpt": "ды. Пойдём, уйдём с улиц, и сейчас я нас перенесу. Сделаю вам ключи и покажу, как ими пользоваться. **Суйгецу Ходзуки:** — Перенесёшь? Он подхватил покупки и последовал за Шики. За последними торговыми рядами начиналась дорога, огибавшая небольшой лесистый хол",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.049"
         },
         {
           "at": "0010-05-31T17:16:00",
@@ -24770,11 +24759,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.051"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "о заинтересовал её, хотя сама она предпочитала свежую рыбу. **Коюки:** — А вы здесь теперь все вместе живёте? **Суйгецу Ходзуки:** — Похоже на то. Я Суйгецу. Коюки представилась остальным. Джуго ответил ей мягким голосом, а Карин с улыбкой наблюдала за тем, ка",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.051",
+          "seen": "s21.text.052",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         },
         {
@@ -24783,8 +24779,7 @@
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json",
-        "s21.text.051"
+        "recovery/HOT.json"
       ]
     },
     "sumi": {
@@ -25895,13 +25890,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 202,
+      "mention_count": 203,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -25909,13 +25905,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T08:29:00",
-          "excerpt": "между вдохами. Тем не менее даже при разговоре сохранялись признаки ограниченного дыхательного резерва. Коюки проводила взглядом очередной кусочек рыбы. **Коюки:** — Шики, я схожу к ручью. Может быть, поймаю себе завтрак. Она спустилась по ножке стола и самост",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.068"
         },
         {
           "at": "0010-05-24T08:32:00",
@@ -25930,16 +25919,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.070"
+        },
+        {
+          "at": "0010-05-31T18:25:00",
+          "excerpt": "Тогда после процедур #призыв коюки# <text color=\"secondary\" size=\"xs\">Понедельник, 31 мая 1287 года · 18:25</text> ### Страна Рек. Убежище Шики. Кухня **Мугами Шики:** — Тогда после процедур. **Саске Учиха:",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s20.text.071",
-          "state": "Самостоятельно направилась к ручью за пищей."
+          "seen": "s21.text.052",
+          "state": "Добровольно прибыла по призыву, на плече Шики, познакомилась с гостями, хочет снова путешествовать с ним."
+        },
+        {
+          "state": "Добровольно прибыла по призыву, на плече Шики, познакомилась с гостями, хочет снова путешествовать с ним."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s21.text.052"
       ]
     },
     "white_snake_sage": {
@@ -26565,5 +26566,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2153
+  "source_turns_indexed": 2154
 }
