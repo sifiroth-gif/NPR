@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.039",
+  "cursor": "s22.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.039:0": {
+    "canon:s22.text.040:0": {
       "aliases": [
-        "canon:s22.text.039:0",
-        "s22.text.039: план поддержания ремиссии s22.033 передан Итачи лично; прочитан, новые лекарства и инфузии ещё не вводились. Дневник Итачи лежит на столе, Шики не изучил. Итачи и Сас"
+        "canon:s22.text.040:0",
+        "s22.text.040: Шики допустил самостоятельную жизнь Итачи теоретически, рекомендовал закончить основное лечение в убежище; решение оставил братьям. Итачи добровольно согласился остат"
       ],
       "facts": [],
-      "id": "canon:s22.text.039:0",
+      "id": "canon:s22.text.040:0",
       "kind": "canon",
-      "label": "s22.text.039: план поддержания ремиссии s22.033 передан Итачи лично; прочитан, новые лекарства и инфузии ещё не вводились. Дневник Итачи лежит на столе, Шики не изучил. Итачи и Сас",
+      "label": "s22.text.040: Шики допустил самостоятельную жизнь Итачи теоретически, рекомендовал закончить основное лечение в убежище; решение оставил братьям. Итачи добровольно согласился остат",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.039"
+        "s22.text.040"
       ]
     },
     "captive_guard": {
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 189,
+      "mention_count": 190,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-11T13:15:00",
-          "excerpt": "#создание плана поддержания ремиссии что то типа рецепта для Итачи# <text color=\"secondary\" size=\"xs\">Воскресенье, 11 июля 1287 года</text> Шики составляет для Итачи индивидуальную программу поддержания ремиссии. Теперь главная задача состо",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.033"
         },
         {
           "at": "0010-07-11T13:34:00",
@@ -3129,15 +3122,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.039"
+        },
+        {
+          "at": "0010-07-11T13:42:00",
+          "excerpt": "ше бы закончить лечение тут. Смотрите сами, могу подсказать человека, который помог мне с этим местом. Итачи вновь раскрыл лечебный протокол. Он провёл пальцем по календарю обследований, задержался на схеме снижения преднизолона и задумчиво постучал ногтем по ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.040"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.039",
-          "state": "Получил письменный протокол поддержания ремиссии, готов обсуждать самостоятельную жизнь и контрольные визиты."
+          "seen": "s22.text.040",
+          "state": "Согласился остаться до завершения основного этапа лечения, хочет впоследствии обычный дом с окнами и садом; спрашивает о надёжности контакта."
         },
         {
-          "state": "Получил письменный протокол поддержания ремиссии, готов обсуждать самостоятельную жизнь и контрольные визиты."
+          "state": "Согласился остаться до завершения основного этапа лечения, хочет впоследствии обычный дом с окнами и садом; спрашивает о надёжности контакта."
         }
       ],
       "sources": [
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.039"
+        "s22.text.040"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3295,6 +3295,27 @@
       ],
       "sources": [
         "recovery/cast/itachi_puppet.json"
+      ]
+    },
+    "itachi_remission_plan_s22": {
+      "aliases": [
+        "itachi remission plan s22",
+        "Письменный протокол поддержания ремиссии Итачи"
+      ],
+      "facts": [],
+      "id": "itachi_remission_plan_s22",
+      "kind": "item",
+      "label": "Письменный протокол поддержания ремиссии Итачи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "itachi",
+          "since": "s22.text.040"
+        }
+      ],
+      "sources": [
+        "s22.text.040"
       ]
     },
     "itachi_rituximab_s20": {
@@ -4083,12 +4104,16 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.038",
+          "seen": "s22.text.040",
+          "state": "Передала устно результат наблюдения, ушла из медкабинета."
+        },
+        {
           "state": "Передала устно результат наблюдения, ушла из медкабинета."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -19968,14 +19993,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.039",
+        "s22.text.040",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
         "s22.text.003",
         "s22.text.004",
         "s22.text.005",
-        "s22.text.038"
+        "s22.text.038",
+        "s22.text.039"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23687,7 +23713,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.039",
+          "seen": "s22.text.040",
           "state": "В гостиной после тренировки, намерен найти жильё с Итачи, не хочет возвращаться в Коноху при сохраняющемся влиянии Данзо."
         },
         {
@@ -23697,7 +23723,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.039"
+        "s22.text.040"
       ]
     },
     "sayu": {
@@ -24668,8 +24694,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s22.text.039"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -27012,8 +27037,15 @@
       "status": "projected",
       "to": "shrine_dweller_s20",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_remission_plan_s22",
+      "source": "s22.text.040",
+      "status": "projected",
+      "to": "itachi",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2223
+  "source_turns_indexed": 2224
 }

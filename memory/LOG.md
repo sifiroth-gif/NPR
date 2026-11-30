@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.040: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), вещь `itachi_remission_plan_s22`, поправки игрока: 1
 - s22.text.039: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s22.text.038: Итачи Учиха (`npc/itachi`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.037: Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.067: Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), бой, поправки игрока: 1
 - s21.text.066: Минаги Дзэн (`npc/minagi_zen`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.065: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_body_s21`, вещь `gengo_contract_s20`, поправки игрока: 1
-- s21.text.064: Сайдзэн Гэнго (`npc/saizen_gengo`), вещь `gengo_body_s21`, бой, поправки игрока: 1
