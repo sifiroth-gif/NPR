@@ -60,11 +60,13 @@ def _norm(value):
 
 
 def _text(value, size=None):
-    if isinstance(value, (list, tuple)):
-        value = "; ".join(_text(v) for v in value if v)
+    if isinstance(value, bool):
+        value = "да" if value else "нет"
+    elif isinstance(value, (list, tuple)):
+        value = "; ".join(_text(v) for v in value if v is not None and v != "")
     elif isinstance(value, dict):
         value = "; ".join(f"{k}: {_text(v)}" for k, v in value.items() if v not in (None, "", [], {}))
-    text = " ".join(str(value or "").split())
+    text = " ".join(str("" if value is None else value).split())
     return text if size is None or len(text) <= size else text[: size - 1] + "…"
 
 
@@ -343,7 +345,8 @@ def _merge_roster(store, roster):
             entity["sources"].append(ROSTER)
 
 
-def _merge_ledger(store, ledger):
+def _merge_ledger(store, ledger, at=None):
+    from . import entity_memory
     for key, card in (ledger or {}).get("entities", {}).items():
         target = _match(store, [key] + list(card.get("aliases") or [])) or key
         entity = _entity(store, target)
@@ -351,12 +354,15 @@ def _merge_ledger(store, ledger):
             if alias not in entity["aliases"] and _norm(alias) != _norm(entity["name"]):
                 entity["aliases"].append(alias)
         for fact in card.get("facts") or []:
-            if fact.get("superseded_by"):
+            if fact.get("visibility") == "gm_only" or not entity_memory.active_at(fact, at):
                 continue
             label = {"sex": "пол", "age_at_discovery": "возраст", "identity": "кто это"}.get(
                 fact.get("field"), _text(fact.get("field")))
+            value = _text(fact.get("value"))
+            if not value:
+                continue
             series = entity["stable"].setdefault(label, [])
-            _push(series, fact.get("value"), fact.get("source") or "ENTITY_LEDGER")
+            _push(series, value, fact.get("source") or "ENTITY_LEDGER")
 
 
 def _match(store, names):
@@ -493,7 +499,8 @@ def build(state_dir, hot, source_root=None):
                                           "what": _text(episode.get("what"), 400)})
             _seen(entity, episode.get("turn"))
         entity["history_file"] = f"archive/npc-memory/{path.name}"
-    _merge_ledger(store, _read_json(state_dir / "recovery/ENTITY_LEDGER_GM_ONLY.json", {}))
+    _merge_ledger(store, _read_json(state_dir / "recovery/ENTITY_LEDGER_GM_ONLY.json", {}),
+                  (hot.get("cursor") or {}).get("at"))
     for key, hidden in (hot.get("_hides") or {}).items():
         if key in store and hidden:
             store[key]["gm"]["hides"] = _text(hidden)
@@ -709,6 +716,8 @@ def _npc_page(entity, present):
         lines.append("- не записано. Не выдумывай: открой первый ход персонажа или оставь черту "
                      "неопределённой; новую черту запиши в d.cast.<id>.facts или look.")
     for label, series in entity["stable"].items():
+        if not series:
+            continue
         lines.append(_line(label, series[-1]))
         for old in series[:-1]:
             lines.append(f"    - прежде: {old['v']}{_src(old['src'])}")
