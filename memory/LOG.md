@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.047: Суйгецу Ходзуки (`npc/suigetsu`), вещь `cash_1184`, вещь `blank_metal_seals_s21`, поправки игрока: 1
 - s21.text.046: Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s21.text.045: Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s21.text.044: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.172: Сирамэ (`npc/shirame`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Мицу (`npc/mitsu`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), поправки игрока: 1
 - s20.text.171: Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), Сирамэ (`npc/shirame`), вещь `shrine_hiraishin_coin_s20`
 - s20.text.170: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s20.text.169: Йиг (`npc/yig`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1

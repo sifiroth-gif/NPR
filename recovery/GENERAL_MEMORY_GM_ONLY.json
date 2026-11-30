@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.046",
+  "cursor": "s21.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,50 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s21.text.046:0": {
+    "blank_metal_seals_s21": {
       "aliases": [
-        "canon:s21.text.046:0",
-        "s21.text.046: на северном рынке пять пустых металлических шаблонов предложены по 400 рё (новая местная цена, назначенная ведущим), всего 2000. Сделка ещё не завершена."
+        "blank metal seals s21",
+        "Пять пустых металлических шаблонов печати"
       ],
       "facts": [],
-      "id": "canon:s21.text.046:0",
+      "id": "blank_metal_seals_s21",
+      "kind": "item",
+      "label": "Пять пустых металлических шаблонов печати",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-05-31T16:36:00",
+          "excerpt": "Добрый день. Мне нужно пять пустых металлических шаблонов печати <text color=\"secondary\" size=\"xs\">Понедельник, 31 мая 1287 года · 16:36</text> ### Страна Рек. Северный рынок **Мугами Шики:** — Добрый",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.046"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.047",
+          "turn": "s21.text.047"
+        }
+      ],
+      "sources": [
+        "s21.text.047"
+      ]
+    },
+    "canon:s21.text.047:0": {
+      "aliases": [
+        "canon:s21.text.047:0",
+        "s21.text.047: Шики приобрёл 5 пустых металлических шаблонов за 2000 рё, наличные 337200 рё. NEXT отставал до s21.text.045, подтверждённый s21.text.046 учтён, CAS по последней SHA."
+      ],
+      "facts": [],
+      "id": "canon:s21.text.047:0",
       "kind": "canon",
-      "label": "s21.text.046: на северном рынке пять пустых металлических шаблонов предложены по 400 рё (новая местная цена, назначенная ведущим), всего 2000. Сделка ещё не завершена.",
+      "label": "s21.text.047: Шики приобрёл 5 пустых металлических шаблонов за 2000 рё, наличные 337200 рё. NEXT отставал до s21.text.045, подтверждённый s21.text.046 учтён, CAS по последней SHA.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.046"
+        "s21.text.047"
       ]
     },
     "captive_guard": {
@@ -699,11 +729,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s20.text.177"
+          "turn": "s21.text.047"
         }
       ],
       "sources": [
-        "s20.text.177"
+        "s21.text.047"
       ]
     },
     "chelovek_v_maske": {
@@ -3434,7 +3464,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3442,13 +3472,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T15:36:00",
-          "excerpt": "льно. Карин прыснула со смеху. **Саске Учиха:** — Благодарю. Я останусь. **Карин Узумаки:** — Тогда и я. **Джуго:** — Я тоже. Суйгецу обвёл товарищей взглядом и забросил дорожную сумку на плечо. **Суйгецу Ходзуки:** — Ладно, уговорили. Возьму на себя закупки. ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.042"
         },
         {
           "at": "0010-05-31T15:42:00",
@@ -3463,6 +3486,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.044"
+        },
+        {
+          "at": "0010-05-31T16:40:00",
+          "excerpt": "дения караванов. Суйгецу тем временем обнаружил стопку простых тетрадей у торговца бумагой. Вспомнив просьбу Джуго, он добавил три штуки к своим покупкам. <caption>Приобретено: 5 пустых металлических шаблонов печати. Расход: 2 000 рё. Наличные: 337 200 рё.</ca",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.047"
         }
       ],
       "projections": [
@@ -19497,8 +19527,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.046",
-        "s21.text.045"
+        "s21.text.047",
+        "s21.text.045",
+        "s21.text.046"
       ]
     },
     "place:d92b23c6c2ed36b8": {
@@ -23200,27 +23231,6 @@
         "recovery/cast/sayu.json"
       ]
     },
-    "seal_boot_scrap": {
-      "aliases": [
-        "seal boot scrap"
-      ],
-      "facts": [],
-      "id": "seal_boot_scrap",
-      "kind": "item",
-      "label": "seal boot scrap",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "nemera",
-          "since": "s12.text.077",
-          "turn": "s12.text.077"
-        }
-      ],
-      "sources": [
-        "s12.text.077"
-      ]
-    },
     "sealing_cloth_scrap": {
       "aliases": [
         "sealing cloth scrap"
@@ -24710,7 +24720,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24718,13 +24728,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T15:42:00",
-          "excerpt": "за стол. **Мугами Шики:** — К северу есть рынок. Подожди немного, я покажу, как пользоваться входом. **Суйгецу Ходзуки:** — Хорошо, поешь спокойно. Омлет получился нежным, с тонкой золотистой корочкой. После первых нескольких кусочков ощущение голода начало по",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.043"
         },
         {
           "at": "0010-05-31T15:51:00",
@@ -24739,21 +24742,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.045"
+        },
+        {
+          "at": "0010-05-31T16:40:00",
+          "excerpt": "есколько связок сушёной рыбы. Теперь он стоял возле лавки гончара, выбирая между двумя наборами посуды. **Суйгецу Ходзуки:** — Шики! У тебя кастрюля большая есть? На шестерых хватит? Вдоль торговых рядов медленно двигалась повозка, нагруженная корзинами с ранн",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.047"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.046",
-          "state": "Торгуется за рис на соседнем прилавке."
+          "seen": "s21.text.047",
+          "state": "Купил рис, овощи, сушёную рыбу и три тетради за средства группы; выбирает посуду."
         },
         {
-          "state": "Торгуется за рис на соседнем прилавке."
+          "state": "Купил рис, овощи, сушёную рыбу и три тетради за средства группы; выбирает посуду."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.046"
+        "s21.text.047"
       ]
     },
     "sumi": {
@@ -26113,13 +26123,6 @@
   },
   "links": [
     {
-      "from": "seal_boot_scrap",
-      "source": "s12.text.077",
-      "status": "projected",
-      "to": "nemera",
-      "type": "held_by"
-    },
-    {
       "from": "nemera_document",
       "source": "s12.text.084",
       "status": "projected",
@@ -26478,7 +26481,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s20.text.177",
+      "source": "s21.text.047",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26531,8 +26534,15 @@
       "status": "projected",
       "to": "itachi",
       "type": "held_by"
+    },
+    {
+      "from": "blank_metal_seals_s21",
+      "source": "s21.text.047",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2148
+  "source_turns_indexed": 2149
 }
