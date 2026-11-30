@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.063: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.062: Кисамэ Хошигаки (`npc/kisame`), поправки игрока: 1
 - s22.text.061: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.060: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s22.text.006: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`)
 - s22.text.005: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
 - s22.text.004: Итачи Учиха (`npc/itachi`), вещь `itachi_shinobi_clothes_order_s21`
-- s22.text.003: Итачи Учиха (`npc/itachi`), вещь `itachi_shinobi_clothes_order_s21`
