@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.136",
+  "cursor": "s22.text.137",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.136:0": {
+    "canon:s22.text.137:0": {
       "aliases": [
-        "canon:s22.text.136:0",
-        "s22.text.136: Шики вытер кровь салфеткой и сообщил Карин и Фукасаку о повторных наблюдениях преобразования остаточной чакры и последующей боли. Самодиагностика Нулевым Геномом: мел"
+        "canon:s22.text.137:0",
+        "s22.text.137: Шики уточнил Карин и Фукасаку, что замеченное преобразование остаточной чакры связано по времени с концентрацией внимания. Причинность не доказана. Остаток уже исчез,"
       ],
       "facts": [],
-      "id": "canon:s22.text.136:0",
+      "id": "canon:s22.text.137:0",
       "kind": "canon",
-      "label": "s22.text.136: Шики вытер кровь салфеткой и сообщил Карин и Фукасаку о повторных наблюдениях преобразования остаточной чакры и последующей боли. Самодиагностика Нулевым Геномом: мел",
+      "label": "s22.text.137: Шики уточнил Карин и Фукасаку, что замеченное преобразование остаточной чакры связано по времени с концентрацией внимания. Причинность не доказана. Остаток уже исчез,",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.136"
+        "s22.text.137"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 72,
+      "mention_count": 73,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-11T17:20:00",
-          "excerpt": "разместились в новых укрытиях. Хранителю, однако, всё ещё не удалось установить конечного покупателя. Фукасаку продолжил обучение Джуго. К десятому августа тот научился в отдельных случаях уменьшать локальный избыток сенчакры в состоянии покоя. При движении эт",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.133"
         },
         {
           "at": "0010-08-11T17:20:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.136"
+        },
+        {
+          "at": "0010-08-11T17:27:00",
+          "excerpt": "а · 17:27</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Тогда, когда сосредоточил внимание. Фукасаку нахмурился. Старейшина несколько раз постучал пальцем по рукояти посоха. **Фукасаку:** — Но ты ведь сосредоточил внимание, а не направил туда чакру. Э",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.137"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.136",
+          "seen": "s22.text.137",
           "state": "В гостиной, намерен вернуться на Мьёбоку; хочет согласовать продолжение обучения."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.136"
+        "s22.text.137"
       ]
     },
     "gaara": {
@@ -3123,8 +3123,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s22.text.136"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3446,12 +3445,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.113",
+          "seen": "s22.text.137",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s22.text.137"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4043,7 +4043,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.136",
+          "seen": "s22.text.137",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4053,7 +4053,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.136"
+        "s22.text.137"
       ]
     },
     "kase": {
@@ -15041,11 +15041,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.136",
+        "s22.text.137",
         "s22.text.120",
         "s22.text.133",
         "s22.text.134",
-        "s22.text.135"
+        "s22.text.135",
+        "s22.text.136"
       ]
     },
     "place:7e4da4f8e2ac8e81": {
@@ -25111,14 +25112,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.133",
+          "seen": "s22.text.137",
           "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s22.text.137"
       ]
     },
     "shiranami": {
@@ -27506,5 +27508,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2317
+  "source_turns_indexed": 2318
 }
