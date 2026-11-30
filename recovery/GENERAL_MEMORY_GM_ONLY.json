@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.078",
+  "cursor": "s22.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.078:0": {
+    "canon:s22.text.079:0": {
       "aliases": [
-        "canon:s22.text.078:0",
-        "s22.text.078: Шики пояснил Итачи, что сообщение о движении члена Акацуки было заранее согласовано с Кисамэ; Саске подтвердил. Итачи решил написать бывшему напарнику, не склоняя его"
+        "canon:s22.text.079:0",
+        "s22.text.079: 13.07 вечером Коноха по коммуникатору подтвердила отправку предупреждения Райкагэ, офицер Кири — передачу Мэй; получение Райкагэ не подтверждено. 14.07 Итачи написал "
       ],
       "facts": [],
-      "id": "canon:s22.text.078:0",
+      "id": "canon:s22.text.079:0",
       "kind": "canon",
-      "label": "s22.text.078: Шики пояснил Итачи, что сообщение о движении члена Акацуки было заранее согласовано с Кисамэ; Саске подтвердил. Итачи решил написать бывшему напарнику, не склоняя его",
+      "label": "s22.text.079: 13.07 вечером Коноха по коммуникатору подтвердила отправку предупреждения Райкагэ, офицер Кири — передачу Мэй; получение Райкагэ не подтверждено. 14.07 Итачи написал ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.078"
+        "s22.text.079"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 212,
+      "mention_count": 213,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-13T07:48:00",
-          "excerpt": "Твой меч, Шики. Кисамэ коротко поклонился обоим собеседникам. **Кисамэ Хошигаки:** — Передавайте привет Итачи-сану. Шики положил руку на плечо Саске. Чакровый контур Хирайшина замкнулся на формуле, оставленной в убежище. Шум водопада оборвался. ### Страна Рек.",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.076"
         },
         {
           "at": "0010-07-13T07:54:00",
@@ -3107,15 +3100,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.078"
+        },
+        {
+          "at": "0010-07-14T12:10:00",
+          "excerpt": "ке наконец позволил себе полноценный отдых после путешествия. Карин продолжала наблюдать за состоянием Итачи, не обнаруживая поводов для экстренного вмешательства. Накануне вечером по коммуникатору пришли два коротких сообщения. Коноха направила предупреждение",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.078",
-          "state": "В гостиной, достал бумагу для письма Кисамэ; пока не написал."
+          "seen": "s22.text.079",
+          "state": "В гостиной, просит обсудить постепенное возобновление тренировок и проверку ВМШ."
         },
         {
-          "state": "В гостиной, достал бумагу для письма Кисамэ; пока не написал."
+          "state": "В гостиной, просит обсудить постепенное возобновление тренировок и проверку ВМШ."
         }
       ],
       "sources": [
@@ -3123,7 +3123,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.078"
+        "s22.text.079"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4042,7 +4042,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.078",
+          "seen": "s22.text.079",
           "state": "В гостиной убежища, принесла воду и еду Саске."
         },
         {
@@ -4884,7 +4884,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4923,12 +4924,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.077",
+          "seen": "s22.text.079",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s22.text.079"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5096,6 +5098,27 @@
       ],
       "sources": [
         "s22.text.077"
+      ]
+    },
+    "kisame_letter_itachi_s22": {
+      "aliases": [
+        "kisame letter itachi s22",
+        "Запечатанное письмо Итачи Кисамэ"
+      ],
+      "facts": [],
+      "id": "kisame_letter_itachi_s22",
+      "kind": "item",
+      "label": "Запечатанное письмо Итачи Кисамэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "sasuke",
+          "since": "s22.text.079"
+        }
+      ],
+      "sources": [
+        "s22.text.079"
       ]
     },
     "konan": {
@@ -20122,7 +20145,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.078",
+        "s22.text.079",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20138,7 +20161,8 @@
         "s22.text.044",
         "s22.text.045",
         "s22.text.046",
-        "s22.text.077"
+        "s22.text.077",
+        "s22.text.078"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23857,17 +23881,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.078",
-          "state": "Завтракает, подтвердил договорённость с Кисамэ и самостоятельно потребовал от брата не путешествовать одному до окончания лечения."
+          "seen": "s22.text.079",
+          "state": "Отдохнул, получил письмо и адрес, собирается в дорогу, ещё не вышел."
         },
         {
-          "state": "Завтракает, подтвердил договорённость с Кисамэ и самостоятельно потребовал от брата не путешествовать одному до окончания лечения."
+          "state": "Отдохнул, получил письмо и адрес, собирается в дорогу, ещё не вышел."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.078"
+        "s22.text.079"
       ]
     },
     "sayu": {
@@ -26253,12 +26277,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.077",
+          "seen": "s22.text.079",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s22.text.079"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27216,8 +27241,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "kisame_letter_itachi_s22",
+      "source": "s22.text.079",
+      "status": "projected",
+      "to": "sasuke",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2262
+  "source_turns_indexed": 2263
 }
