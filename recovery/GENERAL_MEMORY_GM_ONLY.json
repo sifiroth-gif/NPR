@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.057",
+  "cursor": "s21.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.057:0": {
+    "canon:s21.text.058:0": {
       "aliases": [
-        "canon:s21.text.057:0",
-        "s21.text.057: по словам местного возчика старая гранитная каменоломня находится в 7 км к северо-западу, за раздвоенной скалой по сухому руслу; обход с востока. Вымогатели называют "
+        "canon:s21.text.058:0",
+        "s21.text.058: наблюдением Сангэнгана установлены 17 человек в каменоломне (14 шиноби и 3 связанных человека), мужчина в центральном бараке совпадает по всем известным особым примет"
       ],
       "facts": [],
-      "id": "canon:s21.text.057:0",
+      "id": "canon:s21.text.058:0",
       "kind": "canon",
-      "label": "s21.text.057: по словам местного возчика старая гранитная каменоломня находится в 7 км к северо-западу, за раздвоенной скалой по сухому руслу; обход с востока. Вымогатели называют ",
+      "label": "s21.text.058: наблюдением Сангэнгана установлены 17 человек в каменоломне (14 шиноби и 3 связанных человека), мужчина в центральном бараке совпадает по всем известным особым примет",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.057"
+        "s21.text.058"
       ]
     },
     "captive_guard": {
@@ -3045,8 +3045,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "s21.text.057"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3495,8 +3494,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "s21.text.057"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -8255,6 +8253,24 @@
       "projections": [],
       "sources": [
         "s01.text.122"
+      ]
+    },
+    "place:14b60d61af5767ba": {
+      "aliases": [
+        "place:14b60d61af5767ba",
+        "Страна Камня, скалы над старой гранитной каменоломней",
+        "Страна Камня",
+        "скалы над старой гранитной каменоломней"
+      ],
+      "facts": [],
+      "id": "place:14b60d61af5767ba",
+      "kind": "place",
+      "label": "Страна Камня, скалы над старой гранитной каменоломней",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.058"
       ]
     },
     "place:14e2ec23aca509bd": {
@@ -18351,8 +18367,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.057",
-        "s21.text.056"
+        "s21.text.056",
+        "s21.text.057"
       ]
     },
     "place:c4348d07a4dd6188": {
@@ -25753,7 +25769,7 @@
       "id": "vozchik",
       "kind": "npc",
       "label": "Возчик",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0007-12-18T18:20:00",
@@ -25761,13 +25777,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.037"
-        },
-        {
-          "at": "0010-04-05T11:28:00",
-          "excerpt": "ь не стал его добивать. Но и обещания остаться надолго не дал. *** С лесопильной дороги доносился скрип повозки. Проезжавший мимо возчик окликнул спутника, спорившего о каких-то гарнизонных делах. **Возчик:** — ...да приложили его показания! Старшего патруля т",
-          "source": "archive/session-013-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s13.text.072"
         },
         {
           "at": "0010-06-03T13:15:00",
@@ -25782,12 +25791,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.057"
+        },
+        {
+          "at": "0010-06-03T13:43:00",
+          "excerpt": "xt> ### Страна Камня. Старая каменоломня **Мугами Шики:** — Спасибо. Скоро место станет безопасным. Возчик проводил его взглядом и вернулся к повозке. Шики покинул поселение. Используя естественные укрытия горной местности, он приблизился к каменоломне, не вых",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.058"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s21.text.057"
+          "seen": "s21.text.058"
         },
         {
           "role": "по подписи в сцене"
@@ -26611,5 +26627,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2159
+  "source_turns_indexed": 2160
 }
