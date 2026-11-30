@@ -435,9 +435,12 @@ def _apply_delta(hot, delta, turn):
         card = hot.setdefault("cast", {}).setdefault(key, {})
         _merge(card, patch)
         # С какого хода стоит отношение и вид: давнее не выдаётся за нынешнее.
-        for field in ("stance", "body", "state"):
+        for field in ("stance", "body", "state", "look", "facts"):
             if field in patch and patch[field] is not None:
                 card.setdefault("since", {})[field] = turn_id
+                if isinstance(patch[field], dict):
+                    for subfield in patch[field]:
+                        card["since"][field + "." + subfield] = turn_id
         if len(card.get("knows", [])) > KNOWS_LIMIT:
             card["knows"] = card["knows"][-KNOWS_LIMIT:]
         card["seen"] = turn_id
@@ -1623,6 +1626,9 @@ def fold(state_dir):
         hot.setdefault("fold", {})["aged"] = aged
     _tidy_checks(hot)
     mark("turns")
+    # Wiki, brief and NEXT must all consume the same accepted ledger revision.
+    from . import entity_memory, general_memory, memory_quality
+    ledger = entity_memory.rebuild(state_dir)
     wiki_report = _update_wiki(state_dir, hot, applied)
     mark("wiki")
     _write_checks(state_dir, hot)
@@ -1666,8 +1672,6 @@ def fold(state_dir):
     _, accepted = scene_gate.played_turns(state_dir)
     # Canonical entity cards are derived from reviewed seed + played turn deltas.
     # They include patients/places/items omitted from scene.present NPC roster.
-    from . import entity_memory, general_memory, memory_quality
-    ledger = entity_memory.rebuild(state_dir)
     memory_index = general_memory.save(state_dir, hot, ledger=ledger)
     memory_quality.save(state_dir, hot, memory_index)
     mark("general_memory")
@@ -1695,6 +1699,9 @@ def fold(state_dir):
     from . import recall_request
     extra = _canon_and_style(state_dir, hot, applied)
     extra["knows"] = _knows(state_dir, hot, met, lore_entries, skill_seed)
+    extra["current_facts"] = entity_memory.current_view(
+        ledger, (hot.get("scene") or {}).get("present") or [],
+        (hot.get("cursor") or {}).get("at"))
     if favor_item:
         extra["favor"] = favor_item
     unease_item = favor.unease_must(hot, set(_always_present(state_dir)))
@@ -1808,7 +1815,7 @@ def _knows(state_dir, hot, met, entries, seed):
             _ref, card = fight.canon_card(key, {"name": ((hot.get("cast") or {}).get(key) or {}).get("name")})
             if card and (card.get("now") or card.get("character")):
                 # Канонический человек 1287 года, а не карточка экзамена 1283 (s11.text.073: Наруто ждал приглашения).
-                out[f"{key}#who"] = "; ".join(x for x in (card.get("now") and f"сейчас: {card['now']}",
+                out[f"{key}#who"] = "; ".join(x for x in (card.get("now") and f"исходный канон (не текущее состояние): {card['now']}",
                                                           card.get("character") and f"характер: {card['character']}") if x)
         except Exception as exc:   # производное: сбой не останавливает свёртку
             hot.setdefault("_checks", []).append({"turn": (hot.get("cursor") or {}).get("id"), "kind": "memory",
