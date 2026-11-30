@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.002",
+  "cursor": "s22.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3127,7 +3127,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 169,
+      "mention_count": 170,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3135,13 +3135,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:00:00",
-          "excerpt": "снова дальше по игре не забывай 7 забрать комплект, упаковать его и спрятать в убежище, это подарок Итачи на день рождения 9 июня не проматываем <text color=\"secondary\" size=\"xs\">5–7 июня 1287 года</text> ### Страна Рек. Убежище Шики Следующие два дня прошли в",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.084"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -3156,15 +3149,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.002"
+        },
+        {
+          "at": "0010-06-09T08:04:00",
+          "excerpt": "Подарок, думаю это очевидно #протягиваю ему# с днём рождения Итачи <text color=\"secondary\" size=\"xs\">Среда, 9 июня 1287 года · 08:04</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Подарок, думаю, это очевидно. Шики протянул свёрт",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.002",
-          "state": "Утром 9.06 предъявил журнал, по его словам кашель уменьшился, сон спокойный. Остаточная бледность и дыхательный дефицит сохраняются."
+          "seen": "s22.text.003",
+          "state": "Принял подарок, распаковал комплект и спросил о примерке."
         },
         {
-          "state": "Утром 9.06 предъявил журнал, по его словам кашель уменьшился, сон спокойный. Остаточная бледность и дыхательный дефицит сохраняются."
+          "state": "Принял подарок, распаковал комплект и спросил о примерке."
         }
       ],
       "sources": [
@@ -3172,7 +3172,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.002"
+        "s22.text.003"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3381,13 +3381,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "itachi",
           "since": "s21.text.083",
-          "turn": "s22.text.002"
+          "turn": "s22.text.003"
         }
       ],
       "sources": [
-        "s22.text.002"
+        "s22.text.003"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -19913,9 +19913,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.002",
+        "s22.text.003",
         "s21.text.084",
-        "s22.text.001"
+        "s22.text.001",
+        "s22.text.002"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -26949,12 +26950,12 @@
     },
     {
       "from": "itachi_shinobi_clothes_order_s21",
-      "source": "s22.text.002",
+      "source": "s22.text.003",
       "status": "projected",
-      "to": "shiki",
+      "to": "itachi",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2188
+  "source_turns_indexed": 2189
 }
