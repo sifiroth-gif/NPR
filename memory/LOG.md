@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.035: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 2
 - s22.text.034: Кабуто Якуши (`npc/kabuto`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.033: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 2
 - s22.text.032: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`), поправки игрока: 4
@@ -61,4 +62,3 @@
 - s21.text.062: Сайдзэн Гэнго (`npc/saizen_gengo`), бой, поправки игрока: 1
 - s21.text.061: Сайдзэн Гэнго (`npc/saizen_gengo`), поправки игрока: 1
 - s21.text.060: вещь `hiraishin_quarry_barracks_s21`, поправки игрока: 1
-- s21.text.059: вещь `hiraishin_quarry_s21`, поправки игрока: 1

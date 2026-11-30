@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.034",
+  "cursor": "s22.text.035",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,36 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.034:0": {
+    "canon:s22.text.035:0": {
       "aliases": [
-        "canon:s22.text.034:0",
-        "s22.text.034: подтверждённое сообщение Сирамэ Шики о визите в Рьючидо 10.07: Кабуто прошёл испытания сестёр, Хакудзя допустила к обучению, принял природную энергию, баланс пока неу"
+        "canon:s22.text.035:0",
+        "s22.text.035: прямая установка игрока (продолжение s20.016): Шики не участвует в битве за Коноху, во время нападения находится вне доступности сигналов. Осенняя арка Йига развивает"
       ],
       "facts": [],
-      "id": "canon:s22.text.034:0",
+      "id": "canon:s22.text.035:0",
       "kind": "canon",
-      "label": "s22.text.034: подтверждённое сообщение Сирамэ Шики о визите в Рьючидо 10.07: Кабуто прошёл испытания сестёр, Хакудзя допустила к обучению, принял природную энергию, баланс пока неу",
+      "label": "s22.text.035: прямая установка игрока (продолжение s20.016): Шики не участвует в битве за Коноху, во время нападения находится вне доступности сигналов. Осенняя арка Йига развивает",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.034"
+        "s22.text.035"
+      ]
+    },
+    "canon:s22.text.035:1": {
+      "aliases": [
+        "canon:s22.text.035:1",
+        "s22.text.035: Йиг сообщил, что прежде носил много имён и намерен осенью посетить давно не посещавшееся древнее место; предложил Шики сопровождать его и предположил возможность узна"
+      ],
+      "facts": [],
+      "id": "canon:s22.text.035:1",
+      "kind": "canon",
+      "label": "s22.text.035: Йиг сообщил, что прежде носил много имён и намерен осенью посетить давно не посещавшееся древнее место; предложил Шики сопровождать его и предположил возможность узна",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.035"
       ]
     },
     "captive_guard": {
@@ -3133,14 +3149,15 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.032",
+          "seen": "s22.text.035",
           "state": "К началу июля клиническая ремиссия MPO-ANCA-ассоциированного васкулита; к 10.07 получен ВМШ без трансплантации собственных глаз. Нужны противорецидивная терапия и длительная проверка стабильности."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s22.text.035"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3679,8 +3696,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s22.text.034"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kabuto_letter_0416": {
@@ -7006,7 +7022,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 276,
+      "mention_count": 277,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7014,13 +7030,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-06-13T16:40:00",
-          "excerpt": "рата предоставили биологический материал для предварительных лабораторных исследований. 11 июня Саске покинул убежище. Он отправился к Орочимару, намереваясь самостоятельно выяснить обстоятельства происхождения глаз Данзо. Итачи не препятствовал его уходу. ## ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.018"
         },
         {
           "at": "0010-07-11T13:00:00",
@@ -7035,6 +7044,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.034"
+        },
+        {
+          "at": "0010-07-11T13:21:00",
+          "excerpt": "Да, новость странная нужно будет задать вопрос Орочимару #мастеру: ещё я не хочу участвовать в битве за коноху, значит я должен находится в недосягаемости сигнала, мы планировали что-то с йигом на это время, поэтому придумай сю",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.035"
         }
       ],
       "projections": [
@@ -20047,9 +20063,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.034",
+        "s22.text.035",
         "s22.text.032",
-        "s22.text.033"
+        "s22.text.033",
+        "s22.text.034"
       ]
     },
     "place:da6bfdd9d01e2b29": {
@@ -24579,7 +24596,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 227,
+      "mention_count": 228,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24587,13 +24604,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-07-11T13:00:00",
-          "excerpt": "ко, когда Джуго собрался выходить, Ходзуки присоединился к нему. --- ### 15–17 июня. Возвращение к исследованиям Сирамэ и Коюки вернулись через два дня. Йиг оставил сборщиков под надзором хранителя и начал собственное расследование торговли змеями. Пока ему уд",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.032"
         },
         {
           "at": "0010-07-11T13:15:00",
@@ -24608,12 +24618,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.034"
+        },
+        {
+          "at": "0010-07-11T13:21:00",
+          "excerpt": "к. Святилище Отца змей **Мугами Шики:** — Да, новость странная. Нужно будет задать вопрос Орочимару. Сирамэ согласно наклонила голову. На нагретой солнцем каменной плите рядом с ней расположилось несколько молодых змей. **Сирамэ:** — Если Кабуто найдёт то, чег",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.035"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.034",
+          "seen": "s22.text.035",
           "state": "10.07 посетила западные гнёзда Рьючидо, лично увидела Кабуто; 11.07 передала Шики известие.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24627,7 +24644,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s22.text.034"
+        "s22.text.035"
       ]
     },
     "shiranami": {
@@ -26366,14 +26383,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 221,
+      "mention_count": 222,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26381,13 +26397,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-13T17:01:00",
-          "excerpt": "ерной проём. **Сирамэ:** — Тогда я поговорю с ним. Хочу услышать, что эти люди скажут в своё оправдание. Коюки проводила её взглядом. Некоторое время маленькая змея оставалась рядом с Джуго, затем самостоятельно поползла вслед за Сирамэ. Та дождалась её возле ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.031"
         },
         {
           "at": "0010-07-11T13:00:00",
@@ -26402,11 +26411,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.034"
+        },
+        {
+          "at": "0010-07-11T13:21:00",
+          "excerpt": "о, как часто молодые существа выбирают себе новые имена, полагая, что вместе с именем изменится их природа. Коюки приблизилась к столбу и попыталась рассмотреть высеченные фигуры. **Коюки:** — А у тебя когда-нибудь было другое имя? Йиг посмотрел на неё. **Йиг:",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.034",
+          "seen": "s22.text.035",
           "state": "Вернулась с Сирамэ 15.06, 11.07 слушала беседу Йига и Шики."
         },
         {
@@ -26415,8 +26431,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s22.text.034"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -26553,7 +26568,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s22.text.034",
+          "seen": "s22.text.035",
           "state": "Установил посредника в торговле, не конечного покупателя; ведёт расследование; 11.07 подтвердил фактическую способность Шики поддерживать беседу на древнем языке."
         },
         {
@@ -26563,7 +26578,7 @@
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s22.text.034"
+        "s22.text.035"
       ]
     },
     "zhaba": {
@@ -26984,5 +26999,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2219
+  "source_turns_indexed": 2220
 }
