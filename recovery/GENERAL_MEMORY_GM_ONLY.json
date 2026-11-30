@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.121",
+  "cursor": "s22.text.122",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.121:0": {
+    "canon:s22.text.122:0": {
       "aliases": [
-        "canon:s22.text.121:0",
-        "s22.text.121: Шики подтвердил, что запас ритуксимаба впритык. Учебная практика Карин проведена на искусственном венозном контуре обычным раствором без пациента и без расходования р"
+        "canon:s22.text.122:0",
+        "s22.text.122: Шики разрешил использовать нижнюю тренировочную площадку. Карин передала Фукасаку записи s21.028–029; Джуго добровольно прошёл первое занятие без присутствия Шики. По"
       ],
       "facts": [],
-      "id": "canon:s22.text.121:0",
+      "id": "canon:s22.text.122:0",
       "kind": "canon",
-      "label": "s22.text.121: Шики подтвердил, что запас ритуксимаба впритык. Учебная практика Карин проведена на искусственном венозном контуре обычным раствором без пациента и без расходования р",
+      "label": "s22.text.122: Шики разрешил использовать нижнюю тренировочную площадку. Карин передала Фукасаку записи s21.028–029; Джуго добровольно прошёл первое занятие без присутствия Шики. По",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.121"
+        "s22.text.122"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T07:21:00",
-          "excerpt": "Располагайтес Фукасаку <text color=\"secondary\" size=\"xs\">Среда, 4 августа 1287 года · 07:21</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Располагайтесь, Фукасаку. **Фукасаку:** — Бл",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.119"
         },
         {
           "at": "0010-08-04T08:02:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.121"
+        },
+        {
+          "at": "0010-08-04T09:42:00",
+          "excerpt": "Страна Рек. Убежище Шики **Мугами Шики:** — Можете использовать тренировочную площадку, она ниже. **Фукасаку:** — Прекрасно. Джуго, пойдём. Карин передала старейшине блокнот с результатами предыдущих упражнений Джуго. Фукасаку внимательно просмотрел несколько ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.122"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.121",
+          "seen": "s22.text.122",
           "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.121"
+        "s22.text.122"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T07:15:00",
-          "excerpt": "яд переместился на Фукасаку, затем на Шики. **Карин:** — О… У нас гости? Коюки спустилась на пол. **Коюки:** — Я приведу Джуго! Если его нет дома, поищу у нижних гнёзд. Не дожидаясь окончания разговора, она направилась к нижним пещерам. Фукасаку снял дорожный ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.118"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -3584,21 +3577,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.121"
+        },
+        {
+          "at": "0010-08-04T09:42:00",
+          "excerpt": "**Мугами Шики:** — Можете использовать тренировочную площадку, она ниже. **Фукасаку:** — Прекрасно. Джуго, пойдём. Карин передала старейшине блокнот с результатами предыдущих упражнений Джуго. Фукасаку внимательно просмотрел несколько страниц, уточнил значение",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.122"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.121",
-          "state": "В гостиной, перед Фукасаку, без выраженной трансформации, согласен на первичную оценку."
+          "seen": "s22.text.122",
+          "state": "Вернулся после первого занятия с Фукасаку, утомлён; малое локальное накопление в правом предплечье уменьшается без выраженного превращения."
         },
         {
-          "state": "В гостиной, перед Фукасаку, без выраженной трансформации, согласен на первичную оценку."
+          "state": "Вернулся после первого занятия с Фукасаку, утомлён; малое локальное накопление в правом предплечье уменьшается без выраженного превращения."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s22.text.121"
+        "s22.text.122"
       ]
     },
     "kabuto": {
@@ -4047,17 +4047,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.121",
-          "state": "Выполнила учебную сборку и остановку имитированной инфузии без препарата и пациента."
+          "seen": "s22.text.122",
+          "state": "Передала блокнот с прежними упражнениями Джуго Фукасаку, разбирала учебную систему, слушает отчёт."
         },
         {
-          "state": "Выполнила учебную сборку и остановку имитированной инфузии без препарата и пациента."
+          "state": "Передала блокнот с прежними упражнениями Джуго Фукасаку, разбирала учебную систему, слушает отчёт."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.121"
+        "s22.text.122"
       ]
     },
     "kase": {
@@ -21515,6 +21515,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.122",
         "s22.text.121"
       ]
     },
@@ -25054,7 +25055,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 243,
+      "mention_count": 244,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25062,13 +25063,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-08-03T09:48:00",
-          "excerpt": "После дистанционной оценки Шики продолжена согласованная схема снижения преднизолона до 12,5 мг. <divider/> <caption>27 июля · Сирамэ через Карин</caption> Йиг и хранитель освободили очередную партию пойманных змей. Поиски конечного покупателя продолжаются. </",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.099"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -25083,6 +25077,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.120"
+        },
+        {
+          "at": "0010-08-04T09:42:00",
+          "excerpt": "и с собой. Джуго придержал дверь, пропуская маленького отшельника вперёд. Коюки последовала за ними, но Сирамэ перехватила её возле лестницы и попросила не мешать первому занятию. В лаборатории вновь стало тихо. Карин разобрала учебную инфузионную систему и пр",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.122"
         }
       ],
       "projections": [
@@ -26855,14 +26856,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 257,
+      "mention_count": 258,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26870,13 +26870,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T07:15:00",
-          "excerpt": "а гостям доброго пути. **Сима:** — И передай своему знакомому, что терпение в нашем искусстве важнее силы. Коюки заняла привычное место под пелериной. Шики собрал вещи, облачился в дорожную одежду и восстановил пространственную связь с формулой, оставленной в ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.118"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -26891,21 +26884,23 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.121"
+        },
+        {
+          "at": "0010-08-04T09:42:00",
+          "excerpt": "ных обозначений и забрал записи с собой. Джуго придержал дверь, пропуская маленького отшельника вперёд. Коюки последовала за ними, но Сирамэ перехватила её возле лестницы и попросила не мешать первому занятию. В лаборатории вновь стало тихо. Карин разобрала уч",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.122"
         }
       ],
       "projections": [
         {
           "seen": "s22.text.121",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
-        },
-        {
-          "state": "Нашла Джуго и вернулась с ним в гостиную."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s22.text.121"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -27489,5 +27484,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2303
+  "source_turns_indexed": 2304
 }
