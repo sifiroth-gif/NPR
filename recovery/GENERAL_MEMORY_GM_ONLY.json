@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.075",
+  "cursor": "s21.text.076",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.075:0": {
+    "canon:s21.text.076:0": {
       "aliases": [
-        "canon:s21.text.075:0",
-        "s21.text.075: первый урок змеиной речи завершён, базовое приветствие родича, предупреждение об опасности, безопасность и просьба о помощи освоены; понимание полноценной речи и своб"
+        "canon:s21.text.076:0",
+        "s21.text.076: постоянная прямая директива игрока — изучение языка змей вести автоматически как рутину лечения Итачи, не затягивать. При доступных учителях и времени ускоренно прово"
       ],
       "facts": [],
-      "id": "canon:s21.text.075:0",
+      "id": "canon:s21.text.076:0",
       "kind": "canon",
-      "label": "s21.text.075: первый урок змеиной речи завершён, базовое приветствие родича, предупреждение об опасности, безопасность и просьба о помощи освоены; понимание полноценной речи и своб",
+      "label": "s21.text.076: постоянная прямая директива игрока — изучение языка змей вести автоматически как рутину лечения Итачи, не затягивать. При доступных учителях и времени ускоренно прово",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.075"
+        "s21.text.076"
       ]
     },
     "captive_guard": {
@@ -3105,12 +3105,16 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.066",
+          "seen": "s21.text.076",
+          "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
+        },
+        {
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3521,7 +3525,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3529,13 +3533,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-01T11:20:00",
-          "excerpt": "о. Шики помог убрать со стола и вымыть посуду. Карин разложила оставшиеся продукты по местам хранения, а Джуго занялся обустройством своей комнаты. К ночи обитатели убежища разошлись по жилому крылу. --- <text color=\"secondary\" size=\"xs\">Вторник, 1 июня 1287 г",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.053"
         },
         {
           "at": "0010-06-01T12:40:00",
@@ -3550,16 +3547,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.066"
+        },
+        {
+          "at": "0010-06-04T14:38:00",
+          "excerpt": "ению с первыми днями лечения, хотя остаточные изменения лёгочной ткани сохранялись. В тренировочном помещении Джуго продолжал упражнения по распознаванию природной энергии. Сангэнган различал неоднородное её распределение в тканях его организма. Пока Джуго огр",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.076"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.057",
+          "seen": "s21.text.076",
+          "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
+        },
+        {
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "recovery/HOT.json"
       ]
     },
     "kabuto": {
@@ -4008,12 +4016,16 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.074",
+          "seen": "s21.text.076",
+          "state": "Продолжает согласованное наблюдение за Итачи."
+        },
+        {
           "state": "Продолжает согласованное наблюдение за Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -6184,21 +6196,15 @@
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s21.text.075",
+          "seen": "s21.text.076",
           "state": "Закрыл контракт Гэнго, выдал 36,1 млн наличными, принял удаление метки.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
-          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
-        },
-        {
-          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Закрыл контракт Гэнго, выдал 36,1 млн наличными, принял удаление метки.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json",
-        "s21.text.075"
+        "s21.text.076"
       ]
     },
     "minase": {
@@ -12348,10 +12354,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.075",
         "s20.text.126",
         "s21.text.064",
-        "s21.text.065"
+        "s21.text.065",
+        "s21.text.075"
       ]
     },
     "place:5a7d140d365f22ed": {
@@ -16123,6 +16129,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.076",
         "s20.text.178",
         "s21.text.010"
       ]
@@ -23432,8 +23439,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s21.text.075"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24396,7 +24402,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 210,
+      "mention_count": 211,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24404,13 +24410,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T13:24:00",
-          "excerpt": "человек, ставший одним целым с древней сущностью… Да, пожалуй, мне придётся признать тебя родственником. Сирамэ с явным интересом посмотрела на Шики. **Сирамэ:** — Любопытно. И кем же тогда Шики приходится мне? Йиг опустился на каменную плиту и протянул ладонь",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.073"
         },
         {
           "at": "0010-06-04T13:27:00",
@@ -24425,6 +24424,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.075"
+        },
+        {
+          "at": "0010-06-04T14:38:00",
+          "excerpt": "* изучение змеиной речи переведено на автоматическое ведение, как и лечение Итачи. Повседневная практика с Коюки и Сирамэ, древняя речь — при встречах с Йигом. Отдельно буду показывать только существенные достижения. Без искусственного растягивания обучения. *",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.076"
         }
       ],
       "projections": [
@@ -24437,8 +24443,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s21.text.075"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -24979,7 +24984,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24987,13 +24992,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T17:16:00",
-          "excerpt": "а металлические поверхности. Суйгецу, собиравшийся убрать упаковочную бумагу, застыл с протянутой рукой. **Суйгецу Ходзуки:** — Это ещё что такое?.. Карин положила нож на разделочную доску. Её сенсорное восприятие позволило уловить движение чакры в отростках, ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.050"
         },
         {
           "at": "0010-05-31T18:24:00",
@@ -25008,16 +25006,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.052"
+        },
+        {
+          "at": "0010-06-04T14:38:00",
+          "excerpt": "ился Суйгецу. Его внимание немедленно привлекли денежные ящики. Он приостановился возле дверного проёма. **Суйгецу Ходзуки:** — Неплохо съездил, судя по всему. Он прислонился плечом к стене, но открывать ящики или расспрашивать об их содержимом не стал. За сте",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.076"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.056",
+          "seen": "s21.text.076",
+          "state": "Получил ключ, проверил открытие двери, поужинал."
+        },
+        {
           "state": "Получил ключ, проверил открытие двери, поужинал."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json"
+        "recovery/cast/suigetsu.json",
+        "recovery/HOT.json"
       ]
     },
     "sumi": {
@@ -26184,7 +26193,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 206,
+      "mention_count": 207,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26192,13 +26201,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-01T11:20:00",
-          "excerpt": "киригакуре. У меня теперь снова новые глаза. #встаю помогаю с уборкой и дальше по игре до события# Коюки приподнялась над плечом Шики и заглянула ему в лицо. **Мугами Шики:** — Пока да. Мы же с тобой в последний раз виделись в Киригакуре. У меня теперь снова н",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.053"
         },
         {
           "at": "0010-06-03T13:15:00",
@@ -26213,16 +26215,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.066"
+        },
+        {
+          "at": "0010-06-04T14:38:00",
+          "excerpt": "сь журчание подземного ручья. Среди камней, прогретых искусственным освещением, отдыхали молодые змеи. Коюки находилась среди них. Заметив возвращение Шики, она подняла голову и что-то прошипела соседней змее. В короткой последовательности звуков теперь можно ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.076"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.056",
+          "seen": "s21.text.076",
+          "state": "Проводила Шики к выходу, осталась в убежище."
+        },
+        {
           "state": "Проводила Шики к выходу, осталась в убежище."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -26364,8 +26377,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s21.text.075"
+        "recovery/cast/yig.json"
       ]
     },
     "zhaba": {
@@ -26828,5 +26840,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2177
+  "source_turns_indexed": 2178
 }
