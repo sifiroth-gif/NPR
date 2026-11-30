@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.087",
+  "cursor": "s22.text.088",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.087:0": {
+    "canon:s22.text.088:0": {
       "aliases": [
-        "canon:s22.text.087:0",
-        "s22.text.087: Шики отложил дневник Итачи. 16.07 18:25 Гаара по коммуникатору передал сообщение Кумо: 15.07 атака Кисамэ на Восьмихвостого отбита, джинчурики жив, Кисамэ скрылся; пр"
+        "canon:s22.text.088:0",
+        "s22.text.088: Шики прямо выразил радость, что Кисамэ жив, назвал его человечным и отметил важность этого для себя. Итачи, не отрицая тяжёлых поступков бывшего напарника, подчеркнул"
       ],
       "facts": [],
-      "id": "canon:s22.text.087:0",
+      "id": "canon:s22.text.088:0",
       "kind": "canon",
-      "label": "s22.text.087: Шики отложил дневник Итачи. 16.07 18:25 Гаара по коммуникатору передал сообщение Кумо: 15.07 атака Кисамэ на Восьмихвостого отбита, джинчурики жив, Кисамэ скрылся; пр",
+      "label": "s22.text.088: Шики прямо выразил радость, что Кисамэ жив, назвал его человечным и отметил важность этого для себя. Итачи, не отрицая тяжёлых поступков бывшего напарника, подчеркнул",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.087"
+        "s22.text.088"
       ]
     },
     "captive_guard": {
@@ -2067,13 +2067,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.087",
+          "seen": "s22.text.088",
           "state": "Шики сообщил о своей неопределённости относительно мотивов помощи Наруто, предположении об охоте Акацуки, двух гипотезах о преследовании Кири ради интегрированных генов; Гаара не принял версии за факты, не стал задерживать Шики, попрощался, оставив в силе прик"
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "s22.text.087"
+        "s22.text.088"
       ]
     },
     "gai": {
@@ -3079,7 +3079,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 221,
+      "mention_count": 222,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3087,13 +3087,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-15T17:10:00",
-          "excerpt": "матривала убежище после своего отсутствия, Сирамэ направилась к нижним пещерам, а Карин вернулась к учебной тетради. Итачи остановился возле входа в медицинский кабинет. В руках он держал свой дневник наблюдений, который уже предлагал Шики несколько дней назад",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.085"
         },
         {
           "at": "0010-07-15T17:45:00",
@@ -3108,11 +3101,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.087"
+        },
+        {
+          "at": "0010-07-16T18:27:00",
+          "excerpt": "трана Рек. Убежище Шики **Мугами Шики:** — Хорошо, что Кисамэ жив. Он человечен, для меня это важно. Итачи поставил стакан на стол. **Итачи Учиха:** — Не многие назвали бы его таким словом. Он произнёс это без насмешки. Его пальцы медленно скользнули по краю п",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.088"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.087",
+          "seen": "s22.text.088",
           "state": "В гостиной после щадящей тренировки, услышал сообщение Гаары, пьёт воду."
         },
         {
@@ -3124,7 +3124,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.087"
+        "s22.text.088"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4043,7 +4043,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.087",
+          "seen": "s22.text.088",
           "state": "В лаборатории, самостоятельно подготовила учебные образцы для проверки Шики."
         },
         {
@@ -4052,8 +4052,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s22.text.087"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -5075,8 +5074,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s22.text.087"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_contact_note_s22": {
@@ -20173,7 +20171,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.087",
+        "s22.text.088",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20191,7 +20189,8 @@
         "s22.text.046",
         "s22.text.077",
         "s22.text.078",
-        "s22.text.079"
+        "s22.text.079",
+        "s22.text.087"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -24845,7 +24844,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 233,
+      "mention_count": 234,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24853,13 +24852,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-07-15T16:20:00",
-          "excerpt": "**Карин:** — Когда для этого не обязательно отдавать им часть себя. --- <text color=\"secondary\" size=\"xs\">Четверг, 15 июля 1287 года · 16:20</text> Во второй половине дня Сангэнган различил приближение к убежищу двух знакомых чакровых сигнатур. Сирамэ и Коюки.",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.084"
         },
         {
           "at": "0010-07-15T17:10:00",
@@ -24874,12 +24866,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.087"
+        },
+        {
+          "at": "0010-07-16T18:27:00",
+          "excerpt": "щёлкнул выключатель лабораторного оборудования. Карин закончила работу и принялась убирать принадлежности. Сирамэ медленно скользнула вдоль стены, направляясь к нижним пещерам. **Итачи Учиха:** — Ты предупредил Облако, не обманув его. Он знал, что рискует встр",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.088"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.087",
+          "seen": "s22.text.088",
           "state": "Передала Шики результаты расследования и просьбу Йига пока не вмешиваться; направилась в нижние пещеры.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24892,8 +24891,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s22.text.087"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -26659,7 +26657,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 228,
+      "mention_count": 229,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26667,13 +26665,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-15T17:10:00",
-          "excerpt": "пп людей, не только тех, которых ты остановил. Живых змей перевозили отдельно от ядовитых желёз и яиц. **Коюки:** — Одну партию удалось вернуть! Я видела их сама. Коюки оживлённо приподняла голову над плечом Шики. **Коюки:** — Семнадцать змей. Некоторые были с",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.085"
         },
         {
           "at": "0010-07-15T17:45:00",
@@ -26688,11 +26679,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.087"
+        },
+        {
+          "at": "0010-07-16T18:27:00",
+          "excerpt": ", кому служил. Особенно когда ему приходилось убивать собственных товарищей. Учиха прошёл к креслу и сел. Коюки приподняла голову, уступая ему часть спинки, но покидать нагретое место не стала. В коридоре щёлкнул выключатель лабораторного оборудования. Карин з",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.088"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.087",
+          "seen": "s22.text.088",
           "state": "В медицинском кабинете возле раскрытой тетради Шики."
         },
         {
@@ -27285,5 +27283,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2271
+  "source_turns_indexed": 2272
 }
