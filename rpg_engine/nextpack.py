@@ -291,9 +291,10 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         state = {}
         for field in ("state", "body", "stance", "look", "facts"):
             if card.get(field) is not None:
-                state[field] = {"value": card[field],
-                                "source": since.get(field) or card.get("first"),
-                                "rule": "сверить последнее изменяющее событие"}
+                state[field] = {"value": _short(card[field], 480),
+                                "source": since.get(field),
+                                "ref": f"recovery/HOT.json#cast.{key}.{field}",
+                                "rule": "снимок; сверить последнее изменяющее событие"}
         if state:
             entry["state_snapshot"] = state
         current = ((extra or {}).get("current_facts") or {}).get(key)
@@ -440,6 +441,10 @@ PRESENT_KEEP = {"knows": 420, "who": 360}   # знание и характер �
 
 def _squeeze_present(pack):
     for person in (pack.get("present") or {}).values():
+        # A redundant mutable snapshot can be shortened, but never discard
+        # source-backed negative facts or their exact source references.
+        for item in (person.get("state_snapshot") or {}).values():
+            item["value"] = _cut(item.get("value", ""), 160)
         for key, value in list(person.items()):
             if key != "name" and isinstance(value, str):
                 person[key] = _cut(value, PRESENT_KEEP.get(key, 160))
