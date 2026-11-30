@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.082: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s21.text.081: Джуго (`npc/jugo`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s21.text.080: Коюки (`npc/western_nest_young_courier`), Джуго (`npc/jugo`), поправки игрока: 1
 - s21.text.079: Коюки (`npc/western_nest_young_courier`), Джуго (`npc/jugo`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.025: Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s21.text.024: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s21.text.023: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), поправки игрока: 1
-- s21.text.022: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1

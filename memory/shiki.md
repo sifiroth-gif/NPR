@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 555.16
-- at: 0010-06-04T14:55:00
+- value: 587.5
+- at: 0010-06-05T14:15:00
 - state: готов
 - why: 
-- last: turn: s21.text.076; spent: 10.0; what: Хирайшин в убежище с денежными ящиками
+- last: turn: s21.text.082; spent: 12.5; what: Утренняя реконструкция тканей Итачи 5 июня
 - max: 600.0
 
 ## Knows_plus
