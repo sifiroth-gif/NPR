@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.063: Сайдзэн Гэнго (`npc/saizen_gengo`), бой, поправки игрока: 1
 - s21.text.062: Сайдзэн Гэнго (`npc/saizen_gengo`), бой, поправки игрока: 1
 - s21.text.061: Сайдзэн Гэнго (`npc/saizen_gengo`), поправки игрока: 1
 - s21.text.060: вещь `hiraishin_quarry_barracks_s21`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.006: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
 - s21.text.005: Итачи Учиха (`npc/itachi`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Цунадэ (`npc/tsunade`), Кирисава Сэйна (`npc/seina`), вещь `itachi_rituximab_s20`, вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_treatment_protocol_s20`, план сюжета
 - s21.text.004: поправки игрока: 1
-- s21.text.003: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
