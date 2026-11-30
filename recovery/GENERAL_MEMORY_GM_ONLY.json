@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.123",
+  "cursor": "s22.text.124",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.123:0": {
+    "canon:s22.text.124:0": {
       "aliases": [
-        "canon:s22.text.123:0",
-        "s22.text.123: Шики прямо сказал, что не проводил исследований Джуго; прежние наблюдения и упражнения s21.026–029 не означают отдельного углублённого исследования или взятия образцо"
+        "canon:s22.text.124:0",
+        "s22.text.124: Джуго добровольно согласился на наблюдательное исследование ради обучения самоконтролю, запретил намеренно провоцировать превращение и использовать его способность дл"
       ],
       "facts": [],
-      "id": "canon:s22.text.123:0",
+      "id": "canon:s22.text.124:0",
       "kind": "canon",
-      "label": "s22.text.123: Шики прямо сказал, что не проводил исследований Джуго; прежние наблюдения и упражнения s21.026–029 не означают отдельного углублённого исследования или взятия образцо",
+      "label": "s22.text.124: Джуго добровольно согласился на наблюдательное исследование ради обучения самоконтролю, запретил намеренно провоцировать превращение и использовать его способность дл",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.123"
+        "s22.text.124"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 64,
+      "mention_count": 65,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T08:47:00",
-          "excerpt": "омерное распределение природной энергии в тканях его тела. Выраженного превращения в данный момент не происходило. Фукасаку поднялся с кресла. Коюки успела рассказать Джуго, зачем старейшина прибыл из Мьёбокудзана. **Джуго:** — Вы действительно думаете, что я ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.121"
         },
         {
           "at": "0010-08-04T09:42:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.123"
+        },
+        {
+          "at": "0010-08-04T09:47:00",
+          "excerpt": ":47</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Так мне проводить исследования, господа? Фукасаку повернулся к Джуго. **Фукасаку:** — Для меня было бы полезно знать, почему природная энергия накапливается в одних частях его тела сильнее, чем в други",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.123",
+          "seen": "s22.text.124",
           "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.123"
+        "s22.text.124"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 71,
+      "mention_count": 72,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T08:47:00",
-          "excerpt": "econdary\" size=\"xs\">08:47</text> Из коридора донёсся знакомый голос Коюки. **Коюки:** — Нашла! В гостиную вошёл Джуго. На его сапогах осталась влажная земля, а на плечах одежды — мелкие обрывки растительности. Сангэнган различал привычное неравномерное распред",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.121"
         },
         {
           "at": "0010-08-04T09:42:00",
@@ -3584,11 +3577,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.123"
+        },
+        {
+          "at": "0010-08-04T09:47:00",
+          "excerpt": "Рек. Убежище Шики **Мугами Шики:** — Так мне проводить исследования, господа? Фукасаку повернулся к Джуго. **Фукасаку:** — Для меня было бы полезно знать, почему природная энергия накапливается в одних частях его тела сильнее, чем в других. Но решать не мне. Д",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.123",
+          "seen": "s22.text.124",
           "state": "Согласился на контракт с жабами, опасается причинить вред при приступе; не подписан."
         },
         {
@@ -3598,7 +3598,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s22.text.123"
+        "s22.text.124"
       ]
     },
     "kabuto": {
@@ -4014,7 +4014,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4022,13 +4022,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T07:21:00",
-          "excerpt": "ила гостя любопытным взглядом. Её красные волосы были небрежно собраны, на рукаве остался след чернил. **Карин Узумаки:** — Это один из жабьих отшельников? Она поставила перед Фукасаку чашку и вернулась к медицинскому кабинету. На рабочем столе лежали аккуратн",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.119"
         },
         {
           "at": "0010-08-04T08:02:00",
@@ -4043,11 +4036,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.121"
+        },
+        {
+          "at": "0010-08-04T09:47:00",
+          "excerpt": "сь передать другим. Карин медленно закрыла журнал и повернула его к Джуго, оставив перед ним чистую страницу. **Карин Узумаки:** — Тогда начнём с наблюдений. А если понадобится что-то ещё, сначала обсудим это с тобой. Фукасаку согласно кивнул. За стеной негром",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.123",
+          "seen": "s22.text.124",
           "state": "Передала блокнот с прежними упражнениями Джуго Фукасаку, разбирала учебную систему, слушает отчёт."
         },
         {
@@ -4056,8 +4056,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s22.text.123"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -7128,7 +7127,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 279,
+      "mention_count": 280,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7136,13 +7135,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-07-11T13:21:00",
-          "excerpt": "Да, новость странная нужно будет задать вопрос Орочимару #мастеру: ещё я не хочу участвовать в битве за коноху, значит я должен находится в недосягаемости сигнала, мы планировали что-то с йигом на это время, поэтому придумай сю",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.035"
         },
         {
           "at": "0010-07-11T13:38:00",
@@ -7157,6 +7149,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.098"
+        },
+        {
+          "at": "0010-08-04T09:47:00",
+          "excerpt": "ривал дверь лаборатории, за которой виднелись стеклянные ёмкости и металлические инструменты. **Джуго:** — Орочимару тоже хотел понять, почему моё тело меняется. Карин положила карандаш. Коюки поднялась вдоль ножки стола и осторожно коснулась мордочкой колена ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.124"
         }
       ],
       "projections": [
@@ -20314,7 +20313,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.123",
+        "s22.text.124",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -26856,13 +26855,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 259,
+      "mention_count": 260,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26870,13 +26870,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T08:47:00",
-          "excerpt": "ока оставались за Шики. *** <text color=\"secondary\" size=\"xs\">08:47</text> Из коридора донёсся знакомый голос Коюки. **Коюки:** — Нашла! В гостиную вошёл Джуго. На его сапогах осталась влажная земля, а на плечах одежды — мелкие обрывки растительности. Сангэнга",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.121"
         },
         {
           "at": "0010-08-04T09:42:00",
@@ -26891,11 +26884,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.123"
+        },
+        {
+          "at": "0010-08-04T09:47:00",
+          "excerpt": "инструменты. **Джуго:** — Орочимару тоже хотел понять, почему моё тело меняется. Карин положила карандаш. Коюки поднялась вдоль ножки стола и осторожно коснулась мордочкой колена Джуго. Он погладил её одним пальцем. Напряжение в его кисти немного уменьшилось. ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.123",
+          "seen": "s22.text.124",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
         },
         {
@@ -26904,7 +26904,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.124"
       ]
     },
     "white_snake_sage": {
@@ -27488,5 +27489,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2305
+  "source_turns_indexed": 2306
 }
