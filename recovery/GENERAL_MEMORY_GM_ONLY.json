@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.110",
+  "cursor": "s22.text.111",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.110:0": {
+    "canon:s22.text.111:0": {
       "aliases": [
-        "canon:s22.text.110:0",
-        "s22.text.110: Прямое указание игрока — продолжать текущий чат и сессию до фактического уведомления интерфейса о необходимости нового чата; не повторять преждевременные предупрежден"
+        "canon:s22.text.111:0",
+        "s22.text.111: Джирайя уже знал от Шики о разновидности Хирайшина без физических меток из личного разговора при Цунадэ и Шизунэ 9.05 s17.056–057. На сообщение об освоении неназванно"
       ],
       "facts": [],
-      "id": "canon:s22.text.110:0",
+      "id": "canon:s22.text.111:0",
       "kind": "canon",
-      "label": "s22.text.110: Прямое указание игрока — продолжать текущий чат и сессию до фактического уведомления интерфейса о необходимости нового чата; не повторять преждевременные предупрежден",
+      "label": "s22.text.111: Джирайя уже знал от Шики о разновидности Хирайшина без физических меток из личного разговора при Цунадэ и Шизунэ 9.05 s17.056–057. На сообщение об освоении неназванно",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.110"
+        "s22.text.111"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T10:30:00",
-          "excerpt": "Фукасаку, это мы разбирали с главой клана Хьюга, точно уверены в том что это не обычный бьякуган, но тейсейган ли, тоже не понятно. Никто его в живую не видел и крайне мало о нем з",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.108"
         },
         {
           "at": "0010-08-03T10:32:00",
@@ -2013,20 +2006,23 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.110"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову поверх собственных колец, ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
         {
           "seen": "s22.text.110",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
-        },
-        {
-          "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         }
       ],
       "sources": [
-        "recovery/cast/fukasaku.json",
-        "recovery/HOT.json"
+        "recovery/cast/fukasaku.json"
       ]
     },
     "gaara": {
@@ -3411,7 +3407,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 169,
+      "mention_count": 170,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3419,13 +3415,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-03T10:30:00",
-          "excerpt": "гда не требовалось сознательно поддерживать её образование. Возможно, с глазами произошло нечто подобное. Джирайя задумчиво постучал пальцами по столешнице. **Джирайя:** — У Хьюга есть возможность прекратить использование Бьякугана. Даже человек с пересаженным",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.108"
         },
         {
           "at": "0010-08-03T10:32:00",
@@ -3440,11 +3429,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.110"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "\"xs\">Вторник, 3 августа 1287 года · 11:01</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — Джирайя-сан, думаю, вы должны знать: я выучил технику вашего ученика. И это не Расенган. Саннин остановился в дверях. Наруто, уже успевший выйти на крыльцо, с ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.110",
+          "seen": "s22.text.111",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         },
         {
@@ -3453,7 +3449,8 @@
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.111"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6892,14 +6889,10 @@
         {
           "seen": "s22.text.110",
           "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
-        },
-        {
-          "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -14312,6 +14305,24 @@
       "projections": [],
       "sources": [
         "s03.text.101"
+      ]
+    },
+    "place:7446cff48dd14ba9": {
+      "aliases": [
+        "place:7446cff48dd14ba9",
+        "Мьёбокудзан, дом Фукасаку и Симы, коридор",
+        "Мьёбокудзан",
+        "дом Фукасаку и Симы"
+      ],
+      "facts": [],
+      "id": "place:7446cff48dd14ba9",
+      "kind": "place",
+      "label": "Мьёбокудзан, дом Фукасаку и Симы, коридор",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.111"
       ]
     },
     "place:7468a8c57724e732": {
@@ -22159,11 +22170,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.110",
         "s22.text.106",
         "s22.text.107",
         "s22.text.108",
-        "s22.text.109"
+        "s22.text.109",
+        "s22.text.110"
       ]
     },
     "place:f7e1db85d2269c5f": {
@@ -24819,7 +24830,7 @@
       "id": "shima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -24827,13 +24838,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T10:30:00",
-          "excerpt": "Он оглянулся на деревянную перегородку, отделявшую гостиную от кухни. **Наруто Узумаки:** — И сквозь стены?! Сима недовольно покосилась на него и поставила перед Шики тарелку с горячей пищей. От бульона поднимался пар, на поверхности плавали мелко нарезанные л",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.108"
         },
         {
           "at": "0010-08-03T10:32:00",
@@ -24848,6 +24852,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.110"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "те Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
@@ -24856,8 +24867,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shima.json",
-        "recovery/HOT.json"
+        "recovery/cast/shima.json"
       ]
     },
     "shima_food_s16": {
@@ -25229,7 +25239,7 @@
       "id": "sima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -25237,13 +25247,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T10:30:00",
-          "excerpt": "Он оглянулся на деревянную перегородку, отделявшую гостиную от кухни. **Наруто Узумаки:** — И сквозь стены?! Сима недовольно покосилась на него и поставила перед Шики тарелку с горячей пищей. От бульона поднимался пар, на поверхности плавали мелко нарезанные л",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.108"
         },
         {
           "at": "0010-08-03T10:32:00",
@@ -25258,6 +25261,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.110"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "те Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
@@ -26377,7 +26387,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -26385,13 +26395,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-26T19:45:00",
-          "excerpt": "Хорошо Цунадэ-сама и спасибо. Я отправлю их. #прекращаю связь# так #достаю отсчитываю 50 тысяч ре, кладу на стол# этого должно хватить на дорогу и на лечение. #к отцу# вас прийдётся остат",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.177"
         },
         {
           "at": "0010-06-01T11:57:00",
@@ -26406,6 +26409,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.077"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "ых мышц на несколько мгновений замедлились, а взгляд стал рассеянным. **Джирайя:** — Девятого мая, в кабинете Цунадэ, ты уже рассказывал мне о своём варианте Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон по",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
@@ -26755,14 +26765,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 248,
+      "mention_count": 249,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26770,13 +26779,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T10:30:00",
-          "excerpt": "поднимался пар, на поверхности плавали мелко нарезанные листья незнакомого растения. За открытым окном мелькнула Коюки. Она проползла по ветви дерева, остановилась возле крупного жука и некоторое время наблюдала за ним, прежде чем скрыться среди листвы. Джирай",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.108"
         },
         {
           "at": "0010-08-03T10:32:00",
@@ -26791,11 +26793,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.110"
+        },
+        {
+          "at": "0010-08-03T11:01:00",
+          "excerpt": "ок. Из гостиной донёсся звон посуды. Сима убирала со стола, а Фукасаку помогал ей переносить оставшиеся блюда. Коюки устроилась на сложенной постели в гостевой комнате и, положив голову поверх собственных колец, наблюдала за собеседниками. Джирайя дождался, по",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.111"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.110",
+          "seen": "s22.text.111",
           "state": "Поохотилась в разрешённом саду, сыта, перебралась в гостевую комнату."
         },
         {
@@ -26804,8 +26813,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s22.text.110"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -27389,5 +27397,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2293
+  "source_turns_indexed": 2294
 }
