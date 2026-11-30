@@ -3,7 +3,7 @@
 вид: npc · впервые: s11.text.043 · последний раз: s11.text.050 · вне сцены
 
 ## Постоянное
-- сейчас (канон 1287): тюнин, ученик Гая [campaigns/shiki/ref/FOES.json]
+- исходный канон 1287 (история, не текущий статус): тюнин, ученик Гая [campaigns/shiki/ref/FOES.json]
 - внешность: Густые брови, зелёный комбинезон, прямая осанка (на 1283, экзамен) [campaigns/shiki/roster.json]
 - деревня: Конохагакуре [campaigns/shiki/roster.json]
 - команда: Команда Гая [campaigns/shiki/roster.json]

@@ -3,7 +3,7 @@
 вид: npc · впервые: s11.text.043 · последний раз: s11.text.050 · вне сцены
 
 ## Постоянное
-- сейчас (канон 1287): тюнин, мастер оружия [campaigns/shiki/ref/FOES.json]
+- исходный канон 1287 (история, не текущий статус): тюнин, мастер оружия [campaigns/shiki/ref/FOES.json]
 - внешность: Два пучка волос, свитки и сумки с оружием (на 1283, экзамен) [campaigns/shiki/roster.json]
 - деревня: Конохагакуре [campaigns/shiki/roster.json]
 - команда: Команда Гая [campaigns/shiki/roster.json]
