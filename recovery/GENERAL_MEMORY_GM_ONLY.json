@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.017",
+  "cursor": "s22.text.019",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s22.text.019:0": {
+      "aliases": [
+        "canon:s22.text.019:0",
+        "s22.text.019: сигнал 13.06 исходил от физической метки у гнездовья старого дерева, установленной s21.text.070. Шики прибыл без смены домашней одежды. Тёмная обученная змея ранена, "
+      ],
+      "facts": [],
+      "id": "canon:s22.text.019:0",
+      "kind": "canon",
+      "label": "s22.text.019: сигнал 13.06 исходил от физической метки у гнездовья старого дерева, установленной s21.text.070. Шики прибыл без смены домашней одежды. Тёмная обученная змея ранена, ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.019"
       ]
     },
     "captive_guard": {
@@ -3084,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3092,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T09:07:00",
-          "excerpt": "у меня ответов нет. Поэтому прошу подробно рассказать, что известно вам о процессе эволюции Шарингана. Итачи вернулся за стол. Он придвинул к себе чашку, но пить не стал. Саске развернулся на стуле, положив предплечья на столешницу. Судя по направлению его взг",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.014"
         },
         {
           "at": "0010-06-09T09:24:00",
@@ -3113,22 +3122,25 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.016"
+        },
+        {
+          "at": "0010-06-13T16:40:00",
+          "excerpt": "сь неизвестным, является ли обратная связь причиной патологической нагрузки или нормальным механизмом поддержания додзюцу. С согласия Итачи началось сравнительное обследование его зрительной системы без активации Мангекё. Оба брата предоставили биологический м",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.018"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.017",
-          "state": "Наблюдает обследование Саске в медкабинете; не активировал додзюцу."
-        },
-        {
-          "state": "Наблюдает обследование Саске в медкабинете; не активировал додзюцу."
+          "seen": "s22.text.018",
+          "state": "13.06 отдыхает в комнате; 10.06 очередная инфузия ритуксимаба без существенных осложнений, ежедневная реконструкция продолжается, улучшение без ремиссии."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -6993,7 +7005,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 273,
+      "mention_count": 274,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7001,13 +7013,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-06-04T14:55:00",
-          "excerpt": "оторую убирала Карин. Джуго посмотрел в сторону жилых помещений, затем вновь на Шики. **Джуго:** — Я думал, что Орочимару каким-то образом изменил тебя. Или ты сам нашёл способ изменить своё тело. Он подставил вторую ладонь, помогая змее спуститься на камень. ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.081"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -7022,6 +7027,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.005"
+        },
+        {
+          "at": "0010-06-13T16:40:00",
+          "excerpt": "рата предоставили биологический материал для предварительных лабораторных исследований. 11 июня Саске покинул убежище. Он отправился к Орочимару, намереваясь самостоятельно выяснить обстоятельства происхождения глаз Данзо. Итачи не препятствовал его уходу. ## ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.018"
         }
       ],
       "projections": [
@@ -7587,6 +7599,25 @@
       "sources": [
         "s02.text.144",
         "s04.text.047"
+      ]
+    },
+    "place:0444e0afa3c18320": {
+      "aliases": [
+        "place:0444e0afa3c18320",
+        "Страна Рек, ущелье Отца змей, гнездовье под старым деревом",
+        "Страна Рек",
+        "ущелье Отца змей",
+        "гнездовье под старым деревом"
+      ],
+      "facts": [],
+      "id": "place:0444e0afa3c18320",
+      "kind": "place",
+      "label": "Страна Рек, ущелье Отца змей, гнездовье под старым деревом",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.019"
       ]
     },
     "place:044ad4b26c25586d": {
@@ -14824,7 +14855,8 @@
         "s20.text.062",
         "s20.text.182",
         "s21.text.001",
-        "s21.text.002"
+        "s21.text.002",
+        "s22.text.018"
       ]
     },
     "place:80b8defee89e09eb": {
@@ -18548,7 +18580,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.017",
         "s22.text.016"
       ]
     },
@@ -22786,7 +22817,7 @@
       "id": "river_herb_gatherer_s16",
       "kind": "npc",
       "label": "Сборщик",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-04-29T19:10:00",
@@ -22794,6 +22825,13 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.092"
+        },
+        {
+          "at": "0010-06-13T16:40:05",
+          "excerpt": "десятков яиц. Между ними свернулись мелкие змеи, неспособные защитить кладку. Один из мужчин заметил Шики. **Сборщик:** — Эй! Ты откуда взялся? Человек с клинком обернулся. Его взгляд остановился на открытых кистях Шики, покрытых чёрными древовидными линиями, ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.019"
         }
       ],
       "projections": [
@@ -23541,16 +23579,12 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.017",
-          "state": "Прошёл первое неинвазивное картирование, краткая активация Мангекё без техник завершена, додзюцу погашено."
-        },
-        {
-          "state": "Прошёл первое неинвазивное картирование, краткая активация Мангекё без техник завершена, додзюцу погашено."
+          "seen": "s22.text.018",
+          "state": "11.06 покинул убежище для самостоятельного разговора с Орочимару о Данзо; местонахождение после ухода не подтверждено."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -24480,7 +24514,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 220,
+      "mention_count": 221,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24488,13 +24522,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-09T08:19:00",
-          "excerpt": "ние воды под полом, чакровая сеть Карин, неоднородная структура тела Суйгецу, медленное сокращение мышц Сирамэ. За пределами убежища различались корни деревьев, подземные полости и мелкие живые существа. Но с удалёнными метками всё оказалось сложнее. Шики мог ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.007"
         },
         {
           "at": "0010-06-09T08:26:00",
@@ -24509,6 +24536,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.009"
+        },
+        {
+          "at": "0010-06-13T16:40:00",
+          "excerpt": "икло знакомое пространственное ощущение. Одна из пяти удалённых меток Хирайшина отозвалась на поступление чужой чакры. Короткий импульс. Затем ещё один. Сирамэ в этот момент находилась в нижних пещерах. Итачи отдыхал в своей комнате. Никаких изменений внутри с",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.018"
         }
       ],
       "projections": [
@@ -26245,7 +26279,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 215,
+      "mention_count": 216,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26253,13 +26287,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-05T14:15:00",
-          "excerpt": "о движения. К вечеру поединки завершились без травм. --- ### Следующие сутки Сирамэ вернулась из святилища. Коюки долго расспрашивала её о Йиге, получив наконец независимое подтверждение рассказа Шики. Изучение змеиной речи продолжилось во время обычного общен",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.082"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -26274,6 +26301,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.005"
+        },
+        {
+          "at": "0010-06-13T16:40:00",
+          "excerpt": "емы, чем при аналогичной активности три недели назад. До ремиссии оставалось ещё далеко. Но болезнь постепенно отступала. ## Язык детей Йига Коюки перестала переходить на человеческую речь при повседневном общении с Шики. Наиболее сложным оказалось не воспроиз",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.018"
         }
       ],
       "projections": [
@@ -26839,5 +26873,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2202
+  "source_turns_indexed": 2204
 }

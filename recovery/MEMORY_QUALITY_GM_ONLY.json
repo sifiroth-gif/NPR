@@ -1,22 +1,20 @@
 {
   "current_focus": [
-    "itachi",
-    "sasuke",
-    "place:c110ee80abb0dada",
-    "jugo",
-    "itachi_shinobi_clothes_order_s21"
+    "place:0444e0afa3c18320",
+    "river_herb_gatherer_s16"
   ],
-  "cursor": "s22.text.017",
+  "cursor": "s22.text.019",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3759,
-  "index_entities": 1053,
-  "index_source_records": 2202,
-  "indexed_cursor": "s22.text.017",
+  "focus_bytes": 631,
+  "index_entities": 1055,
+  "index_source_records": 2204,
+  "indexed_cursor": "s22.text.019",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 256,
-    "place": 738,
+    "place": 739,
     "thread": 2
   },
   "missing_critical": [],
@@ -26,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s22.text.019:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -401,6 +405,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "place:0444e0afa3c18320",
+      "kind": "place"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "place:044ad4b26c25586d",
       "kind": "place"
     },
@@ -467,12 +477,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "place:06eb0edcf7396a36",
-      "kind": "place"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:shiki_confidentiality",
       "kind": "thread"
     },
@@ -484,9 +488,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
