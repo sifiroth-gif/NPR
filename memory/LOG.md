@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.051: Суйгецу Ходзуки (`npc/suigetsu`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), вещь `blank_metal_seals_s21`, вещь `meat_purchase_s21`, поправки игрока: 1
 - s21.text.050: Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), вещь `blank_metal_seals_s21`, поправки игрока: 1
 - s21.text.049: Суйгецу Ходзуки (`npc/suigetsu`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s21.text.048: Суйгецу Ходзуки (`npc/suigetsu`), вещь `cash_1184`, вещь `meat_purchase_s21`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.176: Цунадэ (`npc/tsunade`), Мицу (`npc/mitsu`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.175: Цунадэ (`npc/tsunade`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), поправки игрока: 1
 - s20.text.174: Йиг (`npc/yig`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), поправки игрока: 1
-- s20.text.173: Йиг (`npc/yig`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Сирамэ (`npc/shirame`), поправки игрока: 1
