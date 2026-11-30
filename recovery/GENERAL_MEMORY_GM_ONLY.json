@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.058",
+  "cursor": "s21.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.058:0": {
+    "canon:s21.text.059:0": {
       "aliases": [
-        "canon:s21.text.058:0",
-        "s21.text.058: наблюдением Сангэнгана установлены 17 человек в каменоломне (14 шиноби и 3 связанных человека), мужчина в центральном бараке совпадает по всем известным особым примет"
+        "canon:s21.text.059:0",
+        "s21.text.059: Шики поставил физическую метку Хирайшина в исходном укрытии над каменоломней и проник под Мэйсайгакурэ к трём пленникам. Не освобождал их и не лечил. Базовые расходы "
       ],
       "facts": [],
-      "id": "canon:s21.text.058:0",
+      "id": "canon:s21.text.059:0",
       "kind": "canon",
-      "label": "s21.text.058: наблюдением Сангэнгана установлены 17 человек в каменоломне (14 шиноби и 3 связанных человека), мужчина в центральном бараке совпадает по всем известным особым примет",
+      "label": "s21.text.059: Шики поставил физическую метку Хирайшина в исходном укрытии над каменоломней и проник под Мэйсайгакурэ к трём пленникам. Не освобождал их и не лечил. Базовые расходы ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.058"
+        "s21.text.059"
       ]
     },
     "captive_guard": {
@@ -2683,6 +2683,27 @@
       ],
       "sources": [
         "recovery/cast/hinata.json"
+      ]
+    },
+    "hiraishin_quarry_s21": {
+      "aliases": [
+        "hiraishin quarry s21",
+        "Метка Хирайшина в каменоломне"
+      ],
+      "facts": [],
+      "id": "hiraishin_quarry_s21",
+      "kind": "item",
+      "label": "Метка Хирайшина в каменоломне",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.059"
+        }
+      ],
+      "sources": [
+        "s21.text.059"
       ]
     },
     "hirano": {
@@ -16627,6 +16648,25 @@
         "s17.text.016"
       ]
     },
+    "place:a7fc0e381b5f030f": {
+      "aliases": [
+        "place:a7fc0e381b5f030f",
+        "Страна Камня, старая гранитная каменоломня, барак пленников",
+        "Страна Камня",
+        "старая гранитная каменоломня",
+        "барак пленников"
+      ],
+      "facts": [],
+      "id": "place:a7fc0e381b5f030f",
+      "kind": "place",
+      "label": "Страна Камня, старая гранитная каменоломня, барак пленников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.059"
+      ]
+    },
     "place:a830525fc489e6a2": {
       "aliases": [
         "place:a830525fc489e6a2",
@@ -23265,27 +23305,6 @@
         "recovery/cast/sayu.json"
       ]
     },
-    "sealing_cloth_scrap": {
-      "aliases": [
-        "sealing cloth scrap"
-      ],
-      "facts": [],
-      "id": "sealing_cloth_scrap",
-      "kind": "item",
-      "label": "sealing cloth scrap",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "nemera",
-          "since": "s12.text.078",
-          "turn": "s12.text.084"
-        }
-      ],
-      "sources": [
-        "s12.text.084"
-      ]
-    },
     "seina": {
       "aliases": [
         "seina",
@@ -25803,7 +25822,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s21.text.058"
+          "seen": "s21.text.059"
         },
         {
           "role": "по подписи в сцене"
@@ -26205,13 +26224,6 @@
     }
   },
   "links": [
-    {
-      "from": "sealing_cloth_scrap",
-      "source": "s12.text.084",
-      "status": "projected",
-      "to": "nemera",
-      "type": "held_by"
-    },
     {
       "from": "market_consumables_25mar",
       "source": "s12.text.091",
@@ -26624,8 +26636,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "hiraishin_quarry_s21",
+      "source": "s21.text.059",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2160
+  "source_turns_indexed": 2161
 }
