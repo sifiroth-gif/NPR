@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 564.99
-- at: 0010-06-09T08:15:00
+- value: 565.49
+- at: 0010-06-09T08:18:00
 - state: готов
 - why: 
 - last: turn: s21.text.084; spent: 37.5; what: Три ежедневных реконструкции тканей Итачи 6–8 июня

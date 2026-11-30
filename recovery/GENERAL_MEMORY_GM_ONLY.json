@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.005",
+  "cursor": "s22.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3084,7 +3084,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 172,
+      "mention_count": 173,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3092,13 +3092,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:04:00",
-          "excerpt": "Подарок, думаю это очевидно #протягиваю ему# с днём рождения Итачи <text color=\"secondary\" size=\"xs\">Среда, 9 июня 1287 года · 08:04</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Подарок, думаю, это очевидно. Шики протянул свёрт",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.003"
         },
         {
           "at": "0010-06-09T08:15:00",
@@ -3113,14 +3106,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.005"
+        },
+        {
+          "at": "0010-06-09T08:18:00",
+          "excerpt": ". Завтра у нас снова введение препарата, и ты на лечении, поэтому выпить за это я тебе не разрешаю. **Итачи Учиха:** — Придётся отложить празднование до выздоровления. В его голосе прозвучала лёгкая ирония. Шики прошёл на кухню. Здесь было значительно теплее, ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.005",
-          "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
-        },
-        {
+          "seen": "s22.text.006",
           "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
         }
       ],
@@ -3128,8 +3125,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s22.text.005"
+        "s22.text.006"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3214,28 +3210,6 @@
       ],
       "sources": [
         "s21.text.053"
-      ]
-    },
-    "itachi_letter_sasuke_s21": {
-      "aliases": [
-        "itachi letter sasuke s21",
-        "Письмо Итачи Саске"
-      ],
-      "facts": [],
-      "id": "itachi_letter_sasuke_s21",
-      "kind": "item",
-      "label": "Письмо Итачи Саске",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s21.text.001",
-          "turn": "s21.text.002"
-        }
-      ],
-      "sources": [
-        "s21.text.002"
       ]
     },
     "itachi_medicine_s20": {
@@ -3640,8 +3614,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "s22.text.005"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -4057,7 +4030,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4065,13 +4038,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T17:03:00",
-          "excerpt": "же приготовился тащить всё это через лес. Из кухни выглянула Карин. Увидев покупки, она поспешила навстречу. **Карин Узумаки:** — Вы уже вернулись? **Суйгецу Ходзуки:** — У нашего хозяина весьма своеобразное представление о дороге домой. На кухне Итачи и Саске",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.049"
         },
         {
           "at": "0010-05-31T18:24:00",
@@ -4086,17 +4052,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.055"
+        },
+        {
+          "at": "0010-06-09T08:18:00",
+          "excerpt": "чезла в вентиляционном отверстии. Карин обернулась на звук зажигалки. Её взгляд задержался на сигарете. **Карин Узумаки:** — Врач, который курит? **Суйгецу Ходзуки:** — Карин, ты действительно думаешь, что его лёгкие работают так же, как твои? Девушка нахмурил",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.005",
+          "seen": "s22.text.006",
+          "state": "На 9.06 08:15 на кухне убежища."
+        },
+        {
           "state": "На 9.06 08:15 на кухне убежища."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "s22.text.005"
+        "recovery/HOT.json",
+        "s22.text.006"
       ]
     },
     "kase": {
@@ -13664,6 +13641,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.006",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13686,8 +13664,7 @@
         "s21.text.015",
         "s21.text.016",
         "s21.text.017",
-        "s21.text.018",
-        "s21.text.019"
+        "s21.text.018"
       ]
     },
     "place:6f129332a8747c06": {
@@ -19872,12 +19849,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.005",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
         "s22.text.003",
-        "s22.text.004"
+        "s22.text.004",
+        "s22.text.005"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23551,8 +23528,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s22.text.005"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -24482,7 +24458,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 216,
+      "mention_count": 217,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24490,13 +24466,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-05T15:35:00",
-          "excerpt": "воим состоянием, Шики подготовился к выходу и взял из сейфа деньги. По дороге его ненадолго задержала Сирамэ. **Сирамэ:** — С кладками пока спокойно. Но не возле каждого гнезда постоянно находится змея, способная активировать твою метку. Я попробую распределит",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.083"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -24511,20 +24480,33 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.005"
+        },
+        {
+          "at": "0010-06-09T08:18:00",
+          "excerpt": ". И ты тоже. Суйгецу открыл рот, собираясь возразить, но отвлёкся на белую змею, появившуюся в дверном проёме. Сирамэ медленно пересекла кухню. Её длинное тело скользнуло по нагретому каменному полу, повторяя изгибы пространства между мебелью. Суйгецу поднял н",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.006"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.005",
-          "state": "На 9.06 08:15 в нижних помещениях убежища.",
+          "seen": "s22.text.006",
+          "state": "Пришла на кухню, доложила о провале распределения дежурств, отдыхает у стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Пришла на кухню, доложила о провале распределения дежурств, отдыхает у стены.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s22.text.005"
+        "recovery/HOT.json",
+        "s22.text.006"
       ]
     },
     "shiranami": {
@@ -25043,7 +25025,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -25051,13 +25033,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T18:25:00",
-          "excerpt": "о заинтересовал её, хотя сама она предпочитала свежую рыбу. **Коюки:** — А вы здесь теперь все вместе живёте? **Суйгецу Ходзуки:** — Похоже на то. Я Суйгецу. Коюки представилась остальным. Джуго ответил ей мягким голосом, а Карин с улыбкой наблюдала за тем, ка",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.052"
         },
         {
           "at": "0010-06-04T14:38:00",
@@ -25072,17 +25047,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.078"
+        },
+        {
+          "at": "0010-06-09T08:18:00",
+          "excerpt": "бернулась на звук зажигалки. Её взгляд задержался на сигарете. **Карин Узумаки:** — Врач, который курит? **Суйгецу Ходзуки:** — Карин, ты действительно думаешь, что его лёгкие работают так же, как твои? Девушка нахмурилась. Сангэнган различал ускорение её пуль",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.005",
+          "seen": "s22.text.006",
+          "state": "На 9.06 08:15 на кухне убежища."
+        },
+        {
           "state": "На 9.06 08:15 на кухне убежища."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "s22.text.005"
+        "recovery/HOT.json",
+        "s22.text.006"
       ]
     },
     "sumi": {
@@ -26243,8 +26229,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -26288,8 +26273,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s22.text.005"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -26795,13 +26779,6 @@
       "type": "held_by"
     },
     {
-      "from": "itachi_letter_sasuke_s21",
-      "source": "s21.text.002",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
       "from": "meat_purchase_s21",
       "source": "s21.text.051",
       "status": "projected",
@@ -26852,5 +26829,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2191
+  "source_turns_indexed": 2192
 }
