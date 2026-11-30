@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.027: Йиг (`npc/yig`), поправки игрока: 1
 - s22.text.026: поправки игрока: 1
 - s22.text.025: поправки игрока: 1
 - s22.text.024: поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.054: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s21.text.053: Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), вещь `itachi_medicine_s20`, вещь `itachi_induction_meds_s20`, вещь `itachi_lab_results_s20`, вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.052: Саске Учиха (`npc/sasuke`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s21.text.051: Суйгецу Ходзуки (`npc/suigetsu`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), вещь `blank_metal_seals_s21`, вещь `meat_purchase_s21`, поправки игрока: 1
