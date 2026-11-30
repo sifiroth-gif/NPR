@@ -8,7 +8,7 @@
 
 ## Кто здесь говорил с Шики
 - Йиг · `npc/yig` — 3 ход(ов)
-- Хранитель лабораторных пропусков госпиталя · `npc/hospital_pass_custodian` — 1 ход(ов)
+- Хранитель святилища · `npc/khranitel_svyatilishcha` — 1 ход(ов)
 - Сборщик · `npc/river_herb_gatherer_s16` — 1 ход(ов)
 
 ## Ходы
