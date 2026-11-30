@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.061: Сайдзэн Гэнго (`npc/saizen_gengo`), поправки игрока: 1
 - s21.text.060: вещь `hiraishin_quarry_barracks_s21`, поправки игрока: 1
 - s21.text.059: вещь `hiraishin_quarry_s21`, поправки игрока: 1
 - s21.text.058: поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.004: поправки игрока: 1
 - s21.text.003: Итачи Учиха (`npc/itachi`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.002: Итачи Учиха (`npc/itachi`), вещь `itachi_letter_sasuke_s21`, вещь `itachi_lab_results_s20`, поправки игрока: 1
-- s21.text.001: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `itachi_letter_sasuke_s21`, план сюжета
