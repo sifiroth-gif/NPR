@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.008",
+  "cursor": "s22.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3084,7 +3084,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 173,
+      "mention_count": 174,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3092,13 +3092,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:15:00",
-          "excerpt": "Убежище Шики **Мугами Шики:** — Конечно. А о своём дне рождения ты оговорился один раз. Я запомнил. Итачи некоторое время смотрел на Шики, затем тихо усмехнулся. **Итачи Учиха:** — Выходит, мне следует осторожнее выбирать слова в твоём присутствии. Собрав одеж",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.004"
         },
         {
           "at": "0010-06-09T08:15:00",
@@ -3113,18 +3106,30 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.006"
+        },
+        {
+          "at": "0010-06-09T08:42:00",
+          "excerpt": "аленькую тёмную змею, пересекавшую порог. Саске прошёл мимо неё, даже не замедлив шага. Последним появился Итачи. Саске заметил новую одежду брата сразу. Его взгляд скользнул по куртке и плащу, задержался на пустом воротнике. Сангэнган различал короткую остано",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.009"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.006",
-          "state": "В новом комплекте шиноби; остаточная мышечная слабость при сохранённой координации. Подарок принял с благодарностью."
+          "seen": "s22.text.009",
+          "state": "Пришёл на кухню в новой одежде, получил поздравление Саске."
+        },
+        {
+          "state": "Пришёл на кухню в новой одежде, получил поздравление Саске."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s22.text.009"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3575,7 +3580,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3583,13 +3588,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-05T15:35:00",
-          "excerpt": ">Суббота, 5 июня 1287 года · 14:15–15:35</text> ### Страна Рек. Чёрный рынок Нижнего Сирана Оставив Джуго продолжать наблюдения за своим состоянием, Шики подготовился к выходу и взял из сейфа деньги. По дороге его ненадолго задержала Сирамэ. **Сирамэ:** — С кл",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.083"
         },
         {
           "at": "0010-06-09T08:00:00",
@@ -3604,16 +3602,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.005"
+        },
+        {
+          "at": "0010-06-09T08:42:00",
+          "excerpt": "появились маринованные овощи, рис и жареная рыба. Суйгецу достал из шкафа посуду. Из жилого крыла пришли Джуго и Саске. Первый остановился у дверей, пропуская маленькую тёмную змею, пересекавшую порог. Саске прошёл мимо неё, даже не замедлив шага. Последним по",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.009"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.005",
-          "state": "На 9.06 08:15 в жилом крыле; колебания природной энергии без наблюдаемой трансформации."
+          "seen": "s22.text.009",
+          "state": "Пришёл к завтраку и отодвинул стул Итачи."
+        },
+        {
+          "state": "Пришёл к завтраку и отодвинул стул Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "recovery/HOT.json",
+        "s22.text.009"
       ]
     },
     "kabuto": {
@@ -4062,7 +4072,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.008",
+          "seen": "s22.text.009",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -4072,7 +4082,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.008"
+        "s22.text.009"
       ]
     },
     "kase": {
@@ -13640,7 +13650,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.008",
+        "s22.text.009",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -23522,12 +23532,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.005",
-          "state": "На 9.06 08:15 в жилом крыле убежища; визит к Орочимару ещё впереди."
+          "seen": "s22.text.009",
+          "state": "Пришёл на кухню, узнал о подарке и поздравил брата."
+        },
+        {
+          "state": "Пришёл на кухню, узнал о подарке и поздравил брата."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s22.text.009"
       ]
     },
     "sayu": {
@@ -24457,7 +24472,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 219,
+      "mention_count": 220,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24465,13 +24480,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-09T08:18:00",
-          "excerpt": ". И ты тоже. Суйгецу открыл рот, собираясь возразить, но отвлёкся на белую змею, появившуюся в дверном проёме. Сирамэ медленно пересекла кухню. Её длинное тело скользнуло по нагретому каменному полу, повторяя изгибы пространства между мебелью. Суйгецу поднял н",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.006"
         },
         {
           "at": "0010-06-09T08:19:00",
@@ -24486,26 +24494,27 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.008"
+        },
+        {
+          "at": "0010-06-09T08:42:00",
+          "excerpt": "**Мугами Шики:** — Нет, не получается. Тогда нужно придумать что-то другое. Я подумаю, подумай и ты. Сирамэ опустила голову на собственные кольца. **Сирамэ:** — Подумаю. Но, Шики, не все наши сородичи способны пользоваться чакрой. Зато каждый способен предупре",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.009"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.008",
-          "state": "Пришла на кухню, доложила о провале распределения дежурств, отдыхает у стены.",
+          "seen": "s22.text.009",
+          "state": "Ушла в нижние пещеры, предложив подумать о цепочках предупреждений между змеями.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Пришла на кухню, доложила о провале распределения дежурств, отдыхает у стены.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s22.text.008"
+        "s22.text.009"
       ]
     },
     "shiranami": {
@@ -25057,7 +25066,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.008",
+          "seen": "s22.text.009",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -25067,7 +25076,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s22.text.008"
+        "s22.text.009"
       ]
     },
     "sumi": {
@@ -26828,5 +26837,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2194
+  "source_turns_indexed": 2195
 }
