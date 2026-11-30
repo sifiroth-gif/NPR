@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.025",
+  "cursor": "s22.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.025:0": {
+    "canon:s22.text.026:0": {
       "aliases": [
-        "canon:s22.text.025:0",
-        "s22.text.025: тёмная змея из гнездовья старого дерева вылечена медицинской чакрой; повреждённые сегментарные сосуды, осевая мускулатура, периферические нервные ветви и покров восст"
+        "canon:s22.text.026:0",
+        "s22.text.026: из мешка извлечено семь целых яиц, хранитель вернул их в гнездовье старого дерева, тёмная змея помогла. Йиг лично прибыл по переданной просьбе, видит повреждение клад"
       ],
       "facts": [],
-      "id": "canon:s22.text.025:0",
+      "id": "canon:s22.text.026:0",
       "kind": "canon",
-      "label": "s22.text.025: тёмная змея из гнездовья старого дерева вылечена медицинской чакрой; повреждённые сегментарные сосуды, осевая мускулатура, периферические нервные ветви и покров восст",
+      "label": "s22.text.026: из мешка извлечено семь целых яиц, хранитель вернул их в гнездовье старого дерева, тёмная змея помогла. Йиг лично прибыл по переданной просьбе, видит повреждение клад",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.025"
+        "s22.text.026"
       ]
     },
     "captive_guard": {
@@ -2943,11 +2943,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.069"
+          "seen": "s22.text.026"
         }
       ],
       "sources": [
-        "recovery/cast/hospital_pass_custodian.json"
+        "recovery/cast/hospital_pass_custodian.json",
+        "recovery/HOT.json"
       ]
     },
     "hospital_transporter": {
@@ -6491,7 +6492,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s22.text.025",
+          "seen": "s22.text.026",
           "state": "То же животное, что western_nest_young_courier; отдельная карточка возникла из подписи «Молодая змея» и не означает третьей змеи. Ушла вместе со взрослой."
         },
         {
@@ -7622,13 +7623,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.025",
+        "s22.text.026",
         "s22.text.019",
         "s22.text.020",
         "s22.text.021",
         "s22.text.022",
         "s22.text.023",
-        "s22.text.024"
+        "s22.text.024",
+        "s22.text.025"
       ]
     },
     "place:044ad4b26c25586d": {
@@ -26479,12 +26481,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.075",
+          "seen": "s22.text.026",
+          "state": "Согласился обучать Шики древней змеиной речи."
+        },
+        {
           "state": "Согласился обучать Шики древней змеиной речи."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -26898,5 +26904,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2210
+  "source_turns_indexed": 2211
 }
