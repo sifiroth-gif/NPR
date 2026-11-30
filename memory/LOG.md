@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.149: Карин Узумаки (`npc/karin`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s22.text.148: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Кисамэ Хошигаки (`npc/kisame`), Джирайя (`npc/jiraiya`), поправки игрока: 2
 - s22.text.147: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), поправки игрока: 2
 - s22.text.146: Фукасаку (`npc/fukasaku`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), поправки игрока: 3
@@ -61,4 +62,3 @@
 - s22.text.092: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s22.text.091: Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s22.text.090: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s22.text.089: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), вещь `kisame_letter_itachi_s22`, поправки игрока: 1

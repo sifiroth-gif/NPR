@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.148",
+  "cursor": "s22.text.149",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,36 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.148:0": {
+    "canon:s22.text.149:0": {
       "aliases": [
-        "canon:s22.text.148:0",
-        "s22.text.148, прямая поправка игрока: существа Чёрного Генезиса НЕ размножаются; второй узел s22.147 — перестройка одной структуры. Каждое применение всегда вызывает кровотечение и"
+        "canon:s22.text.149:0",
+        "s22.text.149: Шики предложил пригласить Кирисаву Сэйну для медицинского руководства октябрьскими инфузиями, Карин считает себя способной выполнять подготовку и мониторинг под её ру"
       ],
       "facts": [],
-      "id": "canon:s22.text.148:0",
+      "id": "canon:s22.text.149:0",
       "kind": "canon",
-      "label": "s22.text.148, прямая поправка игрока: существа Чёрного Генезиса НЕ размножаются; второй узел s22.147 — перестройка одной структуры. Каждое применение всегда вызывает кровотечение и",
+      "label": "s22.text.149: Шики предложил пригласить Кирисаву Сэйну для медицинского руководства октябрьскими инфузиями, Карин считает себя способной выполнять подготовку и мониторинг под её ру",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.148"
-      ]
-    },
-    "canon:s22.text.148:1": {
-      "aliases": [
-        "canon:s22.text.148:1",
-        "s22.text.148: Учиха завершили ремонт и проверку воды, переехали; Шики может посещать дом по ранее поставленной метке. Итачи продолжает 7,5 мг до повторной оценки ГГН; инфузии 10 и "
-      ],
-      "facts": [],
-      "id": "canon:s22.text.148:1",
-      "kind": "canon",
-      "label": "s22.text.148: Учиха завершили ремонт и проверку воды, переехали; Шики может посещать дом по ранее поставленной метке. Итачи продолжает 7,5 мг до повторной оценки ГГН; инфузии 10 и ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.148"
+        "s22.text.149"
       ]
     },
     "captive_guard": {
@@ -3094,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 243,
+      "mention_count": 244,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3102,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-08-25T16:40:00",
-          "excerpt": "с Кабуто не произошло: тот продолжал обучение отдельно от остальных змей. Саске занялся ремонтом приобретённого дома. Итачи постепенно возвращался к повседневной физической деятельности. Контрольное обследование не выявило признаков рецидива, поэтому с 22 авгу",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.146"
         },
         {
           "at": "0010-09-06T14:10:00",
@@ -3123,6 +3100,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.148"
+        },
+        {
+          "at": "0010-09-28T18:43:00",
+          "excerpt": "лабились. **Карин Узумаки:** — С Кирисавой-сэнсэй я точно справлюсь. Подготовку раствора, наблюдение за Итачи и контроль инфузии могу взять на себя. Если возникнут осложнения, она сможет принять решение. Девушка придвинула к себе календарь и отметила обе октяб",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.149"
         }
       ],
       "projections": [
@@ -3461,8 +3445,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s22.text.148"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4021,7 +4004,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4029,13 +4012,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-25T16:40:00",
-          "excerpt": "земляных организмов не прекратил движение после ожидаемого истощения своего энергетического запаса. Карин позвала Шики. **Карин Узумаки:** — Посмотри. Он нашёл оставленную тобой чакру на соседней мишени. Организм прижался к основанию деревянного столба. В его ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.146"
         },
         {
           "at": "0010-09-06T14:10:00",
@@ -4050,11 +4026,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.148"
+        },
+        {
+          "at": "0010-09-28T18:43:00",
+          "excerpt": "справиться. Карин заметно выпрямилась. Пальцы, прежде придерживавшие страницу журнала, расслабились. **Карин Узумаки:** — С Кирисавой-сэнсэй я точно справлюсь. Подготовку раствора, наблюдение за Итачи и контроль инфузии могу взять на себя. Если возникнут ослож",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.148",
+          "seen": "s22.text.149",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4064,7 +4047,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.148"
+        "s22.text.149"
       ]
     },
     "kase": {
@@ -4897,7 +4880,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4936,12 +4920,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.131",
+          "seen": "s22.text.149",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s22.text.149"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5086,8 +5071,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s22.text.148"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_contact_note_s22": {
@@ -16658,14 +16642,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.148",
+        "s22.text.149",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
         "s21.text.077",
         "s22.text.084",
         "s22.text.085",
-        "s22.text.094"
+        "s22.text.094",
+        "s22.text.148"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -24171,8 +24156,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s22.text.148"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -25102,7 +25086,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 250,
+      "mention_count": 251,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25110,13 +25094,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-08-11T17:20:00",
-          "excerpt": "о игре <text color=\"secondary\" size=\"xs\">8–11 августа 1287 года</text> ### Страна Рек. Убежище Шики Сирамэ и Коюки отправились в западные гнездовья. Перед уходом старшая змея сообщила, что освобождённые в июле сородичи благополучно разместились в новых укрытия",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.133"
         },
         {
           "at": "0010-08-25T16:40:00",
@@ -25131,12 +25108,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.148"
+        },
+        {
+          "at": "0010-09-28T18:43:00",
+          "excerpt": "альная монета Хирайшина Шики. Доставить наставницу из Кусагакуре технически не составляло особой трудности. Сирамэ подняла голову над кольцами своего белого тела. При движении на её боку обозначился тонкий старый рубец. **Сирамэ:** — Отец не назначал определён",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.149"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.148",
+          "seen": "s22.text.149",
           "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -26564,12 +26548,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.138",
+          "seen": "s22.text.149",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s22.text.149"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27537,5 +27522,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2329
+  "source_turns_indexed": 2330
 }
