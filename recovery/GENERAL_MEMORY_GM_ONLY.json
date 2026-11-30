@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.126",
+  "cursor": "s22.text.127",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.126:0": {
+    "canon:s22.text.127:0": {
       "aliases": [
-        "canon:s22.text.126:0",
-        "s22.text.126: Фукасаку отправил жабу с письмом Симе о доставке свитка контракта; свиток ещё не получен. Джуго отдыхает до вечера по рекомендации наставника. Сирамэ на змеином перед"
+        "canon:s22.text.127:0",
+        "s22.text.127: Шики отказался отправлять Кабуто сообщение через Сирамэ. Коюки добровольно попросилась с Сирамэ в западные гнёзда к семье; Сирамэ согласилась, отъезда пока нет. Цунад"
       ],
       "facts": [],
-      "id": "canon:s22.text.126:0",
+      "id": "canon:s22.text.127:0",
       "kind": "canon",
-      "label": "s22.text.126: Фукасаку отправил жабу с письмом Симе о доставке свитка контракта; свиток ещё не получен. Джуго отдыхает до вечера по рекомендации наставника. Сирамэ на змеином перед",
+      "label": "s22.text.127: Шики отказался отправлять Кабуто сообщение через Сирамэ. Коюки добровольно попросилась с Сирамэ в западные гнёзда к семье; Сирамэ согласилась, отъезда пока нет. Цунад",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.126"
+        "s22.text.127"
       ]
     },
     "captive_guard": {
@@ -2019,15 +2019,10 @@
         {
           "seen": "s22.text.126",
           "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
-        },
-        {
-          "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         }
       ],
       "sources": [
-        "recovery/cast/fukasaku.json",
-        "recovery/HOT.json",
-        "s22.text.126"
+        "recovery/cast/fukasaku.json"
       ]
     },
     "gaara": {
@@ -17171,8 +17166,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.126",
-        "s22.text.076"
+        "s22.text.127",
+        "s22.text.076",
+        "s22.text.126"
       ]
     },
     "place:a5dadaa0742fd2ab": {
@@ -25065,7 +25061,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 245,
+      "mention_count": 246,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25073,13 +25069,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-08-04T08:02:00",
-          "excerpt": "ики и убрала её в ящик, отдельно от медицинских документов. Из соседнего помещения донеслись голоса Фукасаку и Сирамэ. Карин ненадолго прислушалась, после чего вновь вернулась к микроскопу. На последней странице учебного журнала уже был составлен перечень вопр",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.120"
         },
         {
           "at": "0010-08-04T09:42:00",
@@ -25094,12 +25083,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.126"
+        },
+        {
+          "at": "0010-08-04T13:43:00",
+          "excerpt": "ext> ### Страна Рек. Убежище Шики **Мугами Шики:** — Думаю, что не хочу. Пусть играет в свои игры. **Сирамэ:** — Как пожелаешь. Белая змея опустила голову на собственные кольца. Тонкий рубец на её боку почти сливался с окружающей чешуёй. Коюки некоторое время ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.127"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.126",
+          "seen": "s22.text.127",
           "state": "Вернулась в гостиную из нижнего коридора, расположилась у стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25113,7 +25109,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s22.text.126"
+        "s22.text.127"
       ]
     },
     "shiranami": {
@@ -26495,7 +26491,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 182,
+      "mention_count": 183,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -26503,13 +26499,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-06-01T11:57:00",
-          "excerpt": "дора. **Саске Учиха:** — Десять глаз в руке. Один глаз Шисуи. И никто в Конохе ничего не заметил? **Мугами Шики:** — Цунадэ знает о моих наблюдениях. Мы обсуждали их. Но на тот момент у меня не было достаточных доказательств происхождения тканей. **Саске Учиха",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.054"
         },
         {
           "at": "0010-07-13T07:54:00",
@@ -26524,6 +26513,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.111"
+        },
+        {
+          "at": "0010-08-04T13:43:00",
+          "excerpt": "уки человеческой деятельности постепенно стихали. Раздался сигнал коммуникатора. На этот раз связь установила Цунадэ. Прежде чем заговорить, она закончила какой-то короткий разговор с человеком рядом с собой. Послышался шелест бумаги, затем закрылась дверь. **",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.127"
         }
       ],
       "projections": [
@@ -26873,13 +26869,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 262,
+      "mention_count": 263,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26887,13 +26884,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T09:47:00",
-          "excerpt": "инструменты. **Джуго:** — Орочимару тоже хотел понять, почему моё тело меняется. Карин положила карандаш. Коюки поднялась вдоль ножки стола и осторожно коснулась мордочкой колена Джуго. Он погладил её одним пальцем. Напряжение в его кисти немного уменьшилось. ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.124"
         },
         {
           "at": "0010-08-04T13:20:00",
@@ -26908,11 +26898,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.126"
+        },
+        {
+          "at": "0010-08-04T13:43:00",
+          "excerpt": "змея опустила голову на собственные кольца. Тонкий рубец на её боку почти сливался с окружающей чешуёй. Коюки некоторое время рассматривала старшую змею, а затем перебралась к ней. После долгого путешествия её явно интересовали новости из родных гнездовий. Она",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.127"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.126",
+          "seen": "s22.text.127",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
         },
         {
@@ -26921,7 +26918,8 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.127"
       ]
     },
     "white_snake_sage": {
@@ -27505,5 +27503,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2308
+  "source_turns_indexed": 2309
 }
