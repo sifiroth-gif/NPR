@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.049: Минаги Дзэн (`npc/minagi_zen`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.048: Минаги Дзэн (`npc/minagi_zen`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.047: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
 - s22.text.046: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.076: Минаги Дзэн (`npc/minagi_zen`), поправки игрока: 1
 - s21.text.075: Минаги Дзэн (`npc/minagi_zen`), Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`), вещь `cash_1184`, вещь `gengo_contract_s20`, вещь `shiki_minagi_marker_s20`, поправки игрока: 1
 - s21.text.074: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), поправки игрока: 1
-- s21.text.073: Йиг (`npc/yig`), Сирамэ (`npc/shirame`), поправки игрока: 1
