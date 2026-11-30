@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.068: Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Йиг (`npc/yig`), поправки игрока: 1
 - s21.text.067: Сирамэ (`npc/shirame`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), бой, поправки игрока: 1
 - s21.text.066: Минаги Дзэн (`npc/minagi_zen`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.065: Минаги Дзэн (`npc/minagi_zen`), вещь `gengo_body_s21`, вещь `gengo_contract_s20`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s21.text.011: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Мугами Акихиро (`npc/akihiro`), Пожилая посетительница святилища (`npc/shrine_elder_visitor_s20`), план сюжета
 - s21.text.010: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Суйгецу Ходзуки (`npc/suigetsu`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Кирисава Сэйна (`npc/seina`), Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), вещь `itachi_induction_meds_s20`, вещь `itachi_medicine_s20`, вещь `itachi_treatment_protocol_s20`, план сюжета
 - s21.text.009: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Мицу (`npc/mitsu`), Асумага Тосэ (`npc/kusa_leader`), план сюжета, поправки игрока: 1
-- s21.text.008: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кирисава Сэйна (`npc/seina`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), вещь `itachi_treatment_protocol_s20`, план сюжета

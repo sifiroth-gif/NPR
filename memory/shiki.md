@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 571.08
-- at: 0010-06-04T12:05:00
+- value: 565.16
+- at: 0010-06-04T12:07:00
 - state: готов
 - why: 
-- last: turn: s21.text.067; spent: 6.0; what: рывки ×8
+- last: turn: s21.text.068; spent: 6.25; what: Хирайшин к отмеченной монете за завалом святилища
 - max: 600.0
 
 ## Knows_plus
