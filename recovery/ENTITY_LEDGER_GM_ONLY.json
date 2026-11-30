@@ -1,6 +1,69 @@
 {
   "conflicts": [],
   "entities": {
+    "itachi": {
+      "aliases": [
+        "Итачи",
+        "Учиха Итачи"
+      ],
+      "facts": [
+        {
+          "authority": "played",
+          "field": "affiliation",
+          "id": "s21.text.084:itachi:0",
+          "narration_guard": {
+            "forbidden": [
+              "итачи по-прежнему состоял в акацуки",
+              "итачи оставался членом акацуки",
+              "итачи был действующим членом акацуки"
+            ]
+          },
+          "recorded_at": "0010-06-09T08:00:00",
+          "source": "s20.text.049",
+          "valid_from": "0010-05-23T18:32:00",
+          "value": "Добровольно покинул Акацуки",
+          "visibility": "player_known"
+        },
+        {
+          "authority": "played",
+          "field": "akatsuki_cloak_possession",
+          "id": "s21.text.084:itachi:1",
+          "narration_guard": {
+            "forbidden": [
+              "рядом лежал его старый плащ акацуки",
+              "итачи надел свой плащ акацуки",
+              "итачи носил плащ акацуки",
+              "на нем был его плащ акацуки",
+              "итачи достал свой плащ акацуки",
+              "его старый плащ акацуки лежал рядом"
+            ]
+          },
+          "recorded_at": "0010-06-09T08:00:00",
+          "source": "s20.text.044",
+          "valid_from": "0010-05-23T18:23:00",
+          "value": false,
+          "visibility": "player_known"
+        },
+        {
+          "authority": "played",
+          "field": "akatsuki_ring_possession",
+          "id": "s21.text.084:itachi:2",
+          "narration_guard": {
+            "forbidden": [
+              "на пальце итачи было кольцо акацуки",
+              "итачи надел свое старое кольцо акацуки",
+              "итачи повернул кольцо акацуки на пальце"
+            ]
+          },
+          "recorded_at": "0010-06-09T08:00:00",
+          "source": "s20.text.049",
+          "valid_from": "0010-05-23T18:32:00",
+          "value": false,
+          "visibility": "player_known"
+        }
+      ],
+      "label": "Итачи Учиха"
+    },
     "recipient6": {
       "aliases": [
         "реципиент №6",
