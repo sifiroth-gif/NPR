@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.153",
+  "cursor": "s23.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s22.text.153:0": {
-      "aliases": [
-        "canon:s22.text.153:0",
-        "s22.text.153: 29.09 Шики привёл Сэйну, Карин добровольно показала документ и назвала пациентку своей матерью. Сэйна лично подтвердила авторство ходатайства и отказ по потребностям "
-      ],
-      "facts": [],
-      "id": "canon:s22.text.153:0",
-      "kind": "canon",
-      "label": "s22.text.153: 29.09 Шики привёл Сэйну, Карин добровольно показала документ и назвала пациентку своей матерью. Сэйна лично подтвердила авторство ходатайства и отказ по потребностям ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.153"
       ]
     },
     "captive_guard": {
@@ -3999,8 +3983,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s22.text.153"
+        "recovery/cast/karin.json"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -14728,6 +14711,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.001",
         "s22.text.153"
       ]
     },
@@ -24107,8 +24091,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s22.text.153"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -24211,8 +24194,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s22.text.153"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25073,7 +25055,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.153",
+          "seen": "s23.text.001",
           "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25081,7 +25063,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s22.text.153"
+        "s23.text.001"
       ]
     },
     "shiranami": {
@@ -27001,7 +26983,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s22.text.153",
+          "seen": "s23.text.001",
           "state": "Предложил Шики прийти в начале октября; предварительно проверить возможность обратного перемещения. Ушёл во внутреннее святилище."
         },
         {
@@ -27010,7 +26992,8 @@
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.001"
       ]
     },
     "zhaba": {
@@ -27424,5 +27407,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2334
+  "source_turns_indexed": 2335
 }
