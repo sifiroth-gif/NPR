@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.069",
+  "cursor": "s21.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.069:0": {
+    "canon:s21.text.070:0": {
       "aliases": [
-        "canon:s21.text.069:0",
-        "s21.text.069: Йиг разрешил метки у кладок, хранитель заявил об умении пользоваться чакрой, Сирамэ предлагает пять крупных гнездовий. Сигнал через чужую чакру ранее подтверждён Асум"
+        "canon:s21.text.070:0",
+        "s21.text.070: завершена делегированная сцена сигнальной сети. Пять отдельных физических меток на камнях у пяти крупных гнездовий святилища, за пределами кладок. Дистанционная разли"
       ],
       "facts": [],
-      "id": "canon:s21.text.069:0",
+      "id": "canon:s21.text.070:0",
       "kind": "canon",
-      "label": "s21.text.069: Йиг разрешил метки у кладок, хранитель заявил об умении пользоваться чакрой, Сирамэ предлагает пять крупных гнездовий. Сигнал через чужую чакру ранее подтверждён Асум",
+      "label": "s21.text.070: завершена делегированная сцена сигнальной сети. Пять отдельных физических меток на камнях у пяти крупных гнездовий святилища, за пределами кладок. Дистанционная разли",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.069"
+        "s21.text.070"
       ]
     },
     "captive_guard": {
@@ -2990,8 +2990,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hospital_pass_custodian.json",
-        "recovery/HOT.json"
+        "recovery/cast/hospital_pass_custodian.json"
       ]
     },
     "hospital_transporter": {
@@ -10821,6 +10820,25 @@
         "s19.text.005"
       ]
     },
+    "place:4407b94e41027a49": {
+      "aliases": [
+        "place:4407b94e41027a49",
+        "Страна Рек, святилище Отца змей, окрестности",
+        "Страна Рек",
+        "святилище Отца змей",
+        "окрестности"
+      ],
+      "facts": [],
+      "id": "place:4407b94e41027a49",
+      "kind": "place",
+      "label": "Страна Рек, святилище Отца змей, окрестности",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.070"
+      ]
+    },
     "place:44808f5d62a4d9a8": {
       "aliases": [
         "place:44808f5d62a4d9a8",
@@ -16430,8 +16448,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.069",
-        "s21.text.068"
+        "s21.text.068",
+        "s21.text.069"
       ]
     },
     "place:a31e95d7bf96e495": {
@@ -24329,7 +24347,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 204,
+      "mention_count": 205,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24337,13 +24355,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T12:05:00",
-          "excerpt": "Пойдем Сирамэ поговорим с хранителем и йигом только двигаться надо быстро, потому давай ка ты поедешь на мне #одеваюсь и в святилище, шуншином# <text color=\"secondary\" size=\"xs\">Пятница,",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.067"
         },
         {
           "at": "0010-06-04T12:07:00",
@@ -24358,12 +24369,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.069"
+        },
+        {
+          "at": "0010-06-04T13:18:00",
+          "excerpt": "з мгновение Шики почувствовал знакомый отклик пространственного контура. **Хранитель:** — Так просто? **Сирамэ:** — Главное, чтобы ты не делал этого без необходимости. Шики не сможет понять по одному сигналу, что именно произошло. Покинув подземелье прежним сп",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.070"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.069",
+          "seen": "s21.text.070",
           "state": "Сопроводила Шики к святилищу, указала место исчезнувших кладок.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24377,7 +24395,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s21.text.069"
+        "s21.text.070"
       ]
     },
     "shiranami": {
@@ -24495,17 +24513,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.069",
-          "state": "Заявил, что умеет пользоваться чакрой; согласен учиться подавать сигнал и учить других."
+          "seen": "s21.text.070",
+          "state": "Освоил подачу чакры в формулу, обучил способных обитателей и распределяет обязанности."
         },
         {
-          "state": "Заявил, что умеет пользоваться чакрой; согласен учиться подавать сигнал и учить других."
+          "state": "Освоил подачу чакры в формулу, обучил способных обитателей и распределяет обязанности."
         }
       ],
       "sources": [
         "recovery/cast/shrine_dweller_s20.json",
         "recovery/HOT.json",
-        "s21.text.069"
+        "s21.text.070"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -24549,6 +24567,27 @@
       ],
       "sources": [
         "s20.text.171"
+      ]
+    },
+    "shrine_signal_marks_s21": {
+      "aliases": [
+        "shrine signal marks s21",
+        "Пять сигнальных меток Хирайшина у гнездовий"
+      ],
+      "facts": [],
+      "id": "shrine_signal_marks_s21",
+      "kind": "item",
+      "label": "Пять сигнальных меток Хирайшина у гнездовий",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.070"
+        }
+      ],
+      "sources": [
+        "s21.text.070"
       ]
     },
     "signalshchik": {
@@ -26171,27 +26210,6 @@
         "recovery/cast/white_snake_sage.json"
       ]
     },
-    "willow_dispatch": {
-      "aliases": [
-        "willow dispatch"
-      ],
-      "facts": [],
-      "id": "willow_dispatch",
-      "kind": "item",
-      "label": "willow dispatch",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s13.text.034",
-          "turn": "s13.text.034"
-        }
-      ],
-      "sources": [
-        "s13.text.034"
-      ]
-    },
     "willow_observer": {
       "aliases": [
         "willow observer",
@@ -26304,17 +26322,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.069",
-          "state": "Разрешил сигнальные метки и поручил Сирамэ указать приоритетные места."
+          "seen": "s21.text.070",
+          "state": "Принял результаты установки и проверки пяти меток, выразил благодарность."
         },
         {
-          "state": "Разрешил сигнальные метки и поручил Сирамэ указать приоритетные места."
+          "state": "Принял результаты установки и проверки пяти меток, выразил благодарность."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s21.text.069"
+        "s21.text.070"
       ]
     },
     "zhaba": {
@@ -26355,13 +26373,6 @@
     }
   },
   "links": [
-    {
-      "from": "willow_dispatch",
-      "source": "s13.text.034",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "root_compulsory_coupling_scroll",
       "source": "s13.text.062",
@@ -26774,8 +26785,15 @@
       "status": "projected",
       "to": "minagi_zen",
       "type": "held_by"
+    },
+    {
+      "from": "shrine_signal_marks_s21",
+      "source": "s21.text.070",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2171
+  "source_turns_indexed": 2172
 }
