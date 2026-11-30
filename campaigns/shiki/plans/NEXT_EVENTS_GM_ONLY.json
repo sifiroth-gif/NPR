@@ -1,85 +1,84 @@
 {
- "schema": "npr-shiki-next-session-events/1",
- "access": "GM_ONLY. Keeper preparation, not a played turn and not a compulsory plot.",
- "prepared_real_at": "2026-11-24",
- "closed_session": 12,
- "next_session": 13,
- "cursor": "s12.text.104",
- "at": "0010-03-25T20:01:00",
- "sources": [
-  "archive/session-012-turns.jsonl#s12.text.068..104",
-  "archive/session-012-chronicle.md",
-  "campaigns/shiki/continuity/SESSION_012_TO_013_HANDOFF.json",
-  "memory/PLOT.GM_ONLY.md",
-  "memory/_curated/canon_arcs.GM_ONLY.json",
-  "memory/_curated/will.GM_ONLY.json",
-  "recovery/NEXT.json"
- ],
- "binding": [
-  "Session 13 opens at the raided northern crossing on the evening of 25 March 1287, right after s12.text.104: Seidzo and the woman healed but weak from blood loss, one man dead, the crossbowman alive and stunned, surviving raiders gone back across the bridge. Do not skip forward without the player.",
-  "Canon runs on its own clock: Team Kakashi reaches Orochimaru's hideout on 26 March (hideout_sasuke). Kabuto went back with Sai's letter and three Root prisoners; Shiki keeps the document on the Unwritten.",
-  "Ages come from birthdays on the game calendar (NEXT.ages): Shiki 23, turns 24 on 28 April 1287; Naruto 20.",
-  "Facts: the player's direct correction > the last played turn that changed the fact > canon > card > summaries (NEXT.source_priority).",
-  "Manner: people's unease around Shiki, Lovecraft-style and only through visible behaviour; no description of his looks; no smoothed conflicts; no NPC thoughts in the prose; turns end on pressure from the world, never on a menu of paths."
- ],
- "events": [
-  {
-   "id": "s13.hideout_echo",
-   "kind": "side",
-   "parent": "ch14_tenchi",
-   "status": "candidate",
-   "trigger": "Canon beat hideout_sasuke (26.03): Team Kakashi in Orochimaru's hideout, Naruto faces Sasuke; Kabuto reports Shiki to Orochimaru.",
-   "question": "What does the hideout meeting change for Shiki — and through whom does he learn of it?",
-   "endings": [
-    "Shiki learns only by a trace (a rumour, a snake of Ryuchido, Sakura's or Yamato's word) after it is over.",
-    "Orochimaru, after Kabuto's report, sends watchers north after Shiki: his eyes and body are material to him.",
-    "Naruto acts differently in front of Sasuke because of what Shiki told him at the bridge, and the difference reaches Shiki later.",
-    "Sai's lost letter breaks Root's plan inside the hideout; the consequences reach Shiki through Root."
-   ],
-   "limit": {
-    "scenes": 4,
-    "until": "0010-03-28T23:59:00"
-   }
-  },
-  {
-   "id": "s13.root_answer",
-   "kind": "side",
-   "parent": "main",
-   "status": "candidate",
-   "trigger": "Root learns of the failed retrieval: three operatives taken by Kabuto, silence seals interrupted by Shiki's senbon, Sai's letter lost.",
-   "question": "What will Root do about the failure and about the man who stopped its operatives?",
-   "endings": [
-    "A cleaner team hunts the witnesses and the letter; Shiki is on its list.",
-    "Danzo wants to use him: an offer, pressure or blackmail through what Root knows.",
-    "Root informs Konoha or Kiri officially, and the price of being known rises.",
-    "Root writes the operation off and waits; the debt remains."
-   ],
-   "limit": {
-    "scenes": 3,
-    "until": "0010-04-05T23:59:00"
-   }
-  },
-  {
-   "id": "s13.crossing_rumour",
-   "kind": "scene",
-   "parent": "main",
-   "status": "candidate",
-   "trigger": "Seidzo, the woman, the captured crossbowman or the raiders who fled tell what happened at the crossing.",
-   "question": "Who learns that a stranger stopped the raiders and healed the dying at the northern crossing — and what do they do with it?",
-   "endings": [
-    "The road people keep their distance and pay in fear and silence: a gift left at night, a door shut in his face.",
-    "The raiders' crew comes back for their man and for revenge.",
-    "The district's officials want to detain and question the healer.",
-    "Kiri's hunters or the market's guards connect the rumour to the S-class bounty."
-   ],
-   "limit": {
-    "scenes": 3
-   }
-  }
- ],
- "carry_next": [
-  "hideout_sasuke 26.03.1287; immortals arc from 01.06.1287.",
-  "Orochimaru: shiki_report due 27.03 12:00; Kabuto carries Sai's letter and three Root prisoners.",
-  "Shiki's birthday 28.04: he turns 24."
- ]
+  "schema": "npr-shiki-next-session-events/1",
+  "access": "GM_ONLY. Keeper preparation, not a played turn and not a compulsory plot.",
+  "prepared_real_at": "2026-11-30",
+  "closed_session": 22,
+  "next_session": 23,
+  "cursor": "s22.text.153",
+  "at": "0010-10-03T07:46:00",
+  "sources": [
+    "archive/session-022.md",
+    "archive/deltas/session-022.jsonl",
+    "campaigns/shiki/continuity/SESSION_022_TO_023_HANDOFF.json",
+    "campaigns/shiki/plans/SHIPPUDEN_DIVERGENCE_S20_GM_ONLY.md#Дополнение s22.036",
+    "memory/PLOT.GM_ONLY.md",
+    "recovery/NEXT.json"
+  ],
+  "binding": [
+    "Начальная точка неизменна: Шики перед проёмом, Йиг предложил войти; только игрок решает согласие. Не начинать сцену до прямой команды.",
+    "Вход не выполнен, адресация проверена лишь малым обратимым опытом. Йиг сказал об иной дороге назад; не гарантировать маршрут и не раскрывать закрытую истину.",
+    "Не выдумывать сведения Шики о происхождении Немеры; утверждённая закрытая космология s22.036 сохраняется. Никакой отдельной Немеры или бесплатных способностей.",
+    "Автономные канонические сроки и октябрьская медицинская рутина не останавливаются из-за выбора маршрута Шики. Следующий ход s23.text.001."
+  ],
+  "events": [
+    {
+      "id": "s23.yig_threshold",
+      "kind": "side",
+      "parent": "main",
+      "status": "candidate",
+      "trigger": "Только если Шики соглашается идти с Йигом или продолжает исследовать границу.",
+      "question": "Что можно достоверно узнать о древнем месте и его материальных несоответствиях, сохранив возможность добровольного выхода?",
+      "endings": [
+        "Шики входит и получает ограниченное свидетельство, не полную космологию.",
+        "Шики исследует только порог и откладывает вход.",
+        "Путь недоступен либо риск делает дальнейшее продвижение неприемлемым; возвращение/отказ остаются выбором."
+      ],
+      "limit": {
+        "scenes": 8
+      },
+      "notes": [
+        "Применять существующий закрытый план s22.036, не заменять его. Не выдавать скрытые ответы без событий и доказательств."
+      ]
+    },
+    {
+      "id": "s23.october_care",
+      "kind": "side",
+      "parent": "main",
+      "status": "candidate",
+      "trigger": "10.10 и 24.10: ранее согласованный план поддерживающего лечения Итачи, при клиническом допуске.",
+      "question": "Смогут ли Сэйна, Карин и Саске реализовать согласованные обязанности без участия Шики?",
+      "endings": [
+        "Согласованные процедуры проведены при выполнении условий.",
+        "Доставка или состояние требуют отсрочки и корректировки.",
+        "Часть плана исполнена; оставшиеся действия переходят на новый срок."
+      ],
+      "limit": {
+        "until": "0010-10-25T23:59:00"
+      }
+    },
+    {
+      "id": "s23.autumn_world",
+      "kind": "side",
+      "parent": "main",
+      "status": "candidate",
+      "trigger": "Канонические сроки и независимые планы мира; использовать существующие главы, не дублировать обязательства.",
+      "question": "Какие последствия осенних событий достигнут Шики через подтверждённый канал после доступности связи?",
+      "endings": [
+        "Сведения доходят от участника или по действующему каналу.",
+        "Связь отсутствует; сведения доходят позднее, без ретроактивного знания.",
+        "Сведения неполны, часть проверяется при возвращении."
+      ],
+      "limit": {
+        "scenes": 3
+      },
+      "notes": [
+        "Не запускать и не закрывать главы этим файлом. Следовать календарю canon_arcs и уже сыгранным изменениям."
+      ]
+    }
+  ],
+  "carry_next": [
+    "Проверенный предел адресации на пороге — s22.text.153.",
+    "Медицинское руководство и конфиденциальность согласованы; препарат не получен и не оплачен в этой сцене.",
+    "Чёрный Генезис: правила s22.text.148, никаких новых эффектов или бесплатной активации."
+  ]
 }
