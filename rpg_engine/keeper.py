@@ -18,9 +18,62 @@ import hashlib
 import json
 from pathlib import Path
 
-from . import plot
+from . import aging, continuity_guard, plot
 
 SEED = "memory/_curated/keeper.GM_ONLY.json"
+
+
+def restore_rejected_things(state_dir, hot, rows):
+    """Recover a rejected new-item row with a misplaced 'place' field.
+
+    Require the exact audited cursor and original delta; never invent a
+    transition, revive an archived/removed item, or apply after later play.
+    """
+    cursor = (hot.get("cursor") or {}).get("id")
+    at = (hot.get("cursor") or {}).get("at")
+    if not cursor or not at:
+        return
+    fold = hot.setdefault("fold", {})
+    done = fold.setdefault("keeper_restored_things", [])
+    for row in rows or []:
+        if not isinstance(row, dict) or row.get("cursor") != cursor:
+            continue
+        key, source = row.get("key"), row.get("source")
+        if not isinstance(key, str) or not isinstance(source, str):
+            continue
+        import re
+        match = re.fullmatch(r"s(\d+)\.text\.\d+", source)
+        if not match or source > cursor:
+            continue
+        ident = f"{source}:{key}"
+        if ident in done or key in (hot.get("things") or {}):
+            continue
+        if any(x.get("key") == key for x in hot.get("things_gone") or []):
+            continue
+        if key in aging.load(state_dir, "things"):
+            continue
+        path = Path(state_dir) / "archive/deltas" / f"session-{int(match.group(1)):03d}.jsonl"
+        try:
+            records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+        except (OSError, ValueError):
+            continue
+        patches = [(r.get("d") or {}).get("things", {}).get(key) for r in records
+                   if r.get("id") == source]
+        if len(patches) != 1 or not isinstance(patches[0], dict):
+            continue
+        original = patches[0]
+        item = original.get("new")
+        if (not isinstance(item, dict) or "place" not in item or "where" in item
+                or set(item) - set(continuity_guard.FIELDS) != {"place"}
+                or not original.get("why")
+                or any(key in ((r.get("d") or {}).get("things") or {})
+                       for r in records if source < str(r.get("id") or "") <= cursor)):
+            continue
+        fixed = dict(item)
+        fixed["where"] = fixed.pop("place")
+        continuity_guard.apply_things(hot, {"things": {key: {"new": fixed, "why": original["why"]}}}, source, at)
+        if key in (hot.get("things") or {}):
+            done.append(ident)
 
 
 def apply(state_dir, hot):
@@ -29,6 +82,8 @@ def apply(state_dir, hot):
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return False
+    if data.get("restore_rejected_things"):
+        restore_rejected_things(state_dir, hot, data["restore_rejected_things"])
     body = {k: data.get(k) for k in ("threads", "plot", "truth")}
     digest = hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
     fold = hot.setdefault("fold", {})

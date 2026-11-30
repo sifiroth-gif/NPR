@@ -4,7 +4,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from rpg_engine import canon, continuity_guard, hot
+from rpg_engine import canon, continuity_guard, hot, keeper
 
 
 class IntersessionChecksTest(unittest.TestCase):
@@ -22,6 +22,7 @@ class IntersessionChecksTest(unittest.TestCase):
     def test_pacing_directive_is_not_character_speech(self):
         self.assertEqual(continuity_guard.player_speech(
             "И снова дальше по игре не забывай 7 забрать комплект, упаковать его и спрятать в убежище, это подарок Итачи на день рождения 9 июня не проматываем"), "")
+        self.assertEqual(continuity_guard.player_speech("В логике всех событий двинь игру как художественный текст к моменту начала арки Йига "), "")
         self.assertTrue(continuity_guard.player_speech("Не забывай, что я обещал вернуться за тобой."))
         self.assertTrue(continuity_guard.player_speech("#открываю дверь# Не забывай нашу договорённость."))
 
@@ -45,3 +46,21 @@ class IntersessionChecksTest(unittest.TestCase):
             state["_checks"] = [old, other, later]
             hot._acknowledge_closed_checks(root, state)
             self.assertEqual(state["_checks"], [old, other, later])
+
+    def test_recover_rejected_item_once_from_exact_delta(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / "archive/deltas/session-022.jsonl"
+            path.parent.mkdir(parents=True)
+            row = {"id": "s22.text.152", "d": {"things": {"paper": {
+                "new": {"name": "document", "holder": "karin", "place": "table"},
+                "why": "shown"}}}}
+            path.write_text(json.dumps(row) + "\n", encoding="utf-8")
+            state = {"cursor": {"id": "s22.text.153", "at": "0010-10-03T07:46:00"}}
+            spec = [{"cursor": "s22.text.153", "source": "s22.text.152", "key": "paper"}]
+            keeper.restore_rejected_things(root, state, spec)
+            self.assertEqual(state["things"]["paper"]["where"], "table")
+            self.assertEqual(state["things"]["paper"]["since"], "s22.text.152")
+            state["things"].pop("paper")
+            keeper.restore_rejected_things(root, state, spec)
+            self.assertNotIn("paper", state["things"])
