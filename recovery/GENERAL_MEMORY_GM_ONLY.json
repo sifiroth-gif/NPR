@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.034",
+  "cursor": "s21.text.035",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3456,8 +3456,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "s21.text.034"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -3911,8 +3910,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s21.text.034"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -13420,7 +13418,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.034",
+        "s21.text.035",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -24098,7 +24096,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 193,
+      "mention_count": 194,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24106,13 +24104,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T13:42:00",
-          "excerpt": "вительно лучше пойти на тренировочную площадку. Тут размахнуться негде. Джуго тоже поднялся. Он осторожно опустил Сирамэ на свободный участок стола, дождался, пока она самостоятельно переместится на соседний стул, и только тогда направился к выходу. Карин оста",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.021"
         },
         {
           "at": "0010-05-31T13:45:00",
@@ -24127,12 +24118,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.034"
+        },
+        {
+          "at": "0010-05-31T15:08:00",
+          "excerpt": "ти для ухода за оружием в сумку, оставив Кубикирибочо возле себя. **Суйгецу Ходзуки:** — Настолько опасные? Сирамэ приподняла голову. **Сирамэ:** — Сс-снаружи тоже живут змеи. Суйгецу посмотрел на неё. Он уже собирался что-то ответить, но остановился. За проше",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.035"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.034",
+          "seen": "s21.text.035",
           "state": "На кухне у дальней стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24146,7 +24144,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s21.text.034"
+        "s21.text.035"
       ]
     },
     "shiranami": {
@@ -24666,7 +24664,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24674,13 +24672,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T13:51:00",
-          "excerpt": "ами. Но полноценного медицинского образования у меня нет. Суйгецу оставил меч у стены и уселся за стол. **Суйгецу Ходзуки:** — Тогда я останусь здесь. Дайте знать, если понадобится помощь. Карин забрала очки, которые успела снять, и направилась вслед за Шики. ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.025"
         },
         {
           "at": "0010-05-31T14:55:00",
@@ -24695,21 +24686,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.034"
+        },
+        {
+          "at": "0010-05-31T15:08:00",
+          "excerpt": "счастью, не смогу тебе показать. Именно не смогу, а не не хочу. Суйгецу отложил промасленную ткань. **Суйгецу Ходзуки:** — Все природы чакры? Даже наследственные? Он с интересом посмотрел в сторону жилого крыла. Для мечника возможность проводить несколько разл",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.034",
-          "state": "На кухне ухаживает за Кубикирибочо, спрашивает о состоянии Джуго и мече Шики."
+          "seen": "s21.text.035",
+          "state": "Заинтересовался свойствами Суми. Перестал настаивать на демонстрации, спросил об эффектах собственных техник Шики."
         },
         {
-          "state": "На кухне ухаживает за Кубикирибочо, спрашивает о состоянии Джуго и мече Шики."
+          "state": "Заинтересовался свойствами Суми. Перестал настаивать на демонстрации, спросил об эффектах собственных техник Шики."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.034"
+        "s21.text.035"
       ]
     },
     "sumi": {
@@ -26490,5 +26488,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2136
+  "source_turns_indexed": 2137
 }
