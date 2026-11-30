@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.091",
+  "cursor": "s22.text.092",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.091:0": {
+    "canon:s22.text.092:0": {
       "aliases": [
-        "canon:s22.text.091:0",
-        "s22.text.091: Итачи не знает змеиного языка. Коюки говорила по-змеиному, попросила Шики перевести вопрос о будущем саде; Итачи не понял содержания, перевода пока нет."
+        "canon:s22.text.092:0",
+        "s22.text.092: Прямая поправка игрока и проверка первоисточников: Коюки (s20.text.066) и Сирамэ (s20.text.070, s17.text.111) владеют человеческой речью наряду со змеиной. Итачи не в"
       ],
       "facts": [],
-      "id": "canon:s22.text.091:0",
+      "id": "canon:s22.text.092:0",
       "kind": "canon",
-      "label": "s22.text.091: Итачи не знает змеиного языка. Коюки говорила по-змеиному, попросила Шики перевести вопрос о будущем саде; Итачи не понял содержания, перевода пока нет.",
+      "label": "s22.text.092: Прямая поправка игрока и проверка первоисточников: Коюки (s20.text.066) и Сирамэ (s20.text.070, s17.text.111) владеют человеческой речью наряду со змеиной. Итачи не в",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.091"
+        "s22.text.092"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 225,
+      "mention_count": 226,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-19T14:15:00",
-          "excerpt": "\"xs\">Понедельник, 19 июля 1287 года · 14:15</text> ### Страна Рек. Убежище Шики За прошедшие три дня Итачи постепенно привык к восстановительным тренировкам. Карин начала выполнять простейшие лабораторные исследования без постоянных подсказок Шики, хотя резуль",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.089"
         },
         {
           "at": "0010-07-19T14:25:00",
@@ -3107,11 +3100,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.091"
+        },
+        {
+          "at": "0010-07-19T14:27:00",
+          "excerpt": "ама #с улибкой# **Мастеру:** Это моя ошибка. Проверил первоисточники: Коюки свободно разговаривала с Итачи в s20.066, а Сирамэ — с Итачи в s20.070 и Джирайей в s17.111. Обе владеют человеческой и змеиной речью. Изучение Шики змеиного языка этого не изменило. З",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.091",
+          "seen": "s22.text.092",
           "state": "Согласился с планом, намерен осмотреть дом с братом."
         },
         {
@@ -4041,7 +4041,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.091",
+          "seen": "s22.text.092",
           "state": "Выполняет простые учебные лабораторные операции без постоянных подсказок, результаты требуют проверки Шики; спрашивает о будущем наблюдении Итачи."
         },
         {
@@ -20170,7 +20170,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.091",
+        "s22.text.092",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20192,7 +20192,8 @@
         "s22.text.087",
         "s22.text.088",
         "s22.text.089",
-        "s22.text.090"
+        "s22.text.090",
+        "s22.text.091"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23911,7 +23912,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.091",
+          "seen": "s22.text.092",
           "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
         },
         {
@@ -23920,8 +23921,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s22.text.091"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -24851,7 +24851,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 237,
+      "mention_count": 238,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24859,13 +24859,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-07-19T14:15:00",
-          "excerpt": "раторные исследования без постоянных подсказок Шики, хотя результаты по-прежнему нуждались в проверке. Сирамэ принесла из святилища известие: хранителю удалось установить место хранения следующей партии пойманных змей. Йиг намеревался освободить их, прежде чем",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.089"
         },
         {
           "at": "0010-07-19T14:25:00",
@@ -24880,25 +24873,33 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.091"
+        },
+        {
+          "at": "0010-07-19T14:27:00",
+          "excerpt": "астеру:** Это моя ошибка. Проверил первоисточники: Коюки свободно разговаривала с Итачи в s20.066, а Сирамэ — с Итачи в s20.070 и Джирайей в s17.111. Обе владеют человеческой и змеиной речью. Изучение Шики змеиного языка этого не изменило. Закрепляю уточнение ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.092"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.091",
-          "state": "В гостиной, сообщила о проверке пещер.",
+          "seen": "s22.text.092",
+          "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "В гостиной, сообщила о проверке пещер.",
+          "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.092"
       ]
     },
     "shiranami": {
@@ -26318,8 +26319,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.091"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26666,7 +26666,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 231,
+      "mention_count": 232,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26674,13 +26674,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-16T18:27:00",
-          "excerpt": ", кому служил. Особенно когда ему приходилось убивать собственных товарищей. Учиха прошёл к креслу и сел. Коюки приподняла голову, уступая ему часть спинки, но покидать нагретое место не стала. В коридоре щёлкнул выключатель лабораторного оборудования. Карин з",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.088"
         },
         {
           "at": "0010-07-19T14:25:00",
@@ -26695,11 +26688,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.091"
+        },
+        {
+          "at": "0010-07-19T14:27:00",
+          "excerpt": "выдерживает около 130 ходов и почему призванные змеи забыли человеческий? #на человеческом# нет уж коюки договаривайся сама #с улибкой# **Мастеру:** Это моя ошибка. Проверил первоисточники: Коюки свободно разговаривала с Итачи в s20.066, а Сирамэ — с Итачи в s",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.091",
+          "seen": "s22.text.092",
           "state": "На руке Шики, ждёт перевода."
         },
         {
@@ -26709,7 +26709,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.091"
+        "s22.text.092"
       ]
     },
     "white_snake_sage": {
@@ -27293,5 +27293,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2275
+  "source_turns_indexed": 2276
 }
