@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 531.46
-- at: 0010-06-13T16:41:18
+- value: 521.58
+- at: 0010-06-13T16:42:00
 - state: готов
 - why: 
-- last: turn: s22.text.019; spent: 6.25; what: Физический Хирайшин к сигнальной метке старого дерева
+- last: turn: s22.text.022; spent: 10.0; what: Сэнпо: Багровая линька
 - max: 600.0
 
 ## Knows_plus

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.021",
+  "cursor": "s22.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s22.text.021:0": {
-      "aliases": [
-        "canon:s22.text.021:0",
-        "s22.text.021: человек с клинком у кладки, примерно 35 лет, короткие тёмные волосы, старые рубцы шеи, потёртые наручи, нет видимой символики деревень. Назвался независимым наёмником"
-      ],
-      "facts": [],
-      "id": "canon:s22.text.021:0",
-      "kind": "canon",
-      "label": "s22.text.021: человек с клинком у кладки, примерно 35 лет, короткие тёмные волосы, старые рубцы шеи, потёртые наручи, нет видимой символики деревень. Назвался независимым наёмником",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s22.text.021"
       ]
     },
     "captive_guard": {
@@ -7617,9 +7601,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.021",
+        "s22.text.022",
         "s22.text.019",
-        "s22.text.020"
+        "s22.text.020",
+        "s22.text.021"
       ]
     },
     "place:044ad4b26c25586d": {
@@ -22819,7 +22804,7 @@
       "id": "river_herb_gatherer_s16",
       "kind": "npc",
       "label": "Сборщик",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-04-29T19:10:00",
@@ -22834,6 +22819,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.019"
+        },
+        {
+          "at": "0010-06-13T16:42:00",
+          "excerpt": "Багровую линьку к наёмнику через рану. Наёмник обезоружен и выведен из боя, жив, критическое нарушение свёртывания. Один сборщик бежит, мешок яиц оставлен.",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.022"
         }
       ],
       "projections": [
@@ -26875,5 +26867,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2206
+  "source_turns_indexed": 2207
 }
