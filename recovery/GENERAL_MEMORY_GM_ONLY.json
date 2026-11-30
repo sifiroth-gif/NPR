@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.083",
+  "cursor": "s21.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,36 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.083:0": {
+    "canon:s21.text.084:0": {
       "aliases": [
-        "canon:s21.text.083:0",
-        "s21.text.083: анонимный заказ полного усиленного комплекта шиноби для Итачи, стоимость 78000 из сейфа, готовность 7.06 после 15:00; имя Итачи не произносилось. При Шики прежние 325"
+        "canon:s21.text.084:0",
+        "s21.text.084: 7.06 15:20 получен полностью оплаченный комплект одежды Итачи, проверен, упакован и спрятан среди личных вещей Шики; сюрприз к 9.06. Прямая директива игрока — 9 июня "
       ],
       "facts": [],
-      "id": "canon:s21.text.083:0",
+      "id": "canon:s21.text.084:0",
       "kind": "canon",
-      "label": "s21.text.083: анонимный заказ полного усиленного комплекта шиноби для Итачи, стоимость 78000 из сейфа, готовность 7.06 после 15:00; имя Итачи не произносилось. При Шики прежние 325",
+      "label": "s21.text.084: 7.06 15:20 получен полностью оплаченный комплект одежды Итачи, проверен, упакован и спрятан среди личных вещей Шики; сюрприз к 9.06. Прямая директива игрока — 9 июня ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.083"
+        "s21.text.084"
+      ]
+    },
+    "canon:s21.text.084:1": {
+      "aliases": [
+        "canon:s21.text.084:1",
+        "6–8.06 продолжена медицинская рутина: преднизолон 30 мг ежедневно с 6.06 после контрольного обследования; TMP/SMX80/400 ежедневный (13-й приём 8.06), реконструкция 3×12.5 фактическ"
+      ],
+      "facts": [],
+      "id": "canon:s21.text.084:1",
+      "kind": "canon",
+      "label": "6–8.06 продолжена медицинская рутина: преднизолон 30 мг ежедневно с 6.06 после контрольного обследования; TMP/SMX80/400 ежедневный (13-й приём 8.06), реконструкция 3×12.5 фактическ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.084"
       ]
     },
     "captive_guard": {
@@ -3105,12 +3121,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.082",
-          "state": "5.06 утром последний запланированный приём преднизолона 60 мг, реконструкция жизнеспособных тканей проведена; снижение 6.06 после оценки."
+          "seen": "s21.text.084",
+          "state": "9.06 утром в гостиной, 22 года. С 6.06 преднизолон 30 мг; 6–8.06 ежедневная реконструкция и назначенная профилактика. Подарок неизвестен."
+        },
+        {
+          "state": "9.06 утром в гостиной, 22 года. С 6.06 преднизолон 30 мг; 6–8.06 ежедневная реконструкция и назначенная профилактика. Подарок неизвестен."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s21.text.084"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3280,11 +3301,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s21.text.083"
+          "since": "s21.text.083",
+          "turn": "s21.text.084"
         }
       ],
       "sources": [
-        "s21.text.083"
+        "s21.text.084"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -3542,7 +3564,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3550,13 +3572,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-04T14:55:00",
-          "excerpt": "самостоятельным. Но нужно разделять что вы видели, а что нет. Он вас защищает, я тому свидетель. #к джуго# Джуго тут сложнее в тебе точно нет древнего внешнего божества, а я частично им являюсь. Но не могу пока этого объяснить <text color=\"secondary\" size=\"xs\"",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.081"
         },
         {
           "at": "0010-06-05T14:15:00",
@@ -3571,6 +3586,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.083"
+        },
+        {
+          "at": "0010-06-09T08:00:00",
+          "excerpt": "суточная дозировка преднизолона была снижена до 30 мг. Реконструкция жизнеспособных тканей продолжилась. Джуго систематизировал дневниковые записи. Коюки и Сирамэ всё чаще обращались к Шики на змеином языке. К 7 июня он уже мог поддерживать несложные повседнев",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.084"
         }
       ],
       "projections": [
@@ -3580,8 +3602,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "s21.text.083"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -6957,7 +6978,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 271,
+      "mention_count": 272,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6965,13 +6986,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-06-01T11:20:00",
-          "excerpt": "положится за столом, и сел напротив него. **Саске Учиха:** — При каких обстоятельствах ты с ним встретился? И что именно Орочимару рассказал тебе о его глазах? Итачи внимательно посмотрел на Шики. Судя по его реакции, подробности этой истории интересовали и ег",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.053"
         },
         {
           "at": "0010-06-01T11:57:00",
@@ -6986,6 +7000,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.081"
+        },
+        {
+          "at": "0010-06-09T08:00:00",
+          "excerpt": "щие два дня прошли в привычном ритме исследований, тренировок и лечения. Саске подготовил вопросы для Орочимару относительно происхождения глаз Данзо и модификации его правой руки. Он решил самостоятельно выяснить оставшиеся обстоятельства, пока Итачи продолжа",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.084"
         }
       ],
       "projections": [
@@ -19795,6 +19816,25 @@
         "s11.text.028"
       ]
     },
+    "place:d89123da3cc7a7a2": {
+      "aliases": [
+        "place:d89123da3cc7a7a2",
+        "Страна Рек, убежище Шики, гостиная",
+        "Страна Рек",
+        "убежище Шики",
+        "гостиная"
+      ],
+      "facts": [],
+      "id": "place:d89123da3cc7a7a2",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, гостиная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.084"
+      ]
+    },
     "place:d8f7942c5ad1cd69": {
       "aliases": [
         "place:d8f7942c5ad1cd69",
@@ -23461,12 +23501,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.075",
+          "seen": "s21.text.084",
           "state": "Согласился обеспечивать экстренную связь своей пластиной; намерен оставаться с братом."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s21.text.084"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24459,7 +24500,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 214,
+      "mention_count": 215,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24467,13 +24508,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-04T14:55:00",
-          "excerpt": "ей постепенно покинули собравшуюся группу, возвращаясь в глубину расщелин. **Коюки:** — Тогда я дождусь Сирамэ. Может быть, она согласится отвести меня к нему. Шики повернулся к Джуго. **Мугами Шики:** — Джуго, тут сложнее. В тебе точно нет древнего внешнего б",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.081"
         },
         {
           "at": "0010-06-05T14:15:00",
@@ -24488,12 +24522,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.083"
+        },
+        {
+          "at": "0010-06-09T08:00:00",
+          "excerpt": "мг. Реконструкция жизнеспособных тканей продолжилась. Джуго систематизировал дневниковые записи. Коюки и Сирамэ всё чаще обращались к Шики на змеином языке. К 7 июня он уже мог поддерживать несложные повседневные разговоры без постоянного перевода. ### 7 июня.",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.084"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.083",
+          "seen": "s21.text.084",
           "state": "Вернулась в убежище, подтвердила Коюки рассказ Йига.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24501,7 +24542,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s21.text.083"
+        "s21.text.084"
       ]
     },
     "shiranami": {
@@ -24608,8 +24649,7 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища",
-        "shrine_dweller_s20"
+        "Безымянный обитатель святилища"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24624,8 +24664,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json",
-        "s21.text.083"
+        "recovery/cast/shrine_dweller_s20.json"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -26243,13 +26282,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 213,
+      "mention_count": 214,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26257,13 +26297,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T14:52:00",
-          "excerpt": "ваш отец. А я… Хм-м-м. Во мне есть и змеиное, и нечто из его мира, поэтому он и назвал меня братом. **Коюки:** — Йиг… Она несколько раз повторила незнакомое имя, после чего попыталась воспроизвести его средствами змеиной речи. Получилось низкое, протяжное соче",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.080"
         },
         {
           "at": "0010-06-04T14:55:00",
@@ -26278,16 +26311,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.082"
+        },
+        {
+          "at": "0010-06-09T08:00:00",
+          "excerpt": "а до 30 мг. Реконструкция жизнеспособных тканей продолжилась. Джуго систематизировал дневниковые записи. Коюки и Сирамэ всё чаще обращались к Шики на змеином языке. К 7 июня он уже мог поддерживать несложные повседневные разговоры без постоянного перевода. ###",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.082",
+          "seen": "s21.text.084",
           "state": "Услышала независимый рассказ Сирамэ о Йиге; продолжает языковую практику."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "s21.text.084"
       ]
     },
     "white_snake_sage": {
@@ -26885,12 +26926,12 @@
     },
     {
       "from": "itachi_shinobi_clothes_order_s21",
-      "source": "s21.text.083",
+      "source": "s21.text.084",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2185
+  "source_turns_indexed": 2186
 }
