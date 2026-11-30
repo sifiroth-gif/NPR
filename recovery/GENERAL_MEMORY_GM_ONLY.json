@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.044",
+  "cursor": "s22.text.045",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.044:0": {
+    "canon:s22.text.045:0": {
       "aliases": [
-        "canon:s22.text.044:0",
-        "s22.text.044: Шики предложил отложить личный поиск Кисамэ Итачи, чтобы не потерять прогресс лечения, и разведку с Саске. Саске добровольно согласился и предложил Минаги первым пунк"
+        "canon:s22.text.045:0",
+        "s22.text.045: Шики намерен при обнаружении Кисамэ первым говорить, дальнейшее по ситуации. Итачи показал два старых условных знака (ожидание напарника и покинуть место встречи), пр"
       ],
       "facts": [],
-      "id": "canon:s22.text.044:0",
+      "id": "canon:s22.text.045:0",
       "kind": "canon",
-      "label": "s22.text.044: Шики предложил отложить личный поиск Кисамэ Итачи, чтобы не потерять прогресс лечения, и разведку с Саске. Саске добровольно согласился и предложил Минаги первым пунк",
+      "label": "s22.text.045: Шики намерен при обнаружении Кисамэ первым говорить, дальнейшее по ситуации. Итачи показал два старых условных знака (ожидание напарника и покинуть место встречи), пр",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.044"
+        "s22.text.045"
       ]
     },
     "captive_guard": {
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-11T13:48:00",
-          "excerpt": "#рассказываю прямой речью# и простите но не забывайте про Акацуки, Итачи ушел и его скорее всего ищут <text color=\"secondary\" size=\"xs\">Воскресенье, 11 июля 1287 года · 13:48</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Его зовут Минаг",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.042"
         },
         {
           "at": "0010-07-11T13:51:00",
@@ -3129,11 +3122,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.044"
+        },
+        {
+          "at": "0010-07-11T13:56:00",
+          "excerpt": "рана Рек. Убежище Шики **Мугами Шики:** — Тогда я, если найдём. Сначала разговор, потом по ситуации. Итачи с благодарностью кивнул. **Итачи Учиха:** — Кисамэ уважает сильных противников. Но ещё больше он ценит людей, которые не лгут ему. Он перевернул лист и н",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.045"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.044",
+          "seen": "s22.text.045",
           "state": "Согласился остаться до завершения основного этапа лечения, хочет впоследствии обычный дом с окнами и садом; спрашивает о надёжности контакта."
         },
         {
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.044"
+        "s22.text.045"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -4104,7 +4104,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.044",
+          "seen": "s22.text.045",
           "state": "Передала устно результат наблюдения, ушла из медкабинета."
         },
         {
@@ -19993,7 +19993,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.044",
+        "s22.text.045",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20005,7 +20005,8 @@
         "s22.text.040",
         "s22.text.041",
         "s22.text.042",
-        "s22.text.043"
+        "s22.text.043",
+        "s22.text.044"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23717,7 +23718,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.044",
+          "seen": "s22.text.045",
           "state": "В гостиной после тренировки, намерен найти жильё с Итачи, не хочет возвращаться в Коноху при сохраняющемся влиянии Данзо."
         },
         {
@@ -23726,8 +23727,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s22.text.044"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -25271,12 +25271,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.032",
-          "state": "Добровольно сопровождает Джуго при обходах гнездовий."
+          "seen": "s22.text.045",
+          "state": "В гостиной, услышал от Саске о разведке, попросил при разговоре с Кисамэ спросить о Самэхаде."
+        },
+        {
+          "state": "В гостиной, услышал от Саске о разведке, попросил при разговоре с Кисамэ спросить о Самэхаде."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json"
+        "recovery/cast/suigetsu.json",
+        "recovery/HOT.json",
+        "s22.text.045"
       ]
     },
     "sumi": {
@@ -27051,5 +27056,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2228
+  "source_turns_indexed": 2229
 }
