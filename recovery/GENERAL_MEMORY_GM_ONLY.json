@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.024",
+  "cursor": "s21.text.025",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3418,7 +3418,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3426,13 +3426,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T13:45:00",
-          "excerpt": ". А тебе, пожалуй, моя техника усиления рук и не особенно нужна. **Мугами Шики:** — Пойдёмте. Суйгецу и Джуго последовали за Шики. Карин осталась на кухне, а Сирамэ направилась в сторону жилых помещений. На тренировочной площадке Суйгецу выбрал свободный участ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.022"
         },
         {
           "at": "0010-05-31T13:46:00",
@@ -3447,21 +3440,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.024"
+        },
+        {
+          "at": "0010-05-31T13:51:00",
+          "excerpt": "Да Джуго давай вернёмся в лечебное крыло, но сначала зайдём на кухню заберём Карин, она судя по всему, тоже медик <text color=\"secondary\" size=\"xs\">Понедельник, 31 мая 1287 года · 13:",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.025"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.024",
-          "state": "Добровольно попросил Шики обследовать его по поводу неконтролируемых приступов; цель — безопасная жизнь среди людей."
+          "seen": "s21.text.025",
+          "state": "Получил согласие Шики на обследование, пришёл в лечебное крыло, снял наружную одежду, готов отвечать и участвовать."
         },
         {
-          "state": "Добровольно попросил Шики обследовать его по поводу неконтролируемых приступов; цель — безопасная жизнь среди людей."
+          "state": "Получил согласие Шики на обследование, пришёл в лечебное крыло, снял наружную одежду, готов отвечать и участвовать."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s21.text.024"
+        "s21.text.025"
       ]
     },
     "kabuto": {
@@ -3877,7 +3877,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3885,13 +3885,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T13:39:00",
-          "excerpt": "фарфорово-серую кожу. До сих пор девушка, очевидно, связывала эти изменения с экспериментами над телом. **Карин Узумаки:** — Постой. Ты всё это время находишься в режиме отшельника? Она сосредоточилась на восприятии чакры Шики. Её дыхание замедлилось, зрачки п",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.018"
         },
         {
           "at": "0010-05-31T13:41:00",
@@ -3906,16 +3899,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.021"
+        },
+        {
+          "at": "0010-05-31T13:51:00",
+          "excerpt": "слышав шаги, она подняла голову и посмотрела на Джуго. **Джуго:** — Шики согласился обследовать меня. **Карин Узумаки:** — Серьёзно? Ну, я могу помочь с наблюдением за его чакрой. Я хорошо знаю, как она меняется перед приступами. Но полноценного медицинского о",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.025"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.021",
-          "state": "Осталась на кухне ждать возвращения Саске."
+          "seen": "s21.text.025",
+          "state": "Согласилась помогать с сенсорным контролем, сообщила, что не имеет полноценного медицинского образования; наблюдает текущую чакру Джуго."
+        },
+        {
+          "state": "Согласилась помогать с сенсорным контролем, сообщила, что не имеет полноценного медицинского образования; наблюдает текущую чакру Джуго."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json",
+        "s21.text.025"
       ]
     },
     "kase": {
@@ -6857,7 +6862,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 261,
+      "mention_count": 262,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6865,13 +6870,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-24T08:51:00",
-          "excerpt": "он поднял глаза. **Итачи Учиха:** — Я видел джинчурики. Видел людей, менявших собственное тело ради силы. Но даже Орочимару, меняя тела, сохранял своё сознание отдельно от сознания сосуда. Он замолчал. **Итачи Учиха:** — А ты помнишь её жизнь так же, как свою ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.074"
         },
         {
           "at": "0010-05-31T13:31:00",
@@ -6886,6 +6884,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.018"
+        },
+        {
+          "at": "0010-05-31T13:51:00",
+          "excerpt": "ы действительно устроил здесь целую клинику. Джуго остановился возле смотровой кушетки. В отличие от лабораторий Орочимару, здесь не было видимых приспособлений для удержания пациентов. Мужчина осмотрел помещение, затем спокойно повернулся к Шики. Сангэнган по",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.025"
         }
       ],
       "projections": [
@@ -8031,9 +8036,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.024",
         "s21.text.022",
-        "s21.text.023"
+        "s21.text.023",
+        "s21.text.024"
       ]
     },
     "place:111c8e907f9470f9": {
@@ -9746,6 +9751,25 @@
       "projections": [],
       "sources": [
         "s11.text.001"
+      ]
+    },
+    "place:2fd23c77e1945809": {
+      "aliases": [
+        "place:2fd23c77e1945809",
+        "Страна Рек, убежище Шики, лечебное крыло",
+        "Страна Рек",
+        "убежище Шики",
+        "лечебное крыло"
+      ],
+      "facts": [],
+      "id": "place:2fd23c77e1945809",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, лечебное крыло",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.025"
       ]
     },
     "place:304208dab7731571": {
@@ -24635,7 +24659,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24643,13 +24667,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T13:45:00",
-          "excerpt": "достаточно, чтобы удерживать оружие одной рукой без дополнительного усиления. Суйгецу присвистнул. **Суйгецу Ходзуки:** — Ого. А тебе, пожалуй, моя техника усиления рук и не особенно нужна. **Мугами Шики:** — Пойдёмте. Суйгецу и Джуго последовали за Шики. Кари",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.022"
         },
         {
           "at": "0010-05-31T13:46:00",
@@ -24664,21 +24681,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.024"
+        },
+        {
+          "at": "0010-05-31T13:51:00",
+          "excerpt": "ами. Но полноценного медицинского образования у меня нет. Суйгецу оставил меч у стены и уселся за стол. **Суйгецу Ходзуки:** — Тогда я останусь здесь. Дайте знать, если понадобится помощь. Карин забрала очки, которые успела снять, и направилась вслед за Шики. ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.025"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.024",
-          "state": "Получил свой меч обратно, предложил будущий спарринг."
-        },
-        {
-          "state": "Получил свой меч обратно, предложил будущий спарринг."
+          "seen": "s21.text.025",
+          "state": "Вернулся на кухню, остался там со своим Кубикирибочо, предложил позвать при необходимости."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json",
-        "s21.text.024"
+        "s21.text.025"
       ]
     },
     "sumi": {
@@ -26459,5 +26479,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2126
+  "source_turns_indexed": 2127
 }
