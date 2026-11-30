@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.099",
+  "cursor": "s22.text.100",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.099:0": {
+    "canon:s22.text.100:0": {
       "aliases": [
-        "canon:s22.text.099:0",
-        "s22.text.099: По прямой поправке игрока дорога до Мьёбоку занимает минимум две недели; фактически 19.07–03.08, быстрый наземный путь с Коюки, вход через известный водопад. Вести по"
+        "canon:s22.text.100:0",
+        "s22.text.100: 03.08 на Мьёбоку Шики представился с Коюки; дежурная жаба позвала Фукасаку. Тот приветствовал обоих, спросил о пешем пути и цели визита. Коюки впервые лично приветств"
       ],
       "facts": [],
-      "id": "canon:s22.text.099:0",
+      "id": "canon:s22.text.100:0",
       "kind": "canon",
-      "label": "s22.text.099: По прямой поправке игрока дорога до Мьёбоку занимает минимум две недели; фактически 19.07–03.08, быстрый наземный путь с Коюки, вход через известный водопад. Вести по",
+      "label": "s22.text.100: 03.08 на Мьёбоку Шики представился с Коюки; дежурная жаба позвала Фукасаку. Тот приветствовал обоих, спросил о пешем пути и цели визита. Коюки впервые лично приветств",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.099"
+        "s22.text.100"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 43,
+      "mention_count": 44,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-05-25T00:10:00",
-          "excerpt": "имущественно в том, остались ли они довольны последней встречей. Сирамэ тихо фыркнула. **Хакудзя-сэннин:** — Фукасаку, кстати, уже тогда был невыносимо любопытен. Мы могли спорить целыми днями о природе живого. Он искал сходство между существами, я — различия.",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.108"
         },
         {
           "at": "0010-07-19T21:00:00",
@@ -2013,16 +2006,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.099"
+        },
+        {
+          "at": "0010-08-03T09:56:00",
+          "excerpt": "рела Коюки. Маленькая змея ответила ей столь же пристальным взглядом. **Жаба:** — Подождите здесь. Позову Фукасаку-саму. Жаба скрылась среди гигантских папоротников. Коюки спустилась на землю. Влажная почва оказалась мягкой, почти болотистой. Из-под широкого л",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.100"
         }
       ],
       "projections": [
         {
-          "seen": "s16.text.047",
+          "seen": "s22.text.100",
+          "state": "Организовал переход на Мьёбоку; предложил сразу идти к Гамамару."
+        },
+        {
           "state": "Организовал переход на Мьёбоку; предложил сразу идти к Гамамару."
         }
       ],
       "sources": [
-        "recovery/cast/fukasaku.json"
+        "recovery/cast/fukasaku.json",
+        "recovery/HOT.json",
+        "s22.text.100"
       ]
     },
     "gaara": {
@@ -2072,8 +2077,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s22.text.099"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3112,14 +3116,15 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.096",
+          "seen": "s22.text.100",
           "state": "Ознакомился с календарём следующего месяца, продолжает согласованный режим."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s22.text.100"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3639,8 +3644,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s22.text.099"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kabuto_letter_0416": {
@@ -4044,8 +4048,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s22.text.099"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -5067,8 +5070,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s22.text.099"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_contact_note_s22": {
@@ -15781,6 +15783,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.100",
         "s22.text.099"
       ]
     },
@@ -23971,8 +23974,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s22.text.099"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -24936,7 +24938,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.099",
+          "seen": "s22.text.100",
           "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24944,7 +24946,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s22.text.099"
+        "s22.text.100"
       ]
     },
     "shiranami": {
@@ -26711,7 +26713,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 238,
+      "mention_count": 239,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26719,13 +26721,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-19T21:00:00",
-          "excerpt": "*Мугами Шики:** — Хочешь, можешь пойти со мной. Мы на гору Мьёбоку, но я буду очень быстро двигаться. Коюки вытянулась почти во всю длину, приподняв голову. **Коюки:** — К жабам?! Хочу! Сирамэ, услышав название обители, выглянула из соседнего помещения. **Сира",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.097"
         },
         {
           "at": "0010-07-20T07:15:00",
@@ -26740,21 +26735,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.099"
+        },
+        {
+          "at": "0010-08-03T09:56:00",
+          "excerpt": "Мугами Шики и моя спутница Коюки <text color=\"secondary\" size=\"xs\">Вторник, 3 августа 1287 года · 09:49</text> ### Мьёбокудзан. Вход в долину **Мугами Шики:** — Мугами Шики и моя спутница Коюки. Жаба нес",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.100"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.099",
-          "state": "Добровольно прибыла с Шики на Мьёбоку, под капюшоном, самостоятельно представилась гостьей."
+          "seen": "s22.text.100",
+          "state": "На земле возле Шики; впервые лично приветствовала Фукасаку на человеческом."
         },
         {
-          "state": "Добровольно прибыла с Шики на Мьёбоку, под капюшоном, самостоятельно представилась гостьей."
+          "state": "На земле возле Шики; впервые лично приветствовала Фукасаку на человеческом."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.099"
+        "s22.text.100"
       ]
     },
     "white_snake_sage": {
@@ -26896,8 +26898,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s22.text.099"
+        "recovery/cast/yig.json"
       ]
     },
     "zhaba": {
@@ -27339,5 +27340,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2283
+  "source_turns_indexed": 2284
 }
