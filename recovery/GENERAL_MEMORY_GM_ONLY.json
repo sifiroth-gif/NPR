@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.131",
+  "cursor": "s22.text.132",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,36 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.131:0": {
+    "canon:s22.text.132:0": {
       "aliases": [
-        "canon:s22.text.131:0",
-        "s22.text.131: 7.08 Шики и Саске посетили дом братьев Учиха ускоренным наземным переходом, дом на склоне речной долины, деревянный с верандой, сад, колодец, хозяйственная постройка."
+        "canon:s22.text.132:0",
+        "s22.text.132: Саске завершил переговоры о цене приобретённого 7.08 дома через Минаги со снижением первоначальной цены на основании ремонта; точная сумма не раскрыта. Братья пока ос"
       ],
       "facts": [],
-      "id": "canon:s22.text.131:0",
+      "id": "canon:s22.text.132:0",
       "kind": "canon",
-      "label": "s22.text.131: 7.08 Шики и Саске посетили дом братьев Учиха ускоренным наземным переходом, дом на склоне речной долины, деревянный с верандой, сад, колодец, хозяйственная постройка.",
+      "label": "s22.text.132: Саске завершил переговоры о цене приобретённого 7.08 дома через Минаги со снижением первоначальной цены на основании ремонта; точная сумма не раскрыта. Братья пока ос",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.131"
+        "s22.text.132"
+      ]
+    },
+    "canon:s22.text.132:1": {
+      "aliases": [
+        "canon:s22.text.132:1",
+        "Исправлена структура учёта уже созданной метки s22.131 через new, без повторного нанесения; стоимость и факт перехода не меняются."
+      ],
+      "facts": [],
+      "id": "canon:s22.text.132:1",
+      "kind": "canon",
+      "label": "Исправлена структура учёта уже созданной метки s22.131 через new, без повторного нанесения; стоимость и факт перехода не меняются.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.132"
       ]
     },
     "captive_guard": {
@@ -1984,7 +2000,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +2008,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T13:20:00",
-          "excerpt": "09:50–13:20</text> ### Страна Рек. Убежище Шики, медицинская лаборатория **Мугами Шики:** — Хорошо. Фукасаку, оставайтесь столько, сколько потребуется. А сейчас попробуем понять, с чем имеем дело. Джуго расположился на кушетке. Карин подготовила журнал, часы и",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.125"
         },
         {
           "at": "0010-08-04T13:38:00",
@@ -2013,6 +2022,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.129"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "олона. Она оставила новую дозировку незаполненной до подтверждения Шики. Из нижних помещений донёсся голос Фукасаку. Старейшина вновь занимался с Джуго. Теперь между упражнениями они делали продолжительные перерывы, позволяя природной энергии распределяться са",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
@@ -3078,7 +3094,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 238,
+      "mention_count": 239,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3102,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-08-07T16:40:00",
-          "excerpt": "амостоятельное изучение лабораторной диагностики. В её медицинских записях становилось меньше исправлений. Итачи сохранял прежний режим лечения и тренировок. *** <text color=\"secondary\" size=\"xs\">Суббота, 7 августа 1287 года · 16:40</text> Сангэнган различил в",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.129"
         },
         {
           "at": "0010-08-07T16:44:00",
@@ -3107,15 +3116,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.131"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "димых ремонтных работ. Братья решили пока не переселяться, но постепенно приводить усадьбу в порядок. Итачи составил перечень необходимых материалов. Среди них оказались кровельная черепица, доски, инструменты для сада и саженцы. На отдельном листе он нарисова",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.131",
-          "state": "Предпочёл отдых после дороги и обследование 8.08, попросил проверить воду в колодце."
+          "seen": "s22.text.132",
+          "state": "В медицинском кабинете, переносимость повседневной активности улучшилась; остаточная мышечная слабость; ожидает подтверждения очередной ступени терапии."
         },
         {
-          "state": "Предпочёл отдых после дороги и обследование 8.08, попросил проверить воду в колодце."
+          "state": "В медицинском кабинете, переносимость повседневной активности улучшилась; остаточная мышечная слабость; ожидает подтверждения очередной ступени терапии."
         }
       ],
       "sources": [
@@ -3123,7 +3139,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.131"
+        "s22.text.132"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3555,7 +3571,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 75,
+      "mention_count": 76,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3579,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T13:20:00",
-          "excerpt": "ошо. Фукасаку, оставайтесь столько, сколько потребуется. А сейчас попробуем понять, с чем имеем дело. Джуго расположился на кушетке. Карин подготовила журнал, часы и схематические изображения человеческого тела. Фукасаку сел напротив пациента, скрестив лапы и ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.125"
         },
         {
           "at": "0010-08-04T13:38:00",
@@ -3584,6 +3593,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.129"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "заполненной до подтверждения Шики. Из нижних помещений донёсся голос Фукасаку. Старейшина вновь занимался с Джуго. Теперь между упражнениями они делали продолжительные перерывы, позволяя природной энергии распределяться самостоятельно. Коюки и Сирамэ появились",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
@@ -4009,7 +4025,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4017,13 +4033,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T08:02:00",
-          "excerpt": "рассматривал препарат, она наблюдала за его глазами, затем перевела взгляд на оптическую систему прибора. **Карин Узумаки:** — Иногда я забываю, что тебе для половины этих исследований даже не нужны инструменты. Она хотела добавить что-то ещё, но осеклась. Сня",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.120"
         },
         {
           "at": "0010-08-04T08:47:00",
@@ -4038,16 +4047,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.124"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "льные признаки остаточной мышечной слабости, но повседневная активность переносилась значительно лучше. **Карин Узумаки:** — Существенного ухудшения нет. Сегодня по протоколу мы должны перейти на десять миллиграммов преднизолона. Она оставила новую дозировку н",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.125",
-          "state": "Вела журнал совместного неинвазивного исследования, получила его от Джуго."
+          "seen": "s22.text.132",
+          "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
+        },
+        {
+          "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json",
+        "s22.text.132"
       ]
     },
     "kase": {
@@ -4880,8 +4901,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4925,8 +4945,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s22.text.131"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5071,8 +5090,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s22.text.131"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_contact_note_s22": {
@@ -19007,6 +19025,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.132",
         "s22.text.016",
         "s22.text.080",
         "s22.text.081",
@@ -20328,7 +20347,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.131",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20351,7 +20369,8 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091"
+        "s22.text.091",
+        "s22.text.092"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -24134,17 +24153,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.131",
-          "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
-        },
-        {
+          "seen": "s22.text.132",
           "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s22.text.131"
+        "s22.text.132"
       ]
     },
     "sayu": {
@@ -25074,7 +25089,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 246,
+      "mention_count": 247,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25082,13 +25097,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-08-04T09:42:00",
-          "excerpt": "и с собой. Джуго придержал дверь, пропуская маленького отшельника вперёд. Коюки последовала за ними, но Сирамэ перехватила её возле лестницы и попросила не мешать первому занятию. В лаборатории вновь стало тихо. Карин разобрала учебную инфузионную систему и пр",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.122"
         },
         {
           "at": "0010-08-04T13:38:00",
@@ -25103,19 +25111,33 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.127"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "ниями они делали продолжительные перерывы, позволяя природной энергии распределяться самостоятельно. Коюки и Сирамэ появились возле входа в медицинское крыло. Обе собирались отправиться в западные гнездовья Рьючидо. Коюки уже несколько раз возвращалась в нижни",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.128",
-          "state": "Вернулась в гостиную из нижнего коридора, расположилась у стены.",
+          "seen": "s22.text.132",
+          "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s22.text.132"
       ]
     },
     "shiranami": {
@@ -26540,18 +26562,17 @@
     },
     "uchiha_house_hiraishin_mark_s22": {
       "aliases": [
-        "uchiha house hiraishin mark s22",
-        "Физическая метка Хирайшина Шики в доме братьев Учиха"
+        "uchiha house hiraishin mark s22"
       ],
       "facts": [],
       "id": "uchiha_house_hiraishin_mark_s22",
       "kind": "item",
-      "label": "Физическая метка Хирайшина Шики в доме братьев Учиха",
+      "label": "uchiha house hiraishin mark s22",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.131"
+        "s22.text.132"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26891,13 +26912,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 265,
+      "mention_count": 266,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26905,13 +26927,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T13:43:00",
-          "excerpt": "змея опустила голову на собственные кольца. Тонкий рубец на её боку почти сливался с окружающей чешуёй. Коюки некоторое время рассматривала старшую змею, а затем перебралась к ней. После долгого путешествия её явно интересовали новости из родных гнездовий. Она",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.127"
         },
         {
           "at": "0010-08-07T16:40:00",
@@ -26926,16 +26941,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.130"
+        },
+        {
+          "at": "0010-08-08T10:35:00",
+          "excerpt": "упражнениями они делали продолжительные перерывы, позволяя природной энергии распределяться самостоятельно. Коюки и Сирамэ появились возле входа в медицинское крыло. Обе собирались отправиться в западные гнездовья Рьючидо. Коюки уже несколько раз возвращалась ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.132"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.130",
-          "state": "Нашла Джуго и вернулась с ним в гостиную."
+          "seen": "s22.text.132",
+          "state": "Готовится к семейному визиту с Сирамэ, ещё не ушла."
+        },
+        {
+          "state": "Готовится к семейному визиту с Сирамэ, ещё не ушла."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s22.text.132"
       ]
     },
     "white_snake_sage": {
@@ -27519,5 +27546,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2312
+  "source_turns_indexed": 2313
 }
