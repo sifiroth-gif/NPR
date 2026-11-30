@@ -12,7 +12,7 @@ import math
 import re
 from pathlib import Path
 
-from . import cognition, continuity_guard, fight, hot, overlay, prose_lint
+from . import cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard
 
 # Player's binding instruction s17.text.110; do not retroactively judge old turns.
 DESCRIPTION_FROM = (17, 111)
@@ -107,7 +107,7 @@ def sensory_review_notes(turn, present=None):
 
 CHECKLIST = (
     "Заявка: все действия/слова, попытка ≠ исход; не решай за Шики.",
-    "Источник: поздняя поправка, состояние/умение, неизвестное не факт.",
+    "Источник: current_facts/последний переход важнее старого look/who. Не возвращай утраченное; проверяй отрицательные факты и оформляй новый переход.",
     "Перспектива: доступ Шики и канал NPC; никаких скрытых мыслей/GM_ONLY.",
     "Цена: время, ресурс, кости, техника, функция и остаточный дефицит.",
     "Мир: срок, доступная весть, самостоятельный мотив и реакция NPC.",
@@ -260,6 +260,14 @@ def inspect(packet, turn, *, receipts=(), used=()):
     errors.extend(description_errors(turn))
     cues.extend(sensory_review_notes(turn, packet.get("present")))
     errors.extend(cognition.inspect(packet, turn))
+    # A chat uses the same accepted facts already in NEXT; no extra connector call.
+    views = {actor: person["current_facts"]
+             for actor, person in (packet.get("present") or {}).items()
+             if isinstance(person, dict) and person.get("current_facts")}
+    views.update(packet.get("confirmed_current_facts") or {})
+    if views:
+        errors.extend(memory_guard.transition_errors({"entities": views, "conflicts": []}, turn))
+    cues.extend(memory_guard.transition_cues(turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
     if speech and speech not in lines:
@@ -331,7 +339,7 @@ def postcheck(turn):
         return []
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))
-    errors = description_errors(turn) + sensory_review_notes(turn)
+    errors = description_errors(turn) + sensory_review_notes(turn) + memory_guard.transition_cues(turn)
     if speech and len(speech.split()) >= 4 and not lines:
         errors.append("Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст.")
     return errors
