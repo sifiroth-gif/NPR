@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.126: Сирамэ (`npc/shirame`), Фукасаку (`npc/fukasaku`), поправки игрока: 1
 - s22.text.125: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s22.text.124: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.123: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s22.text.069: Кисамэ Хошигаки (`npc/kisame`), вещь `shiki_cigarette_pack`, поправки игрока: 1
 - s22.text.068: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.067: Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), поправки игрока: 1
-- s22.text.066: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
