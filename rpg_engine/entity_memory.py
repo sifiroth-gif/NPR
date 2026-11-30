@@ -163,7 +163,7 @@ def activate(ledger, *, scene=None, cursor=None, action="", limit=MAX_ACTIVATED)
         in_action = any(_match(action, alias) for alias in aliases if alias)
         if not (in_scene or in_action):
             continue
-        facts = [fact for fact in card.get("facts", []) if not fact.get("superseded_by")]
+        facts = [fact for fact in card.get("facts", []) if active_at(fact, cursor.get("at"))]
         # Keep the core identity invariants in the bounded hot context.
         essential = ("identity", "sex", "age_at_discovery", "species", "origin",
                      "birth_date", "discovery", "relationship")
@@ -179,6 +179,13 @@ def activate(ledger, *, scene=None, cursor=None, action="", limit=MAX_ACTIVATED)
             "rule": "Entity attributes are claims with sources, not prose suggestions."}
 
 
+def active_at(fact, at=None):
+    if fact.get("superseded_by"):
+        return False
+    return not (at and ((fact.get("valid_from") and fact["valid_from"] > at)
+                        or (fact.get("valid_until") and fact["valid_until"] <= at)))
+
+
 def current_view(ledger, actors, at=None):
     """Public, active source-backed facts for the ordinary NEXT read.
     No secret facts, superseded values, expired windows or lexical candidates.
@@ -188,13 +195,11 @@ def current_view(ledger, actors, at=None):
         card = ledger.get("entities", {}).get(actor, {})
         facts = []
         for fact in card.get("facts", []):
-            if fact.get("visibility") != "player_known" or fact.get("superseded_by"):
-                continue
-            if at and ((fact.get("valid_from") and fact["valid_from"] > at)
-                       or (fact.get("valid_until") and fact["valid_until"] <= at)):
+            if fact.get("visibility") != "player_known" or not active_at(fact, at):
                 continue
             facts.append({k: fact[k] for k in ("id", "field", "value", "source",
-                          "valid_from", "valid_until", "narration_guard") if k in fact})
+                          "valid_from", "valid_until", "narration_guard", "visibility", "authority",
+                          "scope", "channel", "certainty") if k in fact})
         if facts:
             result[actor] = {"label": card.get("label", actor),
                              "aliases": card.get("aliases", []), "facts": facts}
