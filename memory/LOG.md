@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.089: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), вещь `kisame_letter_itachi_s22`, поправки игрока: 1
 - s22.text.088: Итачи Учиха (`npc/itachi`), Гаара (`npc/gaara`), поправки игрока: 1
 - s22.text.087: Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s22.text.086: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s22.text.032: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`), поправки игрока: 4
 - s22.text.031: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s22.text.030: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s22.text.029: Безымянный обитатель святилища (`npc/shrine_dweller_s20`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), вещь `shrine_keeper_signal_coin_s22`, поправки игрока: 1
