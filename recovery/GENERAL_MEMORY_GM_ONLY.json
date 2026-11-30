@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.130",
+  "cursor": "s22.text.131",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.130:0": {
+    "canon:s22.text.131:0": {
       "aliases": [
-        "canon:s22.text.130:0",
-        "s22.text.130: Итачи после дороги предпочёл отдых и обследование 8.08; Саске готов показать дом Шики вдвоём сейчас, обратный Хирайшин только после создания метки. Дом в речной долин"
+        "canon:s22.text.131:0",
+        "s22.text.131: 7.08 Шики и Саске посетили дом братьев Учиха ускоренным наземным переходом, дом на склоне речной долины, деревянный с верандой, сад, колодец, хозяйственная постройка."
       ],
       "facts": [],
-      "id": "canon:s22.text.130:0",
+      "id": "canon:s22.text.131:0",
       "kind": "canon",
-      "label": "s22.text.130: Итачи после дороги предпочёл отдых и обследование 8.08; Саске готов показать дом Шики вдвоём сейчас, обратный Хирайшин только после создания метки. Дом в речной долин",
+      "label": "s22.text.131: 7.08 Шики и Саске посетили дом братьев Учиха ускоренным наземным переходом, дом на склоне речной долины, деревянный с верандой, сад, колодец, хозяйственная постройка.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.130"
+        "s22.text.131"
       ]
     },
     "captive_guard": {
@@ -2072,8 +2072,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s22.text.130"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3079,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 237,
+      "mention_count": 238,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3087,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-08-04T08:02:00",
-          "excerpt": "подготовки образцов и способы проверки качества исследования. Первым Шики изучил журнал наблюдений за Итачи. Девушка предусмотрительно разделила зарегистрированные показатели, субъективные жалобы пациента и собственные наблюдения за его чакрой. Она больше не п",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.120"
         },
         {
           "at": "0010-08-07T16:40:00",
@@ -3108,11 +3100,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.130"
+        },
+        {
+          "at": "0010-08-07T18:55:00",
+          "excerpt": "помещений сохранилось в хорошем состоянии, хотя некоторые половицы требовали замены. **Саске Учиха:** — Итачи выбрал комнату с видом на сад. Он отодвинул деревянную перегородку. Вечернее солнце освещало пустое помещение. На подоконнике лежал засохший лист, зан",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.131"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.130",
+          "seen": "s22.text.131",
           "state": "Предпочёл отдых после дороги и обследование 8.08, попросил проверить воду в колодце."
         },
         {
@@ -3124,7 +3123,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.130"
+        "s22.text.131"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4881,7 +4880,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4920,12 +4920,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.101",
+          "seen": "s22.text.131",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s22.text.131"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5065,12 +5066,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.099",
+          "seen": "s22.text.131",
           "state": "GM_ONLY: 15.07 попытка захвата Би сорвана усиленной после предупреждения охраной. Самэхада поглотила часть чакры Восьмихвостого при столкновении; Кисамэ ушёл живым с мечом, доставка/извлечение этой части чакры Акацуки не состоялись. Би жив и остался у Кумо. Ку"
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "s22.text.131"
       ]
     },
     "kisame_contact_note_s22": {
@@ -20326,7 +20328,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.130",
+        "s22.text.131",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -24132,17 +24134,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.130",
-          "state": "Вернулся с Итачи, сообщил о покупке выбранного дома, принёс документы."
+          "seen": "s22.text.131",
+          "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
         },
         {
-          "state": "Вернулся с Итачи, сообщил о покупке выбранного дома, принёс документы."
+          "state": "Показал Шики дом, согласовал место метки, вернулся в убежище."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.130"
+        "s22.text.131"
       ]
     },
     "sayu": {
@@ -26536,6 +26538,22 @@
         "recovery/cast/tsunade.json"
       ]
     },
+    "uchiha_house_hiraishin_mark_s22": {
+      "aliases": [
+        "uchiha house hiraishin mark s22",
+        "Физическая метка Хирайшина Шики в доме братьев Учиха"
+      ],
+      "facts": [],
+      "id": "uchiha_house_hiraishin_mark_s22",
+      "kind": "item",
+      "label": "Физическая метка Хирайшина Шики в доме братьев Учиха",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.131"
+      ]
+    },
     "unknown_masked_prisoner": {
       "aliases": [
         "unknown masked prisoner",
@@ -26914,14 +26932,10 @@
         {
           "seen": "s22.text.130",
           "state": "Нашла Джуго и вернулась с ним в гостиную."
-        },
-        {
-          "state": "Нашла Джуго и вернулась с ним в гостиную."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -27505,5 +27519,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2311
+  "source_turns_indexed": 2312
 }
