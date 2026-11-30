@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.010: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s22.text.009: Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s22.text.008: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s22.text.007: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), бой
@@ -61,4 +62,3 @@
 - s21.text.037: Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`)
 - s21.text.036: Суйгецу Ходзуки (`npc/suigetsu`)
 - s21.text.035: Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`)
-- s21.text.034: Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Сирамэ (`npc/shirame`)
