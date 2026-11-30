@@ -135,17 +135,18 @@ def _mentioned(key, text):
     return bool(key) and key in text
 
 
-def apply(state_dir, hot, *, size=None, limit=None):
+def apply(state_dir, hot, *, size=None, limit=None, needs_tight=None, compact_inactive=False):
     """Один-два прохода старения; возвращает отчёт для CHECKS."""
     report = _pass(state_dir, hot, NORMAL)
-    if size and limit and size(hot) > limit:
-        tight = _pass(state_dir, hot, TIGHT)
+    if ((size and limit and size(hot) > limit) or
+            (needs_tight is not None and needs_tight(hot))):
+        tight = _pass(state_dir, hot, TIGHT, compact_inactive=compact_inactive)
         report = {k: report.get(k, 0) + tight.get(k, 0) for k in set(report) | set(tight)}
         report["tight"] = 1
     return {k: v for k, v in report.items() if v}
 
 
-def _pass(state_dir, hot, w):
+def _pass(state_dir, hot, w, *, compact_inactive=False):
     turn = (hot.get("cursor") or {}).get("id")
     present, live_threads, text = _in_play(hot)
     report = {}
@@ -284,12 +285,18 @@ def _pass(state_dir, hot, w):
     consolidating = (handoff.get("closed") is not None and
                      handoff.get("closed") == _session_of(turn) and
                      bool(handoff.get("next_session")))
-    for ident, row in duties.items() if consolidating else ():
+    for ident, row in duties.items() if (consolidating or compact_inactive) else ():
         if not isinstance(row, dict) or row.get("done") or not row.get("inactive") or "text" not in row:
             continue
         if _session_of(row["inactive"]) is None or any(
                 _this_session(hot, row.get(field)) for field in ("since", "last", "inactive", "offered_at")):
             continue
+        if not consolidating:
+            # During a live session only archive old, recalculable situational
+            # text. Real outstanding news/deadlines/canon events stay intact.
+            age = _age(hot, row.get("inactive"))
+            if row.get("kind") in ("news", "due", "arc", "resync") or age is None or age < w["thing_age"]:
+                continue
         inactive.append({"key": _archive_key(ident, row), "id": ident,
                          "value": row.copy(), "aged_at": turn})
     _archive_once(state_dir, "obligations-inactive.GM_ONLY.jsonl", inactive)
