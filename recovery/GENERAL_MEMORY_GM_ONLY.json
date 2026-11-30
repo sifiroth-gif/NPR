@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.140",
+  "cursor": "s22.text.141",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.140:0": {
+    "canon:s22.text.141:0": {
       "aliases": [
-        "canon:s22.text.140:0",
-        "s22.text.140: Шики предложил другую идею и переместился с Карин и Фукасаку на нижнюю площадку. Карин обработала собственный порез и намерена наблюдать за состоянием Шики; Джуго осв"
+        "canon:s22.text.141:0",
+        "s22.text.141: Шики применил освоенный Дотон: Дорюхэки B (s16.049) и наблюдал Сангэнганом стадии формирования, завершения и прекращения подпитки. На стадии формирования аномалий не "
       ],
       "facts": [],
-      "id": "canon:s22.text.140:0",
+      "id": "canon:s22.text.141:0",
       "kind": "canon",
-      "label": "s22.text.140: Шики предложил другую идею и переместился с Карин и Фукасаку на нижнюю площадку. Карин обработала собственный порез и намерена наблюдать за состоянием Шики; Джуго осв",
+      "label": "s22.text.141: Шики применил освоенный Дотон: Дорюхэки B (s16.049) и наблюдал Сангэнганом стадии формирования, завершения и прекращения подпитки. На стадии формирования аномалий не ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.140"
+        "s22.text.141"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-11T18:15:00",
-          "excerpt": "шие чакровые структуры без неприятных ощущений. Карин подготовила несколько чистых предметных стёкол. Фукасаку расположился напротив неё. На первом стекле Шики оставил небольшое количество собственной чакры и отвёл внимание. Фукасаку и Карин наблюдали за посте",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.138"
         },
         {
           "at": "0010-08-11T18:17:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.140"
+        },
+        {
+          "at": "0010-08-11T18:22:00",
+          "excerpt": "ангэнганом: рассеивающиеся чакровые потоки и три соединённых уплотнения остаточной чакры внутри земляной стены. Фукасаку приблизился к стене. Джуго прекратил наблюдать за собственными чакровыми потоками и поднял голову. Карин быстро сделала несколько записей. ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.140",
+          "seen": "s22.text.141",
           "state": "В гостиной, намерен вернуться на Мьёбоку; хочет согласовать продолжение обучения."
         },
         {
@@ -2026,7 +2026,8 @@
       ],
       "sources": [
         "recovery/cast/fukasaku.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.141"
       ]
     },
     "gaara": {
@@ -3554,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 78,
+      "mention_count": 79,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3562,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-08T10:35:00",
-          "excerpt": "заполненной до подтверждения Шики. Из нижних помещений донёсся голос Фукасаку. Старейшина вновь занимался с Джуго. Теперь между упражнениями они делали продолжительные перерывы, позволяя природной энергии распределяться самостоятельно. Коюки и Сирамэ появились",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.132"
         },
         {
           "at": "0010-08-11T17:20:00",
@@ -3583,11 +3577,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.140"
+        },
+        {
+          "at": "0010-08-11T18:22:00",
+          "excerpt": "ровые потоки и три соединённых уплотнения остаточной чакры внутри земляной стены. Фукасаку приблизился к стене. Джуго прекратил наблюдать за собственными чакровыми потоками и поднял голову. Карин быстро сделала несколько записей. Три уплотнения сохранялись дол",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.140",
+          "seen": "s22.text.141",
           "state": "В отдельных случаях уменьшает избыток сенчакры в покое; при движении не воспроизводит."
         },
         {
@@ -3596,7 +3597,8 @@
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.141"
       ]
     },
     "kabuto": {
@@ -4012,7 +4014,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4020,13 +4022,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-08T10:35:00",
-          "excerpt": "льные признаки остаточной мышечной слабости, но повседневная активность переносилась значительно лучше. **Карин Узумаки:** — Существенного ухудшения нет. Сегодня по протоколу мы должны перейти на десять миллиграммов преднизолона. Она оставила новую дозировку н",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.132"
         },
         {
           "at": "0010-08-11T17:20:00",
@@ -4041,11 +4036,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.140"
+        },
+        {
+          "at": "0010-08-11T18:22:00",
+          "excerpt": "ение энергии, хотя поступления новой чакры от Шики не было. За левым глазом вновь возникло неприятное давление. **Карин Узумаки:** — Я чувствую твою чакру внутри стены. Но она распределяется иначе, чем сразу после техники. Прошло около сорока секунд. Связанные",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.140",
+          "seen": "s22.text.141",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4055,7 +4057,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.140"
+        "s22.text.141"
       ]
     },
     "kase": {
@@ -12481,8 +12483,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.140",
-        "s22.text.125"
+        "s22.text.141",
+        "s22.text.125",
+        "s22.text.140"
       ]
     },
     "place:562444418d7247f6": {
@@ -24153,8 +24156,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s22.text.140"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -27513,5 +27515,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2321
+  "source_turns_indexed": 2322
 }
