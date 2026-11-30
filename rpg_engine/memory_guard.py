@@ -42,9 +42,9 @@ def _now_and_observed_close(fact, now):
     return 0 <= days <= 365
 
 
-def _active(card, name):
+def _active(card, name, at=None):
     return [fact for fact in card.get("facts", [])
-            if fact.get("field") == name and not fact.get("superseded_by")]
+            if fact.get("field") == name and entity_memory.active_at(fact, at)]
 
 
 def assertions_errors(ledger, turn):
@@ -74,7 +74,7 @@ def assertions_errors(ledger, turn):
                 failures.append(f"entity_claims[{n}] non-narrator claim needs actor")
             continue
         card = ledger.get("entities", {}).get(entity)
-        existing = _active(card or {}, field)
+        existing = _active(card or {}, field, turn.get("at"))
         new = (((turn.get("d") or {}).get("entity_facts") or {}).get(entity) or {}).get("facts+", [])
         matched_old = any(f.get("value") == value and f.get("source") == source
                           for f in existing)
@@ -127,7 +127,7 @@ def prose_errors(ledger, turn):
                 continue
             if re.search(r"\bне\s+(?:взросл|мужчин|женщин)", tail[:70]):
                 continue
-            sex = _active(card, "sex")
+            sex = _active(card, "sex", turn.get("at"))
             if sex:
                 value = _clean(sex[-1]["value"])
                 male = any(t in value for t in ("мальчик", "мужск", "male", "man"))
@@ -136,7 +136,7 @@ def prose_errors(ledger, turn):
                     errors.append(f"{entity}.sex: narrator used female description; source {sex[-1]['source']}")
                 if female and MAN.search(tail[:55]):
                     errors.append(f"{entity}.sex: narrator used male description; source {sex[-1]['source']}")
-            age = _active(card, "age_at_discovery")
+            age = _active(card, "age_at_discovery", turn.get("at"))
             if age and _now_and_observed_close(age[-1], turn.get("at")):
                 old = AGE_SEED.search(str(age[-1]["value"]))
                 base = int(old.group(1)) if old else None
@@ -199,6 +199,34 @@ def transition_errors(ledger, turn):
     return sorted(set(errors))
 
 
+def guarded_fact_cues(ledger, turn, *, participants=()):
+    """A wider mention-based source review, without treating words as facts."""
+    if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    scoped = set(participants) | set(((turn.get("d") or {}).get("scene") or {}).get("present") or [])
+    notes = []
+    for entity, card in ledger.get("entities", {}).items():
+        names = [entity, card.get("label", "")] + list(card.get("aliases", []))
+        for fact in card.get("facts", []):
+            guard = fact.get("narration_guard") or {}
+            if not isinstance(guard, dict) or not entity_memory.active_at(fact, turn.get("at")):
+                continue
+            terms = guard.get("terms") or []
+            if not isinstance(terms, list):
+                continue
+            for block in re.split(r"\n\s*\n", turn.get("gm") or ""):
+                if block.lstrip().startswith(("**", "—", "–", "«", ">", "#", "<")):
+                    continue
+                text = _clean(block)
+                if entity not in scoped and not any(entity_memory._match(text, n) for n in names if n):
+                    continue
+                if any(isinstance(term, str) and _clean(term) and _clean(term) in text for term in terms):
+                    notes.append(f"{entity}.{fact['field']}: актуальный факт {fact['value']!r}, "
+                                 f"источник {fact['source']}. Не возвращать старое без нового перехода.")
+                    break
+    return sorted(set(notes))
+
+
 # These conservative cues catch omission of structured changes. They are
 # review prompts, NOT assertions or automatic updates from free prose.
 CHANGE_CUES = (
@@ -239,5 +267,6 @@ def review(ledger, turn):
     errors.extend(prose_errors(ledger, turn))
     errors.extend(transition_errors(ledger, turn))
     return {"ok": not errors, "errors": sorted(set(errors)),
+            "review": guarded_fact_cues(ledger, turn),
             "scope": "typed world assertions and limited literal narration only",
             "rule": "No result can certify every sentence of free prose."}
