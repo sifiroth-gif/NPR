@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.138",
+  "cursor": "s22.text.139",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.138:0": {
+    "canon:s22.text.139:0": {
       "aliases": [
-        "canon:s22.text.138:0",
-        "s22.text.138: По делегации после прекращения боли выполнены три пробы остаточной чакры без внимания Шики — обычное рассеивание. Четвёртая (нить медицинской чакры, подпитка прекраще"
+        "canon:s22.text.139:0",
+        "s22.text.139: По делегации Шики сообщил, что в четвёртой пробе s22.138 намеревался только рассмотреть организацию чакры, не задавал форму, движение, длительность и реакцию структур"
       ],
       "facts": [],
-      "id": "canon:s22.text.138:0",
+      "id": "canon:s22.text.139:0",
       "kind": "canon",
-      "label": "s22.text.138: По делегации после прекращения боли выполнены три пробы остаточной чакры без внимания Шики — обычное рассеивание. Четвёртая (нить медицинской чакры, подпитка прекраще",
+      "label": "s22.text.139: По делегации Шики сообщил, что в четвёртой пробе s22.138 намеревался только рассмотреть организацию чакры, не задавал форму, движение, длительность и реакцию структур",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.138"
+        "s22.text.139"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 74,
+      "mention_count": 75,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-11T17:26:00",
-          "excerpt": "отдельные структуры додзюцу, по всей видимости, работали с повышенной нагрузкой. Внешне Сангэнган не изменился. Фукасаку придвинул табурет и взобрался на него. Теперь его глаза находились почти на уровне лица Шики. Старейшина некоторое время молча наблюдал за ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.136"
         },
         {
           "at": "0010-08-11T17:27:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.138"
+        },
+        {
+          "at": "0010-08-11T18:17:00",
+          "excerpt": "охраняются даже после того, как я отвожу взгляд. Это уже не совсем похоже на обычное управление чакрой. Фукасаку взял предметное стекло и поднёс его к лампе. На прозрачной поверхности не осталось ничего, что могло бы свидетельствовать о произошедшем. Старейшин",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.139"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.138",
+          "seen": "s22.text.139",
           "state": "В гостиной, намерен вернуться на Мьёбоку; хочет согласовать продолжение обучения."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.138"
+        "s22.text.139"
       ]
     },
     "gaara": {
@@ -4042,7 +4042,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.138",
+          "seen": "s22.text.139",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4052,7 +4052,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.138"
+        "s22.text.139"
       ]
     },
     "kase": {
@@ -15040,13 +15040,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.138",
+        "s22.text.139",
         "s22.text.120",
         "s22.text.133",
         "s22.text.134",
         "s22.text.135",
         "s22.text.136",
-        "s22.text.137"
+        "s22.text.137",
+        "s22.text.138"
       ]
     },
     "place:7e4da4f8e2ac8e81": {
@@ -26539,8 +26540,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.138"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27508,5 +27508,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2319
+  "source_turns_indexed": 2320
 }
