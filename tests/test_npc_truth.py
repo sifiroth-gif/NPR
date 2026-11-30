@@ -276,7 +276,7 @@ class SeenAndWhoTest(unittest.TestCase):
         self.assertIn("(на 1283, экзамен)", store["sakura"]["character"]["role"][0]["v"])
         root = Path(__file__).resolve().parents[1]
         wiki._merge_canon_people(store, root)
-        self.assertEqual(list(store["sakura"]["stable"])[0], "сейчас (канон 1287)")
+        self.assertEqual(list(store["sakura"]["stable"])[0], "исходный канон 1287 (история, не текущий статус)")
         self.assertIn("канон", store["sakura"]["character"])
         with tempfile.TemporaryDirectory() as tmp:
             (Path(tmp) / "memory/_curated").mkdir(parents=True)
