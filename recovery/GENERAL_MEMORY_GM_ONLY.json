@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.052",
+  "cursor": "s21.text.053",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.052:0": {
+    "canon:s21.text.053:0": {
       "aliases": [
-        "canon:s21.text.052:0",
-        "s21.text.052: Шики согласился обсудить Данзо с братьями завтра после медицинских процедур. Коюки добровольно призвана, на плече Шики. Подтверждённый s21.051 учтён при отставании NE"
+        "canon:s21.text.053:0",
+        "s21.text.053: последний визит с Коюки — Киригакуре, по словам Шики. Утром 1 июня продолжена утверждённая рутина лечения; цифры контрольных анализов отражают игровую динамику, не ре"
       ],
       "facts": [],
-      "id": "canon:s21.text.052:0",
+      "id": "canon:s21.text.053:0",
       "kind": "canon",
-      "label": "s21.text.052: Шики согласился обсудить Данзо с братьями завтра после медицинских процедур. Коюки добровольно призвана, на плече Шики. Подтверждённый s21.051 учтён при отставании NE",
+      "label": "s21.text.053: последний визит с Коюки — Киригакуре, по словам Шики. Утром 1 июня продолжена утверждённая рутина лечения; цифры контрольных анализов отражают игровую динамику, не ре",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.052"
+        "s21.text.053"
       ]
     },
     "captive_guard": {
@@ -3040,16 +3040,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.052",
-          "state": "Получил ключ, приготовил стейки, попросил присутствовать при разговоре о Данзо."
+          "seen": "s21.text.053",
+          "state": "Самостоятельно принял утренние препараты; прошёл контроль и реконструкцию, присутствует на разговоре о Данзо."
         },
         {
-          "state": "Получил ключ, приготовил стейки, попросил присутствовать при разговоре о Данзо."
+          "state": "Самостоятельно принял утренние препараты; прошёл контроль и реконструкцию, присутствует на разговоре о Данзо."
         }
       ],
       "sources": [
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.053"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3067,11 +3068,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.131",
-          "turn": "s21.text.010"
+          "turn": "s21.text.053"
         }
       ],
       "sources": [
-        "s21.text.010"
+        "s21.text.053"
       ]
     },
     "itachi_lab_results_s20": {
@@ -3089,11 +3090,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.182",
-          "turn": "s21.text.007"
+          "turn": "s21.text.053"
         }
       ],
       "sources": [
-        "s21.text.007"
+        "s21.text.053"
       ]
     },
     "itachi_letter_sasuke_s21": {
@@ -3133,11 +3134,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.054",
-          "turn": "s21.text.010"
+          "turn": "s21.text.053"
         }
       ],
       "sources": [
-        "s21.text.010"
+        "s21.text.053"
       ]
     },
     "itachi_old_medicine_case_s20": {
@@ -3228,11 +3229,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s21.text.010"
+          "turn": "s21.text.053"
         }
       ],
       "sources": [
-        "s21.text.010"
+        "s21.text.053"
       ]
     },
     "iwashi": {
@@ -3460,7 +3461,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3468,13 +3469,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T17:03:00",
-          "excerpt": "ьма своеобразное представление о дороге домой. На кухне Итачи и Саске разбирали оставшиеся запасы продовольствия. Джуго освободил полку для новых продуктов и помог Суйгецу перенести тяжёлый мешок риса. Вместе с покупками на столе появился ящик с мраморной говя",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.049"
         },
         {
           "at": "0010-05-31T18:24:00",
@@ -3489,20 +3483,23 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.052"
+        },
+        {
+          "at": "0010-06-01T11:20:00",
+          "excerpt": "о. Шики помог убрать со стола и вымыть посуду. Карин разложила оставшиеся продукты по местам хранения, а Джуго занялся обустройством своей комнаты. К ночи обитатели убежища разошлись по жилому крылу. --- <text color=\"secondary\" size=\"xs\">Вторник, 1 июня 1287 г",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.053"
         }
       ],
       "projections": [
         {
           "seen": "s21.text.052",
           "state": "Получил ключ, ознакомился с входом, поужинал."
-        },
-        {
-          "state": "Получил ключ, ознакомился с входом, поужинал."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "recovery/HOT.json"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -3953,14 +3950,10 @@
         {
           "seen": "s21.text.052",
           "state": "Получила ключ, ознакомилась с входом, помогла с ужином."
-        },
-        {
-          "state": "Получила ключ, ознакомилась с входом, помогла с ужином."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -6903,7 +6896,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 268,
+      "mention_count": 269,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -6911,13 +6904,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-05-31T15:15:00",
-          "excerpt": "несколько раз менялось напряжение мышц его челюсти, прежде чем тот снова заговорил. **Суйгецу Ходзуки:** — Орочимару держал меня в резервуаре. Изучал мою способность. Думаю, если бы он узнал о твоих возможностях, то потерял бы ко мне всякий интерес. Он поднял ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.037"
         },
         {
           "at": "0010-05-31T15:18:00",
@@ -6932,6 +6918,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.039"
+        },
+        {
+          "at": "0010-06-01T11:20:00",
+          "excerpt": "положится за столом, и сел напротив него. **Саске Учиха:** — При каких обстоятельствах ты с ним встретился? И что именно Орочимару рассказал тебе о его глазах? Итачи внимательно посмотрел на Шики. Судя по его реакции, подробности этой истории интересовали и ег",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.053"
         }
       ],
       "projections": [
@@ -13469,7 +13462,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.052",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13492,7 +13484,8 @@
         "s21.text.015",
         "s21.text.016",
         "s21.text.017",
-        "s21.text.018"
+        "s21.text.018",
+        "s21.text.019"
       ]
     },
     "place:6f129332a8747c06": {
@@ -16447,6 +16440,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.053",
         "s21.text.008",
         "s21.text.009"
       ]
@@ -23155,17 +23149,17 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.052",
-          "state": "Согласился на разговор после завтрашних процедур Итачи."
+          "seen": "s21.text.053",
+          "state": "Приступил к согласованной беседе после процедур, спросил о встрече с Данзо и сведениях Орочимару."
         },
         {
-          "state": "Согласился на разговор после завтрашних процедур Итачи."
+          "state": "Приступил к согласованной беседе после процедур, спросил о встрече с Данзо и сведениях Орочимару."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s21.text.052"
+        "s21.text.053"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24208,16 +24202,10 @@
           "state": "Проверила нижние пещеры, сообщила об отсутствии замеченной опасности; намерена завтра посетить святилище.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Проверила нижние пещеры, сообщила об отсутствии замеченной опасности; намерена завтра посетить святилище.",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -24772,14 +24760,10 @@
         {
           "seen": "s21.text.052",
           "state": "Получил ключ, проверил открытие двери, поужинал."
-        },
-        {
-          "state": "Получил ключ, проверил открытие двери, поужинал."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "recovery/HOT.json"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -25897,7 +25881,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 203,
+      "mention_count": 204,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -25905,13 +25889,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-24T08:32:00",
-          "excerpt": "учьем, если пойдешь туда, то боль аккуратнее там собственно и живёт маленький выводок обычных змей. Коюки - она из Рьючидо, она может и говорить и за себя постоять, а те не имеют такой уровень возможности к сопротивлению <text color=\"secondary\" size=\"xs\">Понед",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.069"
         },
         {
           "at": "0010-05-24T08:33:00",
@@ -25926,21 +25903,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.052"
+        },
+        {
+          "at": "0010-06-01T11:20:00",
+          "excerpt": "киригакуре. У меня теперь снова новые глаза. #встаю помогаю с уборкой и дальше по игре до события# Коюки приподнялась над плечом Шики и заглянула ему в лицо. **Мугами Шики:** — Пока да. Мы же с тобой в последний раз виделись в Киригакуре. У меня теперь снова н",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.053"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.052",
-          "state": "Добровольно прибыла по призыву, на плече Шики, познакомилась с гостями, хочет снова путешествовать с ним."
-        },
-        {
-          "state": "Добровольно прибыла по призыву, на плече Шики, познакомилась с гостями, хочет снова путешествовать с ним."
+          "seen": "s21.text.053",
+          "state": "Шики сообщил, что пока дома и глаза снова изменились. Коюки рассмотрела новые кольца радужек."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s21.text.052"
+        "s21.text.053"
       ]
     },
     "white_snake_sage": {
@@ -26426,7 +26406,7 @@
     },
     {
       "from": "itachi_medicine_s20",
-      "source": "s21.text.010",
+      "source": "s21.text.053",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26447,7 +26427,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s21.text.010",
+      "source": "s21.text.053",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26489,7 +26469,7 @@
     },
     {
       "from": "itachi_induction_meds_s20",
-      "source": "s21.text.010",
+      "source": "s21.text.053",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26538,7 +26518,7 @@
     },
     {
       "from": "itachi_lab_results_s20",
-      "source": "s21.text.007",
+      "source": "s21.text.053",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26566,5 +26546,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2154
+  "source_turns_indexed": 2155
 }
