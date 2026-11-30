@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.085",
+  "cursor": "s22.text.086",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.085:0": {
+    "canon:s22.text.086:0": {
       "aliases": [
-        "canon:s22.text.085:0",
-        "s22.text.085: Сирамэ сообщила, что хранитель проследил посредника, закупавшего добычу нескольких групп; нашёл записи прежних поставок к границе Страны Огня, конечный получатель не "
+        "canon:s22.text.086:0",
+        "s22.text.086: 15.07 17:45 Шики прочёл медицинский и личный дневник Итачи, оставленный ему добровольно. Записи подтверждают соблюдение схемы приёма лекарств и улучшение субъективног"
       ],
       "facts": [],
-      "id": "canon:s22.text.085:0",
+      "id": "canon:s22.text.086:0",
       "kind": "canon",
-      "label": "s22.text.085: Сирамэ сообщила, что хранитель проследил посредника, закупавшего добычу нескольких групп; нашёл записи прежних поставок к границе Страны Огня, конечный получатель не ",
+      "label": "s22.text.086: 15.07 17:45 Шики прочёл медицинский и личный дневник Итачи, оставленный ему добровольно. Записи подтверждают соблюдение схемы приёма лекарств и улучшение субъективног",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.085"
+        "s22.text.086"
       ]
     },
     "captive_guard": {
@@ -2072,8 +2072,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s22.text.085"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3079,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 219,
+      "mention_count": 220,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3087,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-14T12:50:00",
-          "excerpt": "### Страна Рек. Убежище Шики, тренировочный зал **Мугами Шики:** — Я о ней слышал, только и всего. Итачи задумчиво посмотрел на следы, оставленные ногами Шики в тонком слое пыли. **Итачи Учиха:** — Значит, вы с ним независимо пришли к похожему решению. Он прош",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.083"
         },
         {
           "at": "0010-07-15T16:20:00",
@@ -3108,11 +3100,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.085"
+        },
+        {
+          "at": "0010-07-15T17:45:00",
+          "excerpt": "#дальше по игре с осмотром дневника Итачи# <text color=\"secondary\" size=\"xs\">Четверг, 15 июля 1287 года · 17:45</text> ### Страна Рек. Убежище Шики, медицинский кабинет Шики раскрыл дневник Итачи. Тетрадь была зап",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.086"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.085",
+          "seen": "s22.text.086",
           "state": "Оставил свой дневник наблюдений на столе медицинского кабинета для Шики; не требует немедленного чтения."
         },
         {
@@ -3123,8 +3122,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s22.text.085"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4043,7 +4041,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.085",
+          "seen": "s22.text.086",
           "state": "Начала обучение анатомии, физиологии крови, иммунологии, асептике, микроскопии, подготовке проб; самостоятельная диагностика и медицинское ниндзюцу не освоены."
         },
         {
@@ -16474,12 +16472,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.085",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
         "s21.text.077",
-        "s22.text.084"
+        "s22.text.084",
+        "s22.text.085"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -18850,6 +18848,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.086",
         "s22.text.016",
         "s22.text.080",
         "s22.text.081"
@@ -24875,7 +24874,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.085",
+          "seen": "s22.text.086",
           "state": "Передала Шики результаты расследования и просьбу Йига пока не вмешиваться; направилась в нижние пещеры.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24889,7 +24888,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s22.text.085"
+        "s22.text.086"
       ]
     },
     "shiranami": {
@@ -26656,7 +26655,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 226,
+      "mention_count": 227,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26664,13 +26663,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-11T13:34:00",
-          "excerpt": "луй, пойду. Йиг остановился у входа во внутреннее святилище и обернулся. **Йиг:** — До встречи, брат. Коюки поспешно оставила корзину хранителя и подползла к Шики. Приподняв переднюю часть тела, она коснулась мордочкой его запястья. **Коюки:** — Я вернусь чере",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.038"
         },
         {
           "at": "0010-07-15T16:20:00",
@@ -26685,21 +26677,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.085"
+        },
+        {
+          "at": "0010-07-15T17:45:00",
+          "excerpt": "осле восстановления. Кэндзюцу. Изучение новых техник. Путешествия. Чтение. Собственный дом. Сад. Последнее слово было дважды подчёркнуто. Коюки подползла к раскрытой тетради. Несколько раз коснулась языком края страницы, затем устроилась возле чернильницы. **К",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.086"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.085",
-          "state": "Вернулась в убежище 15.07 с Сирамэ, рассказала о 17 спасённых змеях, упражняется в древнем наречии."
+          "seen": "s22.text.086",
+          "state": "В медицинском кабинете возле раскрытой тетради Шики."
         },
         {
-          "state": "Вернулась в убежище 15.07 с Сирамэ, рассказала о 17 спасённых змеях, упражняется в древнем наречии."
+          "state": "В медицинском кабинете возле раскрытой тетради Шики."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.085"
+        "s22.text.086"
       ]
     },
     "white_snake_sage": {
@@ -26841,8 +26840,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s22.text.085"
+        "recovery/cast/yig.json"
       ]
     },
     "zhaba": {
@@ -27284,5 +27282,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2269
+  "source_turns_indexed": 2270
 }
