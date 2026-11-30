@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.082",
+  "cursor": "s22.text.083",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.082:0": {
+    "canon:s22.text.083:0": {
       "aliases": [
-        "canon:s22.text.082:0",
-        "s22.text.082: 14.07 испытание ВМШ Итачи с Шуншином Шики: уверенное сопровождение на уровне дзёнина и S, частичная утрата непрерывного сопровождения на максимуме Нулевой ступени, ос"
+        "canon:s22.text.083:0",
+        "s22.text.083: Шики подтвердил, что лишь слышал о технике Шисуи. Итачи вспомнил его боевую манеру, согласился прекратить скоростные пробы сегодня. Предложил отдельную пробу Аматэрас"
       ],
       "facts": [],
-      "id": "canon:s22.text.082:0",
+      "id": "canon:s22.text.083:0",
       "kind": "canon",
-      "label": "s22.text.082: 14.07 испытание ВМШ Итачи с Шуншином Шики: уверенное сопровождение на уровне дзёнина и S, частичная утрата непрерывного сопровождения на максимуме Нулевой ступени, ос",
+      "label": "s22.text.083: Шики подтвердил, что лишь слышал о технике Шисуи. Итачи вспомнил его боевую манеру, согласился прекратить скоростные пробы сегодня. Предложил отдельную пробу Аматэрас",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.082"
+        "s22.text.083"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 216,
+      "mention_count": 217,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-14T12:35:00",
-          "excerpt": "size=\"xs\">Среда, 14 июля 1287 года · 12:35</text> ### Страна Рек. Убежище Шики, медицинский кабинет Итачи снял верхнюю одежду и расположился на кушетке. Карин принесла журнал наблюдений за последние дни. Шики начал с оценки состояния сердечно-сосудистой и дыха",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.080"
         },
         {
           "at": "0010-07-14T12:42:00",
@@ -3107,15 +3100,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.082"
+        },
+        {
+          "at": "0010-07-14T12:50:00",
+          "excerpt": "### Страна Рек. Убежище Шики, тренировочный зал **Мугами Шики:** — Я о ней слышал, только и всего. Итачи задумчиво посмотрел на следы, оставленные ногами Шики в тонком слое пыли. **Итачи Учиха:** — Значит, вы с ним независимо пришли к похожему решению. Он прош",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.083"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.082",
-          "state": "Перенёс краткую скоростную зрительную пробу без боли и видимых повреждений, ВМШ выключен."
+          "seen": "s22.text.083",
+          "state": "ВМШ выключен, отдыхает на скамье, согласен прекратить скоростные пробы сегодня."
         },
         {
-          "state": "Перенёс краткую скоростную зрительную пробу без боли и видимых повреждений, ВМШ выключен."
+          "state": "ВМШ выключен, отдыхает на скамье, согласен прекратить скоростные пробы сегодня."
         }
       ],
       "sources": [
@@ -3123,7 +3123,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.082"
+        "s22.text.083"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4042,17 +4042,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.082",
-          "state": "Наблюдает тренировку, проверила пульс Итачи."
+          "seen": "s22.text.083",
+          "state": "У выхода из тренировочного зала с журналом; попросила обучение лабораторному контролю."
         },
         {
-          "state": "Наблюдает тренировку, проверила пульс Итачи."
+          "state": "У выхода из тренировочного зала с журналом; попросила обучение лабораторному контролю."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.082"
+        "s22.text.083"
       ]
     },
     "kase": {
@@ -4885,8 +4885,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4930,8 +4929,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s22.text.082"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -8896,8 +8894,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.082",
-        "s21.text.082"
+        "s22.text.083",
+        "s21.text.082",
+        "s22.text.082"
       ]
     },
     "place:1bbb671e33badb77": {
@@ -26281,8 +26280,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.082"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27250,5 +27248,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2266
+  "source_turns_indexed": 2267
 }
