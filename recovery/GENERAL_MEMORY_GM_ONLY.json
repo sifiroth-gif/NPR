@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.065",
+  "cursor": "s21.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.065:0": {
+    "canon:s21.text.066:0": {
       "aliases": [
-        "canon:s21.text.065:0",
-        "s21.text.065: исправлен ID Минаги в составе сцены на minagi_zen (s21.064 ошибочно minagi). Тело повторно проверено на остаточную чакру и заразность, активного воздействия нет; Доме"
+        "canon:s21.text.066:0",
+        "s21.text.066: Минаги согласился оставить метку до выплаты 4.06; Шики сам намерен убрать её после получения денег. Возврат домой 3.06, процедуры возобновлены, Карин передала журнал."
       ],
       "facts": [],
-      "id": "canon:s21.text.065:0",
+      "id": "canon:s21.text.066:0",
       "kind": "canon",
-      "label": "s21.text.065: исправлен ID Минаги в составе сцены на minagi_zen (s21.064 ошибочно minagi). Тело повторно проверено на остаточную чакру и заразность, активного воздействия нет; Доме",
+      "label": "s21.text.066: Минаги согласился оставить метку до выплаты 4.06; Шики сам намерен убрать её после получения денег. Возврат домой 3.06, процедуры возобновлены, Карин передала журнал.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.065"
+        "s21.text.066"
       ]
     },
     "captive_guard": {
@@ -3105,12 +3105,16 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.057",
+          "seen": "s21.text.066",
+          "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
+        },
+        {
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3289,11 +3293,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.057",
-          "turn": "s21.text.056"
+          "turn": "s21.text.066"
         }
       ],
       "sources": [
-        "s21.text.056"
+        "s21.text.066"
       ]
     },
     "iwashi": {
@@ -3521,7 +3525,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3529,13 +3533,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T18:25:00",
-          "excerpt": "ю сородичку. Коюки ответила ей коротким шипением, после чего вновь принялась рассматривать людей за столом. Джуго отложил палочки и немного отодвинулся, освобождая пространство рядом с Шики. Суйгецу с любопытством наблюдал за маленькой белой змеёй, заметно отл",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.052"
         },
         {
           "at": "0010-06-01T11:20:00",
@@ -3550,6 +3547,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.055"
+        },
+        {
+          "at": "0010-06-04T11:15:00",
+          "excerpt": "в в медицинском ниндзюцу не привёл к заметному регрессу достигнутых результатов. Карин передала также тетрадь Джуго. За время отсутствия Шики он продолжал упражнения по распознаванию изменений циркуляции природной энергии. --- <text color=\"secondary\" size=\"xs\"",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.066"
         }
       ],
       "projections": [
@@ -4008,12 +4012,13 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.056",
+          "seen": "s21.text.066",
           "state": "Продолжает согласованное наблюдение за Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "s21.text.066"
       ]
     },
     "kase": {
@@ -6150,7 +6155,7 @@
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -6158,13 +6163,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0010-05-25T17:21:00",
-          "excerpt": "появлением печати. Когда формула завершилась, он приблизился к колонне, но не стал прикасаться к ней. **Минаги Дзэн:** — Предупрежу служащих, чтобы оставили это место свободным. Возвращаясь в контору, ростовщик дважды проверил замок приёмного помещения. Затем ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.127"
         },
         {
           "at": "0010-06-03T14:01:00",
@@ -6179,26 +6177,27 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.065"
+        },
+        {
+          "at": "0010-06-04T11:15:00",
+          "excerpt": "и **Мугами Шики:** — Пока не убирайте метку. Завтра я её уберу после получения средств. До завтра. **Минаги Дзэн:** — Разумеется. До завтра, Мугами-сан. Шики активировал Хирайшин. ### Страна Рек. Убежище Шики Коюки обнаружила его возвращение первой. Белая змей",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.066"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s21.text.065",
-          "state": "Принял тело Гэнго, распорядился организовать опознание и подготовить наличные к 4.06 14:00.",
+          "seen": "s21.text.066",
+          "state": "Согласился сохранить метку до получения Шики выплаты.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
-          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
-        },
-        {
-          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Принял тело Гэнго, распорядился организовать опознание и подготовить наличные к 4.06 14:00.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json",
-        "s21.text.065"
+        "s21.text.066"
       ]
     },
     "minase": {
@@ -12329,9 +12328,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.065",
         "s20.text.126",
-        "s21.text.064"
+        "s21.text.064",
+        "s21.text.065"
       ]
     },
     "place:5a7d140d365f22ed": {
@@ -18327,6 +18326,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.066",
         "s20.text.055",
         "s20.text.076",
         "s20.text.077",
@@ -24314,7 +24314,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 200,
+      "mention_count": 201,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24322,13 +24322,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T15:20:00",
-          "excerpt": "Мастеру: что-то ужасное случилось с характером Сирамэ. По игре: в каком-то смысле во всех трёх качествах <text color=\"secondary\" size=\"xs\">Понедельник, 31 мая 1287 года · 15:20</text> ### Страна Рек. Убежище Шики. Кухня **Му",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.039"
         },
         {
           "at": "0010-05-31T18:24:00",
@@ -24343,19 +24336,33 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.052"
+        },
+        {
+          "at": "0010-06-04T11:15:00",
+          "excerpt": "ческого препарата. Динамика заболевания оставалась положительной. Закончив обследование, Шики обнаружил в коридоре Сирамэ. Взрослая белая змея вернулась из окрестностей старого святилища. **Сирамэ:** — Шики, мне нужно сообщить тебе кое-что о святилище. Старому",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.066"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.052",
-          "state": "Проверила нижние пещеры, сообщила об отсутствии замеченной опасности; намерена завтра посетить святилище.",
+          "seen": "s21.text.066",
+          "state": "Вернулась из окрестностей святилища, сообщила Шики о неудаче хранителя.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Вернулась из окрестностей святилища, сообщила Шики о неудаче хранителя.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s21.text.066"
       ]
     },
     "shiranami": {
@@ -26080,7 +26087,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 205,
+      "mention_count": 206,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26088,13 +26095,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-05-31T18:25:00",
-          "excerpt": "Тогда после процедур #призыв коюки# <text color=\"secondary\" size=\"xs\">Понедельник, 31 мая 1287 года · 18:25</text> ### Страна Рек. Убежище Шики. Кухня **Мугами Шики:** — Тогда после процедур. **Саске Учиха:",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.052"
         },
         {
           "at": "0010-06-01T11:20:00",
@@ -26109,6 +26109,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.056"
+        },
+        {
+          "at": "0010-06-04T11:15:00",
+          "excerpt": "и Дзэн:** — Разумеется. До завтра, Мугами-сан. Шики активировал Хирайшин. ### Страна Рек. Убежище Шики Коюки обнаружила его возвращение первой. Белая змейка появилась из-под кресла и поспешила навстречу. **Коюки:** — Уже вернулся? А я думала, тебя дольше не бу",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.066"
         }
       ],
       "projections": [
@@ -26604,7 +26611,7 @@
     },
     {
       "from": "itachi_treatment_protocol_s20",
-      "source": "s21.text.056",
+      "source": "s21.text.066",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26744,5 +26751,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2167
+  "source_turns_indexed": 2168
 }
