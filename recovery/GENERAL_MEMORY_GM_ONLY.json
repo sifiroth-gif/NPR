@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.066",
+  "cursor": "s21.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.066:0": {
+    "canon:s21.text.067:0": {
       "aliases": [
-        "canon:s21.text.066:0",
-        "s21.text.066: Минаги согласился оставить метку до выплаты 4.06; Шики сам намерен убрать её после получения денег. Возврат домой 3.06, процедуры возобновлены, Карин передала журнал."
+        "canon:s21.text.067:0",
+        "s21.text.067: Шики с Сирамэ в экипировке добрался до святилища ускоренным путём за 50 минут, 8 рывков Шуншина (6 фактических ед., оценка ведущего). Хранитель сообщил о частичном сп"
       ],
       "facts": [],
-      "id": "canon:s21.text.066:0",
+      "id": "canon:s21.text.067:0",
       "kind": "canon",
-      "label": "s21.text.066: Минаги согласился оставить метку до выплаты 4.06; Шики сам намерен убрать её после получения денег. Возврат домой 3.06, процедуры возобновлены, Карин передала журнал.",
+      "label": "s21.text.067: Шики с Сирамэ в экипировке добрался до святилища ускоренным путём за 50 минут, 8 рывков Шуншина (6 фактических ед., оценка ведущего). Хранитель сообщил о частичном сп",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.066"
+        "s21.text.067"
       ]
     },
     "captive_guard": {
@@ -3107,14 +3107,10 @@
         {
           "seen": "s21.text.066",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
-        },
-        {
-          "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4017,8 +4013,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s21.text.066"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -6148,8 +6143,7 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн",
-        "minagi_zen"
+        "Минаги Дзэн"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -6196,8 +6190,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json",
-        "s21.text.066"
+        "recovery/cast/minagi_zen.json"
       ]
     },
     "minase": {
@@ -18326,7 +18319,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.066",
         "s20.text.055",
         "s20.text.076",
         "s20.text.077",
@@ -18338,7 +18330,8 @@
         "s20.text.135",
         "s20.text.136",
         "s20.text.137",
-        "s21.text.055"
+        "s21.text.055",
+        "s21.text.066"
       ]
     },
     "place:c0ebd8ab930e175d": {
@@ -20466,6 +20459,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s21.text.067",
         "s20.text.158",
         "s20.text.159",
         "s20.text.160",
@@ -24314,7 +24308,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 201,
+      "mention_count": 202,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24322,13 +24316,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T18:24:00",
-          "excerpt": "гда он потянулся за второй порцией раньше Джуго. Последний спокойно разделил оставшиеся куски между ними. К концу ужина появилась Сирамэ. **Сирамэ:** — Шики, я осмотрела нижние пещеры. Всё спокойно. Завтра хочу вернуться к старому святилищу. Мне интересно, изм",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.051"
         },
         {
           "at": "0010-05-31T18:25:00",
@@ -24343,26 +24330,33 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.066"
+        },
+        {
+          "at": "0010-06-04T12:05:00",
+          "excerpt": "Пойдем Сирамэ поговорим с хранителем и йигом только двигаться надо быстро, потому давай ка ты поедешь на мне #одеваюсь и в святилище, шуншином# <text color=\"secondary\" size=\"xs\">Пятница,",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.067"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.066",
-          "state": "Вернулась из окрестностей святилища, сообщила Шики о неудаче хранителя.",
+          "seen": "s21.text.067",
+          "state": "Сопроводила Шики к святилищу, указала место исчезнувших кладок.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Вернулась из окрестностей святилища, сообщила Шики о неудаче хранителя.",
+          "state": "Сопроводила Шики к святилищу, указала место исчезнувших кладок.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s21.text.066"
+        "s21.text.067"
       ]
     },
     "shiranami": {
@@ -24469,7 +24463,8 @@
     "shrine_dweller_s20": {
       "aliases": [
         "shrine dweller s20",
-        "Безымянный обитатель святилища"
+        "Безымянный обитатель святилища",
+        "shrine_dweller_s20"
       ],
       "facts": [],
       "id": "shrine_dweller_s20",
@@ -24479,12 +24474,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s21.text.010",
-          "state": "Сел у нижней лестницы, предложил встречу с Отцом и постучал по стене."
+          "seen": "s21.text.067",
+          "state": "Сообщил о новых приходах людей, частичном спасении кладок и возвращении Йига, разрешил войти."
+        },
+        {
+          "state": "Сообщил о новых приходах людей, частичном спасении кладок и возвращении Йига, разрешил войти."
         }
       ],
       "sources": [
-        "recovery/cast/shrine_dweller_s20.json"
+        "recovery/cast/shrine_dweller_s20.json",
+        "recovery/HOT.json",
+        "s21.text.067"
       ]
     },
     "shrine_elder_visitor_s20": {
@@ -26751,5 +26751,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2168
+  "source_turns_indexed": 2169
 }
