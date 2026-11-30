@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.077",
+  "cursor": "s22.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.077:0": {
+    "canon:s22.text.078:0": {
       "aliases": [
-        "canon:s22.text.077:0",
-        "s22.text.077: Шики выполнил оговорённое с Кисамэ краткое предупреждение по трём индивидуальным каналам: «мне доподлинно известно, что член Акацуки идёт в Страну Молний. Дополнитель"
+        "canon:s22.text.078:0",
+        "s22.text.078: Шики пояснил Итачи, что сообщение о движении члена Акацуки было заранее согласовано с Кисамэ; Саске подтвердил. Итачи решил написать бывшему напарнику, не склоняя его"
       ],
       "facts": [],
-      "id": "canon:s22.text.077:0",
+      "id": "canon:s22.text.078:0",
       "kind": "canon",
-      "label": "s22.text.077: Шики выполнил оговорённое с Кисамэ краткое предупреждение по трём индивидуальным каналам: «мне доподлинно известно, что член Акацуки идёт в Страну Молний. Дополнитель",
+      "label": "s22.text.078: Шики пояснил Итачи, что сообщение о движении члена Акацуки было заранее согласовано с Кисамэ; Саске подтвердил. Итачи решил написать бывшему напарнику, не склоняя его",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.077"
+        "s22.text.078"
       ]
     },
     "captive_guard": {
@@ -2072,8 +2072,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s22.text.077"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3079,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 211,
+      "mention_count": 212,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3087,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-13T07:47:00",
-          "excerpt": "мэ Хошигаки:** — Здесь адрес посредника в Стране Горячих Источников. Через него можно оставить для меня сообщение. Если Итачи-сан захочет встретиться, воспользуйтесь им. Мечник поднялся. Отряхнул влажные полы плаща и перебросил Самэхаду через плечо. Его движен",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.075"
         },
         {
           "at": "0010-07-13T07:48:00",
@@ -3108,15 +3100,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.077"
+        },
+        {
+          "at": "0010-07-13T07:55:00",
+          "excerpt": "ики Шики улыбнулся. **Мугами Шики:** — О сообщении мы договорились. Кисамэ знал, что я его отправлю. Итачи удивлённо посмотрел на Саске. **Итачи Учиха:** — И не попытался воспрепятствовать? **Саске Учиха:** — Нет. Сказал, что это уже его проблема, если в Облак",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.077",
-          "state": "В гостиной, прочёл адресную записку, выслушал основную часть рассказа Саске, размышляет о встрече и прошлом напарнике."
+          "seen": "s22.text.078",
+          "state": "В гостиной, достал бумагу для письма Кисамэ; пока не написал."
         },
         {
-          "state": "В гостиной, прочёл адресную записку, выслушал основную часть рассказа Саске, размышляет о встрече и прошлом напарнике."
+          "state": "В гостиной, достал бумагу для письма Кисамэ; пока не написал."
         }
       ],
       "sources": [
@@ -3124,7 +3123,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.077"
+        "s22.text.078"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4043,7 +4042,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.077",
+          "seen": "s22.text.078",
           "state": "В гостиной убежища, принесла воду и еду Саске."
         },
         {
@@ -4052,8 +4051,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s22.text.077"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -4886,8 +4884,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4931,8 +4928,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s22.text.077"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -20126,7 +20122,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.077",
+        "s22.text.078",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20141,7 +20137,8 @@
         "s22.text.043",
         "s22.text.044",
         "s22.text.045",
-        "s22.text.046"
+        "s22.text.046",
+        "s22.text.077"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23860,17 +23857,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.077",
-          "state": "Сидит напротив Итачи, передал записку и основную часть рассказа о встрече."
+          "seen": "s22.text.078",
+          "state": "Завтракает, подтвердил договорённость с Кисамэ и самостоятельно потребовал от брата не путешествовать одному до окончания лечения."
         },
         {
-          "state": "Сидит напротив Итачи, передал записку и основную часть рассказа о встрече."
+          "state": "Завтракает, подтвердил договорённость с Кисамэ и самостоятельно потребовал от брата не путешествовать одному до окончания лечения."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.077"
+        "s22.text.078"
       ]
     },
     "sayu": {
@@ -26261,8 +26258,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.077"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27223,5 +27219,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2261
+  "source_turns_indexed": 2262
 }
