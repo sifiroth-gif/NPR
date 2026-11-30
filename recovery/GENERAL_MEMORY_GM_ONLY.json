@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.006",
+  "cursor": "s22.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3124,8 +3124,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s22.text.006"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -4063,7 +4062,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.006",
+          "seen": "s22.text.007",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -4073,7 +4072,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.006"
+        "s22.text.007"
       ]
     },
     "kase": {
@@ -13641,7 +13640,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.006",
+        "s22.text.007",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -24458,7 +24457,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 217,
+      "mention_count": 218,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24466,13 +24465,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-06-09T08:00:00",
-          "excerpt": "мг. Реконструкция жизнеспособных тканей продолжилась. Джуго систематизировал дневниковые записи. Коюки и Сирамэ всё чаще обращались к Шики на змеином языке. К 7 июня он уже мог поддерживать несложные повседневные разговоры без постоянного перевода. ### 7 июня.",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.084"
         },
         {
           "at": "0010-06-09T08:15:00",
@@ -24487,12 +24479,19 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.006"
+        },
+        {
+          "at": "0010-06-09T08:19:00",
+          "excerpt": "ние воды под полом, чакровая сеть Карин, неоднородная структура тела Суйгецу, медленное сокращение мышц Сирамэ. За пределами убежища различались корни деревьев, подземные полости и мелкие живые существа. Но с удалёнными метками всё оказалось сложнее. Шики мог ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.007"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.006",
+          "seen": "s22.text.007",
           "state": "Пришла на кухню, доложила о провале распределения дежурств, отдыхает у стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24506,7 +24505,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s22.text.006"
+        "s22.text.007"
       ]
     },
     "shiranami": {
@@ -25058,7 +25057,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.006",
+          "seen": "s22.text.007",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -25068,7 +25067,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s22.text.006"
+        "s22.text.007"
       ]
     },
     "sumi": {
@@ -26829,5 +26828,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2192
+  "source_turns_indexed": 2193
 }
