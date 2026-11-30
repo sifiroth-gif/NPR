@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.043",
+  "cursor": "s21.text.044",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s21.text.043:0": {
+    "canon:s21.text.044:0": {
       "aliases": [
-        "canon:s21.text.043:0",
-        "s21.text.043: предыдущий подтверждённый эпизод голода и приёма мяса — s18.text.134, 16.05.1287 12:32, мастерская Канкуро. Новый голод возник 31.05 около 15:27–15:36, интервал около"
+        "canon:s21.text.044:0",
+        "s21.text.044: Шики съел омлет из двух яиц, чувство голода исчезло. Снова в полной штатной экипировке: маска, капюшон, котэ, Суми и сумки при нём. Намерен приобрести дополнительные "
       ],
       "facts": [],
-      "id": "canon:s21.text.043:0",
+      "id": "canon:s21.text.044:0",
       "kind": "canon",
-      "label": "s21.text.043: предыдущий подтверждённый эпизод голода и приёма мяса — s18.text.134, 16.05.1287 12:32, мастерская Канкуро. Новый голод возник 31.05 около 15:27–15:36, интервал около",
+      "label": "s21.text.044: Шики съел омлет из двух яиц, чувство голода исчезло. Снова в полной штатной экипировке: маска, капюшон, котэ, Суми и сумки при нём. Намерен приобрести дополнительные ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.043"
+        "s21.text.044"
       ]
     },
     "captive_guard": {
@@ -3020,14 +3020,10 @@
         {
           "seen": "s21.text.043",
           "state": "Предложил готовить для гостей, достал чашки; сохраняет умеренный покой."
-        },
-        {
-          "state": "Предложил готовить для гостей, достал чашки; сохраняет умеренный покой."
         }
       ],
       "sources": [
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3438,7 +3434,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3446,13 +3442,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-05-31T15:27:00",
-          "excerpt": "шу у него и у жаб про тебя. У змей, как я говорил, своя методика обучения, и она крайне небезопасна. **Джуго:** — Спасибо. Я пока продолжу упражнения с Карин. **Суйгецу Ходзуки:** — Джирайя? Ещё один из саннинов? У тебя действительно интересный круг знакомств.",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.041"
         },
         {
           "at": "0010-05-31T15:36:00",
@@ -3467,17 +3456,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.043"
+        },
+        {
+          "at": "0010-05-31T15:51:00",
+          "excerpt": "на ножнах Суми. **Суйгецу Ходзуки:** — Ты тоже собираешься на рынок? Из свободной комнаты неподалёку вышел Джуго. Он оставил там большую часть своих вещей, взяв с собой только журнал. **Джуго:** — Суйгецу, принеси ещё несколько чистых тетрадей, пожалуйста. Меч",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.044"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.043",
-          "state": "Собрал вещи и ушёл выбирать свободную комнату."
+          "seen": "s21.text.044",
+          "state": "Оставил вещи в выбранной свободной комнате, попросил Суйгецу купить тетради."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
-        "s21.text.043"
+        "s21.text.044"
       ]
     },
     "kabuto": {
@@ -3928,15 +3924,10 @@
         {
           "seen": "s21.text.043",
           "state": "Передала список Суйгецу, расслышала подсчёт интервала голода."
-        },
-        {
-          "state": "Передала список Суйгецу, расслышала подсчёт интервала голода."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s21.text.043"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -13444,7 +13435,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.043",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -13467,7 +13457,8 @@
         "s21.text.015",
         "s21.text.016",
         "s21.text.017",
-        "s21.text.018"
+        "s21.text.018",
+        "s21.text.019"
       ]
     },
     "place:6f129332a8747c06": {
@@ -21388,6 +21379,24 @@
         "s18.text.118"
       ]
     },
+    "place:fa2e8bd6550f256e": {
+      "aliases": [
+        "place:fa2e8bd6550f256e",
+        "Страна Рек, убежище Шики, у входа",
+        "Страна Рек",
+        "убежище Шики"
+      ],
+      "facts": [],
+      "id": "place:fa2e8bd6550f256e",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, у входа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.044"
+      ]
+    },
     "place:fa780cef00ddd296": {
       "aliases": [
         "place:fa780cef00ddd296",
@@ -23093,14 +23102,10 @@
         {
           "seen": "s21.text.043",
           "state": "Получил разрешение остаться, принял чашку от Итачи."
-        },
-        {
-          "state": "Получил разрешение остаться, принял чашку от Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sasuke_comm_plate_s20": {
@@ -24687,7 +24692,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24695,13 +24700,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T15:27:00",
-          "excerpt": "тодика обучения, и она крайне небезопасна. **Джуго:** — Спасибо. Я пока продолжу упражнения с Карин. **Суйгецу Ходзуки:** — Джирайя? Ещё один из саннинов? У тебя действительно интересный круг знакомств. Карин развернула журнал к Суйгецу и принялась объяснять, ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.041"
         },
         {
           "at": "0010-05-31T15:36:00",
@@ -24716,21 +24714,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.043"
+        },
+        {
+          "at": "0010-05-31T15:51:00",
+          "excerpt": "исчезло. **Мугами Шики:** — Ладно, пойдём. Нужно будет купить ещё печатей, чтобы у вас были ключи. **Суйгецу Ходзуки:** — Удобно. Значит, сможем возвращаться самостоятельно. Пока Шики находился в своей комнате, Суйгецу убрал список покупок в сумку и закрепил К",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.044"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.043",
-          "state": "Получил направление к северному рынку, список и вклад Саске; ждёт показа входа."
+          "seen": "s21.text.044",
+          "state": "Собрал деньги и список, взял Кубикирибочо, пришёл с Шики к входу."
         },
         {
-          "state": "Получил направление к северному рынку, список и вклад Саске; ждёт показа входа."
+          "state": "Собрал деньги и список, взял Кубикирибочо, пришёл с Шики к входу."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.043"
+        "s21.text.044"
       ]
     },
     "sumi": {
@@ -26511,5 +26516,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2145
+  "source_turns_indexed": 2146
 }
