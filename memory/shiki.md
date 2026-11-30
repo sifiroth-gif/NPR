@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 567.59
-- at: 0010-05-31T13:46:00
+- value: 567.76
+- at: 0010-05-31T13:47:00
 - state: готов
 - why: 
 - last: turn: s21.text.023; spent: 3.75; what: Суйтон: Мидзудэппо но дзюцу — выстрел по тренировочной мишени

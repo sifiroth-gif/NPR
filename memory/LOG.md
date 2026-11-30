@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.024: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s21.text.023: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), поправки игрока: 1
 - s21.text.022: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s21.text.021: Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s20.text.149: Кирисава Сэйна (`npc/seina`)
 - s20.text.148: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s20.text.147: Кирисава Сэйна (`npc/seina`), Итачи Учиха (`npc/itachi`)
-- s20.text.146: Кирисава Сэйна (`npc/seina`)
