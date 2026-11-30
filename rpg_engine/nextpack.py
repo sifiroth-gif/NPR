@@ -25,7 +25,8 @@ RULE = ("Сводка не заменяет источник. memory/ — при
         "Закрытие сессии: recovery/SESSION_CLOSE.json {\"close\": true}, отчёт SESSION_CLOSE_REPORT.md. "
         "echo — доступное Шики событие из прошлого. Известный ID — архив; иначе recovery/RECALL.json {\"q\": [\"вопрос\"]}, ответ NEXT.recall.")
 SOURCE_PRIORITY = ("Прямая поправка > первоисточник с поздними изменениями > канон > карточка > HOT/NEXT/GM_BRIEF. "
-                   "Перед значимым изменяемым фактом проверь последний меняющий ход. Пустая сводка не отменяет факт.")
+                   "state_snapshot — снимок, current_facts — источниковые переходы. Для одежды, вещей, статуса, ран, знаний проверь последнее изменение; " 
+                   "не возвращай утраченные признаки из исходного канона. Пустая сводка не отменяет факт.")
 
 
 def _short(text, limit=FIELD):
@@ -283,8 +284,21 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         if knows:   # знакомство до сессии и сведения о Шики (acquaint.view): чего NPC не знает — не говорит
             entry["knows"] = knows
         who = ((extra or {}).get("knows") or {}).get(f"{key}#who")
-        if who:     # канонический человек 1287 года: кто он сейчас и каков (ref/FOES.json)
+        if who:     # исходный канон; не актуальная одежда/принадлежность
             entry["who"] = who
+        card = (hot.get("cast") or {}).get(key) or {}
+        since = card.get("since") or {}
+        state = {}
+        for field in ("state", "body", "stance", "look", "facts"):
+            if card.get(field) is not None:
+                state[field] = {"value": card[field],
+                                "source": since.get(field) or card.get("first"),
+                                "rule": "сверить последнее изменяющее событие"}
+        if state:
+            entry["state_snapshot"] = state
+        current = ((extra or {}).get("current_facts") or {}).get(key)
+        if current:
+            entry["current_facts"] = current
         gap = ((extra or {}).get("gap") or {}).get(key)
         if gap:     # давний знакомый вернулся после разлуки (drama.gaps): прожитое время видно
             entry["gap"] = gap
