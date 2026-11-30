@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.055: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Джуго (`npc/jugo`), вещь `itachi_treatment_protocol_s20`, план сюжета, поправки игрока: 1
 - s21.text.054: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s21.text.053: Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), вещь `itachi_medicine_s20`, вещь `itachi_induction_meds_s20`, вещь `itachi_lab_results_s20`, вещь `itachi_treatment_protocol_s20`, поправки игрока: 1
 - s21.text.052: Саске Учиха (`npc/sasuke`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.180: Аода (`npc/aoda`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s20.text.179: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `treprostinil_order_s20`
 - s20.text.178: Мицу (`npc/mitsu`), Итачи Учиха (`npc/itachi`), Кирисава Сэйна (`npc/seina`), вещь `treprostinil_order_s20`, вещь `shiki_minagi_marker_s20`, поправки игрока: 1
-- s20.text.177: Мицу (`npc/mitsu`), Хару (сын Мицу) (`npc/haru_rivers_child_s20`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), Цунадэ (`npc/tsunade`), Сирамэ (`npc/shirame`), вещь `cash_1184`, вещь `haru_travel_funds_s20`, поправки игрока: 1
