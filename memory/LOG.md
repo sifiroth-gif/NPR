@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s22.text.070: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), вещь `shiki_cigarette_pack`, поправки игрока: 1
 - s22.text.069: Кисамэ Хошигаки (`npc/kisame`), вещь `shiki_cigarette_pack`, поправки игрока: 1
 - s22.text.068: Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s22.text.067: Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s22.text.013: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s22.text.012: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`), поправки игрока: 1
 - s22.text.011: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
-- s22.text.010: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
