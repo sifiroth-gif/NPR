@@ -115,12 +115,19 @@ def build_for_state(hot, turns, state_dir):
     # Облик присутствующих — со страниц вики: ведущему не нужно отдельно читать SCENE.md.
     for actor, node in (result.get("present_npcs") or {}).items():
         page = Path(state_dir) / "memory/npc" / f"{actor}.md"
+        # Prefer the last recorded live appearance. The wiki also contains
+        # historical costumes and roster facts, not an authoritative snapshot.
+        live_look = ((hot.get("cast") or {}).get(actor) or {}).get("look")
+        if isinstance(live_look, dict):
+            node["look"] = {key: _short(value, 260) for key, value in live_look.items()}
+        elif isinstance(live_look, str):
+            node["look"] = {"внешность": _short(live_look, 260)}
         if page.is_file():
             text = page.read_text(encoding="utf-8")
             for field in ("внешность", "возраст", "пол"):
                 match = re.search(rf"^- {field}: (.+?)(?: \[[^\]]*\])?$", text, re.M)
                 if match:
-                    node.setdefault("look", {})[field] = _short(match.group(1), 260)
+                    node.setdefault("look", {}).setdefault(field, _short(match.group(1), 260))
         if not (node.get("look") or {}).get("внешность"):
             node.setdefault("look", {})["внешность"] = f"не записан: опиши при первой возможности и внеси в d.cast.{actor}.look"
     # Редкое знание: кто владеет, кто слышал — до реплик, а не после.
