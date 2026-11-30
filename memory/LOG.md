@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s21.text.032: Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), поправки игрока: 1
 - s21.text.031: Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s21.text.030: Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
 - s21.text.029: Джуго (`npc/jugo`), Карин Узумаки (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s20.text.157: Асумага Тосэ (`npc/kusa_leader`), Отец ребёнка из ущелья (`npc/haru_rivers_father_s20`), вещь `aki_letter_s19`
 - s20.text.156: Мугами Акихиро (`npc/akihiro`), Асумага Тосэ (`npc/kusa_leader`), поправки игрока: 1
 - s20.text.155: Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Мицу (`npc/mitsu`)
-- s20.text.154: Кирисава Сэйна (`npc/seina`)
