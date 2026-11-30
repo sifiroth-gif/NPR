@@ -1815,8 +1815,13 @@ def _knows(state_dir, hot, met, entries, seed):
             _ref, card = fight.canon_card(key, {"name": ((hot.get("cast") or {}).get(key) or {}).get("name")})
             if card and (card.get("now") or card.get("character")):
                 # Канонический человек 1287 года, а не карточка экзамена 1283 (s11.text.073: Наруто ждал приглашения).
-                out[f"{key}#who"] = "; ".join(x for x in (card.get("now") and f"исходный канон (не текущее состояние): {card['now']}",
-                                                          card.get("character") and f"характер: {card['character']}") if x)
+                observed = (hot.get("cast") or {}).get(key) or {}
+                # Never reintroduce a superseded initial status into a live
+                # actor profile. Its historical version remains in FOES/wiki.
+                baseline = card.get("now") if not (observed.get("since") or {}).get("facts.affiliation") else None
+                out[f"{key}#who"] = "; ".join(x for x in (
+                    baseline and f"исходный канон (не текущее состояние): {baseline}",
+                    card.get("character") and f"характер: {card['character']}") if x)
         except Exception as exc:   # производное: сбой не останавливает свёртку
             hot.setdefault("_checks", []).append({"turn": (hot.get("cursor") or {}).get("id"), "kind": "memory",
                                                   "text": f"knows {key}: {type(exc).__name__}: {exc}"})
