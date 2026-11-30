@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.035",
+  "cursor": "s21.text.036",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -13418,7 +13418,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.035",
+        "s21.text.036",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -24096,7 +24096,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -24104,13 +24104,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-05-31T13:45:00",
-          "excerpt": "нно нужна. **Мугами Шики:** — Пойдёмте. Суйгецу и Джуго последовали за Шики. Карин осталась на кухне, а Сирамэ направилась в сторону жилых помещений. На тренировочной площадке Суйгецу выбрал свободный участок, перед которым возвышалась каменная стена. Он остан",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.022"
         },
         {
           "at": "0010-05-31T15:06:00",
@@ -24125,12 +24118,19 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.035"
+        },
+        {
+          "at": "0010-05-31T15:12:00",
+          "excerpt": "о рот приоткрылся, словно он собирался произнести очередную шутку, однако на этот раз ничего не последовало. Сирамэ переползла к ножке стола. Подняв голову над полом, она спокойно наблюдала за собеседниками. **Суйгецу Ходзуки:** — Подожди… Ты ведь врач. Он про",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.036"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s21.text.035",
+          "seen": "s21.text.036",
           "state": "На кухне у дальней стены.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24143,8 +24143,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s21.text.035"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -24664,7 +24663,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24672,13 +24671,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T14:55:00",
-          "excerpt": ". За дверью послышались шаги. Суйгецу заглянул в лечебное помещение, придерживая Кубикирибочо за рукоять. **Суйгецу Ходзуки:** — Вы тут надолго? Шики, я всё ещё рассчитываю увидеть твои техники. Карин молча показала ему карандашом на дверь. Суйгецу закатил гла",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.029"
         },
         {
           "at": "0010-05-31T15:06:00",
@@ -24693,21 +24685,28 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.035"
+        },
+        {
+          "at": "0010-05-31T15:12:00",
+          "excerpt": "довало. Сирамэ переползла к ножке стола. Подняв голову над полом, она спокойно наблюдала за собеседниками. **Суйгецу Ходзуки:** — Подожди… Ты ведь врач. Он произнёс это с какой-то неожиданной растерянностью. **Суйгецу Ходзуки:** — Ты используешь одни и те же з",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.036"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.035",
-          "state": "Заинтересовался свойствами Суми. Перестал настаивать на демонстрации, спросил об эффектах собственных техник Шики."
+          "seen": "s21.text.036",
+          "state": "Услышал о Шитоне и Бётоне, примерах поражения и масштабе сендзюцу; встревожен возможной уязвимостью гидратации."
         },
         {
-          "state": "Заинтересовался свойствами Суми. Перестал настаивать на демонстрации, спросил об эффектах собственных техник Шики."
+          "state": "Услышал о Шитоне и Бётоне, примерах поражения и масштабе сендзюцу; встревожен возможной уязвимостью гидратации."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.035"
+        "s21.text.036"
       ]
     },
     "sumi": {
@@ -26488,5 +26487,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2137
+  "source_turns_indexed": 2138
 }
