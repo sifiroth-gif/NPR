@@ -10,6 +10,7 @@
 - Немера (Невыписанная) · `npc/nemera` — 1 ход(ов)
 - Мужчина в куртке · `npc/root_field_jacket_man` — 1 ход(ов)
 - Мужчина с иглой · `npc/root_field_needle_man` — 1 ход(ов)
+- Возчик · `npc/vozchik` — 1 ход(ов)
 - Неизвестный наблюдатель за ивами · `npc/willow_observer` — 1 ход(ов)
 
 ## Ходы
