@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.094",
+  "cursor": "s22.text.095",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.094:0": {
+    "canon:s22.text.095:0": {
       "aliases": [
-        "canon:s22.text.094:0",
-        "s22.text.094: Шики успешно вернулся Хирайшином к физической метке убежища (25 базовых, 6,25 фактических единиц чакры). Саске и Итачи намерены 20.07 осмотреть дом в щадящем темпе, п"
+        "canon:s22.text.095:0",
+        "s22.text.095: 19.07 Шики подтвердил наличие ключей у братьев и согласие на поездку 20.07. Сверен протокол s22.033 без изменения схемы: преднизолон 15 мг до 24.07, 12,5 мг 25.07–7.0"
       ],
       "facts": [],
-      "id": "canon:s22.text.094:0",
+      "id": "canon:s22.text.095:0",
       "kind": "canon",
-      "label": "s22.text.094: Шики успешно вернулся Хирайшином к физической метке убежища (25 базовых, 6,25 фактических единиц чакры). Саске и Итачи намерены 20.07 осмотреть дом в щадящем темпе, п",
+      "label": "s22.text.095: 19.07 Шики подтвердил наличие ключей у братьев и согласие на поездку 20.07. Сверен протокол s22.033 без изменения схемы: преднизолон 15 мг до 24.07, 12,5 мг 25.07–7.0",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.094"
+        "s22.text.095"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 227,
+      "mention_count": 228,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-19T14:26:00",
-          "excerpt": "змеиного. Забыла? Коюки замерла с приподнятой головой. Несколько раз высунула язык, переводя взгляд с Итачи на Шики. **Коюки** *(на змеином):* — Ой… Привыкла с тобой разговаривать. Сирамэ издала короткое шипение, напоминавшее смешок. **Сирамэ:** — Провела неск",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.091"
         },
         {
           "at": "0010-07-19T14:27:00",
@@ -3107,22 +3100,30 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.094"
+        },
+        {
+          "at": "0010-07-19T15:55:00",
+          "excerpt": "с есть. Так, что там у нас на ближайший месяц… Шики развернул составленный 11 июля лечебный протокол. Итачи придвинул стул, а Карин принесла журнал медицинских наблюдений. ## План лечения с 19 июля по 19 августа 1287 года <card gap={3}> <title size=\"md\">Медика",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.095"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.094",
-          "state": "Согласился с планом, намерен осмотреть дом с братом."
+          "seen": "s22.text.095",
+          "state": "Ознакомился с календарём следующего месяца, продолжает согласованный режим."
         },
         {
-          "state": "Согласился с планом, намерен осмотреть дом с братом."
+          "state": "Ознакомился с календарём следующего месяца, продолжает согласованный режим."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.095"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4041,7 +4042,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.094",
+          "seen": "s22.text.095",
           "state": "Выполняет простые учебные лабораторные операции без постоянных подсказок, результаты требуют проверки Шики; спрашивает о будущем наблюдении Итачи."
         },
         {
@@ -4050,7 +4051,8 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.095"
       ]
     },
     "kase": {
@@ -16473,13 +16475,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.094",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
         "s21.text.077",
         "s22.text.084",
-        "s22.text.085"
+        "s22.text.085",
+        "s22.text.094"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -20171,6 +20173,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.095",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20193,8 +20196,7 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091",
-        "s22.text.092"
+        "s22.text.091"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -23914,7 +23916,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.094",
+          "seen": "s22.text.095",
           "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
         },
         {
@@ -23923,8 +23925,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s22.text.094"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -24888,7 +24889,7 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.094",
+          "seen": "s22.text.095",
           "state": "В гостиной, на человеческом спросила Карин об анатомии змей.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -24901,8 +24902,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s22.text.094"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -26701,7 +26701,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.094",
+          "seen": "s22.text.095",
           "state": "Осталась в убежище по собственному выбору."
         },
         {
@@ -27294,5 +27294,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2278
+  "source_turns_indexed": 2279
 }
