@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.097",
+  "cursor": "s22.text.098",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.097:0": {
+    "canon:s22.text.098:0": {
       "aliases": [
-        "canon:s22.text.097:0",
-        "s22.text.097: 19.07 Шики объявил маршрут на гору Мьёбоку и пригласил Коюки, предупредил о быстром движении; она согласилась и держится под пелериной. Карин согласилась обучаться по"
+        "canon:s22.text.098:0",
+        "s22.text.098: Саске через коммуникатор (пластина Карин передана ему для разговора) разрешил Шики сообщить Наруто: Саске жив, больше не служит Орочимару, действует по собственной во"
       ],
       "facts": [],
-      "id": "canon:s22.text.097:0",
+      "id": "canon:s22.text.098:0",
       "kind": "canon",
-      "label": "s22.text.097: 19.07 Шики объявил маршрут на гору Мьёбоку и пригласил Коюки, предупредил о быстром движении; она согласилась и держится под пелериной. Карин согласилась обучаться по",
+      "label": "s22.text.098: Саске через коммуникатор (пластина Карин передана ему для разговора) разрешил Шики сообщить Наруто: Саске жив, больше не служит Орочимару, действует по собственной во",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.097"
+        "s22.text.098"
       ]
     },
     "captive_guard": {
@@ -3078,7 +3078,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 230,
+      "mention_count": 231,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3086,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-19T15:55:00",
-          "excerpt": "с есть. Так, что там у нас на ближайший месяц… Шики развернул составленный 11 июля лечебный протокол. Итачи придвинул стул, а Карин принесла журнал медицинских наблюдений. ## План лечения с 19 июля по 19 августа 1287 года <card gap={3}> <title size=\"md\">Медика",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.095"
         },
         {
           "at": "0010-07-19T17:40:00",
@@ -3107,6 +3100,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.097"
+        },
+        {
+          "at": "0010-07-20T07:15:00",
+          "excerpt": "воле. Можешь сказать, что мы виделись. После этих слов Саске сделал небольшую паузу. **Саске Учиха:** — Но об Итачи, нашем местонахождении и обстоятельствах гибели клана пока ничего не рассказывай. Особенно при Джирайе. Ветер постепенно рассеивал туман. Сангэн",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.098"
         }
       ],
       "projections": [
@@ -4042,8 +4042,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s22.text.097"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -7114,7 +7113,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 278,
+      "mention_count": 279,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7122,13 +7121,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-07-11T13:20:00",
-          "excerpt": "узу. **Сирамэ:** — Кабуто Якуши. Коюки перестала упражняться. **Сирамэ:** — Он пришёл один. Не от имени Орочимару. Более того, когда его спросили о наставнике, он потребовал больше не называть его учеником Орочимару. Белая змея переместилась ближе. Свет проник",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.034"
         },
         {
           "at": "0010-07-11T13:21:00",
@@ -7143,6 +7135,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.039"
+        },
+        {
+          "at": "0010-07-20T07:15:00",
+          "excerpt": ":** — Этот идиот всё ещё меня ищет? Он тяжело вздохнул. **Саске Учиха:** — Скажи, что я жив, больше не служу Орочимару и действую по собственной воле. Можешь сказать, что мы виделись. После этих слов Саске сделал небольшую паузу. **Саске Учиха:** — Но об Итачи",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.098"
         }
       ],
       "projections": [
@@ -20532,6 +20531,25 @@
         "s09.text.063"
       ]
     },
+    "place:de2b0386ca1771de": {
+      "aliases": [
+        "place:de2b0386ca1771de",
+        "Страна Огня, лесистые предгорья, путь к Мьёбоку",
+        "Страна Огня",
+        "лесистые предгорья",
+        "путь к Мьёбоку"
+      ],
+      "facts": [],
+      "id": "place:de2b0386ca1771de",
+      "kind": "place",
+      "label": "Страна Огня, лесистые предгорья, путь к Мьёбоку",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.098"
+      ]
+    },
     "place:df5260497ad077e2": {
       "aliases": [
         "place:df5260497ad077e2",
@@ -23926,12 +23944,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.096",
+          "seen": "s22.text.098",
           "state": "Вернулся в убежище. Письмо оставил посреднику, ответа нет. Привёз план подходящего дома и напоминание о плате Минаги."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s22.text.098"
       ]
     },
     "sayu": {
@@ -26669,7 +26688,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 236,
+      "mention_count": 237,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26677,13 +26696,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-07-19T15:51:00",
-          "excerpt": "азделение потоков крови. **Сирамэ:** — Значит, тебе придётся изучать нас отдельно? **Карин:** — Похоже на то. Коюки первой заметила возвращение Шики. Она оставила лежавшую возле кресла сброшенную змеиную кожу и поспешила к нему. **Коюки:** — Быстро ты! Саске п",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.094"
         },
         {
           "at": "0010-07-19T17:40:00",
@@ -26698,21 +26710,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.097"
+        },
+        {
+          "at": "0010-07-20T07:15:00",
+          "excerpt": "льную часть пути. Утренний туман ещё лежал в низинах, тогда как вершины деревьев уже освещало солнце. Коюки выбралась из-под пелерины, расправила затёкшее тело и устроилась на плече Шики. Непривычно высокая скорость путешествия заставляла её большую часть врем",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.098"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.097",
-          "state": "Добровольно сопровождает Шики к Мьёбоку, держится под пелериной на шее."
+          "seen": "s22.text.098",
+          "state": "Сопровождает Шики, во время короткой остановки устроилась на плече."
         },
         {
-          "state": "Добровольно сопровождает Шики к Мьёбоку, держится под пелериной на шее."
+          "state": "Сопровождает Шики, во время короткой остановки устроилась на плече."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.097"
+        "s22.text.098"
       ]
     },
     "white_snake_sage": {
@@ -27296,5 +27315,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2281
+  "source_turns_indexed": 2282
 }
