@@ -3230,27 +3230,6 @@
         "recovery/cast/itachi_puppet.json"
       ]
     },
-    "itachi_remission_plan_s22": {
-      "aliases": [
-        "itachi remission plan s22",
-        "Письменный протокол поддержания ремиссии Итачи"
-      ],
-      "facts": [],
-      "id": "itachi_remission_plan_s22",
-      "kind": "item",
-      "label": "Письменный протокол поддержания ремиссии Итачи",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s22.text.040"
-        }
-      ],
-      "sources": [
-        "s22.text.040"
-      ]
-    },
     "itachi_rituximab_s20": {
       "aliases": [
         "itachi rituximab s20",
@@ -3271,28 +3250,6 @@
       ],
       "sources": [
         "s21.text.005"
-      ]
-    },
-    "itachi_shinobi_clothes_order_s21": {
-      "aliases": [
-        "itachi shinobi clothes order s21",
-        "Заказ усиленного комплекта одежды шиноби"
-      ],
-      "facts": [],
-      "id": "itachi_shinobi_clothes_order_s21",
-      "kind": "item",
-      "label": "Заказ усиленного комплекта одежды шиноби",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s21.text.083",
-          "turn": "s22.text.004"
-        }
-      ],
-      "sources": [
-        "s22.text.004"
       ]
     },
     "itachi_treatment_protocol_s20": {
@@ -5066,50 +5023,6 @@
       ],
       "sources": [
         "recovery/cast/kisame.json"
-      ]
-    },
-    "kisame_contact_note_s22": {
-      "aliases": [
-        "kisame contact note s22",
-        "Записка Кисамэ с адресом посредника"
-      ],
-      "facts": [],
-      "id": "kisame_contact_note_s22",
-      "kind": "item",
-      "label": "Записка Кисамэ с адресом посредника",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s22.text.075",
-          "turn": "s22.text.077"
-        }
-      ],
-      "sources": [
-        "s22.text.077"
-      ]
-    },
-    "kisame_letter_itachi_s22": {
-      "aliases": [
-        "kisame letter itachi s22",
-        "Запечатанное письмо Итачи Кисамэ"
-      ],
-      "facts": [],
-      "id": "kisame_letter_itachi_s22",
-      "kind": "item",
-      "label": "Запечатанное письмо Итачи Кисамэ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Посредник в Стране Горячих Источников",
-          "since": "s22.text.079",
-          "turn": "s22.text.089"
-        }
-      ],
-      "sources": [
-        "s22.text.089"
       ]
     },
     "konan": {
@@ -25292,27 +25205,6 @@
         "recovery/cast/shrine_elder_visitor_s20.json"
       ]
     },
-    "shrine_keeper_signal_coin_s22": {
-      "aliases": [
-        "shrine keeper signal coin s22",
-        "Монета с индивидуальной физической меткой Хирайшина Шики"
-      ],
-      "facts": [],
-      "id": "shrine_keeper_signal_coin_s22",
-      "kind": "item",
-      "label": "Монета с индивидуальной физической меткой Хирайшина Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shrine_dweller_s20",
-          "since": "s22.text.029"
-        }
-      ],
-      "sources": [
-        "s22.text.029"
-      ]
-    },
     "shrine_signal_marks_s21": {
       "aliases": [
         "shrine signal marks s21",
@@ -27495,45 +27387,10 @@
       "type": "held_by"
     },
     {
-      "from": "itachi_shinobi_clothes_order_s21",
-      "source": "s22.text.004",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
-      "from": "shrine_keeper_signal_coin_s22",
-      "source": "s22.text.029",
-      "status": "projected",
-      "to": "shrine_dweller_s20",
-      "type": "held_by"
-    },
-    {
-      "from": "itachi_remission_plan_s22",
-      "source": "s22.text.040",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
-      "from": "kisame_contact_note_s22",
-      "source": "s22.text.077",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
       "from": "sumi_sword",
       "source": "s22.text.076",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "kisame_letter_itachi_s22",
-      "source": "s22.text.089",
-      "status": "projected",
-      "to": "Посредник в Стране Горячих Источников",
       "type": "held_by"
     }
   ],
