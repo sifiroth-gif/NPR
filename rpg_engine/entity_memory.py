@@ -101,7 +101,7 @@ def _update(ledger, turn):
             if (fact.get("valid_from") and fact.get("valid_until") and
                     fact["valid_until"] <= fact["valid_from"]):
                 raise ValueError(f"entity {key}: invalid fact time window")
-            for field in ("certainty", "scope", "channel"):
+            for field in ("certainty", "scope", "channel", "narration_guard"):
                 if field in raw:
                     fact[field] = raw[field]
             current = next((old for old in card["facts"] if old["id"] == fact["id"]), None)
@@ -126,11 +126,22 @@ def rebuild(state_dir):
     root = Path(state_dir)
     seed = _json(root / SEED_PATH) or {"schema": SCHEMA, "entities": {}}
     ledger = _normalise(seed)
+    # The compact prose journal deliberately omits d. The authoritative
+    # structured history is archive/deltas (one accepted revision per turn).
+    # Retain legacy full journals as fallback, never replay a superseded revision.
     archive = root / "archive"
-    for file in sorted(archive.glob("session-*-turns.jsonl")) if archive.is_dir() else []:
-        for line in file.read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                _update(ledger, json.loads(line))
+    rows = {}
+    for pattern in ("session-*-turns.jsonl", "deltas/session-*.jsonl"):
+        for file in sorted(archive.glob(pattern)):
+            for line in file.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                row = json.loads(line)
+                if row.get("id") and isinstance(row.get("d"), dict):
+                    rows[row["id"]] = row
+    from .hot import turn_number
+    for row in sorted(rows.values(), key=lambda row: turn_number(row["id"])):
+        _update(ledger, row)
     target = root / LEDGER_PATH
     target.parent.mkdir(parents=True, exist_ok=True)
     body = json.dumps(ledger, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
@@ -166,6 +177,28 @@ def activate(ledger, *, scene=None, cursor=None, action="", limit=MAX_ACTIVATED)
     return {"schema": SCHEMA, "activated": results[:limit],
             "total_activated": len(results), "conflicts": ledger.get("conflicts", []),
             "rule": "Entity attributes are claims with sources, not prose suggestions."}
+
+
+def current_view(ledger, actors, at=None):
+    """Public, active source-backed facts for the ordinary NEXT read.
+    No secret facts, superseded values, expired windows or lexical candidates.
+    """
+    result = {}
+    for actor in actors:
+        card = ledger.get("entities", {}).get(actor, {})
+        facts = []
+        for fact in card.get("facts", []):
+            if fact.get("visibility") != "player_known" or fact.get("superseded_by"):
+                continue
+            if at and ((fact.get("valid_from") and fact["valid_from"] > at)
+                       or (fact.get("valid_until") and fact["valid_until"] <= at)):
+                continue
+            facts.append({k: fact[k] for k in ("id", "field", "value", "source",
+                          "valid_from", "valid_until", "narration_guard") if k in fact})
+        if facts:
+            result[actor] = {"label": card.get("label", actor),
+                             "aliases": card.get("aliases", []), "facts": facts}
+    return result
 
 
 def claim_errors(ledger, turn):
