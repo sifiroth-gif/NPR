@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.109",
+  "cursor": "s22.text.110",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.109:0": {
+    "canon:s22.text.110:0": {
       "aliases": [
-        "canon:s22.text.109:0",
-        "s22.text.109: Шики прямо объяснил, что контролирует свои изменения, воспринимает всё вокруг, но сознательное внимание фильтрует непрерывную сенсорную информацию Сангэнгана, подобно"
+        "canon:s22.text.110:0",
+        "s22.text.110: Прямое указание игрока — продолжать текущий чат и сессию до фактического уведомления интерфейса о необходимости нового чата; не повторять преждевременные предупрежден"
       ],
       "facts": [],
-      "id": "canon:s22.text.109:0",
+      "id": "canon:s22.text.110:0",
       "kind": "canon",
-      "label": "s22.text.109: Шики прямо объяснил, что контролирует свои изменения, воспринимает всё вокруг, но сознательное внимание фильтрует непрерывную сенсорную информацию Сангэнгана, подобно",
+      "label": "s22.text.110: Прямое указание игрока — продолжать текущий чат и сессию до фактического уведомления интерфейса о необходимости нового чата; не повторять преждевременные предупрежден",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.109"
+        "s22.text.110"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 52,
+      "mention_count": 53,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T10:29:00",
-          "excerpt": "<text color=\"secondary\" size=\"xs\">Вторник, 3 августа 1287 года · 10:21</text> ### Мьёбокудзан. Дом Фукасаку и Симы **Мугами Шики:** — Нет, Джирайя. Я назвал их Сангэнган. В прихожей Шики снял верхнюю одежду и аккуратно сложил вещи, освободив проход. **Мугами Ш",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.107"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "с его продолжительным поддержанием в бою. **Наруто Узумаки:** — Зато я теперь могу бросать Расенсюрикен! **Фукасаку:** — Можешь. Но тебе ещё предстоит научиться разумно расходовать силы. Наруто недовольно засопел и принялся за рис. *** <text color=\"secondary\" ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.109",
+          "seen": "s22.text.110",
           "state": "Проводил гостей к тренировочной площадке, предложил обед и комнату; услышал согласие организовать встречу с Джуго и благодарность Хакудзя."
         },
         {
@@ -2026,8 +2026,7 @@
       ],
       "sources": [
         "recovery/cast/fukasaku.json",
-        "recovery/HOT.json",
-        "s22.text.109"
+        "recovery/HOT.json"
       ]
     },
     "gaara": {
@@ -3412,7 +3411,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 168,
+      "mention_count": 169,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3420,13 +3419,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-03T10:29:00",
-          "excerpt": "ик, 3 августа 1287 года · 10:21</text> ### Мьёбокудзан. Дом Фукасаку и Симы **Мугами Шики:** — Нет, Джирайя. Я назвал их Сангэнган. В прихожей Шики снял верхнюю одежду и аккуратно сложил вещи, освободив проход. **Мугами Шики:** — Это единение Шарингана, Риннег",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.107"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -3441,11 +3433,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "* — Вот видишь, Наруто-тян. А ты всё нос воротишь. **Наруто Узумаки:** — Да при чём тут опять мой нос?! Джирайя едва сдержал смех. Коюки расположилась на подоконнике, подставив спину солнечным лучам. После охоты её тело заметно округлилось в средней части. Она",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.109",
+          "seen": "s22.text.110",
           "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
         },
         {
@@ -3454,8 +3453,7 @@
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
-        "recovery/HOT.json",
-        "s22.text.109"
+        "recovery/HOT.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -3560,7 +3558,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3568,13 +3566,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-03T10:00:00",
-          "excerpt": "ой мох. **Фукасаку:** — У нас есть способ извлекать избыточную природную энергию из тела ученика. Но если Джуго поглощает её непрерывно, это даст лишь временное облегчение. Придётся учить его поддерживать равновесие, а возможно, и ограничивать сам приток. Коюк",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.102"
         },
         {
           "at": "0010-08-03T10:12:00",
@@ -3589,6 +3580,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "аку:** — Располагайся, Шики-тян. Отдохни столько, сколько потребуется. А вечером обсудим, как мне лучше добраться до Джуго. Из гостиной послышался голос Джирайи, уже звавшего Наруто обратно на тренировочную площадку. **Ход Шики.** Шики пообедал. Джирайя и Фука",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
@@ -6859,7 +6857,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 80,
+      "mention_count": 81,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -6867,13 +6865,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-08-03T10:20:00",
-          "excerpt": "лись от знакомого ему Риннешарингана. **Джирайя:** — Погоди-ка… Когда это произошло? Наруто оглянулся. **Наруто Узумаки:** — А, ты про глаза? Они у него ещё перед нашим походом такими были! Джирайя не ответил ученику. Шики различил кратковременное напряжение м",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.106"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -6888,11 +6879,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "а с удовлетворением посмотрела на Наруто. **Сима:** — Вот видишь, Наруто-тян. А ты всё нос воротишь. **Наруто Узумаки:** — Да при чём тут опять мой нос?! Джирайя едва сдержал смех. Коюки расположилась на подоконнике, подставив спину солнечным лучам. После охот",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.109",
+          "seen": "s22.text.110",
           "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
         },
         {
@@ -6901,8 +6899,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s22.text.109"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -22162,10 +22159,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.109",
+        "s22.text.110",
         "s22.text.106",
         "s22.text.107",
-        "s22.text.108"
+        "s22.text.108",
+        "s22.text.109"
       ]
     },
     "place:f7e1db85d2269c5f": {
@@ -24821,7 +24819,7 @@
       "id": "shima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -24829,13 +24827,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T10:29:00",
-          "excerpt": "аруто, услышав упоминание Бьякугана, заинтересованно придвинулся ближе. Он уже собирался что-то спросить, но Сима сунула ему в руки стопку деревянных мисок и указала в сторону гостиной. **Сима:** — Помоги накрыть на стол. Глаза никуда не денутся. Коюки тем вре",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.107"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -24850,17 +24841,23 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "зиологической потребности в пище, Шики по-прежнему мог различать вкус и получать удовольствие от еды. Сима внимательно наблюдала за гостем. Убедившись, что тот спокойно ест приготовленное ею блюдо, она с удовлетворением посмотрела на Наруто. **Сима:** — Вот ви",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.109"
+          "seen": "s22.text.110"
         }
       ],
       "sources": [
         "recovery/cast/shima.json",
-        "recovery/HOT.json",
-        "s22.text.109"
+        "recovery/HOT.json"
       ]
     },
     "shima_food_s16": {
@@ -25232,7 +25229,7 @@
       "id": "sima",
       "kind": "npc",
       "label": "Сима",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -25240,13 +25237,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0010-08-03T10:29:00",
-          "excerpt": "аруто, услышав упоминание Бьякугана, заинтересованно придвинулся ближе. Он уже собирался что-то спросить, но Сима сунула ему в руки стопку деревянных мисок и указала в сторону гостиной. **Сима:** — Помоги накрыть на стол. Глаза никуда не денутся. Коюки тем вре",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.107"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -25261,6 +25251,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "зиологической потребности в пище, Шики по-прежнему мог различать вкус и получать удовольствие от еды. Сима внимательно наблюдала за гостем. Убедившись, что тот спокойно ест приготовленное ею блюдо, она с удовлетворением посмотрела на Наруто. **Сима:** — Вот ви",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
@@ -26765,7 +26762,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 247,
+      "mention_count": 248,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26773,13 +26770,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T10:29:00",
-          "excerpt": "деревянных мисок и указала в сторону гостиной. **Сима:** — Помоги накрыть на стол. Глаза никуда не денутся. Коюки тем временем обнаружила небольшую плетёную корзину возле печи. Из неё доносилось отчётливое шуршание. Змея приблизилась, но, заметив предупреждающ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.107"
         },
         {
           "at": "0010-08-03T10:30:00",
@@ -26794,21 +26784,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.109"
+        },
+        {
+          "at": "0010-08-03T11:00:00",
+          "excerpt": "А ты всё нос воротишь. **Наруто Узумаки:** — Да при чём тут опять мой нос?! Джирайя едва сдержал смех. Коюки расположилась на подоконнике, подставив спину солнечным лучам. После охоты её тело заметно округлилось в средней части. Она больше не проявляла интерес",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.109",
-          "state": "Вернулась из сада, устроилась на подоконнике, позволила Симе вытереть мордочку."
+          "seen": "s22.text.110",
+          "state": "Поохотилась в разрешённом саду, сыта, перебралась в гостевую комнату."
         },
         {
-          "state": "Вернулась из сада, устроилась на подоконнике, позволила Симе вытереть мордочку."
+          "state": "Поохотилась в разрешённом саду, сыта, перебралась в гостевую комнату."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s22.text.109"
+        "s22.text.110"
       ]
     },
     "white_snake_sage": {
@@ -27392,5 +27389,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2292
+  "source_turns_indexed": 2293
 }
