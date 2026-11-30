@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.151",
+  "cursor": "s22.text.152",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.151:0": {
+    "canon:s22.text.152:0": {
       "aliases": [
-        "canon:s22.text.151:0",
-        "s22.text.151: уточнение по прямому замечанию игрока: до s22.149 Карин не получала установленных сведений о Сэйне; фамилия, статус наставницы и её профессиональная биография ей неиз"
+        "canon:s22.text.152:0",
+        "s22.text.152: Прямая воля игрока сохранить оговорку s22.149 как реальное игровое событие отменяет именно реткон фамилии s22.150–151. Карин никогда лично не встречала Сэйну и Шики п"
       ],
       "facts": [],
-      "id": "canon:s22.text.151:0",
+      "id": "canon:s22.text.152:0",
       "kind": "canon",
-      "label": "s22.text.151: уточнение по прямому замечанию игрока: до s22.149 Карин не получала установленных сведений о Сэйне; фамилия, статус наставницы и её профессиональная биография ей неиз",
+      "label": "s22.text.152: Прямая воля игрока сохранить оговорку s22.149 как реальное игровое событие отменяет именно реткон фамилии s22.150–151. Карин никогда лично не встречала Сэйну и Шики п",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.151"
+        "s22.text.152"
       ]
     },
     "captive_guard": {
@@ -3111,14 +3111,15 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.146",
+          "seen": "s22.text.152",
           "state": "В медицинском кабинете, переносимость повседневной активности улучшилась; остаточная мышечная слабость; ожидает подтверждения очередной ступени терапии."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s22.text.152"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4004,7 +4005,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4012,13 +4013,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-09-28T18:43:00",
-          "excerpt": "справиться. Карин заметно выпрямилась. Пальцы, прежде придерживавшие страницу журнала, расслабились. **Карин Узумаки:** — С Кирисавой-сэнсэй я точно справлюсь. Подготовку раствора, наблюдение за Итачи и контроль инфузии могу взять на себя. Если возникнут ослож",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.149"
         },
         {
           "at": "0010-09-28T18:44:00",
@@ -4033,11 +4027,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.151"
+        },
+        {
+          "at": "0010-09-28T18:48:00",
+          "excerpt": "илось. В области шеи возникло небольшое мышечное напряжение. Карин открыла рот, но не сразу ответила. **Карин Узумаки:** — Чёрт… Она сняла очки и положила их на стол. **Карин:** — Я действительно никогда с ней не встречалась. Но её имя мне знакомо. Девушка под",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.152"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.151",
+          "seen": "s22.text.152",
           "state": "Выполнила ОАК 8.08, передала журнал и результаты Шики; предварительно существенного ухудшения не заметила, изменение дозы не авторизовано."
         },
         {
@@ -4046,7 +4047,23 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.152"
+      ]
+    },
+    "karin_mother_transfer_request_s22": {
+      "aliases": [
+        "karin mother transfer request s22"
+      ],
+      "facts": [],
+      "id": "karin_mother_transfer_request_s22",
+      "kind": "item",
+      "label": "karin mother transfer request s22",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.152"
       ]
     },
     "kase": {
@@ -16639,7 +16656,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.151",
+        "s22.text.152",
         "s20.text.178",
         "s21.text.010",
         "s21.text.076",
@@ -16649,7 +16666,8 @@
         "s22.text.094",
         "s22.text.148",
         "s22.text.149",
-        "s22.text.150"
+        "s22.text.150",
+        "s22.text.151"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -24220,7 +24238,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -24228,13 +24246,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-05-27T17:54:00",
-          "excerpt": "о секунд отложила коммуникатор; послышался её приглушённый разговор с кем-то из сотрудников клиники. **Кирисава Сэйна:** — Не торопись платить. Поставка согласована, но накладную я ещё не подписала. Попробуем вернуть препарат. Если возникнут расходы за доставк",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.006"
         },
         {
           "at": "0010-05-30T10:00:00",
@@ -24249,6 +24260,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
+        },
+        {
+          "at": "0010-09-28T18:48:00",
+          "excerpt": "нтки из ведомственного лазарета на лечение в частный медицинский кабинет. В графе принимающего врача значилось: *Кирисава Сэйна.* Ниже стояла резолюция об отказе в переводе. Подпись принадлежала другому человеку. Имя пациентки находилось на повреждённой части ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.152"
         }
       ],
       "projections": [
@@ -25085,7 +25103,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 251,
+      "mention_count": 252,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25093,13 +25111,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-08-25T16:40:00",
-          "excerpt": "оку, оставив Джуго программу самостоятельных упражнений и возможность связываться с ним посредством договора призыва. Сирамэ и Коюки вернулись из западных гнездовий. Встречи с Кабуто не произошло: тот продолжал обучение отдельно от остальных змей. Саске занялс",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.146"
         },
         {
           "at": "0010-09-28T18:40:00",
@@ -25114,25 +25125,27 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.149"
+        },
+        {
+          "at": "0010-09-28T18:48:00",
+          "excerpt": "Я действительно никогда с ней не встречалась. Но её имя мне знакомо. Девушка поднялась и вышла из комнаты. Сирамэ проводила её взглядом, слегка приподняв голову над кольцами белого тела. Через несколько минут Карин вернулась с небольшой потёртой сумкой. Из вну",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.152"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s22.text.151",
+          "seen": "s22.text.152",
           "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "s22.text.152"
       ]
     },
     "shiranami": {
@@ -27520,5 +27533,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2332
+  "source_turns_indexed": 2333
 }
