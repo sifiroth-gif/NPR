@@ -266,7 +266,10 @@ def inspect(packet, turn, *, receipts=(), used=()):
              if isinstance(person, dict) and person.get("current_facts")}
     views.update(packet.get("confirmed_current_facts") or {})
     if views:
-        errors.extend(memory_guard.transition_errors({"entities": views, "conflicts": []}, turn))
+        fact_ledger = {"entities": views, "conflicts": []}
+        errors.extend(memory_guard.transition_errors(fact_ledger, turn))
+        cues.extend(memory_guard.guarded_fact_cues(fact_ledger, turn,
+                                                    participants=views))
     cues.extend(memory_guard.transition_cues(turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
