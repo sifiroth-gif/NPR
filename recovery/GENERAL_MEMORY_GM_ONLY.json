@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.076",
+  "cursor": "s22.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.076:0": {
+    "canon:s22.text.077:0": {
       "aliases": [
-        "canon:s22.text.076:0",
-        "s22.text.076: Шики попрощался с Кисамэ; Саске самостоятельно принял адресную записку и забрал оставленный у скалы Суми, Кисамэ попросил передать привет Итачи. Шики физическим Хирай"
+        "canon:s22.text.077:0",
+        "s22.text.077: Шики выполнил оговорённое с Кисамэ краткое предупреждение по трём индивидуальным каналам: «мне доподлинно известно, что член Акацуки идёт в Страну Молний. Дополнитель"
       ],
       "facts": [],
-      "id": "canon:s22.text.076:0",
+      "id": "canon:s22.text.077:0",
       "kind": "canon",
-      "label": "s22.text.076: Шики попрощался с Кисамэ; Саске самостоятельно принял адресную записку и забрал оставленный у скалы Суми, Кисамэ попросил передать привет Итачи. Шики физическим Хирай",
+      "label": "s22.text.077: Шики выполнил оговорённое с Кисамэ краткое предупреждение по трём индивидуальным каналам: «мне доподлинно известно, что член Акацуки идёт в Страну Молний. Дополнитель",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.076"
+        "s22.text.077"
       ]
     },
     "captive_guard": {
@@ -2034,7 +2034,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 88,
+      "mention_count": 89,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2042,13 +2042,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-05-16T09:16:00",
-          "excerpt": "рыбалки. Из неё выглядывала сложенная салфетка, поверх которой лежали две небольшие деревянные чашки. **Чиё:** — А Гаара молодец. Иногда мне даже кажется, что из него выйдет лучший Кадзекагэ, чем из всех тех, кого я знала. Закончив с леской, она убрала снасти ",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.115"
         },
         {
           "at": "0010-05-21T10:04:00",
@@ -2063,16 +2056,24 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.020"
+        },
+        {
+          "at": "0010-07-13T07:54:00",
+          "excerpt": "дипломатическому каналу. Спасибо, Шики. <text color=\"secondary\" size=\"sm\">Сунагакуре · канал Кадзекагэ</text> Гаара ответил после небольшой паузы. **Гаара:** — Принято. Полагаю, целью может быть Восьмихвостый. Я распоряжусь передать предупреждение. <text color",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.005",
+          "seen": "s22.text.077",
           "state": "Шики сообщил о своей неопределённости относительно мотивов помощи Наруто, предположении об охоте Акацуки, двух гипотезах о преследовании Кири ради интегрированных генов; Гаара не принял версии за факты, не стал задерживать Шики, попрощался, оставив в силе прик"
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "s22.text.077"
       ]
     },
     "gai": {
@@ -3078,7 +3079,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 210,
+      "mention_count": 211,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3086,13 +3087,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-13T07:30:00",
-          "excerpt": ", положив локти на широкую поверхность Самэхады. В его лице больше не было той открытости, с которой он говорил об Итачи. **Кисамэ Хошигаки:** — Я весьма благодарен вам за известие об Итачи-сане, Мугами-сан. Но из Акацуки ушёл он. Не я. Хошигаки выдержал паузу",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.068"
         },
         {
           "at": "0010-07-13T07:47:00",
@@ -3107,15 +3101,22 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.076"
+        },
+        {
+          "at": "0010-07-13T07:54:00",
+          "excerpt": "сан, сообщение принято. Немедленно передам его Мидзукагэ. *** К тому времени Саске закончил основную часть рассказа. Итачи сидел, держа записку бывшего напарника обеими руками. Его длинные чёрные волосы свободно лежали на плечах тёмной одежды. **Итачи Учиха:**",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.076",
-          "state": "В гостиной убежища, сидел с книгой и чаем, поднялся при возвращении; без видимых признаков ухудшения, ждёт рассказа о реакции Кисамэ."
+          "seen": "s22.text.077",
+          "state": "В гостиной, прочёл адресную записку, выслушал основную часть рассказа Саске, размышляет о встрече и прошлом напарнике."
         },
         {
-          "state": "В гостиной убежища, сидел с книгой и чаем, поднялся при возвращении; без видимых признаков ухудшения, ждёт рассказа о реакции Кисамэ."
+          "state": "В гостиной, прочёл адресную записку, выслушал основную часть рассказа Саске, размышляет о встрече и прошлом напарнике."
         }
       ],
       "sources": [
@@ -3123,7 +3124,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.076"
+        "s22.text.077"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4042,17 +4043,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.076",
-          "state": "В убежище, встретила вернувшихся Шики и Саске, видимых ран не заметила."
+          "seen": "s22.text.077",
+          "state": "В гостиной убежища, принесла воду и еду Саске."
         },
         {
-          "state": "В убежище, встретила вернувшихся Шики и Саске, видимых ран не заметила."
+          "state": "В гостиной убежища, принесла воду и еду Саске."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.076"
+        "s22.text.077"
       ]
     },
     "kase": {
@@ -4885,7 +4886,8 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны"
+        "Шиноби корабельной охраны",
+        "kiri_ship_security_officer"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4924,12 +4926,13 @@
       ],
       "projections": [
         {
-          "seen": "s19.text.113",
+          "seen": "s22.text.077",
           "state": "Оставил вопросы Шики по Кири для ответа командованию через предоставленный прямой канал; передал личную пластину Шики специалисту фуин-связи без активации, возобновил погрузку."
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json"
+        "recovery/cast/kiri_ship_security_officer.json",
+        "s22.text.077"
       ]
     },
     "kiri_transfer_carrier": {
@@ -5074,8 +5077,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s22.text.076"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_contact_note_s22": {
@@ -5093,11 +5095,11 @@
         {
           "holder": "itachi",
           "since": "s22.text.075",
-          "turn": "s22.text.076"
+          "turn": "s22.text.077"
         }
       ],
       "sources": [
-        "s22.text.076"
+        "s22.text.077"
       ]
     },
     "konan": {
@@ -20124,6 +20126,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.077",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -23857,17 +23860,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.076",
-          "state": "Вернулся в убежище Хирайшином Шики; забрал Суми и записку, поставил меч у стены, записку положил на стол, сообщил брату о мирной встрече; устал после пути."
+          "seen": "s22.text.077",
+          "state": "Сидит напротив Итачи, передал записку и основную часть рассказа о встрече."
         },
         {
-          "state": "Вернулся в убежище Хирайшином Шики; забрал Суми и записку, поставил меч у стены, записку положил на стол, сообщил брату о мирной встрече; устал после пути."
+          "state": "Сидит напротив Итачи, передал записку и основную часть рассказа о встрече."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.076"
+        "s22.text.077"
       ]
     },
     "sayu": {
@@ -26220,7 +26223,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 180,
+      "mention_count": 181,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -26228,13 +26231,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-05-26T19:41:00",
-          "excerpt": "ry\" size=\"xs\">Среда, 26 мая 1287 года · 19:41</text> ### Страна Рек. Дом семьи Хару При обращении к Цунадэ Мицу застыла с детской рубашкой в руках. Её муж поднял голову. Оба переглянулись, когда из коммуникатора действительно ответил женский голос. **Мугами Ши",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.176"
         },
         {
           "at": "0010-05-26T19:45:00",
@@ -26249,16 +26245,24 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.054"
+        },
+        {
+          "at": "0010-07-13T07:54:00",
+          "excerpt": "<text color=\"secondary\" size=\"sm\">Конохагакуре · канал Хокагэ</text> Из коммуникатора донёсся знакомый голос Цунадэ. **Цунадэ:** — Понятно. Предупрежу Райкагэ по дипломатическому каналу. Спасибо, Шики. <text color=\"secondary\" size=\"sm\">Сунагакуре · канал Кадзе",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.013",
+          "seen": "s22.text.077",
           "state": "Завершила разговор, обещала сообщить результаты после осмотра."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s22.text.077"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27205,7 +27209,7 @@
     },
     {
       "from": "kisame_contact_note_s22",
-      "source": "s22.text.076",
+      "source": "s22.text.077",
       "status": "projected",
       "to": "itachi",
       "type": "held_by"
@@ -27219,5 +27223,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2260
+  "source_turns_indexed": 2261
 }
