@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.051",
+  "cursor": "s22.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s22.text.052:0": {
+      "aliases": [
+        "canon:s22.text.052:0",
+        "s22.text.052: Шики успешно вызвал Карин по коммуникатору; Карин сообщила, что Итачи рядом, они ужинают, передала пластину Итачи для разговора. Итачи ответил «Слушаю тебя, Шики». Не"
+      ],
+      "facts": [],
+      "id": "canon:s22.text.052:0",
+      "kind": "canon",
+      "label": "s22.text.052: Шики успешно вызвал Карин по коммуникатору; Карин сообщила, что Итачи рядом, они ужинают, передала пластину Итачи для разговора. Итачи ответил «Слушаю тебя, Шики». Не",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.052"
       ]
     },
     "captive_guard": {
@@ -3084,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 196,
+      "mention_count": 197,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3092,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-07-11T13:54:00",
-          "excerpt": "рел на брата. На этот раз в его лице не было прежней раздражительности. **Саске Учиха:** — Я согласен. Итачи не спешил отвечать. Он взял со стола лечебный протокол, снова раскрыл его и несколько секунд рассматривал расписание. Большой палец медленно разглажива",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.044"
         },
         {
           "at": "0010-07-11T13:56:00",
@@ -3113,6 +3122,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.046"
+        },
+        {
+          "at": "0010-07-11T17:53:00",
+          "excerpt": "аги, не вмешиваясь в разговор. **Карин Узумаки:** — Подожди… Он уже здесь. Послышался негромкий шорох. **Итачи Учиха:** — Слушаю тебя, Шики. **Ход Шики.** Шики связался с Карин. Она подтвердила присутствие пациента за ужином и передала связь Итачи. Итачи слуша",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.052"
         }
       ],
       "projections": [
@@ -4010,7 +4026,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4018,13 +4034,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-09T09:56:00",
-          "excerpt": "инский кабинет. Перед началом обследования Карин передала Шики результаты своих наблюдений за Итачи. **Карин Узумаки:** — Я пыталась следить за его состоянием, пока тебя не было. Но по изменению чакры не могу определить, становится ему лучше или хуже. Я не вра",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.016"
         },
         {
           "at": "0010-07-11T14:02:00",
@@ -4039,6 +4048,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.047"
+        },
+        {
+          "at": "0010-07-11T17:53:00",
+          "excerpt": "икатору):* — Карин, наш пациент рядом? Через несколько секунд пластина отозвалась знакомым голосом. **Карин Узумаки:** — Да, рядом. Мы ужинаем. Передать ему связь? Саске поднял глаза от карты. Минаги продолжил перебирать бумаги, не вмешиваясь в разговор. **Кар",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.052"
         }
       ],
       "projections": [
@@ -6213,7 +6229,8 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -6253,7 +6270,7 @@
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s22.text.051",
+          "seen": "s22.text.052",
           "state": "Показал Шики копию торгового сообщения от 9 июля и объявление Кири; предложил уточнить источник к утру, ждёт согласия.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
@@ -6266,7 +6283,8 @@
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.052"
       ]
     },
     "minase": {
@@ -13019,11 +13037,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.051",
+        "s22.text.052",
         "s22.text.047",
         "s22.text.048",
         "s22.text.049",
-        "s22.text.050"
+        "s22.text.050",
+        "s22.text.051"
       ]
     },
     "place:652d10c7e0292b96": {
@@ -23690,7 +23709,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.051",
+          "seen": "s22.text.052",
           "state": "Услышал о неподтверждённом одиночном продвижении похожего на Кисамэ мужчины на север; заинтересовался направлением."
         },
         {
@@ -23699,7 +23718,8 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s22.text.052"
       ]
     },
     "sayu": {
@@ -27023,5 +27043,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2235
+  "source_turns_indexed": 2236
 }

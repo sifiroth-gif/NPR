@@ -1,17 +1,21 @@
 {
   "current_focus": [
+    "itachi",
     "minagi_zen",
     "sasuke",
     "place:64c55804a336cdfd",
-    "gengo_body_s21"
+    "gengo_body_s21",
+    "itachi_remission_plan_s22",
+    "itachi_shinobi_clothes_order_s21"
   ],
-  "cursor": "s22.text.051",
+  "cursor": "s22.text.052",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1693,
-  "index_entities": 1058,
-  "index_source_records": 2235,
-  "indexed_cursor": "s22.text.051",
+  "focus_bytes": 4699,
+  "index_entities": 1059,
+  "index_source_records": 2236,
+  "indexed_cursor": "s22.text.052",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 257,
@@ -25,6 +29,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s22.text.052:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -483,9 +493,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
