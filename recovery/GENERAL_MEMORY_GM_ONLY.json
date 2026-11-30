@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.122",
+  "cursor": "s22.text.123",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.122:0": {
+    "canon:s22.text.123:0": {
       "aliases": [
-        "canon:s22.text.122:0",
-        "s22.text.122: Шики разрешил использовать нижнюю тренировочную площадку. Карин передала Фукасаку записи s21.028–029; Джуго добровольно прошёл первое занятие без присутствия Шики. По"
+        "canon:s22.text.123:0",
+        "s22.text.123: Шики прямо сказал, что не проводил исследований Джуго; прежние наблюдения и упражнения s21.026–029 не означают отдельного углублённого исследования или взятия образцо"
       ],
       "facts": [],
-      "id": "canon:s22.text.122:0",
+      "id": "canon:s22.text.123:0",
       "kind": "canon",
-      "label": "s22.text.122: Шики разрешил использовать нижнюю тренировочную площадку. Карин передала Фукасаку записи s21.028–029; Джуго добровольно прошёл первое занятие без присутствия Шики. По",
+      "label": "s22.text.123: Шики прямо сказал, что не проводил исследований Джуго; прежние наблюдения и упражнения s21.026–029 не означают отдельного углублённого исследования или взятия образцо",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.122"
+        "s22.text.123"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T08:02:00",
-          "excerpt": "за чакрой Шики и убрала её в ящик, отдельно от медицинских документов. Из соседнего помещения донеслись голоса Фукасаку и Сирамэ. Карин ненадолго прислушалась, после чего вновь вернулась к микроскопу. На последней странице учебного журнала уже был составлен пе",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.120"
         },
         {
           "at": "0010-08-04T08:47:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.122"
+        },
+        {
+          "at": "0010-08-04T09:45:00",
+          "excerpt": "е против, ему стоило бы заключить контракт с горой. Думаю, так будет проще и связываться, и работать. Фукасаку прикрыл блокнот и придвинул его обратно к Карин. Старейшина не ответил сразу. Он внимательно посмотрел на Джуго, который сидел перед ним, положив рук",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.122",
+          "seen": "s22.text.123",
           "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.122"
+        "s22.text.123"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T07:21:00",
-          "excerpt": "ния между собой и гостем. Старейшина ответил коротким поклоном. **Фукасаку:** — Фукасаку. Прибыл познакомиться с Джуго. **Сирамэ:** — Понятно. Коюки уже отправилась за ним? Сирамэ расположилась у противоположной стены гостиной. Некоторое время жаба и змея молч",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.119"
         },
         {
           "at": "0010-08-04T08:47:00",
@@ -3584,21 +3577,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.122"
+        },
+        {
+          "at": "0010-08-04T09:45:00",
+          "excerpt": "Я не проводил исследований. Мне мыслиться что если вы не против и Джуго ему бы контракт с горой. Думаю так будет проще и связываться и работать <text color=\"secondary\" size=\"xs\">Среда, 4 августа 1287 года · 09:45</text> ### Страна Рек. Убежище Ш",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.122",
-          "state": "Вернулся после первого занятия с Фукасаку, утомлён; малое локальное накопление в правом предплечье уменьшается без выраженного превращения."
+          "seen": "s22.text.123",
+          "state": "Согласился на контракт с жабами, опасается причинить вред при приступе; не подписан."
         },
         {
-          "state": "Вернулся после первого занятия с Фукасаку, утомлён; малое локальное накопление в правом предплечье уменьшается без выраженного превращения."
+          "state": "Согласился на контракт с жабами, опасается причинить вред при приступе; не подписан."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s22.text.122"
+        "s22.text.123"
       ]
     },
     "kabuto": {
@@ -4047,7 +4047,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.122",
+          "seen": "s22.text.123",
           "state": "Передала блокнот с прежними упражнениями Джуго Фукасаку, разбирала учебную систему, слушает отчёт."
         },
         {
@@ -4057,7 +4057,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.122"
+        "s22.text.123"
       ]
     },
     "kase": {
@@ -20314,6 +20314,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s22.text.123",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -20336,8 +20337,7 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091",
-        "s22.text.092"
+        "s22.text.091"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -21515,8 +21515,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.122",
-        "s22.text.121"
+        "s22.text.121",
+        "s22.text.122"
       ]
     },
     "place:e9ffb62d37b5ea07": {
@@ -26862,7 +26862,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 258,
+      "mention_count": 259,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26870,13 +26870,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-04T07:21:00",
-          "excerpt": "ейшина ответил коротким поклоном. **Фукасаку:** — Фукасаку. Прибыл познакомиться с Джуго. **Сирамэ:** — Понятно. Коюки уже отправилась за ним? Сирамэ расположилась у противоположной стены гостиной. Некоторое время жаба и змея молча изучали друг друга, пока Кар",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.119"
         },
         {
           "at": "0010-08-04T08:47:00",
@@ -26891,16 +26884,27 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.122"
+        },
+        {
+          "at": "0010-08-04T09:45:00",
+          "excerpt": "адони на стол. **Джуго:** — Тогда я согласен. Мне всегда было легче находиться рядом с животными, чем с людьми. Коюки высунулась из нижнего коридора. Услышав последние слова Джуго, она приблизилась к нему и устроилась возле его ног. Фукасаку улыбнулся, глядя н",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.121",
+          "seen": "s22.text.123",
+          "state": "Нашла Джуго и вернулась с ним в гостиную."
+        },
+        {
           "state": "Нашла Джуго и вернулась с ним в гостиную."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -27484,5 +27488,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2304
+  "source_turns_indexed": 2305
 }
