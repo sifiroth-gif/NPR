@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.120",
+  "cursor": "s22.text.121",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.120:0": {
+    "canon:s22.text.121:0": {
       "aliases": [
-        "canon:s22.text.120:0",
-        "s22.text.120: 04.08 Шики проверил журнал Итачи и учебные записи Карин. По журналу преднизолон 12.5 мг, ко-тримоксазол 400/80 ежедневно, ОАК 25.07 без существенной отрицательной дин"
+        "canon:s22.text.121:0",
+        "s22.text.121: Шики подтвердил, что запас ритуксимаба впритык. Учебная практика Карин проведена на искусственном венозном контуре обычным раствором без пациента и без расходования р"
       ],
       "facts": [],
-      "id": "canon:s22.text.120:0",
+      "id": "canon:s22.text.121:0",
       "kind": "canon",
-      "label": "s22.text.120: 04.08 Шики проверил журнал Итачи и учебные записи Карин. По журналу преднизолон 12.5 мг, ко-тримоксазол 400/80 ежедневно, ОАК 25.07 без существенной отрицательной дин",
+      "label": "s22.text.121: Шики подтвердил, что запас ритуксимаба впритык. Учебная практика Карин проведена на искусственном венозном контуре обычным раствором без пациента и без расходования р",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.120"
+        "s22.text.121"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-04T07:15:00",
-          "excerpt": "ndary\" size=\"xs\">Вторник, 3 августа 1287 года · 17:31</text> **Мугами Шики:** — Тогда утром в путь. Фукасаку кивнул и отправился готовиться к путешествию. *** <text color=\"secondary\" size=\"xs\">Среда, 4 августа 1287 года · 07:15</text> ### Мьёбокудзан Над долин",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.118"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -2013,16 +2006,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.120"
+        },
+        {
+          "at": "0010-08-04T08:47:00",
+          "excerpt": "омерное распределение природной энергии в тканях его тела. Выраженного превращения в данный момент не происходило. Фукасаку поднялся с кресла. Коюки успела рассказать Джуго, зачем старейшина прибыл из Мьёбокудзана. **Джуго:** — Вы действительно думаете, что я ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.119",
-          "state": "В гостиной убежища, посох у кресла."
+          "seen": "s22.text.121",
+          "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
+        },
+        {
+          "state": "В гостиной, встретил Джуго; первичная оценка ещё не начата."
         }
       ],
       "sources": [
-        "recovery/cast/fukasaku.json"
+        "recovery/cast/fukasaku.json",
+        "recovery/HOT.json",
+        "s22.text.121"
       ]
     },
     "gaara": {
@@ -3550,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3558,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-03T17:30:00",
-          "excerpt": "ник, 3 августа 1287 года · 17:30</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — А разве Джуго внутри святилища? **Коюки:** — Нет, когда я видела его в последний раз, он обходил гнёзда вместе с Суйгецу. Иногда он возвращался к нам домой. Маленькая з",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.117"
         },
         {
           "at": "0010-08-04T07:15:00",
@@ -3579,16 +3577,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.119"
+        },
+        {
+          "at": "0010-08-04T08:47:00",
+          "excerpt": "econdary\" size=\"xs\">08:47</text> Из коридора донёсся знакомый голос Коюки. **Коюки:** — Нашла! В гостиную вошёл Джуго. На его сапогах осталась влажная земля, а на плечах одежды — мелкие обрывки растительности. Сангэнган различал привычное неравномерное распред",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.032",
-          "state": "Добровольно помогает охране гнездовий, периодические обходы вместе со змеями и Суйгецу."
+          "seen": "s22.text.121",
+          "state": "В гостиной, перед Фукасаку, без выраженной трансформации, согласен на первичную оценку."
+        },
+        {
+          "state": "В гостиной, перед Фукасаку, без выраженной трансформации, согласен на первичную оценку."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "recovery/HOT.json",
+        "s22.text.121"
       ]
     },
     "kabuto": {
@@ -4004,7 +4014,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4012,13 +4022,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-08-04T07:15:00",
-          "excerpt": "рмуле уже прекратился. Ещё одно едва различимое движение — и нить исчезла. Из жилого крыла донеслись быстрые шаги. **Карин Узумаки:** — Шики? Ты уже вернулся? Девушка остановилась, заметив маленькую пожилую жабу. Её взгляд переместился на Фукасаку, затем на Ши",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.118"
         },
         {
           "at": "0010-08-04T07:21:00",
@@ -4033,21 +4036,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.120"
+        },
+        {
+          "at": "0010-08-04T08:47:00",
+          "excerpt": "и достала из шкафа учебные принадлежности. Запечатанные флаконы ритуксимаба остались в холодильнике. **Карин Узумаки:** — Тогда начнём с обычного раствора. Для тренировки она подготовила систему с искусственным венозным контуром. На столе разместились инструме",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.120",
-          "state": "Журналы проверены Шики; подготовка проб освоена, морфология клеток требует практики. Просит учебную инфузию без ритуксимаба."
+          "seen": "s22.text.121",
+          "state": "Выполнила учебную сборку и остановку имитированной инфузии без препарата и пациента."
         },
         {
-          "state": "Журналы проверены Шики; подготовка проб освоена, морфология клеток требует практики. Просит учебную инфузию без ритуксимаба."
+          "state": "Выполнила учебную сборку и остановку имитированной инфузии без препарата и пациента."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.120"
+        "s22.text.121"
       ]
     },
     "kase": {
@@ -21489,6 +21499,25 @@
         "s10.text.129"
       ]
     },
+    "place:e9f7929715258334": {
+      "aliases": [
+        "place:e9f7929715258334",
+        "Страна Рек, убежище Шики, медицинская лаборатория и прилегающая гостиная",
+        "Страна Рек",
+        "убежище Шики",
+        "медицинская лаборатория и прилегающая гостиная"
+      ],
+      "facts": [],
+      "id": "place:e9f7929715258334",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, медицинская лаборатория и прилегающая гостиная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s22.text.121"
+      ]
+    },
     "place:e9ffb62d37b5ea07": {
       "aliases": [
         "place:e9ffb62d37b5ea07",
@@ -26826,13 +26855,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 256,
+      "mention_count": 257,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26840,13 +26870,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T17:30:00",
-          "excerpt": "17:30</text> ### Мьёбокудзан. Дом отшельников **Мугами Шики:** — А разве Джуго внутри святилища? **Коюки:** — Нет, когда я видела его в последний раз, он обходил гнёзда вместе с Суйгецу. Иногда он возвращался к нам домой. Маленькая змея вытянулась на циновке, ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.117"
         },
         {
           "at": "0010-08-04T07:15:00",
@@ -26861,16 +26884,28 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.119"
+        },
+        {
+          "at": "0010-08-04T08:47:00",
+          "excerpt": "ока оставались за Шики. *** <text color=\"secondary\" size=\"xs\">08:47</text> Из коридора донёсся знакомый голос Коюки. **Коюки:** — Нашла! В гостиную вошёл Джуго. На его сапогах осталась влажная земля, а на плечах одежды — мелкие обрывки растительности. Сангэнга",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.118",
-          "state": "Вернулась домой, самостоятельно отправилась искать Джуго."
+          "seen": "s22.text.121",
+          "state": "Нашла Джуго и вернулась с ним в гостиную."
+        },
+        {
+          "state": "Нашла Джуго и вернулась с ним в гостиную."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s22.text.121"
       ]
     },
     "white_snake_sage": {
@@ -27454,5 +27489,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2302
+  "source_turns_indexed": 2303
 }
