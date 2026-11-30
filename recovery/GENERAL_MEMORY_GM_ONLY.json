@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.011",
+  "cursor": "s22.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.011:0": {
+    "canon:s22.text.012:0": {
       "aliases": [
-        "canon:s22.text.011:0",
-        "Саске Учиха впервые наблюдаемо проявил Мангекё обоих глаз 9.06.1287 08:47 (s22.text.011); катализатор — потрясение после признания Итачи и осознания угрозы его смерти 23.05 (s20.te"
+        "canon:s22.text.012:0",
+        "s22.text.012: первоисточник s09.text.058–061 (archive/session-009.md, s9.played.058–061): Шики устранил патологию своего Мангекё изменением метаболизма сетчатки, ионного равновесия"
       ],
       "facts": [],
-      "id": "canon:s22.text.011:0",
+      "id": "canon:s22.text.012:0",
       "kind": "canon",
-      "label": "Саске Учиха впервые наблюдаемо проявил Мангекё обоих глаз 9.06.1287 08:47 (s22.text.011); катализатор — потрясение после признания Итачи и осознания угрозы его смерти 23.05 (s20.te",
+      "label": "s22.text.012: первоисточник s09.text.058–061 (archive/session-009.md, s9.played.058–061): Шики устранил патологию своего Мангекё изменением метаболизма сетчатки, ионного равновесия",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "captive_guard": {
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 176,
+      "mention_count": 177,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-06-09T08:42:00",
-          "excerpt": "аленькую тёмную змею, пересекавшую порог. Саске прошёл мимо неё, даже не замедлив шага. Последним появился Итачи. Саске заметил новую одежду брата сразу. Его взгляд скользнул по куртке и плащу, задержался на пустом воротнике. Сангэнган различал короткую остано",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.009"
         },
         {
           "at": "0010-06-09T08:43:00",
@@ -3129,11 +3122,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.011"
+        },
+        {
+          "at": "0010-06-09T08:49:00",
+          "excerpt": "ты получил Вечный Мангекё без пересадки. Ты изменил собственные глаза так, что они перестали разрушаться. Итачи замер. Сангэнган зарегистрировал расширение его зрачков и резкое учащение пульса. Даже дыхательная мускулатура на несколько секунд напряглась сильне",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.011",
+          "seen": "s22.text.012",
           "state": "Признаёт ухудшение зрения, готов рассмотреть альтернативу пересадке, Мангекё не активировал."
         },
         {
@@ -3145,7 +3145,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "itachi_akatsuki_cloak_s20": {
@@ -3596,7 +3596,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3604,13 +3604,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-06-09T08:42:00",
-          "excerpt": "появились маринованные овощи, рис и жареная рыба. Суйгецу достал из шкафа посуду. Из жилого крыла пришли Джуго и Саске. Первый остановился у дверей, пропуская маленькую тёмную змею, пересекавшую порог. Саске прошёл мимо неё, даже не замедлив шага. Последним по",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.009"
         },
         {
           "at": "0010-06-09T08:43:00",
@@ -3625,11 +3618,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.011"
+        },
+        {
+          "at": "0010-06-09T08:49:00",
+          "excerpt": ":** — Кагэн. Девятнадцатое декабря. Нет, я не забыл. Он отодвинул миску и посмотрел на Суйгецу, Карин и Джуго. Разговор, состоявшийся почти два с половиной года назад в личной комнате Шики, тогда был тайной между ними. **Саске Учиха:** — Я видел, как ты получи",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.011",
+          "seen": "s22.text.012",
           "state": "Пришёл к завтраку и отодвинул стул Итачи."
         },
         {
@@ -3639,7 +3639,7 @@
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "kabuto": {
@@ -4088,7 +4088,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.011",
+          "seen": "s22.text.012",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -4098,7 +4098,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "kase": {
@@ -13666,7 +13666,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.011",
+        "s22.text.012",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -23548,7 +23548,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.011",
+          "seen": "s22.text.012",
           "state": "Первое подтверждённое проявление Мангекё обоих глаз, краткая активация, сейчас обычный трёхтомоэ."
         },
         {
@@ -23558,7 +23558,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "sayu": {
@@ -25081,7 +25081,7 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.011",
+          "seen": "s22.text.012",
           "state": "На 9.06 08:15 на кухне убежища."
         },
         {
@@ -25091,7 +25091,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s22.text.011"
+        "s22.text.012"
       ]
     },
     "sumi": {
@@ -26852,5 +26852,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2197
+  "source_turns_indexed": 2198
 }
