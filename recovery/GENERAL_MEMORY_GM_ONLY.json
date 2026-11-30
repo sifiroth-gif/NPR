@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s21.text.077",
+  "cursor": "s21.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -615,20 +615,20 @@
         "s21.text.051"
       ]
     },
-    "canon:s21.text.077:0": {
+    "canon:s21.text.078:0": {
       "aliases": [
-        "canon:s21.text.077:0",
-        "s21.text.077: первое приветствие Шики домашних змей на их языке понято; ошибка окончания дала оттенок «сородич из далёкого гнезда». Коюки добровольно предложила ежедневную практику"
+        "canon:s21.text.078:0",
+        "s21.text.078: сейф в гостиной существует по прямому указанию игрока. Суйгецу и Карин убрали туда 36 100 000 рё полученной награды. При Шики прежние 325 200, капитал у Минаги 77 352"
       ],
       "facts": [],
-      "id": "canon:s21.text.077:0",
+      "id": "canon:s21.text.078:0",
       "kind": "canon",
-      "label": "s21.text.077: первое приветствие Шики домашних змей на их языке понято; ошибка окончания дала оттенок «сородич из далёкого гнезда». Коюки добровольно предложила ежедневную практику",
+      "label": "s21.text.078: сейф в гостиной существует по прямому указанию игрока. Суйгецу и Карин убрали туда 36 100 000 рё полученной награды. При Шики прежние 325 200, капитал у Минаги 77 352",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.077"
+        "s21.text.078"
       ]
     },
     "captive_guard": {
@@ -721,11 +721,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s21.text.075"
+          "turn": "s21.text.078"
         }
       ],
       "sources": [
-        "s21.text.075"
+        "s21.text.078"
       ]
     },
     "chelovek_v_maske": {
@@ -3105,7 +3105,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.077",
+          "seen": "s21.text.078",
           "state": "По сообщению Саске 2.06 принимает лекарства, кровохарканья нет, существенных изменений не отмечено."
         },
         {
@@ -3558,7 +3558,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.077",
+          "seen": "s21.text.078",
           "state": "Согласовал с Карин упражнения в свободное от наблюдения время, без усиления притока энергии."
         },
         {
@@ -4016,7 +4016,7 @@
       ],
       "projections": [
         {
-          "seen": "s21.text.077",
+          "seen": "s21.text.078",
           "state": "Продолжает согласованное наблюдение за Итачи."
         },
         {
@@ -4025,7 +4025,8 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s21.text.078"
       ]
     },
     "kase": {
@@ -15369,6 +15370,25 @@
         "s10.text.060"
       ]
     },
+    "place:8daf055d1d1b2491": {
+      "aliases": [
+        "place:8daf055d1d1b2491",
+        "Страна Рек, убежище Шики, жилая часть",
+        "Страна Рек",
+        "убежище Шики",
+        "жилая часть"
+      ],
+      "facts": [],
+      "id": "place:8daf055d1d1b2491",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, жилая часть",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s21.text.078"
+      ]
+    },
     "place:8dba4901e455de90": {
       "aliases": [
         "place:8dba4901e455de90",
@@ -16127,10 +16147,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s21.text.077",
         "s20.text.178",
         "s21.text.010",
-        "s21.text.076"
+        "s21.text.076",
+        "s21.text.077"
       ]
     },
     "place:9c5db58e22d7f1b5": {
@@ -22827,27 +22847,6 @@
         "recovery/cast/road_warden_seidzo.json"
       ]
     },
-    "root_compulsory_coupling_scroll": {
-      "aliases": [
-        "root compulsory coupling scroll"
-      ],
-      "facts": [],
-      "id": "root_compulsory_coupling_scroll",
-      "kind": "item",
-      "label": "root compulsory coupling scroll",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "nemera",
-          "since": "s13.text.056",
-          "turn": "s13.text.062"
-        }
-      ],
-      "sources": [
-        "s13.text.062"
-      ]
-    },
     "root_field_jacket_man": {
       "aliases": [
         "root field jacket man",
@@ -24035,6 +24034,35 @@
         "s18.text.150"
       ]
     },
+    "shiki_living_safe_s21": {
+      "aliases": [
+        "shiki living safe s21",
+        "Сейф гостиной"
+      ],
+      "facts": [],
+      "id": "shiki_living_safe_s21",
+      "kind": "item",
+      "label": "Сейф гостиной",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-06-04T14:46:00",
+          "excerpt": "*Ход Шики.** Шики разрешил жильцам брать средства по необходимости без злоупотреблений. Суйгецу с Карин убрали 36,1 млн в сейф гостиной; Карин предложила тетрадь учёта. Змеи заинтересованы его новой речью.",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.078"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s21.text.078"
+        }
+      ],
+      "sources": [
+        "s21.text.078"
+      ]
+    },
     "shiki_minagi_marker_s20": {
       "aliases": [
         "shiki minagi marker s20",
@@ -24983,7 +25011,7 @@
       "id": "suigetsu",
       "kind": "npc",
       "label": "Суйгецу Ходзуки",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -24991,13 +25019,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-05-31T18:24:00",
-          "excerpt": "роход в убежище. Мечник повторил операцию ещё дважды, после чего удовлетворённо убрал пластину в сумку. **Суйгецу Ходзуки:** — Собственный ключ от тайного убежища. Неплохо устроились. Остальные также ознакомились с механизмом. Все пять ключей сработали исправн",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.051"
         },
         {
           "at": "0010-05-31T18:25:00",
@@ -25012,11 +25033,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.076"
+        },
+        {
+          "at": "0010-06-04T14:46:00",
+          "excerpt": ":** — Суйгецу, в гостиной есть сейф. Положи туда деньги. Можете брать, если нужно, но сильно не наглейте. **Суйгецу Ходзуки:** — Вот это мне нравится. Он подхватил первый денежный ящик и понёс его в гостиную. Приподняв крышку для проверки содержимого, Ходзуки ",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.077",
+          "seen": "s21.text.078",
           "state": "Получил ключ, проверил открытие двери, поужинал."
         },
         {
@@ -25026,7 +25054,7 @@
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s21.text.077"
+        "s21.text.078"
       ]
     },
     "sumi": {
@@ -26194,7 +26222,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 208,
+      "mention_count": 209,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26202,13 +26230,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-06-04T11:15:00",
-          "excerpt": "и Дзэн:** — Разумеется. До завтра, Мугами-сан. Шики активировал Хирайшин. ### Страна Рек. Убежище Шики Коюки обнаружила его возвращение первой. Белая змейка появилась из-под кресла и поспешила навстречу. **Коюки:** — Уже вернулся? А я думала, тебя дольше не бу",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.066"
         },
         {
           "at": "0010-06-04T14:38:00",
@@ -26223,11 +26244,18 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.077"
+        },
+        {
+          "at": "0010-06-04T14:46:00",
+          "excerpt": "xt> ### Страна Рек. Убежище Шики **Мугами Шики:** — Что-то вы очень оживлённо обсуждаете, друзья. **Коюки:** — Они спорят, кто тебя научил. Некоторые решили, что ты всегда понимал нашу речь, просто скрывал это. Из-за каменного выступа выползла тёмная змея. Она",
+          "source": "archive/session-021-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s21.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s21.text.077",
+          "seen": "s21.text.078",
           "state": "Удивилась приветствию Шики на змеином языке, поправила произношение, предложила ежедневную практику."
         },
         {
@@ -26237,7 +26265,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s21.text.077"
+        "s21.text.078"
       ]
     },
     "white_snake_sage": {
@@ -26420,13 +26448,6 @@
     }
   },
   "links": [
-    {
-      "from": "root_compulsory_coupling_scroll",
-      "source": "s13.text.062",
-      "status": "projected",
-      "to": "nemera",
-      "type": "held_by"
-    },
     {
       "from": "root_seal_needle",
       "source": "s13.text.068",
@@ -26744,7 +26765,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s21.text.075",
+      "source": "s21.text.078",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -26839,8 +26860,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_living_safe_s21",
+      "source": "s21.text.078",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2179
+  "source_turns_indexed": 2180
 }
