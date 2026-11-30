@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s22.text.101",
+  "cursor": "s22.text.102",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s22.text.101:0": {
+    "canon:s22.text.102:0": {
       "aliases": [
-        "canon:s22.text.101:0",
-        "s22.text.101: Шики сообщил Фукасаку о Джуго и его врождённом поглощении природной энергии, телесных изменениях и желательности освоения сэндзюцу. Фукасаку готов познакомиться с ним"
+        "canon:s22.text.102:0",
+        "s22.text.102: Шики сообщил Фукасаку, что Джуго утрачивает контроль при превращении, хочет жить без непреднамеренного вреда окружающим. Коюки сообщила о его помощи гнездовьям. Фукас"
       ],
       "facts": [],
-      "id": "canon:s22.text.101:0",
+      "id": "canon:s22.text.102:0",
       "kind": "canon",
-      "label": "s22.text.101: Шики сообщил Фукасаку о Джуго и его врождённом поглощении природной энергии, телесных изменениях и желательности освоения сэндзюцу. Фукасаку готов познакомиться с ним",
+      "label": "s22.text.102: Шики сообщил Фукасаку, что Джуго утрачивает контроль при превращении, хочет жить без непреднамеренного вреда окружающим. Коюки сообщила о его помощи гнездовьям. Фукас",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.101"
+        "s22.text.102"
       ]
     },
     "captive_guard": {
@@ -1984,7 +1984,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -1992,13 +1992,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0010-08-03T09:48:00",
-          "excerpt": "рник, 3 августа 1287 года · 09:20</text> ### Предгорья Мьёбокудзана На пятнадцатый день пути Шики достиг водопада, изображённого на карте Фукасаку. Вода низвергалась с высокого каменного уступа, скрывая расщелину в скале. За плотной водяной завесой Сангэнган р",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.099"
         },
         {
           "at": "0010-08-03T09:56:00",
@@ -2013,11 +2006,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.101"
+        },
+        {
+          "at": "0010-08-03T10:00:00",
+          "excerpt": "**Мугами Шики:** — Не сохраняет, в этом-то и беда. Он хочет просто жить, не причиняя ненарочно вреда. Фукасаку опустил взгляд на каменные фигуры. Старый отшельник поднялся с корня и несколько раз медленно прошёлся перед Шики. Его лапы оставляли небольшие отпеч",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.102"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.101",
+          "seen": "s22.text.102",
           "state": "Организовал переход на Мьёбоку; предложил сразу идти к Гамамару."
         },
         {
@@ -2027,7 +2027,7 @@
       "sources": [
         "recovery/cast/fukasaku.json",
         "recovery/HOT.json",
-        "s22.text.101"
+        "s22.text.102"
       ]
     },
     "gaara": {
@@ -3555,7 +3555,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3563,13 +3563,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-07-11T13:15:00",
-          "excerpt": "лжает выяснять, кому предназначались змеи. Сирамэ подтвердила, что после нападения дежурства у гнездовий перераспределили, а Джуго помогает проверять цепочки предупреждения. Лечебный протокол готов к передаче Итачи. Шики составил поддерживающую схему Итачи на ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.033"
         },
         {
           "at": "0010-07-15T17:10:00",
@@ -3584,6 +3577,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.101"
+        },
+        {
+          "at": "0010-08-03T10:00:00",
+          "excerpt": "ой мох. **Фукасаку:** — У нас есть способ извлекать избыточную природную энергию из тела ученика. Но если Джуго поглощает её непрерывно, это даст лишь временное облегчение. Придётся учить его поддерживать равновесие, а возможно, и ограничивать сам приток. Коюк",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.102"
         }
       ],
       "projections": [
@@ -4880,8 +4880,7 @@
     "kiri_ship_security_officer": {
       "aliases": [
         "kiri ship security officer",
-        "Шиноби корабельной охраны",
-        "kiri_ship_security_officer"
+        "Шиноби корабельной охраны"
       ],
       "facts": [],
       "id": "kiri_ship_security_officer",
@@ -4925,8 +4924,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kiri_ship_security_officer.json",
-        "s22.text.101"
+        "recovery/cast/kiri_ship_security_officer.json"
       ]
     },
     "kiri_transfer_carrier": {
@@ -15784,9 +15782,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s22.text.101",
+        "s22.text.102",
         "s22.text.099",
-        "s22.text.100"
+        "s22.text.100",
+        "s22.text.101"
       ]
     },
     "place:8e37d87179de8778": {
@@ -26367,8 +26366,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s22.text.101"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -26714,7 +26712,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 240,
+      "mention_count": 241,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -26722,13 +26720,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-08-03T09:48:00",
-          "excerpt": "7 года · 07:16</text> **Мугами Шики:** — Да. **Саске Учиха:** — Тогда до связи. Коммуникатор затих. Коюки вернулась под пелерину, устроившись так, чтобы движения Шики не прижимали её к ремню медицинской сумки. Путешествие продолжилось. ### 20 июля — 2 августа.",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.099"
         },
         {
           "at": "0010-08-03T09:56:00",
@@ -26743,11 +26734,18 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.101"
+        },
+        {
+          "at": "0010-08-03T10:00:00",
+          "excerpt": "ь временное облегчение. Придётся учить его поддерживать равновесие, а возможно, и ограничивать сам приток. Коюки поднялась над травой. **Коюки:** — Джуго добрый. Он помогает нам охранять яйца и маленьких змей. Старейшина внимательно выслушал её. Маленькая змея",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.102"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.101",
+          "seen": "s22.text.102",
           "state": "На земле возле Шики; впервые лично приветствовала Фукасаку на человеческом."
         },
         {
@@ -27340,5 +27338,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2285
+  "source_turns_indexed": 2286
 }
