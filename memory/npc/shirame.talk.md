@@ -1,4 +1,4 @@
-# Сирамэ · разговоры с Шики (132 ходов)
+# Сирамэ · разговоры с Шики (133 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -12,4 +12,4 @@
 - s19: 6 ходов, s19.text.117–s19.text.123 → `memory/npc/shirame.talk.s19.md`
 - s20: 28 ходов, s20.text.070–s20.text.179 → `memory/npc/shirame.talk.s20.md`
 - s21: 20 ходов, s21.text.001–s21.text.083 → `memory/npc/shirame.talk.s21.md`
-- s22: 5 ходов, s22.text.006–s22.text.029 → `memory/npc/shirame.talk.s22.md`
+- s22: 6 ходов, s22.text.006–s22.text.031 → `memory/npc/shirame.talk.s22.md`
