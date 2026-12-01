@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.006: Йиг (`npc/yig`), план сюжета
 - s23.text.004: Йиг (`npc/yig`), план сюжета
 - s23.text.003: Йиг (`npc/yig`), план сюжета
 - s23.text.002: Йиг (`npc/yig`), план сюжета
@@ -60,4 +61,3 @@
 - s22.text.102: Фукасаку (`npc/fukasaku`), поправки игрока: 1
 - s22.text.101: Фукасаку (`npc/fukasaku`), Цунадэ (`npc/tsunade`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), поправки игрока: 1
 - s22.text.100: Фукасаку (`npc/fukasaku`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s22.text.099: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
