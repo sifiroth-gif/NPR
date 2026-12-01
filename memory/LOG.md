@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.087: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), koyuki (`npc/koyuki`)
+- s23.text.086: Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
 - s23.text.085: Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
 - s23.text.084: Гаара (`npc/gaara`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`)
 - s23.text.083: Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), Сехет (`npc/sehet_s23`), Йог-Сотот (`npc/yog_sothoth_s23`)
@@ -59,5 +61,3 @@
 - s23.text.030: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.029: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.028: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), бой
-- s23.text.027: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
-- s23.text.026: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
