@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.060: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`)
 - s23.text.059: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), поправки игрока: 1
 - s23.text.058: Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`)
 - s23.text.057: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
@@ -59,4 +60,3 @@
 - s23.text.003: Йиг (`npc/yig`), план сюжета
 - s23.text.002: Йиг (`npc/yig`), план сюжета
 - s23.text.001: Йиг (`npc/yig`), Сирамэ (`npc/shirame`)
-- s22.text.153: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), поправки игрока: 1
