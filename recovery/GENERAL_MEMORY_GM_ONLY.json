@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.045",
+  "cursor": "s23.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12373,7 +12373,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.045",
+        "s23.text.046",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -12381,7 +12381,8 @@
         "s23.text.041",
         "s23.text.042",
         "s23.text.043",
-        "s23.text.044"
+        "s23.text.044",
+        "s23.text.045"
       ]
     },
     "place:53ff6fe85b09da23": {
@@ -24407,7 +24408,8 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет"
+        "Сехет",
+        "sehet_s23"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24446,16 +24448,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.045",
-          "state": "Обустроил отдельное укрытие, получил разрешение Матери оставаться по собственному желанию. Один из местных детёнышей принёс плод."
-        },
-        {
+          "seen": "s23.text.046",
           "state": "Обустроил отдельное укрытие, получил разрешение Матери оставаться по собственному желанию. Один из местных детёнышей принёс плод."
         }
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
-        "recovery/HOT.json"
+        "s23.text.046"
       ]
     },
     "seina": {
@@ -25600,7 +25599,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25608,13 +25607,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T10:34:00",
-          "excerpt": "вал нас, но я не знаю, можно было бы уйти, и среди всех воспоминаний ответа на этот вопрос у меня нет. Шуб-Ниггурат застыла. Из многочисленных отверстий на поверхности её тела медленно втянулись чувствительные органы. Остались лишь глубокие влажные полости, из",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.043"
         },
         {
           "at": "0010-10-04T11:36:00",
@@ -25629,21 +25621,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.045"
+        },
+        {
+          "at": "0010-10-04T12:08:00",
+          "excerpt": "ext color=\"secondary\" size=\"xs\">Понедельник, 4 октября 1287 года · 12:08</text> ### Лес Чёрной Козы Шуб-Ниггурат раздвинула края вскрытой телесной оболочки погибшего представителя Тёмной молоди, предоставляя Шики возможность осмотреть внутренние структуры. Ана",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.046"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.045",
-          "state": "Приняла отказ от смены формы, показала собственную изменчивость, изолировала поражённую ткань погибшего детёныша и обратилась к Шики."
+          "seen": "s23.text.046",
+          "state": "Предоставила тело и здорового сородича для сравнения, выяснила место обнаружения погибшего, не касается белёсого узла."
         },
         {
-          "state": "Приняла отказ от смены формы, показала собственную изменчивость, изолировала поражённую ткань погибшего детёныша и обратилась к Шики."
+          "state": "Предоставила тело и здорового сородича для сравнения, выяснила место обнаружения погибшего, не касается белёсого узла."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s23.text.045"
+        "s23.text.046"
       ]
     },
     "signalshchik": {
@@ -27449,7 +27448,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.045",
+          "seen": "s23.text.046",
           "state": "Подошёл к останкам, спросил Мать о причине гибели."
         },
         {
@@ -27458,8 +27457,7 @@
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.045"
+        "recovery/HOT.json"
       ]
     },
     "yig_vault_collective": {
@@ -27923,5 +27921,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2377
+  "source_turns_indexed": 2378
 }
