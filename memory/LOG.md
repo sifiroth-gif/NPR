@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.126: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.125: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s23.text.124: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Коюки (`npc/western_nest_young_courier`), Какаши Хатакэ (`npc/kakashi`), Гаара (`npc/gaara`)
 - s23.text.123: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Тэруми Мэй (`npc/terumi_mei`), Йиг (`npc/yig`)

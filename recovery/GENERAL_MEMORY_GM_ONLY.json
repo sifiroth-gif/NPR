@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.125",
+  "cursor": "s23.text.126",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 283,
+      "mention_count": 284,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T12:39:00",
-          "excerpt": "Ты здоров. Поздравляю Итачи. И приветствую кисамэ. #достаю с верхней полки сакэ и ставлю на стол# Итачи теперь можешь выпить за свой день рождения но немного. #иду к вытяжке и закуриваю# <text color=\"se",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.123"
         },
         {
           "at": "0010-10-26T13:15:00",
@@ -3121,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.125"
+        },
+        {
+          "at": "0010-10-27T00:01:00",
+          "excerpt": "с братом. На столе между ними оставались следы недавнего застолья. Кувшин сакэ был почти пуст, однако перед Итачи стояла чашка обычного чая. **Саске:** — Вместе мы сможем противостоять Акацуки. И ни одной деревне не придётся присягать на верность. Итачи некото",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.126"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.125",
-          "state": "Общается с Кисамэ, отодвинул его кольцо от себя. Самостоятельная бытовая активность сохраняется."
+          "seen": "s23.text.126",
+          "state": "Поддержал идею объединения при сохранении личной свободы и обычной жизни, спросил его устройство."
         },
         {
-          "state": "Общается с Кисамэ, отодвинул его кольцо от себя. Самостоятельная бытовая активность сохраняется."
+          "state": "Поддержал идею объединения при сохранении личной свободы и обычной жизни, спросил его устройство."
         }
       ],
       "sources": [
@@ -3137,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.125"
+        "s23.text.126"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5056,17 +5056,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.125",
-          "state": "Снял своё кольцо Акацуки, оно лежит на столе. Предложил Шики и братьям обсудить сведения о Кабуто, Акацуки и своё будущее."
+          "seen": "s23.text.126",
+          "state": "Заинтересован в предложенном объединении при возможности уйти живым, спросил название."
         },
         {
-          "state": "Снял своё кольцо Акацуки, оно лежит на столе. Предложил Шики и братьям обсудить сведения о Кабуто, Акацуки и своё будущее."
+          "state": "Заинтересован в предложенном объединении при возможности уйти живым, спросил название."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.125"
+        "s23.text.126"
       ]
     },
     "konan": {
@@ -19515,12 +19515,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.125",
+        "s23.text.126",
         "s23.text.110",
         "s23.text.114",
         "s23.text.122",
         "s23.text.123",
-        "s23.text.124"
+        "s23.text.124",
+        "s23.text.125"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24855,17 +24856,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.125",
-          "state": "Присутствует при разговоре с Кисамэ, рассматривает снятое кольцо."
+          "seen": "s23.text.126",
+          "state": "Поддержал совместное противостояние Акацуки без присяги деревням."
         },
         {
-          "state": "Присутствует при разговоре с Кисамэ, рассматривает снятое кольцо."
+          "state": "Поддержал совместное противостояние Акацуки без присяги деревням."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.125"
+        "s23.text.126"
       ]
     },
     "sayu": {
@@ -25886,8 +25887,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s23.text.125"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -28470,5 +28470,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2455
+  "source_turns_indexed": 2456
 }
