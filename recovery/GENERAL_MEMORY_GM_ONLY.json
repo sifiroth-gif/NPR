@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.026",
+  "cursor": "s23.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12935,8 +12935,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.026",
-        "s23.text.025"
+        "s23.text.027",
+        "s23.text.025",
+        "s23.text.026"
       ]
     },
     "place:5e4c8ce72dede2f4": {
@@ -24305,7 +24306,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24313,13 +24314,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T12:46:00",
-          "excerpt": "нулся его лица через разделявшую их ткань. **Йиг:** — Я даже не помню, сколько лет ему было, когда я ушёл. Сехет тихо зашевелился на его руках. Его собственное сердце продолжало сокращаться независимо от затихающего Хранилища. Йиг развернулся к выходу. **Йиг:*",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.023"
         },
         {
           "at": "0010-10-03T14:02:00",
@@ -24334,11 +24328,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.026"
+        },
+        {
+          "at": "0010-10-03T14:22:00",
+          "excerpt": "зал, что Тулу вспоминали лежащим под морями, городами и снами, а его близость могла искажать мысли. Сехет спросил, враг ли это. Йиг ответил о неоднозначности древнего родства и вражды. Фрагментарный интегрированный образ огромной фигуры под тяжёлой тёмной водо",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.027"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.026",
+          "seen": "s23.text.027",
           "state": "Жив, дыхание ровнее, собственные движения пальцев и хвоста координированы; остаётся слаб, отец поддерживает."
         },
         {
@@ -24348,7 +24349,7 @@
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.026"
+        "s23.text.027"
       ]
     },
     "seina": {
@@ -27186,17 +27187,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.026",
-          "state": "Сообщил известное ему материнское предание о Кассогте; спрашивает Шики об узнаваемости имени."
+          "seen": "s23.text.027",
+          "state": "Сопоставил отростки и рассказ Шики с преданием; высказал гипотезу, предложил свидетельство Матери как проверку."
         },
         {
-          "state": "Сообщил известное ему материнское предание о Кассогте; спрашивает Шики об узнаваемости имени."
+          "state": "Сопоставил отростки и рассказ Шики с преданием; высказал гипотезу, предложил свидетельство Матери как проверку."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.026"
+        "s23.text.027"
       ]
     },
     "yig_vault_collective": {
@@ -27660,5 +27661,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2358
+  "source_turns_indexed": 2359
 }
