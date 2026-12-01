@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.084",
+  "cursor": "s23.text.085",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2048,7 +2048,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 92,
+      "mention_count": 93,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2056,13 +2056,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-07-15T17:10:00",
-          "excerpt": "я. Он положил тетрадь на край стола и удалился, не требуя немедленного ответа. Вскоре раздался сигнал коммуникатора. **Гаара:** — Шики, предупреждение передано. Из Облака подтвердили получение сообщения. Райкагэ распорядился усилить меры безопасности. После не",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.085"
         },
         {
           "at": "0010-07-16T18:25:00",
@@ -2077,17 +2070,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.084"
+        },
+        {
+          "at": "0010-10-21T06:59:00",
+          "excerpt": "держать» и «допрос» от него красноречивы. А сейчас прости, то же самое я должен сообщить Мидзукагэ. **Гаара:** — Понимаю. Остаёмся на связи. После завершения разговора в убежище вновь стало тихо. Сирамэ устроилась возле стены, подобрав под себя длинное белое т",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.085"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.084",
-          "state": "На связи с Шики, подтвердил неизменность соглашения с Суной; спрашивает об обвинениях и здоровье."
+          "seen": "s23.text.085",
+          "state": "Завершил разговор после сообщения об отсутствии повреждений и конкретного обвинения."
+        },
+        {
+          "state": "Завершил разговор после сообщения об отсутствии повреждений и конкретного обвинения."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "s23.text.084"
+        "recovery/HOT.json",
+        "s23.text.085"
       ]
     },
     "gai": {
@@ -13164,9 +13168,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.084",
+        "s23.text.085",
         "s20.text.054",
-        "s23.text.083"
+        "s23.text.083",
+        "s23.text.084"
       ]
     },
     "place:5e0b0ea21f07c154": {
@@ -25685,7 +25690,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 254,
+      "mention_count": 255,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25693,13 +25698,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-09-28T18:48:00",
-          "excerpt": "Я действительно никогда с ней не встречалась. Но её имя мне знакомо. Девушка поднялась и вышла из комнаты. Сирамэ проводила её взглядом, слегка приподняв голову над кольцами белого тела. Через несколько минут Карин вернулась с небольшой потёртой сумкой. Из вну",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.152"
         },
         {
           "at": "0010-10-03T07:46:00",
@@ -25714,26 +25712,33 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.084"
+        },
+        {
+          "at": "0010-10-21T06:59:00",
+          "excerpt": "кагэ. **Гаара:** — Понимаю. Остаёмся на связи. После завершения разговора в убежище вновь стало тихо. Сирамэ устроилась возле стены, подобрав под себя длинное белое тело. Из нижних известняковых переходов доносился шум воды, а за перегородкой различались привы",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.085"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.084",
-          "state": "В убежище, подошла к вернувшемуся Шики и улеглась рядом, не прерывая разговор.",
+          "seen": "s23.text.085",
+          "state": "Рядом с Шики, прислушивается к разговору с Мэй.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "В убежище, подошла к вернувшемуся Шики и улеглась рядом, не прерывая разговор.",
+          "state": "Рядом с Шики, прислушивается к разговору с Мэй.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s23.text.084"
+        "s23.text.085"
       ]
     },
     "shiranami": {
@@ -27047,7 +27052,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -27087,12 +27093,14 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s19.text.126",
+          "seen": "s23.text.085",
+          "state": "Получила уведомление Шики по прямому каналу, подтвердила неизменность договора Кири, уточняет обстоятельства задержания.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json"
+        "recovery/cast/terumi_mei.json",
+        "s23.text.085"
       ]
     },
     "tetsu": {
@@ -27244,7 +27252,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 187,
+      "mention_count": 188,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27252,13 +27260,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-10-21T06:50:00",
-          "excerpt": "#улыбаюсь# я тебе потом расскажу. #к джирайе# жизнь Цунадэ в опасности? <text color=\"secondary\" size=\"xs\">Четверг, 21 октября 1287 года · 06:50</text> ### Конохагакуре. Медицинский штаб Шики улыбнулся. **Мугами Шики:** — Я тебе п",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.081"
         },
         {
           "at": "0010-10-21T06:51:00",
@@ -27273,6 +27274,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.083"
+        },
+        {
+          "at": "0010-10-21T06:59:00",
+          "excerpt": "ук отодвигаемого кресла. **Мэй:** — Однако скажите, Данзо пытался задержать вас именно тогда, когда вы пришли к Цунадэ? **Ход Шики.** Шики завершил разговор с Гаарой, уведомил Мэй о разрыве с Конохой. Мэй подтвердила бессрочный договор Кири, обещала сообщить о",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.085"
         }
       ],
       "projections": [
@@ -27808,8 +27816,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s23.text.084"
+        "recovery/cast/yig.json"
       ]
     },
     "yig_vault_collective": {
@@ -28323,5 +28330,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2414
+  "source_turns_indexed": 2415
 }
