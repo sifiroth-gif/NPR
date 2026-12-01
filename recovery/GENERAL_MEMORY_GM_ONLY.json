@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.021",
+  "cursor": "s23.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,12 +12892,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.021",
+        "s23.text.022",
         "s23.text.010",
         "s23.text.011",
         "s23.text.012",
         "s23.text.013",
-        "s23.text.020"
+        "s23.text.020",
+        "s23.text.021"
       ]
     },
     "place:5dfd6588fbd52721": {
@@ -24283,7 +24284,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24291,13 +24292,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T12:28:00",
-          "excerpt": "гнуть его, но Йиг схватил их своими массивными руками и прижал к каменному полу. **Йиг:** — Оставьте моего сына! Сехет судорожно выгнулся. Его сердечный ритм нарушился, а возбуждение нервной системы стало хаотическим. Шики направил медицинскую чакру на поддерж",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.019"
         },
         {
           "at": "0010-10-03T12:36:00",
@@ -24312,11 +24306,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.021"
+        },
+        {
+          "at": "0010-10-03T12:41:00",
+          "excerpt": "м именем голоса становились тише. Некоторые вместилища уже утратили прежнюю пульсацию. У порога остановился Йиг. Сехет слабо дышал у него на руках. Отец змей смотрел на исчезающее движение внутри оболочек, не пытаясь вмешаться. **Йиг:** — Прощайте, дети мои. П",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.021",
+          "seen": "s23.text.022",
           "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
         },
         {
@@ -27163,17 +27164,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.021",
-          "state": "Собирается вынести отделённого Сехета наверх, не оставляет его одного."
+          "seen": "s23.text.022",
+          "state": "Держит живого Сехета, наблюдает угасание сети, простился с детьми."
         },
         {
-          "state": "Собирается вынести отделённого Сехета наверх, не оставляет его одного."
+          "state": "Держит живого Сехета, наблюдает угасание сети, простился с детьми."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.021"
+        "s23.text.022"
       ]
     },
     "yig_vault_collective": {
@@ -27186,7 +27187,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27194,13 +27195,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T12:28:00",
-          "excerpt": "ит# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 12:28</text> ### Подземное хранилище. Отделение Сехета **Мугами Шики:** — Подготовь Йига и Сехета к переливанию. Первый водяной клон приступил к работе. Шики создал второго двойника из во",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.019"
         },
         {
           "at": "0010-10-03T12:36:00",
@@ -27215,21 +27209,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.021"
+        },
+        {
+          "at": "0010-10-03T12:41:00",
+          "excerpt": "ики достал скальпель. Спустя мгновение его почти чёрная кровь уже смешивалась с белёсой первоматерией. Хранилище содрогнулось. В непосредственной близости от погружённой руки начался распад клеточных структур. Однако теперь первоматерия не восполняла погибающи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.021",
-          "state": "Сохраняет общую жизнедеятельность, прекратило восстановление поверхности в месте контакта; просит вернуть смерть."
+          "seen": "s23.text.022",
+          "state": "Добровольно прекращает восстановление центральной ткани, голоса угасают; сеть ещё жива."
         },
         {
-          "state": "Сохраняет общую жизнедеятельность, прекратило восстановление поверхности в месте контакта; просит вернуть смерть."
+          "state": "Добровольно прекращает восстановление центральной ткани, голоса угасают; сеть ещё жива."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.021"
+        "s23.text.022"
       ]
     },
     "zhaba": {
@@ -27643,5 +27644,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2354
+  "source_turns_indexed": 2355
 }
