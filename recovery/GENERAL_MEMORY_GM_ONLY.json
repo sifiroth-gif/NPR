@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.052",
+  "cursor": "s23.text.053",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1081,7 +1081,8 @@
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди"
+        "Проводник из Тёмной молоди",
+        "dark_young_guide_s23"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
@@ -1091,12 +1092,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.048",
-          "state": "Ушёл за старшими сородичами для ограничения доступа к оврагу."
+          "seen": "s23.text.053",
+          "state": "Вернулся со старшими сородичами к Йигу, помогает ограничить доступ."
         }
       ],
       "sources": [
-        "recovery/cast/dark_young_guide_s23.json"
+        "recovery/cast/dark_young_guide_s23.json",
+        "s23.text.053"
       ]
     },
     "deidara": {
@@ -9249,9 +9251,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.052",
+        "s23.text.053",
         "s23.text.050",
-        "s23.text.051"
+        "s23.text.051",
+        "s23.text.052"
       ]
     },
     "place:23d631f732ff64c7": {
@@ -23274,7 +23277,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -23296,21 +23299,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.052"
+        },
+        {
+          "at": "0010-10-04T13:17:00",
+          "excerpt": "е сформированных. Картина распалась прежде, чем удалось восстановить её энергетический механизм. В настоящем Абхот продолжал удерживать предложенный участок плоти перед Шики. На его поверхности медленно возникало подобие позвоночника. Отдельные позвонки формир",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.053"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.052",
-          "state": "Услышал имя Кассогта, рассказал о прежнем ограничении порождения, разрушении преграды, предложил участок плоти для возможного воздействия."
+          "seen": "s23.text.053",
+          "state": "Подтвердил прежний дождь Кассогты и временное прекращение образования порождений, удерживает участок доступным для возможной помощи."
         },
         {
-          "state": "Услышал имя Кассогта, рассказал о прежнем ограничении порождения, разрушении преграды, предложил участок плоти для возможного воздействия."
+          "state": "Подтвердил прежний дождь Кассогты и временное прекращение образования порождений, удерживает участок доступным для возможной помощи."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
         "recovery/HOT.json",
-        "s23.text.052"
+        "s23.text.053"
       ]
     },
     "razvedchik_zvuka": {
@@ -25652,8 +25662,7 @@
     "shub_child_foothill_s23": {
       "aliases": [
         "shub child foothill s23",
-        "Арха",
-        "shub_child_foothill_s23"
+        "Арха"
       ],
       "facts": [],
       "id": "shub_child_foothill_s23",
@@ -25697,8 +25706,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_child_foothill_s23.json",
-        "s23.text.052"
+        "recovery/cast/shub_child_foothill_s23.json"
       ]
     },
     "shub_niggurath": {
@@ -27554,17 +27562,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.052",
-          "state": "Остался наверху и перекрыл камнями одну ложбину, ограничивая распространение порождений."
-        },
-        {
-          "state": "Остался наверху и перекрыл камнями одну ложбину, ограничивая распространение порождений."
+          "seen": "s23.text.053",
+          "state": "Встретил вернувшихся сородичей и начал ограждение оврага."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.052"
+        "s23.text.053"
       ]
     },
     "yig_vault_collective": {
@@ -28028,5 +28032,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2384
+  "source_turns_indexed": 2385
 }
