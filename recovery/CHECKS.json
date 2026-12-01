@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s23.text.043",
+ "cursor": "s23.text.044",
  "fold_errors": [],
  "checks": [
   {
@@ -8,11 +8,6 @@
    "kind": "fight",
    "text": "d.fight без открытого боя: начни его полем start.",
    "since": "s23.text.022"
-  },
-  {
-   "turn": "s23.text.041",
-   "kind": "review",
-   "text": "Описания: только 7 содержательных абзацев, 166 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
   },
   {
    "turn": "s23.text.042",
@@ -27,18 +22,23 @@
   {
    "turn": "s23.text.043",
    "kind": "cognition",
-   "text": "shub_niggurath: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s23.text.037"
-  },
-  {
-   "turn": "s23.text.043",
-   "kind": "cognition",
    "text": "yig: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
    "turn": "s23.text.043",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 4609 знаков (норма до 4000); крупнее всего: cast 2066, truth 1245, scene 624."
+  },
+  {
+   "turn": "s23.text.044",
+   "kind": "cognition",
+   "text": "shub_niggurath: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s23.text.037"
+  },
+  {
+   "turn": "s23.text.044",
+   "kind": "will",
+   "text": "«Шуб-Ниггурат» появляется уже 8 раз, а воли у него нет: задай d.cast.shub_niggurath.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
