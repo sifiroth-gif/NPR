@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 600.0
-- at: 0010-10-04T10:11:00
+- value: 599.0
+- at: 0010-10-04T10:23:00
 - state: готов
 - why: 
-- last: turn: s23.text.031; spent: 2.5; what: Нулевой Геном: восстановление сосудов обоих глаз
+- last: turn: s23.text.042; spent: 1.0; what: Краткое проявление собственных отростков при поглощении фрагмента в 10:16
 - max: 600.0
 
 ## Knows_plus
