@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.090: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s23.text.089: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Данзо Шимура (`npc/danzo`)
 - s23.text.088: Сирамэ (`npc/shirame`)
 - s23.text.087: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), koyuki (`npc/koyuki`)
@@ -60,4 +61,3 @@
 - s23.text.033: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
 - s23.text.032: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.031: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
-- s23.text.030: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)

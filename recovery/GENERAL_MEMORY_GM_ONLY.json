@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.089",
+  "cursor": "s23.text.090",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,6 +593,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s23.text.090:0": {
+      "aliases": [
+        "canon:s23.text.090:0",
+        "s23.text.090: прямая директива игрока о календаре: инициатива Эя, соглашение Обито с Кабуто уже заключено, Наруто у Би до 24.10, Совет пяти Кагэ 01.12.1287, война весной 1288."
+      ],
+      "facts": [],
+      "id": "canon:s23.text.090:0",
+      "kind": "canon",
+      "label": "s23.text.090: прямая директива игрока о календаре: инициатива Эя, соглашение Обито с Кабуто уже заключено, Наруто у Би до 24.10, Совет пяти Кагэ 01.12.1287, война весной 1288.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.090"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1076,8 +1092,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json",
-        "s23.text.089"
+        "recovery/cast/danzo.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -3093,7 +3108,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 247,
+      "mention_count": 248,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3101,13 +3116,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-03T07:46:00",
-          "excerpt": "дома пожелтели листья. Саске закончил ремонт веранды, заменил повреждённые доски и привёл в порядок хозяйственную постройку. Итачи сидел у открытого окна с книгой. Он всё ещё оставался худощавым, но исчезла прежняя болезненная истощённость. Дыхание стало свобо",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.153"
         },
         {
           "at": "0010-10-21T07:03:00",
@@ -3122,15 +3130,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.089"
+        },
+        {
+          "at": "0010-10-21T10:28:00",
+          "excerpt": "Данзо нынче шестой Хокагэ. И знаете. Саскэ Итачи я знаю что вы решили больше никому не мстить, но Данзо не исправим и его жизнь на мой взгляд должна прерваться #мастеру: эй кагэ облака инициирует собрание кагэ Акацуки и Оби",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.089",
-          "state": "Пришёл в убежище, сел напротив Шики; видимые дыхание и движения стабильны. Услышал от Сирамэ о конфликте с Данзо, готов слушать."
+          "seen": "s23.text.090",
+          "state": "Не намерен защищать Данзо; хочет понять цель и действия Данзо после возвращения Шики."
         },
         {
-          "state": "Пришёл в убежище, сел напротив Шики; видимые дыхание и движения стабильны. Услышал от Сирамэ о конфликте с Данзо, готов слушать."
+          "state": "Не намерен защищать Данзо; хочет понять цель и действия Данзо после возвращения Шики."
         }
       ],
       "sources": [
@@ -3138,7 +3153,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.089"
+        "s23.text.090"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4014,17 +4029,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.089",
-          "state": "Пришла к Шики с медицинской сумкой; спросила о слабости, обследование не начала."
+          "seen": "s23.text.090",
+          "state": "Принесла папку октябрьских обследований, предупредила о состоянии обоих пациентов."
         },
         {
-          "state": "Пришла к Шики с медицинской сумкой; спросила о слабости, обследование не начала."
+          "state": "Принесла папку октябрьских обследований, предупредила о состоянии обоих пациентов."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s23.text.089"
+        "s23.text.090"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -5643,8 +5658,7 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ",
-        "leaf_detachment_leader_s23"
+        "Командир отряда АНБУ"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5659,8 +5673,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json",
-        "s23.text.089"
+        "recovery/cast/leaf_detachment_leader_s23.json"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -20716,6 +20729,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.090",
         "s23.text.089"
       ]
     },
@@ -24754,17 +24768,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.089",
-          "state": "Пришёл в убежище, на правом предплечье заживающие ссадины; спросил о визите Шики в Коноху."
+          "seen": "s23.text.090",
+          "state": "Заявил, что не простил Данзо и хочет участвовать, если речь о нём; ждёт объяснений."
         },
         {
-          "state": "Пришёл в убежище, на правом предплечье заживающие ссадины; спросил о визите Шики в Коноху."
+          "state": "Заявил, что не простил Данзо и хочет участвовать, если речь о нём; ждёт объяснений."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.089"
+        "s23.text.090"
       ]
     },
     "sayu": {
@@ -25744,7 +25758,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 259,
+      "mention_count": 260,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25752,13 +25766,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-21T07:03:00",
-          "excerpt": "Да, но скорее с одним конкретным. Сирамэ, а где все? <text color=\"secondary\" size=\"xs\">Четверг, 21 октября 1287 года · 07:03</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Да, но скорее с одним конкретным",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.087"
         },
         {
           "at": "0010-10-21T07:04:00",
@@ -25773,12 +25780,19 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.089"
+        },
+        {
+          "at": "0010-10-21T10:28:00",
+          "excerpt": "очу участвовать. Итачи повернул к нему голову. **Итачи:** — Сначала выслушаем Шики. За столом установилась тишина. Сирамэ расположилась между дверью и креслом, с которого могла наблюдать за всеми собравшимися. Никто из братьев не попытался встать или немедленн",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.090"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.089",
+          "seen": "s23.text.090",
           "state": "Сходила к дому Учиха, передала просьбу Шики и вернулась с братьями и Карин.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25792,7 +25806,7 @@
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s23.text.089"
+        "s23.text.090"
       ]
     },
     "shiranami": {
@@ -28382,5 +28396,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2419
+  "source_turns_indexed": 2420
 }
