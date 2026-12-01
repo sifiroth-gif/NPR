@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.017",
+  "cursor": "s23.text.018",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -21466,9 +21466,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.017",
+        "s23.text.018",
         "s23.text.015",
-        "s23.text.016"
+        "s23.text.016",
+        "s23.text.017"
       ]
     },
     "place:e931cda748015408": {
@@ -24280,7 +24281,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24288,13 +24289,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T11:12:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:12</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Йиг, они… не живы. Отец змей медленно убрал ладонь от оболочки. **Йиг:** — Тогда кто попросил меня показать ему море? В его голосе не б",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.015"
         },
         {
           "at": "0010-10-03T11:17:00",
@@ -24309,11 +24303,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.017"
+        },
+        {
+          "at": "0010-10-03T11:53:00",
+          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:53</text> ### Подземное хранилище. Сехет Шики сложил печати Суйтона. Скопившаяся между каменными плитами вода поднялась над полом. В её толще распространилась чёрная чакра, придавая жидкости усто",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.018"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.017",
+          "seen": "s23.text.018",
           "state": "Остаётся подключённым, предоставлен малый образец циркулирующей жидкости, следит за исследованием."
         },
         {
@@ -24323,7 +24324,7 @@
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.017"
+        "s23.text.018"
       ]
     },
     "seina": {
@@ -27161,17 +27162,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.017",
-          "state": "Предоставил образец крови, предложил дать необходимое количество для лечения Сехета."
+          "seen": "s23.text.018",
+          "state": "Пресёк приближение отростков к клону, освободил рабочее пространство, готов предоставить кровь."
         },
         {
-          "state": "Предоставил образец крови, предложил дать необходимое количество для лечения Сехета."
+          "state": "Пресёк приближение отростков к клону, освободил рабочее пространство, готов предоставить кровь."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.017"
+        "s23.text.018"
       ]
     },
     "yig_vault_collective": {
@@ -27184,7 +27185,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 65,
+      "mention_count": 66,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27192,13 +27193,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T11:12:00",
-          "excerpt": "ия# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:12</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Йиг, они… не живы. Отец змей медленно убрал ладонь от оболочки. **Йиг:** — Тогда кто попросил меня показать ему море? В его ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.015"
         },
         {
           "at": "0010-10-03T11:17:00",
@@ -27213,21 +27207,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.017"
+        },
+        {
+          "at": "0010-10-03T11:53:00",
+          "excerpt": "он# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:53</text> ### Подземное хранилище. Сехет Шики сложил печати Суйтона. Скопившаяся между каменными плитами вода поднялась над полом. В её толще распространилась чёрная чакра, придавая жи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.018"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.017",
-          "state": "Сохраняет питание Сехета, наблюдает исследование, назвало кровь Йига помнящей детей."
+          "seen": "s23.text.018",
+          "state": "Отвело ткань от пола по требованию Йига; жизненные соединения Сехета сохраняются."
         },
         {
-          "state": "Сохраняет питание Сехета, наблюдает исследование, назвало кровь Йига помнящей детей."
+          "state": "Отвело ткань от пола по требованию Йига; жизненные соединения Сехета сохраняются."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.017"
+        "s23.text.018"
       ]
     },
     "zhaba": {
@@ -27641,5 +27642,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2350
+  "source_turns_indexed": 2351
 }

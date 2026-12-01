@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 592.91
-- at: 0010-10-03T11:52:00
+- value: 589.33
+- at: 0010-10-03T11:53:00
 - state: готов
 - why: 
-- last: turn: s23.text.017; spent: 5.0; what: Нулевой Геном: сравнительное исследование двух живых образцов
+- last: turn: s23.text.018; spent: 3.75; what: Суйтон: Водяной клон (один)
 - max: 600.0
 
 ## Knows_plus
