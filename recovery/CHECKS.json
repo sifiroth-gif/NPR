@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s23.text.071",
+ "cursor": "s23.text.072",
  "fold_errors": [],
  "checks": [
   {
@@ -8,11 +8,6 @@
    "kind": "fight",
    "text": "d.fight без открытого боя: начни его полем start.",
    "since": "s23.text.022"
-  },
-  {
-   "turn": "s23.text.069",
-   "kind": "things",
-   "text": "kassogtha_archive_s23: неверная структура was, now"
   },
   {
    "turn": "s23.text.070",
@@ -31,13 +26,19 @@
   },
   {
    "turn": "s23.text.071",
-   "kind": "review",
-   "text": "Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст."
-  },
-  {
-   "turn": "s23.text.071",
    "kind": "write",
    "text": "Запись хода: повторно открыты campaigns/shiki/plans/SHIPPUDEN_DIVERGENCE_S20_GM_ONLY.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s23.text.072",
+   "kind": "horror",
+   "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (yig). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
+  },
+  {
+   "turn": "s23.text.072",
+   "kind": "review",
+   "text": "Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст.",
+   "since": "s23.text.071"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
