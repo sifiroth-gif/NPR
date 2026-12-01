@@ -412,3 +412,4 @@
 - За границей проёма святилища Отца змей, горная расселина · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-gornaya-rasseli` · 1 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, святилище Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-svyatilishche-m` · 1 ход(ов), s23–s23
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
+- Западная граница Страны Огня, заброшенная переправа · `places/zapadnaya-granitsa-strany-ognya-zabroshennaya-pereprava` · 1 ход(ов), s23–s23
