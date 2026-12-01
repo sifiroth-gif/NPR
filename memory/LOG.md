@@ -60,4 +60,3 @@
 - s23.text.009: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.008: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.007: Йиг (`npc/yig`), план сюжета
-- s23.text.006: Йиг (`npc/yig`), план сюжета
