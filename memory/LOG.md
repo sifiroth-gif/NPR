@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.012: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.011: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.010: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.009: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
@@ -60,4 +61,3 @@
 - s22.text.108: Джирайя (`npc/jiraiya`), Фукасаку (`npc/fukasaku`), Наруто Узумаки (`npc/naruto`), Сима (`npc/shima`), поправки игрока: 1
 - s22.text.107: Джирайя (`npc/jiraiya`), Фукасаку (`npc/fukasaku`), Наруто Узумаки (`npc/naruto`), Сима (`npc/shima`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.106: Джирайя (`npc/jiraiya`), Сима (`npc/shima`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s22.text.105: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
