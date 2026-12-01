@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.020",
+  "cursor": "s23.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,11 +12892,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.020",
+        "s23.text.021",
         "s23.text.010",
         "s23.text.011",
         "s23.text.012",
-        "s23.text.013"
+        "s23.text.013",
+        "s23.text.020"
       ]
     },
     "place:5dfd6588fbd52721": {
@@ -24276,14 +24277,13 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24291,13 +24291,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T11:53:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:53</text> ### Подземное хранилище. Сехет Шики сложил печати Суйтона. Скопившаяся между каменными плитами вода поднялась над полом. В её толще распространилась чёрная чакра, придавая жидкости усто",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.018"
         },
         {
           "at": "0010-10-03T12:28:00",
@@ -24312,11 +24305,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.020"
+        },
+        {
+          "at": "0010-10-03T12:38:00",
+          "excerpt": "о смысл в происходящем под рукой Шики. **Хранилище:** — Ты принёс конец. Йиг отступил ещё на несколько шагов. Сехет лежал у него на руках, прижав голову к груди отца. Его сердце продолжало работать самостоятельно. **Хранилище:** — Мы помним, как просили Нуга и",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.020",
+          "seen": "s23.text.021",
           "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
         },
         {
@@ -24325,8 +24325,7 @@
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
-        "recovery/HOT.json",
-        "s23.text.020"
+        "recovery/HOT.json"
       ]
     },
     "seina": {
@@ -27164,17 +27163,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.020",
-          "state": "Держит живого отделённого Сехета; услышал оценку Шики, отступил от вместилищ, спрашивает о реакции плоти."
+          "seen": "s23.text.021",
+          "state": "Собирается вынести отделённого Сехета наверх, не оставляет его одного."
         },
         {
-          "state": "Держит живого отделённого Сехета; услышал оценку Шики, отступил от вместилищ, спрашивает о реакции плоти."
+          "state": "Собирается вынести отделённого Сехета наверх, не оставляет его одного."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.020"
+        "s23.text.021"
       ]
     },
     "yig_vault_collective": {
@@ -27187,7 +27186,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27195,13 +27194,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T11:53:00",
-          "excerpt": "он# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:53</text> ### Подземное хранилище. Сехет Шики сложил печати Суйтона. Скопившаяся между каменными плитами вода поднялась над полом. В её толще распространилась чёрная чакра, придавая жи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.018"
         },
         {
           "at": "0010-10-03T12:28:00",
@@ -27216,21 +27208,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.020"
+        },
+        {
+          "at": "0010-10-03T12:38:00",
+          "excerpt": "распада сразу становились материалом для дальнейшего образования клеток. Затем произошло нечто странное. Хранилище прекратило восстанавливать ткань непосредственно под ладонью Шики. Вокруг его пальцев образовалось углубление, границы которого оставались устойч",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.020",
-          "state": "Контактирует с ладонью Шики без проникновения; выражает узнавание и спрашивает, почему он покинул общую плоть."
+          "seen": "s23.text.021",
+          "state": "Сохраняет общую жизнедеятельность, прекратило восстановление поверхности в месте контакта; просит вернуть смерть."
         },
         {
-          "state": "Контактирует с ладонью Шики без проникновения; выражает узнавание и спрашивает, почему он покинул общую плоть."
+          "state": "Сохраняет общую жизнедеятельность, прекратило восстановление поверхности в месте контакта; просит вернуть смерть."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.020"
+        "s23.text.021"
       ]
     },
     "zhaba": {
@@ -27644,5 +27643,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2353
+  "source_turns_indexed": 2354
 }
