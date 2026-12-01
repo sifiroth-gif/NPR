@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.063",
+  "cursor": "s23.text.064",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -18476,9 +18476,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.063",
+        "s23.text.064",
         "s23.text.061",
-        "s23.text.062"
+        "s23.text.062",
+        "s23.text.063"
       ]
     },
     "place:b45bf21b7f83117f": {
@@ -24608,17 +24609,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.063",
-          "state": "Самостоятельно приподнялся, держась за ствол; Йиг страхует, не поднимает."
+          "seen": "s23.text.064",
+          "state": "Отведён Йигом за ствол у жилища."
         },
         {
-          "state": "Самостоятельно приподнялся, держась за ствол; Йиг страхует, не поднимает."
+          "state": "Отведён Йигом за ствол у жилища."
         }
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.063"
+        "s23.text.064"
       ]
     },
     "seina": {
@@ -25756,8 +25757,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25796,7 +25796,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.063",
+          "seen": "s23.text.064",
           "state": "Изолировала растущую поражённую ветвь на каменной площадке оболочкой без непосредственного контакта с ней."
         },
         {
@@ -25805,8 +25805,7 @@
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s23.text.063"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -27612,17 +27611,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.063",
-          "state": "Остаётся у сына, страхует его самостоятельную попытку подняться."
+          "seen": "s23.text.064",
+          "state": "Отвёл Сехета за ствол при появлении круговерти."
         },
         {
-          "state": "Остаётся у сына, страхует его самостоятельную попытку подняться."
+          "state": "Отвёл Сехета за ствол при появлении круговерти."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.063"
+        "s23.text.064"
       ]
     },
     "yig_vault_collective": {
@@ -27685,7 +27684,7 @@
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -27693,13 +27692,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.044"
-        },
-        {
-          "at": "0010-10-04T14:49:00",
-          "excerpt": "ьких сторон. Он исходил из открывшегося пространства, из камня в руке и из самого воздуха вокруг древних плит. **Йог-Сотот:** — Кассогта. Мугами Шики. Два имени прозвучали одновременно, но оставались отчётливо различимыми. В глубине одной из сфер проступили оч",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.061"
         },
         {
           "at": "0010-10-04T15:02:00",
@@ -27714,21 +27706,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.063"
+        },
+        {
+          "at": "0010-10-04T15:07:00",
+          "excerpt": "шенно независимых явлений. Серебристые сферы Йог-Сотота изменили расположение, частично заслонив видимое. **Йог-Сотот:** — Азатот. За пределами врат лес продолжал жить. Слышалось дыхание Сехета, шорох листьев под ногами Йига, движения многочисленных конечносте",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.064"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.063",
-          "state": "Показал доступные пространственно-временные следы прежней сенсорики, дождя и линьки; объяснил неполную доступность памяти, не обещал её полного восстановления."
+          "seen": "s23.text.064",
+          "state": "Назвал Азатота, частично заслонил хаотическую область и объяснил ограниченность её воспринимаемой формы."
         },
         {
-          "state": "Показал доступные пространственно-временные следы прежней сенсорики, дождя и линьки; объяснил неполную доступность памяти, не обещал её полного восстановления."
+          "state": "Назвал Азатота, частично заслонил хаотическую область и объяснил ограниченность её воспринимаемой формы."
         }
       ],
       "sources": [
         "recovery/cast/yog_sothoth_s23.json",
         "recovery/HOT.json",
-        "s23.text.063"
+        "s23.text.064"
       ]
     },
     "zhaba": {
@@ -28142,5 +28141,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2395
+  "source_turns_indexed": 2396
 }
