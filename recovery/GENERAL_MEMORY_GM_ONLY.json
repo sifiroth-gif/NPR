@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.067",
+  "cursor": "s23.text.068",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1081,22 +1081,32 @@
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди"
+        "Проводник из Тёмной молоди",
+        "dark_young_guide_s23"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
       "kind": "npc",
       "label": "Проводник из Тёмной молоди",
-      "mention_count": 0,
-      "mentions": [],
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-10-05T12:18:00",
+          "excerpt": "побережье. Чёрные скалы **Мугами Шики:** — Это мне снилось. Пойдём. Перед уходом на поляну вернулся проводник из Тёмной молоди. При виде Шики его многочисленные ротовые отверстия сомкнулись. Он приблизился к Йигу, обходя лекаря по широкой дуге. **Проводник:** ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.068"
+        }
+      ],
       "projections": [
         {
-          "seen": "s23.text.056",
-          "state": "Вернулся со старшими сородичами к Йигу, помогает ограничить доступ."
+          "seen": "s23.text.068",
+          "state": "Вернулся на поляну, подтвердил предупреждение сородичей и проверку ограждения; держится на расстоянии от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/dark_young_guide_s23.json"
+        "recovery/cast/dark_young_guide_s23.json",
+        "s23.text.068"
       ]
     },
     "deidara": {
@@ -20238,6 +20248,25 @@
         "s02.text.096"
       ]
     },
+    "place:d20e3502e2f3a6a6": {
+      "aliases": [
+        "place:d20e3502e2f3a6a6",
+        "За границей проёма святилища Отца змей, северное побережье, пещера Кассогты",
+        "За границей проёма святилища Отца змей",
+        "северное побережье",
+        "пещера Кассогты"
+      ],
+      "facts": [],
+      "id": "place:d20e3502e2f3a6a6",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, северное побережье, пещера Кассогты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.068"
+      ]
+    },
     "place:d2308d8cf5793c59": {
       "aliases": [
         "place:d2308d8cf5793c59",
@@ -25771,8 +25800,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25813,15 +25841,10 @@
         {
           "seen": "s23.text.067",
           "state": "Предоставила отдельное укрытие, изолировала принесённые поражённые ветви, сообщила о прежнем убежище Кассогты."
-        },
-        {
-          "state": "Предоставила отдельное укрытие, изолировала принесённые поражённые ветви, сообщила о прежнем убежище Кассогты."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s23.text.067"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -27627,17 +27650,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.067",
-          "state": "Приготовил сосуды с землёй и семенами для посещения могил, сообщил о близости убежища Кассогты."
-        },
-        {
-          "state": "Приготовил сосуды с землёй и семенами для посещения могил, сообщил о близости убежища Кассогты."
+          "seen": "s23.text.068",
+          "state": "Прибыл к древним могилам детей с землёй и семенами, расчистил надгробие и указал Шики путь к пещере."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.067"
+        "s23.text.068"
       ]
     },
     "yig_vault_collective": {
@@ -27693,8 +27712,7 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот",
-        "yog_sothoth_s23"
+        "Йог-Сотот"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
@@ -27738,8 +27756,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yog_sothoth_s23.json",
-        "s23.text.067"
+        "recovery/cast/yog_sothoth_s23.json"
       ]
     },
     "zhaba": {
@@ -28153,5 +28170,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2398
+  "source_turns_indexed": 2399
 }
