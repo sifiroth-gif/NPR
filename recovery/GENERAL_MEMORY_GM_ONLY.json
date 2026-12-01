@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.070",
+  "cursor": "s23.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4156,11 +4156,12 @@
       "mentions": [],
       "projections": [
         {
-          "since": "s23.text.070"
+          "since": "s23.text.070",
+          "turn": "s23.text.071"
         }
       ],
       "sources": [
-        "s23.text.070"
+        "s23.text.071"
       ]
     },
     "keiji": {
@@ -22938,6 +22939,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.071",
         "s23.text.070"
       ]
     },
@@ -27706,13 +27708,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.070",
-          "state": "Оставил Шики в медитации и отправился посетить могилы. Обещал вернуться к вечеру."
+          "seen": "s23.text.071",
+          "state": "Возвращается к обсерватории после посещения мест погребения; слышны его шаги снаружи."
+        },
+        {
+          "state": "Возвращается к обсерватории после посещения мест погребения; слышны его шаги снаружи."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "s23.text.070"
+        "recovery/HOT.json",
+        "s23.text.071"
       ]
     },
     "yig_vault_collective": {
@@ -28226,5 +28232,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2401
+  "source_turns_indexed": 2402
 }

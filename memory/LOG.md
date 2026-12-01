@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.071: Йиг (`npc/yig`), вещь `kassogtha_archive_s23`
 - s23.text.070: Йиг (`npc/yig`), вещь `kassogtha_archive_s23`, план сюжета
 - s23.text.069: Арха (`npc/shub_child_foothill_s23`), Сехет (`npc/sehet_s23`), вещь `kassogtha_archive_s23`, план сюжета
 - s23.text.068: Йиг (`npc/yig`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
@@ -59,4 +60,3 @@
 - s23.text.014: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), Сехет (`npc/sehet_s23`), план сюжета
 - s23.text.013: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.012: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
-- s23.text.011: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
