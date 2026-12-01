@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.123",
+  "cursor": "s23.text.124",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2081,12 +2081,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.093",
+          "seen": "s23.text.124",
           "state": "Завершил прямую связь, согласившись озвучить позицию Шики непосредственно на Совете."
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "s23.text.124"
       ]
     },
     "gai": {
@@ -3092,7 +3093,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 281,
+      "mention_count": 282,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3101,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T12:32:00",
-          "excerpt": "целостность. Коюки подняла маленькую белую голову. **Коюки:** — Шики, ты проснулся! Из кухни показался Итачи. Он самостоятельно шёл навстречу, без прежней одышки. **Итачи:** — Как ты себя чувствуешь? **Ход Шики.** Шики самостоятельно встал после сна; остаточна",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.121"
         },
         {
           "at": "0010-10-26T12:36:00",
@@ -3121,15 +3115,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.123"
+        },
+        {
+          "at": "0010-10-26T13:15:00",
+          "excerpt": "перепончатые пальцы, затем на Шики. **Кисамэ:** — В таком случае я здесь вполне вписываюсь в общество. Итачи рассмеялся. Негромко, совершенно естественно, без привычного приступа кашля, который прежде заставлял его сдерживаться даже в такие минуты. Саске принё",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
-          "state": "Получил подтверждение выздоровления от Шики, поблагодарил, сообщил Саске, обнял брата, налил немного сакэ."
+          "seen": "s23.text.124",
+          "state": "Самостоятельно приготовил обед вместе с Карин, общается с бывшим напарником, свободно дышит. Восстановительное наблюдение сохраняется."
         },
         {
-          "state": "Получил подтверждение выздоровления от Шики, поблагодарил, сообщил Саске, обнял брата, налил немного сакэ."
+          "state": "Самостоятельно приготовил обед вместе с Карин, общается с бывшим напарником, свободно дышит. Восстановительное наблюдение сохраняется."
         }
       ],
       "sources": [
@@ -3137,7 +3138,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.123"
+        "s23.text.124"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3526,7 +3527,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 92,
+      "mention_count": 93,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -3534,13 +3535,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-10-21T17:58:00",
-          "excerpt": "ние следующих двух часов убежище постепенно наполнилось привычными звуками. Вернулся Саске, сопровождаемый Джуго и Сирамэ. В общей части началось обсуждение предстоящей операции. Джуго согласился помогать с охраной. --- <text color=\"secondary\" size=\"xs\">17:58<",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.109"
         },
         {
           "at": "0010-10-24T12:25:00",
@@ -3555,16 +3549,27 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.116"
+        },
+        {
+          "at": "0010-10-26T13:15:00",
+          "excerpt": "ных овощей и бульона. Сирамэ устроилась возле стены, где каменные плиты были теплее. Из дальнего коридора вернулся Джуго, привлечённый шумом голосов. На столе, совсем недавно заваленном медицинскими записями, теперь стояли чашки, тарелки и бутылка сакэ. Рядом ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.115",
+          "seen": "s23.text.124",
+          "state": "Вместе с Сирамэ распределил наблюдение за подходами к убежищу."
+        },
+        {
           "state": "Вместе с Сирамэ распределил наблюдение за подходами к убежищу."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json"
+        "recovery/cast/jugo.json",
+        "recovery/HOT.json"
       ]
     },
     "kabuto": {
@@ -3862,12 +3867,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.112",
+          "seen": "s23.text.124",
           "state": "Вернулся в жилище Конохи через Хирайшин, убрал монету и сохранил записи; обещал сообщать результаты."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s23.text.124"
       ]
     },
     "kakuzu": {
@@ -4013,7 +4019,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
+          "seen": "s23.text.124",
           "state": "Принесла чашки для празднования."
         },
         {
@@ -4022,8 +4028,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s23.text.123"
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -5061,17 +5066,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
-          "state": "Приветствовал возможность отпраздновать выздоровление Итачи, поднял чашку, выразил уважение к совершённому Шики."
+          "seen": "s23.text.124",
+          "state": "Согласился отложить разговор об Акацуки, снял дорожную накидку, участвует в обеде."
         },
         {
-          "state": "Приветствовал возможность отпраздновать выздоровление Итачи, поднял чашку, выразил уважение к совершённому Шики."
+          "state": "Согласился отложить разговор об Акацуки, снял дорожную накидку, участвует в обеде."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.123"
+        "s23.text.124"
       ]
     },
     "konan": {
@@ -19520,10 +19525,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.123",
+        "s23.text.124",
         "s23.text.110",
         "s23.text.114",
-        "s23.text.122"
+        "s23.text.122",
+        "s23.text.123"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24858,7 +24864,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
+          "seen": "s23.text.124",
           "state": "Услышал от Итачи подтверждение выздоровления, обнял его."
         },
         {
@@ -24867,8 +24873,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.123"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -25016,7 +25021,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
+          "seen": "s23.text.124",
           "state": "Присутствует при осмотре Итачи."
         },
         {
@@ -25852,7 +25857,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 284,
+      "mention_count": 285,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25860,13 +25865,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-26T04:30:00",
-          "excerpt": "#улыбаюсь, тихо опускаюсь кладу голову на тело Сирамэ# можно....я побуду...так <text color=\"secondary\" size=\"xs\">Вторник, 26 октября 1287 года · 04:26</text> ### Страна Рек. Убежище Шики Шики слабо улыбнулся, медленно опустил",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.119"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -25881,19 +25879,32 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.121"
+        },
+        {
+          "at": "0010-10-26T13:15:00",
+          "excerpt": "оспитанная! Кисамэ расхохотался. Постепенно убежище наполнилось запахом горячего риса, жареных овощей и бульона. Сирамэ устроилась возле стены, где каменные плиты были теплее. Из дальнего коридора вернулся Джуго, привлечённый шумом голосов. На столе, совсем не",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.124"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.121",
+          "seen": "s23.text.124",
           "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -26798,7 +26809,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 110,
+      "mention_count": 111,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26806,13 +26817,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-05T14:24:00",
-          "excerpt": "рганами. Кассогта изучал их. В древних записях сохранились целые последовательности наблюдений над организмами, способными менять собственную биологическую организацию. Одно существо сохраняло память при постепенной замене всех чувствительных структур. Другое ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.070"
         },
         {
           "at": "0010-10-05T21:58:00",
@@ -26827,6 +26831,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.114"
+        },
+        {
+          "at": "0010-10-26T13:15:00",
+          "excerpt": "енькая белая змея с интересом рассматривала огромный свёрток, под бинтами которого непрерывно двигалось живое существо. Когда меч приподнял рукоять, Коюки отпрянула и возмущённо зашипела. **Кисамэ:** — Не бойся, малышка. У неё просто отвратительные манеры. Сам",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.124"
         }
       ],
       "projections": [
@@ -27207,8 +27218,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -27254,8 +27264,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "s23.text.123"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "tetsu": {
@@ -27785,13 +27794,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 273,
+      "mention_count": 274,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -27799,13 +27809,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-10-26T12:32:00",
-          "excerpt": "одним из своих широких колец. На краю одеяла, в непосредственной близости от его руки, свернулась маленькая белая Коюки. Медицинская комната была приведена в порядок. Сосуды с остатками патологической ткани убрали, поверхности очистили. Лишь на металлической н",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.120"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -27820,20 +27823,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.123"
+        },
+        {
+          "at": "0010-10-26T13:15:00",
+          "excerpt": "* — Готовить обед. Мне, кажется, только что разрешили жить. Сэйна улыбнулась и отложила медицинский журнал. Коюки тем временем подобралась к Самэхаде. Маленькая белая змея с интересом рассматривала огромный свёрток, под бинтами которого непрерывно двигалось жи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.124"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.123",
-          "state": "Коюки находится в убежище, ранее была рядом с Шики при пробуждении."
+          "seen": "s23.text.124",
+          "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
         },
         {
-          "state": "Коюки находится в убежище, ранее была рядом с Шики при пробуждении."
+          "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.124"
       ]
     },
     "white_snake_sage": {
@@ -27975,8 +27986,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s23.text.123"
+        "recovery/cast/yig.json"
       ]
     },
     "yig_vault_collective": {
@@ -28483,5 +28493,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2453
+  "source_turns_indexed": 2454
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.124: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Коюки (`npc/western_nest_young_courier`), Какаши Хатакэ (`npc/kakashi`), Гаара (`npc/gaara`)
 - s23.text.123: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Тэруми Мэй (`npc/terumi_mei`), Йиг (`npc/yig`)
 - s23.text.122: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Коюки (`npc/western_nest_young_courier`)
 - s23.text.121: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
@@ -60,4 +61,3 @@
 - s23.text.068: Йиг (`npc/yig`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
 - s23.text.067: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Йог-Сотот (`npc/yog_sothoth_s23`), план сюжета
 - s23.text.065: Йог-Сотот (`npc/yog_sothoth_s23`), Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), вещь `yeb_gate_stone_s23`, план сюжета
-- s23.text.064: Йог-Сотот (`npc/yog_sothoth_s23`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
