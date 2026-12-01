@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.112",
+  "cursor": "s23.text.113",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 270,
+      "mention_count": 271,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T17:59:00",
-          "excerpt": "ч. Он явно не ожидал услышать подобное обращение от своего бывшего ученика. Затем в дверном проёме появился Итачи. Рука Какаши непроизвольно приблизилась к подсумку с оружием. Движение оборвалось на полпути. Перед ним стоял человек, которого он привык считать ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.110"
         },
         {
           "at": "0010-10-21T20:00:00",
@@ -3121,23 +3114,26 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.112"
+        },
+        {
+          "at": "0010-10-21T20:04:00",
+          "excerpt": "стал прежнюю записку Кисамэ и положил рядом с письмом. За три месяца бумага успела пожелтеть на сгибах. Итачи внимательно перечитал последние строки послания. На лице старшего Учихи появилось слабое подобие улыбки. **Итачи:** — Хотелось бы снова увидеть его. Т",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.113"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.112",
-          "state": "Находится возле комнаты, предупредил о риске для Кисамэ при попытке выхода."
-        },
-        {
-          "state": "Находится возле комнаты, предупредил о риске для Кисамэ при попытке выхода."
+          "seen": "s23.text.113",
+          "state": "Выразил желание вновь увидеть Кисамэ, после встречи с Какаши направился к кухне отдыхать."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s23.text.112"
+        "s23.text.113"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3867,8 +3863,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s23.text.112"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -5616,8 +5611,7 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ",
-        "leaf_detachment_leader_s23"
+        "Командир отряда АНБУ"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5632,8 +5626,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json",
-        "s23.text.112"
+        "recovery/cast/leaf_detachment_leader_s23.json"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -12267,6 +12260,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.113",
         "s23.text.112"
       ]
     },
@@ -24822,17 +24816,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.112",
-          "state": "Предъявил письмо Кисамэ через посредника от 15.10 о намерении выйти из Акацуки."
+          "seen": "s23.text.113",
+          "state": "Подтвердил прежний канал связи через посредника, хранит обе записки, предложил завтра передать сообщение Кисамэ."
         },
         {
-          "state": "Предъявил письмо Кисамэ через посредника от 15.10 о намерении выйти из Акацуки."
+          "state": "Подтвердил прежний канал связи через посредника, хранит обе записки, предложил завтра передать сообщение Кисамэ."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.112"
+        "s23.text.113"
       ]
     },
     "sayu": {
@@ -28436,5 +28430,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2442
+  "source_turns_indexed": 2443
 }
