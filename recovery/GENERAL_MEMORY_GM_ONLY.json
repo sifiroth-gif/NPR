@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.069",
+  "cursor": "s23.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4154,9 +4154,13 @@
       "label": "Слоистое хранилище записей Кассогты",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "since": "s23.text.070"
+        }
+      ],
       "sources": [
-        "s23.text.069"
+        "s23.text.070"
       ]
     },
     "keiji": {
@@ -22918,6 +22922,25 @@
         "s18.text.127"
       ]
     },
+    "place:fcaa2033657388a4": {
+      "aliases": [
+        "place:fcaa2033657388a4",
+        "За границей проёма святилища Отца змей, северное побережье, обсерватория Кассогты",
+        "За границей проёма святилища Отца змей",
+        "северное побережье",
+        "обсерватория Кассогты"
+      ],
+      "facts": [],
+      "id": "place:fcaa2033657388a4",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, северное побережье, обсерватория Кассогты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.070"
+      ]
+    },
     "place:fcd327ae808eead8": {
       "aliases": [
         "place:fcd327ae808eead8",
@@ -24651,8 +24674,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24696,8 +24718,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "s23.text.069"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -25785,8 +25806,7 @@
     "shub_child_foothill_s23": {
       "aliases": [
         "shub child foothill s23",
-        "Арха",
-        "shub_child_foothill_s23"
+        "Арха"
       ],
       "facts": [],
       "id": "shub_child_foothill_s23",
@@ -25830,8 +25850,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_child_foothill_s23.json",
-        "s23.text.069"
+        "recovery/cast/shub_child_foothill_s23.json"
       ]
     },
     "shub_niggurath": {
@@ -26522,7 +26541,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 107,
+      "mention_count": 108,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26530,13 +26549,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T13:30:00",
-          "excerpt": "бсидиановой преградой отступила глубже. Последние различимые чувствительные органы растворились в общей массе. Существо, существовавшее задолго до появления человеческого языка, вновь погрузилось в бесконечный цикл собственного порождения. Йиг тем временем сня",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.055"
         },
         {
           "at": "0010-10-04T15:06:00",
@@ -26551,6 +26563,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.065"
+        },
+        {
+          "at": "0010-10-05T14:24:00",
+          "excerpt": "рганами. Кассогта изучал их. В древних записях сохранились целые последовательности наблюдений над организмами, способными менять собственную биологическую организацию. Одно существо сохраняло память при постепенной замене всех чувствительных структур. Другое ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.070"
         }
       ],
       "projections": [
@@ -27687,12 +27706,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.068",
-          "state": "Прибыл к древним могилам детей с землёй и семенами, расчистил надгробие и указал Шики путь к пещере."
+          "seen": "s23.text.070",
+          "state": "Оставил Шики в медитации и отправился посетить могилы. Обещал вернуться к вечеру."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "s23.text.070"
       ]
     },
     "yig_vault_collective": {
@@ -27704,7 +27724,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 71,
+      "mention_count": 72,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27712,13 +27732,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T12:38:00",
-          "excerpt": "распада сразу становились материалом для дальнейшего образования клеток. Затем произошло нечто странное. Хранилище прекратило восстанавливать ткань непосредственно под ладонью Шики. Вокруг его пальцев образовалось углубление, границы которого оставались устойч",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.021"
         },
         {
           "at": "0010-10-03T12:41:00",
@@ -27733,6 +27746,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.039"
+        },
+        {
+          "at": "0010-10-05T14:24:00",
+          "excerpt": "е. Становилось различимо и происхождение образов пятнадцатилетнего Шики, появившихся ранее. Они возникали при сопоставлении древних записей с нынешней интегрированной памятью. Само хранилище было оставлено задолго до человеческого заточения и не содержало запи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.070"
         }
       ],
       "projections": [
@@ -28206,5 +28226,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2400
+  "source_turns_indexed": 2401
 }
