@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.031: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.030: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.029: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.028: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), бой
@@ -59,4 +60,3 @@
 - s22.text.127: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s22.text.126: Сирамэ (`npc/shirame`), Фукасаку (`npc/fukasaku`), поправки игрока: 1
 - s22.text.125: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), поправки игрока: 1
-- s22.text.124: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1

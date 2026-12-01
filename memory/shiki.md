@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 571.9
-- at: 0010-10-03T14:31:00
+- value: 571.4
+- at: 0010-10-03T14:43:00
 - state: готов
 - why: 
-- last: turn: s23.text.030; spent: 3.0; what: Продолжение проявления собственных отростков, 3 минуты
+- last: turn: s23.text.031; spent: 2.5; what: Нулевой Геном: восстановление сосудов обоих глаз
 - max: 600.0
 
 ## Knows_plus
