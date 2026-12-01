@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.124",
+  "cursor": "s23.text.125",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2086,8 +2086,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s23.text.124"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3093,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 282,
+      "mention_count": 283,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3101,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T12:36:00",
-          "excerpt": "#иду к ним# не мертв. Ещё немного болят кости. Это пройдет. Итачи встань #осмотр чакрой# <text color=\"secondary\" size=\"xs\">Вторник, 26 октября 1287 года · 12:36</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Не мёртв. Ещё немного",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.122"
         },
         {
           "at": "0010-10-26T12:39:00",
@@ -3122,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.124"
+        },
+        {
+          "at": "0010-10-27T00:00:00",
+          "excerpt": "в полностью восстановлен. Остаточная болезненность костей незначительна. В общей комнате всё ещё горел свет. Итачи и Кисамэ сидели друг напротив друга. Между ними лежал небольшой предмет — кольцо Акацуки, снятое Хошигаки. Саске стоял возле стола, рассматривая ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.125"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
-          "state": "Самостоятельно приготовил обед вместе с Карин, общается с бывшим напарником, свободно дышит. Восстановительное наблюдение сохраняется."
+          "seen": "s23.text.125",
+          "state": "Общается с Кисамэ, отодвинул его кольцо от себя. Самостоятельная бытовая активность сохраняется."
         },
         {
-          "state": "Самостоятельно приготовил обед вместе с Карин, общается с бывшим напарником, свободно дышит. Восстановительное наблюдение сохраняется."
+          "state": "Общается с Кисамэ, отодвинул его кольцо от себя. Самостоятельная бытовая активность сохраняется."
         }
       ],
       "sources": [
@@ -3138,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.124"
+        "s23.text.125"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3562,14 +3561,10 @@
         {
           "seen": "s23.text.124",
           "state": "Вместе с Сирамэ распределил наблюдение за подходами к убежищу."
-        },
-        {
-          "state": "Вместе с Сирамэ распределил наблюдение за подходами к убежищу."
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "recovery/HOT.json"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -3872,8 +3867,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s23.text.124"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -4021,14 +4015,10 @@
         {
           "seen": "s23.text.124",
           "state": "Принесла чашки для празднования."
-        },
-        {
-          "state": "Принесла чашки для празднования."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -5066,17 +5056,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
-          "state": "Согласился отложить разговор об Акацуки, снял дорожную накидку, участвует в обеде."
+          "seen": "s23.text.125",
+          "state": "Снял своё кольцо Акацуки, оно лежит на столе. Предложил Шики и братьям обсудить сведения о Кабуто, Акацуки и своё будущее."
         },
         {
-          "state": "Согласился отложить разговор об Акацуки, снял дорожную накидку, участвует в обеде."
+          "state": "Снял своё кольцо Акацуки, оно лежит на столе. Предложил Шики и братьям обсудить сведения о Кабуто, Акацуки и своё будущее."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.124"
+        "s23.text.125"
       ]
     },
     "konan": {
@@ -19525,11 +19515,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.124",
+        "s23.text.125",
         "s23.text.110",
         "s23.text.114",
         "s23.text.122",
-        "s23.text.123"
+        "s23.text.123",
+        "s23.text.124"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24864,16 +24855,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
-          "state": "Услышал от Итачи подтверждение выздоровления, обнял его."
+          "seen": "s23.text.125",
+          "state": "Присутствует при разговоре с Кисамэ, рассматривает снятое кольцо."
         },
         {
-          "state": "Услышал от Итачи подтверждение выздоровления, обнял его."
+          "state": "Присутствует при разговоре с Кисамэ, рассматривает снятое кольцо."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.125"
       ]
     },
     "sayu": {
@@ -25023,14 +25015,10 @@
         {
           "seen": "s23.text.124",
           "state": "Присутствует при осмотре Итачи."
-        },
-        {
-          "state": "Присутствует при осмотре Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "recovery/HOT.json"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25857,7 +25845,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 285,
+      "mention_count": 286,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25865,13 +25853,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-26T12:32:00",
-          "excerpt": "повернул голову. **Кисамэ:** — Видели? Ответа уже не последовало. Шики уснул, положив голову на кольца Сирамэ. Змея слегка приподняла голову и посмотрела на Хошигаки. **Сирамэ:** — Спросишь, когда проснётся. Последнее, что исчезло из восприятия Шики, — мерное ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.120"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -25886,25 +25867,27 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.124"
+        },
+        {
+          "at": "0010-10-27T00:00:00",
+          "excerpt": "исамэ. Иногда в коридоре появлялась Карин, но, заметив неподвижную фигуру Шики, проходила мимо. Вечером Сирамэ ненадолго покинула убежище, чтобы самостоятельно осмотреть ближайшие подходы. Коюки осталась возле двери комнаты для медитации. --- <text color=\"seco",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.125"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.124",
-          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
+          "seen": "s23.text.125",
+          "state": "Вечером самостоятельно осмотрела ближайшие подходы к убежищу.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "s23.text.125"
       ]
     },
     "shiranami": {
@@ -27794,14 +27777,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 274,
+      "mention_count": 275,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -27809,13 +27791,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-10-26T12:32:00",
-          "excerpt": "при вертикализации тела, однако ноги выдержали нагрузку. Восстановленный скелет сохранял целостность. Коюки подняла маленькую белую голову. **Коюки:** — Шики, ты проснулся! Из кухни показался Итачи. Он самостоятельно шёл навстречу, без прежней одышки. **Итачи:",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.121"
         },
         {
           "at": "0010-10-26T12:39:00",
@@ -27830,21 +27805,23 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.124"
+        },
+        {
+          "at": "0010-10-27T00:00:00",
+          "excerpt": "дила мимо. Вечером Сирамэ ненадолго покинула убежище, чтобы самостоятельно осмотреть ближайшие подходы. Коюки осталась возле двери комнаты для медитации. --- <text color=\"secondary\" size=\"xs\">Полночь. Среда, 27 октября 1287 года</text> Восстановление завершило",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.125"
         }
       ],
       "projections": [
         {
           "seen": "s23.text.124",
           "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
-        },
-        {
-          "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s23.text.124"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -28493,5 +28470,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2454
+  "source_turns_indexed": 2455
 }
