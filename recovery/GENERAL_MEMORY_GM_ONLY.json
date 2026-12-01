@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.047",
+  "cursor": "s23.text.048",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1081,7 +1081,8 @@
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди"
+        "Проводник из Тёмной молоди",
+        "dark_young_guide_s23"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
@@ -1091,17 +1092,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.047",
-          "state": "Довёл до оврага и отказался приближаться к полости."
-        },
-        {
-          "state": "Довёл до оврага и отказался приближаться к полости."
+          "seen": "s23.text.048",
+          "state": "Ушёл за старшими сородичами для ограничения доступа к оврагу."
         }
       ],
       "sources": [
         "recovery/cast/dark_young_guide_s23.json",
-        "recovery/HOT.json",
-        "s23.text.047"
+        "s23.text.048"
       ]
     },
     "deidara": {
@@ -13959,6 +13956,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.048",
         "s23.text.047"
       ]
     },
@@ -25635,8 +25633,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25680,8 +25677,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "s23.text.047"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -27487,17 +27483,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.047",
-          "state": "Сопроводил Шики к оврагу; сравнил наблюдаемое с Хранилищем, предположил связь с Абхотом."
+          "seen": "s23.text.048",
+          "state": "Рассказал предания об Абхоте, раздавил подвижный фрагмент камнем; рост не прекратился. Признал отсутствие личного знакомства с Абхотом."
         },
         {
-          "state": "Сопроводил Шики к оврагу; сравнил наблюдаемое с Хранилищем, предположил связь с Абхотом."
+          "state": "Рассказал предания об Абхоте, раздавил подвижный фрагмент камнем; рост не прекратился. Признал отсутствие личного знакомства с Абхотом."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.047"
+        "s23.text.048"
       ]
     },
     "yig_vault_collective": {
@@ -27961,5 +27957,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2379
+  "source_turns_indexed": 2380
 }
