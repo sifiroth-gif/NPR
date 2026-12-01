@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.087",
+  "cursor": "s23.text.088",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3559,8 +3559,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jugo.json",
-        "s23.text.087"
+        "recovery/cast/jugo.json"
       ]
     },
     "kabuto": {
@@ -4014,8 +4013,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s23.text.087"
+        "recovery/cast/karin.json"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -5187,8 +5185,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/koyuki.json",
-        "s23.text.087"
+        "recovery/cast/koyuki.json"
       ]
     },
     "kurama": {
@@ -13186,12 +13183,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.087",
+        "s23.text.088",
         "s20.text.054",
         "s23.text.083",
         "s23.text.084",
         "s23.text.085",
-        "s23.text.086"
+        "s23.text.086",
+        "s23.text.087"
       ]
     },
     "place:5e0b0ea21f07c154": {
@@ -25710,7 +25708,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 257,
+      "mention_count": 258,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25718,13 +25716,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-21T06:59:00",
-          "excerpt": "кагэ. **Гаара:** — Понимаю. Остаёмся на связи. После завершения разговора в убежище вновь стало тихо. Сирамэ устроилась возле стены, подобрав под себя длинное белое тело. Из нижних известняковых переходов доносился шум воды, а за перегородкой различались привы",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.085"
         },
         {
           "at": "0010-10-21T07:01:00",
@@ -25739,26 +25730,33 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.087"
+        },
+        {
+          "at": "0010-10-21T07:04:00",
+          "excerpt": "**Мугами Шики:** — Да, и больше того. Я… Шики сделал шаг, споткнулся и ухватился за каменный выступ. Сирамэ резко развернулась. Внутренний запас чакры оказался непривычно мал. Чёрные контуры собственной чакропроводящей системы сохраняли целостность, однако инт",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.088"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.087",
-          "state": "Сообщила о положении близких, осталась у дверного проёма и спросила об итогах путешествия.",
+          "seen": "s23.text.088",
+          "state": "Заметила слабость Шики, приблизилась, придвинула кресло, предложила привести братьев и Карин; ждёт ответа.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Сообщила о положении близких, осталась у дверного проёма и спросила об итогах путешествия.",
+          "state": "Заметила слабость Шики, приблизилась, придвинула кресло, предложила привести братьев и Карин; ждёт ответа.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s23.text.087"
+        "s23.text.088"
       ]
     },
     "shiranami": {
@@ -26415,8 +26413,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "s23.text.087"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -28349,5 +28346,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2417
+  "source_turns_indexed": 2418
 }
