@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.003",
+  "cursor": "s23.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -9766,7 +9766,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.003"
+        "s23.text.005",
+        "s23.text.003",
+        "s23.text.004"
       ]
     },
     "place:2b47f53e4060a559": {
@@ -27019,17 +27021,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.003",
-          "state": "Привёл Шики в древний город, показал погребения своих детей, узнал и вернул на место детскую игрушку."
+          "seen": "s23.text.005",
+          "state": "Объяснил цель осеннего посещения и собственную гипотезу о возможной пользе древних свидетельств для Шики."
         },
         {
-          "state": "Привёл Шики в древний город, показал погребения своих детей, узнал и вернул на место детскую игрушку."
+          "state": "Объяснил цель осеннего посещения и собственную гипотезу о возможной пользе древних свидетельств для Шики."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.003"
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -27443,5 +27444,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2337
+  "source_turns_indexed": 2338
 }
