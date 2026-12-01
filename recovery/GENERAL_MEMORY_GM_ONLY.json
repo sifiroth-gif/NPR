@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.120",
+  "cursor": "s23.text.121",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.120:0": {
-      "aliases": [
-        "canon:s23.text.120:0",
-        "s23.text.120: Шики прямо подтвердил, что видел их с Кабуто; ранее описанное видение не отменено, его механизм и пределы пока не установлены."
-      ],
-      "facts": [],
-      "id": "canon:s23.text.120:0",
-      "kind": "canon",
-      "label": "s23.text.120: Шики прямо подтвердил, что видел их с Кабуто; ранее описанное видение не отменено, его механизм и пределы пока не установлены.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.120"
       ]
     },
     "captive_guard": {
@@ -3108,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 278,
+      "mention_count": 279,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3116,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T04:26:00",
-          "excerpt": "нтами Самэхады что-то зашевелилось. Кисамэ придержал рукоять, не позволив мечу приблизиться. Затем он увидел Итачи. **Кисамэ:** — Итачи-сан? Старший Учиха медленно повернулся к бывшему напарнику. **Итачи:** — Рад тебя видеть, Кисамэ. Хошигаки несколько мгновен",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.118"
         },
         {
           "at": "0010-10-26T04:30:00",
@@ -3137,19 +3114,30 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.120"
+        },
+        {
+          "at": "0010-10-26T12:32:00",
+          "excerpt": "целостность. Коюки подняла маленькую белую голову. **Коюки:** — Шики, ты проснулся! Из кухни показался Итачи. Он самостоятельно шёл навстречу, без прежней одышки. **Итачи:** — Как ты себя чувствуешь? **Ход Шики.** Шики самостоятельно встал после сна; остаточна",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.121"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.120",
-          "state": "Самостоятельно ходит после Песни плоти, сидит на кухне с Кисамэ, дыхание свободное, сердечная деятельность устойчивая; контрольное восстановительное наблюдение сохраняется."
+          "seen": "s23.text.121",
+          "state": "Самостоятельно подошёл к Шики, спросил о самочувствии, без видимой прежней одышки."
+        },
+        {
+          "state": "Самостоятельно подошёл к Шики, спросил о самочувствии, без видимой прежней одышки."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s23.text.120"
+        "recovery/HOT.json",
+        "s23.text.121"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5073,8 +5061,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s23.text.120"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -5176,7 +5163,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.120",
+          "seen": "s23.text.121",
           "state": "Свернулась возле руки отдыхающего Шики; реагирует движением головы на шевеление Самэхады."
         },
         {
@@ -5185,8 +5172,7 @@
       ],
       "sources": [
         "recovery/cast/koyuki.json",
-        "recovery/HOT.json",
-        "s23.text.120"
+        "recovery/HOT.json"
       ]
     },
     "kurama": {
@@ -9299,12 +9285,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.120",
+        "s23.text.121",
         "s23.text.115",
         "s23.text.116",
         "s23.text.117",
         "s23.text.118",
-        "s23.text.119"
+        "s23.text.119",
+        "s23.text.120"
       ]
     },
     "place:2141519b6c716473": {
@@ -25848,7 +25835,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 283,
+      "mention_count": 284,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25856,13 +25843,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-26T04:26:00",
-          "excerpt": "ся, с трудом расслышав слова. Карин хотела что-то сказать, но младший Учиха уже передал Шики под опеку Сирамэ и направился к выходу. На границе сенсорного восприятия действительно различались два необычных источника чакры. Один принадлежал Хошигаки. Второй, ра",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.118"
         },
         {
           "at": "0010-10-26T04:30:00",
@@ -25877,26 +25857,33 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.120"
+        },
+        {
+          "at": "0010-10-26T12:32:00",
+          "excerpt": "=\"secondary\" size=\"xs\">Вторник, 26 октября 1287 года · 12:32</text> ### Убежище Шики Шики поднялся. Сирамэ плавно распустила кольца, освобождая пространство вокруг него. Остаточная боль в позвоночнике усилилась при вертикализации тела, однако ноги выдержали на",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.121"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.120",
-          "state": "Осталась поддерживать голову Шики в течение сна, отложила расспросы Кисамэ, сообщила о самостоятельной ходьбе Итачи.",
+          "seen": "s23.text.121",
+          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Осталась поддерживать голову Шики в течение сна, отложила расспросы Кисамэ, сообщила о самостоятельной ходьбе Итачи.",
+          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s23.text.120"
+        "s23.text.121"
       ]
     },
     "shiranami": {
@@ -27792,7 +27779,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 271,
+      "mention_count": 272,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -27800,13 +27787,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-09-06T14:10:00",
-          "excerpt": "м закончил наиболее срочные работы по ремонту крыши и пола приобретённого дома. Братья начали готовиться к переезду. Коюки проводила всё больше времени в их будущем саду, предварительно рассказав Шики, что августовский визит к родным пришлось отложить и заверш",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.147"
         },
         {
           "at": "0010-10-21T07:03:00",
@@ -27821,6 +27801,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.120"
+        },
+        {
+          "at": "0010-10-26T12:32:00",
+          "excerpt": "при вертикализации тела, однако ноги выдержали нагрузку. Восстановленный скелет сохранял целостность. Коюки подняла маленькую белую голову. **Коюки:** — Шики, ты проснулся! Из кухни показался Итачи. Он самостоятельно шёл навстречу, без прежней одышки. **Итачи:",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.121"
         }
       ],
       "projections": [
@@ -28479,5 +28466,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2450
+  "source_turns_indexed": 2451
 }
