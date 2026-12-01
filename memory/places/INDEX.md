@@ -127,6 +127,7 @@
 - Кусагакуре, Восточный смотровой колодец · `places/kusagakure-vostochnyy-smotrovoy-kolodets` · 4 ход(ов), s03–s03
 - Мьёбоку, источник жабьего масла · `places/meboku-istochnik-zhabego-masla` · 4 ход(ов), s16–s16
 - Мьёбокудзан, долина у входа · `places/mebokudzan-dolina-u-vkhoda` · 4 ход(ов), s22–s22
+- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 4 ход(ов), s23–s23
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
 - Страна Рек, западные предгорья · `places/strana-rek-zapadnye-predgorya` · 4 ход(ов), s17–s17
@@ -150,7 +151,6 @@
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
-- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 3 ход(ов), s23–s23
 - Страна Огня, лес у пункта выплаты наград · `places/strana-ognya-les-u-punkta-vyplaty-nagrad` · 3 ход(ов), s15–s15
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20

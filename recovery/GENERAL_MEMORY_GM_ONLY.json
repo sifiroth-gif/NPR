@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.081",
+  "cursor": "s23.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,6 +593,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s23.text.082:0": {
+      "aliases": [
+        "canon:s23.text.082:0",
+        "s23.text.082: прямое указание игрока — 21.10.1287 Данзо возвращается от даймё назначенным Шестым Хокагэ и приказывает задержать Шики до осмотра Цунадэ. Позднейшая дата имеет приори"
+      ],
+      "facts": [],
+      "id": "canon:s23.text.082:0",
+      "kind": "canon",
+      "label": "s23.text.082: прямое указание игрока — 21.10.1287 Данзо возвращается от даймё назначенным Шестым Хокагэ и приказывает задержать Шики до осмотра Цунадэ. Позднейшая дата имеет приори",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.082"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1071,17 +1087,20 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s20.text.012"
+          "seen": "s23.text.082",
+          "state": "Вернулся от даймё с утверждённым назначением Шестым Хокагэ. Распорядился приостановить соглашение с Шики и задержать его."
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "s23.text.082"
       ]
     },
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди"
+        "Проводник из Тёмной молоди",
+        "dark_young_guide_s23"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
@@ -1099,12 +1118,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.068",
+          "seen": "s23.text.082",
           "state": "Вернулся на поляну, подтвердил предупреждение сородичей и проверку ограждения; держится на расстоянии от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/dark_young_guide_s23.json"
+        "recovery/cast/dark_young_guide_s23.json",
+        "s23.text.082"
       ]
     },
     "deidara": {
@@ -3377,7 +3397,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 178,
+      "mention_count": 179,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3385,13 +3405,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-21T06:47:00",
-          "excerpt": "На его лице впервые появилась улыбка. **Наруто:** — Правда, потом опять ушёл. Из медицинской палатки показался Джирайя. Его левая рука была перевязана, движения плечевого сустава ограничены. Увидев Шики, он остановился и внимательно посмотрел на него. **Джирай",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.079"
         },
         {
           "at": "0010-10-21T06:49:00",
@@ -3406,21 +3419,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.081"
+        },
+        {
+          "at": "0010-10-21T06:51:00",
+          "excerpt": "нулся к Шики. **АНБУ:** — Мугами Шики. По приказу Шестого Хокагэ вы подлежите задержанию. Наруто шагнул вперёд. Джирайя здоровой рукой преградил ему дорогу, одновременно переместившись так, чтобы видеть остальных прибывших. В окружающих палатках постепенно сти",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.082"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.081",
-          "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
+          "seen": "s23.text.082",
+          "state": "Удерживает Наруто здоровой рукой, требует юридических оснований задержания."
         },
         {
-          "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
+          "state": "Удерживает Наруто здоровой рукой, требует юридических оснований задержания."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.081"
+        "s23.text.082"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5633,6 +5653,32 @@
         "s15.text.107"
       ]
     },
+    "leaf_detachment_leader_s23": {
+      "aliases": [
+        "leaf detachment leader s23",
+        "Командир отряда АНБУ"
+      ],
+      "facts": [],
+      "id": "leaf_detachment_leader_s23",
+      "kind": "npc",
+      "label": "Командир отряда АНБУ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s23.text.082",
+          "state": "Предъявил распоряжения, потребовал сдать оружие и следовать на допрос; оружие ещё не извлёк."
+        },
+        {
+          "state": "Предъявил распоряжения, потребовал сдать оружие и следовать на допрос; оружие ещё не извлёк."
+        }
+      ],
+      "sources": [
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "recovery/HOT.json",
+        "s23.text.082"
+      ]
+    },
     "leaf_gate_inspector_aide_1_s16": {
       "aliases": [
         "leaf gate inspector aide 1 s16",
@@ -6856,17 +6902,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.081",
-          "state": "Поднялся со ступени, согласился отложить разговор о Саске, слушает о состоянии Цунадэ."
+          "seen": "s23.text.082",
+          "state": "Возмутился приказом, шагнул вперёд, остановлен Джирайей."
         },
         {
-          "state": "Поднялся со ступени, согласился отложить разговор о Саске, слушает о состоянии Цунадэ."
+          "state": "Возмутился приказом, шагнул вперёд, остановлен Джирайей."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.081"
+        "s23.text.082"
       ]
     },
     "neji": {
@@ -10628,8 +10674,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.081",
-        "s23.text.080"
+        "s23.text.082",
+        "s23.text.080",
+        "s23.text.081"
       ]
     },
     "place:3824bad07d7006a9": {
@@ -23494,7 +23541,8 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот"
+        "Абхот",
+        "ravine_voice_s23"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
@@ -23533,12 +23581,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.072",
+          "seen": "s23.text.082",
           "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json"
+        "recovery/cast/ravine_voice_s23.json",
+        "s23.text.082"
       ]
     },
     "razvedchik_zvuka": {
@@ -23657,7 +23706,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 43,
+      "mention_count": 44,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -23665,13 +23714,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0010-05-23T18:12:00",
-          "excerpt": "елились мелкие животные. Солнечный свет проникал между стволами длинными косыми полосами. Около половины шестого из убежища донёсся глухой звук удара. Каменная кладка передала слабую вибрацию почве. Природная сенсорика Шики различила резкое движение Саске, но ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.038"
         },
         {
           "at": "0010-05-23T21:28:00",
@@ -23686,6 +23728,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.055"
+        },
+        {
+          "at": "0010-10-21T06:51:00",
+          "excerpt": "езиденции Хокагэ. **АНБУ:** — Шизунэ-сан. Данзо-сама вернулся от даймё Страны Огня. Его назначение на пост Шестого Хокагэ утверждено. Бумага в руках женщины едва заметно задрожала. **Шизунэ:** — Но Цунадэ-сама ещё жива! **АНБУ:** — Распоряжение вступило в силу",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.082"
         }
       ],
       "projections": [],
@@ -25773,7 +25822,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 79,
+      "mention_count": 80,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -25781,13 +25830,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-26T19:41:00",
-          "excerpt": "ану и госпиталь. За первичное обследование платить не придётся. Послышался скрип кресла. Цунадэ окликнула Шизунэ и коротко распорядилась подготовить разрешение на приём двух граждан Страны Рек. **Цунадэ:** — Только предупреди мать: без её согласия никаких эксп",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.176"
         },
         {
           "at": "0010-10-21T06:49:00",
@@ -25802,21 +25844,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.081"
+        },
+        {
+          "at": "0010-10-21T06:51:00",
+          "excerpt": "ктября 1287 года · 06:51</text> ### Конохагакуре. Медицинский штаб **Мугами Шики:** — Да, пойдёмте. Шизунэ развернулась и направилась к палатке, возле которой дежурили двое шиноби медицинского подразделения. Однако прежде, чем она успела отвести полог, на крыш",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.082"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.081",
-          "state": "Предоставила лист наблюдений, сообщила сведения о Цунадэ, предложила провести к ней."
+          "seen": "s23.text.082",
+          "state": "Осмотр прерван, потрясена назначением Данзо, осталась у входа в палатку."
         },
         {
-          "state": "Предоставила лист наблюдений, сообщила сведения о Цунадэ, предложила провести к ней."
+          "state": "Осмотр прерван, потрясена назначением Данзо, осталась у входа в палатку."
         }
       ],
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s23.text.081"
+        "s23.text.082"
       ]
     },
     "shrine_dweller_s20": {
@@ -25885,7 +25934,8 @@
     "shub_child_foothill_s23": {
       "aliases": [
         "shub child foothill s23",
-        "Арха"
+        "Арха",
+        "shub_child_foothill_s23"
       ],
       "facts": [],
       "id": "shub_child_foothill_s23",
@@ -25924,12 +25974,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.069",
+          "seen": "s23.text.082",
           "state": "Попрощался с Йигом и покинул поляну, направился к святилищу."
         }
       ],
       "sources": [
-        "recovery/cast/shub_child_foothill_s23.json"
+        "recovery/cast/shub_child_foothill_s23.json",
+        "s23.text.082"
       ]
     },
     "shub_niggurath": {
@@ -27226,7 +27277,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 185,
+      "mention_count": 186,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27234,13 +27285,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-08-04T13:43:00",
-          "excerpt": "уки человеческой деятельности постепенно стихали. Раздался сигнал коммуникатора. На этот раз связь установила Цунадэ. Прежде чем заговорить, она закончила какой-то короткий разговор с человеком рядом с собой. Послышался шелест бумаги, затем закрылась дверь. **",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.127"
         },
         {
           "at": "0010-10-21T06:47:00",
@@ -27255,6 +27299,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.081"
+        },
+        {
+          "at": "0010-10-21T06:51:00",
+          "excerpt": "значение на пост Шестого Хокагэ утверждено. Бумага в руках женщины едва заметно задрожала. **Шизунэ:** — Но Цунадэ-сама ещё жива! **АНБУ:** — Распоряжение вступило в силу. Шиноби повернулся к Шики. **АНБУ:** — Мугами Шики. По приказу Шестого Хокагэ вы подлежит",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.082"
         }
       ],
       "projections": [
@@ -28304,5 +28355,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2411
+  "source_turns_indexed": 2412
 }

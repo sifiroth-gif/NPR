@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.082: Данзо Шимура (`npc/danzo`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Шизунэ (`npc/shizune`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), Абхот (`npc/ravine_voice_s23`), Арха (`npc/shub_child_foothill_s23`), поправки игрока: 1
 - s23.text.081: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
 - s23.text.080: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
 - s23.text.079: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), Саске Учиха (`npc/sasuke`), Шуб-Ниггурат (`npc/shub_niggurath`), поправки игрока: 1
@@ -59,4 +60,3 @@
 - s23.text.026: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.025: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.023: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), Сехет (`npc/sehet_s23`), план сюжета
-- s23.text.022: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета, бой
