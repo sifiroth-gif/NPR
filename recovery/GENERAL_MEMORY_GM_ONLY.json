@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.130",
+  "cursor": "s23.text.131",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3125,7 +3125,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.130",
+          "seen": "s23.text.131",
           "state": "Готов поговорить с Орочимару, несмотря на прежнюю попытку захвата своего тела; убрал протектор в карман."
         },
         {
@@ -3136,8 +3136,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s23.text.130"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5056,7 +5055,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.130",
+          "seen": "s23.text.131",
           "state": "Готов выслушать Орочимару при его согласии."
         },
         {
@@ -5065,8 +5064,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s23.text.130"
+        "recovery/HOT.json"
       ]
     },
     "konan": {
@@ -7112,7 +7110,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 282,
+      "mention_count": 283,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7120,13 +7118,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-08-04T09:47:00",
-          "excerpt": "ривал дверь лаборатории, за которой виднелись стеклянные ёмкости и металлические инструменты. **Джуго:** — Орочимару тоже хотел понять, почему моё тело меняется. Карин положила карандаш. Коюки поднялась вдоль ножки стола и осторожно коснулась мордочкой колена ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.124"
         },
         {
           "at": "0010-10-21T06:52:00",
@@ -7141,16 +7132,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.130"
+        },
+        {
+          "at": "0010-10-27T07:46:00",
+          "excerpt": "Сирамэ можешь найти Орочимару? Нам нужно встретиться <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 00:20</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Сирамэ, можешь найти",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.131"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.132",
-          "state": "Принял лекарство; частичная временная компенсация ухудшения, причина не устранена."
+          "seen": "s23.text.131",
+          "state": "Ответил на запрос Шики через Сирамэ; сообщил о собственном интересе к изменениям в работе Кабуто, предложил встречу в прежней лаборатории после полудня 27.10. По его словам, физическая метка Шики на косяке сохранилась."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "s23.text.131"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -13216,6 +13215,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.131",
         "s20.text.054",
         "s23.text.083",
         "s23.text.084",
@@ -19515,7 +19515,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.130",
         "s23.text.110",
         "s23.text.114",
         "s23.text.122",
@@ -19525,7 +19524,8 @@
         "s23.text.126",
         "s23.text.127",
         "s23.text.128",
-        "s23.text.129"
+        "s23.text.129",
+        "s23.text.130"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24867,17 +24867,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.130",
-          "state": "Предположил, что Шики говорит об Орочимару; готов к встрече и рассматривает исследования Кабуто как возможный источник военной силы."
+          "seen": "s23.text.131",
+          "state": "Выступил за встречу вне убежища, сложил карту."
         },
         {
-          "state": "Предположил, что Шики говорит об Орочимару; готов к встрече и рассматривает исследования Кабуто как возможный источник военной силы."
+          "state": "Выступил за встречу вне убежища, сложил карту."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.130"
+        "s23.text.131"
       ]
     },
     "sayu": {
@@ -25857,7 +25857,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 287,
+      "mention_count": 288,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25865,13 +25865,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-26T13:15:00",
-          "excerpt": "оспитанная! Кисамэ расхохотался. Постепенно убежище наполнилось запахом горячего риса, жареных овощей и бульона. Сирамэ устроилась возле стены, где каменные плиты были теплее. Из дальнего коридора вернулся Джуго, привлечённый шумом голосов. На столе, совсем не",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.124"
         },
         {
           "at": "0010-10-27T00:00:00",
@@ -25886,26 +25879,33 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.130"
+        },
+        {
+          "at": "0010-10-27T07:46:00",
+          "excerpt": "Сирамэ можешь найти Орочимару? Нам нужно встретиться <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 00:20</text> ### Страна Рек. Убежище Шики **Мугами Шики:** —",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.131"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.130",
-          "state": "Подошла к открытой двери, услышала разговор об Орочимару.",
+          "seen": "s23.text.131",
+          "state": "Вернулась после добровольного поиска Орочимару через знакомую змею Рьючидо, доставила его письменный ответ.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Подошла к открытой двери, услышала разговор об Орочимару.",
+          "state": "Вернулась после добровольного поиска Орочимару через знакомую змею Рьючидо, доставила его письменный ответ.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s23.text.130"
+        "s23.text.131"
       ]
     },
     "shiranami": {
@@ -28488,5 +28488,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2460
+  "source_turns_indexed": 2461
 }
