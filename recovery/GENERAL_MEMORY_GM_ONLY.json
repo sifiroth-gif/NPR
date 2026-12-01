@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.049",
+  "cursor": "s23.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4479,7 +4479,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 152,
+      "mention_count": 153,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -4487,13 +4487,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-26T13:27:00",
-          "excerpt": "средственной близости от неё прекратилось. Из темноты вновь донёсся голос. На этот раз слова оказались различимы. **Неизвестный:** — Не ломайте камни. Здесь дети. **Ход Шики.** Сирамэ согласилась, проникла сквозь завал. Женщина сообщила о намеренном перекрытии",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.160"
         },
         {
           "at": "0010-05-26T13:30:00",
@@ -4508,6 +4501,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.170"
+        },
+        {
+          "at": "0010-10-04T13:01:00",
+          "excerpt": "крочакру на поверхность, вернул три сенбона. Контакт порождения вызвал локальный распад. У провала масса отступила; неизвестный голос узнал сходство.",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.050"
         }
       ],
       "projections": [
@@ -9233,6 +9233,25 @@
         "s06.text.010"
       ]
     },
+    "place:236fa449d52963e0": {
+      "aliases": [
+        "place:236fa449d52963e0",
+        "За границей проёма святилища Отца змей, нижний лес Матери, вход в провал",
+        "За границей проёма святилища Отца змей",
+        "нижний лес Матери",
+        "вход в провал"
+      ],
+      "facts": [],
+      "id": "place:236fa449d52963e0",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, нижний лес Матери, вход в провал",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.050"
+      ]
+    },
     "place:23d631f732ff64c7": {
       "aliases": [
         "place:23d631f732ff64c7",
@@ -13954,9 +13973,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.049",
         "s23.text.047",
-        "s23.text.048"
+        "s23.text.048",
+        "s23.text.049"
       ]
     },
     "place:6cf04d7bfa7279e1": {
@@ -23243,6 +23262,40 @@
         "recovery/cast/rain_drain_worker_s16.json"
       ]
     },
+    "ravine_voice_s23": {
+      "aliases": [
+        "ravine voice s23",
+        "Голос из провала"
+      ],
+      "facts": [],
+      "id": "ravine_voice_s23",
+      "kind": "npc",
+      "label": "Голос из провала",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-10-04T13:01:00",
+          "excerpt": "танных структур. Затем отдельные звуки сложились в последовательность, которую можно было различить как речь. **Голос из провала:** — Ты несёшь конец. Белёсая плоть медленно отступила от входа, открывая проход в глубину земли. На его стенах продолжали зарождат",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.050"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s23.text.050",
+          "state": "После контакта порождения с некрочакрой масса отступила от входа; голос обратился к Шики."
+        },
+        {
+          "state": "После контакта порождения с некрочакрой масса отступила от входа; голос обратился к Шики."
+        }
+      ],
+      "sources": [
+        "recovery/cast/ravine_voice_s23.json",
+        "recovery/HOT.json",
+        "s23.text.050"
+      ]
+    },
     "razvedchik_zvuka": {
       "aliases": [
         "razvedchik zvuka",
@@ -26317,7 +26370,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 101,
+      "mention_count": 102,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26325,13 +26378,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T09:49:00",
-          "excerpt": "белёсой плотью. Из неё поднимались первые самостоятельные организмы. Среди них возвышалось огромное тёмное существо, напоминающее находившуюся перед Шики Мать. Воспоминание угасло, оставив доступным узнаваемый рисунок её тканей. **Шуб-Ниггурат:** — Однако преж",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.039"
         },
         {
           "at": "0010-10-04T10:03:00",
@@ -26346,6 +26392,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.045"
+        },
+        {
+          "at": "0010-10-04T13:01:00",
+          "excerpt": "обнажённой кожи над запястьем. В месте соприкосновения его ткани утратили упругость и начали разрушаться. Существо судорожно отделило повреждённую часть собственной плоти и скрылось между камнями. Другие продолжали двигаться вокруг Шики. Они не погибали от одн",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.050"
         }
       ],
       "projections": [
@@ -27482,17 +27535,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.049",
-          "state": "Наблюдал успешную локальную некротизацию, отторжение ткани и отступление массы; временно задержал отделившиеся порождения ветвью."
+          "seen": "s23.text.050",
+          "state": "Остался на краю оврага, намерен задерживать распространение порождений, не следует за Шики."
         },
         {
-          "state": "Наблюдал успешную локальную некротизацию, отторжение ткани и отступление массы; временно задержал отделившиеся порождения ветвью."
+          "state": "Остался на краю оврага, намерен задерживать распространение порождений, не следует за Шики."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.049"
+        "s23.text.050"
       ]
     },
     "yig_vault_collective": {
@@ -27956,5 +28009,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2381
+  "source_turns_indexed": 2382
 }
