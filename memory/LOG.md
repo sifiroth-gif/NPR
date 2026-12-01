@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.078: Йиг (`npc/yig`)
+- s23.text.077: Йиг (`npc/yig`)
 - s23.text.076: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), план сюжета
 - s23.text.075: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`)
 - s23.text.074: поправки игрока: 1
@@ -58,5 +60,3 @@
 - s23.text.021: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.020: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.019: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`), план сюжета
-- s23.text.018: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`)
-- s23.text.017: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`), план сюжета

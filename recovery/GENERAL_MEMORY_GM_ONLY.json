@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.076",
+  "cursor": "s23.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3131,8 +3131,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s23.text.076"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3378,7 +3377,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 174,
+      "mention_count": 175,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3386,13 +3385,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-03T11:04:00",
-          "excerpt": "ьно поменялось. Но при непосредственном приближении к точке я могу сместиться на какое-то расстояние. Джирайя задумчиво прищурился. **Джирайя:** — Значит, ты способен корректировать место прибытия уже в процессе перемещения… Это серьёзное отличие. Саннин присе",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.113"
         },
         {
           "at": "0010-08-03T17:24:00",
@@ -3407,6 +3399,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.145"
+        },
+        {
+          "at": "0010-10-21T06:32:00",
+          "excerpt": "ускулатура работала с заметным напряжением. **Шиноби Конохи:** — Наруто уничтожил несколько тел нападавшего. Джирайя-сама помогал ему. Они сражались вместе. Остального я не видел: нас перебросили на эвакуацию жителей. Караульный немного помолчал. **Шиноби Коно",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.078"
         }
       ],
       "projections": [
@@ -5078,8 +5077,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s23.text.076"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -5091,7 +5089,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -5099,13 +5097,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0010-05-05T20:04:00",
-          "excerpt": "да, 5 мая 1287 года · 19:36</text> ### Амэгакурэ. Нижние ярусы города Шики и Джирайя последовали за Конан. Спускались долго. Внутренние помещения башни постепенно уступали место техническим галереям, огромным резервуарам и машинным залам. Здесь пахло нагретым ",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.028"
         },
         {
           "at": "0010-05-07T08:34:00",
@@ -5120,6 +5111,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.019"
+        },
+        {
+          "at": "0010-10-21T06:32:00",
+          "excerpt": "ождая проход. **Шиноби Конохи:** — Проходите, Мугами-сан. **Ход Шики.** Караул рассказал об атаке шести тел Пэйна и Конан, совместном бое Наруто и Джирайи, выжившей Пятой. Наруто вчера у госпиталя. Допуск открыт, посыльный направлен в штаб.",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.078"
         }
       ],
       "projections": [
@@ -19043,6 +19041,25 @@
         "s20.text.001"
       ]
     },
+    "place:bb611a3c11315cde": {
+      "aliases": [
+        "place:bb611a3c11315cde",
+        "Страна Огня, главные ворота Конохагакуре",
+        "Страна Огня",
+        "главные ворота Конохагакуре"
+      ],
+      "facts": [],
+      "id": "place:bb611a3c11315cde",
+      "kind": "place",
+      "label": "Страна Огня, главные ворота Конохагакуре",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.078",
+        "s23.text.077"
+      ]
+    },
     "place:bb89e3edf8204443": {
       "aliases": [
         "place:bb89e3edf8204443",
@@ -20814,12 +20831,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.076",
         "s22.text.032",
         "s22.text.033",
         "s22.text.034",
         "s22.text.035",
-        "s22.text.037"
+        "s22.text.037",
+        "s23.text.076"
       ]
     },
     "place:da6bfdd9d01e2b29": {
@@ -24623,8 +24640,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s23.text.076"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -24683,8 +24699,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24728,8 +24743,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "s23.text.076"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -25867,8 +25881,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25912,8 +25925,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "s23.text.076"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -27719,17 +27731,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.076",
-          "state": "Провёл Шики через прежний проём, вернулся к святилищу, услышал дату."
+          "seen": "s23.text.078",
+          "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         },
         {
-          "state": "Провёл Шики через прежний проём, вернулся к святилищу, услышал дату."
+          "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.076"
+        "s23.text.078"
       ]
     },
     "yig_vault_collective": {
@@ -28243,5 +28255,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2406
+  "source_turns_indexed": 2408
 }
