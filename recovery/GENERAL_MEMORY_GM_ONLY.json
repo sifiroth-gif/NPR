@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.066",
+  "cursor": "s23.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11392,6 +11392,25 @@
         "s06.text.012"
       ]
     },
+    "place:466749a50991232f": {
+      "aliases": [
+        "place:466749a50991232f",
+        "За границей проёма святилища Отца змей, лес Чёрной Козы, укрытие на поляне Матери",
+        "За границей проёма святилища Отца змей",
+        "лес Чёрной Козы",
+        "укрытие на поляне Матери"
+      ],
+      "facts": [],
+      "id": "place:466749a50991232f",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, лес Чёрной Козы, укрытие на поляне Матери",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.067"
+      ]
+    },
     "place:46a113d77ea19e56": {
       "aliases": [
         "place:46a113d77ea19e56",
@@ -12436,7 +12455,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.066",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -25753,13 +25771,14 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25767,13 +25786,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T14:49:00",
-          "excerpt": "месте проступило пространство, наполненное тусклым серебристым светом. Йиг отступил. **Йиг:** — Отец… Шуб-Ниггурат подняла над землёй свои многочисленные чувствительные органы. Ни один из её отростков не приблизился к открывшейся границе. Перед Шики постепенно",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.061"
         },
         {
           "at": "0010-10-04T15:06:00",
@@ -25788,20 +25800,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.065"
+        },
+        {
+          "at": "0010-10-05T07:40:00",
+          "excerpt": "не удалось, однако новых поражений среди здоровых корней на поляне не наблюдалось. Один из чувствительных органов Шуб-Ниггурат приблизился к укрытию Шики. **Шуб-Ниггурат:** — Вчера, когда я увидела тебя перед вратами, я вспомнила о твоём прежнем жилище. Оно на",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.066",
-          "state": "Продолжает изолировать заражённые ветви, предоставила воду и предложила Шики остаться."
+          "seen": "s23.text.067",
+          "state": "Предоставила отдельное укрытие, изолировала принесённые поражённые ветви, сообщила о прежнем убежище Кассогты."
         },
         {
-          "state": "Продолжает изолировать заражённые ветви, предоставила воду и предложила Шики остаться."
+          "state": "Предоставила отдельное укрытие, изолировала принесённые поражённые ветви, сообщила о прежнем убежище Кассогты."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.067"
       ]
     },
     "signalshchik": {
@@ -27607,16 +27627,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.066",
-          "state": "Проводил Сехета до жилища; намерен посетить могилы детей перед уходом."
+          "seen": "s23.text.067",
+          "state": "Приготовил сосуды с землёй и семенами для посещения могил, сообщил о близости убежища Кассогты."
         },
         {
-          "state": "Проводил Сехета до жилища; намерен посетить могилы детей перед уходом."
+          "state": "Приготовил сосуды с землёй и семенами для посещения могил, сообщил о близости убежища Кассогты."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.067"
       ]
     },
     "yig_vault_collective": {
@@ -27672,7 +27693,8 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот"
+        "Йог-Сотот",
+        "yog_sothoth_s23"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
@@ -27711,12 +27733,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.065",
+          "seen": "s23.text.067",
           "state": "Завершил контакт, попрощался с Шики, врата неактивны."
         }
       ],
       "sources": [
-        "recovery/cast/yog_sothoth_s23.json"
+        "recovery/cast/yog_sothoth_s23.json",
+        "s23.text.067"
       ]
     },
     "zhaba": {
@@ -28130,5 +28153,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2397
+  "source_turns_indexed": 2398
 }
