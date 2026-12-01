@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.141",
+  "cursor": "s23.text.142",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,6 +593,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s23.text.142:0": {
+      "aliases": [
+        "canon:s23.text.142:0",
+        "s23.text.142: получено письмо Джирайи о тренировке Наруто с Восьмихвостым джинчурики; Джирайя готов помочь организовать встречу без посещения Конохи."
+      ],
+      "facts": [],
+      "id": "canon:s23.text.142:0",
+      "kind": "canon",
+      "label": "s23.text.142: получено письмо Джирайи о тренировке Наруто с Восьмихвостым джинчурики; Джирайя готов помочь организовать встречу без посещения Конохи.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.142"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1067,8 +1083,16 @@
       "id": "danzo",
       "kind": "npc",
       "label": "Шимура Данзо",
-      "mention_count": 0,
-      "mentions": [],
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-10-27T16:38:00",
+          "excerpt": "стоит. Я теперь в розыске по приказу шестого Хокагэ. Поэтому подождем и предупреждая вопрос. Шестой шимура Данзо <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:51</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Не думаю, что",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.142"
+        }
+      ],
       "projections": [
         {
           "seen": "s23.text.089",
@@ -3132,8 +3156,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s23.text.141"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -3400,7 +3423,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 182,
+      "mention_count": 183,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3408,13 +3431,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-21T06:52:00",
-          "excerpt": "инский штаб **Мугами Шики:** — Сдать оружие? Ну уж нет. Значит, дальше вы будете нападать. Ну что ж, Джирайя, Наруто, вам пока придётся разбираться самостоятельно. Наруто открыл рот, собираясь возразить, однако Джирайя сжал его плечо. Саннин внимательно следил",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.083"
         },
         {
           "at": "0010-10-21T15:35:00",
@@ -3429,16 +3445,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.141"
+        },
+        {
+          "at": "0010-10-27T16:38:00",
+          "excerpt": "мо встретиться с Наруто, я могу помочь организовать встречу. Передай ему, что лучше обойтись без посещения Конохи. > > Джирайя. Саске прочитал письмо дважды. При упоминании Восьмихвостого его лицо заметно изменилось. **Саске:** — Получается, они оба живы. И на",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.142"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.127",
-          "state": "По сообщению Какаши, остаётся возле Цунадэ; рассказал Какаши об утреннем визите Шики."
+          "seen": "s23.text.142",
+          "state": "Ответил на письмо Орочимару через согласованный канал призывных посредников; готов помочь организовать встречу Шики с Наруто вне Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s23.text.142"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5078,8 +5102,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s23.text.141"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7146,7 +7169,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 293,
+      "mention_count": 294,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7154,13 +7177,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-27T12:41:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:37</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Я проникал во внутренний мир Наруто и говорил с лисом. Разговор потенциально возможен. **Орочимару:** — Посредством Шарингана? Санни",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.139"
         },
         {
           "at": "0010-10-27T12:49:00",
@@ -7175,20 +7191,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.141"
+        },
+        {
+          "at": "0010-10-27T16:38:00",
+          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:51</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Не думаю, что Цунадэ сейчас сможет ответить. Да и Какаши подставлять не стоит. Я теперь в розыске по приказу Шестого Хокагэ. Поэтому",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.142"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.141",
-          "state": "Закончил и запечатал письмо Джирайе, передал змее для доставки. Ответ пока не получен."
+          "seen": "s23.text.142",
+          "state": "Узнал от Шики о назначении Данзо и приказе задержания. Условно ответил на вопрос Саске о свидетельстве; не желает заключения. Получил и показал ответ Джирайи."
         },
         {
-          "state": "Закончил и запечатал письмо Джирайе, передал змее для доставки. Ответ пока не получен."
+          "state": "Узнал от Шики о назначении Данзо и приказе задержания. Условно ответил на вопрос Саске о свидетельстве; не желает заключения. Получил и показал ответ Джирайи."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.142"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -15182,14 +15206,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.141",
+        "s23.text.142",
         "s23.text.133",
         "s23.text.134",
         "s23.text.135",
         "s23.text.136",
         "s23.text.137",
         "s23.text.138",
-        "s23.text.139"
+        "s23.text.139",
+        "s23.text.141"
       ]
     },
     "place:79744fc92eb644ca": {
@@ -23952,7 +23977,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -23960,13 +23985,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0010-10-21T06:51:00",
-          "excerpt": "езиденции Хокагэ. **АНБУ:** — Шизунэ-сан. Данзо-сама вернулся от даймё Страны Огня. Его назначение на пост Шестого Хокагэ утверждено. Бумага в руках женщины едва заметно задрожала. **Шизунэ:** — Но Цунадэ-сама ещё жива! **АНБУ:** — Распоряжение вступило в силу",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.082"
         },
         {
           "at": "0010-10-21T06:55:00",
@@ -23981,6 +23999,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.114"
+        },
+        {
+          "at": "0010-10-27T16:38:00",
+          "excerpt": "ю что Цунадэ сейчас сможет ответить да и Какаши подставлять не стоит. Я теперь в розыске по приказу шестого Хокагэ. Поэтому подождем и предупреждая вопрос. Шестой шимура Данзо <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:51</text> ### Стр",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.142"
         }
       ],
       "projections": [],
@@ -24986,16 +25011,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.141",
-          "state": "Передал собственную пластину связи Итачи, остаётся с Шики для поиска Наруто."
+          "seen": "s23.text.142",
+          "state": "Самостоятельно спросил Орочимару о готовности свидетельствовать о руке Данзо, получил условный ответ. Прочитал письмо Джирайи, узнал о совместной тренировке Наруто и Би."
         },
         {
-          "state": "Передал собственную пластину связи Итачи, остаётся с Шики для поиска Наруто."
+          "state": "Самостоятельно спросил Орочимару о готовности свидетельствовать о руке Данзо, получил условный ответ. Прочитал письмо Джирайи, узнал о совместной тренировке Наруто и Би."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.142"
       ]
     },
     "sasuke_communication_plate": {
@@ -27549,7 +27575,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 191,
+      "mention_count": 192,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27557,13 +27583,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-10-21T07:01:00",
-          "excerpt": "В момент когда меня попросили ее осмотреть, я не видел состояние Цунадэ <text color=\"secondary\" size=\"xs\">Четверг, 21 октября 1287 года · 07:01</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — В момент, когда меня попросили её осмотреть.",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.086"
         },
         {
           "at": "0010-10-21T15:35:00",
@@ -27578,6 +27597,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.141"
+        },
+        {
+          "at": "0010-10-27T16:38:00",
+          "excerpt": "Не думаю что Цунадэ сейчас сможет ответить да и Какаши подставлять не стоит. Я теперь в розыске по приказу шестого Хокагэ. Поэтому подождем и предупреждая вопрос. Шестой шимура Данзо <text colo",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.142"
         }
       ],
       "projections": [
@@ -28648,5 +28674,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2471
+  "source_turns_indexed": 2472
 }
