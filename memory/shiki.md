@@ -77,11 +77,11 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 589.33
-- at: 0010-10-03T11:53:00
+- value: 582.66
+- at: 0010-10-03T12:28:00
 - state: готов
 - why: 
-- last: turn: s23.text.018; spent: 3.75; what: Суйтон: Водяной клон (один)
+- last: turn: s23.text.019; spent: 12.5; what: Суйтон: Водяной клон (второй); Сложная медицинская поддержка Сехета при переливании и отделении
 - max: 600.0
 
 ## Knows_plus

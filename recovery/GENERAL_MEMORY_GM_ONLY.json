@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.018",
+  "cursor": "s23.text.019",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -21466,10 +21466,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.018",
+        "s23.text.019",
         "s23.text.015",
         "s23.text.016",
-        "s23.text.017"
+        "s23.text.017",
+        "s23.text.018"
       ]
     },
     "place:e931cda748015408": {
@@ -24281,7 +24282,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24289,13 +24290,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T11:17:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:17</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Ему не хватит крови, а хранилище забирает его в себя. Йиг посмотрел на сосуды, соединявшие тело Сехета с окружающей плотью. **Йиг:** — ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.016"
         },
         {
           "at": "0010-10-03T11:52:00",
@@ -24310,21 +24304,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.018"
+        },
+        {
+          "at": "0010-10-03T12:28:00",
+          "excerpt": "гнуть его, но Йиг схватил их своими массивными руками и прижал к каменному полу. **Йиг:** — Оставьте моего сына! Сехет судорожно выгнулся. Его сердечный ритм нарушился, а возбуждение нервной системы стало хаотическим. Шики направил медицинскую чакру на поддерж",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.019"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.018",
-          "state": "Остаётся подключённым, предоставлен малый образец циркулирующей жидкости, следит за исследованием."
+          "seen": "s23.text.019",
+          "state": "Отделён от всех связей с Хранилищем; жив, собственное дыхание и замкнутый кровоток, тяжёлая слабость; больше не слышит остальных."
         },
         {
-          "state": "Остаётся подключённым, предоставлен малый образец циркулирующей жидкости, следит за исследованием."
+          "state": "Отделён от всех связей с Хранилищем; жив, собственное дыхание и замкнутый кровоток, тяжёлая слабость; больше не слышит остальных."
         }
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.018"
+        "s23.text.019"
       ]
     },
     "seina": {
@@ -27162,17 +27163,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.018",
-          "state": "Пресёк приближение отростков к клону, освободил рабочее пространство, готов предоставить кровь."
+          "seen": "s23.text.019",
+          "state": "Предоставил кровь, пресёк попытки повторного подключения Сехета, держит отделённого сына."
         },
         {
-          "state": "Пресёк приближение отростков к клону, освободил рабочее пространство, готов предоставить кровь."
+          "state": "Предоставил кровь, пресёк попытки повторного подключения Сехета, держит отделённого сына."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.018"
+        "s23.text.019"
       ]
     },
     "yig_vault_collective": {
@@ -27185,7 +27186,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27193,13 +27194,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T11:17:00",
-          "excerpt": "Ему не хватит крови а хранилище забирает его в себя. <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:17</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Ему не хватит к",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.016"
         },
         {
           "at": "0010-10-03T11:52:00",
@@ -27214,21 +27208,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.018"
+        },
+        {
+          "at": "0010-10-03T12:28:00",
+          "excerpt": "ит# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 12:28</text> ### Подземное хранилище. Отделение Сехета **Мугами Шики:** — Подготовь Йига и Сехета к переливанию. Первый водяной клон приступил к работе. Шики создал второго двойника из во",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.019"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.018",
-          "state": "Отвело ткань от пола по требованию Йига; жизненные соединения Сехета сохраняются."
+          "seen": "s23.text.019",
+          "state": "Связи с Сехетом рассечены; пыталось восстановить их, остановлено клоном и Йигом; остальные остаются подключёнными."
         },
         {
-          "state": "Отвело ткань от пола по требованию Йига; жизненные соединения Сехета сохраняются."
+          "state": "Связи с Сехетом рассечены; пыталось восстановить их, остановлено клоном и Йигом; остальные остаются подключёнными."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.018"
+        "s23.text.019"
       ]
     },
     "zhaba": {
@@ -27642,5 +27643,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2351
+  "source_turns_indexed": 2352
 }
