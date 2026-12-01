@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.009",
+  "cursor": "s23.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -9982,9 +9982,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.009",
         "s23.text.007",
-        "s23.text.008"
+        "s23.text.008",
+        "s23.text.009"
       ]
     },
     "place:2dc519e8c9ee1dc9": {
@@ -12874,6 +12874,25 @@
       "projections": [],
       "sources": [
         "s09.text.091"
+      ]
+    },
+    "place:5dc97759116207a6": {
+      "aliases": [
+        "place:5dc97759116207a6",
+        "За границей проёма святилища Отца змей, древний город, камера первоматерии",
+        "За границей проёма святилища Отца змей",
+        "древний город",
+        "камера первоматерии"
+      ],
+      "facts": [],
+      "id": "place:5dc97759116207a6",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, древний город, камера первоматерии",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.010"
       ]
     },
     "place:5dfd6588fbd52721": {
@@ -27042,17 +27061,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.009",
-          "state": "Рассказал о прошлом народа и споре с Нугом, пресёк попытку хранилища исследовать Шики, предположил происхождение массы из плоти Уббо-Сатлы."
+          "seen": "s23.text.010",
+          "state": "Сопровождает Шики при осмотре первоматерии; спросил, узнаёт ли тот что-нибудь; пока не ответил на просьбу Хранилища."
         },
         {
-          "state": "Рассказал о прошлом народа и споре с Нугом, пресёк попытку хранилища исследовать Шики, предположил происхождение массы из плоти Уббо-Сатлы."
+          "state": "Сопровождает Шики при осмотре первоматерии; спросил, узнаёт ли тот что-нибудь; пока не ответил на просьбу Хранилища."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.009"
+        "s23.text.010"
       ]
     },
     "yig_vault_collective": {
@@ -27065,7 +27084,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27073,13 +27092,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T09:08:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 09:08</text> ### Под древним городом. Хранилище исчезнувших Йиг первым направился вниз. По мере спуска каменные стены постепенно скрывались под полупрозрачной органической тканью. Внутри неё проходи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.007"
         },
         {
           "at": "0010-10-03T09:16:00",
@@ -27094,21 +27106,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
+        },
+        {
+          "at": "0010-10-03T09:44:00",
+          "excerpt": "ть# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 09:44</text> ### Подземное хранилище. Камера первоматерии Шики приблизился к открытой камере и приступил к исследованию плоти посредством Сангэнгана. Вблизи её организация оказалась значи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.009",
-          "state": "Открыло камеру основания; обратило внимание на незнакомого спутника Йига, исследование остановлено Йигом."
+          "seen": "s23.text.010",
+          "state": "Наблюдает за исследованием основания, возражает против отделения ткани."
         },
         {
-          "state": "Открыло камеру основания; обратило внимание на незнакомого спутника Йига, исследование остановлено Йигом."
+          "state": "Наблюдает за исследованием основания, возражает против отделения ткани."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.009"
+        "s23.text.010"
       ]
     },
     "zhaba": {
@@ -27522,5 +27541,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2342
+  "source_turns_indexed": 2343
 }
