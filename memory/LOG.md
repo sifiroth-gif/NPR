@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.139: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`)
 - s23.text.138: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s23.text.137: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`)
 - s23.text.136: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), вещь `orochimaru_edo_scroll`
@@ -61,4 +62,3 @@
 - s23.text.082: Данзо Шимура (`npc/danzo`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Шизунэ (`npc/shizune`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), Абхот (`npc/ravine_voice_s23`), Арха (`npc/shub_child_foothill_s23`), поправки игрока: 1
 - s23.text.081: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
 - s23.text.080: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
-- s23.text.079: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), Саске Учиха (`npc/sasuke`), Шуб-Ниггурат (`npc/shub_niggurath`), поправки игрока: 1
