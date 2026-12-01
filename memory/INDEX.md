@@ -1,12 +1,13 @@
-# Карта мира NPR · на ходе `s23.text.060`
+# Карта мира NPR · на ходе `s23.text.061`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (405) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (302)
+## Персонажи (303)
 - Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig` · в сцене
+- Йог-Сотот — Пересекающиеся серебристые сферы, пространственно несовмест… · `npc/yog_sothoth_s23` · в сцене
 - Сехет — Змееподобное существо с развитой парой рук и вытянутым туло… · `npc/sehet_s23` · в сцене
 - Шуб-Ниггурат —  · `npc/shub_niggurath` · в сцене
 - Абхот (Голос из провала) — Источник речи скрыт в глубине; видны белёсые ткани и времен… · `npc/ravine_voice_s23`
@@ -316,7 +317,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (167)
+## Вещи (168)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -484,3 +485,4 @@
 - `uchiha_house_hiraishin_mark_s22` · `items/uchiha_house_hiraishin_mark_s22`
 - `ward_vii_fragment_0416` · `items/ward_vii_fragment_0416`
 - `willow_dispatch` · `items/willow_dispatch`
+- `yeb_gate_stone_s23` · `items/yeb_gate_stone_s23`

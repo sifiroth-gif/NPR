@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.060",
+  "cursor": "s23.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12436,7 +12436,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.060",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -12450,7 +12449,8 @@
         "s23.text.056",
         "s23.text.057",
         "s23.text.058",
-        "s23.text.059"
+        "s23.text.059",
+        "s23.text.060"
       ]
     },
     "place:53ff6fe85b09da23": {
@@ -18458,6 +18458,25 @@
         "s09.text.046",
         "s09.text.047",
         "s09.text.062"
+      ]
+    },
+    "place:b448e1a2f695a3e7": {
+      "aliases": [
+        "place:b448e1a2f695a3e7",
+        "За границей проёма святилища Отца змей, лес Чёрной Козы, древние врата",
+        "За границей проёма святилища Отца змей",
+        "лес Чёрной Козы",
+        "древние врата"
+      ],
+      "facts": [],
+      "id": "place:b448e1a2f695a3e7",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, лес Чёрной Козы, древние врата",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.061"
       ]
     },
     "place:b45bf21b7f83117f": {
@@ -24547,8 +24566,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24587,7 +24605,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.060",
+          "seen": "s23.text.061",
           "state": "Подошёл к плите, Йиг отвёл его к жилищу."
         },
         {
@@ -24596,8 +24614,7 @@
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
-        "recovery/HOT.json",
-        "s23.text.060"
+        "recovery/HOT.json"
       ]
     },
     "seina": {
@@ -25742,7 +25759,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25750,13 +25767,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T14:37:00",
-          "excerpt": "Шики:** — Я дал ему границу и замедлил рождение. Точнее, наоборот: сначала рождение, потом граница. **Шуб-Ниггурат:** — Значит, ты вспомнил, как останавливать становление плоти. Мать медленно втянула чувствительные отростки. На их окончаниях ещё сохранялись от",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.058"
         },
         {
           "at": "0010-10-04T14:42:00",
@@ -25771,21 +25781,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.060"
+        },
+        {
+          "at": "0010-10-04T14:49:00",
+          "excerpt": "месте проступило пространство, наполненное тусклым серебристым светом. Йиг отступил. **Йиг:** — Отец… Шуб-Ниггурат подняла над землёй свои многочисленные чувствительные органы. Ни один из её отростков не приблизился к открывшейся границе. Перед Шики постепенно",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.061"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.060",
-          "state": "Открыла плиты полностью, показала оставленный Йебом камень, передала его предостережение об адресате."
+          "seen": "s23.text.061",
+          "state": "Наблюдает открывшиеся врата снаружи, не прикасается к границе."
         },
         {
-          "state": "Открыла плиты полностью, показала оставленный Йебом камень, передала его предостережение об адресате."
+          "state": "Наблюдает открывшиеся врата снаружи, не прикасается к границе."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s23.text.060"
+        "s23.text.061"
       ]
     },
     "signalshchik": {
@@ -27578,6 +27595,22 @@
         "recovery/cast/yamato.json"
       ]
     },
+    "yeb_gate_stone_s23": {
+      "aliases": [
+        "yeb gate stone s23",
+        "Камень Йеба с пересекающимися сферами"
+      ],
+      "facts": [],
+      "id": "yeb_gate_stone_s23",
+      "kind": "item",
+      "label": "Камень Йеба с пересекающимися сферами",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.061"
+      ]
+    },
     "yig": {
       "aliases": [
         "yig",
@@ -27591,17 +27624,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.060",
-          "state": "Пересказал объяснение Нуга о пространственном присутствии Отца; отвёл Сехета от плит к жилищу."
+          "seen": "s23.text.061",
+          "state": "Узнал Отца через врата, отступил от границы."
         },
         {
-          "state": "Пересказал объяснение Нуга о пространственном присутствии Отца; отвёл Сехета от плит к жилищу."
+          "state": "Узнал Отца через врата, отступил от границы."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.060"
+        "s23.text.061"
       ]
     },
     "yig_vault_collective": {
@@ -27652,6 +27685,54 @@
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json"
+      ]
+    },
+    "yog_sothoth_s23": {
+      "aliases": [
+        "yog sothoth s23",
+        "Йог-Сотот"
+      ],
+      "facts": [],
+      "id": "yog_sothoth_s23",
+      "kind": "npc",
+      "label": "Йог-Сотот",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0010-10-04T11:36:00",
+          "excerpt": "ришь, существовали задолго до появления людей. Если кто и способен понять природу твоей прежней темницы, то Йог-Сотот. Но даже он не обязательно знает, что именно произошло между вами. Мать приподняла часть тела. Под ней обнаружились остатки древнего каменного",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.044"
+        },
+        {
+          "at": "0010-10-04T12:49:00",
+          "excerpt": "ак я могу с ним поговорить? **Шуб-Ниггурат:** — Найти его проще, чем понять, что ты нашёл именно его. Йог-Сотот существует иначе, чем мы. Для него граница между местом и временем условна. Мать указала на древнее сооружение, скрытое среди корней. **Шуб-Ниггурат",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.047"
+        },
+        {
+          "at": "0010-10-04T14:49:00",
+          "excerpt": "ьких сторон. Он исходил из открывшегося пространства, из камня в руке и из самого воздуха вокруг древних плит. **Йог-Сотот:** — Кассогта. Мугами Шики. Два имени прозвучали одновременно, но оставались отчётливо различимыми. В глубине одной из сфер проступили оч",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.061"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s23.text.061",
+          "state": "Ответил на обращение через врата, назвал оба имени Шики и предложил задать вопрос."
+        },
+        {
+          "state": "Ответил на обращение через врата, назвал оба имени Шики и предложил задать вопрос."
+        }
+      ],
+      "sources": [
+        "recovery/cast/yog_sothoth_s23.json",
+        "recovery/HOT.json",
+        "s23.text.061"
       ]
     },
     "zhaba": {
@@ -28065,5 +28146,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2392
+  "source_turns_indexed": 2393
 }
