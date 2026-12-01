@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.061",
+  "cursor": "s23.text.062",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -18476,6 +18476,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.062",
         "s23.text.061"
       ]
     },
@@ -24605,7 +24606,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.061",
+          "seen": "s23.text.062",
           "state": "Подошёл к плите, Йиг отвёл его к жилищу."
         },
         {
@@ -25752,8 +25753,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25792,7 +25792,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.061",
+          "seen": "s23.text.062",
           "state": "Наблюдает открывшиеся врата снаружи, не прикасается к границе."
         },
         {
@@ -25801,8 +25801,7 @@
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s23.text.061"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -27595,22 +27594,6 @@
         "recovery/cast/yamato.json"
       ]
     },
-    "yeb_gate_stone_s23": {
-      "aliases": [
-        "yeb gate stone s23",
-        "Камень Йеба с пересекающимися сферами"
-      ],
-      "facts": [],
-      "id": "yeb_gate_stone_s23",
-      "kind": "item",
-      "label": "Камень Йеба с пересекающимися сферами",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.061"
-      ]
-    },
     "yig": {
       "aliases": [
         "yig",
@@ -27624,7 +27607,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.061",
+          "seen": "s23.text.062",
           "state": "Узнал Отца через врата, отступил от границы."
         },
         {
@@ -27633,8 +27616,7 @@
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.061"
+        "recovery/HOT.json"
       ]
     },
     "yig_vault_collective": {
@@ -27690,13 +27672,14 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот"
+        "Йог-Сотот",
+        "yog_sothoth_s23"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -27718,21 +27701,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.061"
+        },
+        {
+          "at": "0010-10-04T15:02:00",
+          "excerpt": "xt> ### Врата Йог-Сотота **Мугами Шики:** — О себе. Но не о своём будущем. О прошлом и настоящем. **Йог-Сотот:** — Тогда увидишь лишь то, что уже обрело существование. Серебристые сферы начали перестраиваться. Изображения чужих миров исчезли, уступив место без",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.062"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.061",
-          "state": "Ответил на обращение через врата, назвал оба имени Шики и предложил задать вопрос."
+          "seen": "s23.text.062",
+          "state": "Ответил на вопрос о прошлом и настоящем через образы и речь; исключил будущее."
         },
         {
-          "state": "Ответил на обращение через врата, назвал оба имени Шики и предложил задать вопрос."
+          "state": "Ответил на вопрос о прошлом и настоящем через образы и речь; исключил будущее."
         }
       ],
       "sources": [
         "recovery/cast/yog_sothoth_s23.json",
         "recovery/HOT.json",
-        "s23.text.061"
+        "s23.text.062"
       ]
     },
     "zhaba": {
@@ -28146,5 +28136,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2393
+  "source_turns_indexed": 2394
 }
