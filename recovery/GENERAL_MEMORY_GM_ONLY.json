@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.053",
+  "cursor": "s23.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1081,8 +1081,7 @@
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди",
-        "dark_young_guide_s23"
+        "Проводник из Тёмной молоди"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
@@ -1097,8 +1096,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/dark_young_guide_s23.json",
-        "s23.text.053"
+        "recovery/cast/dark_young_guide_s23.json"
       ]
     },
     "deidara": {
@@ -9251,10 +9249,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.053",
         "s23.text.050",
         "s23.text.051",
-        "s23.text.052"
+        "s23.text.052",
+        "s23.text.053"
       ]
     },
     "place:23d631f732ff64c7": {
@@ -10140,6 +10138,25 @@
       "projections": [],
       "sources": [
         "s10.text.098"
+      ]
+    },
+    "place:2f1783e3a3b9a273": {
+      "aliases": [
+        "place:2f1783e3a3b9a273",
+        "За границей проёма святилища Отца змей, нижний лес Матери, у Обсидианового склепа",
+        "За границей проёма святилища Отца змей",
+        "нижний лес Матери",
+        "у Обсидианового склепа"
+      ],
+      "facts": [],
+      "id": "place:2f1783e3a3b9a273",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, нижний лес Матери, у Обсидианового склепа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.054"
       ]
     },
     "place:2f93fbc8314991dd": {
@@ -23277,7 +23294,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -23285,13 +23302,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-10-04T13:04:00",
-          "excerpt": "3:04</text> ### Провал Нечистого источника **Мугами Шики:** — Говоришь хорошо. Кто ты? **Голос:** — Абхот. Так называли меня те, кто умел называть вещи. В глубине провала зашевелилась плоть. Прежде неподвижные стенки пещеры начали сокращаться, и стало заметно,",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.051"
         },
         {
           "at": "0010-10-04T13:09:00",
@@ -23306,21 +23316,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.053"
+        },
+        {
+          "at": "0010-10-04T13:28:00",
+          "excerpt": "нако Йиг резким гортанным звуком заставил его отступить. Внутри обсидиановой оболочки сохранялось движение. Абхот продолжал порождать и поглощать собственных детей, но теперь ни один из наблюдаемых отростков не преодолевал установленной границы. Внутренние кон",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.053",
-          "state": "Подтвердил прежний дождь Кассогты и временное прекращение образования порождений, удерживает участок доступным для возможной помощи."
+          "seen": "s23.text.054",
+          "state": "Жив в подземной полости, содействовал замыканию склепа, временно получил облегчение от дождя."
         },
         {
-          "state": "Подтвердил прежний дождь Кассогты и временное прекращение образования порождений, удерживает участок доступным для возможной помощи."
+          "state": "Жив в подземной полости, содействовал замыканию склепа, временно получил облегчение от дождя."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
         "recovery/HOT.json",
-        "s23.text.053"
+        "s23.text.054"
       ]
     },
     "razvedchik_zvuka": {
@@ -25712,7 +25729,8 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25751,12 +25769,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.047",
+          "seen": "s23.text.054",
           "state": "Отправила проводника с Шики и Йигом; обещала показать знаки древних врат."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json"
+        "recovery/cast/shub_niggurath.json",
+        "s23.text.054"
       ]
     },
     "signalshchik": {
@@ -27562,13 +27581,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.053",
-          "state": "Встретил вернувшихся сородичей и начал ограждение оврага."
+          "seen": "s23.text.054",
+          "state": "Спустился после замыкания; предлагает опору через одежду, предупреждает сородичей, не поднимает Шики."
+        },
+        {
+          "state": "Спустился после замыкания; предлагает опору через одежду, предупреждает сородичей, не поднимает Шики."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "s23.text.053"
+        "recovery/HOT.json",
+        "s23.text.054"
       ]
     },
     "yig_vault_collective": {
@@ -28032,5 +28055,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2385
+  "source_turns_indexed": 2386
 }
