@@ -2,8 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s23.text.034: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Копытное существо у святилища (`npc/shub_child_foothill_s23`)
-- s23.text.033: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Копытное существо у святилища (`npc/shub_child_foothill_s23`)
+- s23.text.035: Арха (`npc/shub_child_foothill_s23`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
+- s23.text.034: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
+- s23.text.033: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
 - s23.text.032: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.031: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.030: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
@@ -59,4 +60,3 @@
 - s22.text.131: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), вещь `uchiha_house_hiraishin_mark_s22`, поправки игрока: 1
 - s22.text.130: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Гаара (`npc/gaara`), поправки игрока: 1
 - s22.text.129: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 2
-- s22.text.128: поправки игрока: 2
