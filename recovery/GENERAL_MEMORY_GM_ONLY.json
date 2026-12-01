@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.142",
+  "cursor": "s23.text.143",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.142:0": {
-      "aliases": [
-        "canon:s23.text.142:0",
-        "s23.text.142: получено письмо Джирайи о тренировке Наруто с Восьмихвостым джинчурики; Джирайя готов помочь организовать встречу без посещения Конохи."
-      ],
-      "facts": [],
-      "id": "canon:s23.text.142:0",
-      "kind": "canon",
-      "label": "s23.text.142: получено письмо Джирайи о тренировке Наруто с Восьмихвостым джинчурики; Джирайя готов помочь организовать встречу без посещения Конохи.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.142"
       ]
     },
     "captive_guard": {
@@ -3116,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 298,
+      "mention_count": 299,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3124,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-27T12:41:00",
-          "excerpt": "Замечательно. Хотя меня гораздо больше интересует, согласится ли Девятихвостый отвечать на твои вопросы. Итачи поднялся и подошёл к одному из шкафов, где среди медицинской литературы стояли свитки с изображениями печатей. Не прикасаясь к ним, он осмотрел надпи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.139"
         },
         {
           "at": "0010-10-27T12:49:00",
@@ -3145,18 +3122,30 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.141"
+        },
+        {
+          "at": "0010-10-27T16:40:00",
+          "excerpt": "#по комсуникатору# Итачи восьмихвостый жив. <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 16:40</text> ### Страна Рек. Лаборатория Орочимару Шики активировал приёмник связи. **Му",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.143"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.141",
-          "state": "Ушёл с Кисамэ из кабинета для самостоятельного пути к посреднику."
+          "seen": "s23.text.143",
+          "state": "По полученной от Саске пластине услышал от Шики, что Восьмихвостый жив. Спросил местонахождение, сообщил, что с Кисамэ ещё в Стране Рек и может изменить маршрут."
+        },
+        {
+          "state": "По полученной от Саске пластине услышал от Шики, что Восьмихвостый жив. Спросил местонахождение, сообщил, что с Кисамэ ещё в Стране Рек и может изменить маршрут."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s23.text.143"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -3461,8 +3450,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s23.text.142"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5097,12 +5085,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.141",
-          "state": "Ушёл с Итачи из кабинета."
+          "seen": "s23.text.143",
+          "state": "Рядом с Итачи, слышал сообщение Шики, что Би жив; пошутил о прежней попытке захвата."
+        },
+        {
+          "state": "Рядом с Итачи, слышал сообщение Шики, что Би жив; пошутил о прежней попытке захвата."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "recovery/HOT.json",
+        "s23.text.143"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7169,7 +7162,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 294,
+      "mention_count": 295,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7177,13 +7170,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-27T12:49:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:43</text> ### Страна Рек. Лаборатория Орочимару Шики достал две монеты. На металлических поверхностях последовательно возникли концентрические кольца индивидуальной пространственной формулы Хирайшина",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.140"
         },
         {
           "at": "0010-10-27T12:50:00",
@@ -7198,11 +7184,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.142"
+        },
+        {
+          "at": "0010-10-27T16:40:00",
+          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 16:40</text> ### Страна Рек. Лаборатория Орочимару Шики активировал приёмник связи. **Мугами Шики:** — Итачи, Восьмихвостый жив. Ответ пришёл через несколько секунд. Из пластины донёсся шум ветра и шеле",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.143"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.142",
+          "seen": "s23.text.143",
           "state": "Узнал от Шики о назначении Данзо и приказе задержания. Условно ответил на вопрос Саске о свидетельстве; не желает заключения. Получил и показал ответ Джирайи."
         },
         {
@@ -7211,8 +7204,7 @@
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s23.text.142"
+        "recovery/HOT.json"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -15206,7 +15198,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.142",
+        "s23.text.143",
         "s23.text.133",
         "s23.text.134",
         "s23.text.135",
@@ -15214,7 +15206,8 @@
         "s23.text.137",
         "s23.text.138",
         "s23.text.139",
-        "s23.text.141"
+        "s23.text.141",
+        "s23.text.142"
       ]
     },
     "place:79744fc92eb644ca": {
@@ -25011,7 +25004,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.142",
+          "seen": "s23.text.143",
           "state": "Самостоятельно спросил Орочимару о готовности свидетельствовать о руке Данзо, получил условный ответ. Прочитал письмо Джирайи, узнал о совместной тренировке Наруто и Би."
         },
         {
@@ -25020,8 +25013,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.142"
+        "recovery/HOT.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -28674,5 +28666,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2472
+  "source_turns_indexed": 2473
 }

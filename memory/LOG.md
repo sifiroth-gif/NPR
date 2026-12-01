@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.143: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.142: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s23.text.141: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.140: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), вещь `itachi_hiraishin_coin`, вещь `kisame_hiraishin_coin`, вещь `sasuke_communication_plate`
@@ -61,4 +62,3 @@
 - s23.text.086: Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
 - s23.text.085: Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
 - s23.text.084: Гаара (`npc/gaara`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`)
-- s23.text.083: Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), Сехет (`npc/sehet_s23`), Йог-Сотот (`npc/yog_sothoth_s23`)
