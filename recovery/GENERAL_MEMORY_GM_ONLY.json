@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.064",
+  "cursor": "s23.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12436,6 +12436,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.065",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -18476,10 +18477,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.064",
         "s23.text.061",
         "s23.text.062",
-        "s23.text.063"
+        "s23.text.063",
+        "s23.text.064"
       ]
     },
     "place:b45bf21b7f83117f": {
@@ -24569,8 +24570,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24611,15 +24611,10 @@
         {
           "seen": "s23.text.064",
           "state": "Отведён Йигом за ствол у жилища."
-        },
-        {
-          "state": "Отведён Йигом за ствол у жилища."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "recovery/HOT.json",
-        "s23.text.064"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -25757,13 +25752,14 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25771,13 +25767,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T14:45:00",
-          "excerpt": "е следы подсохшей крови. Нового кровотечения не возникло. **Мугами Шики:** — Значит, ворота и ключ. **Шуб-Ниггурат:** — И тот, кто находится по обе стороны. Мать отвела корни от каменных плит, полностью открывая древнее сооружение. Йиг приблизился к центрально",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.060"
         },
         {
           "at": "0010-10-04T14:49:00",
@@ -25792,20 +25781,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.063"
+        },
+        {
+          "at": "0010-10-04T15:09:00",
+          "excerpt": "ми. Оно принесло к месту отдыха Шики широкий сосуд из твёрдой растительной оболочки, наполненный чистой водой. **Шуб-Ниггурат:** — Останься у меня столько, сколько пожелаешь, родич. Вечерний свет проникал сквозь переплетённые кроны. Среди деревьев уже раскрыва",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.064",
-          "state": "Изолировала растущую поражённую ветвь на каменной площадке оболочкой без непосредственного контакта с ней."
+          "seen": "s23.text.065",
+          "state": "Продолжает изолировать заражённые ветви, предоставила воду и предложила Шики остаться."
         },
         {
-          "state": "Изолировала растущую поражённую ветвь на каменной площадке оболочкой без непосредственного контакта с ней."
+          "state": "Продолжает изолировать заражённые ветви, предоставила воду и предложила Шики остаться."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.065"
       ]
     },
     "signalshchik": {
@@ -26446,7 +26443,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 106,
+      "mention_count": 107,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26454,13 +26451,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T13:09:00",
-          "excerpt": "лось смутное узнавание этой формы. **Абхот:** — Ты стала гораздо меньше. Лицо изменилось, словно древнее существо пыталось приспособить свои органы восприятия к необычным пропорциям собеседника. **Абхот:** — И теперь твои ткани ограничивают сами себя. Как стра",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.052"
         },
         {
           "at": "0010-10-04T13:30:00",
@@ -26475,6 +26465,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.063"
+        },
+        {
+          "at": "0010-10-04T15:09:00",
+          "excerpt": "орневых систем. Работа постепенно приобретала упорядоченный характер. Из материнской плоти отделилось небольшое существо с шестью суставчатыми конечностями. Оно принесло к месту отдыха Шики широкий сосуд из твёрдой растительной оболочки, наполненный чистой вод",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.065"
         }
       ],
       "projections": [
@@ -27598,6 +27595,21 @@
         "recovery/cast/yamato.json"
       ]
     },
+    "yeb_gate_stone_s23": {
+      "aliases": [
+        "yeb gate stone s23"
+      ],
+      "facts": [],
+      "id": "yeb_gate_stone_s23",
+      "kind": "item",
+      "label": "yeb gate stone s23",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.065"
+      ]
+    },
     "yig": {
       "aliases": [
         "yig",
@@ -27611,17 +27623,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.064",
-          "state": "Отвёл Сехета за ствол при появлении круговерти."
+          "seen": "s23.text.065",
+          "state": "Проводил Сехета до жилища; намерен посетить могилы детей перед уходом."
         },
         {
-          "state": "Отвёл Сехета за ствол при появлении круговерти."
+          "state": "Проводил Сехета до жилища; намерен посетить могилы детей перед уходом."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.064"
+        "s23.text.065"
       ]
     },
     "yig_vault_collective": {
@@ -27684,7 +27696,7 @@
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -27692,13 +27704,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.044"
-        },
-        {
-          "at": "0010-10-04T15:02:00",
-          "excerpt": "xt> ### Врата Йог-Сотота **Мугами Шики:** — О себе. Но не о своём будущем. О прошлом и настоящем. **Йог-Сотот:** — Тогда увидишь лишь то, что уже обрело существование. Серебристые сферы начали перестраиваться. Изображения чужих миров исчезли, уступив место без",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.062"
         },
         {
           "at": "0010-10-04T15:06:00",
@@ -27713,21 +27718,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.064"
+        },
+        {
+          "at": "0010-10-04T15:09:00",
+          "excerpt": "1287 года · 15:09</text> ### Лес Чёрной Козы. Древние врата **Мугами Шики:** — Хорошо. Благодарю. **Йог-Сотот:** — Я запомню тебя таким, каким ты существуешь теперь. Серебристые сферы начали исчезать. Последняя из них словно вывернулась наизнанку, обнажив собс",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.064",
-          "state": "Назвал Азатота, частично заслонил хаотическую область и объяснил ограниченность её воспринимаемой формы."
-        },
-        {
-          "state": "Назвал Азатота, частично заслонил хаотическую область и объяснил ограниченность её воспринимаемой формы."
+          "seen": "s23.text.065",
+          "state": "Завершил контакт, попрощался с Шики, врата неактивны."
         }
       ],
       "sources": [
         "recovery/cast/yog_sothoth_s23.json",
-        "recovery/HOT.json",
-        "s23.text.064"
+        "s23.text.065"
       ]
     },
     "zhaba": {
@@ -28141,5 +28149,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2396
+  "source_turns_indexed": 2397
 }

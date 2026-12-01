@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.065: Йог-Сотот (`npc/yog_sothoth_s23`), Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), вещь `yeb_gate_stone_s23`, план сюжета
 - s23.text.064: Йог-Сотот (`npc/yog_sothoth_s23`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.063: Йог-Сотот (`npc/yog_sothoth_s23`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Йиг (`npc/yig`), план сюжета
 - s23.text.062: Йог-Сотот (`npc/yog_sothoth_s23`), план сюжета
