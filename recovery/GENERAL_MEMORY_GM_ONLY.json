@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.083",
+  "cursor": "s23.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2048,7 +2048,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 91,
+      "mention_count": 92,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2056,13 +2056,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-07-13T07:54:00",
-          "excerpt": "дипломатическому каналу. Спасибо, Шики. <text color=\"secondary\" size=\"sm\">Сунагакуре · канал Кадзекагэ</text> Гаара ответил после небольшой паузы. **Гаара:** — Принято. Полагаю, целью может быть Восьмихвостый. Я распоряжусь передать предупреждение. <text color",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.077"
         },
         {
           "at": "0010-07-15T17:10:00",
@@ -2077,16 +2070,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.087"
+        },
+        {
+          "at": "0010-10-21T06:55:00",
+          "excerpt": "е сразу. Через коммуникатор доносились приглушённые голоса, шелест бумаги и звук закрывающейся двери. **Гаара:** — Данзо уже назначен Хокагэ? Наступила короткая тишина. **Гаара:** — Наше соглашение заключалось между тобой и Сунагакуре. Оно не зависит от твоих ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.150",
-          "state": "Шики сообщил о своей неопределённости относительно мотивов помощи Наруто, предположении об охоте Акацуки, двух гипотезах о преследовании Кири ради интегрированных генов; Гаара не принял версии за факты, не стал задерживать Шики, попрощался, оставив в силе прик"
+          "seen": "s23.text.084",
+          "state": "На связи с Шики, подтвердил неизменность соглашения с Суной; спрашивает об обвинениях и здоровье."
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "s23.text.084"
       ]
     },
     "gai": {
@@ -3416,8 +3417,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s23.text.083"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5633,8 +5633,7 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ",
-        "leaf_detachment_leader_s23"
+        "Командир отряда АНБУ"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5649,8 +5648,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json",
-        "s23.text.083"
+        "recovery/cast/leaf_detachment_leader_s23.json"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -13166,8 +13164,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.083",
-        "s20.text.054"
+        "s23.text.084",
+        "s20.text.054",
+        "s23.text.083"
       ]
     },
     "place:5e0b0ea21f07c154": {
@@ -23674,7 +23673,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -23682,13 +23681,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0010-05-23T21:28:00",
-          "excerpt": "аз, принял оплату и передал Шики расписку с номером партии. **Торговец:** — Приходите вечером двадцать шестого мая. Препарат и ингаляционное устройство должны поступить вместе. <box gap=1> **Заказ оформлен** - Ингаляционный трепростинил с устройством. - Оплаче",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.053"
         },
         {
           "at": "0010-06-01T12:40:00",
@@ -23703,6 +23695,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.082"
+        },
+        {
+          "at": "0010-10-21T06:55:00",
+          "excerpt": "#по коммуникатору# кадзекагэ соглашение с конохой расторгнуто. Приостановка и захват решение шестого Хокагэ Данзо Шимуры, расторжение моя. Если эти события ведут к изменению условий нашего соглашения, прошу сообщить <text color=\"secondary\" size=\"xs\">Четверг, 2",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.084"
         }
       ],
       "projections": [],
@@ -24765,8 +24764,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24810,8 +24808,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "s23.text.083"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -25688,7 +25685,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 253,
+      "mention_count": 254,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25696,13 +25693,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-09-28T18:43:00",
-          "excerpt": "альная монета Хирайшина Шики. Доставить наставницу из Кусагакуре технически не составляло особой трудности. Сирамэ подняла голову над кольцами своего белого тела. При движении на её боку обозначился тонкий старый рубец. **Сирамэ:** — Отец не назначал определён",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.149"
         },
         {
           "at": "0010-09-28T18:48:00",
@@ -25717,19 +25707,33 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.153"
+        },
+        {
+          "at": "0010-10-21T06:55:00",
+          "excerpt": "Конохой. Я не намерен пересматривать его на этом основании. Из глубины убежища послышался знакомый шорох. Сирамэ показалась из бокового коридора. Белая змея остановилась, узнав голос Шики, и приподняла голову. Гаара продолжил: **Гаара:** — Если Данзо потребует",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.084"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.001",
-          "state": "Готовится отправиться с Коюки в западные гнездовья; ещё не ушла.",
+          "seen": "s23.text.084",
+          "state": "В убежище, подошла к вернувшемуся Шики и улеглась рядом, не прерывая разговор.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "В убежище, подошла к вернувшемуся Шики и улеглась рядом, не прерывая разговор.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s23.text.084"
       ]
     },
     "shiranami": {
@@ -27799,12 +27803,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.078",
+          "seen": "s23.text.084",
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "s23.text.084"
       ]
     },
     "yig_vault_collective": {
@@ -27860,8 +27865,7 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот",
-        "yog_sothoth_s23"
+        "Йог-Сотот"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
@@ -27905,8 +27909,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yog_sothoth_s23.json",
-        "s23.text.083"
+        "recovery/cast/yog_sothoth_s23.json"
       ]
     },
     "zhaba": {
@@ -28320,5 +28323,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2413
+  "source_turns_indexed": 2414
 }
