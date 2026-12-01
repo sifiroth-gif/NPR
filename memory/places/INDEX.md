@@ -199,6 +199,7 @@
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 2 ход(ов), s23–s23
+- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 2 ход(ов), s23–s23
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
 - Страна Огня, лес перед старым убежищем Учиха · `places/strana-ognya-les-pered-starym-ubezhishchem-uchikha` · 2 ход(ов), s19–s20
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
@@ -335,7 +336,6 @@
 - Страна Горячих Источников, южная торговая станция «Трёх переправ» · `places/strana-goryachikh-istochnikov-yuzhnaya-torgovaya-stantsiya-t` · 1 ход(ов), s09–s09
 - Страна Камня, скалы над старой гранитной каменоломней · `places/strana-kamnya-skaly-nad-staroy-granitnoy-kamenolomney` · 1 ход(ов), s21–s21
 - Страна Огня, гавань восточного побережья · `places/strana-ognya-gavan-vostochnogo-poberezhya` · 1 ход(ов), s13–s13
-- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 1 ход(ов), s23–s23
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14

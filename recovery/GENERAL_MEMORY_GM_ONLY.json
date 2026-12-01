@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.079",
+  "cursor": "s23.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.079:0": {
-      "aliases": [
-        "canon:s23.text.079:0",
-        "s23.text.079: прямая поправка игрока — нападение Пэйна завершилось по канонической линии с участием Саске и сохранением ранее сыгранного выживания Джирайи; позднейшая истина 079 за"
-      ],
-      "facts": [],
-      "id": "canon:s23.text.079:0",
-      "kind": "canon",
-      "label": "s23.text.079: прямая поправка игрока — нападение Пэйна завершилось по канонической линии с участием Саске и сохранением ранее сыгранного выживания Джирайи; позднейшая истина 079 за",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.079"
       ]
     },
     "captive_guard": {
@@ -3393,7 +3377,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 176,
+      "mention_count": 177,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3401,13 +3385,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-11T18:31:00",
-          "excerpt": "н обернулся. **Фукасаку:** — Шики-тян, ты ведь только что сделал нечто совершенно отличное от того, чему учил тебя Джирайя. **Ход Шики.** Шики отпустил концентрацию; фигура двигалась ещё несколько минут, распалась после истощения чакры. Карин сохранила земляно",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.145"
         },
         {
           "at": "0010-10-21T06:32:00",
@@ -3422,11 +3399,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.079"
+        },
+        {
+          "at": "0010-10-21T06:49:00",
+          "excerpt": "деревне. Он сказал, что некоторые люди в Конохе знают о гибели его клана гораздо больше, чем рассказывают. Джирайя перестал поправлять перевязь на руке. Его взгляд переместился на двух шиноби, проходивших неподалёку. Он дождался, пока те удалятся, и только тог",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.080"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.079",
+          "seen": "s23.text.080",
           "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
         },
         {
@@ -3436,7 +3420,7 @@
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.079"
+        "s23.text.080"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6872,17 +6856,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.079",
-          "state": "Жив, помогает восстановлению деревни клонами; повязка на предплечье; сообщил о бое и помощи Саске."
+          "seen": "s23.text.080",
+          "state": "Сидит у разрушенного госпиталя, клоны продолжают разбор завалов; рассказал о разговоре с Саске."
         },
         {
-          "state": "Жив, помогает восстановлению деревни клонами; повязка на предплечье; сообщил о бое и помощи Саске."
+          "state": "Сидит у разрушенного госпиталя, клоны продолжают разбор завалов; рассказал о разговоре с Саске."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.079"
+        "s23.text.080"
       ]
     },
     "neji": {
@@ -10626,6 +10610,25 @@
       "projections": [],
       "sources": [
         "s07.text.002"
+      ]
+    },
+    "place:381c7e9a1eeff691": {
+      "aliases": [
+        "place:381c7e9a1eeff691",
+        "Страна Огня, Конохагакуре, медицинский штаб у разрушенного госпиталя",
+        "Страна Огня",
+        "Конохагакуре",
+        "медицинский штаб у разрушенного госпиталя"
+      ],
+      "facts": [],
+      "id": "place:381c7e9a1eeff691",
+      "kind": "place",
+      "label": "Страна Огня, Конохагакуре, медицинский штаб у разрушенного госпиталя",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.080"
       ]
     },
     "place:3824bad07d7006a9": {
@@ -24685,8 +24688,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s23.text.079"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -25770,7 +25772,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 77,
+      "mention_count": 78,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -25778,13 +25780,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-22T09:52:00",
-          "excerpt": "тих структур. Напротив, они функционируют согласованно. Цунадэ подошла ближе и внимательно изучила рисунок. Шизунэ освободила место на столе, чтобы наставница могла рассмотреть обе схемы одновременно. **Цунадэ:** — Это соответствует тому, что мне известно о пр",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.094"
         },
         {
           "at": "0010-05-26T19:38:00",
@@ -25799,16 +25794,28 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.176"
+        },
+        {
+          "at": "0010-10-21T06:49:00",
+          "excerpt": "Наруто поднял глаза на лекаря. **Наруто:** — Ты ведь знал, что он изменился? В проходе между палатками появилась Шизунэ. В руках она несла несколько медицинских карт. Заметив Шики, женщина остановилась. Сангэнган позволял различить мелкий тремор её пальцев, во",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.080"
         }
       ],
       "projections": [
         {
-          "seen": "s19.text.094",
-          "state": "Вручила подписанный допуск, организован проводник."
+          "seen": "s23.text.080",
+          "state": "Увидела Шики у медицинского штаба, передала карты медсестре и подходит; видимы тремор пальцев, воспалённые веки и признаки недосыпания."
+        },
+        {
+          "state": "Увидела Шики у медицинского штаба, передала карты медсестре и подходит; видимы тремор пальцев, воспалённые веки и признаки недосыпания."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json"
+        "recovery/cast/shizune.json",
+        "recovery/HOT.json",
+        "s23.text.080"
       ]
     },
     "shrine_dweller_s20": {
@@ -25927,8 +25934,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25972,8 +25978,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "s23.text.079"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -27258,8 +27263,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s23.text.079"
+        "recovery/cast/tsunade.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -28299,5 +28303,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2409
+  "source_turns_indexed": 2410
 }
