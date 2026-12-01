@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.072",
+  "cursor": "s23.text.073",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4157,11 +4157,11 @@
       "projections": [
         {
           "since": "s23.text.070",
-          "turn": "s23.text.071"
+          "turn": "s23.text.073"
         }
       ],
       "sources": [
-        "s23.text.071"
+        "s23.text.073"
       ]
     },
     "keiji": {
@@ -22939,9 +22939,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.072",
+        "s23.text.073",
         "s23.text.070",
-        "s23.text.071"
+        "s23.text.071",
+        "s23.text.072"
       ]
     },
     "place:fcd327ae808eead8": {
@@ -23423,8 +23424,7 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот",
-        "ravine_voice_s23"
+        "Абхот"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
@@ -23468,8 +23468,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json",
-        "s23.text.072"
+        "recovery/cast/ravine_voice_s23.json"
       ]
     },
     "razvedchik_zvuka": {
@@ -27711,17 +27710,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.072",
-          "state": "Вернулся после посещения могил, принёс воду, сел рядом с Шики."
+          "seen": "s23.text.073",
+          "state": "Удивлён неожиданным переходом Шики; коснулся остаточного оптического силуэта без контакта с телом, направился к выходу."
         },
         {
-          "state": "Вернулся после посещения могил, принёс воду, сел рядом с Шики."
+          "state": "Удивлён неожиданным переходом Шики; коснулся остаточного оптического силуэта без контакта с телом, направился к выходу."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.072"
+        "s23.text.073"
       ]
     },
     "yig_vault_collective": {
@@ -28235,5 +28234,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2403
+  "source_turns_indexed": 2404
 }
