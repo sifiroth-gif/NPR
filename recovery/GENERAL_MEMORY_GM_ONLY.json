@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.019",
+  "cursor": "s23.text.020",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,6 +12892,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.020",
         "s23.text.010",
         "s23.text.011",
         "s23.text.012",
@@ -21466,11 +21467,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.019",
         "s23.text.015",
         "s23.text.016",
         "s23.text.017",
-        "s23.text.018"
+        "s23.text.018",
+        "s23.text.019"
       ]
     },
     "place:e931cda748015408": {
@@ -24282,7 +24283,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24290,13 +24291,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T11:52:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:52</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Вероятность есть, ты его отец. Дай руку. Йиг без колебаний протянул широкую чешуйчатую кисть. Шики извлёк хирургические инструменты. Ко",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.017"
         },
         {
           "at": "0010-10-03T11:53:00",
@@ -24311,21 +24305,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.019"
+        },
+        {
+          "at": "0010-10-03T12:36:00",
+          "excerpt": "остальных существ. Даже анатомически сохранившиеся мозговые структуры могли служить частью общей системы. Сехет с трудом поднял голову. **Сехет:** — Отец… унеси меня отсюда. Я хочу к морю. Йиг отступил от вместилищ, укрывая сына собственным телом. Шики направи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.020"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.019",
-          "state": "Отделён от всех связей с Хранилищем; жив, собственное дыхание и замкнутый кровоток, тяжёлая слабость; больше не слышит остальных."
+          "seen": "s23.text.020",
+          "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
         },
         {
-          "state": "Отделён от всех связей с Хранилищем; жив, собственное дыхание и замкнутый кровоток, тяжёлая слабость; больше не слышит остальных."
+          "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
         }
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.019"
+        "s23.text.020"
       ]
     },
     "seina": {
@@ -27163,17 +27164,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.019",
-          "state": "Предоставил кровь, пресёк попытки повторного подключения Сехета, держит отделённого сына."
+          "seen": "s23.text.020",
+          "state": "Держит живого отделённого Сехета; услышал оценку Шики, отступил от вместилищ, спрашивает о реакции плоти."
         },
         {
-          "state": "Предоставил кровь, пресёк попытки повторного подключения Сехета, держит отделённого сына."
+          "state": "Держит живого отделённого Сехета; услышал оценку Шики, отступил от вместилищ, спрашивает о реакции плоти."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.019"
+        "s23.text.020"
       ]
     },
     "yig_vault_collective": {
@@ -27186,7 +27187,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 67,
+      "mention_count": 68,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27194,13 +27195,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T11:52:00",
-          "excerpt": "ва# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 11:52</text> ### Подземное хранилище. Сехет **Мугами Шики:** — Вероятность есть, ты его отец. Дай руку. Йиг без колебаний протянул широкую чешуйчатую кисть. Шики извлёк хирургические инст",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.017"
         },
         {
           "at": "0010-10-03T11:53:00",
@@ -27215,21 +27209,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.019"
+        },
+        {
+          "at": "0010-10-03T12:36:00",
+          "excerpt": "ираю все инструменты которые можно собрать# Йиг у остальных я не слышу мозга. Они не живы их держит хранилище #иду к распределительной плоти хранилища, прикасаюсь к ней# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 12:36</text> ### Подз",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.020"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.019",
-          "state": "Связи с Сехетом рассечены; пыталось восстановить их, остановлено клоном и Йигом; остальные остаются подключёнными."
+          "seen": "s23.text.020",
+          "state": "Контактирует с ладонью Шики без проникновения; выражает узнавание и спрашивает, почему он покинул общую плоть."
         },
         {
-          "state": "Связи с Сехетом рассечены; пыталось восстановить их, остановлено клоном и Йигом; остальные остаются подключёнными."
+          "state": "Контактирует с ладонью Шики без проникновения; выражает узнавание и спрашивает, почему он покинул общую плоть."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.019"
+        "s23.text.020"
       ]
     },
     "zhaba": {
@@ -27643,5 +27644,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2352
+  "source_turns_indexed": 2353
 }
