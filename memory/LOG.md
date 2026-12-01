@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.134: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s23.text.133: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.132: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)
 - s23.text.131: Сирамэ (`npc/shirame`), Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`)
@@ -61,4 +62,3 @@
 - s23.text.077: Йиг (`npc/yig`)
 - s23.text.076: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), план сюжета
 - s23.text.075: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`)
-- s23.text.074: поправки игрока: 1
