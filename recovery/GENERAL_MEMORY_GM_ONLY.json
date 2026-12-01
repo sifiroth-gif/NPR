@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.068",
+  "cursor": "s23.text.069",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1081,8 +1081,7 @@
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
-        "Проводник из Тёмной молоди",
-        "dark_young_guide_s23"
+        "Проводник из Тёмной молоди"
       ],
       "facts": [],
       "id": "dark_young_guide_s23",
@@ -1105,8 +1104,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/dark_young_guide_s23.json",
-        "s23.text.068"
+        "recovery/cast/dark_young_guide_s23.json"
       ]
     },
     "deidara": {
@@ -4143,6 +4141,22 @@
       ],
       "sources": [
         "recovery/cast/kashiwagi_masato.json"
+      ]
+    },
+    "kassogtha_archive_s23": {
+      "aliases": [
+        "kassogtha archive s23",
+        "Слоистое хранилище записей Кассогты"
+      ],
+      "facts": [],
+      "id": "kassogtha_archive_s23",
+      "kind": "item",
+      "label": "Слоистое хранилище записей Кассогты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.069"
       ]
     },
     "keiji": {
@@ -9241,6 +9255,25 @@
       "projections": [],
       "sources": [
         "s06.text.010"
+      ]
+    },
+    "place:233fc95c41867c43": {
+      "aliases": [
+        "place:233fc95c41867c43",
+        "За границей проёма святилища Отца змей, северное побережье, убежище Кассогты",
+        "За границей проёма святилища Отца змей",
+        "северное побережье",
+        "убежище Кассогты"
+      ],
+      "facts": [],
+      "id": "place:233fc95c41867c43",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, северное побережье, убежище Кассогты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.069"
       ]
     },
     "place:236fa449d52963e0": {
@@ -24618,7 +24651,8 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет"
+        "Сехет",
+        "sehet_s23"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24657,12 +24691,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.064",
+          "seen": "s23.text.069",
           "state": "Отведён Йигом за ствол у жилища."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json"
+        "recovery/cast/sehet_s23.json",
+        "s23.text.069"
       ]
     },
     "seina": {
@@ -25750,7 +25785,8 @@
     "shub_child_foothill_s23": {
       "aliases": [
         "shub child foothill s23",
-        "Арха"
+        "Арха",
+        "shub_child_foothill_s23"
       ],
       "facts": [],
       "id": "shub_child_foothill_s23",
@@ -25789,12 +25825,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.052",
+          "seen": "s23.text.069",
           "state": "Попрощался с Йигом и покинул поляну, направился к святилищу."
         }
       ],
       "sources": [
-        "recovery/cast/shub_child_foothill_s23.json"
+        "recovery/cast/shub_child_foothill_s23.json",
+        "s23.text.069"
       ]
     },
     "shub_niggurath": {
@@ -27655,8 +27692,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "s23.text.068"
+        "recovery/cast/yig.json"
       ]
     },
     "yig_vault_collective": {
@@ -28170,5 +28206,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2399
+  "source_turns_indexed": 2400
 }
