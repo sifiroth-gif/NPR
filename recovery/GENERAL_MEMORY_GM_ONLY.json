@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.010",
+  "cursor": "s23.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,6 +12892,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.011",
         "s23.text.010"
       ]
     },
@@ -27061,17 +27062,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.010",
-          "state": "Сопровождает Шики при осмотре первоматерии; спросил, узнаёт ли тот что-нибудь; пока не ответил на просьбу Хранилища."
+          "seen": "s23.text.011",
+          "state": "Удивлён сообщением Шики об узнаваемой первоматерии; предположил происхождение Немеры из древнего порядка и слушает вопрос Хранилища."
         },
         {
-          "state": "Сопровождает Шики при осмотре первоматерии; спросил, узнаёт ли тот что-нибудь; пока не ответил на просьбу Хранилища."
+          "state": "Удивлён сообщением Шики об узнаваемой первоматерии; предположил происхождение Немеры из древнего порядка и слушает вопрос Хранилища."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.010"
+        "s23.text.011"
       ]
     },
     "yig_vault_collective": {
@@ -27084,7 +27085,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27092,13 +27093,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T09:16:00",
-          "excerpt": "ду# <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 09:16</text> ### Подземное хранилище Шики молча наблюдал. Йиг наклонился над вместилищем. Его массивная фигура почти полностью заслонила лежавшее внутри существо. **Йиг:** — Назови своё и",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.008"
         },
         {
           "at": "0010-10-03T09:20:00",
@@ -27113,21 +27107,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.010"
+        },
+        {
+          "at": "0010-10-03T09:47:00",
+          "excerpt": "гэнган позволял проследить распространение нервного возбуждения от периферических организмов к основанию. **Хранилище:** — Он помнит Первоначало? Йиг поднял руку, требуя тишины. **Йиг:** — Расскажите ему, что поведал вам Нуг, когда принёс эту плоть. На протяже",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.010",
-          "state": "Наблюдает за исследованием основания, возражает против отделения ткани."
+          "seen": "s23.text.011",
+          "state": "Передало предание Нуга; впервые спросило о возможности отдельного существования."
         },
         {
-          "state": "Наблюдает за исследованием основания, возражает против отделения ткани."
+          "state": "Передало предание Нуга; впервые спросило о возможности отдельного существования."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.010"
+        "s23.text.011"
       ]
     },
     "zhaba": {
@@ -27541,5 +27542,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2343
+  "source_turns_indexed": 2344
 }
