@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.144: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.143: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.142: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s23.text.141: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
@@ -61,4 +62,3 @@
 - s23.text.087: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), koyuki (`npc/koyuki`)
 - s23.text.086: Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
 - s23.text.085: Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`)
-- s23.text.084: Гаара (`npc/gaara`), Сирамэ (`npc/shirame`), Йиг (`npc/yig`)
