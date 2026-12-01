@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.093",
+  "cursor": "s23.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -699,7 +699,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -707,13 +707,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-05-23T12:18:00",
-          "excerpt": "на вход в убежище. Взгляд его некоторое время оставался неподвижным, а затем вернулся к Шики. **Итачи Учиха:** — Человек в маске, называющий себя Мадарой Учиха. Он помог мне уничтожить клан. Взамен я потребовал, чтобы он не трогал Коноху. На улице усилился вет",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.008"
         },
         {
           "at": "0010-07-11T13:48:00",
@@ -728,6 +721,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.093"
+        },
+        {
+          "at": "0010-10-21T10:37:00",
+          "excerpt": "его перечеркнул её. **Итачи:** — Акацуки собирали хвостатых для создания оружия. Но я никогда не был уверен, что человек в маске разделял замысел Нагато. Сирамэ просунула голову между спинкой кресла и стеной. Теперь на кухне никто не притрагивался к пище. Даже",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.094"
         }
       ],
       "projections": [],
@@ -2086,8 +2086,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s23.text.093"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3093,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 251,
+      "mention_count": 252,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3101,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T10:29:00",
-          "excerpt": "рг, 21 октября 1287 года · 10:29</text> ### Страна Рек. Убежище Шики Прежде чем Шики успел ответить Итачи, коммуникатор завибрировал. Саске откинулся на спинку стула. Карин придвинула медицинскую папку к себе, освобождая место на столе. Из пластины донёсся зна",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.091"
         },
         {
           "at": "0010-10-21T10:30:00",
@@ -3122,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.093"
+        },
+        {
+          "at": "0010-10-21T10:37:00",
+          "excerpt": "\">Четверг, 21 октября 1287 года · 10:37</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Нет. Итачи вернулся на своё место. **Итачи:** — При нашем знакомстве он назвался Мадарой Учиха. Именно он помог мне уничтожить клан. Однако доказательств того, что о",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.094"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.093",
-          "state": "Прикрыл дверь, стоит у стула, начал разговор о человеке в маске, спросил о личных встречах Шики."
+          "seen": "s23.text.094",
+          "state": "Рассказал о личном опыте встреч с человеком в маске, его самоназвании, участии в уничтожении клана и наблюдаемой пространственной технике; признал границы знания."
         },
         {
-          "state": "Прикрыл дверь, стоит у стула, начал разговор о человеке в маске, спросил о личных встречах Шики."
+          "state": "Рассказал о личном опыте встреч с человеком в маске, его самоназвании, участии в уничтожении клана и наблюдаемой пространственной технике; признал границы знания."
         }
       ],
       "sources": [
@@ -3138,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.093"
+        "s23.text.094"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4014,17 +4013,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.093",
-          "state": "Отложила медицинскую папку, слушает разговор."
+          "seen": "s23.text.094",
+          "state": "Прервала работу с очками и медицинской папкой, слушает свидетельство Итачи."
         },
         {
-          "state": "Отложила медицинскую папку, слушает разговор."
+          "state": "Прервала работу с очками и медицинской папкой, слушает свидетельство Итачи."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s23.text.093"
+        "s23.text.094"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -5643,8 +5642,7 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ",
-        "leaf_detachment_leader_s23"
+        "Командир отряда АНБУ"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5659,8 +5657,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json",
-        "s23.text.093"
+        "recovery/cast/leaf_detachment_leader_s23.json"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -5983,7 +5980,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -5991,13 +5988,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-05-23T12:18:00",
-          "excerpt": "на вход в убежище. Взгляд его некоторое время оставался неподвижным, а затем вернулся к Шики. **Итачи Учиха:** — Человек в маске, называющий себя Мадарой Учиха. Он помог мне уничтожить клан. Взамен я потребовал, чтобы он не трогал Коноху. На улице усилился вет",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.008"
         },
         {
           "at": "0010-07-11T13:48:00",
@@ -6012,6 +6002,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.093"
+        },
+        {
+          "at": "0010-10-21T10:37:00",
+          "excerpt": "его перечеркнул её. **Итачи:** — Акацуки собирали хвостатых для создания оружия. Но я никогда не был уверен, что человек в маске разделял замысел Нагато. Сирамэ просунула голову между спинкой кресла и стеной. Теперь на кухне никто не притрагивался к пище. Даже",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.094"
         }
       ],
       "projections": [
@@ -7405,7 +7402,7 @@
       "id": "pain",
       "kind": "npc",
       "label": "Пэйн",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-04-23T14:09:00",
@@ -7413,13 +7410,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.132"
-        },
-        {
-          "at": "0010-05-05T19:19:00",
-          "excerpt": "ные золотистые полосы. Откуда-то снизу, из глубины башни, доносилось мерное биение работающих насосов. Пэйн не ответил сразу. Шики ощущал чакру трёх находившихся перед ним мужчин. В обычных человеческих организмах её движение сопровождалось непрерывными, едва ",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.027"
         },
         {
           "at": "0010-05-21T10:31:00",
@@ -7434,6 +7424,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.019"
+        },
+        {
+          "at": "0010-10-21T10:37:00",
+          "excerpt": "Карин сняла очки. Она собиралась протереть их, но остановилась, услышав последние слова. **Саске:** — Значит, Пэйн действовал по его воле? **Итачи:** — Не обязательно. У Нагато были собственные убеждения. Итачи посмотрел на рисунок. Несколько мгновений он води",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.094"
         }
       ],
       "projections": [
@@ -20716,11 +20713,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.093",
+        "s23.text.094",
         "s23.text.089",
         "s23.text.090",
         "s23.text.091",
-        "s23.text.092"
+        "s23.text.092",
+        "s23.text.093"
       ]
     },
     "place:d77e705a845b2b42": {
@@ -24758,17 +24756,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.093",
-          "state": "Запомнил дату Совета, слушает Итачи, не вмешивается."
+          "seen": "s23.text.094",
+          "state": "Услышал свидетельство Итачи о человеке в маске и спросил о Пэйне; не объявил нового решения о мести."
         },
         {
-          "state": "Запомнил дату Совета, слушает Итачи, не вмешивается."
+          "state": "Услышал свидетельство Итачи о человеке в маске и спросил о Пэйне; не объявил нового решения о мести."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.093"
+        "s23.text.094"
       ]
     },
     "sayu": {
@@ -25748,7 +25746,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 263,
+      "mention_count": 264,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25756,13 +25754,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-21T10:29:00",
-          "excerpt": "ос о твоём статусе на рассмотрение Совета, я буду отстаивать соглашение Суны. Хотел предупредить тебя заранее. Сирамэ приблизилась к столу. Её голова поднялась над краем столешницы, оказавшись между братьями. Змея внимательно слушала слова человека, которого е",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.091"
         },
         {
           "at": "0010-10-21T10:30:00",
@@ -25777,12 +25768,19 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.093"
+        },
+        {
+          "at": "0010-10-21T10:37:00",
+          "excerpt": "собирали хвостатых для создания оружия. Но я никогда не был уверен, что человек в маске разделял замысел Нагато. Сирамэ просунула голову между спинкой кресла и стеной. Теперь на кухне никто не притрагивался к пище. Даже Карин оставила медицинские документы рас",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.094"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.093",
+          "seen": "s23.text.094",
           "state": "Остаётся на кухне, подала голосовой сигнал обычной змее в коридоре, та двинулась к входу.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -28385,5 +28383,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2423
+  "source_turns_indexed": 2424
 }
