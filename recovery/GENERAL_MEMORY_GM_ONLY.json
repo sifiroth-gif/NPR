@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.054",
+  "cursor": "s23.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.055:0": {
+      "aliases": [
+        "canon:s23.text.055:0",
+        "s23.text.055: прямое самоопределение Шики: его хтоническая природа не имеет пола. Нынешнее обращение — мужской род или имя; «она» неприятно. Не переносить грамматический род прежне"
+      ],
+      "facts": [],
+      "id": "canon:s23.text.055:0",
+      "kind": "canon",
+      "label": "s23.text.055: прямое самоопределение Шики: его хтоническая природа не имеет пола. Нынешнее обращение — мужской род или имя; «она» неприятно. Не переносить грамматический род прежне",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.055"
       ]
     },
     "captive_guard": {
@@ -10156,6 +10172,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.055",
         "s23.text.054"
       ]
     },
@@ -23294,7 +23311,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -23302,13 +23319,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-10-04T13:09:00",
-          "excerpt": "нкие полупрозрачные отростки. В интегрированной памяти Шики обнаружилось смутное узнавание этой формы. **Абхот:** — Ты стала гораздо меньше. Лицо изменилось, словно древнее существо пыталось приспособить свои органы восприятия к необычным пропорциям собеседник",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.052"
         },
         {
           "at": "0010-10-04T13:17:00",
@@ -23323,21 +23333,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.054"
+        },
+        {
+          "at": "0010-10-04T13:30:00",
+          "excerpt": "Да, это тело мешает, но она мне нужно я хочу пожить #мысленно и громче# ты забыл Абхот у меня не пола. А сейчас мне не нравится когда ты называешь меня \"она\" <text color=\"secondary\" size=\"xs\">Понедельник, 4 октября 1287 года · 13:30</text> ### Обсидиановый скл",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.054",
-          "state": "Жив в подземной полости, содействовал замыканию склепа, временно получил облегчение от дождя."
+          "seen": "s23.text.055",
+          "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         },
         {
-          "state": "Жив в подземной полости, содействовал замыканию склепа, временно получил облегчение от дождя."
+          "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
         "recovery/HOT.json",
-        "s23.text.054"
+        "s23.text.055"
       ]
     },
     "razvedchik_zvuka": {
@@ -25729,8 +25746,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25774,8 +25790,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "s23.text.054"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -26416,7 +26431,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 104,
+      "mention_count": 105,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26424,13 +26439,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T13:01:00",
-          "excerpt": "обнажённой кожи над запястьем. В месте соприкосновения его ткани утратили упругость и начали разрушаться. Существо судорожно отделило повреждённую часть собственной плоти и скрылось между камнями. Другие продолжали двигаться вокруг Шики. Они не погибали от одн",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.050"
         },
         {
           "at": "0010-10-04T13:04:00",
@@ -26445,6 +26453,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.052"
+        },
+        {
+          "at": "0010-10-04T13:30:00",
+          "excerpt": "бсидиановой преградой отступила глубже. Последние различимые чувствительные органы растворились в общей массе. Существо, существовавшее задолго до появления человеческого языка, вновь погрузилось в бесконечный цикл собственного порождения. Йиг тем временем сня",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.055"
         }
       ],
       "projections": [
@@ -27581,17 +27596,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.054",
-          "state": "Спустился после замыкания; предлагает опору через одежду, предупреждает сородичей, не поднимает Шики."
+          "seen": "s23.text.055",
+          "state": "Принёс воду в свёрнутом листе, сохраняет дистанцию от открытой кожи; признаёт Шики под нынешним именем."
         },
         {
-          "state": "Спустился после замыкания; предлагает опору через одежду, предупреждает сородичей, не поднимает Шики."
+          "state": "Принёс воду в свёрнутом листе, сохраняет дистанцию от открытой кожи; признаёт Шики под нынешним именем."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.054"
+        "s23.text.055"
       ]
     },
     "yig_vault_collective": {
@@ -28055,5 +28070,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2386
+  "source_turns_indexed": 2387
 }
