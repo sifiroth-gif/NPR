@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.038: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.037: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`), Шуб-Ниггурат (`npc/shub_niggurath`)
 - s23.text.036: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
 - s23.text.035: Арха (`npc/shub_child_foothill_s23`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
@@ -59,4 +60,3 @@
 - s22.text.134: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), поправки игрока: 1
 - s22.text.133: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), поправки игрока: 3
 - s22.text.132: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), вещь `uchiha_house_hiraishin_mark_s22`, поправки игрока: 2
-- s22.text.131: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Шиноби корабельной охраны (`npc/kiri_ship_security_officer`), вещь `uchiha_house_hiraishin_mark_s22`, поправки игрока: 1
