@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 571.4
-- at: 0010-10-03T14:43:00
+- value: 600.0
+- at: 0010-10-04T06:12:00
 - state: готов
 - why: 
 - last: turn: s23.text.031; spent: 2.5; what: Нулевой Геном: восстановление сосудов обоих глаз
