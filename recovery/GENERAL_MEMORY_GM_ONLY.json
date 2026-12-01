@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.092",
+  "cursor": "s23.text.093",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -699,7 +699,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -707,13 +707,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-04-11T17:28:15",
-          "excerpt": "ться от чего-то, для чего человеческие представления о расстоянии, возможно, вообще не имели значения. **Человек в маске:** — Минасэ. Сэйдзи Минасэ. Охранник возле двери достал записную книжку. **Сэйдзи Минасэ:** — Не служебное имя. Настоящее. Он перевёл взгля",
-          "source": "archive/session-014-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s14.text.015"
         },
         {
           "at": "0010-05-23T12:18:00",
@@ -728,6 +721,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.042"
+        },
+        {
+          "at": "0010-10-21T10:32:00",
+          "excerpt": "унд рассматривал неподвижные чёрные линии, проступавшие на коже, затем вновь посмотрел ему в глаза. **Итачи:** — Человек в маске гораздо опаснее, чем может показаться по его поведению. Даже среди Акацуки мало кто понимал его истинные намерения. Сирамэ устроила",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.093"
         }
       ],
       "projections": [],
@@ -2048,7 +2048,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 95,
+      "mention_count": 96,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2056,13 +2056,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-10-21T06:59:00",
-          "excerpt": "держать» и «допрос» от него красноречивы. А сейчас прости, то же самое я должен сообщить Мидзукагэ. **Гаара:** — Понимаю. Остаёмся на связи. После завершения разговора в убежище вновь стало тихо. Сирамэ устроилась возле стены, подобрав под себя длинное белое т",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.085"
         },
         {
           "at": "0010-10-21T10:29:00",
@@ -2077,21 +2070,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.092"
+        },
+        {
+          "at": "0010-10-21T10:32:00",
+          "excerpt": "рании. Чтобы бюрократический аппарат это не сожрал. На другом конце канала послышался тихий смешок. **Гаара:** — Согласен. Я подниму этот вопрос непосредственно на Совете, в присутствии всех Кагэ. До тех пор не стану включать твоё предложение в официальную пер",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.093"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.092",
-          "state": "Услышал личную готовность Шики выступить против Акацуки, предложил независимый формат возможного сотрудничества, ждёт согласия сообщить позицию остальным Кагэ."
-        },
-        {
-          "state": "Услышал личную готовность Шики выступить против Акацуки, предложил независимый формат возможного сотрудничества, ждёт согласия сообщить позицию остальным Кагэ."
+          "seen": "s23.text.093",
+          "state": "Завершил прямую связь, согласившись озвучить позицию Шики непосредственно на Совете."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "recovery/HOT.json",
-        "s23.text.092"
+        "s23.text.093"
       ]
     },
     "gai": {
@@ -3097,7 +3093,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 250,
+      "mention_count": 251,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3105,13 +3101,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T10:28:00",
-          "excerpt": "Данзо нынче шестой Хокагэ. И знаете. Саскэ Итачи я знаю что вы решили больше никому не мстить, но Данзо не исправим и его жизнь на мой взгляд должна прерваться #мастеру: эй кагэ облака инициирует собрание кагэ Акацуки и Оби",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.090"
         },
         {
           "at": "0010-10-21T10:29:00",
@@ -3126,15 +3115,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.092"
+        },
+        {
+          "at": "0010-10-21T10:32:00",
+          "excerpt": "ние в официальную переписку. Он ненадолго замолчал. **Гаара:** — Береги себя, Шики. Коммуникатор затих. Итачи дождался, пока исчезнет свечение коммуникационной печати. Он поднялся из-за стола и прикрыл дверь кухни. Карин хотела что-то сказать, но, заметив выра",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.093"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.092",
-          "state": "Слушает связь, попросил после неё обсудить известное ему о человеке в маске."
+          "seen": "s23.text.093",
+          "state": "Прикрыл дверь, стоит у стула, начал разговор о человеке в маске, спросил о личных встречах Шики."
         },
         {
-          "state": "Слушает связь, попросил после неё обсудить известное ему о человеке в маске."
+          "state": "Прикрыл дверь, стоит у стула, начал разговор о человеке в маске, спросил о личных встречах Шики."
         }
       ],
       "sources": [
@@ -3142,7 +3138,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.092"
+        "s23.text.093"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4018,17 +4014,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.092",
-          "state": "Открыла страницу последних результатов Итачи, пока ничего не огласила."
+          "seen": "s23.text.093",
+          "state": "Отложила медицинскую папку, слушает разговор."
         },
         {
-          "state": "Открыла страницу последних результатов Итачи, пока ничего не огласила."
+          "state": "Отложила медицинскую папку, слушает разговор."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s23.text.092"
+        "s23.text.093"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -5647,7 +5643,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5657,12 +5654,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.091",
+          "seen": "s23.text.093",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s23.text.093"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -5985,7 +5983,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -5993,13 +5991,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-04-11T17:28:15",
-          "excerpt": "ться от чего-то, для чего человеческие представления о расстоянии, возможно, вообще не имели значения. **Человек в маске:** — Минасэ. Сэйдзи Минасэ. Охранник возле двери достал записную книжку. **Сэйдзи Минасэ:** — Не служебное имя. Настоящее. Он перевёл взгля",
-          "source": "archive/session-014-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s14.text.015"
         },
         {
           "at": "0010-05-23T12:18:00",
@@ -6014,6 +6005,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.042"
+        },
+        {
+          "at": "0010-10-21T10:32:00",
+          "excerpt": "унд рассматривал неподвижные чёрные линии, проступавшие на коже, затем вновь посмотрел ему в глаза. **Итачи:** — Человек в маске гораздо опаснее, чем может показаться по его поведению. Даже среди Акацуки мало кто понимал его истинные намерения. Сирамэ устроила",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.093"
         }
       ],
       "projections": [
@@ -20718,10 +20716,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.092",
+        "s23.text.093",
         "s23.text.089",
         "s23.text.090",
-        "s23.text.091"
+        "s23.text.091",
+        "s23.text.092"
       ]
     },
     "place:d77e705a845b2b42": {
@@ -24759,16 +24758,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.092",
-          "state": "Услышал о Совете и вероятном участии Данзо; напрягся, остаётся за столом."
+          "seen": "s23.text.093",
+          "state": "Запомнил дату Совета, слушает Итачи, не вмешивается."
         },
         {
-          "state": "Услышал о Совете и вероятном участии Данзо; напрягся, остаётся за столом."
+          "state": "Запомнил дату Совета, слушает Итачи, не вмешивается."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.093"
       ]
     },
     "sayu": {
@@ -25748,7 +25748,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 262,
+      "mention_count": 263,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25756,13 +25756,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-21T10:28:00",
-          "excerpt": "очу участвовать. Итачи повернул к нему голову. **Итачи:** — Сначала выслушаем Шики. За столом установилась тишина. Сирамэ расположилась между дверью и креслом, с которого могла наблюдать за всеми собравшимися. Никто из братьев не попытался встать или немедленн",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.090"
         },
         {
           "at": "0010-10-21T10:29:00",
@@ -25777,12 +25770,19 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.092"
+        },
+        {
+          "at": "0010-10-21T10:32:00",
+          "excerpt": "раздо опаснее, чем может показаться по его поведению. Даже среди Акацуки мало кто понимал его истинные намерения. Сирамэ устроилась возле двери. Подземный ручей продолжал мерно шуметь за стеной, и в наступившей тишине этот звук стал особенно отчётливым. Итачи ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.093"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.092",
+          "seen": "s23.text.093",
           "state": "Остаётся на кухне, подала голосовой сигнал обычной змее в коридоре, та двинулась к входу.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25795,8 +25795,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s23.text.092"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -28386,5 +28385,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2422
+  "source_turns_indexed": 2423
 }

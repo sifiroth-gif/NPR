@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.093: Гаара (`npc/gaara`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`)
 - s23.text.092: Гаара (`npc/gaara`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`)
 - s23.text.091: Гаара (`npc/gaara`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`)
 - s23.text.090: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s23.text.036: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
 - s23.text.035: Арха (`npc/shub_child_foothill_s23`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.034: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
-- s23.text.033: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
