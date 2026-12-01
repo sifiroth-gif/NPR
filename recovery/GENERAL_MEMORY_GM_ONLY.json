@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.001",
+  "cursor": "s23.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -14711,8 +14711,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.001",
-        "s22.text.153"
+        "s22.text.153",
+        "s23.text.001"
       ]
     },
     "place:7a057e7b1a4e0eb6": {
@@ -21991,6 +21991,24 @@
         "s19.text.125"
       ]
     },
+    "place:f3593f2bacdbeec8": {
+      "aliases": [
+        "place:f3593f2bacdbeec8",
+        "За границей подземного проёма святилища Отца змей, неизвестное морское побережье",
+        "За границей подземного проёма святилища Отца змей",
+        "неизвестное морское побережье"
+      ],
+      "facts": [],
+      "id": "place:f3593f2bacdbeec8",
+      "kind": "place",
+      "label": "За границей подземного проёма святилища Отца змей, неизвестное морское побережье",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.002"
+      ]
+    },
     "place:f3b09e8fce6a4f94": {
       "aliases": [
         "place:f3b09e8fce6a4f94",
@@ -25062,8 +25080,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s23.text.001"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -26983,17 +27000,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.001",
-          "state": "Предложил Шики прийти в начале октября; предварительно проверить возможность обратного перемещения. Ушёл во внутреннее святилище."
+          "seen": "s23.text.002",
+          "state": "Перешёл границу вместе с Шики, вышел на знакомое по собственным словам побережье, предложил посетить сооружения."
         },
         {
-          "state": "Предложил Шики прийти в начале октября; предварительно проверить возможность обратного перемещения. Ушёл во внутреннее святилище."
+          "state": "Перешёл границу вместе с Шики, вышел на знакомое по собственным словам побережье, предложил посетить сооружения."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.001"
+        "s23.text.002"
       ]
     },
     "zhaba": {
@@ -27407,5 +27424,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2335
+  "source_turns_indexed": 2336
 }
