@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.008",
+  "cursor": "s23.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -9982,8 +9982,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.008",
-        "s23.text.007"
+        "s23.text.009",
+        "s23.text.007",
+        "s23.text.008"
       ]
     },
     "place:2dc519e8c9ee1dc9": {
@@ -27041,29 +27042,30 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.008",
-          "state": "Проверил обратимое пережатие связей, прекратил его при ухудшении функций; потребовал показать содержимое основания хранилища."
+          "seen": "s23.text.009",
+          "state": "Рассказал о прошлом народа и споре с Нугом, пресёк попытку хранилища исследовать Шики, предположил происхождение массы из плоти Уббо-Сатлы."
         },
         {
-          "state": "Проверил обратимое пережатие связей, прекратил его при ухудшении функций; потребовал показать содержимое основания хранилища."
+          "state": "Рассказал о прошлом народа и споре с Нугом, пресёк попытку хранилища исследовать Шики, предположил происхождение массы из плоти Уббо-Сатлы."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.008"
+        "s23.text.009"
       ]
     },
     "yig_vault_collective": {
       "aliases": [
         "yig vault collective",
-        "Хранилище"
+        "Хранилище",
+        "yig_vault_collective"
       ],
       "facts": [],
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -27071,13 +27073,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-05-21T10:25:00",
-          "excerpt": "гласования. Под текстом появилась только её подпись и печать Мидзукагэ. Тёдзюро принял документ для передачи в хранилище. Прежде чем убрать его, он невольно посмотрел на руки отшельника. Молодому шиноби предстояло распорядиться подготовкой к уничтожению нескол",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.017"
         },
         {
           "at": "0010-10-03T09:08:00",
@@ -27092,21 +27087,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
+        },
+        {
+          "at": "0010-10-03T09:20:00",
+          "excerpt": "ат? <text color=\"secondary\" size=\"xs\">Воскресенье, 3 октября 1287 года · 09:20</text> ### Подземное хранилище **Мугами Шики:** — Кого ты тут оставил, брат? Йиг медленно повернулся к Шики. **Йиг:** — Свой народ. Их города, детей, стариков. Они уже тогда умели о",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.009"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.008",
-          "state": "Обнажило дверь основания по требованию Йига. Поддерживает жизненные функции подключённых форм."
+          "seen": "s23.text.009",
+          "state": "Открыло камеру основания; обратило внимание на незнакомого спутника Йига, исследование остановлено Йигом."
         },
         {
-          "state": "Обнажило дверь основания по требованию Йига. Поддерживает жизненные функции подключённых форм."
+          "state": "Открыло камеру основания; обратило внимание на незнакомого спутника Йига, исследование остановлено Йигом."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
         "recovery/HOT.json",
-        "s23.text.008"
+        "s23.text.009"
       ]
     },
     "zhaba": {
@@ -27520,5 +27522,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2341
+  "source_turns_indexed": 2342
 }
