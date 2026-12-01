@@ -401,4 +401,5 @@
 - Второй передовой пост Сунагакуре, каменный тракт · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt` · 1 ход(ов), s11–s11
 - Второй передовой пост Сунагакуре, каменный тракт на пути к Стране Ветра · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt-na-puti-k-st` · 1 ход(ов), s11–s11
 - За границей подземного проёма святилища Отца змей, неизвестное морское побережье · `places/za-granitsey-podzemnogo-proema-svyatilishcha-ottsa-zmey-neiz` · 1 ход(ов), s23–s23
+- За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 1 ход(ов), s23–s23
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
