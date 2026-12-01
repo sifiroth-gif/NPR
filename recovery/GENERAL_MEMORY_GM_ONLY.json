@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.121",
+  "cursor": "s23.text.122",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 279,
+      "mention_count": 280,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T04:30:00",
-          "excerpt": "оятельное. Она принесла чистое одеяло и укрыла Шики, стараясь не смещать его конечностей. Затем вернулась к Итачи. Повторное определение нормальных физиологических показателей Шики теперь придётся отложить: организм, только что переживший столь масштабную пере",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.119"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -3121,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.121"
+        },
+        {
+          "at": "0010-10-26T12:36:00",
+          "excerpt": "#иду к ним# не мертв. Ещё немного болят кости. Это пройдет. Итачи встань #осмотр чакрой# <text color=\"secondary\" size=\"xs\">Вторник, 26 октября 1287 года · 12:36</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — Не мёртв. Ещё немного",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.122"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.121",
-          "state": "Самостоятельно подошёл к Шики, спросил о самочувствии, без видимой прежней одышки."
+          "seen": "s23.text.122",
+          "state": "Контрольный осмотр подтвердил отсутствие прежнего патологического процесса; сохранились небольшие участки фиброза лёгких, нет видимых новых поражений сердца и почек. Эндокринная функция не проверена. Встал без видимой одышки."
         },
         {
-          "state": "Самостоятельно подошёл к Шики, спросил о самочувствии, без видимой прежней одышки."
+          "state": "Контрольный осмотр подтвердил отсутствие прежнего патологического процесса; сохранились небольшие участки фиброза лёгких, нет видимых новых поражений сердца и почек. Эндокринная функция не проверена. Встал без видимой одышки."
         }
       ],
       "sources": [
@@ -3137,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.121"
+        "s23.text.122"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4013,12 +4013,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.119",
-          "state": "Отложила дополнительные измерения после операции."
+          "seen": "s23.text.122",
+          "state": "Присутствует при контрольном осмотре, готова записать результаты."
+        },
+        {
+          "state": "Присутствует при контрольном осмотре, готова записать результаты."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json",
+        "s23.text.122"
       ]
     },
     "kase": {
@@ -5056,12 +5061,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.120",
-          "state": "Услышал заявление Шики о том, что видел их с Кабуто, удивился, отложил уточнение, остался в убежище и беседует с Итачи."
+          "seen": "s23.text.122",
+          "state": "Наблюдал контрольный осмотр Итачи чёрной медицинской чакрой."
+        },
+        {
+          "state": "Наблюдал контрольный осмотр Итачи чёрной медицинской чакрой."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "recovery/HOT.json",
+        "s23.text.122"
       ]
     },
     "konan": {
@@ -5165,14 +5175,10 @@
         {
           "seen": "s23.text.121",
           "state": "Свернулась возле руки отдыхающего Шики; реагирует движением головы на шевеление Самэхады."
-        },
-        {
-          "state": "Свернулась возле руки отдыхающего Шики; реагирует движением головы на шевеление Самэхады."
         }
       ],
       "sources": [
-        "recovery/cast/koyuki.json",
-        "recovery/HOT.json"
+        "recovery/cast/koyuki.json"
       ]
     },
     "kurama": {
@@ -9285,13 +9291,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.121",
         "s23.text.115",
         "s23.text.116",
         "s23.text.117",
         "s23.text.118",
         "s23.text.119",
-        "s23.text.120"
+        "s23.text.120",
+        "s23.text.121"
       ]
     },
     "place:2141519b6c716473": {
@@ -19514,6 +19520,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.122",
         "s23.text.110",
         "s23.text.114"
       ]
@@ -25003,12 +25010,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.119",
-          "state": "Укрыла Шики, отложила необязательное вмешательство, вернулась к наблюдению Итачи."
+          "seen": "s23.text.122",
+          "state": "Присутствует при осмотре Итачи."
+        },
+        {
+          "state": "Присутствует при осмотре Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "recovery/HOT.json",
+        "s23.text.122"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -25873,17 +25885,10 @@
           "state": "Распустила кольца, позволив Шики самостоятельно встать.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Распустила кольца, позволив Шики самостоятельно встать.",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s23.text.121"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -27773,7 +27778,8 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -27812,12 +27818,13 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.133",
-          "state": "Отправилась с Сирамэ в западные гнёзда."
+          "seen": "s23.text.122",
+          "state": "Коюки находится в убежище, ранее была рядом с Шики при пробуждении."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "s23.text.122"
       ]
     },
     "white_snake_sage": {
@@ -28466,5 +28473,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2451
+  "source_turns_indexed": 2452
 }
