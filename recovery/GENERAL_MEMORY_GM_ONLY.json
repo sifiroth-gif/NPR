@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.025",
+  "cursor": "s23.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12935,6 +12935,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.026",
         "s23.text.025"
       ]
     },
@@ -24304,7 +24305,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24312,13 +24313,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T12:41:00",
-          "excerpt": "м именем голоса становились тише. Некоторые вместилища уже утратили прежнюю пульсацию. У порога остановился Йиг. Сехет слабо дышал у него на руках. Отец змей смотрел на исчезающее движение внутри оболочек, не пытаясь вмешаться. **Йиг:** — Прощайте, дети мои. П",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.022"
         },
         {
           "at": "0010-10-03T12:46:00",
@@ -24333,21 +24327,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.025"
+        },
+        {
+          "at": "0010-10-03T14:16:00",
+          "excerpt": "/text> ### Берег древнего моря **Мугами Шики:** — Расскажешь? Йиг устроился на камне рядом с сыном. Сехет лежал, вытянув длинное змеевидное туловище под непривычно тёплыми лучами солнца. Его дыхание становилось ровнее. Восстановленные ткани постепенно освобожд",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.025",
-          "state": "Жив, увидел море, на скале с поддержкой Йига; кровообращение постепенно стабилизируется, самостоятельная ходьба не проверена."
+          "seen": "s23.text.026",
+          "state": "Жив, дыхание ровнее, собственные движения пальцев и хвоста координированы; остаётся слаб, отец поддерживает."
         },
         {
-          "state": "Жив, увидел море, на скале с поддержкой Йига; кровообращение постепенно стабилизируется, самостоятельная ходьба не проверена."
+          "state": "Жив, дыхание ровнее, собственные движения пальцев и хвоста координированы; остаётся слаб, отец поддерживает."
         }
       ],
       "sources": [
         "recovery/cast/sehet_s23.json",
         "recovery/HOT.json",
-        "s23.text.025"
+        "s23.text.026"
       ]
     },
     "seina": {
@@ -27185,24 +27186,23 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.025",
-          "state": "Вынес Сехета к морю, поддерживает его; вспомнил предание Матери о Свернувшейся и рассказал его часть Шики."
+          "seen": "s23.text.026",
+          "state": "Сообщил известное ему материнское предание о Кассогте; спрашивает Шики об узнаваемости имени."
         },
         {
-          "state": "Вынес Сехета к морю, поддерживает его; вспомнил предание Матери о Свернувшейся и рассказал его часть Шики."
+          "state": "Сообщил известное ему материнское предание о Кассогте; спрашивает Шики об узнаваемости имени."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
         "recovery/HOT.json",
-        "s23.text.025"
+        "s23.text.026"
       ]
     },
     "yig_vault_collective": {
       "aliases": [
         "yig vault collective",
-        "Хранилище",
-        "yig_vault_collective"
+        "Хранилище"
       ],
       "facts": [],
       "id": "yig_vault_collective",
@@ -27246,8 +27246,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yig_vault_collective.json",
-        "s23.text.025"
+        "recovery/cast/yig_vault_collective.json"
       ]
     },
     "zhaba": {
@@ -27661,5 +27660,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2357
+  "source_turns_indexed": 2358
 }
