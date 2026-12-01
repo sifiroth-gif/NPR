@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.078",
+  "cursor": "s23.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.079:0": {
+      "aliases": [
+        "canon:s23.text.079:0",
+        "s23.text.079: прямая поправка игрока — нападение Пэйна завершилось по канонической линии с участием Саске и сохранением ранее сыгранного выживания Джирайи; позднейшая истина 079 за"
+      ],
+      "facts": [],
+      "id": "canon:s23.text.079:0",
+      "kind": "canon",
+      "label": "s23.text.079: прямая поправка игрока — нападение Пэйна завершилось по канонической линии с участием Саске и сохранением ранее сыгранного выживания Джирайи; позднейшая истина 079 за",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.079"
       ]
     },
     "captive_guard": {
@@ -3377,7 +3393,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 175,
+      "mention_count": 176,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3385,13 +3401,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-08-03T17:24:00",
-          "excerpt": "этим Джуго. Обучать его здесь, во всяком случае поначалу, слишком опасно. На веранде стояли две чашки и чайник. Джирайя ещё не вернулся с тренировочной площадки, хотя звуки ударов оттуда теперь прекратились. Вместо них в долине время от времени ощущались корот",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.114"
         },
         {
           "at": "0010-08-11T18:31:00",
@@ -3406,16 +3415,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.078"
+        },
+        {
+          "at": "0010-10-21T06:47:00",
+          "excerpt": "На его лице впервые появилась улыбка. **Наруто:** — Правда, потом опять ушёл. Из медицинской палатки показался Джирайя. Его левая рука была перевязана, движения плечевого сустава ограничены. Увидев Шики, он остановился и внимательно посмотрел на него. **Джирай",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.148",
-          "state": "Лично тренирует Наруто на Мьёбоку. Приветствовал Шики и внимательно ожидает ответа на вопрос Наруто."
+          "seen": "s23.text.079",
+          "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
+        },
+        {
+          "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "recovery/HOT.json",
+        "s23.text.079"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6851,12 +6872,17 @@
       ],
       "projections": [
         {
-          "seen": "s22.text.110",
-          "state": "На Мьёбоку тренируется с Джирайей; Шики наблюдал режим отшельника с устойчивым балансом, два клона, Расенган, прекращение режима при подходе. Спросил Шики о Саске."
+          "seen": "s23.text.079",
+          "state": "Жив, помогает восстановлению деревни клонами; повязка на предплечье; сообщил о бое и помощи Саске."
+        },
+        {
+          "state": "Жив, помогает восстановлению деревни клонами; повязка на предплечье; сообщил о бое и помощи Саске."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s23.text.079"
       ]
     },
     "neji": {
@@ -8893,6 +8919,25 @@
       "sources": [
         "s02.text.084",
         "s02.text.089"
+      ]
+    },
+    "place:19eb60430a421071": {
+      "aliases": [
+        "place:19eb60430a421071",
+        "Страна Огня, Конохагакуре, разрушенный госпиталь и медицинский штаб",
+        "Страна Огня",
+        "Конохагакуре",
+        "разрушенный госпиталь и медицинский штаб"
+      ],
+      "facts": [],
+      "id": "place:19eb60430a421071",
+      "kind": "place",
+      "label": "Страна Огня, Конохагакуре, разрушенный госпиталь и медицинский штаб",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.079"
       ]
     },
     "place:1a97b7446a12fa49": {
@@ -19056,8 +19101,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.078",
-        "s23.text.077"
+        "s23.text.077",
+        "s23.text.078"
       ]
     },
     "place:bb89e3edf8204443": {
@@ -24635,12 +24680,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.076",
-          "state": "Жив, живёт с Итачи, обеспечил сопровождение Сэйны и доставку медикамента для 10.10; через посредника получил ответ Кисамэ, не дал обязательств за Шики."
+          "seen": "s23.text.079",
+          "state": "Помог защитникам при нападении 17.10 и ушёл после боя; независим, возвращения на службу не было."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s23.text.079"
       ]
     },
     "sayu": {
@@ -25881,7 +25927,8 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -25920,12 +25967,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.076",
+          "seen": "s23.text.079",
           "state": "Осталась в лесу, сохраняет карантин; обещала не сообщать Тулу о возвращении Кассогты."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json"
+        "recovery/cast/shub_niggurath.json",
+        "s23.text.079"
       ]
     },
     "signalshchik": {
@@ -27172,7 +27220,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 183,
+      "mention_count": 184,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27180,13 +27228,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-07-13T07:54:00",
-          "excerpt": "<text color=\"secondary\" size=\"sm\">Конохагакуре · канал Хокагэ</text> Из коммуникатора донёсся знакомый голос Цунадэ. **Цунадэ:** — Понятно. Предупрежу Райкагэ по дипломатическому каналу. Спасибо, Шики. <text color=\"secondary\" size=\"sm\">Сунагакуре · канал Кадзе",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.077"
         },
         {
           "at": "0010-08-03T11:01:00",
@@ -27201,16 +27242,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.127"
+        },
+        {
+          "at": "0010-10-21T06:47:00",
+          "excerpt": "дна из них прижала к груди треснувшую деревянную рамку. Джирайя посмотрел в сторону медицинского штаба. **Джирайя:** — Цунадэ без сознания. Она израсходовала практически всю чакру, защищая жителей. Его голос стал тише. **Джирайя:** — Рад, что ты вернулся. **Хо",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s22.text.149",
-          "state": "Завершила разговор, обещала сообщить результаты после осмотра."
+          "seen": "s23.text.079",
+          "state": "Без сознания после истощения чакры при защите жителей; в медицинском штабе."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s23.text.079"
       ]
     },
     "unknown_masked_prisoner": {
@@ -27733,15 +27782,10 @@
         {
           "seen": "s23.text.078",
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
-        },
-        {
-          "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.078"
+        "recovery/cast/yig.json"
       ]
     },
     "yig_vault_collective": {
@@ -28255,5 +28299,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2408
+  "source_turns_indexed": 2409
 }

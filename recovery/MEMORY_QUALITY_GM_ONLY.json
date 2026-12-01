@@ -1,20 +1,22 @@
 {
   "current_focus": [
-    "place:bb611a3c11315cde",
-    "konan",
+    "jiraiya",
+    "naruto",
+    "place:19eb60430a421071",
     "tsunade"
   ],
-  "cursor": "s23.text.078",
+  "cursor": "s23.text.079",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1179,
-  "index_entities": 1104,
-  "index_source_records": 2408,
-  "indexed_cursor": "s23.text.078",
+  "focus_bytes": 1723,
+  "index_entities": 1106,
+  "index_source_records": 2409,
+  "indexed_cursor": "s23.text.079",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 54,
     "npc": 267,
-    "place": 779,
+    "place": 780,
     "thread": 2
   },
   "missing_critical": [],
@@ -24,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s23.text.079:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,9 +490,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
