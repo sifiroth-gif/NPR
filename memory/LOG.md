@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.059: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), поправки игрока: 1
+- s23.text.058: Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`)
 - s23.text.057: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.056: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Абхот (`npc/ravine_voice_s23`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`)
 - s23.text.055: Абхот (`npc/ravine_voice_s23`), Йиг (`npc/yig`), поправки игрока: 1
@@ -58,5 +60,3 @@
 - s23.text.002: Йиг (`npc/yig`), план сюжета
 - s23.text.001: Йиг (`npc/yig`), Сирамэ (`npc/shirame`)
 - s22.text.153: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s22.text.152: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), вещь `karin_mother_transfer_request_s22`, поправки игрока: 1
-- s22.text.151: поправки игрока: 1
