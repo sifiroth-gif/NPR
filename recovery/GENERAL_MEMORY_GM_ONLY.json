@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.074",
+  "cursor": "s23.text.075",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12503,6 +12503,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.075",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -22939,7 +22940,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.074",
         "s23.text.070",
         "s23.text.071",
         "s23.text.072",
@@ -24679,13 +24679,14 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет"
+        "Сехет",
+        "sehet_s23"
       ],
       "facts": [],
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24693,13 +24694,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-04T14:42:00",
-          "excerpt": "до своего исчезновения. Я принимала тебя среди своих детей, хотя никогда не рождала тебя. Йиг молча слушал Мать. Сехет, устроившийся рядом с отцом, переводил взгляд с неё на Шики. В глубине леса раздавались голоса возвращавшейся Тёмной молоди. Несколько сущест",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.059"
         },
         {
           "at": "0010-10-04T14:45:00",
@@ -24714,16 +24708,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.063"
+        },
+        {
+          "at": "0010-10-05T21:58:00",
+          "excerpt": "ижении Шики он прикрыл чувствительные отверстия и прижал развивающееся существо к собственной плоти. На поляне Сехет укладывал сухую растительность внутри своего жилища. Заметив отца, он самостоятельно приподнялся над землёй. Йиг поспешил к нему. Мать опустила",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.075"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.069",
-          "state": "Отведён Йигом за ствол у жилища."
+          "seen": "s23.text.075",
+          "state": "Самостоятельно укладывает сухую растительность в жилище, приподнялся при приближении Йига."
+        },
+        {
+          "state": "Самостоятельно укладывает сухую растительность в жилище, приподнялся при приближении Йига."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json"
+        "recovery/cast/sehet_s23.json",
+        "recovery/HOT.json",
+        "s23.text.075"
       ]
     },
     "seina": {
@@ -25861,13 +25867,14 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25875,13 +25882,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T15:06:00",
-          "excerpt": "врат Мать повернулась к своим детям. Принесённая ими поражённая ветвь начала разрастаться на каменной площадке. Шуб-Ниггурат отделила её от остальных тканей и накрыла плотной оболочкой собственной плоти, оставив между ними воздушный промежуток. Сехет, держась ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.063"
         },
         {
           "at": "0010-10-04T15:09:00",
@@ -25896,16 +25896,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.067"
+        },
+        {
+          "at": "0010-10-05T21:58:00",
+          "excerpt": "стоятельно приподнялся над землёй. Йиг поспешил к нему. Мать опустила к Шики длинный чувствительный отросток. **Шуб-Ниггурат:** — Ты вернулся из своего старого жилища. Нашёл ли ты там то, что оставил? Под каменными перекрытиями карантинной площадки ещё шевелил",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.075"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.067",
-          "state": "Предоставила отдельное укрытие, изолировала принесённые поражённые ветви, сообщила о прежнем убежище Кассогты."
+          "seen": "s23.text.075",
+          "state": "Сохраняет карантин поражённой плоти, встретила вернувшегося Шики и спросила о находке."
+        },
+        {
+          "state": "Сохраняет карантин поражённой плоти, встретила вернувшегося Шики и спросила о находке."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json"
+        "recovery/cast/shub_niggurath.json",
+        "recovery/HOT.json",
+        "s23.text.075"
       ]
     },
     "signalshchik": {
@@ -26546,7 +26558,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 108,
+      "mention_count": 109,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26554,13 +26566,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T15:06:00",
-          "excerpt": "? Среди серебристых сфер возникло изображение морского дна. В непроглядной глубине двигалось огромное существо, отростки которого протянулись между каменными образованиями. Внезапно изображение изменилось. Исчезли привычные цвета, очертания и перспектива. Вмес",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.063"
         },
         {
           "at": "0010-10-04T15:09:00",
@@ -26575,6 +26580,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.070"
+        },
+        {
+          "at": "0010-10-05T21:58:00",
+          "excerpt": "овреждённой ветви на здоровую. При приближении Шики он прикрыл чувствительные отверстия и прижал развивающееся существо к собственной плоти. На поляне Сехет укладывал сухую растительность внутри своего жилища. Заметив отца, он самостоятельно приподнялся над зе",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.075"
         }
       ],
       "projections": [
@@ -27711,16 +27723,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.074",
-          "state": "Удивлён неожиданным переходом Шики; коснулся остаточного оптического силуэта без контакта с телом, направился к выходу."
+          "seen": "s23.text.075",
+          "state": "Вернулся к Матери, осмотрел жилище Сехета, предложил показать обратный путь."
         },
         {
-          "state": "Удивлён неожиданным переходом Шики; коснулся остаточного оптического силуэта без контакта с телом, направился к выходу."
+          "state": "Вернулся к Матери, осмотрел жилище Сехета, предложил показать обратный путь."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.075"
       ]
     },
     "yig_vault_collective": {
@@ -28234,5 +28247,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2404
+  "source_turns_indexed": 2405
 }
