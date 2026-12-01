@@ -222,6 +222,7 @@
 - Сунагакуре, улица у западной мастерской кукловодов · `places/sunagakure-ulitsa-u-zapadnoy-masterskoy-kuklovodov` · 2 ход(ов), s18–s18
 - Тайная лаборатория Шики, бывшая водосборная известняковая галерея северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-byvshaya-vodosbornaya-izvestnyako` · 2 ход(ов), s04–s04
 - Тайная лаборатория Шики, северо-западные известняковые холмы · `places/taynaya-laboratoriya-shiki-severo-zapadnye-izvestnyakovye-kh` · 2 ход(ов), s04–s04
+- За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 2 ход(ов), s23–s23
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Горный уступ над заставой у северо-восточной границы Страны Водопадов со Страной Металла · `places/gornyy-ustup-nad-zastavoy-u-severo-vostochnoy-granitsy-stran` · 1 ход(ов), s08–s08
@@ -401,5 +402,4 @@
 - Второй передовой пост Сунагакуре, каменный тракт · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt` · 1 ход(ов), s11–s11
 - Второй передовой пост Сунагакуре, каменный тракт на пути к Стране Ветра · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt-na-puti-k-st` · 1 ход(ов), s11–s11
 - За границей подземного проёма святилища Отца змей, неизвестное морское побережье · `places/za-granitsey-podzemnogo-proema-svyatilishcha-ottsa-zmey-neiz` · 1 ход(ов), s23–s23
-- За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 1 ход(ов), s23–s23
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11

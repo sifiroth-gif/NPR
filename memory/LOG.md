@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.034: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Копытное существо у святилища (`npc/shub_child_foothill_s23`)
 - s23.text.033: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Копытное существо у святилища (`npc/shub_child_foothill_s23`)
 - s23.text.032: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.031: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
@@ -59,4 +60,3 @@
 - s22.text.130: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Гаара (`npc/gaara`), поправки игрока: 1
 - s22.text.129: Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), поправки игрока: 2
 - s22.text.128: поправки игрока: 2
-- s22.text.127: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
