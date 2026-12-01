@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.080",
+  "cursor": "s23.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3377,7 +3377,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 177,
+      "mention_count": 178,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3385,13 +3385,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-21T06:32:00",
-          "excerpt": "ускулатура работала с заметным напряжением. **Шиноби Конохи:** — Наруто уничтожил несколько тел нападавшего. Джирайя-сама помогал ему. Они сражались вместе. Остального я не видел: нас перебросили на эвакуацию жителей. Караульный немного помолчал. **Шиноби Коно",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.078"
         },
         {
           "at": "0010-10-21T06:47:00",
@@ -3406,11 +3399,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.080"
+        },
+        {
+          "at": "0010-10-21T06:50:00",
+          "excerpt": "** — Ловлю на слове! Повернувшись к Джирайе, Шики спросил: **Мугами Шики:** — Жизнь Цунадэ в опасности? Джирайя перестал улыбаться. Он осторожно поправил перевязь, поддерживавшую повреждённую руку, и посмотрел на приближавшуюся Шизунэ. **Джирайя:** — Пока она ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.080",
+          "seen": "s23.text.081",
           "state": "Жив, левая рука перевязана, движение плеча ограничено; находится у медштаба."
         },
         {
@@ -3420,7 +3420,7 @@
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.080"
+        "s23.text.081"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -6856,17 +6856,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.080",
-          "state": "Сидит у разрушенного госпиталя, клоны продолжают разбор завалов; рассказал о разговоре с Саске."
+          "seen": "s23.text.081",
+          "state": "Поднялся со ступени, согласился отложить разговор о Саске, слушает о состоянии Цунадэ."
         },
         {
-          "state": "Сидит у разрушенного госпиталя, клоны продолжают разбор завалов; рассказал о разговоре с Саске."
+          "state": "Поднялся со ступени, согласился отложить разговор о Саске, слушает о состоянии Цунадэ."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.080"
+        "s23.text.081"
       ]
     },
     "neji": {
@@ -10628,6 +10628,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.081",
         "s23.text.080"
       ]
     },
@@ -25772,7 +25773,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 78,
+      "mention_count": 79,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -25780,13 +25781,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-05-26T19:38:00",
-          "excerpt": "аторе послышалось движение бумаг, затем голос Пятой Хокагэ, обращённый к кому-то рядом с ней. **Цунадэ:** — Шизунэ, оставь документы здесь. Раздался стук закрывшейся двери. **Цунадэ:** — Проклятие древнего божества? От тебя я уже готова услышать что угодно. Да",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.175"
         },
         {
           "at": "0010-05-26T19:41:00",
@@ -25801,21 +25795,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.080"
+        },
+        {
+          "at": "0010-10-21T06:50:00",
+          "excerpt": "улыбаться. Он осторожно поправил перевязь, поддерживавшую повреждённую руку, и посмотрел на приближавшуюся Шизунэ. **Джирайя:** — Пока она жива. Но уже четвёртые сутки не приходит в себя. Шизунэ услышала последние слова. Подойдя ближе, она машинально попыталас",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.080",
-          "state": "Увидела Шики у медицинского штаба, передала карты медсестре и подходит; видимы тремор пальцев, воспалённые веки и признаки недосыпания."
+          "seen": "s23.text.081",
+          "state": "Предоставила лист наблюдений, сообщила сведения о Цунадэ, предложила провести к ней."
         },
         {
-          "state": "Увидела Шики у медицинского штаба, передала карты медсестре и подходит; видимы тремор пальцев, воспалённые веки и признаки недосыпания."
+          "state": "Предоставила лист наблюдений, сообщила сведения о Цунадэ, предложила провести к ней."
         }
       ],
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s23.text.080"
+        "s23.text.081"
       ]
     },
     "shrine_dweller_s20": {
@@ -27225,7 +27226,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 184,
+      "mention_count": 185,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27233,13 +27234,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-08-03T11:01:00",
-          "excerpt": "ых мышц на несколько мгновений замедлились, а взгляд стал рассеянным. **Джирайя:** — Девятого мая, в кабинете Цунадэ, ты уже рассказывал мне о своём варианте Хирайшина. Помню, меня тогда особенно удивило отсутствие физических меток. Из гостиной донёсся звон по",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.111"
         },
         {
           "at": "0010-08-04T13:43:00",
@@ -27254,6 +27248,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.079"
+        },
+        {
+          "at": "0010-10-21T06:50:00",
+          "excerpt": "#улыбаюсь# я тебе потом расскажу. #к джирайе# жизнь Цунадэ в опасности? <text color=\"secondary\" size=\"xs\">Четверг, 21 октября 1287 года · 06:50</text> ### Конохагакуре. Медицинский штаб Шики улыбнулся. **Мугами Шики:** — Я тебе п",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.081"
         }
       ],
       "projections": [
@@ -28303,5 +28304,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2410
+  "source_turns_indexed": 2411
 }

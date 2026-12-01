@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.081: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
 - s23.text.080: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Шизунэ (`npc/shizune`)
 - s23.text.079: Наруто Узумаки (`npc/naruto`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), Саске Учиха (`npc/sasuke`), Шуб-Ниггурат (`npc/shub_niggurath`), поправки игрока: 1
 - s23.text.078: Йиг (`npc/yig`)
@@ -59,4 +60,3 @@
 - s23.text.025: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Хранилище (`npc/yig_vault_collective`), план сюжета
 - s23.text.023: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), Сехет (`npc/sehet_s23`), план сюжета
 - s23.text.022: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета, бой
-- s23.text.021: Йиг (`npc/yig`), Хранилище (`npc/yig_vault_collective`), план сюжета
