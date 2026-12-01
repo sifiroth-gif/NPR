@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.040: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Арха (`npc/shub_child_foothill_s23`)
 - s23.text.039: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.038: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.037: Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`), Шуб-Ниггурат (`npc/shub_niggurath`)
@@ -59,4 +60,3 @@
 - s22.text.136: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s22.text.135: Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s22.text.134: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), поправки игрока: 1
-- s22.text.133: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Джуго (`npc/jugo`), Фукасаку (`npc/fukasaku`), поправки игрока: 3
