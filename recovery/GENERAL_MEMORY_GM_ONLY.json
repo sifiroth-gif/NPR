@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.090",
+  "cursor": "s23.text.091",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.090:0": {
-      "aliases": [
-        "canon:s23.text.090:0",
-        "s23.text.090: прямая директива игрока о календаре: инициатива Эя, соглашение Обито с Кабуто уже заключено, Наруто у Би до 24.10, Совет пяти Кагэ 01.12.1287, война весной 1288."
-      ],
-      "facts": [],
-      "id": "canon:s23.text.090:0",
-      "kind": "canon",
-      "label": "s23.text.090: прямая директива игрока о календаре: инициатива Эя, соглашение Обито с Кабуто уже заключено, Наруто у Би до 24.10, Совет пяти Кагэ 01.12.1287, война весной 1288.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.090"
       ]
     },
     "captive_guard": {
@@ -2064,7 +2048,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 93,
+      "mention_count": 94,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2072,13 +2056,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-07-16T18:25:00",
-          "excerpt": "еподалёку, периодически поправляя произношение молодой змеи. Вечернюю тишину нарушил сигнал коммуникатора. **Гаара:** — Шики. Получены сведения из Страны Молний. Вчера Акацуки действительно предприняли попытку захвата Восьмихвостого. Итачи, находившийся непода",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.087"
         },
         {
           "at": "0010-10-21T06:55:00",
@@ -2093,16 +2070,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.085"
+        },
+        {
+          "at": "0010-10-21T10:29:00",
+          "excerpt": "а медицинскую папку к себе, освобождая место на столе. Из пластины донёсся знакомый голос Кадзекагэ. **Гаара:** — Шики, появились новые обстоятельства. Райкагэ Эй выступил с инициативой созвать Совет пяти Кагэ в Стране Железа. Предложенная дата — первое декабр",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.085",
-          "state": "Завершил разговор после сообщения об отсутствии повреждений и конкретного обвинения."
+          "seen": "s23.text.091",
+          "state": "Получил предложение Райкагэ о Совете 01.12, намерен принять приглашение Суной; известил Шики по прямой связи."
+        },
+        {
+          "state": "Получил предложение Райкагэ о Совете 01.12, намерен принять приглашение Суной; известил Шики по прямой связи."
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "recovery/HOT.json",
+        "s23.text.091"
       ]
     },
     "gai": {
@@ -3108,7 +3097,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 248,
+      "mention_count": 249,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3116,13 +3105,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T07:03:00",
-          "excerpt": "Шики. **Сирамэ:** — Карин сейчас у братьев Учиха. Десятого октября они вместе с Сэйной провели лечение Итачи. Всё прошло благополучно. Карин готовится к следующей процедуре. В жилой части убежища стало заметно просторнее после переезда братьев. Исчезли их личн",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.087"
         },
         {
           "at": "0010-10-21T10:25:00",
@@ -3137,15 +3119,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.090"
+        },
+        {
+          "at": "0010-10-21T10:29:00",
+          "excerpt": "рг, 21 октября 1287 года · 10:29</text> ### Страна Рек. Убежище Шики Прежде чем Шики успел ответить Итачи, коммуникатор завибрировал. Саске откинулся на спинку стула. Карин придвинула медицинскую папку к себе, освобождая место на столе. Из пластины донёсся зна",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.090",
-          "state": "Не намерен защищать Данзо; хочет понять цель и действия Данзо после возвращения Шики."
+          "seen": "s23.text.091",
+          "state": "Слушает сообщение Гаары, удерживает Саске от вмешательства в разговор."
         },
         {
-          "state": "Не намерен защищать Данзо; хочет понять цель и действия Данзо после возвращения Шики."
+          "state": "Слушает сообщение Гаары, удерживает Саске от вмешательства в разговор."
         }
       ],
       "sources": [
@@ -3153,7 +3142,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.090"
+        "s23.text.091"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4029,7 +4018,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.090",
+          "seen": "s23.text.091",
           "state": "Принесла папку октябрьских обследований, предупредила о состоянии обоих пациентов."
         },
         {
@@ -4038,8 +4027,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s23.text.090"
+        "recovery/HOT.json"
       ]
     },
     "karin_mother_transfer_request_s22": {
@@ -5658,7 +5646,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5668,12 +5657,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.089",
+          "seen": "s23.text.091",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s23.text.091"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -20729,8 +20719,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.090",
-        "s23.text.089"
+        "s23.text.091",
+        "s23.text.089",
+        "s23.text.090"
       ]
     },
     "place:d77e705a845b2b42": {
@@ -24768,17 +24759,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.090",
-          "state": "Заявил, что не простил Данзо и хочет участвовать, если речь о нём; ждёт объяснений."
+          "seen": "s23.text.091",
+          "state": "Услышал о Совете и вероятном участии Данзо; напрягся, остаётся за столом."
         },
         {
-          "state": "Заявил, что не простил Данзо и хочет участвовать, если речь о нём; ждёт объяснений."
+          "state": "Услышал о Совете и вероятном участии Данзо; напрягся, остаётся за столом."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.090"
+        "s23.text.091"
       ]
     },
     "sayu": {
@@ -25758,7 +25749,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 260,
+      "mention_count": 261,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -25766,13 +25757,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-21T07:04:00",
-          "excerpt": "**Мугами Шики:** — Да, и больше того. Я… Шики сделал шаг, споткнулся и ухватился за каменный выступ. Сирамэ резко развернулась. Внутренний запас чакры оказался непривычно мал. Чёрные контуры собственной чакропроводящей системы сохраняли целостность, однако инт",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.088"
         },
         {
           "at": "0010-10-21T10:25:00",
@@ -25787,12 +25771,19 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.090"
+        },
+        {
+          "at": "0010-10-21T10:29:00",
+          "excerpt": "ос о твоём статусе на рассмотрение Совета, я буду отстаивать соглашение Суны. Хотел предупредить тебя заранее. Сирамэ приблизилась к столу. Её голова поднялась над краем столешницы, оказавшись между братьями. Змея внимательно слушала слова человека, которого е",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.091"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.090",
+          "seen": "s23.text.091",
           "state": "Сходила к дому Учиха, передала просьбу Шики и вернулась с братьями и Карин.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -25805,8 +25796,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s23.text.090"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -28396,5 +28386,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2420
+  "source_turns_indexed": 2421
 }
