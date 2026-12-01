@@ -1,25 +1,20 @@
 {
  "schema": "npr-pace/1",
- "cursor": "s23.text.075",
+ "cursor": "s23.text.076",
  "scene": {
   "turns": 1,
-  "since": "s23.text.075"
+  "since": "s23.text.076"
  },
  "chapters": [
   {
-   "id": "ch16b_summer_pressure",
-   "title": "Лето перед бурей",
+   "id": "ch17_rain_over_leaf",
+   "title": "Дождь над Листом",
    "scenes": 0,
-   "limit": null,
+   "limit": 12,
    "last_touched": null
   }
  ],
  "next_chapters": [
-  {
-   "id": "ch17_rain_over_leaf",
-   "title": "Дождь над Листом",
-   "starts": "0010-10-17T10:00:00"
-  },
   {
    "id": "ch18_five_kage",
    "title": "Пятеро",
@@ -29,23 +24,28 @@
    "id": "ch18b_winter_mobilization",
    "title": "Зима живых и мёртвых",
    "starts": "0010-12-01T00:00:00"
+  },
+  {
+   "id": "ch19_fourth_war",
+   "title": "Четвёртая",
+   "starts": "0011-03-01T06:00:00"
   }
  ],
  "news": {
-  "offered": 173,
+  "offered": 174,
   "delivered": 55,
   "missed": 7,
-  "pending": 377,
-  "carrying": false
+  "pending": 393,
+  "carrying": true
  },
  "echo": {
-  "offered": 186,
+  "offered": 187,
   "used": 35,
   "mentioned": 114
  },
  "favor": {
   "turns": 8,
-  "praise": 0,
+  "praise": 1,
   "grant": 0,
   "free": 0,
   "friction": 0,
