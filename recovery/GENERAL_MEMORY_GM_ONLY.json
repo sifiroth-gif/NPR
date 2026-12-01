@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.111",
+  "cursor": "s23.text.112",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 269,
+      "mention_count": 270,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T17:58:00",
-          "excerpt": "ас должен буду обратно перенести. **Какаши:** — Договорились. До встречи, Шики-сан. Связь прервалась. Итачи стоял возле двери комнаты, держа в руках сложенные показания. Услышав окончание разговора, он немного отступил, пропуская Карин, которая направилась обр",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.109"
         },
         {
           "at": "0010-10-21T17:59:00",
@@ -3121,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.111"
+        },
+        {
+          "at": "0010-10-21T20:03:00",
+          "excerpt": "илища и палатки. Какаши убрал монету в карман. Затем поправил жилет, под которым находились полученные от Итачи показания. **Какаши:** — Буду держать вас в курсе, Шики-сан. Он проводил лекаря взглядом. В ближайших помещениях Сангэнган не обнаруживал признаков ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.112"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.111",
-          "state": "Завершил двухчасовую беседу, передал Какаши записи, утомлён, подошёл к комнате Шики."
+          "seen": "s23.text.112",
+          "state": "Находится возле комнаты, предупредил о риске для Кисамэ при попытке выхода."
         },
         {
-          "state": "Завершил двухчасовую беседу, передал Какаши записи, утомлён, подошёл к комнате Шики."
+          "state": "Находится возле комнаты, предупредил о риске для Кисамэ при попытке выхода."
         }
       ],
       "sources": [
@@ -3137,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.111"
+        "s23.text.112"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3862,17 +3862,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.111",
-          "state": "Завершил беседу, взял записи, намерен проверить показания независимо, пока не уведомляет руководство; просит вернуть к монете."
-        },
-        {
-          "state": "Завершил беседу, взял записи, намерен проверить показания независимо, пока не уведомляет руководство; просит вернуть к монете."
+          "seen": "s23.text.112",
+          "state": "Вернулся в жилище Конохи через Хирайшин, убрал монету и сохранил записи; обещал сообщать результаты."
         }
       ],
       "sources": [
         "recovery/cast/kakashi.json",
-        "recovery/HOT.json",
-        "s23.text.111"
+        "s23.text.112"
       ]
     },
     "kakuzu": {
@@ -5620,7 +5616,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5630,12 +5627,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.093",
+          "seen": "s23.text.112",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s23.text.112"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -12251,6 +12249,25 @@
       "projections": [],
       "sources": [
         "s12.text.060"
+      ]
+    },
+    "place:507b6536354976e2": {
+      "aliases": [
+        "place:507b6536354976e2",
+        "Страна Рек, подземное убежище Шики, у личной комнаты",
+        "Страна Рек",
+        "подземное убежище Шики",
+        "у личной комнаты"
+      ],
+      "facts": [],
+      "id": "place:507b6536354976e2",
+      "kind": "place",
+      "label": "Страна Рек, подземное убежище Шики, у личной комнаты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.112"
       ]
     },
     "place:508ea9648d092001": {
@@ -23130,10 +23147,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.111",
         "s23.text.106",
         "s23.text.107",
-        "s23.text.108"
+        "s23.text.108",
+        "s23.text.111"
       ]
     },
     "place:fcd327ae808eead8": {
@@ -24805,12 +24822,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.110",
-          "state": "Уважительно приветствовал Какаши, сел рядом с братом на встрече."
+          "seen": "s23.text.112",
+          "state": "Предъявил письмо Кисамэ через посредника от 15.10 о намерении выйти из Акацуки."
+        },
+        {
+          "state": "Предъявил письмо Кисамэ через посредника от 15.10 о намерении выйти из Акацуки."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s23.text.112"
       ]
     },
     "sayu": {
@@ -28414,5 +28436,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2441
+  "source_turns_indexed": 2442
 }
