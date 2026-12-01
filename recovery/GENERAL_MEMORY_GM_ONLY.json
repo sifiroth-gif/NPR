@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.022",
+  "cursor": "s23.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,13 +12892,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.022",
+        "s23.text.024",
         "s23.text.010",
         "s23.text.011",
         "s23.text.012",
         "s23.text.013",
         "s23.text.020",
-        "s23.text.021"
+        "s23.text.021",
+        "s23.text.022",
+        "s23.text.023"
       ]
     },
     "place:5dfd6588fbd52721": {
@@ -24284,7 +24286,7 @@
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24292,13 +24294,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T12:36:00",
-          "excerpt": "остальных существ. Даже анатомически сохранившиеся мозговые структуры могли служить частью общей системы. Сехет с трудом поднял голову. **Сехет:** — Отец… унеси меня отсюда. Я хочу к морю. Йиг отступил от вместилищ, укрывая сына собственным телом. Шики направи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.020"
         },
         {
           "at": "0010-10-03T12:38:00",
@@ -24313,20 +24308,23 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.022"
+        },
+        {
+          "at": "0010-10-03T12:46:00",
+          "excerpt": "нулся его лица через разделявшую их ткань. **Йиг:** — Я даже не помню, сколько лет ему было, когда я ушёл. Сехет тихо зашевелился на его руках. Его собственное сердце продолжало сокращаться независимо от затихающего Хранилища. Йиг развернулся к выходу. **Йиг:*",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.023"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.022",
-          "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
-        },
-        {
-          "state": "Жив, тяжёлая слабость, у Йига на руках; просит унести к морю."
+          "seen": "s23.text.023",
+          "state": "Жив, отдельно от сети, слаб, на руках Йига; самостоятельное сердце продолжает работать."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "recovery/HOT.json"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -27164,24 +27162,22 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.022",
-          "state": "Держит живого Сехета, наблюдает угасание сети, простился с детьми."
+          "seen": "s23.text.024",
+          "state": "Попрощался с одним из тел, намерен нести Сехета к морю; пригласил Шики."
         },
         {
-          "state": "Держит живого Сехета, наблюдает угасание сети, простился с детьми."
+          "state": "Попрощался с одним из тел, намерен нести Сехета к морю; пригласил Шики."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json",
-        "s23.text.022"
+        "recovery/HOT.json"
       ]
     },
     "yig_vault_collective": {
       "aliases": [
         "yig vault collective",
-        "Хранилище",
-        "yig_vault_collective"
+        "Хранилище"
       ],
       "facts": [],
       "id": "yig_vault_collective",
@@ -27220,17 +27216,16 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.022",
-          "state": "Добровольно прекращает восстановление центральной ткани, голоса угасают; сеть ещё жива."
+          "seen": "s23.text.024",
+          "state": "Единая организованная активность угасла; отдельные ткани ещё метаболически активны, восстановление общей структуры не наблюдается."
         },
         {
-          "state": "Добровольно прекращает восстановление центральной ткани, голоса угасают; сеть ещё жива."
+          "state": "Единая организованная активность угасла; отдельные ткани ещё метаболически активны, восстановление общей структуры не наблюдается."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
-        "recovery/HOT.json",
-        "s23.text.022"
+        "recovery/HOT.json"
       ]
     },
     "zhaba": {
@@ -27644,5 +27639,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2355
+  "source_turns_indexed": 2356
 }
