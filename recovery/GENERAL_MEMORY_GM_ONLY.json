@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.024",
+  "cursor": "s23.text.025",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12892,7 +12892,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.024",
         "s23.text.010",
         "s23.text.011",
         "s23.text.012",
@@ -12919,6 +12918,24 @@
       "projections": [],
       "sources": [
         "s20.text.054"
+      ]
+    },
+    "place:5e0b0ea21f07c154": {
+      "aliases": [
+        "place:5e0b0ea21f07c154",
+        "За границей проёма святилища Отца змей, берег древнего моря",
+        "За границей проёма святилища Отца змей",
+        "берег древнего моря"
+      ],
+      "facts": [],
+      "id": "place:5e0b0ea21f07c154",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, берег древнего моря",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.025"
       ]
     },
     "place:5e4c8ce72dede2f4": {
@@ -24280,13 +24297,14 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет"
+        "Сехет",
+        "sehet_s23"
       ],
       "facts": [],
       "id": "sehet_s23",
       "kind": "npc",
       "label": "Сехет",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-10-03T09:16:00",
@@ -24294,13 +24312,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.008"
-        },
-        {
-          "at": "0010-10-03T12:38:00",
-          "excerpt": "о смысл в происходящем под рукой Шики. **Хранилище:** — Ты принёс конец. Йиг отступил ещё на несколько шагов. Сехет лежал у него на руках, прижав голову к груди отца. Его сердце продолжало работать самостоятельно. **Хранилище:** — Мы помним, как просили Нуга и",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.021"
         },
         {
           "at": "0010-10-03T12:41:00",
@@ -24315,16 +24326,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.023"
+        },
+        {
+          "at": "0010-10-03T14:02:00",
+          "excerpt": "ней. Признаков повторного образования общей нервной сети не наблюдалось. Когда они покинули подземелье, Сехет зажмурился от дневного света. Город встретил их шелестом гигантских папоротников. Ветер с моря приносил запах соли и влажного камня. Над развалинами п",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.025"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.023",
-          "state": "Жив, отдельно от сети, слаб, на руках Йига; самостоятельное сердце продолжает работать."
+          "seen": "s23.text.025",
+          "state": "Жив, увидел море, на скале с поддержкой Йига; кровообращение постепенно стабилизируется, самостоятельная ходьба не проверена."
+        },
+        {
+          "state": "Жив, увидел море, на скале с поддержкой Йига; кровообращение постепенно стабилизируется, самостоятельная ходьба не проверена."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json"
+        "recovery/cast/sehet_s23.json",
+        "recovery/HOT.json",
+        "s23.text.025"
       ]
     },
     "seina": {
@@ -27162,22 +27185,24 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.024",
-          "state": "Попрощался с одним из тел, намерен нести Сехета к морю; пригласил Шики."
+          "seen": "s23.text.025",
+          "state": "Вынес Сехета к морю, поддерживает его; вспомнил предание Матери о Свернувшейся и рассказал его часть Шики."
         },
         {
-          "state": "Попрощался с одним из тел, намерен нести Сехета к морю; пригласил Шики."
+          "state": "Вынес Сехета к морю, поддерживает его; вспомнил предание Матери о Свернувшейся и рассказал его часть Шики."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.025"
       ]
     },
     "yig_vault_collective": {
       "aliases": [
         "yig vault collective",
-        "Хранилище"
+        "Хранилище",
+        "yig_vault_collective"
       ],
       "facts": [],
       "id": "yig_vault_collective",
@@ -27216,16 +27241,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.024",
-          "state": "Единая организованная активность угасла; отдельные ткани ещё метаболически активны, восстановление общей структуры не наблюдается."
-        },
-        {
-          "state": "Единая организованная активность угасла; отдельные ткани ещё метаболически активны, восстановление общей структуры не наблюдается."
+          "seen": "s23.text.025",
+          "state": "Единая организованная жизнедеятельность прекратилась в 023; по пути видна обмякшая и отслаивающаяся ткань, восстановления нет."
         }
       ],
       "sources": [
         "recovery/cast/yig_vault_collective.json",
-        "recovery/HOT.json"
+        "s23.text.025"
       ]
     },
     "zhaba": {
@@ -27639,5 +27661,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2356
+  "source_turns_indexed": 2357
 }

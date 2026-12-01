@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 583.15
-- at: 0010-10-03T12:46:00
+- value: 595.82
+- at: 0010-10-03T14:02:00
 - state: готов
 - why: 
 - last: turn: s23.text.023; spent: 2.5; what: Нулевой Геном: восстановление собственной венозной раны и кожи
