@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.046",
+  "cursor": "s23.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1076,6 +1076,32 @@
       ],
       "sources": [
         "recovery/cast/danzo.json"
+      ]
+    },
+    "dark_young_guide_s23": {
+      "aliases": [
+        "dark young guide s23",
+        "Проводник из Тёмной молоди"
+      ],
+      "facts": [],
+      "id": "dark_young_guide_s23",
+      "kind": "npc",
+      "label": "Проводник из Тёмной молоди",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s23.text.047",
+          "state": "Довёл до оврага и отказался приближаться к полости."
+        },
+        {
+          "state": "Довёл до оврага и отказался приближаться к полости."
+        }
+      ],
+      "sources": [
+        "recovery/cast/dark_young_guide_s23.json",
+        "recovery/HOT.json",
+        "s23.text.047"
       ]
     },
     "deidara": {
@@ -12373,7 +12399,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.046",
         "s23.text.037",
         "s23.text.038",
         "s23.text.039",
@@ -12382,7 +12407,8 @@
         "s23.text.042",
         "s23.text.043",
         "s23.text.044",
-        "s23.text.045"
+        "s23.text.045",
+        "s23.text.046"
       ]
     },
     "place:53ff6fe85b09da23": {
@@ -13915,6 +13941,25 @@
         "s17.text.106",
         "s17.text.107",
         "s17.text.108"
+      ]
+    },
+    "place:6cae211673b720ee": {
+      "aliases": [
+        "place:6cae211673b720ee",
+        "За границей проёма святилища Отца змей, нижний лес Матери, край размытого оврага",
+        "За границей проёма святилища Отца змей",
+        "нижний лес Матери",
+        "край размытого оврага"
+      ],
+      "facts": [],
+      "id": "place:6cae211673b720ee",
+      "kind": "place",
+      "label": "За границей проёма святилища Отца змей, нижний лес Матери, край размытого оврага",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.047"
       ]
     },
     "place:6cf04d7bfa7279e1": {
@@ -24408,8 +24453,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -24453,8 +24497,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "s23.text.046"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -25599,7 +25642,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -25607,13 +25650,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-04T11:36:00",
-          "excerpt": "того её держало вневременное, внематериальное пространство. А как были придуманы первые, я не знаю. **Шуб-Ниггурат:** — Из собственной плоти ты создал ей темницу… Из собственной плоти она обрела свободу. И теперь эта плоть принадлежит вам обоим. Мать надолго у",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.044"
         },
         {
           "at": "0010-10-04T11:41:00",
@@ -25628,21 +25664,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.046"
+        },
+        {
+          "at": "0010-10-04T12:49:00",
+          "excerpt": "одить туда. А ещё вы говорили про Йог-Сотота и то, что он может знать. Как я могу с ним поговорить? **Шуб-Ниггурат:** — Найти его проще, чем понять, что ты нашёл именно его. Йог-Сотот существует иначе, чем мы. Для него граница между местом и временем условна. ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.047"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.046",
-          "state": "Предоставила тело и здорового сородича для сравнения, выяснила место обнаружения погибшего, не касается белёсого узла."
-        },
-        {
-          "state": "Предоставила тело и здорового сородича для сравнения, выяснила место обнаружения погибшего, не касается белёсого узла."
+          "seen": "s23.text.047",
+          "state": "Отправила проводника с Шики и Йигом; обещала показать знаки древних врат."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s23.text.046"
+        "s23.text.047"
       ]
     },
     "signalshchik": {
@@ -27448,16 +27487,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.046",
-          "state": "Подошёл к останкам, спросил Мать о причине гибели."
+          "seen": "s23.text.047",
+          "state": "Сопроводил Шики к оврагу; сравнил наблюдаемое с Хранилищем, предположил связь с Абхотом."
         },
         {
-          "state": "Подошёл к останкам, спросил Мать о причине гибели."
+          "state": "Сопроводил Шики к оврагу; сравнил наблюдаемое с Хранилищем, предположил связь с Абхотом."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.047"
       ]
     },
     "yig_vault_collective": {
@@ -27921,5 +27961,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2378
+  "source_turns_indexed": 2379
 }
