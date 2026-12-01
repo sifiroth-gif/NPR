@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.104: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)
 - s23.text.103: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s23.text.102: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s23.text.101: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`)
@@ -60,4 +61,3 @@
 - s23.text.047: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
 - s23.text.046: Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), план сюжета
 - s23.text.045: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), план сюжета
-- s23.text.044: Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Йиг (`npc/yig`)
