@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.107",
+  "cursor": "s23.text.108",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 265,
+      "mention_count": 266,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-21T11:32:00",
-          "excerpt": "ез три дня. Операция продлится ещё два дня минимум. Я дам обезболивание, но оно не снимет всю боль. **Итачи:** — Хорошо. Двадцать четвёртого октября. Карин медленно провела черту в календаре лечения, захватив несколько следующих дней. Обычно поддерживающая инф",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.105"
         },
         {
           "at": "0010-10-21T15:34:00",
@@ -3121,19 +3114,26 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.107"
+        },
+        {
+          "at": "0010-10-21T15:38:00",
+          "excerpt": "ановятся несколько понятнее. Он произнёс это медленно, без обвинительной интонации. В общей части убежища Итачи поднялся со стула. Услышав имя Какаши, он извлёк из внутреннего кармана сложенные показания. Карин вопросительно посмотрела на него. Старший Учиха п",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.108"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.107",
-          "state": "Закончил текущую запись личных показаний, остаётся в общей части убежища, не вмешивается в связь."
+          "seen": "s23.text.108",
+          "state": "Услышал разговор о встрече, взял свои показания, находится возле двери комнаты."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s23.text.107"
+        "s23.text.108"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3412,13 +3412,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.107",
+          "seen": "s23.text.108",
           "state": "По сообщению Какаши, остаётся возле Цунадэ; рассказал Какаши об утреннем визите Шики."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
-        "s23.text.107"
+        "s23.text.108"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -3859,17 +3859,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.107",
-          "state": "Открыл голосовую связь, сообщил о событиях в госпитале и разговоре с Джирайей; ожидает объяснения цели вызова."
+          "seen": "s23.text.108",
+          "state": "Согласился лично выслушать обоих Учиха о Данзо, не считает обвинения установленными. Свободен к 18:00, подтвердил наличие монеты Хирайшина."
         },
         {
-          "state": "Открыл голосовую связь, сообщил о событиях в госпитале и разговоре с Джирайей; ожидает объяснения цели вызова."
+          "state": "Согласился лично выслушать обоих Учиха о Данзо, не считает обвинения установленными. Свободен к 18:00, подтвердил наличие монеты Хирайшина."
         }
       ],
       "sources": [
         "recovery/cast/kakashi.json",
         "recovery/HOT.json",
-        "s23.text.107"
+        "s23.text.108"
       ]
     },
     "kakuzu": {
@@ -4015,13 +4015,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.107",
-          "state": "Продолжает работу с медицинскими документами в общей части убежища."
+          "seen": "s23.text.108",
+          "state": "Подошла к порогу с медицинской папкой, не вмешивается в связь."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "s23.text.107"
+        "s23.text.108"
       ]
     },
     "kase": {
@@ -23090,8 +23090,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.107",
-        "s23.text.106"
+        "s23.text.108",
+        "s23.text.106",
+        "s23.text.107"
       ]
     },
     "place:fcd327ae808eead8": {
@@ -28372,5 +28373,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2437
+  "source_turns_indexed": 2438
 }

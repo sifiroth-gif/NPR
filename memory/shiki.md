@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 315.16
-- at: 0010-10-21T15:35:00
+- value: 315.66
+- at: 0010-10-21T15:38:00
 - state: готов
 - why: 
 - last: turn: s23.text.083; spent: 6.25; what: Хирайшин к собственной физической метке в убежище
