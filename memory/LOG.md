@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.101: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`)
 - s23.text.100: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s23.text.099: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s23.text.098: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)
@@ -60,4 +61,3 @@
 - s23.text.044: Шуб-Ниггурат (`npc/shub_niggurath`), Сехет (`npc/sehet_s23`), Йиг (`npc/yig`)
 - s23.text.043: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
 - s23.text.042: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`), Арха (`npc/shub_child_foothill_s23`)
-- s23.text.041: Шуб-Ниггурат (`npc/shub_niggurath`), Йиг (`npc/yig`), Сехет (`npc/sehet_s23`)
