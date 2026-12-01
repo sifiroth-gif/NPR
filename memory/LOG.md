@@ -2,7 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s23.text.050: Йиг (`npc/yig`), Голос из провала (`npc/ravine_voice_s23`), план сюжета
+- s23.text.051: Абхот (`npc/ravine_voice_s23`), план сюжета
+- s23.text.050: Йиг (`npc/yig`), Абхот (`npc/ravine_voice_s23`), план сюжета
 - s23.text.049: Йиг (`npc/yig`), план сюжета
 - s23.text.048: Йиг (`npc/yig`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
 - s23.text.047: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
@@ -59,4 +60,3 @@
 - s22.text.147: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), поправки игрока: 2
 - s22.text.146: Фукасаку (`npc/fukasaku`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), поправки игрока: 3
 - s22.text.145: Карин Узумаки (`npc/karin`), Фукасаку (`npc/fukasaku`), Джуго (`npc/jugo`), поправки игрока: 1
-- s22.text.144: Фукасаку (`npc/fukasaku`), Карин Узумаки (`npc/karin`), поправки игрока: 1
