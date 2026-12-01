@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s23.text.139`
+# Карта мира NPR · на ходе `s23.text.141`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,10 +6,10 @@
 - места · `places/INDEX` (410) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (305)
-- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
 - Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru` · в сцене
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Джирайя —  · `npc/jiraiya`
 - Командир отряда АНБУ —  · `npc/leaf_detachment_leader_s23`
@@ -319,7 +319,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (171)
+## Вещи (174)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -353,6 +353,7 @@
 - `inquiry_contact_token` · `items/inquiry_contact_token`
 - `itachi_akatsuki_cloak_s20` · `items/itachi_akatsuki_cloak_s20`
 - `itachi_akatsuki_ring_s20` · `items/itachi_akatsuki_ring_s20`
+- `itachi_hiraishin_coin` · `items/itachi_hiraishin_coin`
 - `itachi_induction_meds_s20` · `items/itachi_induction_meds_s20`
 - `itachi_lab_results_s20` · `items/itachi_lab_results_s20`
 - `itachi_letter_sasuke_s21` · `items/itachi_letter_sasuke_s21`
@@ -389,6 +390,7 @@
 - `kiri_transport_containment` · `items/kiri_transport_containment`
 - `kiri_woman_cloak_order` · `items/kiri_woman_cloak_order`
 - `kisame_contact_note_s22` · `items/kisame_contact_note_s22`
+- `kisame_hiraishin_coin` · `items/kisame_hiraishin_coin`
 - `kisame_letter_itachi_s22` · `items/kisame_letter_itachi_s22`
 - `konoha_blank_contact_plate_s16` · `items/konoha_blank_contact_plate_s16`
 - `kuroishi_ledger` · `items/kuroishi_ledger`
@@ -439,6 +441,7 @@
 - `sai_note` · `items/sai_note`
 - `sasori_puppet_body` · `items/sasori_puppet_body`
 - `sasuke_comm_plate_s20` · `items/sasuke_comm_plate_s20`
+- `sasuke_communication_plate` · `items/sasuke_communication_plate`
 - `seal_boot_scrap` · `items/seal_boot_scrap`
 - `sealing_cloth_scrap` · `items/sealing_cloth_scrap`
 - `seina_clinic_spare_key_s19` · `items/seina_clinic_spare_key_s19`

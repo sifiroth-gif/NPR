@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.139",
+  "cursor": "s23.text.141",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 296,
+      "mention_count": 298,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3102,42 +3102,59 @@
           "turn": "s09.text.023"
         },
         {
-          "at": "0010-10-27T12:31:00",
-          "excerpt": "ятихвостый должен стать последним, и нападение на Коноху очень подходит на роль попытки изъятия лиса. Итачи вновь наклонился над рисунком и поставил вопросительный знак внутри восьмой окружности. **Итачи:** — Справедливо. Кисамэ приподнял голову. Его взгляд ст",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.137"
-        },
-        {
-          "at": "0010-10-27T12:36:00",
-          "excerpt": "**Орочимару:** — Удивительно, насколько мало мы знаем о существах, которыми пользуемся в качестве оружия. Итачи долго рассматривал изображение Гэдо Мазо. Затем он повернул рисунок к Кисамэ. **Итачи:** — Ты замечал изменения статуи после каждого запечатывания? ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.138"
-        },
-        {
           "at": "0010-10-27T12:41:00",
           "excerpt": "Замечательно. Хотя меня гораздо больше интересует, согласится ли Девятихвостый отвечать на твои вопросы. Итачи поднялся и подошёл к одному из шкафов, где среди медицинской литературы стояли свитки с изображениями печатей. Не прикасаясь к ним, он осмотрел надпи",
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.139"
+        },
+        {
+          "at": "0010-10-27T12:49:00",
+          "excerpt": "#достаю две монеты и ставлю метки отдаю Итачи и Кисамэ# пожалуйста будьте аккуратны, если что зовите. Да а мы пожалуй поищем Наруто. И Саске отдай Итачи свой приемник, что бы у нас была связь <text color=\"secondary\" size",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.140"
+        },
+        {
+          "at": "0010-10-27T12:50:00",
+          "excerpt": "**Саске:** — Какаши тоже мог бы знать, куда отправился Наруто. Из коридора донёсся удаляющийся звук шагов Итачи и Кисамэ. Орочимару проводил их взглядом, после чего вернулся к столу и освободил место среди рукописей. **Орочимару:** — Попробуй свой способ связи",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.139",
-          "state": "Самостоятельно предложил Кисамэ совместный путь в Страну Молний ради выяснения судьбы Би, начав с посредника. Кисамэ согласился."
-        },
-        {
-          "state": "Самостоятельно предложил Кисамэ совместный путь в Страну Молний ради выяснения судьбы Би, начав с посредника. Кисамэ согласился."
+          "seen": "s23.text.141",
+          "state": "Ушёл с Кисамэ из кабинета для самостоятельного пути к посреднику."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s23.text.139"
+        "s23.text.141"
+      ]
+    },
+    "itachi_hiraishin_coin": {
+      "aliases": [
+        "itachi hiraishin coin"
+      ],
+      "facts": [],
+      "id": "itachi_hiraishin_coin",
+      "kind": "item",
+      "label": "itachi hiraishin coin",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "itachi",
+          "since": "s23.text.140",
+          "turn": "s23.text.140"
+        }
+      ],
+      "sources": [
+        "s23.text.140"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3383,7 +3400,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3391,13 +3408,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-21T06:51:00",
-          "excerpt": "нулся к Шики. **АНБУ:** — Мугами Шики. По приказу Шестого Хокагэ вы подлежите задержанию. Наруто шагнул вперёд. Джирайя здоровой рукой преградил ему дорогу, одновременно переместившись так, чтобы видеть остальных прибывших. В окружающих палатках постепенно сти",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.082"
         },
         {
           "at": "0010-10-21T06:52:00",
@@ -3412,6 +3422,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.107"
+        },
+        {
+          "at": "0010-10-27T12:50:00",
+          "excerpt": ". **Орочимару:** — Хотя у тебя, насколько я помню, есть возможность связаться с Цунадэ непосредственно. Джирайя вполне может находиться рядом с ней. Саске покосился на личный приёмник Шики. **Саске:** — Какаши тоже мог бы знать, куда отправился Наруто. Из кори",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.141"
         }
       ],
       "projections": [
@@ -5056,17 +5073,34 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.139",
-          "state": "Согласился с самостоятельным предложением Итачи выяснить судьбу Би через посредника; предупредил о риске встречи с Кумо."
-        },
-        {
-          "state": "Согласился с самостоятельным предложением Итачи выяснить судьбу Би через посредника; предупредил о риске встречи с Кумо."
+          "seen": "s23.text.141",
+          "state": "Ушёл с Итачи из кабинета."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s23.text.139"
+        "s23.text.141"
+      ]
+    },
+    "kisame_hiraishin_coin": {
+      "aliases": [
+        "kisame hiraishin coin"
+      ],
+      "facts": [],
+      "id": "kisame_hiraishin_coin",
+      "kind": "item",
+      "label": "kisame hiraishin coin",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "kisame",
+          "since": "s23.text.140",
+          "turn": "s23.text.140"
+        }
+      ],
+      "sources": [
+        "s23.text.140"
       ]
     },
     "konan": {
@@ -7112,7 +7146,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 291,
+      "mention_count": 293,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7122,40 +7156,39 @@
           "turn": "s02.text.046"
         },
         {
-          "at": "0010-10-27T12:31:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:26</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Насчёт семи мы не можем быть уверены. То, что Кисамэ не захватил Восьмихвостого, ещё не значит, что это не было сделано. Девятихвост",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.137"
-        },
-        {
-          "at": "0010-10-27T12:36:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:32</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Вопрос — какого? Предка всех бидзю? Никогда о таком не слышал, а вы? Орочимару отрицательно покачал головой. **Орочимару:** — Мне из",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.138"
-        },
-        {
           "at": "0010-10-27T12:41:00",
           "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:37</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Я проникал во внутренний мир Наруто и говорил с лисом. Разговор потенциально возможен. **Орочимару:** — Посредством Шарингана? Санни",
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.139"
+        },
+        {
+          "at": "0010-10-27T12:49:00",
+          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:43</text> ### Страна Рек. Лаборатория Орочимару Шики достал две монеты. На металлических поверхностях последовательно возникли концентрические кольца индивидуальной пространственной формулы Хирайшина",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.140"
+        },
+        {
+          "at": "0010-10-27T12:50:00",
+          "excerpt": "Так а нам нужно связаться с джирайей. Орочимару вы же обменялись контактами при встрече? <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 12:50</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шик",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.139",
-          "state": "Узнал о прежнем разговоре Шики с Девятихвостым, спросил о Шарингане, предложил обратиться к Джирайе. Написал его имя на листе."
+          "seen": "s23.text.141",
+          "state": "Закончил и запечатал письмо Джирайе, передал змее для доставки. Ответ пока не получен."
         },
         {
-          "state": "Узнал о прежнем разговоре Шики с Девятихвостым, спросил о Шарингане, предложил обратиться к Джирайе. Написал его имя на листе."
+          "state": "Закончил и запечатал письмо Джирайе, передал змее для доставки. Ответ пока не получен."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s23.text.139"
+        "recovery/HOT.json"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -9521,6 +9554,24 @@
         "s19.text.073",
         "s19.text.074",
         "s19.text.075"
+      ]
+    },
+    "place:24b3767c0b03e4af": {
+      "aliases": [
+        "place:24b3767c0b03e4af",
+        "Страна Рек, северная лаборатория Орочимару",
+        "Страна Рек",
+        "северная лаборатория Орочимару"
+      ],
+      "facts": [],
+      "id": "place:24b3767c0b03e4af",
+      "kind": "place",
+      "label": "Страна Рек, северная лаборатория Орочимару",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.140"
       ]
     },
     "place:24e743932ced52f0": {
@@ -15131,13 +15182,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.139",
+        "s23.text.141",
         "s23.text.133",
         "s23.text.134",
         "s23.text.135",
         "s23.text.136",
         "s23.text.137",
-        "s23.text.138"
+        "s23.text.138",
+        "s23.text.139"
       ]
     },
     "place:79744fc92eb644ca": {
@@ -24934,17 +24986,37 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.139",
-          "state": "Выразил желание сопровождать Шики к Наруто и снова поговорить с ним."
+          "seen": "s23.text.141",
+          "state": "Передал собственную пластину связи Итачи, остаётся с Шики для поиска Наруто."
         },
         {
-          "state": "Выразил желание сопровождать Шики к Наруто и снова поговорить с ним."
+          "state": "Передал собственную пластину связи Итачи, остаётся с Шики для поиска Наруто."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.139"
+        "recovery/HOT.json"
+      ]
+    },
+    "sasuke_communication_plate": {
+      "aliases": [
+        "sasuke communication plate"
+      ],
+      "facts": [],
+      "id": "sasuke_communication_plate",
+      "kind": "item",
+      "label": "sasuke communication plate",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "itachi",
+          "since": "s23.text.140",
+          "turn": "s23.text.140"
+        }
+      ],
+      "sources": [
+        "s23.text.140"
       ]
     },
     "sayu": {
@@ -27477,7 +27549,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 190,
+      "mention_count": 191,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27485,13 +27557,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-10-21T06:59:00",
-          "excerpt": "ук отодвигаемого кресла. **Мэй:** — Однако скажите, Данзо пытался задержать вас именно тогда, когда вы пришли к Цунадэ? **Ход Шики.** Шики завершил разговор с Гаарой, уведомил Мэй о разрыве с Конохой. Мэй подтвердила бессрочный договор Кири, обещала сообщить о",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.085"
         },
         {
           "at": "0010-10-21T07:01:00",
@@ -27506,6 +27571,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.107"
+        },
+        {
+          "at": "0010-10-27T12:50:00",
+          "excerpt": "лыбкой посмотрел на Шики. **Орочимару:** — Хотя у тебя, насколько я помню, есть возможность связаться с Цунадэ непосредственно. Джирайя вполне может находиться рядом с ней. Саске покосился на личный приёмник Шики. **Саске:** — Какаши тоже мог бы знать, куда от",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.141"
         }
       ],
       "projections": [
@@ -28552,8 +28624,29 @@
       "status": "projected",
       "to": "itachi",
       "type": "held_by"
+    },
+    {
+      "from": "itachi_hiraishin_coin",
+      "source": "s23.text.140",
+      "status": "projected",
+      "to": "itachi",
+      "type": "held_by"
+    },
+    {
+      "from": "kisame_hiraishin_coin",
+      "source": "s23.text.140",
+      "status": "projected",
+      "to": "kisame",
+      "type": "held_by"
+    },
+    {
+      "from": "sasuke_communication_plate",
+      "source": "s23.text.140",
+      "status": "projected",
+      "to": "itachi",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2469
+  "source_turns_indexed": 2471
 }
