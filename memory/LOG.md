@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.127: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s23.text.126: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.125: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s23.text.124: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Коюки (`npc/western_nest_young_courier`), Какаши Хатакэ (`npc/kakashi`), Гаара (`npc/gaara`)
@@ -61,4 +62,3 @@
 - s23.text.070: Йиг (`npc/yig`), вещь `kassogtha_archive_s23`, план сюжета
 - s23.text.069: Арха (`npc/shub_child_foothill_s23`), Сехет (`npc/sehet_s23`), вещь `kassogtha_archive_s23`, план сюжета
 - s23.text.068: Йиг (`npc/yig`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
-- s23.text.067: Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), Йог-Сотот (`npc/yog_sothoth_s23`), план сюжета

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.126",
+  "cursor": "s23.text.127",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.127:0": {
+      "aliases": [
+        "canon:s23.text.127:0",
+        "s23.text.127: предложено объединение Кагэро (陽炎), основанное на добровольности участия и выхода, отсутствии приказов и уважении независимости. Саске, Итачи и Кисамэ заявили о намер"
+      ],
+      "facts": [],
+      "id": "canon:s23.text.127:0",
+      "kind": "canon",
+      "label": "s23.text.127: предложено объединение Кагэро (陽炎), основанное на добровольности участия и выхода, отсутствии приказов и уважении независимости. Саске, Итачи и Кисамэ заявили о намер",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.127"
       ]
     },
     "captive_guard": {
@@ -3092,7 +3108,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 284,
+      "mention_count": 285,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3116,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T13:15:00",
-          "excerpt": "перепончатые пальцы, затем на Шики. **Кисамэ:** — В таком случае я здесь вполне вписываюсь в общество. Итачи рассмеялся. Негромко, совершенно естественно, без привычного приступа кашля, который прежде заставлял его сдерживаться даже в такие минуты. Саске принё",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.124"
         },
         {
           "at": "0010-10-27T00:00:00",
@@ -3121,15 +3130,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.126"
+        },
+        {
+          "at": "0010-10-27T00:04:00",
+          "excerpt": "ти над листом, после чего крупными иероглифами вывел название. 陽炎 — КАГЭРО. Объединение независимых шиноби. Итачи придвинул лист к себе. Его взгляд задержался на ещё влажных чернилах. Под названием оставалось достаточно места для имён, но Учиха пока ничего не ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.127"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.126",
-          "state": "Поддержал идею объединения при сохранении личной свободы и обычной жизни, спросил его устройство."
+          "seen": "s23.text.127",
+          "state": "Заявил о вступлении в Кагэро, предложил не принимать обязательств от имени других без согласия."
         },
         {
-          "state": "Поддержал идею объединения при сохранении личной свободы и обычной жизни, спросил его устройство."
+          "state": "Заявил о вступлении в Кагэро, предложил не принимать обязательств от имени других без согласия."
         }
       ],
       "sources": [
@@ -3137,7 +3153,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.126"
+        "s23.text.127"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3416,12 +3432,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.108",
+          "seen": "s23.text.127",
           "state": "По сообщению Какаши, остаётся возле Цунадэ; рассказал Какаши об утреннем визите Шики."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s23.text.127"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5056,17 +5073,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.126",
-          "state": "Заинтересован в предложенном объединении при возможности уйти живым, спросил название."
+          "seen": "s23.text.127",
+          "state": "Одобрил Кагэро, предложил надёжность добровольно принятых совместных обязательств, написал своё имя на листе, передал кисть Шики."
         },
         {
-          "state": "Заинтересован в предложенном объединении при возможности уйти живым, спросил название."
+          "state": "Одобрил Кагэро, предложил надёжность добровольно принятых совместных обязательств, написал своё имя на листе, передал кисть Шики."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.126"
+        "s23.text.127"
       ]
     },
     "konan": {
@@ -5620,7 +5637,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5630,12 +5648,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.112",
+          "seen": "s23.text.127",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s23.text.127"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -19515,13 +19534,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.126",
+        "s23.text.127",
         "s23.text.110",
         "s23.text.114",
         "s23.text.122",
         "s23.text.123",
         "s23.text.124",
-        "s23.text.125"
+        "s23.text.125",
+        "s23.text.126"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24856,17 +24876,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.126",
-          "state": "Поддержал совместное противостояние Акацуки без присяги деревням."
+          "seen": "s23.text.127",
+          "state": "Написал название 陽炎, поддержал предложение Итачи о согласии и заявил о вступлении."
         },
         {
-          "state": "Поддержал совместное противостояние Акацуки без присяги деревням."
+          "state": "Написал название 陽炎, поддержал предложение Итачи о согласии и заявил о вступлении."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.126"
+        "s23.text.127"
       ]
     },
     "sayu": {
@@ -28470,5 +28490,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2456
+  "source_turns_indexed": 2457
 }
