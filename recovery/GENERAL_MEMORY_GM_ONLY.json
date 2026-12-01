@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.122",
+  "cursor": "s23.text.123",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3092,7 +3092,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 280,
+      "mention_count": 281,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3100,13 +3100,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-26T12:32:00",
-          "excerpt": "ий отпечаток тонкого древесного корня. Из кухни доносились голоса. Сангэнган позволял различить сидевших за столом Итачи и Кисамэ. Перед обоими стояли чашки. Хошигаки что-то рассказывал, сопровождая речь широкими движениями рук. Итачи слушал его с лёгкой улыбк",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.120"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -3121,15 +3114,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.122"
+        },
+        {
+          "at": "0010-10-26T12:39:00",
+          "excerpt": "Ты здоров. Поздравляю Итачи. И приветствую кисамэ. #достаю с верхней полки сакэ и ставлю на стол# Итачи теперь можешь выпить за свой день рождения но немного. #иду к вытяжке и закуриваю# <text color=\"se",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.122",
-          "state": "Контрольный осмотр подтвердил отсутствие прежнего патологического процесса; сохранились небольшие участки фиброза лёгких, нет видимых новых поражений сердца и почек. Эндокринная функция не проверена. Встал без видимой одышки."
+          "seen": "s23.text.123",
+          "state": "Получил подтверждение выздоровления от Шики, поблагодарил, сообщил Саске, обнял брата, налил немного сакэ."
         },
         {
-          "state": "Контрольный осмотр подтвердил отсутствие прежнего патологического процесса; сохранились небольшие участки фиброза лёгких, нет видимых новых поражений сердца и почек. Эндокринная функция не проверена. Встал без видимой одышки."
+          "state": "Получил подтверждение выздоровления от Шики, поблагодарил, сообщил Саске, обнял брата, налил немного сакэ."
         }
       ],
       "sources": [
@@ -3137,7 +3137,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.122"
+        "s23.text.123"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4013,17 +4013,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.122",
-          "state": "Присутствует при контрольном осмотре, готова записать результаты."
+          "seen": "s23.text.123",
+          "state": "Принесла чашки для празднования."
         },
         {
-          "state": "Присутствует при контрольном осмотре, готова записать результаты."
+          "state": "Принесла чашки для празднования."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s23.text.122"
+        "s23.text.123"
       ]
     },
     "kase": {
@@ -5061,17 +5061,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.122",
-          "state": "Наблюдал контрольный осмотр Итачи чёрной медицинской чакрой."
+          "seen": "s23.text.123",
+          "state": "Приветствовал возможность отпраздновать выздоровление Итачи, поднял чашку, выразил уважение к совершённому Шики."
         },
         {
-          "state": "Наблюдал контрольный осмотр Итачи чёрной медицинской чакрой."
+          "state": "Приветствовал возможность отпраздновать выздоровление Итачи, поднял чашку, выразил уважение к совершённому Шики."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.122"
+        "s23.text.123"
       ]
     },
     "konan": {
@@ -19520,9 +19520,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.122",
+        "s23.text.123",
         "s23.text.110",
-        "s23.text.114"
+        "s23.text.114",
+        "s23.text.122"
       ]
     },
     "place:c22ad5f06ef17dc0": {
@@ -24857,12 +24858,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.119",
-          "state": "Встретил прибывшего Кисамэ и провёл внутрь по просьбе Шики."
+          "seen": "s23.text.123",
+          "state": "Услышал от Итачи подтверждение выздоровления, обнял его."
+        },
+        {
+          "state": "Услышал от Итачи подтверждение выздоровления, обнял его."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s23.text.123"
       ]
     },
     "sayu": {
@@ -25010,7 +25016,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.122",
+          "seen": "s23.text.123",
           "state": "Присутствует при осмотре Итачи."
         },
         {
@@ -25019,8 +25025,7 @@
       ],
       "sources": [
         "recovery/cast/seina.json",
-        "recovery/HOT.json",
-        "s23.text.122"
+        "recovery/HOT.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -27202,7 +27207,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -27242,13 +27248,14 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s23.text.086",
+          "seen": "s23.text.123",
           "state": "Поручила зафиксировать сообщение Шики, подтвердила договор, завершила разговор. При возможных требованиях Листа намерена получить письменное основание.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json"
+        "recovery/cast/terumi_mei.json",
+        "s23.text.123"
       ]
     },
     "tetsu": {
@@ -27778,14 +27785,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 272,
+      "mention_count": 273,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -27793,13 +27799,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-10-21T07:03:00",
-          "excerpt": "ирамэ:** — Джуго ушёл к святилищу. Он продолжает тренироваться. Суйгецу отправился по своим делам ещё вчера. Коюки, разумеется, в саду Учиха. Она практически считает его своим. Сирамэ слегка шевельнула хвостом. **Сирамэ:** — А я оставалась здесь. Кто-то ведь д",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.087"
         },
         {
           "at": "0010-10-26T12:32:00",
@@ -27814,17 +27813,27 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.121"
+        },
+        {
+          "at": "0010-10-26T12:39:00",
+          "excerpt": "Кисамэ откинулся на спинку стула и расхохотался. Его смех разнёсся по каменным коридорам убежища, заставив Коюки высунуть белую голову из соседней комнаты. **Кисамэ:** — Итачи-сан, а ведь за все годы нашего знакомства я ни разу не видел, чтобы вы праздновали с",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.123"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.122",
+          "seen": "s23.text.123",
+          "state": "Коюки находится в убежище, ранее была рядом с Шики при пробуждении."
+        },
+        {
           "state": "Коюки находится в убежище, ранее была рядом с Шики при пробуждении."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "s23.text.122"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -27961,12 +27970,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.084",
+          "seen": "s23.text.123",
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "s23.text.123"
       ]
     },
     "yig_vault_collective": {
@@ -28473,5 +28483,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2452
+  "source_turns_indexed": 2453
 }

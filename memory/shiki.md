@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 93.76
-- at: 0010-10-26T12:36:00
+- value: 94.26
+- at: 0010-10-26T12:39:00
 - state: готов
 - why: 
 - last: turn: s23.text.122; spent: 1.25; what: Контрольный диагностический осмотр Итачи медицинской чакрой
