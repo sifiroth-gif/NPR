@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.051",
+  "cursor": "s23.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -9249,8 +9249,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.051",
-        "s23.text.050"
+        "s23.text.052",
+        "s23.text.050",
+        "s23.text.051"
       ]
     },
     "place:23d631f732ff64c7": {
@@ -23266,13 +23267,14 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот"
+        "Абхот",
+        "ravine_voice_s23"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -23287,21 +23289,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.051"
+        },
+        {
+          "at": "0010-10-04T13:09:00",
+          "excerpt": "нкие полупрозрачные отростки. В интегрированной памяти Шики обнаружилось смутное узнавание этой формы. **Абхот:** — Ты стала гораздо меньше. Лицо изменилось, словно древнее существо пыталось приспособить свои органы восприятия к необычным пропорциям собеседник",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.051",
-          "state": "Назвался Абхотом, возвращает часть порождений в собственную массу, узнаёт сходство Шики с Кассогтой."
+          "seen": "s23.text.052",
+          "state": "Услышал имя Кассогта, рассказал о прежнем ограничении порождения, разрушении преграды, предложил участок плоти для возможного воздействия."
         },
         {
-          "state": "Назвался Абхотом, возвращает часть порождений в собственную массу, узнаёт сходство Шики с Кассогтой."
+          "state": "Услышал имя Кассогта, рассказал о прежнем ограничении порождения, разрушении преграды, предложил участок плоти для возможного воздействия."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
         "recovery/HOT.json",
-        "s23.text.051"
+        "s23.text.052"
       ]
     },
     "razvedchik_zvuka": {
@@ -25643,7 +25652,8 @@
     "shub_child_foothill_s23": {
       "aliases": [
         "shub child foothill s23",
-        "Арха"
+        "Арха",
+        "shub_child_foothill_s23"
       ],
       "facts": [],
       "id": "shub_child_foothill_s23",
@@ -25682,12 +25692,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.042",
+          "seen": "s23.text.052",
           "state": "Попрощался с Йигом и покинул поляну, направился к святилищу."
         }
       ],
       "sources": [
-        "recovery/cast/shub_child_foothill_s23.json"
+        "recovery/cast/shub_child_foothill_s23.json",
+        "s23.text.052"
       ]
     },
     "shub_niggurath": {
@@ -26378,7 +26389,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 103,
+      "mention_count": 104,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -26386,13 +26397,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-04T11:41:00",
-          "excerpt": "е всегда казалось странным, что люди рождаются с одной формой и умирают в ней. Но ещё более странно, когда существо способно выбирать и всё-таки сохраняет одну. Кисть распалась на первоначальные отростки. В этот момент на противоположном краю поляны возникло д",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.045"
         },
         {
           "at": "0010-10-04T13:01:00",
@@ -26407,6 +26411,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.051"
+        },
+        {
+          "at": "0010-10-04T13:09:00",
+          "excerpt": "лось смутное узнавание этой формы. **Абхот:** — Ты стала гораздо меньше. Лицо изменилось, словно древнее существо пыталось приспособить свои органы восприятия к необычным пропорциям собеседника. **Абхот:** — И теперь твои ткани ограничивают сами себя. Как стра",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.052"
         }
       ],
       "projections": [
@@ -27543,16 +27554,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.051",
-          "state": "Остался на краю оврага, намерен задерживать распространение порождений, не следует за Шики."
+          "seen": "s23.text.052",
+          "state": "Остался наверху и перекрыл камнями одну ложбину, ограничивая распространение порождений."
         },
         {
-          "state": "Остался на краю оврага, намерен задерживать распространение порождений, не следует за Шики."
+          "state": "Остался наверху и перекрыл камнями одну ложбину, ограничивая распространение порождений."
         }
       ],
       "sources": [
         "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.052"
       ]
     },
     "yig_vault_collective": {
@@ -28016,5 +28028,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2383
+  "source_turns_indexed": 2384
 }
