@@ -17,7 +17,7 @@
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
-- Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 28 ход(ов), s20–s23
+- Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 30 ход(ов), s20–s23
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
@@ -112,6 +112,7 @@
 - Северная граница Страны Рек, вход в подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-vkhod-v-podzemnoe-ubezhishche-` · 5 ход(ов), s17–s17
 - Страна Камня, старая гранитная каменоломня · `places/strana-kamnya-staraya-granitnaya-kamenolomnya` · 5 ход(ов), s21–s21
 - Страна Огня, Храм Огня · `places/strana-ognya-khram-ognya` · 5 ход(ов), s15–s15
+- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 5 ход(ов), s23–s23
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
 - Страна Травы, Пограничная застава «Ивовый брод» · `places/strana-travy-pogranichnaya-zastava-ivovyy-brod` · 5 ход(ов), s02–s02
 - Страна Травы, восточный склон ложбины · `places/strana-travy-vostochnyy-sklon-lozhbiny` · 5 ход(ов), s12–s12
@@ -128,7 +129,6 @@
 - Кусагакуре, Восточный смотровой колодец · `places/kusagakure-vostochnyy-smotrovoy-kolodets` · 4 ход(ов), s03–s03
 - Мьёбоку, источник жабьего масла · `places/meboku-istochnik-zhabego-masla` · 4 ход(ов), s16–s16
 - Мьёбокудзан, долина у входа · `places/mebokudzan-dolina-u-vkhoda` · 4 ход(ов), s22–s22
-- Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 4 ход(ов), s23–s23
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
 - Страна Рек, западные предгорья · `places/strana-rek-zapadnye-predgorya` · 4 ход(ов), s17–s17

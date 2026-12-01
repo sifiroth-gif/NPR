@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.111: Какаши Хатакэ (`npc/kakashi`), Итачи Учиха (`npc/itachi`)
+- s23.text.110: Какаши Хатакэ (`npc/kakashi`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`)
+- s23.text.109: Какаши Хатакэ (`npc/kakashi`), Джуго (`npc/jugo`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`)
 - s23.text.108: Какаши Хатакэ (`npc/kakashi`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`)
 - s23.text.107: Какаши Хатакэ (`npc/kakashi`), Джирайя (`npc/jiraiya`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`)
 - s23.text.106: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`)
@@ -58,6 +61,3 @@
 - s23.text.054: Абхот (`npc/ravine_voice_s23`), Йиг (`npc/yig`), Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s23.text.053: Абхот (`npc/ravine_voice_s23`), Йиг (`npc/yig`), Проводник из Тёмной молоди (`npc/dark_young_guide_s23`), план сюжета
 - s23.text.052: Абхот (`npc/ravine_voice_s23`), Йиг (`npc/yig`), Арха (`npc/shub_child_foothill_s23`), план сюжета
-- s23.text.051: Абхот (`npc/ravine_voice_s23`), план сюжета
-- s23.text.050: Йиг (`npc/yig`), Абхот (`npc/ravine_voice_s23`), план сюжета
-- s23.text.049: Йиг (`npc/yig`), план сюжета
