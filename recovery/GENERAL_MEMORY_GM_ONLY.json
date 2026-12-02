@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.060",
+  "cursor": "s24.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7454,7 +7454,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 357,
+      "mention_count": 358,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7462,13 +7462,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T16:46:00",
-          "excerpt": "Орочимару можно мне плащ? #вспоминаю сколько стоил комплект# <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 16:46</text> ### Страна Рек. Лаборатория Орочимару **М",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.035"
         },
         {
           "at": "0010-11-10T16:53:00",
@@ -7483,6 +7476,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.037"
+        },
+        {
+          "at": "0010-11-12T08:49:30",
+          "excerpt": "таю# передайте гостям что если не вернусь к 19 ноября я их нагоню и заберите пожалуйста мою форму у Орочимару. Искусство темных богов: падение в бездну #лес черной козы# <text color=\"secondary\" size=\"xs\">Пятница, 12 ноября 1287 года · 08:49</text> ### Страна Р",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.061"
         }
       ],
       "projections": [
@@ -8711,10 +8711,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.060",
         "s24.text.057",
         "s24.text.058",
-        "s24.text.059"
+        "s24.text.059",
+        "s24.text.060"
       ]
     },
     "place:0f21b251e5fa7c61": {
@@ -17427,6 +17427,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.061",
         "s23.text.184"
       ]
     },
@@ -26827,7 +26828,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 298,
+      "mention_count": 299,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26835,13 +26836,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-12T08:38:00",
-          "excerpt": "сь приподнятой над кольцами тела. Несколько мгновений она смотрела на Шики, затем медленно повернулась к Сирамэ. **Коюки:** — Да. Я слышала, когда ты говорил им про годы. Она приблизилась к Шики и положила голову ему на колено. Прохладное тело постепенно устро",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.058"
         },
         {
           "at": "0010-11-12T08:42:00",
@@ -26856,26 +26850,27 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.060"
+        },
+        {
+          "at": "0010-11-12T08:49:30",
+          "excerpt": "** — Ладно, дорогие мои. Я пойду поговорю с матерью, хотя её ещё надо найти. Шики осторожно поднялся. Сирамэ соскользнула с его колен на камень, а Коюки перебралась на её спину. **Мугами Шики:** — Передайте гостям, что, если не вернусь к девятнадцатому ноября,",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.061"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.060",
-          "state": "Добровольно приблизилась, узнала о разрушении тела и возможной помощи матери; предложила разговор с ней, не обещала успеха.",
+          "seen": "s24.text.061",
+          "state": "Осталась с Коюки в убежище. Приняла просьбу передать гостям условие на 19.11 и лично отправиться за формой.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Добровольно приблизилась, узнала о разрушении тела и возможной помощи матери; предложила разговор с ней, не обещала успеха.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s24.text.060"
+        "s24.text.061"
       ]
     },
     "shiranami": {
@@ -27095,13 +27090,14 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат"
+        "Шуб-Ниггурат",
+        "shub_niggurath"
       ],
       "facts": [],
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 29,
+      "mention_count": 30,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -27109,13 +27105,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-30T20:16:00",
-          "excerpt": "его может приказать ему забрать души указанных, но его душа отправится вместе с ними и запечатается. Шуб-Ниггурат подняла над поляной несколько массивных конечностей. Натянулись соединявшие её с деревьями сосудистые тяжи. Некоторые отделились от тела, оставшис",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.188"
         },
         {
           "at": "0010-10-30T20:19:00",
@@ -27130,16 +27119,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.191"
+        },
+        {
+          "at": "0010-11-12T08:49:30",
+          "excerpt": "ереплетаясь ветвями, напоминавшими суставчатые конечности. Среди них сохранилась знакомая тропа, ведущая к владениям Шуб-Ниггурат. Лес жил. Внутри одного из деревьев медленно сокращались сосудистые тяжи. Под прозрачной оболочкой, свисавшей с ветки, формировало",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.061"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.191",
-          "state": "Попрощалась с Шики у врат; осталась в Лесу Чёрной Козы."
+          "seen": "s24.text.061",
+          "state": "Узнала Шики у знакомого входа, приветствовала как Кассогту и открыла тропу к поляне."
+        },
+        {
+          "state": "Узнала Шики у знакомого входа, приветствовала как Кассогту и открыла тропу к поляне."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json"
+        "recovery/cast/shub_niggurath.json",
+        "recovery/HOT.json",
+        "s24.text.061"
       ]
     },
     "signalshchik": {
@@ -27780,7 +27781,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 126,
+      "mention_count": 127,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27788,13 +27789,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-10T00:50:00",
-          "excerpt": "рама застыл. Тобирама, ещё недавно готовый применить технику, медленно опустил руки. **Тобирама Сенджу:** — Что это за существо?.. Орочимару не ответил. Отростки втягивались один за другим. Исчезали дополнительные костные гребни, перестраивались суставы, восст",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.006"
         },
         {
           "at": "0010-11-10T01:12:00",
@@ -27809,6 +27803,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.028"
+        },
+        {
+          "at": "0010-11-12T08:49:30",
+          "excerpt": "из деревьев медленно сокращались сосудистые тяжи. Под прозрачной оболочкой, свисавшей с ветки, формировалось маленькое существо с несколькими ещё не разделившимися конечностями. Его сердце уже билось, хотя рот и органы дыхания пока отсутствовали. Сангэнган раз",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.061"
         }
       ],
       "projections": [
@@ -28824,7 +28825,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 285,
+      "mention_count": 286,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -28832,13 +28833,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-12T08:38:00",
-          "excerpt": "#сажусь рядом с ними# коюки ты же слышала да. Я соврал, я понимаю сколько осталось и сколько было отдано только не говори им, они обрели свои семьи, это же прекрасно <text color=\"secondary\" size=\"xs\">Пя",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.058"
         },
         {
           "at": "0010-11-12T08:42:00",
@@ -28853,21 +28847,24 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.060"
+        },
+        {
+          "at": "0010-11-12T08:49:30",
+          "excerpt": "атерью, хотя её ещё надо найти. Шики осторожно поднялся. Сирамэ соскользнула с его колен на камень, а Коюки перебралась на её спину. **Мугами Шики:** — Передайте гостям, что, если не вернусь к девятнадцатому ноября, я их нагоню. И заберите, пожалуйста, мою фор",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.061"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.060",
-          "state": "Услышала сообщение об ускорении разрушения тела, спросила, поможет ли реже применять искусства, прижалась к ладони."
-        },
-        {
-          "state": "Услышала сообщение об ускорении разрушения тела, спросила, поможет ли реже применять искусства, прижалась к ладони."
+          "seen": "s24.text.061",
+          "state": "Осталась с Сирамэ, попрощалась со Шики; не раскрывает тайну."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s24.text.060"
+        "s24.text.061"
       ]
     },
     "white_snake_sage": {
@@ -29573,5 +29570,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2590
+  "source_turns_indexed": 2591
 }
