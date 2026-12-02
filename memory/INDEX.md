@@ -13,7 +13,7 @@
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
 - Хирузен Сарутоби (Хирузен) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen` · в сцене
-- Карин Узумаки (Карин, Узумаки) — внешность: Носит очки; старые рубцы укусов на предплечьях п… · `npc/karin`
+- Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin`
 - Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
@@ -197,7 +197,7 @@
 - Дежурная врач охраняемого отделения — Врач-дежурант Центрального госпиталя, выжившие реципиенты серии С-17 · `npc/night_icu_physician`
 - Тацумори Идзуми (Тацумори, Идзуми) — специальный дзёнин оперативной службы · `npc/tatsumori_izumi`
 - Мацуда (архивариус П-4) — Архивариус П-4 комплекса Кэйсин · `npc/p4_archivist_matsuda`
-- Тамура Рэйка (Тамура, Рэйка) — В прошлом специалист фуиндзюцу из закрытых объектов; 29–31 … · `npc/tamura_reika`
+- Тамура Рэйка (Тамура, Рэйка) — Худощавая женщина около тридцати, тёмные волосы под серо-си… · `npc/tamura_reika`
 - Сотрудник снабжения — по подписи в сцене · `npc/sotrudnik_snabzheniya`
 - Касиваги Масато (Касиваги, Масато) — Около 50, невысокий, зачёсанные волосы, серый костюм, кольц… · `npc/kashiwagi_masato`
 - Эндо Хадзимэ (Эндо, Хадзимэ) — Пожилой расчётчик, около 60 лет, бесцветные брови, чернила … · `npc/endo_hajime`
@@ -327,7 +327,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (182)
+## Вещи (184)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -357,6 +357,7 @@
 - `hiraishin_mark_suna_courtyard` · `items/hiraishin_mark_suna_courtyard`
 - `hiraishin_quarry_barracks_s21` · `items/hiraishin_quarry_barracks_s21`
 - `hiraishin_quarry_s21` · `items/hiraishin_quarry_s21`
+- `hiruzen_signed_testimony_copy_s24` · `items/hiruzen_signed_testimony_copy_s24`
 - `hokage_genetic_sample_hashirama_s23` · `items/hokage_genetic_sample_hashirama_s23`
 - `hokage_genetic_sample_hiruzen_s23` · `items/hokage_genetic_sample_hiruzen_s23`
 - `hokage_genetic_sample_minato_s23` · `items/hokage_genetic_sample_minato_s23`
@@ -463,6 +464,7 @@
 - `shiki_arm_wraps` · `items/shiki_arm_wraps`
 - `shiki_blank_plate_1_s19` · `items/shiki_blank_plate_1_s19`
 - `shiki_blank_plate_2_s19` · `items/shiki_blank_plate_2_s19`
+- `shiki_blood_sample_s24` · `items/shiki_blood_sample_s24`
 - `shiki_blood_vial` · `items/shiki_blood_vial`
 - `shiki_cigarette_pack` · `items/shiki_cigarette_pack`
 - `shiki_communication_receiver` · `items/shiki_communication_receiver`
