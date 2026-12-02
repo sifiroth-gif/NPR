@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.187",
+  "cursor": "s23.text.188",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -22118,9 +22118,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.187",
+        "s23.text.188",
         "s23.text.185",
-        "s23.text.186"
+        "s23.text.186",
+        "s23.text.187"
       ]
     },
     "place:e4fe86e8943b7c57": {
@@ -26578,7 +26579,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -26586,13 +26587,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-30T20:07:30",
-          "excerpt": "size=\"xs\">Лес Чёрной Козы · местное время, спустя двадцать минут после перехода</text> ### Владения Шуб-Ниггурат Между деревьями тянулась знакомая тропа. За время отсутствия Шики корни успели подняться над ней, образовав переплетение, напоминавшее грудную клет",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.185"
         },
         {
           "at": "0010-10-30T20:09:00",
@@ -26607,21 +26601,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.187"
+        },
+        {
+          "at": "0010-10-30T20:16:00",
+          "excerpt": "его может приказать ему забрать души указанных, но его душа отправится вместе с ними и запечатается. Шуб-Ниггурат подняла над поляной несколько массивных конечностей. Натянулись соединявшие её с деревьями сосудистые тяжи. Некоторые отделились от тела, оставшис",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.188"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.187",
-          "state": "Различила плен и уничтожение душ, попросила объяснить человеческий призыв Шинигами."
+          "seen": "s23.text.188",
+          "state": "Переместилась к известным вратам Нуга и Йеба, предложила Шики спросить Йог-Сотота о месте пребывания Шинигами вне призыва."
         },
         {
-          "state": "Различила плен и уничтожение душ, попросила объяснить человеческий призыв Шинигами."
+          "state": "Переместилась к известным вратам Нуга и Йеба, предложила Шики спросить Йог-Сотота о месте пребывания Шинигами вне призыва."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s23.text.187"
+        "s23.text.188"
       ]
     },
     "signalshchik": {
@@ -28968,5 +28969,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2517
+  "source_turns_indexed": 2518
 }
