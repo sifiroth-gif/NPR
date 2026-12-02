@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.110",
+  "cursor": "s24.text.111",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-17T09:20:00",
-          "excerpt": "ли раскрытая книга по физиологии и тетрадь с результатами наблюдений. Почувствовав знакомую чакру, она подняла голову. **Карин Узумаки:** — Шики? Она сняла очки, протёрла их и вновь надела. Несколько секунд девушка внимательно рассматривала его лицо. **Карин У",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.108"
         },
         {
           "at": "0010-11-17T09:23:00",
@@ -4275,21 +4268,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.110"
+        },
+        {
+          "at": "0010-11-17T09:27:00",
+          "excerpt": "Сирамэ и Коюки устроились возле нагретой солнцем стены. Карин сняла очки и положила их поверх учебника. **Карин Узумаки:** — Знаешь, я ведь сама учусь лечить людей. Мне нравится это. Очень нравится. Она произнесла последние слова с неожиданной твёрдостью. Зате",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.111"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.110",
-          "state": "Растерялась при личном признании Шики, сказала, что он ей дорог, но пока не знает, совпадают ли их чувства. Попросила не извиняться, не удерживает его руку."
+          "seen": "s24.text.111",
+          "state": "Добровольно согласилась на удаление рубцов ради себя, открыла предплечья, спросила о конфиденциальности местонахождения. Романтический ответ не определён."
         },
         {
-          "state": "Растерялась при личном признании Шики, сказала, что он ей дорог, но пока не знает, совпадают ли их чувства. Попросила не извиняться, не удерживает его руку."
+          "state": "Добровольно согласилась на удаление рубцов ради себя, открыла предплечья, спросила о конфиденциальности местонахождения. Романтический ответ не определён."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.110"
+        "s24.text.111"
       ]
     },
     "kase": {
@@ -11536,9 +11536,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.110",
+        "s24.text.111",
         "s24.text.108",
-        "s24.text.109"
+        "s24.text.109",
+        "s24.text.110"
       ]
     },
     "place:3f1957698ff821c8": {
@@ -27130,7 +27131,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 319,
+      "mention_count": 320,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27138,13 +27139,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-17T09:20:00",
-          "excerpt": "правлял рассказы Рэна, а Аки с удовольствием напоминала обоим обстоятельства, о которых те предпочли бы забыть. Сирамэ и Коюки тоже остались на ужин. Ночь Шики провёл в родительском доме. --- <text color=\"secondary\" size=\"xs\">Среда, 17 ноября 1287 года · 09:20",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.108"
         },
         {
           "at": "0010-11-17T09:23:00",
@@ -27159,6 +27153,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.110"
+        },
+        {
+          "at": "0010-11-17T09:27:00",
+          "excerpt": "лучше, чем любому врачу. За окном покачивались голые ветви яблони. С веранды доносился негромкий шелест: Сирамэ и Коюки устроились возле нагретой солнцем стены. Карин сняла очки и положила их поверх учебника. **Карин Узумаки:** — Знаешь, я ведь сама учусь лечи",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.111"
         }
       ],
       "projections": [
@@ -27171,8 +27172,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s24.text.110"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -29164,14 +29164,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 306,
+      "mention_count": 307,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29179,13 +29178,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-17T09:20:00",
-          "excerpt": "ассказы Рэна, а Аки с удовольствием напоминала обоим обстоятельства, о которых те предпочли бы забыть. Сирамэ и Коюки тоже остались на ужин. Ночь Шики провёл в родительском доме. --- <text color=\"secondary\" size=\"xs\">Среда, 17 ноября 1287 года · 09:20</text> #",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.108"
         },
         {
           "at": "0010-11-17T09:23:00",
@@ -29200,6 +29192,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.110"
+        },
+        {
+          "at": "0010-11-17T09:27:00",
+          "excerpt": "м любому врачу. За окном покачивались голые ветви яблони. С веранды доносился негромкий шелест: Сирамэ и Коюки устроились возле нагретой солнцем стены. Карин сняла очки и положила их поверх учебника. **Карин Узумаки:** — Знаешь, я ведь сама учусь лечить людей.",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.111"
         }
       ],
       "projections": [
@@ -29209,8 +29208,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s24.text.110"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -29923,5 +29921,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2637
+  "source_turns_indexed": 2638
 }
