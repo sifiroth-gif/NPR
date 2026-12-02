@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.174",
+  "cursor": "s23.text.175",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.175:0": {
+      "aliases": [
+        "canon:s23.text.175:0",
+        "s23.175: исправление ведущего. Орочимару не знает Чёрный Генезис; его реплика о названии и сходстве в s23.174 отменена. Саске и Итачи не сообщали ему эту технику. Источник знания Б"
+      ],
+      "facts": [],
+      "id": "canon:s23.text.175:0",
+      "kind": "canon",
+      "label": "s23.175: исправление ведущего. Орочимару не знает Чёрный Генезис; его реплика о названии и сходстве в s23.174 отменена. Саске и Итачи не сообщали ему эту технику. Источник знания Б",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.175"
       ]
     },
     "captive_guard": {
@@ -3150,7 +3166,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 307,
+      "mention_count": 308,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3174,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:19:00",
-          "excerpt": "репятствовать уходу гостей. Саске остановился возле крайнего деревянного столба. **Саске:** — Нам нужно обсудить с Итачи возможность возвращения Десятихвостого. И предупредить Кисамэ насчёт похищенной чакры. Он посмотрел на уходящую в темноту дорогу. **Саске:*",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.172"
         },
         {
           "at": "0010-10-30T19:19:20",
@@ -3179,11 +3188,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.174"
+        },
+        {
+          "at": "0010-10-30T19:29:00",
+          "excerpt": "рном Генезисе ему никто не рассказывал. Упоминание названия и свойств этой техники отменяю. Саске и Итачи не выдавали твою тайну. <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:29</text> ### Лаборатория Орочимару **Мугами Шики:** — Орочимару, отку",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.175"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.174",
+          "seen": "s23.text.175",
           "state": "Продолжит изучать отмену Эдо Тэнсэй."
         },
         {
@@ -3195,7 +3211,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.174"
+        "s23.text.175"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5185,7 +5201,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.174",
+          "seen": "s23.text.175",
           "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
         },
         {
@@ -5194,8 +5210,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s23.text.174"
+        "recovery/HOT.json"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7262,7 +7277,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 305,
+      "mention_count": 306,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7270,13 +7285,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T18:20:00",
-          "excerpt": "— Десятихвостый?! Джирайя опустился на скамью и рассеянно провёл ладонью по подбородку. Предположение, высказанное Орочимару в лаборатории, неожиданно получило подтверждение от существа, которое само являлось частью описываемой истории. Наруто прижал ладонь к ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.151"
         },
         {
           "at": "0010-10-30T19:19:20",
@@ -7291,21 +7299,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.174"
+        },
+        {
+          "at": "0010-10-30T19:29:00",
+          "excerpt": "Орочимару, откуда вы прознали о моей способности? Мастер: моя ошибка в предыдущей реплике. Проверил историю осведомлённости Орочимару: о Чёрном Генезисе ему никто не рассказывал. У",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.175"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.174",
-          "state": "Сопоставил принципы Созидания Всего Сущего с Чёрным Генезисом, не утверждает тождество; спросил о попадании тела к Нагато."
+          "seen": "s23.text.175",
+          "state": "Знает Бётон и Шитон по прежним отчётам Кабуто, интересуется развитием способностей; Чёрный Генезис неизвестен."
         },
         {
-          "state": "Сопоставил принципы Созидания Всего Сущего с Чёрным Генезисом, не утверждает тождество; спросил о попадании тела к Нагато."
+          "state": "Знает Бётон и Шитон по прежним отчётам Кабуто, интересуется развитием способностей; Чёрный Генезис неизвестен."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.174"
+        "s23.text.175"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8540,8 +8555,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.174",
-        "s23.text.173"
+        "s23.text.175",
+        "s23.text.173",
+        "s23.text.174"
       ]
     },
     "place:11014cbdb7475554": {
@@ -25254,7 +25270,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.174",
+          "seen": "s23.text.175",
           "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
@@ -25263,8 +25279,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.174"
+        "recovery/HOT.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -28917,5 +28932,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2504
+  "source_turns_indexed": 2505
 }

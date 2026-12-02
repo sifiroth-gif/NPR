@@ -5,19 +5,20 @@
     "orochimaru",
     "sasuke",
     "place:10286cc0b77977a7",
-    "gyuki",
     "jiraiya",
     "itachi_hiraishin_coin",
     "kisame_hiraishin_coin",
-    "orochimaru_edo_scroll"
+    "orochimaru_edo_scroll",
+    "sasuke_communication_plate"
   ],
-  "cursor": "s23.text.174",
+  "cursor": "s23.text.175",
   "focus_byte_limit": 6600,
-  "focus_bytes": 5590,
-  "index_entities": 1129,
-  "index_source_records": 2504,
-  "indexed_cursor": "s23.text.174",
+  "focus_bytes": 5475,
+  "index_entities": 1130,
+  "index_source_records": 2505,
+  "indexed_cursor": "s23.text.175",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 271,
@@ -31,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s23.text.175:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
