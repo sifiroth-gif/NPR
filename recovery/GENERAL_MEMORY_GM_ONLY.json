@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.166",
+  "cursor": "s23.text.167",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5325,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Курама",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-03-25T12:02:15",
@@ -5333,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.044"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "уто **Мугами Шики:** — Не пробовал. Но, насколько я понимаю, это не совсем воскрешение. Это обмен. **Курама:** — Живой отдаёт жизненную силу мёртвому. Такова цена. Наруто отвернулся от решётки. Некоторое время он разглядывал уходящий в темноту коридор. Тусклые",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.164"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5354,21 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.166"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "глаз оказался совсем близко. В глубине вертикального зрачка отражалась маленькая человеческая фигура. **Курама:** — Что?.. Он ещё некоторое время смотрел на Шики, словно ожидая продолжения вопроса, скрытого условия или предложения сделки. Ничего подобного не п",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.167"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.166",
-          "state": "Удивлён появлением Шики за решёткой без открытия печати, обошёл его, не напал, готов слушать."
+          "seen": "s23.text.167",
+          "state": "Признал боль многолетнего заключения, отверг жалость."
         },
         {
-          "state": "Удивлён появлением Шики за решёткой без открытия печати, обошёл его, не напал, готов слушать."
+          "state": "Признал боль многолетнего заключения, отверг жалость."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
         "recovery/HOT.json",
-        "s23.text.166"
+        "s23.text.167"
       ]
     },
     "kurihara_naoto": {
@@ -7026,7 +7026,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.166",
+          "seen": "s23.text.167",
           "state": "Проверил неприкосновенность печати, возмущён неожиданным входом Шики в клетку."
         },
         {
@@ -7035,8 +7035,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s23.text.166"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -17200,6 +17199,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.167",
         "s23.text.166"
       ]
     },
@@ -28847,5 +28847,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2496
+  "source_turns_indexed": 2497
 }
