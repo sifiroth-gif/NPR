@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.119",
+  "cursor": "s24.text.120",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-17T10:10:00",
-          "excerpt": "— Потом углубление в то, что захочешь: терапия, неврология, хирургия и так далее. Перо остановилось. **Карин Узумаки:** — Это минимум? Она подняла на Шики глаза, затем снова посмотрела на получившийся перечень. — Ну ладно. Карин достала из стопки собственные к",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.117"
         },
         {
           "at": "0010-11-17T10:13:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.119"
+        },
+        {
+          "at": "0010-11-17T10:28:00",
+          "excerpt": "рушая первоначальную аккуратность записей. Девушка взяла другую тетрадь из стопки и положила обе рядом. **Карин Узумаки:** — Ага. Вижу. Она попыталась разобрать одну из поздних записей. Сначала наклонила голову вправо, потом повернула саму тетрадь, словно от п",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.120"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.119",
-          "state": "Получила учебную библиотеку и старые конспекты Шики, обещала сохранить, выбрала биоэтику для первого чтения."
+          "seen": "s24.text.120",
+          "state": "Ознакомилась с исходным учебным планом Шики и его исправлениями, начала составлять собственный план; оригиналы сохраняет."
         },
         {
-          "state": "Получила учебную библиотеку и старые конспекты Шики, обещала сохранить, выбрала биоэтику для первого чтения."
+          "state": "Ознакомилась с исходным учебным планом Шики и его исправлениями, начала составлять собственный план; оригиналы сохраняет."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.119"
+        "s24.text.120"
       ]
     },
     "kase": {
@@ -11537,7 +11537,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.119",
+        "s24.text.120",
         "s24.text.108",
         "s24.text.109",
         "s24.text.110",
@@ -11548,7 +11548,8 @@
         "s24.text.115",
         "s24.text.116",
         "s24.text.117",
-        "s24.text.118"
+        "s24.text.118",
+        "s24.text.119"
       ]
     },
     "place:3f1957698ff821c8": {
@@ -26605,21 +26606,6 @@
         "s15.text.070"
       ]
     },
-    "shiki_educational_library": {
-      "aliases": [
-        "shiki educational library"
-      ],
-      "facts": [],
-      "id": "shiki_educational_library",
-      "kind": "item",
-      "label": "shiki educational library",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s24.text.119"
-      ]
-    },
     "shiki_kakashi_coin_s19": {
       "aliases": [
         "shiki kakashi coin s19",
@@ -29194,7 +29180,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 313,
+      "mention_count": 314,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29202,13 +29188,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-17T10:10:00",
-          "excerpt": "из них Карин перенесла в новый конспект. За окном Сирамэ медленно перебралась на освещённую солнцем часть веранды. Коюки последовала за ней, свернулась возле старшей змеи и положила голову на её кольца. Карин вновь взяла чашку. **Карин Узумаки:** — Только я не",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.117"
         },
         {
           "at": "0010-11-17T10:13:00",
@@ -29223,11 +29202,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.119"
+        },
+        {
+          "at": "0010-11-17T10:28:00",
+          "excerpt": "о посмотреть, в чём ты ошибался, когда учился. Она произнесла это без насмешки и осторожно перелистнула страницу. Коюки приподнялась возле ножки кресла. Её маленькая голова едва достигала сиденья, и Карин на мгновение отвлеклась, чтобы посмотреть на змею. Зате",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.120"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.119",
+          "seen": "s24.text.120",
           "state": "Вернулась в медицинскую комнату, расположилась рядом с Карин."
         },
         {
@@ -29949,5 +29935,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2646
+  "source_turns_indexed": 2647
 }
