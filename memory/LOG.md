@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.158: Наруто Узумаки (`npc/naruto`), Девятихвостый (`npc/kurama`)
 - s23.text.157: Наруто Узумаки (`npc/naruto`), Девятихвостый (`npc/kurama`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`)
 - s23.text.156: Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), Тэруми Мэй (`npc/terumi_mei`)
 - s23.text.155: Киллер Би (`npc/killer_b`), Гьюки (`npc/gyuki`), Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`)
@@ -61,4 +62,3 @@
 - s23.text.101: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`)
 - s23.text.100: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s23.text.099: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
-- s23.text.098: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.157",
+  "cursor": "s23.text.158",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3492,15 +3492,10 @@
         {
           "seen": "s23.text.157",
           "state": "Предположил связь Гэдо Мазо с оболочкой Десятихвостого; получил записку Шизунэ о продолжающемся лечении."
-        },
-        {
-          "state": "Предположил связь Гэдо Мазо с оболочкой Десятихвостого; получил записку Шизунэ о продолжающемся лечении."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "recovery/HOT.json",
-        "s23.text.157"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4501,8 +4496,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4543,15 +4537,10 @@
         {
           "seen": "s23.text.157",
           "state": "Сел рядом с Наруто, готов помочь при нарушении контроля."
-        },
-        {
-          "state": "Сел рядом с Наруто, готов помочь при нарушении контроля."
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "recovery/HOT.json",
-        "s23.text.157"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5336,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Девятихвостый",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0010-03-25T12:02:11",
@@ -5344,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.042"
-        },
-        {
-          "at": "0010-10-27T16:48:00",
-          "excerpt": "тем поместил его между страницами собственной исследовательской тетради. **Орочимару:** — Кстати, Шики-кун. Если Девятихвостый действительно согласится рассказать вам о происхождении бидзю, я хотел бы узнать содержание этого разговора. Он поднял глаза. **Орочи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.144"
         },
         {
           "at": "0010-10-30T18:40:00",
@@ -5365,17 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.156"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "л размерами небольшое здание. Когда зверь приблизил морду к прутьям, вода возле ворот пошла мелкой рябью. **Девятихвостый:** — Снова ты. Огромные красные глаза остановились на лице Шики. Вертикальные зрачки сузились. Зверь глубоко втянул воздух, обнажив длинны",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.158"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.157",
-          "state": "Через Наруто согласился на разговор с Шики при условии неприкосновенности печати; помнит прежний контакт."
+          "seen": "s23.text.158",
+          "state": "Узнал Шики, заметил изменение присутствия Немеры, спросил, что произошло."
+        },
+        {
+          "state": "Узнал Шики, заметил изменение присутствия Немеры, спросил, что произошло."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
-        "s23.text.157"
+        "recovery/HOT.json",
+        "s23.text.158"
       ]
     },
     "kurihara_naoto": {
@@ -7033,17 +7026,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.157",
-          "state": "Сам запросил согласие Девятихвостого, передал условное разрешение и подтвердил собственную готовность."
+          "seen": "s23.text.158",
+          "state": "Добровольно участвует во внутреннем разговоре, сам подошёл к воротам."
         },
         {
-          "state": "Сам запросил согласие Девятихвостого, передал условное разрешение и подтвердил собственную готовность."
+          "state": "Добровольно участвует во внутреннем разговоре, сам подошёл к воротам."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.157"
+        "s23.text.158"
       ]
     },
     "neji": {
@@ -10581,14 +10574,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.157",
         "s23.text.150",
         "s23.text.151",
         "s23.text.152",
         "s23.text.153",
         "s23.text.154",
         "s23.text.155",
-        "s23.text.156"
+        "s23.text.156",
+        "s23.text.157"
       ]
     },
     "place:315f1a0b32513edf": {
@@ -17922,6 +17915,22 @@
         "s20.text.091"
       ]
     },
+    "place:a724b6cf62d3f79e": {
+      "aliases": [
+        "place:a724b6cf62d3f79e",
+        "Внутреннее пространство Наруто; снаружи охраняемый дом у пристани"
+      ],
+      "facts": [],
+      "id": "place:a724b6cf62d3f79e",
+      "kind": "place",
+      "label": "Внутреннее пространство Наруто; снаружи охраняемый дом у пристани",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.158"
+      ]
+    },
     "place:a72a4d201b91eb95": {
       "aliases": [
         "place:a72a4d201b91eb95",
@@ -25157,14 +25166,10 @@
         {
           "seen": "s23.text.157",
           "state": "Сложил рисунок Гэдо Мазо, предложил сообщить Итачи."
-        },
-        {
-          "state": "Сложил рисунок Гэдо Мазо, предложил сообщить Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -27111,7 +27116,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 115,
+      "mention_count": 116,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27119,13 +27124,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-30T18:20:00",
-          "excerpt": "ния, на мгновение заслонив остатки вечернего света. **Киллер Би:** — Гьюки говорит, что прежде существовало одно существо. Десятихвостый. Старик разделил его чакру между девятью бидзю и дал каждому собственное имя. Саске резко выпрямился. **Саске:** — Десятихв",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.151"
         },
         {
           "at": "0010-10-30T18:33:00",
@@ -27140,6 +27138,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.155"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "туловище, другой тяжело опустился на затопленный пол. За рыжей шерстью угадывались очертания мощных мышц. Гигантское существо выглядело живым даже здесь, в пространстве, созданном пересечением сознания и печати. Девятихвостый продолжал изучать Шики. **Девятихв",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.158"
         }
       ],
       "projections": [
@@ -28817,5 +28822,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2487
+  "source_turns_indexed": 2488
 }
