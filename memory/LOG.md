@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.106: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.105: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.104: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.103: Глава Кусагакуре (`npc/kusa_head`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.049: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Хаширама Сенджу (`npc/hashirama`), Гамасэй (`npc/zhaba`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
 - s24.text.048: Минато Намикадзе (`npc/minato`), Гамасэй (`npc/zhaba`), Хирузен Сарутоби (`npc/hiruzen`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
 - s24.text.047: Минато Намикадзе (`npc/minato`), Гамасэй (`npc/zhaba`), Джирайя (`npc/jiraiya`), Тобирама Сенджу (`npc/tobirama`), план сюжета
-- s24.text.046: Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), план сюжета
