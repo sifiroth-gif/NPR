@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.164",
+  "cursor": "s23.text.165",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5325,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Курама",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-03-25T12:02:15",
@@ -5333,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.044"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "А мальчеку то зачем терроризируешь? Хочешь выбраться Курама? Ведь он в сущности погибнет если тебе удастся. Ладно, на эти вопросы можешь не отвечать. Но я скажу так, человек в маске именующий себя учихой мадарой использующий странн",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.162"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5354,21 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.164"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "Курама. Хочешь я кое что скажу, точнее не так спрошу. Но мне почему-то кажется что ты не хочешь что бы Наруто услышал этот вопрос. Давай так я войду к тебе и шепну на ухо, а ты есл",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.165"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.164",
-          "state": "Выразил сомнение в способности Наруто обойтись своей силой, затем прямо сообщил желание увидеть небо собственными глазами."
+          "seen": "s23.text.165",
+          "state": "Предложил шепнуть через решётку вместо входа, не атаковал; ожидает вопрос."
         },
         {
-          "state": "Выразил сомнение в способности Наруто обойтись своей силой, затем прямо сообщил желание увидеть небо собственными глазами."
+          "state": "Предложил шепнуть через решётку вместо входа, не атаковал; ожидает вопрос."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
         "recovery/HOT.json",
-        "s23.text.164"
+        "s23.text.165"
       ]
     },
     "kurihara_naoto": {
@@ -7026,17 +7026,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.164",
-          "state": "Сам обратился к Кураме с предложением искать иной путь вместо отъёма чакры, спросил о его желаниях."
+          "seen": "s23.text.165",
+          "state": "Возразил против открытия печати, добровольно отошёл, потребовал не скрывать решения о его жизни."
         },
         {
-          "state": "Сам обратился к Кураме с предложением искать иной путь вместо отъёма чакры, спросил о его желаниях."
+          "state": "Возразил против открытия печати, добровольно отошёл, потребовал не скрывать решения о его жизни."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.164"
+        "s23.text.165"
       ]
     },
     "neji": {
@@ -17928,13 +17928,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.164",
+        "s23.text.165",
         "s23.text.158",
         "s23.text.159",
         "s23.text.160",
         "s23.text.161",
         "s23.text.162",
-        "s23.text.163"
+        "s23.text.163",
+        "s23.text.164"
       ]
     },
     "place:a72a4d201b91eb95": {
@@ -28828,5 +28829,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2494
+  "source_turns_indexed": 2495
 }
