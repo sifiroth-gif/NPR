@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.062",
+  "cursor": "s24.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17427,9 +17427,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.062",
         "s23.text.184",
-        "s24.text.061"
+        "s24.text.061",
+        "s24.text.062"
       ]
     },
     "place:95e8c93bdac5ae81": {
@@ -18163,6 +18163,24 @@
       "projections": [],
       "sources": [
         "s02.text.053"
+      ]
+    },
+    "place:a36a6514330ea072": {
+      "aliases": [
+        "place:a36a6514330ea072",
+        "За пределами человеческого мира, Лес Чёрной Козы",
+        "За пределами человеческого мира",
+        "Лес Чёрной Козы"
+      ],
+      "facts": [],
+      "id": "place:a36a6514330ea072",
+      "kind": "place",
+      "label": "За пределами человеческого мира, Лес Чёрной Козы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.063"
       ]
     },
     "place:a3edf3f7852e6a20": {
@@ -27097,7 +27115,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -27105,13 +27123,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-30T20:22:30",
-          "excerpt": "ат. Влажная земля обрела привычную плотность, вернулись запахи леса и далёкие голоса потомства Матери. Шуб-Ниггурат опустила к нему несколько чувствительных отростков. **Мугами Шики:** — Благодарю, Шуб-Ниггурат. Мать отвела конечности. **Шуб-Ниггурат:** — Возв",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.191"
         },
         {
           "at": "0010-11-12T08:49:30",
@@ -27126,21 +27137,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.062"
+        },
+        {
+          "at": "0010-11-12T08:54:30",
+          "excerpt": "ыскать ее сам <text color=\"secondary\" size=\"xs\">Лес Чёрной Козы · местное время</text> ### Владения Шуб-Ниггурат **Мугами Шики:** — Да, разрушив тело. И нет, я не пойду к вратам. Сейчас я должен отыскать её сам. Шуб-Ниггурат медленно втянула отростки, освобожд",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.063"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.062",
-          "state": "Выслушала просьбу, не знает места Уббо-Сатлы, предложила обратиться к Йог-Сототу; открыла тропу, спросила о причине и судьбе четырёх."
+          "seen": "s24.text.063",
+          "state": "Узнала, что четверо возвращены ценой разрушения тела. Приняла отказ от врат, предложила поиск через память и старое жилище. Попросила согласие на осмотр, не касалась."
         },
         {
-          "state": "Выслушала просьбу, не знает места Уббо-Сатлы, предложила обратиться к Йог-Сототу; открыла тропу, спросила о причине и судьбе четырёх."
+          "state": "Узнала, что четверо возвращены ценой разрушения тела. Приняла отказ от врат, предложила поиск через память и старое жилище. Попросила согласие на осмотр, не касалась."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s24.text.062"
+        "s24.text.063"
       ]
     },
     "signalshchik": {
@@ -27781,7 +27799,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 127,
+      "mention_count": 128,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27789,13 +27807,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-10T01:12:00",
-          "excerpt": "Первое. Господин второй я не какое-то там существо. Просто необычный человек. Прошу вас выбирать слова. А теперь к делу. Господа первый и второй тот кто пытается развязать войну называет себя Учиха Мадара. Господин третий",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.009"
         },
         {
           "at": "0010-11-10T02:31:00",
@@ -27810,6 +27821,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.061"
+        },
+        {
+          "at": "0010-11-12T08:54:30",
+          "excerpt": "одалёку раздался влажный треск. Одна из висевших на дереве родовых оболочек раскрылась. Из неё выпало небольшое существо, которое немедленно подхватили материнские отростки. Шуб-Ниггурат освободила его дыхательные отверстия и осторожно положила среди корней. Л",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.063"
         }
       ],
       "projections": [
@@ -29568,5 +29586,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2592
+  "source_turns_indexed": 2593
 }
