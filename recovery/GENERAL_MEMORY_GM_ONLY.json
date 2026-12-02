@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.168",
+  "cursor": "s23.text.169",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3457,7 +3457,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 197,
+      "mention_count": 198,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3465,13 +3465,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:48:00",
-          "excerpt": "ьзуя Искусство Созидания Всего Сущего. Так появились девять бидзю. Оставшееся тело было заключено в Луне. Джирайя наклонился над рисунком. От прежнего скептицизма саннина практически ничего не осталось. Он внимательно следил за движениями кисти, особенно когда",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.155"
         },
         {
           "at": "0010-10-30T18:54:00",
@@ -3486,16 +3479,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.157"
+        },
+        {
+          "at": "0010-10-30T18:57:10",
+          "excerpt": "ркуляцию двух различных чакровых потоков, однако красная энергия не распространялась за пределы привычных каналов. Джирайя собирался заговорить, но Киллер Би поднял ладонь, останавливая его. Би наклонился к Наруто, внимательно осмотрел его лицо и устроился ряд",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.169"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.157",
-          "state": "Предположил связь Гэдо Мазо с оболочкой Десятихвостого; получил записку Шизунэ о продолжающемся лечении."
+          "seen": "s23.text.169",
+          "state": "Наблюдает необычно спокойное состояние Наруто при внутреннем разговоре."
+        },
+        {
+          "state": "Наблюдает необычно спокойное состояние Наруто при внутреннем разговоре."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "recovery/HOT.json",
+        "s23.text.169"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4496,13 +4501,14 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би"
+        "Киллер Би",
+        "killer_b"
       ],
       "facts": [],
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4510,13 +4516,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-10-30T18:48:00",
-          "excerpt": "Взяв кисть, он изобразил человеческую фигуру, а рядом с ней — огромное существо с десятью хвостами. **Киллер Би:** — Гьюки говорит, что Хагоромо стал первым джинчурики. Он заключил Десятихвостого в собственном теле. Рядом с человеческой фигурой появились девят",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.155"
         },
         {
           "at": "0010-10-30T18:54:00",
@@ -4531,16 +4530,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.157"
+        },
+        {
+          "at": "0010-10-30T18:57:10",
+          "excerpt": "потоков, однако красная энергия не распространялась за пределы привычных каналов. Джирайя собирался заговорить, но Киллер Би поднял ладонь, останавливая его. Би наклонился к Наруто, внимательно осмотрел его лицо и устроился рядом, положив мечи на пол. Через не",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.169"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.157",
-          "state": "Сел рядом с Наруто, готов помочь при нарушении контроля."
+          "seen": "s23.text.169",
+          "state": "Сам остановил вмешательство Джирайи, сел рядом с Наруто и наблюдает его состояние."
+        },
+        {
+          "state": "Сам остановил вмешательство Джирайи, сел рядом с Наруто и наблюдает его состояние."
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json"
+        "recovery/cast/killer_b.json",
+        "recovery/HOT.json",
+        "s23.text.169"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5325,7 +5336,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Курама",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-03-25T12:02:15",
@@ -5333,13 +5344,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.044"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "структура ворот сохранила непрерывность. Переместилось лишь присутствие Шики внутри пространства сознания. Курама резко вскинул голову. Его огромная передняя лапа опустилась возле лекаря, подняв целый каскад воды. Теперь между ними не было железа. В непосредст",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.166"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5354,21 +5358,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.168"
+        },
+        {
+          "at": "0010-10-30T18:57:10",
+          "excerpt": "пределы клетки# думаю вам есть что обсудить и лучше вам это решить без третьих лиц. Рад был видеть Курама. #выхожу из внутреннего мира наруто# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 18:57 — внутри одного мгновения</text> ### Внутренний мир На",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.169"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.168",
-          "state": "Позволил Шики кратко коснуться шерсти, вспомнил прощание Хагоромо и одиночество Наруто, признал невиновность последнего, сам позвал его подойти."
-        },
-        {
-          "state": "Позволил Шики кратко коснуться шерсти, вспомнил прощание Хагоромо и одиночество Наруто, признал невиновность последнего, сам позвал его подойти."
+          "seen": "s23.text.169",
+          "state": "Попрощался с Шики, пригласил приходить снова, остался с Наруто у закрытых ворот."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
-        "recovery/HOT.json",
-        "s23.text.168"
+        "s23.text.169"
       ]
     },
     "kurihara_naoto": {
@@ -7026,17 +7033,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.168",
-          "state": "Сидит перед воротами, поднял голову после движения хвоста; Курама позвал его."
+          "seen": "s23.text.169",
+          "state": "Добровольно остался во внутреннем пространстве с Курамой после ухода Шики; внешне сидит спокойно."
         },
         {
-          "state": "Сидит перед воротами, поднял голову после движения хвоста; Курама позвал его."
+          "state": "Добровольно остался во внутреннем пространстве с Курамой после ухода Шики; внешне сидит спокойно."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.168"
+        "s23.text.169"
       ]
     },
     "neji": {
@@ -17200,9 +17207,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.168",
         "s23.text.166",
-        "s23.text.167"
+        "s23.text.167",
+        "s23.text.168"
       ]
     },
     "place:99b31fb6440270e6": {
@@ -20541,6 +20548,24 @@
       "projections": [],
       "sources": [
         "s10.text.034"
+      ]
+    },
+    "place:ceb96c58e33395f9": {
+      "aliases": [
+        "place:ceb96c58e33395f9",
+        "Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани",
+        "Восточное побережье Страны Огня",
+        "охраняемый дом у рыбацкой пристани"
+      ],
+      "facts": [],
+      "id": "place:ceb96c58e33395f9",
+      "kind": "place",
+      "label": "Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.169"
       ]
     },
     "place:cec28ba7812d6eda": {
@@ -25191,12 +25216,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.157",
-          "state": "Сложил рисунок Гэдо Мазо, предложил сообщить Итачи."
+          "seen": "s23.text.169",
+          "state": "Освободил место вокруг Наруто, ожидает окончания разговора."
+        },
+        {
+          "state": "Освободил место вокруг Наруто, ожидает окончания разговора."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s23.text.169"
       ]
     },
     "sasuke_communication_plate": {
@@ -28849,5 +28879,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2498
+  "source_turns_indexed": 2499
 }

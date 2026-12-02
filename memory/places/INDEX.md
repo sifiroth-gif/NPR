@@ -409,6 +409,7 @@
 - Внутреннее пространство печати Наруто, у ворот Девятихвостого · `places/vnutrennee-prostranstvo-pechati-naruto-u-vorot-devyatikhvost` · 1 ход(ов), s12–s12
 - Внутреннее пространство печати Наруто, внешнее время неподвижно · `places/vnutrennee-prostranstvo-pechati-naruto-vneshnee-vremya-nepod` · 1 ход(ов), s12–s12
 - Восточная седловина у речных ущелий, северо-восточный тракт Страны Ветра · `places/vostochnaya-sedlovina-u-rechnykh-ushcheliy-severo-vostochnyy` · 1 ход(ов), s11–s11
+- Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 1 ход(ов), s23–s23
 - Восточный госпиталь, Тренировочный полигон · `places/vostochnyy-gospital-trenirovochnyy-poligon` · 1 ход(ов), s01–s01
 - Второй передовой пост Сунагакуре, каменный тракт · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt` · 1 ход(ов), s11–s11
 - Второй передовой пост Сунагакуре, каменный тракт на пути к Стране Ветра · `places/vtoroy-peredovoy-post-sunagakure-kamennyy-trakt-na-puti-k-st` · 1 ход(ов), s11–s11
