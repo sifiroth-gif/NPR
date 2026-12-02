@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.030",
+  "cursor": "s24.text.031",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2629,7 +2629,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.030",
+          "seen": "s24.text.031",
           "state": "Поставил чайник.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2641,8 +2641,7 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json",
-        "s24.text.030"
+        "recovery/HOT.json"
       ]
     },
     "hiashi": {
@@ -2923,7 +2922,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2930,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-10T02:29:00",
-          "excerpt": "аясь на своё место, он задержался возле Орочимару. Бывший ученик уже приготовился смотреть Шики прямо в глаза. **Хирузен Сарутоби:** — В таком случае и я готов. Хаширама положил ладони на колени. В отличие от остальных, он никогда прежде не сталкивался с необх",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.027"
         },
         {
           "at": "0010-11-10T02:31:00",
@@ -2952,11 +2944,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.030"
+        },
+        {
+          "at": "0010-11-10T02:40:00",
+          "excerpt": "новение проступила усталость наставника, обнаружившего у своего воспитанника очередную старую привычку. **Хирузен Сарутоби:** — Некоторые вещи, как я погляжу, совершенно не изменились. Орочимару пропустил замечание мимо ушей и вышел из кухни. За дверью послыша",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.031"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.030",
+          "seen": "s24.text.031",
           "state": "Попросил включить собственную ответственность в список вопросов."
         },
         {
@@ -2965,8 +2964,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.030"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -6746,7 +6744,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.030",
+          "seen": "s24.text.031",
           "state": "Начал письмо Наруто, не отправил.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6759,8 +6757,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.030"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -7450,7 +7447,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 350,
+      "mention_count": 351,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7458,13 +7455,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:31:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:31</text> ### Страна Рек. Лаборатория Орочимару. Кухня Шики медленно выдохнул. Пальцы легли на край стола. Чёрные древовидные линии на кистях и предплечьях словно углубились, проступили резче, как е",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.028"
         },
         {
           "at": "0010-11-10T02:33:00",
@@ -7479,21 +7469,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.030"
+        },
+        {
+          "at": "0010-11-10T02:40:00",
+          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:40</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — А вы всё собираете мои образцы. Кровь у вас была, ноготь, теперь салфетки. Да несите пробирку, я вам дам кровь. Вот только о",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.031"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.030",
-          "state": "Предложил безопасно убрать салфетку после Шики и отдых до прибытия братьев; оценил внешние признаки, без лечения."
+          "seen": "s24.text.031",
+          "state": "Принёс пустую пробирку по просьбе Шики; не берёт кровь самовольно. Предложил исследовать устойчивость организма и свойства отделённой ткани."
         },
         {
-          "state": "Предложил безопасно убрать салфетку после Шики и отдых до прибытия братьев; оценил внешние признаки, без лечения."
+          "state": "Принёс пустую пробирку по просьбе Шики; не берёт кровь самовольно. Предложил исследовать устойчивость организма и свойства отделённой ткани."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.030"
+        "s24.text.031"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -14634,7 +14631,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.030",
+        "s24.text.031",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
@@ -14653,7 +14650,8 @@
         "s24.text.026",
         "s24.text.027",
         "s24.text.028",
-        "s24.text.029"
+        "s24.text.029",
+        "s24.text.030"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -28186,7 +28184,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28194,13 +28192,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-10T02:16:00",
-          "excerpt": "икации Данзо, с другой — вопросы, пока остававшиеся без ответа. Он отдельно отметил происхождение глаз Учиха. **Тобирама Сенджу:** — Орочимару, изложи письменно то, что делал лично. Мне понадобится твоё свидетельство при разговоре с Данзо. Предположения оставь",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.025"
         },
         {
           "at": "0010-11-10T02:29:00",
@@ -28215,24 +28206,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.028"
+        },
+        {
+          "at": "0010-11-10T02:40:00",
+          "excerpt": "едоставить собственную кровь приобрело для него особый смысл. Он перевёл внимание на испачканную салфетку. **Тобирама Сенджу:** — Полагаю, получение образца твоих тканей совершенно не равнозначно получению твоих способностей. Минато отложил письмо и придвинул ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.031"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.030",
-          "state": "Самостоятельно составил вопросы к Итачи о Данзо, руководстве Конохи и гибели Учиха; добавил Хирузена по его просьбе. Свидетельство Орочимару убрано во внутренний карман.",
+          "seen": "s24.text.031",
+          "state": "Предположил различие между обладанием образцом и приобретением способностей.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Самостоятельно составил вопросы к Итачи о Данзо, руководстве Конохи и гибели Учиха; добавил Хирузена по его просьбе. Свидетельство Орочимару убрано во внутренний карман.",
+          "state": "Предположил различие между обладанием образцом и приобретением способностей.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.030"
+        "s24.text.031"
       ]
     },
     "treprostinil_order_s20": {
@@ -29372,5 +29370,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2560
+  "source_turns_indexed": 2561
 }
