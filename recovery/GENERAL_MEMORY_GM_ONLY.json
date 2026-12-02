@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.176",
+  "cursor": "s23.text.177",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.176:0": {
-      "aliases": [
-        "canon:s23.text.176:0",
-        "s23.176: по прямому уточнению игрока сохраняется произнесённое Орочимару в 174 название Чёрный Генезис; отменяется реткон 175. Названный Орочимару источник — Сирамэ, разговор 29 ок"
-      ],
-      "facts": [],
-      "id": "canon:s23.text.176:0",
-      "kind": "canon",
-      "label": "s23.176: по прямому уточнению игрока сохраняется произнесённое Орочимару в 174 название Чёрный Генезис; отменяется реткон 175. Названный Орочимару источник — Сирамэ, разговор 29 ок",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.176"
       ]
     },
     "captive_guard": {
@@ -3166,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 309,
+      "mention_count": 310,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3174,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:28:00",
-          "excerpt": "для неполного возрождения Десятихвостого могут оказаться достаточными даже фрагменты чакры каждого бидзю. Итачи положил кисть рядом с раскрытым свитком Эдо Тэнсэй. Его внимание переместилось с рисунка статуи на записанные Саске имена двух шиноби Облака. **Муга",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.174"
         },
         {
           "at": "0010-10-30T19:29:00",
@@ -3195,22 +3172,30 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.176"
+        },
+        {
+          "at": "0010-10-30T19:32:00",
+          "excerpt": "инул от Самэхады исписанный лист. Живой меч повернулся вслед за движением его руки, но Кисамэ удержал рукоять. Итачи тем временем рассматривал нарисованных Орочимару девятерых бидзю. На бумаге они оставались простыми окружностями, лишёнными индивидуальных особ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.177"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.176",
-          "state": "Продолжит изучать отмену Эдо Тэнсэй."
+          "seen": "s23.text.177",
+          "state": "Сопоставил зависимость созданий с тем, что бидзю пережили Хагоромо."
         },
         {
-          "state": "Продолжит изучать отмену Эдо Тэнсэй."
+          "state": "Сопоставил зависимость созданий с тем, что бидзю пережили Хагоромо."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.177"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -4857,7 +4842,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -4865,13 +4850,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-05-20T19:02:00",
-          "excerpt": "становился у калитки. Он сверил номер на деревянной табличке и указал на соседнее строение, где жил смотритель. **Шиноби Тумана:** — Завтра в половине десятого за вами придут. До этого времени можете располагать собой. Он поклонился и ушёл. В окнах гостевого д",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.159"
         },
         {
           "at": "0010-05-23T18:26:00",
@@ -4886,6 +4864,13 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.069"
+        },
+        {
+          "at": "0010-10-30T19:32:00",
+          "excerpt": "е Самэхаду. Меч отозвался движением чешуек под бинтами. Несколько острых выступов прорвали ткань, и бывший шиноби Тумана привычным движением пригладил их ладонью. **Кисамэ:** — Моя красавица тоже питается чакрой. Причём предпочитает выбирать себе пищу самостоя",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.177"
         }
       ],
       "projections": [
@@ -5200,17 +5185,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.176",
-          "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
+          "seen": "s23.text.177",
+          "state": "Сравнил питание созданий с Самэхадой, спросил о возможности выбора чужой чакры."
         },
         {
-          "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
+          "state": "Сравнил питание созданий с Самэхадой, спросил о возможности выбора чужой чакры."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.176"
+        "s23.text.177"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7277,7 +7262,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 307,
+      "mention_count": 308,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7285,13 +7270,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:28:00",
-          "excerpt": "# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:28</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Десятихвостый. Гэдо Мазо — его тело. Орочимару перестал улыбаться. **Мугами Шики:** — Восьмихвостого зовут Гьюки. Именно он рассказ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.174"
         },
         {
           "at": "0010-10-30T19:29:00",
@@ -7306,21 +7284,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.176"
+        },
+        {
+          "at": "0010-10-30T19:32:00",
+          "excerpt": "е <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:32</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Да уж. Ну что ж, я и правда могу в каком-то смысле оживить чакру, и она будет отдельным существом, пока я питаю её. Орочимару медле",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.177"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.176",
-          "state": "Назвал Сирамэ источником знания о Чёрном Генезисе, механизм не знает."
+          "seen": "s23.text.177",
+          "state": "Заинтересован в зависимости существ Генезиса от создателя."
         },
         {
-          "state": "Назвал Сирамэ источником знания о Чёрном Генезисе, механизм не знает."
+          "state": "Заинтересован в зависимости существ Генезиса от создателя."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.176"
+        "s23.text.177"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8555,10 +8540,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.176",
+        "s23.text.177",
         "s23.text.173",
         "s23.text.174",
-        "s23.text.175"
+        "s23.text.175",
+        "s23.text.176"
       ]
     },
     "place:11014cbdb7475554": {
@@ -25271,7 +25257,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.176",
+          "seen": "s23.text.177",
           "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
@@ -25280,8 +25266,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.176"
+        "recovery/HOT.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -28934,5 +28919,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2506
+  "source_turns_indexed": 2507
 }
