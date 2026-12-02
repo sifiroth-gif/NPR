@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.138",
+  "cursor": "s24.text.139",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 80,
+      "mention_count": 81,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-18T16:42:00",
-          "excerpt": "о секунд она смотрела на него, ещё оставаясь в объятиях, а затем на её лице появилась широкая улыбка. **Карин Узумаки:** — Ах, вот как! Она засмеялась и спрятала лицо у него на груди. Её руки вновь сомкнулись за спиной Шики, уже без той осторожности, с которой",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.136"
         },
         {
           "at": "0010-11-18T17:55:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.138"
+        },
+        {
+          "at": "0010-11-19T06:30:00",
+          "excerpt": "тетради. На завтра Карин оставила на столе учебник общей психологии и чистый лист для письма Сэйне. **Карин Узумаки:** — Попробую ещё раз с ней договориться. Не сидеть же мне без дела, пока тебя нет. За окнами давно стояла ночь. Стёкла остыли, и в нижних углах",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.139"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.138",
-          "state": "Добровольно согласилась, чтобы Шики остался сегодня с ней, попросила разбудить перед утренним уходом."
+          "seen": "s24.text.139",
+          "state": "Провела с Шики вечер и ночь, уснула в его объятиях. Утром спит рядом; намерена вновь связаться с Сэйной для согласования занятий."
         },
         {
-          "state": "Добровольно согласилась, чтобы Шики остался сегодня с ней, попросила разбудить перед утренним уходом."
+          "state": "Провела с Шики вечер и ночь, уснула в его объятиях. Утром спит рядом; намерена вновь связаться с Сэйной для согласования занятий."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.138"
+        "s24.text.139"
       ]
     },
     "kase": {
@@ -18246,8 +18246,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.138",
-        "s24.text.137"
+        "s24.text.137",
+        "s24.text.138"
       ]
     },
     "place:9fa8a1cb84b2434d": {
@@ -21695,6 +21695,25 @@
       "projections": [],
       "sources": [
         "s01.text.040"
+      ]
+    },
+    "place:d2e99f1e83f08089": {
+      "aliases": [
+        "place:d2e99f1e83f08089",
+        "Страна Рек, дом братьев Учиха, спальня Карин",
+        "Страна Рек",
+        "дом братьев Учиха",
+        "спальня Карин"
+      ],
+      "facts": [],
+      "id": "place:d2e99f1e83f08089",
+      "kind": "place",
+      "label": "Страна Рек, дом братьев Учиха, спальня Карин",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.139"
       ]
     },
     "place:d348aff8634e9e6c": {
@@ -30035,5 +30054,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2665
+  "source_turns_indexed": 2666
 }

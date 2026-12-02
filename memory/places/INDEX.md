@@ -21,8 +21,8 @@
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
+- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 25 ход(ов), s24–s24
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
-- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 24 ход(ов), s24–s24
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 23 ход(ов), s19–s24
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
