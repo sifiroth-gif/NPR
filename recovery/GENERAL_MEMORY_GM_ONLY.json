@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.118",
+  "cursor": "s24.text.119",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-17T10:06:00",
-          "excerpt": "а к себе тетрадь. От сушёных яблок она отодвинула её подальше, чтобы случайно не испачкать страницы. **Карин Узумаки:** — Не просто чувствовать чакру человека, а определять состояние его органов? Она раскрыла свои записи наблюдений за Итачи. Среди знакомых Шик",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.116"
         },
         {
           "at": "0010-11-17T10:10:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.118"
+        },
+        {
+          "at": "0010-11-17T10:24:00",
+          "excerpt": "сколько увесистых связок. Второй переход Хирайшина вернул его в дом братьев. Карин поднялась из кресла. **Карин Узумаки:** — Ого. Она поспешно освободила стол, переставив чайник и чашки на подоконник. По мере того как перед ней появлялись книги, выражение её л",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.119"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.118",
-          "state": "Подтвердила интерес к внутренним болезням, хочет изучить основы нейрофизиологии, подготовила графу для учебников, намерена сама согласовать занятия с Сэйной."
+          "seen": "s24.text.119",
+          "state": "Получила учебную библиотеку и старые конспекты Шики, обещала сохранить, выбрала биоэтику для первого чтения."
         },
         {
-          "state": "Подтвердила интерес к внутренним болезням, хочет изучить основы нейрофизиологии, подготовила графу для учебников, намерена сама согласовать занятия с Сэйной."
+          "state": "Получила учебную библиотеку и старые конспекты Шики, обещала сохранить, выбрала биоэтику для первого чтения."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.118"
+        "s24.text.119"
       ]
     },
     "kase": {
@@ -11537,7 +11537,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.118",
+        "s24.text.119",
         "s24.text.108",
         "s24.text.109",
         "s24.text.110",
@@ -11547,7 +11547,8 @@
         "s24.text.114",
         "s24.text.115",
         "s24.text.116",
-        "s24.text.117"
+        "s24.text.117",
+        "s24.text.118"
       ]
     },
     "place:3f1957698ff821c8": {
@@ -26604,6 +26605,21 @@
         "s15.text.070"
       ]
     },
+    "shiki_educational_library": {
+      "aliases": [
+        "shiki educational library"
+      ],
+      "facts": [],
+      "id": "shiki_educational_library",
+      "kind": "item",
+      "label": "shiki educational library",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.119"
+      ]
+    },
     "shiki_kakashi_coin_s19": {
       "aliases": [
         "shiki kakashi coin s19",
@@ -27139,7 +27155,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 324,
+      "mention_count": 325,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27147,13 +27163,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-17T09:48:00",
-          "excerpt": "ие девушки; прежнее напряжение в её плечах постепенно исчезло. На веранде Коюки негромко о чём-то спрашивала Сирамэ. Старшая змея ответила, и обе снова притихли. Карин на мгновение повернула голову к двери, затем вернулась к разговору. **Карин Узумаки:** — А з",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.114"
         },
         {
           "at": "0010-11-17T10:06:00",
@@ -27168,6 +27177,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.117"
+        },
+        {
+          "at": "0010-11-17T10:24:00",
+          "excerpt": "выцвели. Карин отложила её отдельно. Коюки вытянулась вдоль края стола, пытаясь рассмотреть высокую стопку книг. Сирамэ наблюдала за ней с порога. Среди медицинских трудов Карин обнаружила книги по психологии. Она прочитала названия, открыла учебник по биоэтик",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.119"
         }
       ],
       "projections": [
@@ -29172,14 +29188,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 312,
+      "mention_count": 313,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29187,13 +29202,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-17T10:03:00",
-          "excerpt": "гакуре, ни к недавнему признанию. Некоторое время они просто сидели за столом. С веранды показалась голова Коюки. Маленькая змея с интересом посмотрела на тарелку, но, обнаружив, что на ней только яблоки, вновь скрылась за дверью. Карин проводила её взглядом. ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.115"
         },
         {
           "at": "0010-11-17T10:10:00",
@@ -29208,11 +29216,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.118"
+        },
+        {
+          "at": "0010-11-17T10:24:00",
+          "excerpt": "ами сохранились следы многолетнего использования, и кое-где чернила заметно выцвели. Карин отложила её отдельно. Коюки вытянулась вдоль края стола, пытаясь рассмотреть высокую стопку книг. Сирамэ наблюдала за ней с порога. Среди медицинских трудов Карин обнару",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.119"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.118",
+          "seen": "s24.text.119",
           "state": "Вернулась в медицинскую комнату, расположилась рядом с Карин."
         },
         {
@@ -29221,8 +29236,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s24.text.118"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -29935,5 +29949,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2645
+  "source_turns_indexed": 2646
 }
