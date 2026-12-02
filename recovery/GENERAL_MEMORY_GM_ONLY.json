@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.199",
+  "cursor": "s23.text.200",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7297,7 +7297,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 319,
+      "mention_count": 320,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7305,13 +7305,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-31T00:12:00",
-          "excerpt": "Прощай Синигами искусство темных богов: падение в бездну #в убежище Орочимару# <text color=\"secondary\" size=\"xs\">Владения Шинигами</text> **Мугами Шики:** — Прощай, Шинигами. Искусство тёмных богов: Падение в бездну. Бесцветная поверхность под но",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.197"
         },
         {
           "at": "0010-10-31T00:13:00",
@@ -7326,21 +7319,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.199"
+        },
+        {
+          "at": "0010-10-31T00:19:00",
+          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:19</text> ### Лаборатория Орочимару **Мугами Шики:** — Ага. У вас же есть генетические материалы Хокагэ? **Орочимару:** — Всех четверых. Саннин направился в смежное помещение, отделённое ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.200"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.199",
-          "state": "Прервал исследование обратной формулы, выразил сомнение в прежнем подходе к преодолению смерти, предложил содействовать созданию тел."
+          "seen": "s23.text.200",
+          "state": "Извлёк четыре исходных подписанных образца Хокагэ, разрешил Шики использовать их; ожидает его метода создания тел."
         },
         {
-          "state": "Прервал исследование обратной формулы, выразил сомнение в прежнем подходе к преодолению смерти, предложил содействовать созданию тел."
+          "state": "Извлёк четыре исходных подписанных образца Хокагэ, разрешил Шики использовать их; ожидает его метода создания тел."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.199"
+        "s23.text.200"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14142,7 +14142,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.199",
+        "s23.text.200",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14150,7 +14150,8 @@
         "s23.text.182",
         "s23.text.183",
         "s23.text.197",
-        "s23.text.198"
+        "s23.text.198",
+        "s23.text.199"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -28585,7 +28586,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 73,
+      "mention_count": 74,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -28593,13 +28594,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-04T09:49:00",
-          "excerpt": "ь к Йигу. **Шуб-Ниггурат:** — Почему с тобой только один детёныш? У тебя ведь был целый народ. Йиг рассказал о Хранилище, даре Нуга и спасении Сехета. Пока он говорил, Мать осторожно исследовала тело внука. Её чувствительные отростки задерживались возле участк",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.039"
         },
         {
           "at": "0010-10-05T14:24:00",
@@ -28614,6 +28608,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.183"
+        },
+        {
+          "at": "0010-10-31T00:19:00",
+          "excerpt": "правился в смежное помещение, отделённое от лаборатории тяжёлой металлической дверью. За ней находилось хранилище биологических материалов. Здесь поддерживалась низкая температура. Вдоль стен располагались многочисленные ячейки с индивидуальными печатями сохра",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.200"
         }
       ],
       "projections": [
@@ -29108,5 +29109,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2529
+  "source_turns_indexed": 2530
 }
