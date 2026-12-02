@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.023: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s24.text.022: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
 - s24.text.021: Тобирама Сенджу (`npc/tobirama`), Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Орочимару (`npc/orochimaru`), план сюжета
 - s24.text.020: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.166: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`)
 - s23.text.165: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`)
 - s23.text.164: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`)
-- s23.text.163: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`)
