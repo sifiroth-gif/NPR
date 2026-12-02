@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.004",
+  "cursor": "s24.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2587,6 +2587,50 @@
         "recovery/cast/haru_rivers_father_s20.json"
       ]
     },
+    "hashirama": {
+      "aliases": [
+        "hashirama",
+        "Хаширама Сенджу"
+      ],
+      "facts": [],
+      "id": "hashirama",
+      "kind": "npc",
+      "label": "Хаширама Сенджу",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0010-10-31T00:20:00",
+          "excerpt": "ное движение воды по трубам охлаждения. На металлическом подносе лежали четыре подписанных контейнера. Хаширама Сенджу. Тобирама Сенджу. Хирузен Сарутоби. Минато Намикадзе. Четыре человека, чьи лица были высечены в скале над Конохой, чьи решения определили суд",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.001"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "Не трогайте кровь! В лаборатории наступила тишина. <text color=\"secondary\" size=\"xs\">7 ноября 1287 года · 00:45</text> Хаширама открыл глаза первым. Он глубоко вдохнул, приподнял руку и долго рассматривал собственную ладонь. **Хаширама Сенджу:** — Живой?.. На ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s24.text.005",
+          "state": "Воскрес; осмотрел руку, спросил о Шики.",
+          "voice": "Открытая, внимательная речь.",
+          "wants": "Понять произошедшее и судьбу Конохи."
+        },
+        {
+          "state": "Воскрес; осмотрел руку, спросил о Шики.",
+          "wants": "Понять произошедшее и судьбу Конохи."
+        }
+      ],
+      "sources": [
+        "recovery/cast/hashirama.json",
+        "recovery/HOT.json",
+        "s24.text.005"
+      ]
+    },
     "hiashi": {
       "aliases": [
         "hiashi",
@@ -2865,7 +2909,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2873,13 +2917,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0001-07-07T08:49:00",
-          "excerpt": "сагакуре. Из троих лишь двое продолжали экзамен. Он ничего не сказал. --- ## 09:38. Жеребьёвка заключительного этапа Хаятэ объявил, что предварительные поединки завершены. Двенадцать участников продолжали борьбу за звание тюнина. На галерею вышел Хирузен Сарут",
-          "source": "archive/session-001-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s01.text.106"
         },
         {
           "at": "0001-08-07T13:20:00",
@@ -2894,11 +2931,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "кры. Второй Хокагэ осмотрел помещение, присутствующих и существо среди постепенно опадающих отростков. **Тобирама Сенджу:** — Брат. Не двигайся. Сначала выясним, где мы. Хирузен повернул голову. Его взгляд остановился на Орочимару. **Хирузен Сарутоби:** — Ты… ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
-      "projections": [],
+      "projections": [
+        {
+          "seen": "s24.text.005",
+          "state": "Воскрес; узнал Орочимару и Шики, которого видел у Шинигами."
+        },
+        {
+          "state": "Воскрес; узнал Орочимару и Шики, которого видел у Шинигами."
+        }
+      ],
       "sources": [
-        "recovery/cast/hiruzen.json"
+        "recovery/cast/hiruzen.json",
+        "recovery/HOT.json",
+        "s24.text.005"
       ]
     },
     "hisato_shrine_s20": {
@@ -2966,11 +3020,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s23.text.200"
+          "turn": "s24.text.005"
         }
       ],
       "sources": [
-        "s23.text.200"
+        "s24.text.005"
       ]
     },
     "hokage_genetic_sample_hiruzen_s23": {
@@ -2988,11 +3042,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s23.text.200"
+          "turn": "s24.text.005"
         }
       ],
       "sources": [
-        "s23.text.200"
+        "s24.text.005"
       ]
     },
     "hokage_genetic_sample_minato_s23": {
@@ -3032,11 +3086,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s23.text.200"
+          "turn": "s24.text.005"
         }
       ],
       "sources": [
-        "s23.text.200"
+        "s24.text.005"
       ]
     },
     "hoshina_ken": {
@@ -5238,7 +5292,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5246,13 +5300,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-07-16T18:25:00",
-          "excerpt": "аара:** — Нападение отбито. Джинчурики жив. Нападавшему удалось скрыться. Согласно сообщению Кумогакурэ, это был Кисамэ Хошигаки, бывший Мечник Тумана. Кадзекагэ ненадолго прервался. **Гаара:** — Твоё предупреждение позволило Облаку заранее усилить охрану. Под",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.087"
         },
         {
           "at": "0010-10-28T09:12:00",
@@ -5267,21 +5314,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.004"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "ем за кровообращением, дыханием и состоянием формирующихся тел. Кисамэ принёс воду и дополнительное снаряжение. Восстановив часть собственного резерва, он вновь предоставил чакру через Самэхаду. **Кисамэ Хошигаки:** — Знаете, после всего этого мне будет сложно",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.004",
-          "state": "Добровольно отдал часть запаса через Самэхаду; остался в лаборатории; Итачи и Саске ушли на разведку вдвоём."
+          "seen": "s24.text.005",
+          "state": "Помог дополнительной чакрой через Самэхаду, освободил проход."
         },
         {
-          "state": "Добровольно отдал часть запаса через Самэхаду; остался в лаборатории; Итачи и Саске ушли на разведку вдвоём."
+          "state": "Помог дополнительной чакрой через Самэхаду, освободил проход."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s24.text.004"
+        "s24.text.005"
       ]
     },
     "konan": {
@@ -5433,12 +5487,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.171",
+          "seen": "s24.text.005",
           "state": "По рассказу Наруто согласился на ежедневные разговоры, пока не даёт силу."
         }
       ],
       "sources": [
-        "recovery/cast/kurama.json"
+        "recovery/cast/kurama.json",
+        "s24.text.005"
       ]
     },
     "kurihara_naoto": {
@@ -6649,7 +6704,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6657,13 +6712,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-10-31T00:20:00",
-          "excerpt": "еском подносе лежали четыре подписанных контейнера. Хаширама Сенджу. Тобирама Сенджу. Хирузен Сарутоби. Минато Намикадзе. Четыре человека, чьи лица были высечены в скале над Конохой, чьи решения определили судьбы нескольких поколений шиноби. От их земного суще",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.001"
         },
         {
           "at": "0010-10-31T00:43:00",
@@ -6678,26 +6726,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.004"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "посмотрел на кровь, стекавшую из-под маски Шики. Затем перевёл взгляд на три оставшихся контейнера. **Минато Намикадзе:** — Кто ещё? **Орочимару:** — Все ваши предшественники. Четвёртый медленно опустил ноги с операционного стола. **Минато Намикадзе:** — Орочи",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.004",
-          "state": "Воскрес в собственном вновь сформированном живом теле, дышит, говорит, часть Курамы остаётся запечатанной. Спросил о Наруто.",
+          "seen": "s24.text.005",
+          "state": "Узнал от Орочимару о Наруто, Акацуки и Кабуто. Отдал чакру; по его словам, Инь-Курама добровольно дал часть силы без снятия печати. Отложил вопросы из-за состояния Шики.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Воскрес в собственном вновь сформированном живом теле, дышит, говорит, часть Курамы остаётся запечатанной. Спросил о Наруто.",
+          "state": "Узнал от Орочимару о Наруто, Акацуки и Кабуто. Отдал чакру; по его словам, Инь-Курама добровольно дал часть силы без снятия печати. Отложил вопросы из-за состояния Шики.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s24.text.004"
+        "s24.text.005"
       ]
     },
     "missing_guard": {
@@ -7387,7 +7442,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 324,
+      "mention_count": 325,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7395,13 +7450,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-31T00:28:00",
-          "excerpt": "=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:28</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Мы начнём с Четвёртого, в нём кусок Девятихвостого. А дальше будет видно. Если сможете меня подключить к источнику чакры, может, сп",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.002"
         },
         {
           "at": "0010-10-31T00:43:00",
@@ -7416,21 +7464,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.004"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "or=\"secondary\" size=\"xs\">Понедельник, 1 ноября 1287 года · 00:45</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Четвёртый, я всё объясню, только чуть позже. Через шесть дней. И, господа, боюсь, понадобится ещё источник. Минато посмотрел на кро",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.004",
-          "state": "Помог подпиткой, принял Минато на стол, поражён его пробуждением."
+          "seen": "s24.text.005",
+          "state": "Наблюдал процедуру, помогал отделять тела. Встретился с живым Хирузеном."
         },
         {
-          "state": "Помог подпиткой, принял Минато на стол, поражён его пробуждением."
+          "state": "Наблюдал процедуру, помогал отделять тела. Встретился с живым Хирузеном."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.004"
+        "s24.text.005"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14211,7 +14266,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.004",
+        "s24.text.005",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14224,7 +14279,8 @@
         "s23.text.200",
         "s24.text.001",
         "s24.text.002",
-        "s24.text.003"
+        "s24.text.003",
+        "s24.text.004"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -26395,7 +26451,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26403,13 +26459,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-31T00:12:00",
-          "excerpt": "тво темных богов: падение в бездну #в убежище Орочимару# <text color=\"secondary\" size=\"xs\">Владения Шинигами</text> **Мугами Шики:** — Прощай, Шинигами. Искусство тёмных богов: Падение в бездну. Бесцветная поверхность под ногами раскрылась. Пространство сверну",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.197"
         },
         {
           "at": "0010-10-31T00:13:00",
@@ -26424,6 +26473,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.199"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "вился на Орочимару. **Хирузен Сарутоби:** — Ты… Саннин медленно склонил голову. **Орочимару:** — Давно не виделись, сэнсэй. Хирузен перевёл взгляд на Шики. Его лицо изменилось — он узнал того, кого уже видел при освобождении из владений Шинигами. Хаширама осто",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
       "projections": [
@@ -27455,7 +27511,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 122,
+      "mention_count": 123,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27463,13 +27519,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-30T20:20:00",
-          "excerpt": ", окружённая фиолетовым барьером. Старый Хирузен удерживал Орочимару, а за его спиной возвышалось бледное существо. Его длинные волосы оставались неподвижными, несмотря на движение воздуха. Из раскрытого рта выступала рукоять клинка. Но Сангэнган обнаруживал н",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.190"
         },
         {
           "at": "0010-10-30T20:22:30",
@@ -27484,6 +27533,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.004"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "уку и долго рассматривал собственную ладонь. **Хаширама Сенджу:** — Живой?.. На соседнем столе резко выпрямился Тобирама. Сангэнган различил мгновенное перераспределение его чакры. Второй Хокагэ осмотрел помещение, присутствующих и существо среди постепенно оп",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
         }
       ],
       "projections": [
@@ -28029,6 +28085,57 @@
       ],
       "sources": [
         "recovery/cast/tikhiy_porog_seller.json"
+      ]
+    },
+    "tobirama": {
+      "aliases": [
+        "tobirama",
+        "Тобирама Сенджу"
+      ],
+      "facts": [],
+      "id": "tobirama",
+      "kind": "npc",
+      "label": "Тобирама Сенджу",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0010-10-31T00:19:00",
+          "excerpt": "открыл несколько ячеек. На металлическом подносе оказались четыре контейнера. **Орочимару:** — Хаширама и Тобирама Сенджу. Остатки исходного материала, который я использовал для Эдо Тэнсэй. Минато Намикадзе — образец, полученный при подготовке того же призыва.",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.200"
+        },
+        {
+          "at": "0010-10-31T00:20:00",
+          "excerpt": "по трубам охлаждения. На металлическом подносе лежали четыре подписанных контейнера. Хаширама Сенджу. Тобирама Сенджу. Хирузен Сарутоби. Минато Намикадзе. Четыре человека, чьи лица были высечены в скале над Конохой, чьи решения определили судьбы нескольких пок",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.001"
+        },
+        {
+          "at": "0010-11-07T00:45:00",
+          "excerpt": "аширама Сенджу:** — Живой?.. На соседнем столе резко выпрямился Тобирама. Сангэнган различил мгновенное перераспределение его чакры. Второй Хокагэ осмотрел помещение, присутствующих и существо среди постепенно опадающих отростков. **Тобирама Сенджу:** — Брат. ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.005"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s24.text.005",
+          "state": "Воскрес; насторожен, готов к защите, остановил брата.",
+          "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Воскрес; насторожен, готов к защите, остановил брата.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        }
+      ],
+      "sources": [
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json",
+        "s24.text.005"
       ]
     },
     "treprostinil_order_s20": {
@@ -29133,14 +29240,14 @@
     },
     {
       "from": "hokage_genetic_sample_hashirama_s23",
-      "source": "s23.text.200",
+      "source": "s24.text.005",
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
     },
     {
       "from": "hokage_genetic_sample_tobirama_s23",
-      "source": "s23.text.200",
+      "source": "s24.text.005",
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
@@ -29154,12 +29261,12 @@
     },
     {
       "from": "hokage_genetic_sample_hiruzen_s23",
-      "source": "s23.text.200",
+      "source": "s24.text.005",
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2534
+  "source_turns_indexed": 2535
 }

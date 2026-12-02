@@ -1,20 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s24.text.004",
- "fold_errors": [
-  "recovery/TURN.json: d.body_status: ID → mode (dead/exceptional/ordinary), reason, optional source"
- ],
+ "cursor": "s24.text.005",
+ "fold_errors": [],
  "checks": [
-  {
-   "turn": "s24.text.002",
-   "kind": "cognition",
-   "text": "orochimaru: stimulus не найден в сыгранной сцене"
-  },
-  {
-   "turn": "s24.text.002",
-   "kind": "cognition",
-   "text": "orochimaru: эмоция/реакция не подтверждена видимой репликой или поступком"
-  },
   {
    "turn": "s24.text.003",
    "kind": "write",
@@ -22,23 +10,46 @@
   },
   {
    "turn": "s24.text.004",
-   "kind": "cognition",
-   "text": "kisame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s24.text.004",
-   "kind": "cognition",
-   "text": "minato: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s24.text.004",
-   "kind": "cognition",
-   "text": "orochimaru: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s24.text.004",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 4396 знаков (норма до 4000); крупнее всего: cast 1848, scene 626, truth 394."
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "cognition",
+   "text": "kisame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s24.text.004"
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "cognition",
+   "text": "minato: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s24.text.004"
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "cognition",
+   "text": "orochimaru: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s24.text.004"
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "intent",
+   "text": "план naruto_dialogue: «Продолжать разговоры и наблюдать за тренировками Наруто» — ожидание, а не шаг. Что он делает сам, пока ждёт: давит, ищет, торгуется, ошибается?"
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "look",
+   "text": "внешность Шики описана 2 раза (сосуды, волосы). Ужас — в чужом поступке и последствии, а не в облике"
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "acquaint",
+   "text": "Виденное не удивляет заново: Орочимару уже видел «Отростки Немеры» (s09.text.062). Реакция — от этой памяти: узнал, сравнил, насторожился, — не открытие."
+  },
+  {
+   "turn": "s24.text.005",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 5340 знаков (норма до 4000); крупнее всего: cast 1876, scene 559, body_status 516."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
