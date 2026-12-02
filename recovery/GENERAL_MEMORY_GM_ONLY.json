@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.180",
+  "cursor": "s23.text.181",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 313,
+      "mention_count": 314,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:35:00",
-          "excerpt": "у него особого удивления. **Саске:** — Пока мы обсуждаем создание жизни, Кабуто собирает армию мертвецов. Итачи поддержал брата коротким кивком. Орочимару с некоторой неохотой отложил исследовательские записи. Его взгляд ещё раз задержался на Шики, однако прод",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.178"
         },
         {
           "at": "0010-10-30T19:38:00",
@@ -3179,15 +3172,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.180"
+        },
+        {
+          "at": "0010-10-30T19:43:00",
+          "excerpt": "вал собственной жизнью, лишив меня возможности использовать руки. Саске приблизился к изображению Шинигами. Итачи остался сидеть, однако перевёл всё внимание на саннина. Кисамэ убрал Самэхаду от стола, словно освобождая место для чего-то более существенного, ч",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.181"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.180",
-          "state": "Выразил собственное желание получить ответы Третьего Хокагэ."
+          "seen": "s23.text.181",
+          "state": "Спросил, не освободило ли майское восстановление Орочимару запечатанные души."
         },
         {
-          "state": "Выразил собственное желание получить ответы Третьего Хокагэ."
+          "state": "Спросил, не освободило ли майское восстановление Орочимару запечатанные души."
         }
       ],
       "sources": [
@@ -3195,7 +3195,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.180"
+        "s23.text.181"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5185,7 +5185,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.180",
+          "seen": "s23.text.181",
           "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
         },
         {
@@ -5194,7 +5194,8 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.181"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7261,7 +7262,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 311,
+      "mention_count": 312,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7269,13 +7270,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:35:00",
-          "excerpt": "а <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:35</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Во время тренировок у одного получилось поглощать чужую чакру и продлевать себе жизнь. Но разум существ — тут вопросы. Они создаютс",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.178"
         },
         {
           "at": "0010-10-30T19:38:00",
@@ -7290,21 +7284,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.180"
+        },
+        {
+          "at": "0010-10-30T19:43:00",
+          "excerpt": "? <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:43</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — А Четвёртый — о человеке в маске. Но что не так с доступностью душ? Орочимару перевернул несколько страниц тетради. Между ними обна",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.181"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.180",
-          "state": "Показал исследовательскую тетрадь, уточняет намерение Шики поговорить с умершими."
+          "seen": "s23.text.181",
+          "state": "Раскрыл прежний опыт Шики Фудзин и неиспытанные поиски обращения печати; интересуется взглядом Шики на Шинигами."
         },
         {
-          "state": "Показал исследовательскую тетрадь, уточняет намерение Шики поговорить с умершими."
+          "state": "Раскрыл прежний опыт Шики Фудзин и неиспытанные поиски обращения печати; интересуется взглядом Шики на Шинигами."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.180"
+        "s23.text.181"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14083,9 +14084,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.180",
+        "s23.text.181",
         "s23.text.178",
-        "s23.text.179"
+        "s23.text.179",
+        "s23.text.180"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -25276,7 +25278,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.180",
+          "seen": "s23.text.181",
           "state": "Предложил расспросить первых трёх Хокагэ о Мадаре и клане."
         },
         {
@@ -25286,7 +25288,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.180"
+        "s23.text.181"
       ]
     },
     "sasuke_communication_plate": {
@@ -27233,7 +27235,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 116,
+      "mention_count": 117,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27241,13 +27243,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-30T18:33:00",
-          "excerpt": "бавляет ещё одно. Если в эту оболочку вернуть чакру всех бидзю, личности могут не исчезнуть сразу. Но пробуждённое существо будет стремиться собрать себя полностью. И тогда уже никого из нас не спросят. В комнате повисло тяжёлое молчание. Даже прибой за стенам",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.153"
         },
         {
           "at": "0010-10-30T18:48:00",
@@ -27262,6 +27257,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.158"
+        },
+        {
+          "at": "0010-10-30T19:43:00",
+          "excerpt": "тетради. Между ними обнаружился отдельный лист, покрытый мелкими иероглифами. В центре было изображено существо с длинными волосами, рогами и клинком во рту. **Орочимару:** — Шики Фудзин. Печать поглощения мёртвых демоном. Запретное искусство клана Узумаки. Са",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.181"
         }
       ],
       "projections": [
@@ -28939,5 +28941,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2510
+  "source_turns_indexed": 2511
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.181: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.180: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
 - s23.text.179: Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.178: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
@@ -61,4 +62,3 @@
 - s23.text.124: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Коюки (`npc/western_nest_young_courier`), Какаши Хатакэ (`npc/kakashi`), Гаара (`npc/gaara`)
 - s23.text.123: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Тэруми Мэй (`npc/terumi_mei`), Йиг (`npc/yig`)
 - s23.text.122: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Коюки (`npc/western_nest_young_courier`)
-- s23.text.121: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
