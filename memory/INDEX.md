@@ -9,7 +9,7 @@
 - Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru` · в сцене
 - Шинигами — Спектральное рогатое существо с длинными белыми волосами, б… · `npc/shinigami_s23`
 - Йог-Сотот — Пересекающиеся серебристые сферы, пространственно несовмест… · `npc/yog_sothoth_s23`
-- Шуб-Ниггурат —  · `npc/shub_niggurath`
+- Шуб-Ниггурат — внешность: Огромное изменчивое тело, переплетение подвижных… · `npc/shub_niggurath`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
@@ -34,7 +34,7 @@
 - Мэй — по подписи в сцене · `npc/mey`
 - Сехет — Змееподобное существо с развитой парой рук и вытянутым туло… · `npc/sehet_s23`
 - Абхот (Голос из провала) — Источник речи скрыт в глубине; видны белёсые ткани и времен… · `npc/ravine_voice_s23`
-- Арха (Копытное существо у святилища) —  · `npc/shub_child_foothill_s23`
+- Арха (Копытное существо у святилища) — внешность: Нечеловеческое копытное существо, младший брат Й… · `npc/shub_child_foothill_s23`
 - Проводник из Тёмной молоди — Массивный копытный потомок Матери с подвижными отростками. · `npc/dark_young_guide_s23`
 - Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune`
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
@@ -322,7 +322,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (174)
+## Вещи (178)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -352,6 +352,10 @@
 - `hiraishin_mark_suna_courtyard` · `items/hiraishin_mark_suna_courtyard`
 - `hiraishin_quarry_barracks_s21` · `items/hiraishin_quarry_barracks_s21`
 - `hiraishin_quarry_s21` · `items/hiraishin_quarry_s21`
+- `hokage_genetic_sample_hashirama_s23` · `items/hokage_genetic_sample_hashirama_s23`
+- `hokage_genetic_sample_hiruzen_s23` · `items/hokage_genetic_sample_hiruzen_s23`
+- `hokage_genetic_sample_minato_s23` · `items/hokage_genetic_sample_minato_s23`
+- `hokage_genetic_sample_tobirama_s23` · `items/hokage_genetic_sample_tobirama_s23`
 - `hoshina_journal_1184` · `items/hoshina_journal_1184`
 - `inquiry_contact_token` · `items/inquiry_contact_token`
 - `itachi_akatsuki_cloak_s20` · `items/itachi_akatsuki_cloak_s20`
