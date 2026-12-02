@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.052: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
 - s24.text.051: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Гамасэй (`npc/zhaba`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
 - s24.text.050: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Гамасэй (`npc/zhaba`), план сюжета
 - s24.text.049: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Хаширама Сенджу (`npc/hashirama`), Гамасэй (`npc/zhaba`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
@@ -61,4 +62,3 @@
 - s23.text.195: Шинигами (`npc/shinigami_s23`), поправки игрока: 1
 - s23.text.194: Шинигами (`npc/shinigami_s23`)
 - s23.text.193: Шинигами (`npc/shinigami_s23`)
-- s23.text.192: Шинигами (`npc/shinigami_s23`)
