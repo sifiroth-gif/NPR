@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.138: Карин Узумаки (`npc/karin`)
+- s24.text.137: Карин Узумаки (`npc/karin`)
 - s24.text.136: Карин Узумаки (`npc/karin`)
 - s24.text.135: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), план сюжета
 - s24.text.134: Карин Узумаки (`npc/karin`)
@@ -60,5 +62,3 @@
 - s24.text.081: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), masked_man (`npc/masked_man`), Уббо-Сатла (`npc/ubbo_sathla`), вещь `shiki_new_outfit_first_s24`, план сюжета, поправки игрока: 1
 - s24.text.080: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), план сюжета
 - s24.text.079: Коюки (`npc/western_nest_young_courier`), план сюжета
-- s24.text.078: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.077: поправки игрока: 1
