@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.059",
+  "cursor": "s24.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6906,7 +6906,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -6914,13 +6914,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0010-06-04T14:55:00",
-          "excerpt": "чно нет древнего внешнего божества, а я частично им являюсь. Но не могу пока этого объяснить. Джуго замер. Молодая змея продолжала ползти по его предплечью. Достигнув локтевого сгиба, она остановилась, ощутив изменение положения руки. **Джуго:** — Божества?.. ",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.081"
         },
         {
           "at": "0010-07-15T17:10:00",
@@ -6935,6 +6928,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.039"
+        },
+        {
+          "at": "0010-11-12T08:46:00",
+          "excerpt": ", если ты будешь меньше пользоваться этими искусствами, мы сможем дольше быть вместе? В нескольких метрах от них молодая змея осторожно исследовала прибрежные камни. Добравшись до воды, она вытянулась вдоль самого края ручья. Сирамэ проследила за ней взглядом,",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.060"
         }
       ],
       "projections": [
@@ -8711,9 +8711,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.059",
+        "s24.text.060",
         "s24.text.057",
-        "s24.text.058"
+        "s24.text.058",
+        "s24.text.059"
       ]
     },
     "place:0f21b251e5fa7c61": {
@@ -26826,7 +26827,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 297,
+      "mention_count": 298,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26834,13 +26835,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-12T08:35:00",
-          "excerpt": "А я пойду, к Сирамэ, коюки пошли со мной вниз <text color=\"secondary\" size=\"xs\">Пятница, 12 ноября 1287 года · 08:35</text> ### Страна Рек. Убежище Шики. Нижние пещеры **Мугами Шики:** — А я",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.057"
         },
         {
           "at": "0010-11-12T08:38:00",
@@ -26855,26 +26849,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.059"
+        },
+        {
+          "at": "0010-11-12T08:46:00",
+          "excerpt": "Конечно коюки, Сирамэ прошу или сюда. А по поводу лет тело, оно рушится. Искусство темных богов будет стимулировать, чем чаще пользуюсь тем быстрее. Может мать могла бы помочь, но я давно от нее",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.060"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.059",
-          "state": "Узнала от Шики оценку срока жизни, обещала сохранить тайну, выразила несогласие с ценой и спросила о разговоре с Отцом змей.",
+          "seen": "s24.text.060",
+          "state": "Добровольно приблизилась, узнала о разрушении тела и возможной помощи матери; предложила разговор с ней, не обещала успеха.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Узнала от Шики оценку срока жизни, обещала сохранить тайну, выразила несогласие с ценой и спросила о разговоре с Отцом змей.",
+          "state": "Добровольно приблизилась, узнала о разрушении тела и возможной помощи матери; предложила разговор с ней, не обещала успеха.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s24.text.059"
+        "s24.text.060"
       ]
     },
     "shiranami": {
@@ -28823,7 +28824,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 284,
+      "mention_count": 285,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -28831,13 +28832,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-12T08:35:00",
-          "excerpt": "А я пойду, к Сирамэ, коюки пошли со мной вниз <text color=\"secondary\" size=\"xs\">Пятница, 12 ноября 1287 года · 08:35</text> ### Страна Рек. Убежище Шики. Нижние пещеры **Мугами Шики:** — А я пойду к",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.057"
         },
         {
           "at": "0010-11-12T08:38:00",
@@ -28852,21 +28846,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.059"
+        },
+        {
+          "at": "0010-11-12T08:46:00",
+          "excerpt": "Конечно коюки, Сирамэ прошу или сюда. А по поводу лет тело, оно рушится. Искусство темных богов будет стимулировать, чем чаще пользуюсь тем быстрее. Может мать могла бы помочь, но я давно",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.060"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.059",
-          "state": "Услышала оценку оставшейся жизни, приблизилась к Шики, спросила о словах «в лучшем случае», попросила чаще бывать вместе."
+          "seen": "s24.text.060",
+          "state": "Услышала сообщение об ускорении разрушения тела, спросила, поможет ли реже применять искусства, прижалась к ладони."
         },
         {
-          "state": "Услышала оценку оставшейся жизни, приблизилась к Шики, спросила о словах «в лучшем случае», попросила чаще бывать вместе."
+          "state": "Услышала сообщение об ускорении разрушения тела, спросила, поможет ли реже применять искусства, прижалась к ладони."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s24.text.059"
+        "s24.text.060"
       ]
     },
     "white_snake_sage": {
@@ -29572,5 +29573,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2589
+  "source_turns_indexed": 2590
 }
