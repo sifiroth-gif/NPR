@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.069",
+  "cursor": "s24.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -8315,6 +8315,25 @@
       "projections": [],
       "sources": [
         "s04.text.041"
+      ]
+    },
+    "place:06c0ec27dcb6808e": {
+      "aliases": [
+        "place:06c0ec27dcb6808e",
+        "За пределами человеческого мира, глубины вместилища Уббо-Сатлы, широкая впадина",
+        "За пределами человеческого мира",
+        "глубины вместилища Уббо-Сатлы",
+        "широкая впадина"
+      ],
+      "facts": [],
+      "id": "place:06c0ec27dcb6808e",
+      "kind": "place",
+      "label": "За пределами человеческого мира, глубины вместилища Уббо-Сатлы, широкая впадина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.070"
       ]
     },
     "place:06eb0edcf7396a36": {
@@ -28556,13 +28575,14 @@
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
-        "Уббо-Сатла"
+        "Уббо-Сатла",
+        "ubbo_sathla"
       ],
       "facts": [],
       "id": "ubbo_sathla",
       "kind": "npc",
       "label": "Уббо-Сатла",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-10-03T09:20:00",
@@ -28570,13 +28590,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
-        },
-        {
-          "at": "0010-11-12T10:25:30",
-          "excerpt": "з глубины склепа донёсся протяжный звук, напоминающий одновременный выдох множества лёгких. **Абхот:** — Уббо-Сатла… Внутри его тела возникло несколько крупных полостей. Они постепенно соединялись между собой, образуя сложную систему временных нервных узлов. А",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.067"
         },
         {
           "at": "0010-11-12T12:25:30",
@@ -28591,21 +28604,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.069"
+        },
+        {
+          "at": "0010-11-12T12:55:30",
+          "excerpt": "ентру# <text color=\"secondary\" size=\"xs\">За пределами человеческого мира · местное время</text> ### Уббо-Сатла. Глубины Первоисточника Шики продолжил путь в глубину полости. Белая плоть перед ним разошлась. Между её слоями обнажилась полоса гладкого камня, ещё",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.070"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.069",
-          "state": "Локально реагирует на присутствие Кассогты, воспроизвела чёрные разветвления и приблизилась без контакта."
+          "seen": "s24.text.070",
+          "state": "Освободила путь в глубину, локально воспроизвела подобия древней и нынешней форм Кассогты, приблизила отросток без прикосновения."
         },
         {
-          "state": "Локально реагирует на присутствие Кассогты, воспроизвела чёрные разветвления и приблизилась без контакта."
+          "state": "Освободила путь в глубину, локально воспроизвела подобия древней и нынешней форм Кассогты, приблизила отросток без прикосновения."
         }
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
         "recovery/HOT.json",
-        "s24.text.069"
+        "s24.text.070"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29695,5 +29715,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2599
+  "source_turns_indexed": 2600
 }
