@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.108: Глава Кусагакуре (`npc/kusa_head`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), Асумага Тосэ (`npc/kusa_leader`), Мидзухара Аки (`npc/aki`), Хаясэ Рэн (`npc/ren`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.107: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.106: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.105: Глава Кусагакуре (`npc/kusa_head`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.051: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Гамасэй (`npc/zhaba`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
 - s24.text.050: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Гамасэй (`npc/zhaba`), план сюжета
 - s24.text.049: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Хаширама Сенджу (`npc/hashirama`), Гамасэй (`npc/zhaba`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
-- s24.text.048: Минато Намикадзе (`npc/minato`), Гамасэй (`npc/zhaba`), Хирузен Сарутоби (`npc/hiruzen`), вещь `jiraiya_hiraishin_coin_s24`, план сюжета
