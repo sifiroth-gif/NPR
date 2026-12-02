@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.056",
+  "cursor": "s24.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2633,15 +2633,10 @@
           "state": "Сел на скамью, заметно подавлен, слушает.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
-        },
-        {
-          "state": "Сел на скамью, заметно подавлен, слушает.",
-          "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json",
-        "recovery/HOT.json"
+        "recovery/cast/hashirama.json"
       ]
     },
     "hiashi": {
@@ -2957,15 +2952,10 @@
         {
           "seen": "s24.text.056",
           "state": "Положил черновые показания перед Какаши, предложил продолжить расследование лично."
-        },
-        {
-          "state": "Положил черновые показания перед Какаши, предложил продолжить расследование лично."
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.056"
+        "recovery/cast/hiruzen.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3636,7 +3626,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 214,
+      "mention_count": 215,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3644,13 +3634,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-11-12T08:22:00",
-          "excerpt": "да мы приходили к Наруто, я сказал, что возвращение к жизни — это обмен. Думал, что обошёл. Не совсем. Джирайя нахмурился. **Джирайя:** — Ты говорил об этом с Наруто, пока находился внутри его сознания? Я ведь не слышал вашего разговора с Девятихвостым. Саннин",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.054"
         },
         {
           "at": "0010-11-12T08:24:00",
@@ -3665,21 +3648,24 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.056"
+        },
+        {
+          "at": "0010-11-12T08:35:00",
+          "excerpt": "ды. Белая змейка сразу направилась к лестнице. Хирузен проводил Шики взглядом, но не стал задерживать. Джирайя уже начал что-то рассказывать Минато, и по мере удаления от гостиной человеческие голоса постепенно растворялись в звуках подземелья. Ниже жилых поме",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.056",
-          "state": "Услышал имя Кассогты и слова Шики о продлении и сокращении жизни; природы слияния не знает. Сел напротив Минато и предложил разговор о Наруто."
-        },
-        {
-          "state": "Услышал имя Кассогты и слова Шики о продлении и сокращении жизни; природы слияния не знает. Сел напротив Минато и предложил разговор о Наруто."
+          "seen": "s24.text.057",
+          "state": "Начал беседу с Минато в гостиной; дальнейшее содержание Шики недоступно."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
-        "recovery/HOT.json",
-        "s24.text.056"
+        "s24.text.057"
       ]
     },
     "jiraiya_hiraishin_coin_s24": {
@@ -4144,15 +4130,10 @@
         {
           "seen": "s24.text.056",
           "state": "Услышал уточнение о цене, получил для ознакомления черновик Хирузена."
-        },
-        {
-          "state": "Услышал уточнение о цене, получил для ознакомления черновик Хирузена."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "recovery/HOT.json",
-        "s24.text.056"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -6781,17 +6762,10 @@
           "state": "Услышал уточнение о неизвестной потере лет; выразил надежду, что Шики не повторит жертву ради его семьи.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
-        },
-        {
-          "fears": "Угроза сыну и деревне.",
-          "state": "Услышал уточнение о неизвестной потере лет; выразил надежду, что Шики не повторит жертву ради его семьи.",
-          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.056"
+        "recovery/cast/minato.json"
       ]
     },
     "missing_guard": {
@@ -7519,8 +7493,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json",
-        "s24.text.056"
+        "recovery/cast/orochimaru.json"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -8721,6 +8694,25 @@
         "s22.text.073",
         "s22.text.074",
         "s22.text.075"
+      ]
+    },
+    "place:0e556405ce722bdb": {
+      "aliases": [
+        "place:0e556405ce722bdb",
+        "Страна Рек, убежище Шики, нижние естественные пещеры у ручья",
+        "Страна Рек",
+        "убежище Шики",
+        "нижние естественные пещеры у ручья"
+      ],
+      "facts": [],
+      "id": "place:0e556405ce722bdb",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, нижние естественные пещеры у ручья",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.057"
       ]
     },
     "place:0f21b251e5fa7c61": {
@@ -21695,7 +21687,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.056",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -21718,7 +21709,8 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091"
+        "s22.text.091",
+        "s22.text.092"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -26833,7 +26825,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 294,
+      "mention_count": 295,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26841,13 +26833,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-11T09:16:00",
-          "excerpt": "Разве говорил? Хм, я могу попросить Сирамэ #техника призыва Сирамэ# <text color=\"secondary\" size=\"xs\">Четверг, 11 ноября 1287 года · 09:16</text> ### Страна Рек. Убежище Шики. Гостиная **Мугами Шики:** — Разве гов",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.038"
         },
         {
           "at": "0010-11-11T09:19:00",
@@ -26862,19 +26847,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.040"
+        },
+        {
+          "at": "0010-11-12T08:35:00",
+          "excerpt": "А я пойду, к Сирамэ, коюки пошли со мной вниз <text color=\"secondary\" size=\"xs\">Пятница, 12 ноября 1287 года · 08:35</text> ### Страна Рек. Убежище Шики. Нижние пещеры **Мугами Шики:** — А я",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.057"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.039",
-          "state": "Приняла извинения; предпочитает обычное приглашение при нахождении рядом, осталась наблюдать.",
+          "seen": "s24.text.057",
+          "state": "Находится возле подземного ручья. Встретила Шики, приблизилась, предложила побыть рядом; о потере лет он ей пока не рассказал.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Находится возле подземного ручья. Встретила Шики, приблизилась, предложила побыть рядом; о потере лет он ей пока не рассказал.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s24.text.057"
       ]
     },
     "shiranami": {
@@ -28401,16 +28400,10 @@
           "state": "Сопоставил старые записи с сообщением о потере лет, воздержался от определения величины.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
-        },
-        {
-          "state": "Сопоставил старые записи с сообщением о потере лет, воздержался от определения величины.",
-          "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s24.text.056"
+        "recovery/cast/tobirama.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -28822,13 +28815,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 281,
+      "mention_count": 282,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -28836,13 +28830,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-11T14:35:00",
-          "excerpt": "сьмерых. За большим столом расположились четыре поколения Хокагэ и четыре основателя Кагэро. Сирамэ и Коюки остались в нижних пещерах. Дверь гостиной закрыли. Итачи разложил результаты разведки, Тобирама — записи о Данзо и пространственных техниках. Хирузен пр",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.040"
         },
         {
           "at": "0010-11-12T08:12:00",
@@ -28857,20 +28844,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.056"
+        },
+        {
+          "at": "0010-11-12T08:35:00",
+          "excerpt": "А я пойду, к Сирамэ, коюки пошли со мной вниз <text color=\"secondary\" size=\"xs\">Пятница, 12 ноября 1287 года · 08:35</text> ### Страна Рек. Убежище Шики. Нижние пещеры **Мугами Шики:** — А я пойду к",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.056",
-          "state": "Приползла из коридора, наблюдала призыв рядом с Сирамэ."
+          "seen": "s24.text.057",
+          "state": "Добровольно согласилась идти с Шики, показала путь к Сирамэ, расположилась рядом."
         },
         {
-          "state": "Приползла из коридора, наблюдала призыв рядом с Сирамэ."
+          "state": "Добровольно согласилась идти с Шики, показала путь к Сирамэ, расположилась рядом."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.057"
       ]
     },
     "white_snake_sage": {
@@ -29576,5 +29571,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2586
+  "source_turns_indexed": 2587
 }
