@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.117",
+  "cursor": "s24.text.118",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3341,7 +3341,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 346,
+      "mention_count": 347,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3349,13 +3349,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-17T09:23:00",
-          "excerpt": "в место на столе, и придвинула второе кресло. **Карин Узумаки:** — Знаешь, я столько времени наблюдала за тобой и Итачи, что успела привыкнуть к совершенно ненормальным вещам. Она снова надела очки. За окном ветер шевелил голые ветви фруктовых деревьев. В комн",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.109"
         },
         {
           "at": "0010-11-17T10:06:00",
@@ -3370,6 +3363,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.117"
+        },
+        {
+          "at": "0010-11-17T10:13:00",
+          "excerpt": "рин Узумаки:** — А в госпитале ты тоже начинал с хирургии? Девушка потянулась за одним из старых журналов Итачи. Между страницами сохранились листки с результатами обследований, датами процедур и назначениями, сделанными ещё летом. Она перелистала их до записе",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.118"
         }
       ],
       "projections": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-17T10:03:00",
-          "excerpt": "ом братьев Учиха **Мугами Шики:** — Да, но, пожалуй, мне лучше помолчать. Карин прыснула со смеху. **Карин Узумаки:** — Ну уж нет. Молчать тебе никто не предлагал. Она отправилась на кухню и через несколько минут вернулась с чайником. Под его крышкой тихо шуме",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.115"
         },
         {
           "at": "0010-11-17T10:06:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.117"
+        },
+        {
+          "at": "0010-11-17T10:13:00",
+          "excerpt": "ециализируюсь я на физиологии нервной системы и генетике. Карин кивнула и сделала пометку на полях. **Карин Узумаки:** — Тогда понятно, почему вы с Орочимару можете часами обсуждать всякие вещи, от которых у остальных начинает болеть голова. Она усмехнулась. В",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.118"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.117",
-          "state": "Записала фундаментальную программу, выразила интерес к болезням внутренних органов и желание продолжить обучение с Сэйной. Предложила проверять понимание причин болезней."
+          "seen": "s24.text.118",
+          "state": "Подтвердила интерес к внутренним болезням, хочет изучить основы нейрофизиологии, подготовила графу для учебников, намерена сама согласовать занятия с Сэйной."
         },
         {
-          "state": "Записала фундаментальную программу, выразила интерес к болезням внутренних органов и желание продолжить обучение с Сэйной. Предложила проверять понимание причин болезней."
+          "state": "Подтвердила интерес к внутренним болезням, хочет изучить основы нейрофизиологии, подготовила графу для учебников, намерена сама согласовать занятия с Сэйной."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.117"
+        "s24.text.118"
       ]
     },
     "kase": {
@@ -7461,7 +7461,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 364,
+      "mention_count": 365,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7469,13 +7469,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-16T15:43:30",
-          "excerpt": "color=\"secondary\" size=\"xs\">Вторник, 16 ноября 1287 года · 15:43</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Не я, мать, я переродился. Но не знал, что это уничтожит прошлое. Орочимару перестал вращать пробирку между пальцами. Несколько сек",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.090"
         },
         {
           "at": "0010-11-16T15:46:30",
@@ -7490,6 +7483,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.092"
+        },
+        {
+          "at": "0010-11-17T10:13:00",
+          "excerpt": "и генетике. Карин кивнула и сделала пометку на полях. **Карин Узумаки:** — Тогда понятно, почему вы с Орочимару можете часами обсуждать всякие вещи, от которых у остальных начинает болеть голова. Она усмехнулась. Впрочем, на этот раз за шуткой последовал вполн",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.118"
         }
       ],
       "projections": [
@@ -11537,7 +11537,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.117",
+        "s24.text.118",
         "s24.text.108",
         "s24.text.109",
         "s24.text.110",
@@ -11546,7 +11546,8 @@
         "s24.text.113",
         "s24.text.114",
         "s24.text.115",
-        "s24.text.116"
+        "s24.text.116",
+        "s24.text.117"
       ]
     },
     "place:3f1957698ff821c8": {
@@ -29171,13 +29172,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 311,
+      "mention_count": 312,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29185,13 +29187,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-17T09:48:00",
-          "excerpt": "но. Сангэнган различал ровное дыхание девушки; прежнее напряжение в её плечах постепенно исчезло. На веранде Коюки негромко о чём-то спрашивала Сирамэ. Старшая змея ответила, и обе снова притихли. Карин на мгновение повернула голову к двери, затем вернулась к ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.114"
         },
         {
           "at": "0010-11-17T10:03:00",
@@ -29206,20 +29201,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.117"
+        },
+        {
+          "at": "0010-11-17T10:13:00",
+          "excerpt": "ренними болезнями. Но понимать работу нервной системы мне наверняка тоже понадобится. На улице поднялся ветер. Коюки перебралась через порог и приблизилась к креслу Карин, высунув язык. Девушка опустила руку, позволив маленькой змее обнюхать пальцы. Та задержа",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.118"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.115",
-          "state": "На веранде с Сирамэ, ненадолго заглянула в комнату."
+          "seen": "s24.text.118",
+          "state": "Вернулась в медицинскую комнату, расположилась рядом с Карин."
         },
         {
-          "state": "На веранде с Сирамэ, ненадолго заглянула в комнату."
+          "state": "Вернулась в медицинскую комнату, расположилась рядом с Карин."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.118"
       ]
     },
     "white_snake_sage": {
@@ -29932,5 +29935,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2644
+  "source_turns_indexed": 2645
 }
