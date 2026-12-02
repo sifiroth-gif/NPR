@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.068",
+  "cursor": "s24.text.069",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12808,6 +12808,25 @@
         "s08.text.089"
       ]
     },
+    "place:50ea08703f8db4c7": {
+      "aliases": [
+        "place:50ea08703f8db4c7",
+        "За пределами человеческого мира, древние полости, вместилище Уббо-Сатлы",
+        "За пределами человеческого мира",
+        "древние полости",
+        "вместилище Уббо-Сатлы"
+      ],
+      "facts": [],
+      "id": "place:50ea08703f8db4c7",
+      "kind": "place",
+      "label": "За пределами человеческого мира, древние полости, вместилище Уббо-Сатлы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.069"
+      ]
+    },
     "place:50f14d1804e38858": {
       "aliases": [
         "place:50f14d1804e38858",
@@ -24606,8 +24625,7 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот",
-        "ravine_voice_s23"
+        "Абхот"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
@@ -24651,8 +24669,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json",
-        "s24.text.068"
+        "recovery/cast/ravine_voice_s23.json"
       ]
     },
     "razvedchik_zvuka": {
@@ -27836,7 +27853,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 130,
+      "mention_count": 131,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27844,13 +27861,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-12T08:54:30",
-          "excerpt": "одалёку раздался влажный треск. Одна из висевших на дереве родовых оболочек раскрылась. Из неё выпало небольшое существо, которое немедленно подхватили материнские отростки. Шуб-Ниггурат освободила его дыхательные отверстия и осторожно положила среди корней. Л",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.063"
         },
         {
           "at": "0010-11-12T09:10:30",
@@ -27865,6 +27875,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.066"
+        },
+        {
+          "at": "0010-11-12T12:37:30",
+          "excerpt": "й потянулись миллионы тончайших волокон. Они соединились и замерли. На протяжении нескольких мгновений ни одно новое существо не появилось на этом участке плоти. Вся его организация изменилась, словно Первоисточник пытался воспроизвести давно утраченную форму.",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.069"
         }
       ],
       "projections": [
@@ -28534,6 +28551,61 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json"
+      ]
+    },
+    "ubbo_sathla": {
+      "aliases": [
+        "ubbo sathla",
+        "Уббо-Сатла"
+      ],
+      "facts": [],
+      "id": "ubbo_sathla",
+      "kind": "npc",
+      "label": "Уббо-Сатла",
+      "mention_count": 8,
+      "mentions": [
+        {
+          "at": "0010-10-03T09:20:00",
+          "excerpt": "тно. Он указал на бесформенную плоть. **Йиг:** — Есть существо, которое существовало ещё до рождения моей Матери. Уббо-Сатла. В старых преданиях говорится, что из его плоти возникли первые живые формы этого мира. Наблюдаемое Шики вещество обладало необычным св",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.009"
+        },
+        {
+          "at": "0010-11-12T10:25:30",
+          "excerpt": "з глубины склепа донёсся протяжный звук, напоминающий одновременный выдох множества лёгких. **Абхот:** — Уббо-Сатла… Внутри его тела возникло несколько крупных полостей. Они постепенно соединялись между собой, образуя сложную систему временных нервных узлов. А",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.067"
+        },
+        {
+          "at": "0010-11-12T12:25:30",
+          "excerpt": "рнуть её, поблагодарил и ушёл. Расселина существует, за два часа достиг древнего озера с первичной плотью и проходом за ним. Уббо-Сатла ещё не опознана.",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.068"
+        },
+        {
+          "at": "0010-11-12T12:37:30",
+          "excerpt": "глазами. В воспоминаниях о собственном начале, когда граница между ним и остальным живым ещё только возникала. **Уббо-Сатла.** Белая поверхность перед Шики медленно приподнялась. Внутри неё образовалась полость, напоминавшая углубление в первичной ткани. Из ок",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.069"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s24.text.069",
+          "state": "Локально реагирует на присутствие Кассогты, воспроизвела чёрные разветвления и приблизилась без контакта."
+        },
+        {
+          "state": "Локально реагирует на присутствие Кассогты, воспроизвела чёрные разветвления и приблизилась без контакта."
+        }
+      ],
+      "sources": [
+        "recovery/cast/ubbo_sathla.json",
+        "recovery/HOT.json",
+        "s24.text.069"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29623,5 +29695,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2598
+  "source_turns_indexed": 2599
 }
