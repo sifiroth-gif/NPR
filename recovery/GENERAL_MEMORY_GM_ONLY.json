@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.196",
+  "cursor": "s23.text.197",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s23.text.196:0": {
+    "canon:s23.text.197:0": {
       "aliases": [
-        "canon:s23.text.196:0",
-        "s23.text.196: Шики впервые временно поместил четыре освобождённые души в отдельные внутренние коконы через собственные отростки и Путь человека; без слияния, воскрешения или извлеч"
+        "canon:s23.text.197:0",
+        "s23.text.197: экспериментальные коконы четырёх освобождённых душ успешно пережили межмировой переход Шики из владений Шинигами в лабораторию Орочимару. Души не слиты и не воскрешен"
       ],
       "facts": [],
-      "id": "canon:s23.text.196:0",
+      "id": "canon:s23.text.197:0",
       "kind": "canon",
-      "label": "s23.text.196: Шики впервые временно поместил четыре освобождённые души в отдельные внутренние коконы через собственные отростки и Путь человека; без слияния, воскрешения или извлеч",
+      "label": "s23.text.197: экспериментальные коконы четырёх освобождённых душ успешно пережили межмировой переход Шики из владений Шинигами в лабораторию Орочимару. Души не слиты и не воскрешен",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.196"
+        "s23.text.197"
       ]
     },
     "captive_guard": {
@@ -3211,7 +3211,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 316,
+      "mention_count": 317,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3219,13 +3219,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:43:00",
-          "excerpt": "вал собственной жизнью, лишив меня возможности использовать руки. Саске приблизился к изображению Шинигами. Итачи остался сидеть, однако перевёл всё внимание на саннина. Кисамэ убрал Самэхаду от стола, словно освобождая место для чего-то более существенного, ч",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.181"
         },
         {
           "at": "0010-10-30T19:45:00",
@@ -3240,6 +3233,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.183"
+        },
+        {
+          "at": "0010-10-31T00:12:00",
+          "excerpt": "асть Курамы внутри Минато, оставалась неповреждённой. Из соседнего коридора доносилось мерное капание воды. Саске, Итачи и Кисамэ в лаборатории уже не было. Орочимару накрыл исследуемый образец стеклянным колпаком и отодвинул его от края стола. **Орочимару:** ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.197"
         }
       ],
       "projections": [
@@ -7313,7 +7313,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 316,
+      "mention_count": 317,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7321,13 +7321,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:47:00",
-          "excerpt": "# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:47</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Думаю, да, но семейка у нас очень своеобразная. Шики поднялся. **Мугами Шики:** — Так, меня может не быть долго, и связаться со мно",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.183"
         },
         {
           "at": "0010-10-30T19:47:30",
@@ -7342,16 +7335,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.190"
+        },
+        {
+          "at": "0010-10-31T00:12:00",
+          "excerpt": "Прощай Синигами искусство темных богов: падение в бездну #в убежище Орочимару# <text color=\"secondary\" size=\"xs\">Владения Шинигами</text> **Мугами Шики:** — Прощай, Шинигами. Искусство тёмных богов: Падение в бездну. Бесцветная поверхность под но",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.197"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.184",
-          "state": "Раскрыл прежний опыт Шики Фудзин и неиспытанные поиски обращения печати; интересуется взглядом Шики на Шинигами."
+          "seen": "s23.text.197",
+          "state": "В лаборатории ночью исследует ткань и рисунки масок. Увидел возвращение Шики через разлом, проверил цельность камня; о душах пока не знает."
+        },
+        {
+          "state": "В лаборатории ночью исследует ткань и рисунки масок. Увидел возвращение Шики через разлом, проверил цельность камня; о душах пока не знает."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s23.text.197"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8360,12 +8365,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.196",
         "s23.text.191",
         "s23.text.192",
         "s23.text.193",
         "s23.text.194",
-        "s23.text.195"
+        "s23.text.195",
+        "s23.text.196"
       ]
     },
     "place:0993c1470d2b9dbd": {
@@ -14153,6 +14158,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.197",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -26344,14 +26350,13 @@
     "shinigami_s23": {
       "aliases": [
         "shinigami s23",
-        "Шинигами",
-        "shinigami_s23"
+        "Шинигами"
       ],
       "facts": [],
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26359,13 +26364,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-30T20:26:00",
-          "excerpt": "Да <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ **Мугами Шики:** — Да. Шинигами поднял клинок к собственному лицу. Его длинный язык прошёл по плоской сто",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.194"
         },
         {
           "at": "0010-10-30T20:27:00",
@@ -26380,6 +26378,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.196"
+        },
+        {
+          "at": "0010-10-31T00:12:00",
+          "excerpt": "тво темных богов: падение в бездну #в убежище Орочимару# <text color=\"secondary\" size=\"xs\">Владения Шинигами</text> **Мугами Шики:** — Прощай, Шинигами. Искусство тёмных богов: Падение в бездну. Бесцветная поверхность под ногами раскрылась. Пространство сверну",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.197"
         }
       ],
       "projections": [
@@ -26389,8 +26394,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shinigami_s23.json",
-        "s23.text.196"
+        "recovery/cast/shinigami_s23.json"
       ]
     },
     "shino": {
@@ -29118,5 +29122,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2526
+  "source_turns_indexed": 2527
 }
