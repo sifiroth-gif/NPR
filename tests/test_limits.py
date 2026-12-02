@@ -40,6 +40,20 @@ class LimitsTest(unittest.TestCase):
         got = limits.check(root, {"cursor": {"id": "s09.text.010"}}, hot_bytes=0, secret_bytes=0, engine=root)
         self.assertIn("SHIKI.md", got["items"][0]["what"])
 
+    def test_s23_private_peak_has_headroom_and_raise_is_offered(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            hot = {"cursor": {"id": "s23.text.200"},
+                   "handoff": {"last_turn": "s23.text.200"}}
+            self.assertIsNone(limits.check(root, hot, hot_bytes=118128,
+                                           secret_bytes=1498779, engine=root))
+            got = limits.check(root, hot, hot_bytes=118128,
+                               secret_bytes=int(limits.GM_ONLY_NORM * 0.95),
+                               engine=root)
+            item = next(i for i in got["items"] if i["key"] == "gm_only")
+            self.assertIn(limits.ACT_RAISE, item["acts"])
+            self.assertFalse(item["over"])
+
     def test_trim_request_is_consumed(self):
         root = Path(tempfile.mkdtemp())
         (root / "recovery").mkdir()

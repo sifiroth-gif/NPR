@@ -12,15 +12,16 @@ ENGINE = Path(__file__).resolve().parents[1]
 
 # 23.11.2026, игрок: «нужно было не разгружать, а увеличивать лимиты». Пять разгрузок за сессию 11 увели в
 # архив её же страхи, планы и линию В-7; пределы подняты, а текущая сессия не стареет (aging.py).
-HOT_NORM = 195_000           # рабочая норма HOT, байт; выше — строгое старение (но не текущей сессии)
-HOT_LIMIT = 234_000          # выше — свёртка блокируется
-GM_ONLY_NORM = 1_300_000       # скрытая часть: только предупреждение
-BRIEF_TARGET = 78_000        # GM_BRIEF: цель (читается раз в начале чата)
-BRIEF_HARD = 124_800          # GM_BRIEF: предел
+# 02.12.2026: S23 peak private memory 1.50 MB; raise capacity, not extra trimming.
+HOT_NORM = 253_500           # рабочая норма HOT, байт; выше — строгое старение (но не текущей сессии)
+HOT_LIMIT = 304_200          # выше — свёртка блокируется
+GM_ONLY_NORM = 2_000_000       # скрытая часть: только предупреждение
+BRIEF_TARGET = 101_400        # GM_BRIEF: цель (читается раз в начале чата)
+BRIEF_HARD = 162_240          # GM_BRIEF: предел
 # Пакет хода: 23.11.2026 в нём появились канон арки, знание присутствующих, арсенал боя, а поправок
 # игрока стало 19 (7,6 КБ) — прежние 14/17 КБ не держались ни одним ходом. Сверх цели код ужимает сам.
-NEXT_TARGET = 52_000         # пакет хода: цель (24.11.2026: + историческая память присутствующих)
-NEXT_HARD = 65_000           # пакет хода: предел
+NEXT_TARGET = 67_600         # пакет хода: цель (24.11.2026: + историческая память присутствующих)
+NEXT_HARD = 84_500           # пакет хода: предел
 SESSION_TURNS = 120          # длинная сессия: пора закрыть
 WARN = 0.9                   # с какой доли предела предупреждать
 REMIND_TURNS = 15            # одно и то же предупреждение — не чаще раза в 15 ходов
@@ -70,7 +71,7 @@ def check(state_dir, hot, *, hot_bytes, secret_bytes, engine=ENGINE):
                           "over": size > limit})
 
     add("hot", "оперативная память (HOT, байт)", hot_bytes, HOT_LIMIT, [ACT_CLOSE, ACT_TRIM, ACT_RAISE])
-    add("gm_only", "скрытая память (GM_ONLY, байт)", secret_bytes, GM_ONLY_NORM, [ACT_CLOSE, ACT_TRIM])
+    add("gm_only", "скрытая память (GM_ONLY, байт)", secret_bytes, GM_ONLY_NORM, [ACT_CLOSE, ACT_TRIM, ACT_RAISE])
     brief = state_dir / "recovery/GM_BRIEF.json"   # к этому моменту свёртка уже записала свежую сводку
     if brief.is_file():
         add("brief", "сводка ведущего GM_BRIEF (байт)", brief.stat().st_size, BRIEF_HARD, [ACT_CLOSE, ACT_TRIM, ACT_RAISE])
