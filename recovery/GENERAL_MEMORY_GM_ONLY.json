@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.034",
+  "cursor": "s24.text.035",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2629,7 +2629,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Поставил чайник.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2955,7 +2955,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Выслушал братьев; самостоятельно предложил подготовить письменные показания о своей ответственности и представить на Совете."
         },
         {
@@ -2964,8 +2964,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.034"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3350,7 +3349,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 326,
+      "mention_count": 327,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3358,13 +3357,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-10T02:36:00",
-          "excerpt": "временем убрал свидетельство Орочимару во внутренний карман. На отдельном листе он составил перечень вопросов к Итачи, касавшихся исключительно Данзо, руководства Конохи и обстоятельств уничтожения Учиха. Хирузен заметил знакомые имена и придвинулся ближе. Вто",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.030"
         },
         {
           "at": "0010-11-10T13:08:00",
@@ -3379,11 +3371,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.034"
+        },
+        {
+          "at": "0010-11-10T16:46:00",
+          "excerpt": "памяти Шики всплыла мастерская Нижнего Сирана. В начале июня он заказывал там полный усиленный комплект для Итачи из лучших доступных мастеру материалов. Тогда заказ обошёлся в **78 000 рё**. Два аналогичных комплекта стоили бы 156 000 рё, хотя собственная оде",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Завершил разговор с Хирузеном и Саскэ; доложил результаты разведки двух покинутых убежищ."
         },
         {
@@ -3395,7 +3394,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s24.text.034"
+        "s24.text.035"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5343,7 +5342,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Предположил концентрацию сил Акацуки по сведениям братьев."
         },
         {
@@ -5352,8 +5351,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s24.text.034"
+        "recovery/HOT.json"
       ]
     },
     "konan": {
@@ -7452,7 +7450,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 354,
+      "mention_count": 355,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7460,13 +7458,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:44:00",
-          "excerpt": "xt color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:44</text> ### Страна Рек. Лаборатория Орочимару. Кухня Шики положил руку перед Орочимару. Саннин осторожно поддержал предплечье, осматривая расположение поверхностных сосудов. Его пальцы задержалис",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.032"
         },
         {
           "at": "0010-11-10T13:08:00",
@@ -7481,11 +7472,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.034"
+        },
+        {
+          "at": "0010-11-10T16:46:00",
+          "excerpt": "Орочимару можно мне плащ? #вспоминаю сколько стоил комплект# <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 16:46</text> ### Страна Рек. Лаборатория Орочимару **М",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Получил весть снабженца: заказ принят, первый комплект обещан 12.11, второй позднее, окончательная цена неизвестна."
         },
         {
@@ -7494,8 +7492,7 @@
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s24.text.034"
+        "recovery/HOT.json"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -23424,6 +23421,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.035",
         "s24.text.034"
       ]
     },
@@ -25705,7 +25703,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
+          "seen": "s24.text.035",
           "state": "Выслушал Хирузена, поблагодарил Шики; не пересказывает подробности."
         },
         {
@@ -25714,8 +25712,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s24.text.034"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -28309,19 +28306,20 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.034",
-          "state": "Предположил различие между обладанием образцом и приобретением способностей.",
+          "seen": "s24.text.035",
+          "state": "Переписал разведывательные отметки, оставил карту Кисамэ.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Предположил различие между обладанием образцом и приобретением способностей.",
+          "state": "Переписал разведывательные отметки, оставил карту Кисамэ.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.035"
       ]
     },
     "treprostinil_order_s20": {
@@ -29461,5 +29459,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2564
+  "source_turns_indexed": 2565
 }
