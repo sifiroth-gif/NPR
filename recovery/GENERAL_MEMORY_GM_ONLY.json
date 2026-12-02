@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.066",
+  "cursor": "s24.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -20126,6 +20126,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.067",
         "s24.text.066"
       ]
     },
@@ -24593,7 +24594,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -24601,13 +24602,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-10-04T14:12:00",
-          "excerpt": "переместили его на сухой участок земли и покрыли мягким растительным волокном. Шики смог сесть. **Йиг:** — Это Абхот, Мать. Брат заключил его обратно под землю. В глубине тела Чёрной Козы прошла волна сокращений. На несколько мгновений её многочисленные пасти ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.056"
         },
         {
           "at": "0010-11-10T02:31:00",
@@ -24622,21 +24616,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.066"
+        },
+        {
+          "at": "0010-11-12T10:25:30",
+          "excerpt": "длилось. Из глубины склепа донёсся протяжный звук, напоминающий одновременный выдох множества лёгких. **Абхот:** — Уббо-Сатла… Внутри его тела возникло несколько крупных полостей. Они постепенно соединялись между собой, образуя сложную систему временных нервны",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.066",
-          "state": "Внутри Обсидианового склепа, продолжает органогенез и поглощение порождений. Узнал Кассогту, сформировал органы восприятия, сообщил о сохранившейся границе, спросил о цели визита."
+          "seen": "s24.text.067",
+          "state": "Узнал, что Кассогта ищет Уббо-Сатлу. Воспроизвёл образы отделения и подземных полостей; указал расселину за северным уступом, спросил о причине поиска и нынешней форме."
         },
         {
-          "state": "Внутри Обсидианового склепа, продолжает органогенез и поглощение порождений. Узнал Кассогту, сформировал органы восприятия, сообщил о сохранившейся границе, спросил о цели визита."
+          "state": "Узнал, что Кассогта ищет Уббо-Сатлу. Воспроизвёл образы отделения и подземных полостей; указал расселину за северным уступом, спросил о причине поиска и нынешней форме."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
         "recovery/HOT.json",
-        "s24.text.066"
+        "s24.text.067"
       ]
     },
     "razvedchik_zvuka": {
@@ -27135,8 +27136,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -27184,8 +27184,7 @@
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s24.text.066"
+        "recovery/HOT.json"
       ]
     },
     "signalshchik": {
@@ -29613,5 +29612,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2596
+  "source_turns_indexed": 2597
 }
