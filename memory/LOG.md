@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.010: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), план сюжета, поправки игрока: 1
 - s24.text.009: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s24.text.008: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Кирисава Сэйна (`npc/seina`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.007: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Данзо Шимура (`npc/danzo`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.153: Киллер Би (`npc/killer_b`), Гьюки (`npc/gyuki`), Наруто Узумаки (`npc/naruto`), Йиг (`npc/yig`)
 - s23.text.152: Киллер Би (`npc/killer_b`), Гьюки (`npc/gyuki`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
 - s23.text.151: Киллер Би (`npc/killer_b`), Гьюки (`npc/gyuki`), Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
-- s23.text.150: Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Орочимару (`npc/orochimaru`), Сирамэ (`npc/shirame`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.009",
+  "cursor": "s24.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s24.text.010:0": {
+      "aliases": [
+        "canon:s24.text.010:0",
+        "Прямая поправка игрока s24.text.010: при возвращении Хокагэ Шики сформировал тела биологического возраста 35 лет, а если умерший был моложе — возраста на момент смерти. Хаширама, Т"
+      ],
+      "facts": [],
+      "id": "canon:s24.text.010:0",
+      "kind": "canon",
+      "label": "Прямая поправка игрока s24.text.010: при возвращении Хокагэ Шики сформировал тела биологического возраста 35 лет, а если умерший был моложе — возраста на момент смерти. Хаширама, Т",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.010"
       ]
     },
     "captive_guard": {
@@ -2596,7 +2612,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2620,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T00:50:00",
-          "excerpt": "я треск. Из горла вырвался первый крик — короткий, сорванный внезапным сокращением дыхательной мускулатуры. **Хаширама Сенджу:** — Что с ним?! Первый Хокагэ бросился вперёд. Орочимару преградил ему дорогу. **Орочимару:** — Не вмешивайтесь! Началось обратное пр",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.006"
         },
         {
           "at": "0010-11-10T01:00:00",
@@ -2625,24 +2634,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": "вытянутой руки. **Мугами Шики:** — Я хочу есть и пить. У Орочимару тут есть кухня? Хаширама рассмеялся. **Хаширама Сенджу:** — Вот это уже хороший признак! Есть. Я сам успел разобраться, где он хранит продукты. Кормит, правда, довольно однообразно. Тобирама не",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.009",
-          "state": "Готов помочь против войны, потрясён сведениями о Мадаре и использовании своих тканей.",
+          "seen": "s24.text.010",
+          "state": "Предложил пройти на кухню, знает расположение запасов.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         },
         {
-          "state": "Готов помочь против войны, потрясён сведениями о Мадаре и использовании своих тканей.",
+          "state": "Предложил пройти на кухню, знает расположение запасов.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.009"
+        "s24.text.010"
       ]
     },
     "hiashi": {
@@ -2923,7 +2939,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2947,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-10T00:52:00",
-          "excerpt": "Хирузен тем временем закрыл книгу. Его морщинистые пальцы некоторое время оставались на потёртой обложке. **Хирузен Сарутоби:** — Смутно. Я видел тебя среди участников экзамена. Помню представителя Травы, но едва ли могу сказать, что тогда знал тебя лично. Оро",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.007"
         },
         {
           "at": "0010-11-10T01:00:00",
@@ -2952,21 +2961,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": "еперь, после нескольких суток самостоятельного существования, он иногда задерживал взгляд на собственных руках. **Хирузен Сарутоби:** — Мугами, я намерен лично разобраться в действиях Данзо. Но прежде выслушаю Итачи и Саскэ. До этого момента я не стану связыва",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.009",
-          "state": "Спросил о Цунадэ и Итачи; готов остаться для разговора с Учиха."
+          "seen": "s24.text.010",
+          "state": "Сам решил выяснить действия Данзо и выслушать братьев до связи с Конохой."
         },
         {
-          "state": "Спросил о Цунадэ и Итачи; готов остаться для разговора с Учиха."
+          "state": "Сам решил выяснить действия Данзо и выслушать братьев до связи с Конохой."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.009"
+        "s24.text.010"
       ]
     },
     "hisato_shrine_s20": {
@@ -3351,7 +3367,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 319,
+      "mention_count": 320,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3359,13 +3375,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-31T00:12:00",
-          "excerpt": "асть Курамы внутри Минато, оставалась неповреждённой. Из соседнего коридора доносилось мерное капание воды. Саске, Итачи и Кисамэ в лаборатории уже не было. Орочимару накрыл исследуемый образец стеклянным колпаком и отодвинул его от края стола. **Орочимару:** ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.197"
         },
         {
           "at": "0010-11-01T00:43:00",
@@ -3380,18 +3389,26 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": "ственных руках. **Хирузен Сарутоби:** — Мугами, я намерен лично разобраться в действиях Данзо. Но прежде выслушаю Итачи и Саскэ. До этого момента я не стану связываться с руководством деревни. Тобирама коротко кивнул. **Тобирама Сенджу:** — Разумно. Прежняя до",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.183",
+          "seen": "s24.text.010",
           "state": "Подтвердил самостоятельное продолжение разведки без ожидания Шики."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s24.text.010"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5898,7 +5915,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5908,12 +5926,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.155",
+          "seen": "s24.text.010",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s24.text.010"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -6712,7 +6731,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6720,13 +6739,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-10T00:52:00",
-          "excerpt": "а присутствующих стали приглушёнными. Минато пододвинул стул и протянул руку, готовый поддержать Шики. **Минато Намикадзе:** — Осторожнее. Ты три дня пролежал без движения. Хирузен тем временем закрыл книгу. Его морщинистые пальцы некоторое время оставались на",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.007"
         },
         {
           "at": "0010-11-10T01:00:00",
@@ -6741,26 +6753,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": "олом. Минато взял со столика чистую одежду и подал её Шики. Его взгляд снова переместился на дрожащие колени лекаря. **Минато Намикадзе:** — Кухня недалеко. Если понадобится опора, я рядом. Шики уже стоял самостоятельно, хотя каждый перенос веса с одной ноги н",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.009",
-          "state": "Вспомнил бой с маской, благодарен за попытку найти Кушину.",
+          "seen": "s24.text.010",
+          "state": "Предложил опору и подал одежду.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Вспомнил бой с маской, благодарен за попытку найти Кушину.",
+          "state": "Предложил опору и подал одежду.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s24.text.009"
+        "s24.text.010"
       ]
     },
     "missing_guard": {
@@ -7450,7 +7469,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 329,
+      "mention_count": 330,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7458,13 +7477,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T00:52:00",
-          "excerpt": "\" size=\"xs\">Среда, 10 ноября 1287 года · 00:52</text> ### Страна Рек. Медицинское крыло лаборатории Орочимару **Мугами Шики:** — Вы помните меня, господин Третий? Попытка подняться отозвалась глубокой болью вдоль позвоночника. Мышцы спины сократились, но их ус",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.007"
         },
         {
           "at": "0010-11-10T01:00:00",
@@ -7479,6 +7491,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": "И #пытаюсь встать на ноги# я хочу есть и пить у Орочимару тут есть кухня? Мастеру: поправка я вернул им всем возраст 35, если кто-то младше то возраст в котором они были <caption>Поправка принята: Хаширама, Тобирама и Хирузен по",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
@@ -14269,7 +14288,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.009",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14284,7 +14302,8 @@
         "s24.text.002",
         "s24.text.003",
         "s24.text.004",
-        "s24.text.005"
+        "s24.text.005",
+        "s24.text.009"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -14727,6 +14746,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.010",
         "s24.text.006",
         "s24.text.007",
         "s24.text.008"
@@ -28121,7 +28141,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28129,13 +28149,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-10T00:50:00",
-          "excerpt": "ие рёбер и грудной клетки. Хаширама застыл. Тобирама, ещё недавно готовый применить технику, медленно опустил руки. **Тобирама Сенджу:** — Что это за существо?.. Орочимару не ответил. Отростки втягивались один за другим. Исчезали дополнительные костные гребни,",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.006"
         },
         {
           "at": "0010-11-10T01:00:00",
@@ -28150,24 +28163,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T01:14:00",
+          "excerpt": ", где он хранит продукты. Кормит, правда, довольно однообразно. Тобирама неодобрительно посмотрел на брата. **Тобирама Сенджу:** — Ты три дня назад вернулся из мёртвых, а уже недоволен кухней? **Хаширама Сенджу:** — Именно поэтому я особенно ценю хорошую еду! ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.009",
-          "state": "Принял поправку обращения; требует оснований, согласен ждать Учиха.",
+          "seen": "s24.text.010",
+          "state": "Согласен дождаться свидетельств; не считает прежний титул действующим правом командовать.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Принял поправку обращения; требует оснований, согласен ждать Учиха.",
+          "state": "Согласен дождаться свидетельств; не считает прежний титул действующим правом командовать.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.009"
+        "s24.text.010"
       ]
     },
     "treprostinil_order_s20": {
@@ -29300,5 +29320,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2539
+  "source_turns_indexed": 2540
 }
