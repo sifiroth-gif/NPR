@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.185",
+  "cursor": "s23.text.186",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -22118,6 +22118,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.186",
         "s23.text.185"
       ]
     },
@@ -26576,7 +26577,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -26584,13 +26585,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-05T21:58:00",
-          "excerpt": "стоятельно приподнялся над землёй. Йиг поспешил к нему. Мать опустила к Шики длинный чувствительный отросток. **Шуб-Ниггурат:** — Ты вернулся из своего старого жилища. Нашёл ли ты там то, что оставил? Под каменными перекрытиями карантинной площадки ещё шевелил",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.075"
         },
         {
           "at": "0010-10-21T06:30:00",
@@ -26605,21 +26599,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.185"
+        },
+        {
+          "at": "0010-10-30T20:09:00",
+          "excerpt": "— Младшие боги, я так полагаю, стоит называть их так. И сотворение жизни для умершего. В глубине тела Шуб-Ниггурат раздался протяжный звук. Несколько её пастей раскрылись, но ни одна не произнесла слова. Из переплетения нижних конечностей Матери выползло мален",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.186"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.185",
-          "state": "На своей поляне, часть тела соединена сосудистыми тяжами с лесом. Восстановила конечность обитателя, узнала Шики. Отметила приход без Йига и собственным путём, не знает конкретную технику."
+          "seen": "s23.text.186",
+          "state": "Продолжает заботу о потомстве, обсуждает индивидуальность и воскрешение."
         },
         {
-          "state": "На своей поляне, часть тела соединена сосудистыми тяжами с лесом. Восстановила конечность обитателя, узнала Шики. Отметила приход без Йига и собственным путём, не знает конкретную технику."
+          "state": "Продолжает заботу о потомстве, обсуждает индивидуальность и воскрешение."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s23.text.185"
+        "s23.text.186"
       ]
     },
     "signalshchik": {
@@ -27260,7 +27261,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 118,
+      "mention_count": 119,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27268,13 +27269,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "туловище, другой тяжело опустился на затопленный пол. За рыжей шерстью угадывались очертания мощных мышц. Гигантское существо выглядело живым даже здесь, в пространстве, созданном пересечением сознания и печати. Девятихвостый продолжал изучать Шики. **Девятихв",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.158"
         },
         {
           "at": "0010-10-30T19:43:00",
@@ -27289,6 +27283,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.185"
+        },
+        {
+          "at": "0010-10-30T20:09:00",
+          "excerpt": "скрылись, но ни одна не произнесла слова. Из переплетения нижних конечностей Матери выползло маленькое существо. Оно обладало четырьмя ногами, прозрачным брюшком и двумя головами, обращёнными в противоположные стороны. Одна голова пыталась подняться. Другая ос",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.186"
         }
       ],
       "projections": [
@@ -28966,5 +28967,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2515
+  "source_turns_indexed": 2516
 }
