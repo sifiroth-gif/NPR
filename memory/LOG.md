@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.171: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
 - s23.text.170: Джирайя (`npc/jiraiya`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`)
 - s23.text.169: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
 - s23.text.168: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`)
@@ -61,4 +62,3 @@
 - s23.text.114: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`)
 - s23.text.113: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
 - s23.text.112: Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`)
-- s23.text.111: Какаши Хатакэ (`npc/kakashi`), Итачи Учиха (`npc/itachi`)
