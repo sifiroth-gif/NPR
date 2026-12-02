@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.042: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), план сюжета
 - s24.text.041: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.040: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`), Гамасэй (`npc/zhaba`), план сюжета
 - s24.text.039: Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.185: Шуб-Ниггурат (`npc/shub_niggurath`)
 - s23.text.184: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.183: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
-- s23.text.182: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
