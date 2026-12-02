@@ -1,4 +1,4 @@
-# Какаши Хатакэ · разговоры с Шики (77 ходов)
+# Какаши Хатакэ · разговоры с Шики (78 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -11,4 +11,4 @@
 - s19: 10 ходов, s19.text.080–s19.text.129 → `memory/npc/kakashi.talk.s19.md`
 - s20: 1 ходов, s20.text.050–s20.text.050 → `memory/npc/kakashi.talk.s20.md`
 - s23: 6 ходов, s23.text.107–s23.text.112 → `memory/npc/kakashi.talk.s23.md`
-- s24: 3 ходов, s24.text.050–s24.text.052 → `memory/npc/kakashi.talk.s24.md`
+- s24: 4 ходов, s24.text.050–s24.text.053 → `memory/npc/kakashi.talk.s24.md`
