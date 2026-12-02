@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s24.text.057",
+ "cursor": "s24.text.058",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s24.text.055",
-   "kind": "cognition",
-   "text": "tobirama: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
   {
    "turn": "s24.text.056",
    "kind": "style",
@@ -26,18 +21,20 @@
   },
   {
    "turn": "s24.text.057",
-   "kind": "cognition",
-   "text": "shirame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s24.text.057",
-   "kind": "cognition",
-   "text": "western_nest_young_courier: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s24.text.057",
    "kind": "read",
    "text": "«Сирамэ» вернулся в сцену, а его страница `npc/shirame` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/shirame.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
+  },
+  {
+   "turn": "s24.text.058",
+   "kind": "cognition",
+   "text": "shirame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s24.text.057"
+  },
+  {
+   "turn": "s24.text.058",
+   "kind": "cognition",
+   "text": "western_nest_young_courier: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s24.text.057"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
