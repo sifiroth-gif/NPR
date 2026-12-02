@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.114",
+  "cursor": "s24.text.115",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-17T09:39:00",
-          "excerpt": "сказал. Я помню. Карин выдохнула. Плечи её немного опустились, и она придвинула руки ближе к Шики. **Карин Узумаки:** — Спасибо, что помнишь. Медицинская чакра мягко осветила поверхность кожи. Шики последовательно восстанавливал структуру повреждённых тканей, ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.112"
         },
         {
           "at": "0010-11-17T09:45:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.114"
+        },
+        {
+          "at": "0010-11-17T10:03:00",
+          "excerpt": "ом братьев Учиха **Мугами Шики:** — Да, но, пожалуй, мне лучше помолчать. Карин прыснула со смеху. **Карин Узумаки:** — Ну уж нет. Молчать тебе никто не предлагал. Она отправилась на кухню и через несколько минут вернулась с чайником. Под его крышкой тихо шуме",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.115"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.114",
-          "state": "Не сердится на Шики за гнев, попросила самой определять будущие личные раскрытия; пригласила на чай."
+          "seen": "s24.text.115",
+          "state": "Пьёт чай с Шики, сама рассказала о желании открыть собственный медицинский кабинет и стать самостоятельным врачом."
         },
         {
-          "state": "Не сердится на Шики за гнев, попросила самой определять будущие личные раскрытия; пригласила на чай."
+          "state": "Пьёт чай с Шики, сама рассказала о желании открыть собственный медицинский кабинет и стать самостоятельным врачом."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.114"
+        "s24.text.115"
       ]
     },
     "kase": {
@@ -11537,13 +11537,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.114",
+        "s24.text.115",
         "s24.text.108",
         "s24.text.109",
         "s24.text.110",
         "s24.text.111",
         "s24.text.112",
-        "s24.text.113"
+        "s24.text.113",
+        "s24.text.114"
       ]
     },
     "place:3f1957698ff821c8": {
@@ -29168,13 +29169,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 309,
+      "mention_count": 310,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29182,13 +29184,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-17T09:27:00",
-          "excerpt": "м любому врачу. За окном покачивались голые ветви яблони. С веранды доносился негромкий шелест: Сирамэ и Коюки устроились возле нагретой солнцем стены. Карин сняла очки и положила их поверх учебника. **Карин Узумаки:** — Знаешь, я ведь сама учусь лечить людей.",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.111"
         },
         {
           "at": "0010-11-17T09:45:00",
@@ -29203,16 +29198,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.114"
+        },
+        {
+          "at": "0010-11-17T10:03:00",
+          "excerpt": "гакуре, ни к недавнему признанию. Некоторое время они просто сидели за столом. С веранды показалась голова Коюки. Маленькая змея с интересом посмотрела на тарелку, но, обнаружив, что на ней только яблоки, вновь скрылась за дверью. Карин проводила её взглядом. ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.115"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.110",
-          "state": "Вышла на веранду по зову Сирамэ."
+          "seen": "s24.text.115",
+          "state": "На веранде с Сирамэ, ненадолго заглянула в комнату."
+        },
+        {
+          "state": "На веранде с Сирамэ, ненадолго заглянула в комнату."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s24.text.115"
       ]
     },
     "white_snake_sage": {
@@ -29925,5 +29932,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2641
+  "source_turns_indexed": 2642
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.115: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.114: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.113: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.112: Карин Узумаки (`npc/karin`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.058: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.057: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Джирайя (`npc/jiraiya`), план сюжета
 - s24.text.056: Минато Намикадзе (`npc/minato`), Джирайя (`npc/jiraiya`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Какаши Хатакэ (`npc/kakashi`), Орочимару (`npc/orochimaru`), план сюжета
-- s24.text.055: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Тобирама Сенджу (`npc/tobirama`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
