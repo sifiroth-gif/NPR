@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.182",
+  "cursor": "s23.text.183",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 315,
+      "mention_count": 316,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:40:00",
-          "excerpt": "азговора мне бы не хотелось. Рука Орочимару остановилась над архивными свитками. Саске поднял голову. Итачи отложил кисть и посмотрел на брата. Между ними произошёл короткий безмолвный обмен взглядами. **Кисамэ:** — Умирать ради разговора? Хм. У нас становится",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.180"
         },
         {
           "at": "0010-10-30T19:43:00",
@@ -3179,15 +3172,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.182"
+        },
+        {
+          "at": "0010-10-30T19:47:00",
+          "excerpt": "дней. Он придвинул к себе карту и обозначил карандашом предполагаемое направление завтрашнего движения. **Итачи:** — Мы продолжим разведку самостоятельно. Не будем терять время. *** Шики обратился к собственным древним воспоминаниям. *Когда-то возвращение домо",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.183"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.182",
-          "state": "Спросил, не освободило ли майское восстановление Орочимару запечатанные души."
+          "seen": "s23.text.183",
+          "state": "Подтвердил самостоятельное продолжение разведки без ожидания Шики."
         },
         {
-          "state": "Спросил, не освободило ли майское восстановление Орочимару запечатанные души."
+          "state": "Подтвердил самостоятельное продолжение разведки без ожидания Шики."
         }
       ],
       "sources": [
@@ -3195,7 +3195,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.182"
+        "s23.text.183"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5185,16 +5185,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.182",
-          "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
+          "seen": "s23.text.183",
+          "state": "Уточнил, будет ли недоступна даже связь через монету."
         },
         {
-          "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
+          "state": "Уточнил, будет ли недоступна даже связь через монету."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.183"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7261,7 +7262,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 313,
+      "mention_count": 314,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7269,13 +7270,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:40:00",
-          "excerpt": "ь <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:40</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — И ещё у нас есть те, кого стоило бы пораспрашивать и о Мадаре, и о человеке в маске, и о ситуации с кланом Учиха. Но боюсь, их спро",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.180"
         },
         {
           "at": "0010-10-30T19:43:00",
@@ -7290,11 +7284,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.182"
+        },
+        {
+          "at": "0010-10-30T19:47:00",
+          "excerpt": "# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:47</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Думаю, да, но семейка у нас очень своеобразная. Шики поднялся. **Мугами Шики:** — Так, меня может не быть долго, и связаться со мно",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.183"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.182",
+          "seen": "s23.text.183",
           "state": "Раскрыл прежний опыт Шики Фудзин и неиспытанные поиски обращения печати; интересуется взглядом Шики на Шинигами."
         },
         {
@@ -7303,8 +7304,7 @@
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s23.text.182"
+        "recovery/HOT.json"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14083,11 +14083,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.182",
+        "s23.text.183",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
-        "s23.text.181"
+        "s23.text.181",
+        "s23.text.182"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -25278,17 +25279,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.182",
-          "state": "Предложил расспросить первых трёх Хокагэ о Мадаре и клане."
+          "seen": "s23.text.183",
+          "state": "Обозначил на карте предполагаемое направление завтрашнего движения."
         },
         {
-          "state": "Предложил расспросить первых трёх Хокагэ о Мадаре и клане."
+          "state": "Обозначил на карте предполагаемое направление завтрашнего движения."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.182"
+        "s23.text.183"
       ]
     },
     "sasuke_communication_plate": {
@@ -28418,7 +28419,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 72,
+      "mention_count": 73,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -28426,13 +28427,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-03T12:41:00",
-          "excerpt": "ики достал скальпель. Спустя мгновение его почти чёрная кровь уже смешивалась с белёсой первоматерией. Хранилище содрогнулось. В непосредственной близости от погружённой руки начался распад клеточных структур. Однако теперь первоматерия не восполняла погибающи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.022"
         },
         {
           "at": "0010-10-04T09:49:00",
@@ -28447,6 +28441,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.070"
+        },
+        {
+          "at": "0010-10-30T19:47:00",
+          "excerpt": "сменились значительно более свежими воспоминаниями. Чёрные скалы. Обсерватория. Две пересекающиеся спирали. Древнее хранилище с сотнями пластинок, содержавших пространственные карты. Лес Чёрной Козы. Йиг, переступающий границу человеческого мира. Шики помнил п",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.183"
         }
       ],
       "projections": [
@@ -28941,5 +28942,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2512
+  "source_turns_indexed": 2513
 }
