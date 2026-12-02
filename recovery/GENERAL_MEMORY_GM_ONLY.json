@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.149",
+  "cursor": "s23.text.150",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3407,7 +3407,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 189,
+      "mention_count": 190,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3415,13 +3415,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-28T09:08:00",
-          "excerpt": "раница Страны Огня. Заброшенная переправа **Мугами Шики:** — Нужно поговорить с бидзю об их истории. Джирайя озадаченно посмотрел на Шики. Осенний ветер перебирал длинные белые волосы саннина. Красные полосы, спускавшиеся от глаз к подбородку, подчёркивали уст",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.147"
         },
         {
           "at": "0010-10-28T09:12:00",
@@ -3436,21 +3429,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.149"
+        },
+        {
+          "at": "0010-10-30T18:12:00",
+          "excerpt": "года · 11:25</text> **Мугами Шики:** — Да. Орочимару попрощался и направился обратно в Страну Рек. Джирайя свернул карту, закинул свиток за спину и повёл Шики с Саске на восток. --- <text color=\"secondary\" size=\"xs\">Суббота, 30 октября 1287 года · 18:12</text>",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.150"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.149",
-          "state": "Узнал название Кагэро, обещал не докладывать Данзо. Получил согласие на встречу и предложил проводить Шики и Саске к пристани."
+          "seen": "s23.text.150",
+          "state": "Провёл Шики и Саске к согласованной встрече, представил Би."
         },
         {
-          "state": "Узнал название Кагэро, обещал не докладывать Данзо. Получил согласие на встречу и предложил проводить Шики и Саске к пристани."
+          "state": "Провёл Шики и Саске к согласованной встрече, представил Би."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.149"
+        "s23.text.150"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4446,6 +4446,54 @@
       ],
       "sources": [
         "recovery/cast/kiba.json"
+      ]
+    },
+    "killer_b": {
+      "aliases": [
+        "killer b",
+        "Киллер Би"
+      ],
+      "facts": [],
+      "id": "killer_b",
+      "kind": "npc",
+      "label": "Киллер Би",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0010-07-11T17:55:00",
+          "excerpt": "е правильно помню, восьмой в Облаке? **Итачи Учиха** *(по коммуникатору):* — Верно. Его джинчурики — Киллер Би, младший брат Четвёртого Райкагэ. Один из немногих, кто научился полностью управлять силой своего хвостатого. Саске указал пальцем на Страну Молнии. ",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.054"
+        },
+        {
+          "at": "0010-07-13T07:18:00",
+          "excerpt": "на Восьмихвостого — дополнительное обстоятельство, которое мы обнаружили уже во время разведки. Обязательства спасать Киллер Би Шики на себя не принимал. Первоначальный замысел — дипломатический контакт, а не устранение Кисамэ. **Ход Шики.** Шики подошёл к Кис",
+          "source": "archive/session-022-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s22.text.061"
+        },
+        {
+          "at": "0010-10-30T18:12:00",
+          "excerpt": "ами. За его спиной находилось несколько мечей, расположенных под необычными углами. **Джирайя:** — Шики, познакомься. Киллер Би. Внутри тела джинчурики Сангэнган различал необычайно плотное сосредоточение чужой чакры. Её циркуляция значительно отличалась от то",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.150"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s23.text.150",
+          "state": "Прибыл на охраняемую встречу, представлен Джирайей, спросил Шики о цели разговора."
+        },
+        {
+          "state": "Прибыл на охраняемую встречу, представлен Джирайей, спросил Шики о цели разговора."
+        }
+      ],
+      "sources": [
+        "recovery/cast/killer_b.json",
+        "recovery/HOT.json",
+        "s23.text.150"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6926,12 +6974,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.082",
-          "state": "Возмутился приказом, шагнул вперёд, остановлен Джирайей."
+          "seen": "s23.text.150",
+          "state": "Встречает Шики и Саске у пристани, рад обоим; продолжает обучение контролю чакры бидзю. Полное освоение не установлено."
+        },
+        {
+          "state": "Встречает Шики и Саске у пристани, рад обоим; продолжает обучение контролю чакры бидзю. Полное освоение не установлено."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s23.text.150"
       ]
     },
     "neji": {
@@ -7157,7 +7210,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 301,
+      "mention_count": 302,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7165,13 +7218,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-28T09:08:00",
-          "excerpt": "одку, подчёркивали усталость его немолодого лица. **Джирайя:** — Об истории? Что именно вы обнаружили? Орочимару достал сложенный рисунок Гэдо Мазо. Придерживая бумагу за углы, он рассказал о предположении, возникшем в лаборатории, и о возможной связи между хв",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.147"
         },
         {
           "at": "0010-10-28T09:12:00",
@@ -7186,21 +7232,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.149"
+        },
+        {
+          "at": "0010-10-30T18:12:00",
+          "excerpt": "ext color=\"secondary\" size=\"xs\">Четверг, 28 октября 1287 года · 11:25</text> **Мугами Шики:** — Да. Орочимару попрощался и направился обратно в Страну Рек. Джирайя свернул карту, закинул свиток за спину и повёл Шики с Саске на восток. --- <text color=\"secondar",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.150"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.149",
-          "state": "Узнал название Кагэро, получил отказ Кумо в допуске, намерен ждать возвращения Шики."
-        },
-        {
-          "state": "Узнал название Кагэро, получил отказ Кумо в допуске, намерен ждать возвращения Шики."
+          "seen": "s23.text.150",
+          "state": "Попрощался на переправе и отправился обратно в Страну Рек."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s23.text.149"
+        "s23.text.150"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -10457,6 +10506,24 @@
       "projections": [],
       "sources": [
         "s11.text.012"
+      ]
+    },
+    "place:3145225f573b4a0c": {
+      "aliases": [
+        "place:3145225f573b4a0c",
+        "Восточное побережье Страны Огня, охраняемый дом у пристани",
+        "Восточное побережье Страны Огня",
+        "охраняемый дом у пристани"
+      ],
+      "facts": [],
+      "id": "place:3145225f573b4a0c",
+      "kind": "place",
+      "label": "Восточное побережье Страны Огня, охраняемый дом у пристани",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.150"
       ]
     },
     "place:315f1a0b32513edf": {
@@ -22821,10 +22888,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.149",
         "s23.text.146",
         "s23.text.147",
-        "s23.text.148"
+        "s23.text.148",
+        "s23.text.149"
       ]
     },
     "place:f3b09e8fce6a4f94": {
@@ -25023,17 +25090,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.149",
-          "state": "Узнал о согласии Наруто и Облака на встречу."
+          "seen": "s23.text.150",
+          "state": "Встретил Наруто, приветствовал его привычной поддёвкой."
         },
         {
-          "state": "Узнал о согласии Наруто и Облака на встречу."
+          "state": "Встретил Наруто, приветствовал его привычной поддёвкой."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.149"
+        "s23.text.150"
       ]
     },
     "sasuke_communication_plate": {
@@ -25207,8 +25274,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s23.text.149"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -26069,14 +26135,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.132",
+          "seen": "s23.text.150",
           "state": "Осталась в убежище вместе с Коюки.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s23.text.150"
       ]
     },
     "shiranami": {
@@ -28687,5 +28754,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2479
+  "source_turns_indexed": 2480
 }
