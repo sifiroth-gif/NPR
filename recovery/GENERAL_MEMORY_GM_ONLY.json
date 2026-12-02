@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.194",
+  "cursor": "s23.text.195",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.195:0": {
+      "aliases": [
+        "canon:s23.text.195:0",
+        "s23.text.195: Шинигами добровольно разорвал удерживающие связи четырёх душ после ультиматума Шики и его обещания никогда больше не забирать у Шинигами души. Хокагэ пока бестелесны "
+      ],
+      "facts": [],
+      "id": "canon:s23.text.195:0",
+      "kind": "canon",
+      "label": "s23.text.195: Шинигами добровольно разорвал удерживающие связи четырёх душ после ультиматума Шики и его обещания никогда больше не забирать у Шинигами души. Хокагэ пока бестелесны ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.195"
       ]
     },
     "captive_guard": {
@@ -8299,10 +8315,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.194",
+        "s23.text.195",
         "s23.text.191",
         "s23.text.192",
-        "s23.text.193"
+        "s23.text.193",
+        "s23.text.194"
       ]
     },
     "place:0993c1470d2b9dbd": {
@@ -26288,7 +26305,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26296,13 +26313,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-30T20:23:30",
-          "excerpt": "ей пройти #выпускаю сдерживаемые отростки из всего тела# <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ **Мугами Шики:** — Мне интересно твоё мнение относительно этого вопроса. Кто открыл и ка",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.192"
         },
         {
           "at": "0010-10-30T20:25:00",
@@ -26317,21 +26327,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.194"
+        },
+        {
+          "at": "0010-10-30T20:27:00",
+          "excerpt": "альше, а я больше не заберу ни одной души у тебя никогда <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ **Мугами Шики:** — Я хочу забрать их в том виде, в котором они были принесены, даже если",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.195"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.194",
-          "state": "Защищает удерживаемые души, не обязан уступать; начал переговоры, спросил о связанном с Минато ином существе и предложении взамен."
+          "seen": "s23.text.195",
+          "state": "Добровольно освободил четырёх Хокагэ под угрозой и обещанием неповторения; сохранил остальные вместилища, отступил в глубину."
         },
         {
-          "state": "Защищает удерживаемые души, не обязан уступать; начал переговоры, спросил о связанном с Минато ином существе и предложении взамен."
+          "state": "Добровольно освободил четырёх Хокагэ под угрозой и обещанием неповторения; сохранил остальные вместилища, отступил в глубину."
         }
       ],
       "sources": [
         "recovery/cast/shinigami_s23.json",
         "recovery/HOT.json",
-        "s23.text.194"
+        "s23.text.195"
       ]
     },
     "shino": {
@@ -29059,5 +29076,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2524
+  "source_turns_indexed": 2525
 }

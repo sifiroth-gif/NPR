@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.195: Шинигами (`npc/shinigami_s23`), поправки игрока: 1
 - s23.text.194: Шинигами (`npc/shinigami_s23`)
 - s23.text.193: Шинигами (`npc/shinigami_s23`)
 - s23.text.192: Шинигами (`npc/shinigami_s23`)
@@ -61,4 +62,3 @@
 - s23.text.138: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s23.text.137: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`)
 - s23.text.136: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), вещь `orochimaru_edo_scroll`
-- s23.text.135: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`)
