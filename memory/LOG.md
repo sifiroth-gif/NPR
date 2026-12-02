@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.028: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
 - s24.text.027: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Орочимару (`npc/orochimaru`), план сюжета
 - s24.text.026: Хаширама Сенджу (`npc/hashirama`), Орочимару (`npc/orochimaru`), Тобирама Сенджу (`npc/tobirama`), вещь `orochimaru_danzo_statement_s24`, план сюжета
 - s24.text.025: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.171: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
 - s23.text.170: Джирайя (`npc/jiraiya`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`)
 - s23.text.169: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
-- s23.text.168: Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`)

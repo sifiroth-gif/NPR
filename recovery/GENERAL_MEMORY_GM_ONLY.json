@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.027",
+  "cursor": "s24.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2596,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T02:16:00",
-          "excerpt": "м прижал ладонь к груди. Сердце, когда-то переставшее биться, теперь размеренно сокращалось под рёбрами. **Хаширама Сенджу:** — Болезнь и смерть… А ведь именно ты вернул нам жизнь. Он произнёс это без улыбки. Орочимару взял чашку и обнаружил, что чай давно ост",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.025"
         },
         {
           "at": "0010-11-10T02:22:00",
@@ -2625,11 +2618,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.027"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "ббо-Сатла. Абхот. Кассогта… Он медленно повторил три имени. **Орочимару:** — Шики, сколько же времени существует та часть тебя, которая помнит всё это? Хаширама наконец поднял голову. На его лице сохранялось потрясение, но исчезло прежнее недоумение. **Хаширам",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.027",
+          "seen": "s24.text.028",
           "state": "Согласился увидеть воспоминания, спокойно смотрит на Шики.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2642,7 +2642,7 @@
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.027"
+        "s24.text.028"
       ]
     },
     "hiashi": {
@@ -2923,7 +2923,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2931,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-10T02:12:00",
-          "excerpt": "изменять собственную природу и силами сущности, само существование которой выходило за пределы представлений Третьего. **Хирузен Сарутоби:** — Мугами… Я благодарен за откровенность. Хотя услышанное, признаться, вызывает у меня серьёзное беспокойство. Тобирама ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.024"
         },
         {
           "at": "0010-11-10T02:16:00",
@@ -2952,11 +2945,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.027"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "кисть, однако писать не стал. Несколько капель чернил упали на чистую бумагу. **Тобирама Сенджу:** — Всё увиденное… особенно твоё отделение от первичной плоти… выходит за пределы любой известной мне теории происхождения живых существ. Хирузен открыл глаза. **Х",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.027",
+          "seen": "s24.text.028",
           "state": "Согласился на показ."
         },
         {
@@ -2966,7 +2966,7 @@
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.027"
+        "s24.text.028"
       ]
     },
     "hisato_shrine_s20": {
@@ -6746,21 +6746,15 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.027",
+          "seen": "s24.text.028",
           "state": "Готов принять образы, не готовит рассеивание.",
           "voice": "Сдержанная, ясная, внимательная речь.",
-          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
-        },
-        {
-          "fears": "Угроза сыну и деревне.",
-          "state": "Готов принять образы, не готовит рассеивание.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.027"
+        "s24.text.028"
       ]
     },
     "missing_guard": {
@@ -7450,7 +7444,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 347,
+      "mention_count": 348,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7458,13 +7452,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:16:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:16</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — Осталась одна личность. Я понимаю, мне и самому это дико, но разделения нет. Минато медленно убрал ладонь с живота. Нескольк",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.025"
         },
         {
           "at": "0010-11-10T02:22:00",
@@ -7479,11 +7466,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.027"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:31</text> ### Страна Рек. Лаборатория Орочимару. Кухня Шики медленно выдохнул. Пальцы легли на край стола. Чёрные древовидные линии на кистях и предплечьях словно углубились, проступили резче, как е",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.027",
+          "seen": "s24.text.028",
           "state": "Вернулся за стол, готов к показу воспоминаний Невыписанной."
         },
         {
@@ -7493,7 +7487,7 @@
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.027"
+        "s24.text.028"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -14634,7 +14628,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.027",
+        "s24.text.028",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
@@ -14650,7 +14644,8 @@
         "s24.text.023",
         "s24.text.024",
         "s24.text.025",
-        "s24.text.026"
+        "s24.text.026",
+        "s24.text.027"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -24426,7 +24421,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -24434,13 +24429,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-10-04T13:28:00",
-          "excerpt": "нако Йиг резким гортанным звуком заставил его отступить. Внутри обсидиановой оболочки сохранялось движение. Абхот продолжал порождать и поглощать собственных детей, но теперь ни один из наблюдаемых отростков не преодолевал установленной границы. Внутренние кон",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.054"
         },
         {
           "at": "0010-10-04T13:30:00",
@@ -24455,16 +24443,27 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.056"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "темных богов: извержение бездны Мастеру: исправление с первой завесы: Жизнь — Уббо-Сатла, Болезнь — Абхот, Смерть — Кассогта; показать помощь Абхоту и отделение от Уббо-Сатлы. <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:31</text> ### Стра",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.003",
+          "seen": "s24.text.028",
+          "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
+        },
+        {
           "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json"
+        "recovery/cast/ravine_voice_s23.json",
+        "recovery/HOT.json"
       ]
     },
     "razvedchik_zvuka": {
@@ -27598,7 +27597,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 125,
+      "mention_count": 126,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27606,13 +27605,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-07T00:45:00",
-          "excerpt": "уку и долго рассматривал собственную ладонь. **Хаширама Сенджу:** — Живой?.. На соседнем столе резко выпрямился Тобирама. Сангэнган различил мгновенное перераспределение его чакры. Второй Хокагэ осмотрел помещение, присутствующих и существо среди постепенно оп",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.005"
         },
         {
           "at": "0010-11-10T00:50:00",
@@ -27627,6 +27619,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.009"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "каменной стены возникла конечность с множеством суставов. Она начала двигаться ещё до формирования остальных частей тела. Неподалёку из общей массы выступило существо, напоминавшее человеческий зародыш, но обладавшее несколькими позвоночниками, каждый из котор",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
@@ -28183,7 +28182,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28191,13 +28190,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-10T02:12:00",
-          "excerpt": "енность. Хотя услышанное, признаться, вызывает у меня серьёзное беспокойство. Тобирама внезапно повернулся к Орочимару. **Тобирама Сенджу:** — Теперь я хочу услышать тебя. Какое отношение ты имел к появлению тканей моего брата в теле Данзо? Саннин встретил его",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.024"
         },
         {
           "at": "0010-11-10T02:16:00",
@@ -28212,11 +28204,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.027"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "го множества ощущений и одновременное возникновение прежде не существовавшей границы между собой и остальным миром. Тобирама медленно произнёс: **Тобирама Сенджу:** — Невероятно… Белые пространства Уббо-Сатлы продолжали простираться во все стороны. Но теперь с",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.027",
+          "seen": "s24.text.028",
           "state": "Принял добровольную передачу образов, уточнил отсутствие вмешательства в собственные воспоминания.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28229,7 +28228,7 @@
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.027"
+        "s24.text.028"
       ]
     },
     "treprostinil_order_s20": {
@@ -28822,12 +28821,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s24.text.011",
+          "seen": "s24.text.028",
+          "state": "Попрощался с Шики у святилища, остался в Стране Рек."
+        },
+        {
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "recovery/HOT.json"
       ]
     },
     "yig_vault_collective": {
@@ -28839,7 +28842,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 74,
+      "mention_count": 75,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -28847,13 +28850,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-05T14:24:00",
-          "excerpt": "е. Становилось различимо и происхождение образов пятнадцатилетнего Шики, появившихся ранее. Они возникали при сопоставлении древних записей с нынешней интегрированной памятью. Само хранилище было оставлено задолго до человеческого заточения и не содержало запи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.070"
         },
         {
           "at": "0010-10-30T19:47:00",
@@ -28868,6 +28864,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
+        },
+        {
+          "at": "0010-11-10T02:31:00",
+          "excerpt": "ие образы показывали уже не древние равнины, а чёрные прибрежные скалы. Внутри них находилась органическая архитектура, минерализовавшаяся за прошедшие эпохи. Многочисленные сосуды, пластинки и полости образовывали хранилище наблюдений Кассогты. Здесь древняя ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.028"
         }
       ],
       "projections": [
@@ -29369,5 +29372,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2557
+  "source_turns_indexed": 2558
 }
