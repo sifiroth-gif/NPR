@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.179",
+  "cursor": "s23.text.180",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 312,
+      "mention_count": 313,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:32:00",
-          "excerpt": "инул от Самэхады исписанный лист. Живой меч повернулся вслед за движением его руки, но Кисамэ удержал рукоять. Итачи тем временем рассматривал нарисованных Орочимару девятерых бидзю. На бумаге они оставались простыми окружностями, лишёнными индивидуальных особ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.177"
         },
         {
           "at": "0010-10-30T19:35:00",
@@ -3179,22 +3172,30 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.179"
+        },
+        {
+          "at": "0010-10-30T19:40:00",
+          "excerpt": "азговора мне бы не хотелось. Рука Орочимару остановилась над архивными свитками. Саске поднял голову. Итачи отложил кисть и посмотрел на брата. Между ними произошёл короткий безмолвный обмен взглядами. **Кисамэ:** — Умирать ради разговора? Хм. У нас становится",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.180"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.179",
-          "state": "Сопоставил зависимость созданий с тем, что бидзю пережили Хагоромо."
+          "seen": "s23.text.180",
+          "state": "Выразил собственное желание получить ответы Третьего Хокагэ."
         },
         {
-          "state": "Сопоставил зависимость созданий с тем, что бидзю пережили Хагоромо."
+          "state": "Выразил собственное желание получить ответы Третьего Хокагэ."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.180"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5184,7 +5185,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.179",
+          "seen": "s23.text.180",
           "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
         },
         {
@@ -5193,8 +5194,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s23.text.179"
+        "recovery/HOT.json"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7261,7 +7261,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 310,
+      "mention_count": 311,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7269,13 +7269,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:32:00",
-          "excerpt": "е <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:32</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Да уж. Ну что ж, я и правда могу в каком-то смысле оживить чакру, и она будет отдельным существом, пока я питаю её. Орочимару медле",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.177"
         },
         {
           "at": "0010-10-30T19:35:00",
@@ -7290,21 +7283,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.179"
+        },
+        {
+          "at": "0010-10-30T19:40:00",
+          "excerpt": "ь <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:40</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — И ещё у нас есть те, кого стоило бы пораспрашивать и о Мадаре, и о человеке в маске, и о ситуации с кланом Учиха. Но боюсь, их спро",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.180"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.179",
-          "state": "Изучил рисунок Зетцу, задал гипотезы о двух сознаниях или организмах в общем теле."
+          "seen": "s23.text.180",
+          "state": "Показал исследовательскую тетрадь, уточняет намерение Шики поговорить с умершими."
         },
         {
-          "state": "Изучил рисунок Зетцу, задал гипотезы о двух сознаниях или организмах в общем теле."
+          "state": "Показал исследовательскую тетрадь, уточняет намерение Шики поговорить с умершими."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.179"
+        "s23.text.180"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14083,8 +14083,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.179",
-        "s23.text.178"
+        "s23.text.180",
+        "s23.text.178",
+        "s23.text.179"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -25275,17 +25276,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.179",
-          "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
+          "seen": "s23.text.180",
+          "state": "Предложил расспросить первых трёх Хокагэ о Мадаре и клане."
         },
         {
-          "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
+          "state": "Предложил расспросить первых трёх Хокагэ о Мадаре и клане."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.179"
+        "s23.text.180"
       ]
     },
     "sasuke_communication_plate": {
@@ -28938,5 +28939,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2509
+  "source_turns_indexed": 2510
 }
