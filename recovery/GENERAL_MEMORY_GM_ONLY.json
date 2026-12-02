@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.028",
+  "cursor": "s24.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2596,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T02:22:00",
-          "excerpt": "н опустил взгляд на деревянную столешницу, по которой тянулись тёмные волокна давно умершего дерева. **Хаширама Сенджу:** — Но разве рост дерева и распространение опухоли — одно и то же? Орочимару оторвался от записей. На его лице появилось выражение профессио",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.026"
         },
         {
           "at": "0010-11-10T02:29:00",
@@ -2625,24 +2618,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.028"
+        },
+        {
+          "at": "0010-11-10T02:33:00",
+          "excerpt": "остепенно распространяясь к вискам. Из ноздри выступила почти чёрная кровь. Хаширама первым заметил её. **Хаширама Сенджу:** — Шики, у тебя кровь. Он потянулся за полотенцем, но неожиданно остановился. Воспоминание о предупреждении, которое Шики сделал Йигу во",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.029"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.028",
-          "state": "Согласился увидеть воспоминания, спокойно смотрит на Шики.",
+          "seen": "s24.text.029",
+          "state": "Положил полотенце, избегает контакта с кровью; понимает факт помощи Абхоту.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         },
         {
-          "state": "Согласился увидеть воспоминания, спокойно смотрит на Шики.",
+          "state": "Положил полотенце, избегает контакта с кровью; понимает факт помощи Абхоту.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.028"
+        "s24.text.029"
       ]
     },
     "hiashi": {
@@ -2956,7 +2956,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.028",
+          "seen": "s24.text.029",
           "state": "Согласился на показ."
         },
         {
@@ -2965,8 +2965,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.028"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -6746,15 +6745,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.028",
-          "state": "Готов принять образы, не готовит рассеивание.",
+          "seen": "s24.text.029",
+          "state": "Подвинул кувшин воды.",
           "voice": "Сдержанная, ясная, внимательная речь.",
+          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
+        },
+        {
+          "fears": "Угроза сыну и деревне.",
+          "state": "Подвинул кувшин воды.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "s24.text.028"
+        "recovery/HOT.json",
+        "s24.text.029"
       ]
     },
     "missing_guard": {
@@ -7444,7 +7449,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 348,
+      "mention_count": 349,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7452,13 +7457,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:22:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:22</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — Господин Первый, вы немного не понимаете эти природы. Смерть — конец, разложение, ограничение, а Болезнь — это рост, захват ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.026"
         },
         {
           "at": "0010-11-10T02:29:00",
@@ -7473,21 +7471,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.028"
+        },
+        {
+          "at": "0010-11-10T02:33:00",
+          "excerpt": "ого брата. Я не помню как он родился, может до меня, может позже. Но тут, и это ответ на ваш вопрос Орочимару, время оно хмммм оно не такое в какие-то моменты жизни его не было вовсе и я не знаю когда оно появилось #головная боль, кровотечение из носа# <text c",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.029"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.028",
-          "state": "Вернулся за стол, готов к показу воспоминаний Невыписанной."
+          "seen": "s24.text.029",
+          "state": "Прекратил расспросы об истоках, предложил медицинскую помощь; спрашивает о боли и зрении."
         },
         {
-          "state": "Вернулся за стол, готов к показу воспоминаний Невыписанной."
+          "state": "Прекратил расспросы об истоках, предложил медицинскую помощь; спрашивает о боли и зрении."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.028"
+        "s24.text.029"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -14628,7 +14633,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.028",
+        "s24.text.029",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
@@ -14645,7 +14650,8 @@
         "s24.text.024",
         "s24.text.025",
         "s24.text.026",
-        "s24.text.027"
+        "s24.text.027",
+        "s24.text.028"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -24456,14 +24462,10 @@
         {
           "seen": "s24.text.028",
           "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
-        },
-        {
-          "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json",
-        "recovery/HOT.json"
+        "recovery/cast/ravine_voice_s23.json"
       ]
     },
     "razvedchik_zvuka": {
@@ -28215,7 +28217,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.028",
+          "seen": "s24.text.029",
           "state": "Принял добровольную передачу образов, уточнил отсутствие вмешательства в собственные воспоминания.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28227,8 +28229,7 @@
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s24.text.028"
+        "recovery/HOT.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -28823,14 +28824,10 @@
         {
           "seen": "s24.text.028",
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
-        },
-        {
-          "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json",
-        "recovery/HOT.json"
+        "recovery/cast/yig.json"
       ]
     },
     "yig_vault_collective": {
@@ -29372,5 +29369,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2558
+  "source_turns_indexed": 2559
 }
