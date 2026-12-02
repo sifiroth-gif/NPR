@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.174: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`)
 - s23.text.173: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Орочимару (`npc/orochimaru`)
 - s23.text.172: Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), Киллер Би (`npc/killer_b`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.171: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`)
@@ -61,4 +62,3 @@
 - s23.text.117: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)
 - s23.text.116: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s23.text.115: Итачи Учиха (`npc/itachi`), Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Джуго (`npc/jugo`), Сирамэ (`npc/shirame`)
-- s23.text.114: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.173",
+  "cursor": "s23.text.174",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -699,7 +699,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -707,13 +707,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-10-30T18:33:00",
-          "excerpt": "оизвольно прижал ладонь к печати на животе. Его лицо стало серьёзным, почти взрослым. **Наруто:** — Тогда Пэйн, человек в маске… все они с самого начала собирали не просто оружие. Би слегка кивнул, прислушиваясь к новой фразе Гьюки. Под тёмными стёклами очков ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.153"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -728,6 +721,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.162"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "ью и приобрели часть его чакры. Оба мертвы. Если Кабуто сможет воскресить их с сохранением этой способности, человек в маске потенциально получит последнюю необходимую часть. Гьюки не знает, сработает ли это. Но Би уже отправил предупреждение Райкагэ. **Итачи:",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [],
@@ -2403,7 +2403,7 @@
       "id": "gyuki",
       "kind": "npc",
       "label": "Гьюки",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-10-30T18:20:00",
@@ -2411,13 +2411,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.151"
-        },
-        {
-          "at": "0010-10-30T18:54:00",
-          "excerpt": "озникли вытянутые тени собравшихся. Он придвинул к себе рисунок Десятихвостого и начал переписывать сведения Гьюки в свою записную книжку. Сангэнган позволял Шики наблюдать любопытную особенность. Всякий раз, когда Наруто упоминал своего бидзю, в области печат",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.156"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -2432,6 +2425,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.171"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "ихвостый. Гэдо Мазо — его тело. Орочимару перестал улыбаться. **Мугами Шики:** — Восьмихвостого зовут Гьюки. Именно он рассказал нам, что Хагоромо Ооцуцуки, Мудрец Шести Путей, был первым джинчурики. Он заключил Десятихвостого в собственном теле, а перед смерт",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 306,
+      "mention_count": 307,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T18:54:00",
-          "excerpt": "азгладив загнувшийся край бумаги, он сложил её пополам и обратился к Шики. **Саске:** — Нам нужно сообщить обо всём Итачи. Тем временем Наруто придвинул скамью к Шики и сел напротив. Его обычная оживлённость постепенно уступила место сосредоточенности. Он поло",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.156"
         },
         {
           "at": "0010-10-30T19:19:00",
@@ -3179,15 +3172,22 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.173"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "для неполного возрождения Десятихвостого могут оказаться достаточными даже фрагменты чакры каждого бидзю. Итачи положил кисть рядом с раскрытым свитком Эдо Тэнсэй. Его внимание переместилось с рисунка статуи на записанные Саске имена двух шиноби Облака. **Муга",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.173",
-          "state": "Находится в лаборатории, изучает полученный от Орочимару свиток Эдо Тэнсэй, видимых признаков рецидива нет."
+          "seen": "s23.text.174",
+          "state": "Продолжит изучать отмену Эдо Тэнсэй."
         },
         {
-          "state": "Находится в лаборатории, изучает полученный от Орочимару свиток Эдо Тэнсэй, видимых признаков рецидива нет."
+          "state": "Продолжит изучать отмену Эдо Тэнсэй."
         }
       ],
       "sources": [
@@ -3195,7 +3195,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s23.text.173"
+        "s23.text.174"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5185,17 +5185,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.173",
-          "state": "В лаборатории, Самэхада перебинтована и подготовлена к дороге; собирался предложить поиск товарищей."
+          "seen": "s23.text.174",
+          "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
         },
         {
-          "state": "В лаборатории, Самэхада перебинтована и подготовлена к дороге; собирался предложить поиск товарищей."
+          "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.173"
+        "s23.text.174"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -5335,7 +5335,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Курама",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-03-25T12:02:15",
@@ -5343,13 +5343,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.044"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "глаз оказался совсем близко. В глубине вертикального зрачка отражалась маленькая человеческая фигура. **Курама:** — Что?.. Он ещё некоторое время смотрел на Шики, словно ожидая продолжения вопроса, скрытого условия или предложения сделки. Ничего подобного не п",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.167"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5364,6 +5357,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.169"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "ожем утверждать, что принцип полностью идентичен. **Мугами Шики:** — Я также поговорил с Девятихвостым. Его зовут Курама. Нападение на Коноху при рождении Наруто произошло под воздействием Шарингана человека в маске. Минато освободил Кураму от контроля. Наруто",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [
@@ -6108,7 +6108,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -6116,13 +6116,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-10-30T18:33:00",
-          "excerpt": "оизвольно прижал ладонь к печати на животе. Его лицо стало серьёзным, почти взрослым. **Наруто:** — Тогда Пэйн, человек в маске… все они с самого начала собирали не просто оружие. Би слегка кивнул, прислушиваясь к новой фразе Гьюки. Под тёмными стёклами очков ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.153"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -6137,6 +6130,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.162"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "ью и приобрели часть его чакры. Оба мертвы. Если Кабуто сможет воскресить их с сохранением этой способности, человек в маске потенциально получит последнюю необходимую часть. Гьюки не знает, сработает ли это. Но Би уже отправил предупреждение Райкагэ. **Итачи:",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [
@@ -7262,7 +7262,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 304,
+      "mention_count": 305,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7270,13 +7270,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T18:12:00",
-          "excerpt": "ext color=\"secondary\" size=\"xs\">Четверг, 28 октября 1287 года · 11:25</text> **Мугами Шики:** — Да. Орочимару попрощался и направился обратно в Страну Рек. Джирайя свернул карту, закинул свиток за спину и повёл Шики с Саске на восток. --- <text color=\"secondar",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.150"
         },
         {
           "at": "0010-10-30T18:20:00",
@@ -7291,21 +7284,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.173"
+        },
+        {
+          "at": "0010-10-30T19:28:00",
+          "excerpt": "# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:28</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Десятихвостый. Гэдо Мазо — его тело. Орочимару перестал улыбаться. **Мугами Шики:** — Восьмихвостого зовут Гьюки. Именно он рассказ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.174"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.173",
-          "state": "Работает с неидентифицированным образцом ткани с белёсыми подвижными волокнами, прервал подачу раствора и подошёл выслушать доклад."
+          "seen": "s23.text.174",
+          "state": "Сопоставил принципы Созидания Всего Сущего с Чёрным Генезисом, не утверждает тождество; спросил о попадании тела к Нагато."
         },
         {
-          "state": "Работает с неидентифицированным образцом ткани с белёсыми подвижными волокнами, прервал подачу раствора и подошёл выслушать доклад."
+          "state": "Сопоставил принципы Созидания Всего Сущего с Чёрным Генезисом, не утверждает тождество; спросил о попадании тела к Нагато."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.173"
+        "s23.text.174"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8540,6 +8540,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.174",
         "s23.text.173"
       ]
     },
@@ -25253,7 +25254,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.173",
+          "seen": "s23.text.174",
           "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
@@ -25263,7 +25264,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.173"
+        "s23.text.174"
       ]
     },
     "sasuke_communication_plate": {
@@ -28916,5 +28917,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2503
+  "source_turns_indexed": 2504
 }
