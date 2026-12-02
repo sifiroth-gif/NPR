@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.078",
+  "cursor": "s24.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -8730,6 +8730,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.079",
         "s24.text.057",
         "s24.text.058",
         "s24.text.059",
@@ -26984,7 +26985,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 299,
+      "mention_count": 300,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26992,13 +26993,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-12T08:42:00",
-          "excerpt": "лась на его ладонь. Её маленькое тело привычно обвилось вокруг запястья, поверх чёрных ветвящихся линий. Сирамэ осталась неподвижной. Даже её язык перестал появляться изо рта. Несколько долгих секунд она смотрела на раскрытую ладонь Шики. Затем приблизилась и ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.059"
         },
         {
           "at": "0010-11-12T08:46:00",
@@ -27013,6 +27007,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.061"
+        },
+        {
+          "at": "0010-11-12T15:09:30",
+          "excerpt": "м. **Коюки:** — Ты тёплый… Она поднялась чуть выше, опираясь на складки мокрой ткани. Чешуя на её шее тихо зашуршала. Сирамэ возле ручья не было. Из бокового прохода донёсся обычный шелест других змей, но никто не приблизился к ним. Коюки подняла голову к лицу",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.079"
         }
       ],
       "projections": [
@@ -28633,8 +28634,7 @@
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
-        "Уббо-Сатла",
-        "ubbo_sathla"
+        "Уббо-Сатла"
       ],
       "facts": [],
       "id": "ubbo_sathla",
@@ -28682,8 +28682,7 @@
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
-        "recovery/HOT.json",
-        "s24.text.078"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29023,13 +29022,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 286,
+      "mention_count": 287,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29037,13 +29037,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-12T08:42:00",
-          "excerpt": "да я умру. Я ведь… Шики протянул им руки и грустно усмехнулся. **Мугами Шики:** — Не обычный мальчик. Коюки перебралась на его ладонь. Её маленькое тело привычно обвилось вокруг запястья, поверх чёрных ветвящихся линий. Сирамэ осталась неподвижной. Даже её язы",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.059"
         },
         {
           "at": "0010-11-12T08:46:00",
@@ -29058,16 +29051,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.061"
+        },
+        {
+          "at": "0010-11-12T15:09:30",
+          "excerpt": "ых не обнаруживалось признаков тревоги. Разлом сомкнулся. На прибрежном камне шевельнулась маленькая белая змея. Коюки подняла голову и быстро направилась к Шики, огибая углубления в породе. **Коюки:** — Шики! Она остановилась возле его ног. Её язык несколько ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.061",
-          "state": "Осталась с Сирамэ, попрощалась со Шики; не раскрывает тайну."
+          "seen": "s24.text.079",
+          "state": "Встретила Шики у ручья, заметила тепло при добровольном контакте, спросила, нашёл ли мать и помогла ли она."
+        },
+        {
+          "state": "Встретила Шики у ручья, заметила тепло при добровольном контакте, спросила, нашёл ли мать и помогла ли она."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s24.text.079"
       ]
     },
     "white_snake_sage": {
@@ -29773,5 +29778,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2606
+  "source_turns_indexed": 2607
 }
