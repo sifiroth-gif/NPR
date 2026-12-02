@@ -3238,27 +3238,6 @@
         "recovery/cast/itachi.json"
       ]
     },
-    "itachi_hiraishin_coin": {
-      "aliases": [
-        "itachi hiraishin coin"
-      ],
-      "facts": [],
-      "id": "itachi_hiraishin_coin",
-      "kind": "item",
-      "label": "itachi hiraishin coin",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s23.text.140",
-          "turn": "s23.text.140"
-        }
-      ],
-      "sources": [
-        "s23.text.140"
-      ]
-    },
     "itachi_induction_meds_s20": {
       "aliases": [
         "itachi induction meds s20",
@@ -4246,27 +4225,6 @@
         "recovery/cast/kashiwagi_masato.json"
       ]
     },
-    "kassogtha_archive_s23": {
-      "aliases": [
-        "kassogtha archive s23",
-        "Слоистое хранилище записей Кассогты"
-      ],
-      "facts": [],
-      "id": "kassogtha_archive_s23",
-      "kind": "item",
-      "label": "Слоистое хранилище записей Кассогты",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "since": "s23.text.070",
-          "turn": "s23.text.073"
-        }
-      ],
-      "sources": [
-        "s23.text.073"
-      ]
-    },
     "keiji": {
       "aliases": [
         "keiji",
@@ -5231,27 +5189,6 @@
       ],
       "sources": [
         "recovery/cast/kisame.json"
-      ]
-    },
-    "kisame_hiraishin_coin": {
-      "aliases": [
-        "kisame hiraishin coin"
-      ],
-      "facts": [],
-      "id": "kisame_hiraishin_coin",
-      "kind": "item",
-      "label": "kisame hiraishin coin",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "kisame",
-          "since": "s23.text.140",
-          "turn": "s23.text.140"
-        }
-      ],
-      "sources": [
-        "s23.text.140"
       ]
     },
     "konan": {
@@ -7341,27 +7278,6 @@
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
         "s23.text.200"
-      ]
-    },
-    "orochimaru_edo_scroll": {
-      "aliases": [
-        "orochimaru edo scroll"
-      ],
-      "facts": [],
-      "id": "orochimaru_edo_scroll",
-      "kind": "item",
-      "label": "orochimaru edo scroll",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s23.text.136",
-          "turn": "s23.text.136"
-        }
-      ],
-      "sources": [
-        "s23.text.136"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -25409,27 +25325,6 @@
         "recovery/cast/sasuke.json"
       ]
     },
-    "sasuke_communication_plate": {
-      "aliases": [
-        "sasuke communication plate"
-      ],
-      "facts": [],
-      "id": "sasuke_communication_plate",
-      "kind": "item",
-      "label": "sasuke communication plate",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s23.text.140",
-          "turn": "s23.text.140"
-        }
-      ],
-      "sources": [
-        "s23.text.140"
-      ]
-    },
     "sayu": {
       "aliases": [
         "sayu",
@@ -29077,34 +28972,6 @@
       "source": "s22.text.076",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "orochimaru_edo_scroll",
-      "source": "s23.text.136",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
-      "from": "itachi_hiraishin_coin",
-      "source": "s23.text.140",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
-      "from": "kisame_hiraishin_coin",
-      "source": "s23.text.140",
-      "status": "projected",
-      "to": "kisame",
-      "type": "held_by"
-    },
-    {
-      "from": "sasuke_communication_plate",
-      "source": "s23.text.140",
-      "status": "projected",
-      "to": "itachi",
       "type": "held_by"
     }
   ],
