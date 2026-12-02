@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.031",
+  "cursor": "s24.text.032",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2596,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T02:31:00",
-          "excerpt": "ббо-Сатла. Абхот. Кассогта… Он медленно повторил три имени. **Орочимару:** — Шики, сколько же времени существует та часть тебя, которая помнит всё это? Хаширама наконец поднял голову. На его лице сохранялось потрясение, но исчезло прежнее недоумение. **Хаширам",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.028"
         },
         {
           "at": "0010-11-10T02:33:00",
@@ -2625,11 +2618,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.030"
+        },
+        {
+          "at": "0010-11-10T02:44:00",
+          "excerpt": ". От неё поднимался лёгкий травяной аромат. Первый сел рядом с братом и с интересом посмотрел на закрытый футляр. **Хаширама Сенджу:** — Забавно. Когда я был жив, многие хотели заполучить мои клетки. Но мне почему-то никогда не приходило в голову раздавать их ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.032"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.031",
+          "seen": "s24.text.032",
           "state": "Поставил чайник.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2955,7 +2955,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.031",
+          "seen": "s24.text.032",
           "state": "Попросил включить собственную ответственность в список вопросов."
         },
         {
@@ -2964,7 +2964,8 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.032"
       ]
     },
     "hisato_shrine_s20": {
@@ -6744,7 +6745,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.031",
+          "seen": "s24.text.032",
           "state": "Начал письмо Наруто, не отправил.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7447,7 +7448,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 351,
+      "mention_count": 352,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7455,13 +7456,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:33:00",
-          "excerpt": "ого брата. Я не помню как он родился, может до меня, может позже. Но тут, и это ответ на ваш вопрос Орочимару, время оно хмммм оно не такое в какие-то моменты жизни его не было вовсе и я не знаю когда оно появилось #головная боль, кровотечение из носа# <text c",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.029"
         },
         {
           "at": "0010-11-10T02:36:00",
@@ -7476,21 +7470,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.031"
+        },
+        {
+          "at": "0010-11-10T02:44:00",
+          "excerpt": "xt color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:44</text> ### Страна Рек. Лаборатория Орочимару. Кухня Шики положил руку перед Орочимару. Саннин осторожно поддержал предплечье, осматривая расположение поверхностных сосудов. Его пальцы задержалис",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.032"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.031",
-          "state": "Принёс пустую пробирку по просьбе Шики; не берёт кровь самовольно. Предложил исследовать устойчивость организма и свойства отделённой ткани."
+          "seen": "s24.text.032",
+          "state": "Получил свежую пробу с согласия Шики; подписал, герметично закрыл, хранит в защитном футляре, намерен исследовать отдельно."
         },
         {
-          "state": "Принёс пустую пробирку по просьбе Шики; не берёт кровь самовольно. Предложил исследовать устойчивость организма и свойства отделённой ткани."
+          "state": "Получил свежую пробу с согласия Шики; подписал, герметично закрыл, хранит в защитном футляре, намерен исследовать отдельно."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.031"
+        "s24.text.032"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -14631,7 +14632,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.031",
+        "s24.text.032",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
@@ -14651,7 +14652,8 @@
         "s24.text.027",
         "s24.text.028",
         "s24.text.029",
-        "s24.text.030"
+        "s24.text.030",
+        "s24.text.031"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -28184,7 +28186,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28192,13 +28194,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-10T02:29:00",
-          "excerpt": "ствовать вражескому гендзюцу была приобретена ещё в эпоху, когда встреча с Учиха нередко означала смерть. **Тобирама Сенджу:** — Передача образов без вмешательства в наши собственные воспоминания? Он помедлил, затем сел рядом с братом. **Тобирама Сенджу:** — Х",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.027"
         },
         {
           "at": "0010-11-10T02:31:00",
@@ -28213,11 +28208,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.031"
+        },
+        {
+          "at": "0010-11-10T02:44:00",
+          "excerpt": "осле увиденных воспоминаний даже небольшое количество крови Кассогты заслуживало совершенно особого внимания. **Тобирама Сенджу:** — Ты собираешься исследовать её отдельно от остальных культур? **Орочимару:** — Разумеется. Тем более что я уже знаком с некоторы",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.032"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.031",
+          "seen": "s24.text.032",
           "state": "Предположил различие между обладанием образцом и приобретением способностей.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28230,7 +28232,7 @@
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.031"
+        "s24.text.032"
       ]
     },
     "treprostinil_order_s20": {
@@ -29370,5 +29372,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2561
+  "source_turns_indexed": 2562
 }

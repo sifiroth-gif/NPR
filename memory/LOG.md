@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.032: Орочимару (`npc/orochimaru`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
 - s24.text.031: Орочимару (`npc/orochimaru`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s24.text.030: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Орочимару (`npc/orochimaru`), Хаширама Сенджу (`npc/hashirama`), план сюжета
 - s24.text.029: Орочимару (`npc/orochimaru`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.175: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s23.text.174: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`)
 - s23.text.173: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Орочимару (`npc/orochimaru`)
-- s23.text.172: Саске Учиха (`npc/sasuke`), Джирайя (`npc/jiraiya`), Киллер Би (`npc/killer_b`), Кисамэ Хошигаки (`npc/kisame`)
