@@ -19,7 +19,7 @@
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
-- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 27 ход(ов), s24–s24
+- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 28 ход(ов), s24–s24
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
@@ -359,6 +359,7 @@
 - Страна Рек, дорога к Мьёбокудзану · `places/strana-rek-doroga-k-mebokudzanu` · 1 ход(ов), s22–s22
 - Страна Рек, дорога к южному перевалу · `places/strana-rek-doroga-k-yuzhnomu-perevalu` · 1 ход(ов), s12–s12
 - Страна Рек, дорога у внешних ворот Седьмого колодца · `places/strana-rek-doroga-u-vneshnikh-vorot-sedmogo-kolodtsa` · 1 ход(ов), s09–s09
+- Страна Рек, горная тропа от убежища в направлении Страны Железа · `places/strana-rek-gornaya-tropa-ot-ubezhishcha-v-napravlenii-strany` · 1 ход(ов), s24–s24
 - Страна Рек, кабинет лекаря предгорной деревни · `places/strana-rek-kabinet-lekarya-predgornoy-derevni` · 1 ход(ов), s20–s20
 - Страна Рек, лесная дорога от северного святилища · `places/strana-rek-lesnaya-doroga-ot-severnogo-svyatilishcha` · 1 ход(ов), s15–s15
 - Страна Рек, нижний каменный уступ у реки · `places/strana-rek-nizhniy-kamennyy-ustup-u-reki` · 1 ход(ов), s11–s11
