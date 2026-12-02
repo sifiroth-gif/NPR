@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.175",
+  "cursor": "s23.text.176",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -593,20 +593,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s23.text.175:0": {
+    "canon:s23.text.176:0": {
       "aliases": [
-        "canon:s23.text.175:0",
-        "s23.175: исправление ведущего. Орочимару не знает Чёрный Генезис; его реплика о названии и сходстве в s23.174 отменена. Саске и Итачи не сообщали ему эту технику. Источник знания Б"
+        "canon:s23.text.176:0",
+        "s23.176: по прямому уточнению игрока сохраняется произнесённое Орочимару в 174 название Чёрный Генезис; отменяется реткон 175. Названный Орочимару источник — Сирамэ, разговор 29 ок"
       ],
       "facts": [],
-      "id": "canon:s23.text.175:0",
+      "id": "canon:s23.text.176:0",
       "kind": "canon",
-      "label": "s23.175: исправление ведущего. Орочимару не знает Чёрный Генезис; его реплика о названии и сходстве в s23.174 отменена. Саске и Итачи не сообщали ему эту технику. Источник знания Б",
+      "label": "s23.176: по прямому уточнению игрока сохраняется произнесённое Орочимару в 174 название Чёрный Генезис; отменяется реткон 175. Названный Орочимару источник — Сирамэ, разговор 29 ок",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.175"
+        "s23.text.176"
       ]
     },
     "captive_guard": {
@@ -3166,7 +3166,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 308,
+      "mention_count": 309,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3174,13 +3174,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:19:20",
-          "excerpt": "льских материалов. На длинном столе лежали развёрнутые свитки, несколько старых карт и листы, исписанные рукой Итачи. Сам старший Учиха сидел возле настольной лампы, изучая переданный Орочимару свиток Эдо Тэнсэй. Рядом стояла чашка с давно остывшим чаем. Сангэ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.173"
         },
         {
           "at": "0010-10-30T19:28:00",
@@ -3195,11 +3188,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.175"
+        },
+        {
+          "at": "0010-10-30T19:30:00",
+          "excerpt": "вание этого искусства тайной. О его механизме я ничего не знаю. Сходство с техникой Хагоромо — моё предположение. Итачи закрыл свиток. Его взгляд задержался на Орочимару. **Итачи:** — В следующий раз лучше спрашивать самого Шики. Орочимару чуть наклонил голову",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.176"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.175",
+          "seen": "s23.text.176",
           "state": "Продолжит изучать отмену Эдо Тэнсэй."
         },
         {
@@ -3210,8 +3210,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s23.text.175"
+        "recovery/HOT.json"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -5201,7 +5200,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.175",
+          "seen": "s23.text.176",
           "state": "Предложил проверить известные ему прежние ритуальные места Акацуки; сейчас их использование неизвестно."
         },
         {
@@ -5210,7 +5209,8 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.176"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7277,7 +7277,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 306,
+      "mention_count": 307,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7285,13 +7285,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:19:20",
-          "excerpt": "Да. До скорого Дижирая #кладу руку на плечо хирайшин в убежище Орочимару# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:19</text> ### Восточное побережье Страны Огня **Мугами Шики:** — Да. До скорого, Джирайя. Шики положил рук",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.173"
         },
         {
           "at": "0010-10-30T19:28:00",
@@ -7306,21 +7299,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.175"
+        },
+        {
+          "at": "0010-10-30T19:30:00",
+          "excerpt": "О нет, так просто вы не уйдете от вопроса. Вы ее назвали. Мастеру: хреново объяснил Орочимару точно назвал название. Мастер: согласен, откатывать уже произнесённую реплику было плохим решением. Сохраняю её. Источник осведомлённости будет иметь внутриигровое об",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.176"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.175",
-          "state": "Знает Бётон и Шитон по прежним отчётам Кабуто, интересуется развитием способностей; Чёрный Генезис неизвестен."
+          "seen": "s23.text.176",
+          "state": "Назвал Сирамэ источником знания о Чёрном Генезисе, механизм не знает."
         },
         {
-          "state": "Знает Бётон и Шитон по прежним отчётам Кабуто, интересуется развитием способностей; Чёрный Генезис неизвестен."
+          "state": "Назвал Сирамэ источником знания о Чёрном Генезисе, механизм не знает."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.175"
+        "s23.text.176"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8555,9 +8555,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.175",
+        "s23.text.176",
         "s23.text.173",
-        "s23.text.174"
+        "s23.text.174",
+        "s23.text.175"
       ]
     },
     "place:11014cbdb7475554": {
@@ -25270,7 +25271,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.175",
+          "seen": "s23.text.176",
           "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
@@ -25279,7 +25280,8 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.176"
       ]
     },
     "sasuke_communication_plate": {
@@ -26280,7 +26282,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 289,
+      "mention_count": 290,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26288,13 +26290,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-27T00:19:00",
-          "excerpt": "амэ машинально опустил ладонь на рукоять меча. В коридоре послышалось знакомое скольжение тяжёлого змеиного тела. Сирамэ приблизилась к открытому дверному проёму. Её голова поднялась над каменным полом, а раздвоенный язык несколько раз мелькнул в воздухе. **Си",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.130"
         },
         {
           "at": "0010-10-27T07:46:00",
@@ -26309,6 +26304,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.132"
+        },
+        {
+          "at": "0010-10-30T19:30:00",
+          "excerpt": "н несколько секунд рассматривал Шики, затем откинул волосы с лица. **Орочимару:** — Вчера я разговаривал с Сирамэ. Меня интересовало, насколько существенно изменилась природа твоего сендзюцу после посещения Рьючидо. Она упомянула, что в сентябре наблюдала за с",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.176"
         }
       ],
       "projections": [
@@ -28932,5 +28934,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2505
+  "source_turns_indexed": 2506
 }
