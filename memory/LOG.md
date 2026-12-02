@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.185: Шуб-Ниггурат (`npc/shub_niggurath`)
+- s23.text.184: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.183: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s23.text.182: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s23.text.181: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
@@ -60,5 +62,3 @@
 - s23.text.128: Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), вещь `kagero_foundation_sheet`, поправки игрока: 1
 - s23.text.127: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Командир отряда АНБУ (`npc/leaf_detachment_leader_s23`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s23.text.126: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
-- s23.text.125: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
-- s23.text.124: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Коюки (`npc/western_nest_young_courier`), Какаши Хатакэ (`npc/kakashi`), Гаара (`npc/gaara`)
