@@ -2,5 +2,8 @@
 
 ТОЛЬКО ВЕДУЩИЙ. Не раскрывать без добытых в игре доказательств.
 
+## Намерение
+- learn_war: goal: Понять угрозу войны и судьбу Конохи; next: Выслушать сведения Шики и Учиха, обсудить с Тобирамой возможность содействия миру; due: 0010-11-14T18:00:00; flaw: Старые представления о деревнях и Мадаре; if_unopposed: Сформулирует собственное предложение по предотвращению войны.
+
 ## Психика
-- cognition: masked_madara: turn: s24.text.009; stimulus: называет себя Учиха Мадара.; outcome: received; affect: surprise; affect_strength: 2; limit: received; evidence_ids: e55baf848aa171d497426ed249f9f54c122746dbe3c33121a7ecd766f4ebfd80
+- cognition: masked_madara: turn: s24.text.009; stimulus: называет себя Учиха Мадара.; outcome: received; affect: surprise; affect_strength: 2; limit: received; evidence_ids: e55baf848aa171d497426ed249f9f54c122746dbe3c33121a7ecd766f4ebfd80; intent: learn_war: goal: Понять угрозу войны и судьбу Конохи; next: Выслушать сведения Шики и Учиха, обсудить с Тобирамой возможность содействия миру; due: 0010-11-14T18:00:00; flaw: Старые представления о деревнях и Мадаре; if_unopposed: Сформулирует собственное предложение по предотвращению войны.; status: committed; turn: s24.text.011; psyche: decides: Ищет добровольное согласие, готов защищать людей, не абсолютизирует власть.; deep_fear: Возвращение эпохи межклановых войн.; boundary: Не допускает бессмысленной гибели детей ради власти.; name: Хаширама Сенджу

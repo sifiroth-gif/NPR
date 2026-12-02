@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.010",
+  "cursor": "s24.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s24.text.010:0": {
-      "aliases": [
-        "canon:s24.text.010:0",
-        "Прямая поправка игрока s24.text.010: при возвращении Хокагэ Шики сформировал тела биологического возраста 35 лет, а если умерший был моложе — возраста на момент смерти. Хаширама, Т"
-      ],
-      "facts": [],
-      "id": "canon:s24.text.010:0",
-      "kind": "canon",
-      "label": "Прямая поправка игрока s24.text.010: при возвращении Хокагэ Шики сформировал тела биологического возраста 35 лет, а если умерший был моложе — возраста на момент смерти. Хаширама, Т",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s24.text.010"
       ]
     },
     "captive_guard": {
@@ -2612,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2620,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T01:00:00",
-          "excerpt": "ёл Хаширама, следом — Тобирама. Минато принёс сложенную чистую одежду и положил её на столик рядом с маской. **Хаширама Сенджу:** — А, очнулся! Хорошо. Я уже начал думать, что наше возвращение стоило тебе жизни. Первый Хокагэ улыбнулся, однако, заметив состоян",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.008"
         },
         {
           "at": "0010-11-10T01:12:00",
@@ -2641,11 +2618,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.010"
+        },
+        {
+          "at": "0010-11-10T01:19:00",
+          "excerpt": "года · 01:19</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Орочимару на месте? **Хаширама Сенджу:** — Да. Кажется, он вообще не покидал лабораторию с момента нашего возвращения. Шики медленно продвигался по коридору. Каждый шаг отзывался тупо",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.010",
+          "seen": "s24.text.011",
           "state": "Предложил пройти на кухню, знает расположение запасов.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2658,7 +2642,7 @@
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.010"
+        "s24.text.011"
       ]
     },
     "hiashi": {
@@ -2972,7 +2956,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.010",
+          "seen": "s24.text.011",
           "state": "Сам решил выяснить действия Данзо и выслушать братьев до связи с Конохой."
         },
         {
@@ -2981,8 +2965,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.010"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3407,8 +3390,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s24.text.010"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3687,12 +3669,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.172",
+          "seen": "s24.text.011",
           "state": "Намеренно остаётся с Наруто и Би несколько дней, затем намерен попытаться попасть к Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s24.text.011"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5915,8 +5898,7 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ",
-        "leaf_detachment_leader_s23"
+        "Командир отряда АНБУ"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5931,8 +5913,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json",
-        "s24.text.010"
+        "recovery/cast/leaf_detachment_leader_s23.json"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -6765,7 +6746,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.010",
+          "seen": "s24.text.011",
           "state": "Предложил опору и подал одежду.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6778,8 +6759,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.010"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -7469,7 +7449,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 330,
+      "mention_count": 331,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7477,13 +7457,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T01:00:00",
-          "excerpt": "\" size=\"xs\">Среда, 10 ноября 1287 года · 01:00</text> ### Страна Рек. Медицинское крыло лаборатории Орочимару Шики оглядел свою одежду. От прежнего одеяния мало что осталось: ткань на плечах и спине была разорвана, края рукавов пропитались засохшей чёрной кров",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.008"
         },
         {
           "at": "0010-11-10T01:12:00",
@@ -7498,16 +7471,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.010"
+        },
+        {
+          "at": "0010-11-10T01:19:00",
+          "excerpt": "#по дороге на кухню# Орочимару на месте? <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 01:19</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Орочимару на месте? **Ха",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.006",
-          "state": "Предупредил о риске вмешательства, распорядился перенести Шики на стол; наблюдал за его состоянием."
+          "seen": "s24.text.011",
+          "state": "Встретил Шики возле рабочего кабинета, проводил до кухни, предложил обсудить тайну возвращения."
+        },
+        {
+          "state": "Встретил Шики возле рабочего кабинета, проводил до кухни, предложил обсудить тайну возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s24.text.011"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14611,6 +14596,24 @@
         "s09.text.071"
       ]
     },
+    "place:6c7b69343169701a": {
+      "aliases": [
+        "place:6c7b69343169701a",
+        "Страна Рек, лаборатория Орочимару, кухня",
+        "Страна Рек",
+        "лаборатория Орочимару"
+      ],
+      "facts": [],
+      "id": "place:6c7b69343169701a",
+      "kind": "place",
+      "label": "Страна Рек, лаборатория Орочимару, кухня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.011"
+      ]
+    },
     "place:6c8274b533669d6a": {
       "aliases": [
         "place:6c8274b533669d6a",
@@ -14746,10 +14749,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.010",
         "s24.text.006",
         "s24.text.007",
-        "s24.text.008"
+        "s24.text.008",
+        "s24.text.010"
       ]
     },
     "place:6d89e17fef77e2bc": {
@@ -28174,7 +28177,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.010",
+          "seen": "s24.text.011",
           "state": "Согласен дождаться свидетельств; не считает прежний титул действующим правом командовать.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28187,7 +28190,7 @@
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.010"
+        "s24.text.011"
       ]
     },
     "treprostinil_order_s20": {
@@ -28780,12 +28783,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.153",
+          "seen": "s24.text.011",
           "state": "Попрощался с Шики у святилища, остался в Стране Рек."
         }
       ],
       "sources": [
-        "recovery/cast/yig.json"
+        "recovery/cast/yig.json",
+        "s24.text.011"
       ]
     },
     "yig_vault_collective": {
@@ -29320,5 +29324,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2540
+  "source_turns_indexed": 2541
 }
