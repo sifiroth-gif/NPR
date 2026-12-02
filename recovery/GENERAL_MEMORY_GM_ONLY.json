@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.089",
+  "cursor": "s24.text.090",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2955,8 +2955,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json",
-        "s24.text.089"
+        "recovery/cast/hiruzen.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -7455,7 +7454,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 361,
+      "mention_count": 362,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7463,13 +7462,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-16T15:10:30",
-          "excerpt": "ое тело улеглось на камнях рядом с Шики, освобождая место для Коюки. **Сирамэ:** — Я забрала первый комплект у Орочимару. Его доставили в твою комнату. Всё упаковано, можешь примерить. За прошедшие четыре дня убежище заметно изменилось. В верхних помещениях сл",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.081"
         },
         {
           "at": "0010-11-16T15:16:30",
@@ -7484,21 +7476,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.089"
+        },
+        {
+          "at": "0010-11-16T15:43:30",
+          "excerpt": "color=\"secondary\" size=\"xs\">Вторник, 16 ноября 1287 года · 15:43</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Не я, мать, я переродился. Но не знал, что это уничтожит прошлое. Орочимару перестал вращать пробирку между пальцами. Несколько сек",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.089",
-          "state": "Обнаружил исчезновение добровольной пробы крови s24.032 и остальных сохранившихся образцов Шики. Показал целую пустую пробирку, не знает причины, спросил о переменах."
+          "seen": "s24.text.090",
+          "state": "Услышал о перерождении, сопоставил с ранее показанными воспоминаниями, подтвердил сохранность записей. Спросил о судьбе прежней плоти; новый забор не предлагает."
         },
         {
-          "state": "Обнаружил исчезновение добровольной пробы крови s24.032 и остальных сохранившихся образцов Шики. Показал целую пустую пробирку, не знает причины, спросил о переменах."
+          "state": "Услышал о перерождении, сопоставил с ранее показанными воспоминаниями, подтвердил сохранность записей. Спросил о судьбе прежней плоти; новый забор не предлагает."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.089"
+        "s24.text.090"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -23708,9 +23707,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.089",
+        "s24.text.090",
         "s24.text.034",
-        "s24.text.035"
+        "s24.text.035",
+        "s24.text.089"
       ]
     },
     "place:f3593f2bacdbeec8": {
@@ -27055,7 +27055,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 309,
+      "mention_count": 310,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27063,13 +27063,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-16T15:34:30",
-          "excerpt": "стоявшую возле карты корзину с припасами и спустилась на свободный край скамьи, чтобы рассмотреть её содержимое. Сирамэ осталась рядом с Шики, не вмешиваясь в разговор. Хирузен вновь посмотрел на своего собеседника и улыбнулся. На его молодом лице эта улыбка в",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.087"
         },
         {
           "at": "0010-11-16T15:37:30",
@@ -27084,26 +27077,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.089"
+        },
+        {
+          "at": "0010-11-16T15:43:30",
+          "excerpt": ". Саннин взял карандаш, но записывать услышанное пока не стал. **Орочимару:** — Перерождение. Любопытно. Сирамэ переместилась ближе к краю стола, чтобы лучше видеть собеседника. **Сирамэ:** — Орочимару, он вернулся живым. Пожалуй, это важнее твоих пробирок. Са",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.090"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.089",
-          "state": "Добровольно согласилась посетить родителей Шики, сопроводила к Орочимару.",
+          "seen": "s24.text.090",
+          "state": "Самостоятельно напомнила Орочимару, что возвращение Шики важнее пробирок.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Добровольно согласилась посетить родителей Шики, сопроводила к Орочимару.",
+          "state": "Самостоятельно напомнила Орочимару, что возвращение Шики важнее пробирок.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
         "recovery/HOT.json",
-        "s24.text.089"
+        "s24.text.090"
       ]
     },
     "shiranami": {
@@ -29095,14 +29095,13 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 296,
+      "mention_count": 297,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29110,13 +29109,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-16T15:34:30",
-          "excerpt": "её рядом с остальными. Тобирама тем временем аккуратно свернул карту, чтобы её края не занимали половину стола. Коюки обратила внимание на стоявшую возле карты корзину с припасами и спустилась на свободный край скамьи, чтобы рассмотреть её содержимое. Сирамэ о",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.087"
         },
         {
           "at": "0010-11-16T15:37:30",
@@ -29131,11 +29123,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.089"
+        },
+        {
+          "at": "0010-11-16T15:43:30",
+          "excerpt": "соседнюю операционную. Вместо этого отодвинул от стола стул. На его лице уже не было прежней насмешливой улыбки. Коюки с интересом следила за его действиями, а Сирамэ терпеливо ждала окончания разговора. Из соседнего помещения продолжал доноситься равномерный ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.089",
+          "seen": "s24.text.090",
           "state": "Получила согласие на поездку, добровольно перенеслась вместе с Шики."
         },
         {
@@ -29144,8 +29143,7 @@
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s24.text.089"
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -29858,5 +29856,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2616
+  "source_turns_indexed": 2617
 }
