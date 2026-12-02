@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.158",
+  "cursor": "s23.text.159",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5325,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Девятихвостый",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-03-25T12:02:11",
@@ -5333,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.042"
-        },
-        {
-          "at": "0010-10-30T18:40:00",
-          "excerpt": "Умный. Да и есть ещё один хороший вопрос. Девятихвостый, его и часть они не получили. Что будет с погоней за последней частью дальше? <text color=\"secondary\" size=\"xs\">Суббота, 30 октября 1287 года · 18:34</text> ### Вост",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.154"
         },
         {
           "at": "0010-10-30T18:54:00",
@@ -5354,21 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.158"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "## Внутренний мир Наруто **Мугами Шики:** — Мы с ней, хотя пола у неё отродясь не было, теперь одно. Девятихвостый перестал двигаться. Его хвосты один за другим опустились на затопленный пол клетки. Впервые за обе встречи зверь рассматривал Шики без открытой в",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.159"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.158",
-          "state": "Узнал Шики, заметил изменение присутствия Немеры, спросил, что произошло."
+          "seen": "s23.text.159",
+          "state": "Услышал о единстве Шики и Немеры, проверил близость сигнатуры без касания, спросил о добровольности."
         },
         {
-          "state": "Узнал Шики, заметил изменение присутствия Немеры, спросил, что произошло."
+          "state": "Услышал о единстве Шики и Немеры, проверил близость сигнатуры без касания, спросил о добровольности."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
         "recovery/HOT.json",
-        "s23.text.158"
+        "s23.text.159"
       ]
     },
     "kurihara_naoto": {
@@ -7026,17 +7026,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.158",
-          "state": "Добровольно участвует во внутреннем разговоре, сам подошёл к воротам."
+          "seen": "s23.text.159",
+          "state": "Подтвердил, что Шики рассказывал ему о слиянии весной, наблюдает разговор."
         },
         {
-          "state": "Добровольно участвует во внутреннем разговоре, сам подошёл к воротам."
+          "state": "Подтвердил, что Шики рассказывал ему о слиянии весной, наблюдает разговор."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.158"
+        "s23.text.159"
       ]
     },
     "neji": {
@@ -17928,6 +17928,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.159",
         "s23.text.158"
       ]
     },
@@ -28822,5 +28823,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2488
+  "source_turns_indexed": 2489
 }
