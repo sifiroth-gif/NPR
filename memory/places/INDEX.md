@@ -36,11 +36,11 @@
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 18 ход(ов), s05–s15
+- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 18 ход(ов), s24–s24
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
-- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 16 ход(ов), s24–s24
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 15 ход(ов), s15–s19
