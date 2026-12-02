@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.001",
+  "cursor": "s24.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4199,12 +4199,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
+          "seen": "s24.text.002",
           "state": "Принесла чашки для празднования."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "s24.text.002"
       ]
     },
     "kase": {
@@ -7322,7 +7323,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 321,
+      "mention_count": 322,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7330,13 +7331,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-31T00:14:00",
-          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:14</text> ### Лаборатория Орочимару **Мугами Шики:** — Они во мне. С Шинигами мы договорились. Хотя, наверное, это всё же были угрозы и шантаж. Орочимару тихо рассмеялся. Смех продолжался",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.199"
         },
         {
           "at": "0010-10-31T00:19:00",
@@ -7351,21 +7345,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
+        },
+        {
+          "at": "0010-10-31T00:28:00",
+          "excerpt": "=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:28</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Мы начнём с Четвёртого, в нём кусок Девятихвостого. А дальше будет видно. Если сможете меня подключить к источнику чакры, может, сп",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.001",
-          "state": "Освободил место у стола; выразил опасения по поводу встречи с Хирузеном и политических последствий, попросил предупредить перед возвращением сознания."
+          "seen": "s24.text.002",
+          "state": "Начал проектировать контур внешней чакропередачи, предложил собственные резервы и помощь Кисамэ, планирует подготовить основу к утру."
         },
         {
-          "state": "Освободил место у стола; выразил опасения по поводу встречи с Хирузеном и политических последствий, попросил предупредить перед возвращением сознания."
+          "state": "Начал проектировать контур внешней чакропередачи, предложил собственные резервы и помощь Кисамэ, планирует подготовить основу к утру."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.001"
+        "s24.text.002"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14146,7 +14147,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.001",
+        "s24.text.002",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14156,7 +14157,8 @@
         "s23.text.197",
         "s23.text.198",
         "s23.text.199",
-        "s23.text.200"
+        "s23.text.200",
+        "s24.text.001"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -25470,7 +25472,8 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет"
+        "Сехет",
+        "sehet_s23"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -25509,12 +25512,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.083",
+          "seen": "s24.text.002",
           "state": "Попрощался с Шики, остался в собственном жилище у Матери."
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json"
+        "recovery/cast/sehet_s23.json",
+        "s24.text.002"
       ]
     },
     "seina": {
@@ -29093,5 +29097,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2531
+  "source_turns_indexed": 2532
 }
