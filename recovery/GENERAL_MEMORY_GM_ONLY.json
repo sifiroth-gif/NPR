@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.014",
+  "cursor": "s24.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2596,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T01:19:00",
-          "excerpt": "года · 01:19</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Орочимару на месте? **Хаширама Сенджу:** — Да. Кажется, он вообще не покидал лабораторию с момента нашего возвращения. Шики медленно продвигался по коридору. Каждый шаг отзывался тупо",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.011"
         },
         {
           "at": "0010-11-10T01:24:00",
@@ -2625,11 +2618,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:29:00",
+          "excerpt": "стью, а ткань на спине была настолько деформирована, что восстановление прежнего покроя едва ли имело смысл. **Хаширама Сенджу:** — Полагаю, обычные портные нечасто сталкиваются с подобными повреждениями. **Орочимару:** — Боюсь, Первый, в вашем случае проблема",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.015"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.014",
+          "seen": "s24.text.015",
           "state": "Спросил о тяжести состояния внучки.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2641,8 +2641,7 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json",
-        "s24.text.014"
+        "recovery/HOT.json"
       ]
     },
     "hiashi": {
@@ -2956,17 +2955,17 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.014",
-          "state": "Хочет услышать объяснения Данзо, не меняет решения дождаться братьев."
+          "seen": "s24.text.015",
+          "state": "Начал список собеседников: Цунадэ, Данзо, Хомура, Кохару."
         },
         {
-          "state": "Хочет услышать объяснения Данзо, не меняет решения дождаться братьев."
+          "state": "Начал список собеседников: Цунадэ, Данзо, Хомура, Кохару."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.014"
+        "s24.text.015"
       ]
     },
     "hisato_shrine_s20": {
@@ -3384,18 +3383,14 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.014",
-          "state": "По коммуникатору сообщил о завершении разведки и намерении вернуться к утру."
-        },
-        {
+          "seen": "s24.text.015",
           "state": "По коммуникатору сообщил о завершении разведки и намерении вернуться к утру."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3641,7 +3636,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 203,
+      "mention_count": 204,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3649,13 +3644,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T19:19:00",
-          "excerpt": "жу тебе, чему научился. **Саске:** — Постарайся не разнести половину страны. Они соприкоснулись кулаками. Джирайя проводил обоих до выхода. Морской ветер трепал его длинные белые волосы, а свет фонаря подчёркивал глубокие складки возле глаз. Саннин задержался ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.172"
         },
         {
           "at": "0010-10-30T19:19:20",
@@ -3670,6 +3658,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:29:00",
+          "excerpt": "атория Орочимару. Кухня **Мугами Шики:** — Наруто тренируется с Восьмихвостым на каком-то острове, а Джирайя хотел добраться до Цунадэ. Минато заметно оживился при упоминании другого джинчурики. **Минато Намикадзе:** — Восьмихвостый? Облако помогает Наруто овл",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.015"
         }
       ],
       "projections": [
@@ -4120,12 +4115,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.147",
+          "seen": "s24.text.015",
           "state": "Вернулся в жилище Конохи через Хирайшин, убрал монету и сохранил записи; обещал сообщать результаты."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s24.text.015"
       ]
     },
     "kakuzu": {
@@ -4276,8 +4272,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s24.text.014"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -4660,8 +4655,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4705,8 +4699,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "s24.text.014"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5346,12 +5339,13 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.006",
+          "seen": "s24.text.015",
           "state": "Помог Минато подхватить Шики через покрывало; текущее местонахождение Шики ещё не выяснил."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "s24.text.015"
       ]
     },
     "konan": {
@@ -6719,7 +6713,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6727,13 +6721,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-10T01:12:00",
-          "excerpt": "Учиха он воспринял иначе. При упоминании старшего его дыхание на несколько мгновений задержалось. Минато оттолкнулся от стены. **Минато Намикадзе:** — Человек в маске… Я сражался с ним в ночь рождения Наруто. Если это действительно тот же человек, его простран",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.009"
         },
         {
           "at": "0010-11-10T01:14:00",
@@ -6748,26 +6735,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:29:00",
+          "excerpt": "ве, а Джирайя хотел добраться до Цунадэ. Минато заметно оживился при упоминании другого джинчурики. **Минато Намикадзе:** — Восьмихвостый? Облако помогает Наруто овладеть силой Девятихвостого? Любопытно, как изменились отношения между деревнями. Он задумчиво п",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.015"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.014",
-          "state": "Просит Шики связаться с Джирайей, если есть возможность.",
+          "seen": "s24.text.015",
+          "state": "Заинтересован сотрудничеством Облака, точное местонахождение не знает.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Просит Шики связаться с Джирайей, если есть возможность.",
+          "state": "Заинтересован сотрудничеством Облака, точное местонахождение не знает.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s24.text.014"
+        "s24.text.015"
       ]
     },
     "missing_guard": {
@@ -7457,7 +7451,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 334,
+      "mention_count": 335,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7465,13 +7459,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T01:20:00",
-          "excerpt": "о. Но сначала #по коммуникатору# Итачи, Саске слышно меня. Передо мной четверо Хокагэ, мы все ещё у Орочимару <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 01:20</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — Недолго. Н",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.012"
         },
         {
           "at": "0010-11-10T01:24:00",
@@ -7486,20 +7473,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:29:00",
+          "excerpt": "Наруто тренируется с восьмихвостый на каком-то острове, а джирая хотел добраться до Цунаде. Кстати Орочимару, где мои сумки и есть ли у вас человек которого можно отправить за новым комплектом одежды у него есть мерки <text color=\"secondary\" size=\"xs\">Среда, 1",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.015"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.014",
-          "state": "Подтвердил, что сообщил Хокагэ общие сведения об Акацуки, нападении и смене власти; деталей состояния Цунадэ не знает."
+          "seen": "s24.text.015",
+          "state": "Вернул сумки из шкафа медицинской комнаты; предложил снабженца на рассвете."
         },
         {
-          "state": "Подтвердил, что сообщил Хокагэ общие сведения об Акацуки, нападении и смене власти; деталей состояния Цунадэ не знает."
+          "state": "Вернул сумки из шкафа медицинской комнаты; предложил снабженца на рассвете."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.015"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14618,10 +14613,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.014",
+        "s24.text.015",
         "s24.text.011",
         "s24.text.012",
-        "s24.text.013"
+        "s24.text.013",
+        "s24.text.014"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -28187,7 +28183,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.014",
+          "seen": "s24.text.015",
           "state": "Считает решение лишить деревню врачебной помощи сомнительным, допускает необходимость проверить основания.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28199,8 +28195,7 @@
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s24.text.014"
+        "recovery/HOT.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -28234,7 +28229,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 199,
+      "mention_count": 200,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -28242,13 +28237,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-11-10T01:12:00",
-          "excerpt": "Шестым Хокагэ, и его действия вызывают вопросы. Хирузен нахмурился. **Хирузен Сарутоби:** — Данзо стал Хокагэ? А Цунадэ? Взгляд Шики переместился на Хашираму. Теперь, имея возможность непосредственно наблюдать живые ткани Первого, Шики обнаружил знакомые особе",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.009"
         },
         {
           "at": "0010-11-10T01:24:00",
@@ -28263,6 +28251,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:29:00",
+          "excerpt": "Мугами Шики:** — Наруто тренируется с Восьмихвостым на каком-то острове, а Джирайя хотел добраться до Цунадэ. Минато заметно оживился при упоминании другого джинчурики. **Минато Намикадзе:** — Восьмихвостый? Облако помогает Наруто овладеть силой Девятихвостого",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.015"
         }
       ],
       "projections": [
@@ -29333,5 +29328,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2544
+  "source_turns_indexed": 2545
 }
