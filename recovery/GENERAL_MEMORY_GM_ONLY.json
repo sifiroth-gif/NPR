@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.140",
+  "cursor": "s24.text.141",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4246,7 +4246,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 82,
+      "mention_count": 83,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4254,13 +4254,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-11-18T17:56:00",
-          "excerpt": "в краску на его лице, она сама покраснела и отвела взгляд. Её ладонь, однако, осталась на руке Шики. **Карин Узумаки:** — Можешь. Она произнесла это почти неслышно. Потом поправила очки и посмотрела на него ещё раз, уже с улыбкой. **Карин Узумаки:** — Я сама х",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.138"
         },
         {
           "at": "0010-11-19T06:30:00",
@@ -4275,22 +4268,29 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.140"
+        },
+        {
+          "at": "0010-11-19T06:43:00",
+          "excerpt": "альцем по одному из суставов Шики, затем поднесла его ладонь к своей щеке и ненадолго задержала её там. **Карин Узумаки:** — Ну всё. А то я тебя действительно никуда не отпущу. Она сказала это с улыбкой и сама разомкнула объятие. Села на краю кровати, нашла оч",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.141"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s24.text.140",
-          "state": "Проснулась рядом с Шики, ответила на ласку, сама поцеловала его и попросила ещё пять минут вместе."
+          "seen": "s24.text.141",
+          "state": "Провела ещё несколько минут в объятиях Шики, затем самостоятельно встала и начала готовить завтрак."
         },
         {
-          "state": "Проснулась рядом с Шики, ответила на ласку, сама поцеловала его и попросила ещё пять минут вместе."
+          "state": "Провела ещё несколько минут в объятиях Шики, затем самостоятельно встала и начала готовить завтрак."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.140"
+        "s24.text.141"
       ]
     },
     "kase": {
@@ -21713,8 +21713,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.140",
-        "s24.text.139"
+        "s24.text.141",
+        "s24.text.139",
+        "s24.text.140"
       ]
     },
     "place:d348aff8634e9e6c": {
@@ -30055,5 +30056,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2667
+  "source_turns_indexed": 2668
 }
