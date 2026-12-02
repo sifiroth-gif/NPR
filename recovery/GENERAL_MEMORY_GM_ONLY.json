@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.200",
+  "cursor": "s24.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2865,7 +2865,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2873,13 +2873,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0001-07-07T07:22:00",
-          "excerpt": ". По каменным плитам оставалась тёмная полоса. Один из служащих подошёл с ведром воды и грубой щёткой. Он начал оттирать кровь ещё до того, как носилки скрылись за дверью. Наверху Хирузен Сарутоби обменялся несколькими словами с экзаменатором. Их разговора сни",
-          "source": "archive/session-001-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s01.text.097"
         },
         {
           "at": "0001-07-07T08:49:00",
@@ -2894,6 +2887,13 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.056"
+        },
+        {
+          "at": "0010-10-31T00:20:00",
+          "excerpt": "ения. На металлическом подносе лежали четыре подписанных контейнера. Хаширама Сенджу. Тобирама Сенджу. Хирузен Сарутоби. Минато Намикадзе. Четыре человека, чьи лица были высечены в скале над Конохой, чьи решения определили судьбы нескольких поколений шиноби. О",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.001"
         }
       ],
       "projections": [],
@@ -7322,7 +7322,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 320,
+      "mention_count": 321,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7330,13 +7330,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-31T00:13:00",
-          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:13</text> ### Лаборатория Орочимару **Мугами Шики:** — Удалось забрать четыре души у Шинигами. Орочимару перестал улыбаться. Его зрачки сузились до тонких вертикальных щелей. Сангэнган ул",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.198"
         },
         {
           "at": "0010-10-31T00:14:00",
@@ -7351,21 +7344,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
+        },
+        {
+          "at": "0010-10-31T00:20:00",
+          "excerpt": "r=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:20</text> ### Страна Рек. Лаборатория Орочимару За толщей земли царила глубокая осенняя ночь. В подземных коридорах было тихо; лишь изредка откуда-то из смежных помещений доносилось мерное движение",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.200",
-          "state": "Извлёк четыре исходных подписанных образца Хокагэ, разрешил Шики использовать их; ожидает его метода создания тел."
+          "seen": "s24.text.001",
+          "state": "Освободил место у стола; выразил опасения по поводу встречи с Хирузеном и политических последствий, попросил предупредить перед возвращением сознания."
         },
         {
-          "state": "Извлёк четыре исходных подписанных образца Хокагэ, разрешил Шики использовать их; ожидает его метода создания тел."
+          "state": "Освободил место у стола; выразил опасения по поводу встречи с Хирузеном и политических последствий, попросил предупредить перед возвращением сознания."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.200"
+        "s24.text.001"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14146,7 +14146,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.200",
+        "s24.text.001",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14155,7 +14155,8 @@
         "s23.text.183",
         "s23.text.197",
         "s23.text.198",
-        "s23.text.199"
+        "s23.text.199",
+        "s23.text.200"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -29092,5 +29093,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2530
+  "source_turns_indexed": 2531
 }
