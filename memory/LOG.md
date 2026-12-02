@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.179: Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`)
 - s23.text.178: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s23.text.177: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`)
 - s23.text.176: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s23.text.122: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Коюки (`npc/western_nest_young_courier`)
 - s23.text.121: Итачи Учиха (`npc/itachi`), Сирамэ (`npc/shirame`)
 - s23.text.120: Сирамэ (`npc/shirame`), koyuki (`npc/koyuki`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s23.text.119: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Кисамэ Хошигаки (`npc/kisame`)

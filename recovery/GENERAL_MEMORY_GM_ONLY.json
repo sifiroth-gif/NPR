@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.178",
+  "cursor": "s23.text.179",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 311,
+      "mention_count": 312,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-30T19:30:00",
-          "excerpt": "вание этого искусства тайной. О его механизме я ничего не знаю. Сходство с техникой Хагоромо — моё предположение. Итачи закрыл свиток. Его взгляд задержался на Орочимару. **Итачи:** — В следующий раз лучше спрашивать самого Шики. Орочимару чуть наклонил голову",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.176"
         },
         {
           "at": "0010-10-30T19:32:00",
@@ -3179,11 +3172,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.178"
+        },
+        {
+          "at": "0010-10-30T19:38:00",
+          "excerpt": "а чёрную и белую половины, заключённое между огромными створками, напоминающими листья хищного растения. Итачи придвинул лампу и взял свободный лист. **Итачи:** — Разведчик Акацуки. Наблюдение, передача сведений, поиск целей, уничтожение следов. В отличие от о",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.179"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.178",
+          "seen": "s23.text.179",
           "state": "Сопоставил зависимость созданий с тем, что бидзю пережили Хагоромо."
         },
         {
@@ -3194,8 +3194,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s23.text.178"
+        "recovery/HOT.json"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -4842,7 +4841,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -4850,13 +4849,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-05-23T18:26:00",
-          "excerpt": "олько мгновений его лицо исказилось. Он стиснул зубы и отвёл взгляд. **Саске Учиха:** — Суйгецу интересуют мечи шиноби Тумана. Дзюго согласился сопровождать меня по своим причинам. Я не говорил им о том, что узнал сегодня. Итачи убрал лекарственный футляр во в",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.046"
         },
         {
           "at": "0010-07-13T07:33:00",
@@ -4871,6 +4863,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.177"
+        },
+        {
+          "at": "0010-10-30T19:38:00",
+          "excerpt": "подобную реакцию у обычного человека. **Орочимару:** — Целиком? **Кисамэ:** — Я не оставался смотреть. Бывший шиноби Тумана потянулся к чашке, но, заметив плавающий на поверхности чая кусочек чайного листа, отставил её. Он некоторое время рассматривал рисунок ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.179"
         }
       ],
       "projections": [
@@ -5185,17 +5184,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.178",
-          "state": "Сравнил питание созданий с Самэхадой, спросил о возможности выбора чужой чакры."
+          "seen": "s23.text.179",
+          "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
         },
         {
-          "state": "Сравнил питание созданий с Самэхадой, спросил о возможности выбора чужой чакры."
+          "state": "Опасается обнаружения разведчиков Зетцу, описал известные ему способности."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s23.text.178"
+        "s23.text.179"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7262,7 +7261,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 309,
+      "mention_count": 310,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7270,13 +7269,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:30:00",
-          "excerpt": "О нет, так просто вы не уйдете от вопроса. Вы ее назвали. Мастеру: хреново объяснил Орочимару точно назвал название. Мастер: согласен, откатывать уже произнесённую реплику было плохим решением. Сохраняю её. Источник осведомлённости будет иметь внутриигровое об",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.176"
         },
         {
           "at": "0010-10-30T19:32:00",
@@ -7291,21 +7283,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.178"
+        },
+        {
+          "at": "0010-10-30T19:38:00",
+          "excerpt": "? <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:38</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Есть у меня ещё вопрос. Кто такой Зетцу? Кисамэ перестал складывать карту. **Кисамэ:** — О, этот ещё более странный тип, чем больши",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.179"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.178",
-          "state": "Заинтересован в зависимости существ Генезиса от создателя."
+          "seen": "s23.text.179",
+          "state": "Изучил рисунок Зетцу, задал гипотезы о двух сознаниях или организмах в общем теле."
         },
         {
-          "state": "Заинтересован в зависимости существ Генезиса от создателя."
+          "state": "Изучил рисунок Зетцу, задал гипотезы о двух сознаниях или организмах в общем теле."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.178"
+        "s23.text.179"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14084,6 +14083,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.179",
         "s23.text.178"
       ]
     },
@@ -25275,7 +25275,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.178",
+          "seen": "s23.text.179",
           "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
@@ -25285,7 +25285,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.178"
+        "s23.text.179"
       ]
     },
     "sasuke_communication_plate": {
@@ -28938,5 +28938,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2508
+  "source_turns_indexed": 2509
 }
