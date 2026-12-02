@@ -2,6 +2,12 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.135: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), план сюжета
+- s24.text.134: Карин Узумаки (`npc/karin`)
+- s24.text.133: Карин Узумаки (`npc/karin`)
+- s24.text.132: Карин Узумаки (`npc/karin`)
+- s24.text.131: Карин Узумаки (`npc/karin`)
+- s24.text.130: Хирузен Сарутоби (`npc/hiruzen`), Карин Узумаки (`npc/karin`)
 - s24.text.129: Хирузен Сарутоби (`npc/hiruzen`)
 - s24.text.128: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), план сюжета
 - s24.text.127: Карин Узумаки (`npc/karin`), план сюжета
@@ -56,9 +62,3 @@
 - s24.text.078: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
 - s24.text.077: поправки игрока: 1
 - s24.text.076: поправки игрока: 2
-- s24.text.075: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.074: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.073: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.072: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.071: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
-- s24.text.070: Уббо-Сатла (`npc/ubbo_sathla`), план сюжета
