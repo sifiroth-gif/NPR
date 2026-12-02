@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.169",
+  "cursor": "s23.text.170",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3457,7 +3457,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 198,
+      "mention_count": 199,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3465,13 +3465,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:54:00",
-          "excerpt": "ь рукав куртки. На его запястье сохранились следы недавно заживших ссадин. За окнами окончательно стемнело. Джирайя зажёг второй фонарь, и на деревянной стене возникли вытянутые тени собравшихся. Он придвинул к себе рисунок Десятихвостого и начал переписывать ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.156"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -3486,21 +3479,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.169"
+        },
+        {
+          "at": "0010-10-30T18:58:00",
+          "excerpt": "у, и теперь они будут драться внутри него вечно, как в петле, и выйти смогут, только когда прекратят. Джирайя медленно повернулся к Шики. На лице саннина исчезли последние следы улыбки. Его рука опустилась на стол, рядом с чашкой, которой он так и не успел вос",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.170"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.169",
-          "state": "Наблюдает необычно спокойное состояние Наруто при внутреннем разговоре."
+          "seen": "s23.text.170",
+          "state": "Обеспокоен заявлением Шики о гендзюцу, спросил, серьёзно ли это."
         },
         {
-          "state": "Наблюдает необычно спокойное состояние Наруто при внутреннем разговоре."
+          "state": "Обеспокоен заявлением Шики о гендзюцу, спросил, серьёзно ли это."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.169"
+        "s23.text.170"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4508,7 +4508,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4516,13 +4516,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-10-30T18:54:00",
-          "excerpt": "мя пытается вывести меня из себя. А имени своего так и не сказал. Би громко хлопнул ладонью по столу. **Киллер Би:** — Зовёшь его придурком, а хочешь стать друзьями? Попробуй для начала разобраться со словами! **Наруто:** — Да он первым начинает! Би рассмеялся",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.156"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -4537,21 +4530,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.169"
+        },
+        {
+          "at": "0010-10-30T18:58:00",
+          "excerpt": "на стол, рядом с чашкой, которой он так и не успел воспользоваться. **Джирайя:** — Ты сейчас серьёзно? Киллер Би поправил тёмные очки и присел возле Наруто. Две его массивные руки легли на колени. На несколько секунд он сосредоточился, явно обращаясь к Восьмих",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.170"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.169",
-          "state": "Сам остановил вмешательство Джирайи, сел рядом с Наруто и наблюдает его состояние."
+          "seen": "s23.text.170",
+          "state": "Проверяет состояние Наруто, обратился к Гьюки, требует уточнения, пока не нарушает циркуляцию чакры."
         },
         {
-          "state": "Сам остановил вмешательство Джирайи, сел рядом с Наруто и наблюдает его состояние."
+          "state": "Проверяет состояние Наруто, обратился к Гьюки, требует уточнения, пока не нарушает циркуляцию чакры."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s23.text.169"
+        "s23.text.170"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5374,8 +5374,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kurama.json",
-        "s23.text.169"
+        "recovery/cast/kurama.json"
       ]
     },
     "kurihara_naoto": {
@@ -7033,7 +7032,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.169",
+          "seen": "s23.text.170",
           "state": "Добровольно остался во внутреннем пространстве с Курамой после ухода Шики; внешне сидит спокойно."
         },
         {
@@ -7042,8 +7041,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s23.text.169"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -20565,6 +20563,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.170",
         "s23.text.169"
       ]
     },
@@ -25216,17 +25215,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.169",
-          "state": "Освободил место вокруг Наруто, ожидает окончания разговора."
+          "seen": "s23.text.170",
+          "state": "Осмотрел Наруто Шаринганом, воспринял заявление как вероятную шутку."
         },
         {
-          "state": "Освободил место вокруг Наруто, ожидает окончания разговора."
+          "state": "Осмотрел Наруто Шаринганом, воспринял заявление как вероятную шутку."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.169"
+        "s23.text.170"
       ]
     },
     "sasuke_communication_plate": {
@@ -27780,7 +27779,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27788,13 +27787,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-10-27T16:38:00",
-          "excerpt": "Не думаю что Цунадэ сейчас сможет ответить да и Какаши подставлять не стоит. Я теперь в розыске по приказу шестого Хокагэ. Поэтому подождем и предупреждая вопрос. Шестой шимура Данзо <text colo",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.142"
         },
         {
           "at": "0010-10-28T09:08:00",
@@ -27809,6 +27801,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.152"
+        },
+        {
+          "at": "0010-10-30T18:58:00",
+          "excerpt": "ин посмотрел на Учиху с таким выражением, словно тот только что предложил ему добровольно отправиться на свидание с Цунадэ в день её самого дурного настроения. **Джирайя:** — Учитывая всё, что я знаю о Шики, меня гораздо больше беспокоит вероятность того, что ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.170"
         }
       ],
       "projections": [
@@ -28879,5 +28878,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2499
+  "source_turns_indexed": 2500
 }
