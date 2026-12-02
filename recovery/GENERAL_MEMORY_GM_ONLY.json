@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.061",
+  "cursor": "s24.text.062",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17427,8 +17427,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.061",
-        "s23.text.184"
+        "s24.text.062",
+        "s23.text.184",
+        "s24.text.061"
       ]
     },
     "place:95e8c93bdac5ae81": {
@@ -26869,8 +26870,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s24.text.061"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -27097,7 +27097,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -27105,13 +27105,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-30T20:19:00",
-          "excerpt": "пространства, превосходившие их собственный объём. На поверхности одной из сфер Шики увидел поляну Матери. Шуб-Ниггурат ещё находилась возле плиты. На другой поверхности та же поляна предстала без деревьев, покрытая первобытной белёсой плотью. Между этими сост",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.189"
         },
         {
           "at": "0010-10-30T20:22:30",
@@ -27126,21 +27119,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.061"
+        },
+        {
+          "at": "0010-11-12T08:51:30",
+          "excerpt": "ожешь помочь? <text color=\"secondary\" size=\"xs\">Лес Чёрной Козы · местное время</text> ### Владения Шуб-Ниггурат **Мугами Шики:** — Мне нужно найти Уббо-Сатлу. Можешь помочь? Движение огромных корней прекратилось. Из-за деревьев показался длинный мясистый отро",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.062"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.061",
-          "state": "Узнала Шики у знакомого входа, приветствовала как Кассогту и открыла тропу к поляне."
+          "seen": "s24.text.062",
+          "state": "Выслушала просьбу, не знает места Уббо-Сатлы, предложила обратиться к Йог-Сототу; открыла тропу, спросила о причине и судьбе четырёх."
         },
         {
-          "state": "Узнала Шики у знакомого входа, приветствовала как Кассогту и открыла тропу к поляне."
+          "state": "Выслушала просьбу, не знает места Уббо-Сатлы, предложила обратиться к Йог-Сототу; открыла тропу, спросила о причине и судьбе четырёх."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s24.text.061"
+        "s24.text.062"
       ]
     },
     "signalshchik": {
@@ -28818,8 +28818,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -28863,8 +28862,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s24.text.061"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -29570,5 +29568,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2591
+  "source_turns_indexed": 2592
 }
