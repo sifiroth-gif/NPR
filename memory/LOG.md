@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.096: Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.095: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.094: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), план сюжета
 - s24.text.093: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.039: Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.038: Сирамэ (`npc/shirame`), Минато Намикадзе (`npc/minato`), план сюжета
 - s24.text.037: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
-- s24.text.036: Тобирама Сенджу (`npc/tobirama`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Орочимару (`npc/orochimaru`), план сюжета
