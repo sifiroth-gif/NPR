@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.036",
+  "cursor": "s24.text.037",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2629,20 +2629,20 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.036",
-          "state": "Выбрал просторный неприметный плащ, готов к переезду.",
+          "seen": "s24.text.037",
+          "state": "Получил комнату и ключ; соблюдает дистанцию со змеями.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         },
         {
-          "state": "Выбрал просторный неприметный плащ, готов к переезду.",
+          "state": "Получил комнату и ключ; соблюдает дистанцию со змеями.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.036"
+        "s24.text.037"
       ]
     },
     "hiashi": {
@@ -2956,17 +2956,17 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.036",
-          "state": "Выбрал тёмно-серый плащ, готов к переезду."
+          "seen": "s24.text.037",
+          "state": "Начал письменное свидетельство."
         },
         {
-          "state": "Выбрал тёмно-серый плащ, готов к переезду."
+          "state": "Начал письменное свидетельство."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.036"
+        "s24.text.037"
       ]
     },
     "hisato_shrine_s20": {
@@ -3351,7 +3351,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 328,
+      "mention_count": 329,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3359,13 +3359,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-10T16:42:00",
-          "excerpt": "text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Оу, я от этого разговора воздержусь. Итачи понимающе кивнул. **Итачи Учиха:** — Ты и так сделал для нас больше, чем мы могли ожидать. Он вернулся к брату, прикрыв за собой дверь соседнего помещения",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.034"
         },
         {
           "at": "0010-11-10T16:46:00",
@@ -3380,22 +3373,25 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.036"
+        },
+        {
+          "at": "0010-11-11T09:15:00",
+          "excerpt": "уничтожения Учиха. Тобирама изучал доступные сведения об Акацуки. Возле него лежали копии карт, полученные накануне у Итачи. Хаширама сидел возле подземного ручья. На противоположном берегу расположились несколько змей, наблюдавших за ним с таким же любопытств",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.037"
         }
       ],
       "projections": [
         {
           "seen": "s24.text.036",
           "state": "Завершил разговор с Хирузеном и Саскэ; доложил результаты разведки двух покинутых убежищ."
-        },
-        {
-          "state": "Завершил разговор с Хирузеном и Саскэ; доложил результаты разведки двух покинутых убежищ."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5345,14 +5341,10 @@
         {
           "seen": "s24.text.036",
           "state": "Предположил концентрацию сил Акацуки по сведениям братьев."
-        },
-        {
-          "state": "Предположил концентрацию сил Акацуки по сведениям братьев."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "recovery/HOT.json"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -6720,7 +6712,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6728,13 +6720,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-10T02:16:00",
-          "excerpt": "бственные пальцы, словно сопоставляя услышанное со своим опытом существования рядом с Девятихвостым. **Минато Намикадзе:** — Понимаю. Тогда сравнивать твоё состояние с состоянием джинчурики было бы ошибочно. Спасибо, что объяснил. Хирузен машинально потянулся ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.025"
         },
         {
           "at": "0010-11-10T02:36:00",
@@ -6749,26 +6734,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.036"
+        },
+        {
+          "at": "0010-11-11T09:15:00",
+          "excerpt": "держа сложенное письмо. Он выглядел отдохнувшим, однако при приближении к Шики его пальцы заметно сильнее сжали бумагу. **Минато Намикадзе:** — Шики, могу я попросить тебя об одной услуге? Ты говорил, что поддерживаешь связь с Джирайей-сэнсэем. Он положил пись",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.037"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.036",
-          "state": "В коричневом дорожном плаще; спрашивает о способе перемещения.",
+          "seen": "s24.text.037",
+          "state": "Просит Шики выяснить возможность увидеть Наруто через Джирайю, не раскрывая возвращение публично; письмо не отправлено.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "В коричневом дорожном плаще; спрашивает о способе перемещения.",
+          "state": "Просит Шики выяснить возможность увидеть Наруто через Джирайю, не раскрывая возвращение публично; письмо не отправлено.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s24.text.036"
+        "s24.text.037"
       ]
     },
     "missing_guard": {
@@ -7458,7 +7450,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 356,
+      "mention_count": 357,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7466,13 +7458,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T16:42:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 13:09</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Оу, я от этого разговора воздержусь. Итачи понимающе кивнул. **Итачи Учиха:** — Ты и так сделал для нас больше, чем мы могли ожидат",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.034"
         },
         {
           "at": "0010-11-10T16:46:00",
@@ -7487,21 +7472,24 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.036"
+        },
+        {
+          "at": "0010-11-11T09:15:00",
+          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 16:54</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Пешком. Минато кивнул и поправил дорожный плащ. Орочимару остался в лаборатории, пообещав связаться с Шики, когда одежда будет гото",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.037"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.036",
-          "state": "Предоставил четырём гостям дорожные плащи из запасов."
-        },
-        {
-          "state": "Предоставил четырём гостям дорожные плащи из запасов."
+          "seen": "s24.text.037",
+          "state": "Остался в своей лаборатории; сообщит о готовности одежды."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s24.text.036"
+        "s24.text.037"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -21635,6 +21623,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.037",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -21657,8 +21646,7 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091",
-        "s22.text.092"
+        "s22.text.091"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -25635,8 +25623,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/saske_uchikha.json",
-        "recovery/HOT.json"
+        "recovery/cast/saske_uchikha.json"
       ]
     },
     "sasori": {
@@ -25733,14 +25720,10 @@
         {
           "seen": "s24.text.036",
           "state": "Выслушал Хирузена, поблагодарил Шики; не пересказывает подробности."
-        },
-        {
-          "state": "Выслушал Хирузена, поблагодарил Шики; не пересказывает подробности."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -26770,7 +26753,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 290,
+      "mention_count": 291,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26778,13 +26761,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-10-27T07:46:00",
-          "excerpt": "Сирамэ можешь найти Орочимару? Нам нужно встретиться <text color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 00:20</text> ### Страна Рек. Убежище Шики **Мугами Шики:** —",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.131"
         },
         {
           "at": "0010-10-27T12:02:00",
@@ -26799,19 +26775,32 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.176"
+        },
+        {
+          "at": "0010-11-11T09:15:00",
+          "excerpt": "ые известняковые горы. Убежище Шики Переход прошёл без происшествий. У входа в убежище прибывших встретила Сирамэ. Взрослая белая змея приподнялась над камнем, внимательно рассматривая четверых незнакомцев. Хаширама приветственно наклонил голову. Тобирама оста",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.037"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.007",
+          "seen": "s24.text.037",
           "state": "Осталась в убежище вместе с Коюки.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Осталась в убежище вместе с Коюки.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -28334,20 +28323,20 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.036",
-          "state": "Снял меховую накидку, сложил, выбрал неприметный плащ; документы при нём.",
+          "seen": "s24.text.037",
+          "state": "Получил комнату и ключ, изучает карту.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Снял меховую накидку, сложил, выбрал неприметный плащ; документы при нём.",
+          "state": "Получил комнату и ключ, изучает карту.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.036"
+        "s24.text.037"
       ]
     },
     "treprostinil_order_s20": {
@@ -28765,7 +28754,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 276,
+      "mention_count": 277,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -28773,13 +28762,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-10-26T13:15:00",
-          "excerpt": "* — Готовить обед. Мне, кажется, только что разрешили жить. Сэйна улыбнулась и отложила медицинский журнал. Коюки тем временем подобралась к Самэхаде. Маленькая белая змея с интересом рассматривала огромный свёрток, под бинтами которого непрерывно двигалось жи",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.124"
         },
         {
           "at": "0010-10-27T00:00:00",
@@ -28794,16 +28776,27 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.132"
+        },
+        {
+          "at": "0010-11-11T09:15:00",
+          "excerpt": "олову. Тобирама остановился, позволяя змее самостоятельно осмотреть прибывших. Из бокового прохода показалась Коюки. Узнав Шики, она поспешила к нему. **Коюки** *(на змеином языке):* — Ты наконец вернулся. Кто эти люди? *** К концу вечера все бытовые вопросы б",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.037"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
+          "seen": "s24.text.037",
+          "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
+        },
+        {
           "state": "С любопытством осмотрела Самэхаду, отпрянула при движении меча; не пострадала."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json"
       ]
     },
     "white_snake_sage": {
@@ -29487,5 +29480,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2566
+  "source_turns_indexed": 2567
 }
