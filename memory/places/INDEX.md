@@ -18,7 +18,7 @@
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
-- Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 29 ход(ов), s23–s24
+- Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 30 ход(ов), s23–s24
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
