@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.025",
+  "cursor": "s24.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2596,7 +2596,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2604,13 +2604,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-10T01:46:00",
-          "excerpt": "няет устойчивость переноса. Но направление разработки мне нравится. Хаширама посмотрел на брата и усмехнулся. **Хаширама Сенджу:** — Орочимару, кажется, теперь у тебя появился ещё один коллега. Саннин тихо рассмеялся. Хирузен собрал свои записи, освобождая ост",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.019"
         },
         {
           "at": "0010-11-10T02:03:00",
@@ -2625,24 +2618,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.025"
+        },
+        {
+          "at": "0010-11-10T02:22:00",
+          "excerpt": "н опустил взгляд на деревянную столешницу, по которой тянулись тёмные волокна давно умершего дерева. **Хаширама Сенджу:** — Но разве рост дерева и распространение опухоли — одно и то же? Орочимару оторвался от записей. На его лице появилось выражение профессио",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.025",
-          "state": "Тяжело воспринял признание Орочимару.",
+          "seen": "s24.text.026",
+          "state": "Не сводит жизнь к росту, уточняет философский смысл объяснения Шики.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         },
         {
-          "state": "Тяжело воспринял признание Орочимару.",
+          "state": "Не сводит жизнь к росту, уточняет философский смысл объяснения Шики.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
         "recovery/cast/hashirama.json",
         "recovery/HOT.json",
-        "s24.text.025"
+        "s24.text.026"
       ]
     },
     "hiashi": {
@@ -2956,7 +2956,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.025",
+          "seen": "s24.text.026",
           "state": "Потрясён признаниями."
         },
         {
@@ -2965,8 +2965,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s24.text.025"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -6746,7 +6745,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.025",
+          "seen": "s24.text.026",
           "state": "Уточняет самостоятельность личности после слияния.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6759,8 +6758,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.025"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -7450,7 +7448,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 345,
+      "mention_count": 346,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7458,13 +7456,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T02:03:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:03</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — И ещё пара моментов. Первый: ваши генетические линии побывали во мне. И, Первый, у вас улучшенный геном Дотона и Суйтона. Мо",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.023"
         },
         {
           "at": "0010-11-10T02:12:00",
@@ -7479,21 +7470,50 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.025"
+        },
+        {
+          "at": "0010-11-10T02:22:00",
+          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:22</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — Господин Первый, вы немного не понимаете эти природы. Смерть — конец, разложение, ограничение, а Болезнь — это рост, захват ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.025",
-          "state": "Принял просьбу Тобирамы дать письменное свидетельство о лично выполненных действиях с Данзо."
+          "seen": "s24.text.026",
+          "state": "Подписал свидетельство о собственном участии в модификации руки Данзо, передал Тобираме; предложил трактовку двух природ через регуляцию роста."
         },
         {
-          "state": "Принял просьбу Тобирамы дать письменное свидетельство о лично выполненных действиях с Данзо."
+          "state": "Подписал свидетельство о собственном участии в модификации руки Данзо, передал Тобираме; предложил трактовку двух природ через регуляцию роста."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.025"
+        "s24.text.026"
+      ]
+    },
+    "orochimaru_danzo_statement_s24": {
+      "aliases": [
+        "orochimaru danzo statement s24",
+        "Письменное свидетельство Орочимару о модификации руки Данзо"
+      ],
+      "facts": [],
+      "id": "orochimaru_danzo_statement_s24",
+      "kind": "item",
+      "label": "Письменное свидетельство Орочимару о модификации руки Данзо",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "tobirama",
+          "since": "s24.text.026",
+          "turn": "s24.text.026"
+        }
+      ],
+      "sources": [
+        "s24.text.026"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14612,7 +14632,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.025",
+        "s24.text.026",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
@@ -14626,7 +14646,8 @@
         "s24.text.021",
         "s24.text.022",
         "s24.text.023",
-        "s24.text.024"
+        "s24.text.024",
+        "s24.text.025"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -28192,20 +28213,20 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.025",
-          "state": "Самостоятельно разделил свидетельства и вопросы, потребовал у Орочимару письменное изложение его участия.",
+          "seen": "s24.text.026",
+          "state": "Получил и прочитал подписанное свидетельство Орочимару, сохранил его для дальнейшей проверки.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Самостоятельно разделил свидетельства и вопросы, потребовал у Орочимару письменное изложение его участия.",
+          "state": "Получил и прочитал подписанное свидетельство Орочимару, сохранил его для дальнейшей проверки.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s24.text.025"
+        "s24.text.026"
       ]
     },
     "treprostinil_order_s20": {
@@ -29335,8 +29356,15 @@
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
+    },
+    {
+      "from": "orochimaru_danzo_statement_s24",
+      "source": "s24.text.026",
+      "status": "projected",
+      "to": "tobirama",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2555
+  "source_turns_indexed": 2556
 }
