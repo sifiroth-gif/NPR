@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.066: Шуб-Ниггурат (`npc/shub_niggurath`), Абхот (`npc/ravine_voice_s23`), план сюжета
 - s24.text.065: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s24.text.064: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s24.text.063: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.009: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s24.text.008: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Кирисава Сэйна (`npc/seina`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.007: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Данзо Шимура (`npc/danzo`), план сюжета
-- s24.text.006: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), план сюжета

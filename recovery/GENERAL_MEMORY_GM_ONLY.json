@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.065",
+  "cursor": "s24.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -18180,9 +18180,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.065",
         "s24.text.063",
-        "s24.text.064"
+        "s24.text.064",
+        "s24.text.065"
       ]
     },
     "place:a3edf3f7852e6a20": {
@@ -20108,6 +20108,25 @@
       "sources": [
         "s23.text.033",
         "s23.text.034"
+      ]
+    },
+    "place:be3689088bb95805": {
+      "aliases": [
+        "place:be3689088bb95805",
+        "За пределами человеческого мира, нижний Лес Чёрной Козы, Обсидиановый склеп",
+        "За пределами человеческого мира",
+        "нижний Лес Чёрной Козы",
+        "Обсидиановый склеп"
+      ],
+      "facts": [],
+      "id": "place:be3689088bb95805",
+      "kind": "place",
+      "label": "За пределами человеческого мира, нижний Лес Чёрной Козы, Обсидиановый склеп",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.066"
       ]
     },
     "place:be6c14220458cf1f": {
@@ -24567,13 +24586,14 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот"
+        "Абхот",
+        "ravine_voice_s23"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -24581,13 +24601,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-10-04T13:30:00",
-          "excerpt": "Да, это тело мешает, но она мне нужно я хочу пожить #мысленно и громче# ты забыл Абхот у меня не пола. А сейчас мне не нравится когда ты называешь меня \"она\" <text color=\"secondary\" size=\"xs\">Понедельник, 4 октября 1287 года · 13:30</text> ### Обсидиановый скл",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.055"
         },
         {
           "at": "0010-10-04T14:12:00",
@@ -24602,16 +24615,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.028"
+        },
+        {
+          "at": "0010-11-12T10:20:30",
+          "excerpt": "ыла холодной и совершенно гладкой. Под чёрным стеклом Сангэнган различал медленное движение бесформенной массы. Абхот продолжал порождать самого себя. За время отсутствия Шики внутри склепа успели сформироваться целые слои живой ткани. Одни содержали подобия к",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.028",
-          "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
+          "seen": "s24.text.066",
+          "state": "Внутри Обсидианового склепа, продолжает органогенез и поглощение порождений. Узнал Кассогту, сформировал органы восприятия, сообщил о сохранившейся границе, спросил о цели визита."
+        },
+        {
+          "state": "Внутри Обсидианового склепа, продолжает органогенез и поглощение порождений. Узнал Кассогту, сформировал органы восприятия, сообщил о сохранившейся границе, спросил о цели визита."
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json"
+        "recovery/cast/ravine_voice_s23.json",
+        "recovery/HOT.json",
+        "s24.text.066"
       ]
     },
     "razvedchik_zvuka": {
@@ -27117,7 +27142,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -27125,13 +27150,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-11-12T08:54:30",
-          "excerpt": "ыскать ее сам <text color=\"secondary\" size=\"xs\">Лес Чёрной Козы · местное время</text> ### Владения Шуб-Ниггурат **Мугами Шики:** — Да, разрушив тело. И нет, я не пойду к вратам. Сейчас я должен отыскать её сам. Шуб-Ниггурат медленно втянула отростки, освобожд",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.063"
         },
         {
           "at": "0010-11-12T09:06:30",
@@ -27146,21 +27164,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.065"
+        },
+        {
+          "at": "0010-11-12T10:20:30",
+          "excerpt": "рату к абхоту <text color=\"secondary\" size=\"xs\">Лес Чёрной Козы · местное время</text> ### Владения Шуб-Ниггурат **Мугами Шики:** — Я пойду к брату, к Абхоту. Мать отвела протянутый отросток. **Шуб-Ниггурат:** — Возможно, он помнит ваше общее начало лучше меня",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.065",
-          "state": "Услышала уточнение о плоти, силе, возможности существования и времени. Предположила ограниченность простого восстановления тканей; не установила механизм. Открыла тропу, сохранила предложение помощи, выразила привязанность."
+          "seen": "s24.text.066",
+          "state": "Осталась в своих владениях, открыла дорогу к Абхоту."
         },
         {
-          "state": "Услышала уточнение о плоти, силе, возможности существования и времени. Предположила ограниченность простого восстановления тканей; не установила механизм. Открыла тропу, сохранила предложение помощи, выразила привязанность."
+          "state": "Осталась в своих владениях, открыла дорогу к Абхоту."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s24.text.065"
+        "s24.text.066"
       ]
     },
     "signalshchik": {
@@ -27801,7 +27826,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 129,
+      "mention_count": 130,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27809,13 +27834,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-12T08:49:30",
-          "excerpt": "из деревьев медленно сокращались сосудистые тяжи. Под прозрачной оболочкой, свисавшей с ветки, формировалось маленькое существо с несколькими ещё не разделившимися конечностями. Его сердце уже билось, хотя рот и органы дыхания пока отсутствовали. Сангэнган раз",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.061"
         },
         {
           "at": "0010-11-12T08:54:30",
@@ -27830,6 +27848,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.065"
+        },
+        {
+          "at": "0010-11-12T10:20:30",
+          "excerpt": "жал. **Абхот:** — Кассогта… Голос проникал сквозь горную породу, сопровождаясь низкой вибрацией. Внутри массы возникло существо с длинными тонкими пальцами. Оно прижалось к обсидиану изнутри. Через несколько мгновений его конечности растворились в породившей и",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.066"
         }
       ],
       "projections": [
@@ -29588,5 +29613,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2595
+  "source_turns_indexed": 2596
 }
