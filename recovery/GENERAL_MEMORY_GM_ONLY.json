@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.015",
+  "cursor": "s24.text.016",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2629,7 +2629,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.015",
+          "seen": "s24.text.016",
           "state": "Спросил о тяжести состояния внучки.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2922,7 +2922,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2930,13 +2930,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-10T01:20:00",
-          "excerpt": "и отчётливо обозначилась пульсация сонной артерии. Правая кисть, лежавшая на столе, непроизвольно сжалась. **Хирузен Сарутоби:** — Да, Саскэ. Я здесь. Наступила продолжительная тишина. Орочимару с любопытством наблюдал за своим бывшим учителем. Саннин больше н",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.012"
         },
         {
           "at": "0010-11-10T01:24:00",
@@ -2951,21 +2944,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.014"
+        },
+        {
+          "at": "0010-11-10T01:34:00",
+          "excerpt": "м жилище. Хирузен отложил свои записи. Некоторое время он наблюдал за Шики, затем посмотрел на Орочимару. **Хирузен Сарутоби:** — Признаться, мне всё ещё трудно привыкнуть к тому, что ты и Мугами сотрудничаете как коллеги. **Орочимару:** — Люди меняются, сэнсэ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.016"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.015",
-          "state": "Начал список собеседников: Цунадэ, Данзо, Хомура, Кохару."
+          "seen": "s24.text.016",
+          "state": "Наблюдает сотрудничество Шики и Орочимару; сам поднял эту тему, не стал обсуждать прошлое с учеником."
         },
         {
-          "state": "Начал список собеседников: Цунадэ, Данзо, Хомура, Кохару."
+          "state": "Наблюдает сотрудничество Шики и Орочимару; сам поднял эту тему, не стал обсуждать прошлое с учеником."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.015"
+        "s24.text.016"
       ]
     },
     "hisato_shrine_s20": {
@@ -3350,7 +3350,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 321,
+      "mention_count": 322,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3358,13 +3358,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-10T01:12:00",
-          "excerpt": "то участвовал в уничтожении клана Учиха. Я бы предпочел эти темы обсуждать после возвращения Саскэ и Итачи. После обсуждений вы вольны делать что пожелаете, но я бы просил вас поспособствовать в разрешении кризиса. Господин четвертый с Наруто все хорошо, Я хот",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.009"
         },
         {
           "at": "0010-11-10T01:14:00",
@@ -3379,6 +3372,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.012"
+        },
+        {
+          "at": "0010-11-10T01:34:00",
+          "excerpt": "ра доносился размеренный шум вентиляции, а над столом поднимался пар свежего чая. **Орочимару:** — До возвращения Итачи и Саскэ у нас ещё несколько часов. Можешь располагать лабораторией, как прежде. **Ход Шики.** Шики поручил заказать два прежних комплекта у ",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.016"
         }
       ],
       "projections": [
@@ -4120,8 +4120,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s24.text.015"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -5344,8 +5343,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s24.text.015"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -6747,7 +6745,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.015",
+          "seen": "s24.text.016",
           "state": "Заинтересован сотрудничеством Облака, точное местонахождение не знает.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6760,8 +6758,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s24.text.015"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -7451,7 +7448,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 335,
+      "mention_count": 336,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7459,13 +7456,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T01:24:00",
-          "excerpt": "#принииаюсь есть# я смотрю Орочимару частично ввел вас в курс. Во всяком случае в отношении пятой <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 01:24</text> ### Страна Рек. Лаборатория Ороч",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.013"
         },
         {
           "at": "0010-11-10T01:26:00",
@@ -7480,21 +7470,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.015"
+        },
+        {
+          "at": "0010-11-10T01:34:00",
+          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 01:34</text> ### Страна Рек. Лаборатория Орочимару. Кухня **Мугами Шики:** — Два. В моей сумке деньги, там должно хватить. Шики объяснил Орочимару, где находится мастерская портного и как найти мастера",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.016"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.015",
-          "state": "Вернул сумки из шкафа медицинской комнаты; предложил снабженца на рассвете."
+          "seen": "s24.text.016",
+          "state": "Записал маршрут к знакомому Шики портному, два комплекта прежнего покроя, обещал отправить снабженца на рассвете. Предоставил доступ к лаборатории."
         },
         {
-          "state": "Вернул сумки из шкафа медицинской комнаты; предложил снабженца на рассвете."
+          "state": "Записал маршрут к знакомому Шики портному, два комплекта прежнего покроя, обещал отправить снабженца на рассвете. Предоставил доступ к лаборатории."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.015"
+        "s24.text.016"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14613,11 +14610,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.015",
+        "s24.text.016",
         "s24.text.011",
         "s24.text.012",
         "s24.text.013",
-        "s24.text.014"
+        "s24.text.014",
+        "s24.text.015"
       ]
     },
     "place:6c8274b533669d6a": {
@@ -28183,7 +28181,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.015",
+          "seen": "s24.text.016",
           "state": "Считает решение лишить деревню врачебной помощи сомнительным, допускает необходимость проверить основания.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -29328,5 +29326,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2545
+  "source_turns_indexed": 2546
 }
