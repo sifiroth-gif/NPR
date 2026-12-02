@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.160: Девятихвостый (`npc/kurama`), Наруто Узумаки (`npc/naruto`)
 - s23.text.159: Девятихвостый (`npc/kurama`), Наруто Узумаки (`npc/naruto`)
 - s23.text.158: Наруто Узумаки (`npc/naruto`), Девятихвостый (`npc/kurama`)
 - s23.text.157: Наруто Узумаки (`npc/naruto`), Девятихвостый (`npc/kurama`), Киллер Би (`npc/killer_b`), Джирайя (`npc/jiraiya`)
@@ -61,4 +62,3 @@
 - s23.text.103: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s23.text.102: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Саске Учиха (`npc/sasuke`)
 - s23.text.101: Итачи Учиха (`npc/itachi`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`)
-- s23.text.100: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.159",
+  "cursor": "s23.text.160",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5325,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Девятихвостый",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-03-25T12:02:11",
@@ -5333,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.042"
-        },
-        {
-          "at": "0010-10-30T18:54:00",
-          "excerpt": ". Всякий раз, когда Наруто упоминал своего бидзю, в области печати возникали небольшие колебания чужой чакры. Девятихвостый оставался активным внутри носителя, хотя никаких признаков разрушения печати или выхода чакры наружу не наблюдалось. Би перестал смеятьс",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.156"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5354,21 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.159"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "е слышалось тяжёлое дыхание зверя. На поверхности воды расходились круги, возникавшие всякий раз, когда Девятихвостый произносил слово. **Девятихвостый:** — Коссогта… Он повторил незнакомое имя, растягивая его гортанные звуки. **Девятихвостый:** — Никогда о та",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.160"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.159",
-          "state": "Услышал о единстве Шики и Немеры, проверил близость сигнатуры без касания, спросил о добровольности."
+          "seen": "s23.text.160",
+          "state": "Добровольно назвал имя Курама при Шики и Наруто; выслушал рассказ о Коссогте, приглашает задать вопрос."
         },
         {
-          "state": "Услышал о единстве Шики и Немеры, проверил близость сигнатуры без касания, спросил о добровольности."
+          "state": "Добровольно назвал имя Курама при Шики и Наруто; выслушал рассказ о Коссогте, приглашает задать вопрос."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
         "recovery/HOT.json",
-        "s23.text.159"
+        "s23.text.160"
       ]
     },
     "kurihara_naoto": {
@@ -7026,17 +7026,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.159",
-          "state": "Подтвердил, что Шики рассказывал ему о слиянии весной, наблюдает разговор."
+          "seen": "s23.text.160",
+          "state": "Впервые услышал от лиса имя Курама; заинтересовался родичами Шики."
         },
         {
-          "state": "Подтвердил, что Шики рассказывал ему о слиянии весной, наблюдает разговор."
+          "state": "Впервые услышал от лиса имя Курама; заинтересовался родичами Шики."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.159"
+        "s23.text.160"
       ]
     },
     "neji": {
@@ -17928,8 +17928,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.159",
-        "s23.text.158"
+        "s23.text.160",
+        "s23.text.158",
+        "s23.text.159"
       ]
     },
     "place:a72a4d201b91eb95": {
@@ -28823,5 +28824,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2489
+  "source_turns_indexed": 2490
 }
