@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.198",
+  "cursor": "s23.text.199",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7297,7 +7297,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 318,
+      "mention_count": 319,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7305,13 +7305,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T20:20:00",
-          "excerpt": "зличные свойства существования. Одна из поверхностей приблизилась к Шики. В ней отразилась лаборатория Орочимару: раскрытая тетрадь, изображение рогатого существа, четверо шиноби возле стола. Картина изменилась. Теперь внутри сферы находилась крыша здания, окр",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.190"
         },
         {
           "at": "0010-10-31T00:12:00",
@@ -7326,21 +7319,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.198"
+        },
+        {
+          "at": "0010-10-31T00:14:00",
+          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:14</text> ### Лаборатория Орочимару **Мугами Шики:** — Они во мне. С Шинигами мы договорились. Хотя, наверное, это всё же были угрозы и шантаж. Орочимару тихо рассмеялся. Смех продолжался",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.199"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.198",
-          "state": "Прервал исследование образца, перечеркнул незавершённую схему обратной печати, приготовил тетрадь для новых сведений."
+          "seen": "s23.text.199",
+          "state": "Прервал исследование обратной формулы, выразил сомнение в прежнем подходе к преодолению смерти, предложил содействовать созданию тел."
         },
         {
-          "state": "Прервал исследование образца, перечеркнул незавершённую схему обратной печати, приготовил тетрадь для новых сведений."
+          "state": "Прервал исследование обратной формулы, выразил сомнение в прежнем подходе к преодолению смерти, предложил содействовать созданию тел."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.198"
+        "s23.text.199"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14142,14 +14142,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.198",
+        "s23.text.199",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
         "s23.text.181",
         "s23.text.182",
         "s23.text.183",
-        "s23.text.197"
+        "s23.text.197",
+        "s23.text.198"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -26341,7 +26342,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26349,13 +26350,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-30T20:30:00",
-          "excerpt": "гана желаю коконы для каждой из душ и забираю их в себя# <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ Из тела Шики вновь начали выходить отростки. На этот раз они разделились на четыре самос",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.196"
         },
         {
           "at": "0010-10-31T00:12:00",
@@ -26370,6 +26364,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.198"
+        },
+        {
+          "at": "0010-10-31T00:14:00",
+          "excerpt": "нье, 31 октября 1287 года · 00:14</text> ### Лаборатория Орочимару **Мугами Шики:** — Они во мне. С Шинигами мы договорились. Хотя, наверное, это всё же были угрозы и шантаж. Орочимару тихо рассмеялся. Смех продолжался несколько секунд, постепенно становясь вс",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.199"
         }
       ],
       "projections": [
@@ -29107,5 +29108,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2528
+  "source_turns_indexed": 2529
 }
