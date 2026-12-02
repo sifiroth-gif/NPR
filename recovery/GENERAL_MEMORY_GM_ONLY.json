@@ -3033,11 +3033,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s24.text.005"
+          "turn": "s23.text.200"
         }
       ],
       "sources": [
-        "s24.text.005"
+        "s23.text.200"
       ]
     },
     "hokage_genetic_sample_hiruzen_s23": {
@@ -3055,11 +3055,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s24.text.005"
+          "turn": "s23.text.200"
         }
       ],
       "sources": [
-        "s24.text.005"
+        "s23.text.200"
       ]
     },
     "hokage_genetic_sample_minato_s23": {
@@ -3099,11 +3099,11 @@
         {
           "holder": "orochimaru",
           "since": "s23.text.200",
-          "turn": "s24.text.005"
+          "turn": "s23.text.200"
         }
       ],
       "sources": [
-        "s24.text.005"
+        "s23.text.200"
       ]
     },
     "hoshina_ken": {
@@ -3680,28 +3680,6 @@
       ],
       "sources": [
         "recovery/cast/jiraiya.json"
-      ]
-    },
-    "jiraiya_hiraishin_coin_s24": {
-      "aliases": [
-        "jiraiya hiraishin coin s24",
-        "Монета Хирайшина для Джирайи"
-      ],
-      "facts": [],
-      "id": "jiraiya_hiraishin_coin_s24",
-      "kind": "item",
-      "label": "Монета Хирайшина для Джирайи",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "zhaba",
-          "since": "s24.text.048",
-          "turn": "s24.text.051"
-        }
-      ],
-      "sources": [
-        "s24.text.051"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -30059,15 +30037,29 @@
       "type": "held_by"
     },
     {
+      "from": "orochimaru_danzo_statement_s24",
+      "source": "s24.text.026",
+      "status": "projected",
+      "to": "tobirama",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_new_outfit_first_s24",
+      "source": "s24.text.085",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
       "from": "hokage_genetic_sample_hashirama_s23",
-      "source": "s24.text.005",
+      "source": "s23.text.200",
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
     },
     {
       "from": "hokage_genetic_sample_tobirama_s23",
-      "source": "s24.text.005",
+      "source": "s23.text.200",
       "status": "projected",
       "to": "orochimaru",
       "type": "held_by"
@@ -30081,30 +30073,9 @@
     },
     {
       "from": "hokage_genetic_sample_hiruzen_s23",
-      "source": "s24.text.005",
+      "source": "s23.text.200",
       "status": "projected",
       "to": "orochimaru",
-      "type": "held_by"
-    },
-    {
-      "from": "orochimaru_danzo_statement_s24",
-      "source": "s24.text.026",
-      "status": "projected",
-      "to": "tobirama",
-      "type": "held_by"
-    },
-    {
-      "from": "jiraiya_hiraishin_coin_s24",
-      "source": "s24.text.051",
-      "status": "projected",
-      "to": "zhaba",
-      "type": "held_by"
-    },
-    {
-      "from": "shiki_new_outfit_first_s24",
-      "source": "s24.text.085",
-      "status": "projected",
-      "to": "shiki",
       "type": "held_by"
     }
   ],
