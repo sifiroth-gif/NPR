@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.148",
+  "cursor": "s23.text.149",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3407,7 +3407,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 188,
+      "mention_count": 189,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3415,13 +3415,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-28T09:00:00",
-          "excerpt": "ории, сохраняя возможность экстренной связи. На противоположном берегу возникла знакомая чакровая сигнатура. Джирайя вышел из-за деревьев и одним прыжком преодолел оставшуюся часть переправы. Повязка с его левой руки исчезла, хотя при приземлении Сангэнган поз",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.146"
         },
         {
           "at": "0010-10-28T09:08:00",
@@ -3436,21 +3429,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.148"
+        },
+        {
+          "at": "0010-10-28T11:24:00",
+          "excerpt": "· 09:13</text> ### Западная граница Страны Огня. Заброшенная переправа **Мугами Шики:** — Кагэро. **Джирайя:** — Марево… Запомню. Саннин подобрал с земли небольшую ветку и принялся рассеянно счищать с неё влажную кору. Прежняя напряжённость в его лице постепен",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.148",
-          "state": "Узнал о составе независимого объединения, спросил его название."
+          "seen": "s23.text.149",
+          "state": "Узнал название Кагэро, обещал не докладывать Данзо. Получил согласие на встречу и предложил проводить Шики и Саске к пристани."
         },
         {
-          "state": "Узнал о составе независимого объединения, спросил его название."
+          "state": "Узнал название Кагэро, обещал не докладывать Данзо. Получил согласие на встречу и предложил проводить Шики и Саске к пристани."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.148"
+        "s23.text.149"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5090,8 +5090,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s23.text.148"
+        "recovery/cast/kisame.json"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7158,7 +7157,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 300,
+      "mention_count": 301,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7166,13 +7165,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-28T09:00:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 21:15</text> ### Страна Рек. Лаборатория Орочимару За ужином окончательно определились дальнейшие намерения. Кисамэ отказался возвращаться к заданиям Акацуки даже под предлогом разведки. Итачи решил дож",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.146"
         },
         {
           "at": "0010-10-28T09:08:00",
@@ -7187,21 +7179,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.148"
+        },
+        {
+          "at": "0010-10-28T11:24:00",
+          "excerpt": "ядом с Шики. При упоминании Данзо его взгляд сделался холоднее, однако вмешиваться в разговор он не стал. Орочимару свернул рисунок Гэдо Мазо и спрятал его за пазуху. На противоположном берегу среди корней деревьев он заметил небольшую змею, подозвал её и пере",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.148",
-          "state": "Услышал о составе объединения и общей цели против Акацуки."
+          "seen": "s23.text.149",
+          "state": "Узнал название Кагэро, получил отказ Кумо в допуске, намерен ждать возвращения Шики."
         },
         {
-          "state": "Услышал о составе объединения и общей цели против Акацуки."
+          "state": "Узнал название Кагэро, получил отказ Кумо в допуске, намерен ждать возвращения Шики."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.148"
+        "s23.text.149"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -22822,9 +22821,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.148",
+        "s23.text.149",
         "s23.text.146",
-        "s23.text.147"
+        "s23.text.147",
+        "s23.text.148"
       ]
     },
     "place:f3b09e8fce6a4f94": {
@@ -25023,17 +25023,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.148",
-          "state": "Подтвердил выход Итачи и Кисамэ из Акацуки, независимость объединения и отказ возвращаться под командование Конохи."
+          "seen": "s23.text.149",
+          "state": "Узнал о согласии Наруто и Облака на встречу."
         },
         {
-          "state": "Подтвердил выход Итачи и Кисамэ из Акацуки, независимость объединения и отказ возвращаться под командование Конохи."
+          "state": "Узнал о согласии Наруто и Облака на встречу."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.148"
+        "s23.text.149"
       ]
     },
     "sasuke_communication_plate": {
@@ -25202,12 +25202,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.124",
+          "seen": "s23.text.149",
           "state": "Присутствует при осмотре Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "s23.text.149"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -28686,5 +28687,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2478
+  "source_turns_indexed": 2479
 }
