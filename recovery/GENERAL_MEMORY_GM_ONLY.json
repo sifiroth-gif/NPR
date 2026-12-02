@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.150",
+  "cursor": "s23.text.151",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s23.text.151:0": {
+      "aliases": [
+        "canon:s23.text.151:0",
+        "s23.text.151: Би импровизирует рифмованные реплики, в серьёзных обстоятельствах способен говорить обычно. Гьюки через Би сообщил происхождение девяти бидзю из чакры Десятихвостого."
+      ],
+      "facts": [],
+      "id": "canon:s23.text.151:0",
+      "kind": "canon",
+      "label": "s23.text.151: Би импровизирует рифмованные реплики, в серьёзных обстоятельствах способен говорить обычно. Гьюки через Би сообщил происхождение девяти бидзю из чакры Десятихвостого.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.151"
       ]
     },
     "captive_guard": {
@@ -2394,6 +2410,36 @@
         "recovery/cast/guard_senior.json"
       ]
     },
+    "gyuki": {
+      "aliases": [
+        "gyuki",
+        "Гьюки"
+      ],
+      "facts": [],
+      "id": "gyuki",
+      "kind": "npc",
+      "label": "Гьюки",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0010-10-30T18:20:00",
+          "excerpt": "собеседнику, которого больше никто в помещении не мог услышать. **Киллер Би:** — Он говорит, что его зовут Гьюки. И что его сотворил старик Хагоромо. Джирайя перестал улыбаться. **Джирайя:** — Хагоромо Ооцуцуки? Мудрец Шести Путей? Би кивнул и вновь погрузился",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.151"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s23.text.151",
+          "state": "Добровольно назвал имя и происхождение через Би, спросил о причине вопроса Шики."
+        }
+      ],
+      "sources": [
+        "recovery/cast/gyuki.json",
+        "s23.text.151"
+      ]
+    },
     "haru": {
       "aliases": [
         "haru",
@@ -3407,7 +3453,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 190,
+      "mention_count": 191,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3415,13 +3461,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-28T09:12:00",
-          "excerpt": "ляемся объединением. Наши цели совпадают в отношении Акацуки. Думаю, вам необходимо брать это в учёт. Джирайя медленно опустил руку, которой поправлял свиток за спиной. **Джирайя:** — Погоди. Итачи и Кисамэ? Он посмотрел на Саске. Взгляд саннина приобрёл ту ос",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.148"
         },
         {
           "at": "0010-10-28T11:24:00",
@@ -3436,21 +3475,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.150"
+        },
+        {
+          "at": "0010-10-30T18:20:00",
+          "excerpt": "ении не мог услышать. **Киллер Би:** — Он говорит, что его зовут Гьюки. И что его сотворил старик Хагоромо. Джирайя перестал улыбаться. **Джирайя:** — Хагоромо Ооцуцуки? Мудрец Шести Путей? Би кивнул и вновь погрузился во внутренний разговор. На этот раз он не",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.151"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.150",
-          "state": "Провёл Шики и Саске к согласованной встрече, представил Би."
+          "seen": "s23.text.151",
+          "state": "Услышал свидетельство Гьюки о Хагоромо и Десятихвостом."
         },
         {
-          "state": "Провёл Шики и Саске к согласованной встрече, представил Би."
+          "state": "Услышал свидетельство Гьюки о Хагоромо и Десятихвостом."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.150"
+        "s23.text.151"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4451,13 +4497,14 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би"
+        "Киллер Би",
+        "killer_b"
       ],
       "facts": [],
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4479,21 +4526,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.150"
+        },
+        {
+          "at": "0010-10-30T18:20:00",
+          "excerpt": "Хочу узнать о его рождении #киллер би вроде как говорит рифмами он типа музыкант репер# <text color=\"secondary\" size=\"xs\">Суббота, 30 октября 1287 года · 18:14</text> ### Восточное побережье Страны Огня. При",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.151"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.150",
-          "state": "Прибыл на охраняемую встречу, представлен Джирайей, спросил Шики о цели разговора."
+          "seen": "s23.text.151",
+          "state": "Передаёт добровольные ответы Гьюки, спрашивает о причине интереса. Рифмует реплики и импровизирует; при серьёзном разговоре может говорить обычно."
         },
         {
-          "state": "Прибыл на охраняемую встречу, представлен Джирайей, спросил Шики о цели разговора."
+          "state": "Передаёт добровольные ответы Гьюки, спрашивает о причине интереса. Рифмует реплики и импровизирует; при серьёзном разговоре может говорить обычно."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s23.text.150"
+        "s23.text.151"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6974,17 +7028,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.150",
-          "state": "Встречает Шики и Саске у пристани, рад обоим; продолжает обучение контролю чакры бидзю. Полное освоение не установлено."
+          "seen": "s23.text.151",
+          "state": "Услышал происхождение бидзю, спросил об их единстве, получил уточнение о самостоятельности."
         },
         {
-          "state": "Встречает Шики и Саске у пристани, рад обоим; продолжает обучение контролю чакры бидзю. Полное освоение не установлено."
+          "state": "Услышал происхождение бидзю, спросил об их единстве, получил уточнение о самостоятельности."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.150"
+        "s23.text.151"
       ]
     },
     "neji": {
@@ -7210,7 +7264,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 302,
+      "mention_count": 303,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7218,13 +7272,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-28T09:12:00",
-          "excerpt": "ске:** — Да. Мой брат и Кисамэ покинули Акацуки. Мы действуем вместе, сохраняя собственную независимость. Орочимару с интересом наблюдал за реакцией старого товарища. Услышанное явно занимало его не меньше, чем недавние сведения о Кабуто. Он перестал складыват",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.148"
         },
         {
           "at": "0010-10-28T11:24:00",
@@ -7239,6 +7286,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.150"
+        },
+        {
+          "at": "0010-10-30T18:20:00",
+          "excerpt": "— Десятихвостый?! Джирайя опустился на скамью и рассеянно провёл ладонью по подбородку. Предположение, высказанное Орочимару в лаборатории, неожиданно получило подтверждение от существа, которое само являлось частью описываемой истории. Наруто прижал ладонь к ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.151"
         }
       ],
       "projections": [
@@ -7248,8 +7302,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json",
-        "s23.text.150"
+        "recovery/cast/orochimaru.json"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -10523,6 +10576,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.151",
         "s23.text.150"
       ]
     },
@@ -25090,17 +25144,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.150",
-          "state": "Встретил Наруто, приветствовал его привычной поддёвкой."
+          "seen": "s23.text.151",
+          "state": "Удивился известию о Десятихвостом."
         },
         {
-          "state": "Встретил Наруто, приветствовал его привычной поддёвкой."
+          "state": "Удивился известию о Десятихвостом."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.150"
+        "s23.text.151"
       ]
     },
     "sasuke_communication_plate": {
@@ -26142,8 +26196,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s23.text.150"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -27048,7 +27101,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 112,
+      "mention_count": 113,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27056,13 +27109,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-21T20:04:00",
-          "excerpt": "овернула голову к Саске. **Сирамэ:** — Тогда предупреди меня перед его приходом. Мне любопытно взглянуть на это существо. В медицинском помещении за спиной Карин уже стояла вторая кушетка. Девушка приготовила её для предстоящей операции. На небольшой металличе",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.114"
         },
         {
           "at": "0010-10-26T13:15:00",
@@ -27077,6 +27123,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.136"
+        },
+        {
+          "at": "0010-10-30T18:20:00",
+          "excerpt": "ния, на мгновение заслонив остатки вечернего света. **Киллер Би:** — Гьюки говорит, что прежде существовало одно существо. Десятихвостый. Старик разделил его чакру между девятью бидзю и дал каждому собственное имя. Саске резко выпрямился. **Саске:** — Десятихв",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.151"
         }
       ],
       "projections": [
@@ -28754,5 +28807,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2480
+  "source_turns_indexed": 2481
 }
