@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.085: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Гамасэй (`npc/zhaba`), вещь `shiki_new_outfit_first_s24`, вещь `shiki_light_kote_s16`, план сюжета
 - s24.text.084: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Орочимару (`npc/orochimaru`), Уббо-Сатла (`npc/ubbo_sathla`), Итачи Учиха (`npc/itachi`), план сюжета
 - s24.text.083: Сирамэ (`npc/shirame`), Минато Намикадзе (`npc/minato`)
 - s24.text.082: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
@@ -61,4 +62,3 @@
 - s24.text.028: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
 - s24.text.027: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Орочимару (`npc/orochimaru`), план сюжета
 - s24.text.026: Хаширама Сенджу (`npc/hashirama`), Орочимару (`npc/orochimaru`), Тобирама Сенджу (`npc/tobirama`), вещь `orochimaru_danzo_statement_s24`, план сюжета
-- s24.text.025: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
