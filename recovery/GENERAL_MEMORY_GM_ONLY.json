@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.188",
+  "cursor": "s23.text.189",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17259,6 +17259,24 @@
         "s23.text.168"
       ]
     },
+    "place:9981c1e850c0cce6": {
+      "aliases": [
+        "place:9981c1e850c0cce6",
+        "За пределами человеческого мира, открытая граница врат Нуга и Йеба",
+        "За пределами человеческого мира",
+        "открытая граница врат Нуга и Йеба"
+      ],
+      "facts": [],
+      "id": "place:9981c1e850c0cce6",
+      "kind": "place",
+      "label": "За пределами человеческого мира, открытая граница врат Нуга и Йеба",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.189"
+      ]
+    },
     "place:99b31fb6440270e6": {
       "aliases": [
         "place:99b31fb6440270e6",
@@ -22118,10 +22136,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.188",
         "s23.text.185",
         "s23.text.186",
-        "s23.text.187"
+        "s23.text.187",
+        "s23.text.188"
       ]
     },
     "place:e4fe86e8943b7c57": {
@@ -26572,14 +26590,13 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -26587,13 +26604,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-30T20:09:00",
-          "excerpt": "— Младшие боги, я так полагаю, стоит называть их так. И сотворение жизни для умершего. В глубине тела Шуб-Ниггурат раздался протяжный звук. Несколько её пастей раскрылись, но ни одна не произнесла слова. Из переплетения нижних конечностей Матери выползло мален",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.186"
         },
         {
           "at": "0010-10-30T20:12:00",
@@ -26608,21 +26618,23 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.188"
+        },
+        {
+          "at": "0010-10-30T20:19:00",
+          "excerpt": "пространства, превосходившие их собственный объём. На поверхности одной из сфер Шики увидел поляну Матери. Шуб-Ниггурат ещё находилась возле плиты. На другой поверхности та же поляна предстала без деревьев, покрытая первобытной белёсой плотью. Между этими сост",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.189"
         }
       ],
       "projections": [
         {
           "seen": "s23.text.188",
           "state": "Переместилась к известным вратам Нуга и Йеба, предложила Шики спросить Йог-Сотота о месте пребывания Шинигами вне призыва."
-        },
-        {
-          "state": "Переместилась к известным вратам Нуга и Йеба, предложила Шики спросить Йог-Сотота о месте пребывания Шинигами вне призыва."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json",
-        "s23.text.188"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -28490,13 +28502,14 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот"
+        "Йог-Сотот",
+        "yog_sothoth_s23"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -28504,13 +28517,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.044"
-        },
-        {
-          "at": "0010-10-04T15:07:00",
-          "excerpt": "шенно независимых явлений. Серебристые сферы Йог-Сотота изменили расположение, частично заслонив видимое. **Йог-Сотот:** — Азатот. За пределами врат лес продолжал жить. Слышалось дыхание Сехета, шорох листьев под ногами Йига, движения многочисленных конечносте",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.064"
         },
         {
           "at": "0010-10-04T15:09:00",
@@ -28525,16 +28531,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.187"
+        },
+        {
+          "at": "0010-10-30T20:19:00",
+          "excerpt": "человеческое тело никогда не предназначалось. В глубине серебристого множества возникла знакомая структура. **Йог-Сотот:** — Ты нашёл иной путь к своим родичам. Голос пришёл из нескольких направлений. Последний звук первого слова достиг слуха прежде, чем прозв",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.189"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.083",
-          "state": "Завершил контакт, попрощался с Шики, врата неактивны."
+          "seen": "s23.text.189",
+          "state": "Возобновил контакт через врата, показал пространственный след недавнего перехода Шики, ожидает вопроса."
+        },
+        {
+          "state": "Возобновил контакт через врата, показал пространственный след недавнего перехода Шики, ожидает вопроса."
         }
       ],
       "sources": [
-        "recovery/cast/yog_sothoth_s23.json"
+        "recovery/cast/yog_sothoth_s23.json",
+        "recovery/HOT.json",
+        "s23.text.189"
       ]
     },
     "zhaba": {
@@ -28969,5 +28987,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2518
+  "source_turns_indexed": 2519
 }

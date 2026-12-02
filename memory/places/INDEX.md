@@ -420,5 +420,6 @@
 - За границей подземного проёма святилища Отца змей, неизвестное морское побережье · `places/za-granitsey-podzemnogo-proema-svyatilishcha-ottsa-zmey-neiz` · 1 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, горная расселина · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-gornaya-rasseli` · 1 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, святилище Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-svyatilishche-m` · 1 ход(ов), s23–s23
+- За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 1 ход(ов), s23–s23
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 1 ход(ов), s23–s23
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
