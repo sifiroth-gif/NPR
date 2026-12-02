@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.167",
+  "cursor": "s23.text.168",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5325,7 +5325,7 @@
       "id": "kurama",
       "kind": "npc",
       "label": "Курама",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0010-03-25T12:02:15",
@@ -5333,13 +5333,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.044"
-        },
-        {
-          "at": "0010-10-30T18:57:00",
-          "excerpt": "Курама. Хочешь я кое что скажу, точнее не так спрошу. Но мне почему-то кажется что ты не хочешь что бы Наруто услышал этот вопрос. Давай так я войду к тебе и шепну на ухо, а ты есл",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.165"
         },
         {
           "at": "0010-10-30T18:57:00",
@@ -5354,21 +5347,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.167"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "чно оружие деревни, убившее Хокагэ. Люди, они злые. Видимо, Хагоромо был лучше. При упоминании старика Курама открыл глаза. Его уши опустились, а хвост, заслонявший собеседников от Наруто, медленно обвился вокруг передних лап. Шики коснулся рыжей шерсти и пров",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.168"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.167",
-          "state": "Признал боль многолетнего заключения, отверг жалость."
+          "seen": "s23.text.168",
+          "state": "Позволил Шики кратко коснуться шерсти, вспомнил прощание Хагоромо и одиночество Наруто, признал невиновность последнего, сам позвал его подойти."
         },
         {
-          "state": "Признал боль многолетнего заключения, отверг жалость."
+          "state": "Позволил Шики кратко коснуться шерсти, вспомнил прощание Хагоромо и одиночество Наруто, признал невиновность последнего, сам позвал его подойти."
         }
       ],
       "sources": [
         "recovery/cast/kurama.json",
         "recovery/HOT.json",
-        "s23.text.167"
+        "s23.text.168"
       ]
     },
     "kurihara_naoto": {
@@ -7026,16 +7026,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.167",
-          "state": "Проверил неприкосновенность печати, возмущён неожиданным входом Шики в клетку."
+          "seen": "s23.text.168",
+          "state": "Сидит перед воротами, поднял голову после движения хвоста; Курама позвал его."
         },
         {
-          "state": "Проверил неприкосновенность печати, возмущён неожиданным входом Шики в клетку."
+          "state": "Сидит перед воротами, поднял голову после движения хвоста; Курама позвал его."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s23.text.168"
       ]
     },
     "neji": {
@@ -17199,8 +17200,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.167",
-        "s23.text.166"
+        "s23.text.168",
+        "s23.text.166",
+        "s23.text.167"
       ]
     },
     "place:99b31fb6440270e6": {
@@ -28847,5 +28849,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2497
+  "source_turns_indexed": 2498
 }
