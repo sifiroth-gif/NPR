@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.154",
+  "cursor": "s23.text.155",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2403,7 +2403,7 @@
       "id": "gyuki",
       "kind": "npc",
       "label": "Гьюки",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-10-30T18:20:00",
@@ -2411,13 +2411,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.151"
-        },
-        {
-          "at": "0010-10-30T18:27:00",
-          "excerpt": "глаза. Сангэнган позволял различить изменение циркуляции чакры в его теле. Массивная концентрация чакры Гьюки пульсировала медленно, независимо от сердечного ритма самого джинчурики. Наруто наблюдал за наставником с непривычным вниманием. В его собственной чак",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.152"
         },
         {
           "at": "0010-10-30T18:33:00",
@@ -2432,17 +2425,24 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.154"
+        },
+        {
+          "at": "0010-10-30T18:48:00",
+          "excerpt": "изобразил человеческую фигуру, а рядом с ней — огромное существо с десятью хвостами. **Киллер Би:** — Гьюки говорит, что Хагоромо стал первым джинчурики. Он заключил Десятихвостого в собственном теле. Рядом с человеческой фигурой появились девять маленьких, до",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.155"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.154",
-          "state": "Не знает, сохранят ли Кинкаку и Гинкаку чакру лиса при Эдо Тэнсэй; готов рассказать о лишении Десятихвостого силы."
+          "seen": "s23.text.155",
+          "state": "Передал историю Хагоромо, явно отделил сведения от собственных наблюдений."
         }
       ],
       "sources": [
         "recovery/cast/gyuki.json",
-        "s23.text.154"
+        "s23.text.155"
       ]
     },
     "haru": {
@@ -3184,14 +3184,15 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.146",
+          "seen": "s23.text.155",
           "state": "Остался с Кисамэ в лаборатории, ждёт результатов встречи с Джирайей, сохраняет пластину связи."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s23.text.155"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -3458,7 +3459,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3466,13 +3467,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:27:00",
-          "excerpt": "ударила волна. Доски пола едва заметно завибрировали, а подвешенный возле двери фонарь качнулся на цепи. **Джирайя:** — Оболочка? Би открыл глаза. **Киллер Би:** — Старик отделил чакру от тела, Но оболочка тогда уцелела. Он поднял указательный палец и направил",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.152"
         },
         {
           "at": "0010-10-30T18:33:00",
@@ -3487,11 +3481,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.154"
+        },
+        {
+          "at": "0010-10-30T18:48:00",
+          "excerpt": "ьзуя Искусство Созидания Всего Сущего. Так появились девять бидзю. Оставшееся тело было заключено в Луне. Джирайя наклонился над рисунком. От прежнего скептицизма саннина практически ничего не осталось. Он внимательно следил за движениями кисти, особенно когда",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.155"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.154",
+          "seen": "s23.text.155",
           "state": "Предположил связь Гэдо Мазо с оболочкой Десятихвостого; получил записку Шизунэ о продолжающемся лечении."
         },
         {
@@ -4508,7 +4509,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4516,13 +4517,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-10-30T18:27:00",
-          "excerpt": "ием. В его собственной чакровой системе сохранялась отчётливая граница между двумя источниками энергии. **Киллер Би:** — Гьюки считает, что это возможно. Если у них есть оболочка Десятихвостого, даже небольшая часть чакры каждого из нас может оказаться достато",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.152"
         },
         {
           "at": "0010-10-30T18:33:00",
@@ -4537,21 +4531,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.154"
+        },
+        {
+          "at": "0010-10-30T18:48:00",
+          "excerpt": "Взяв кисть, он изобразил человеческую фигуру, а рядом с ней — огромное существо с десятью хвостами. **Киллер Би:** — Гьюки говорит, что Хагоромо стал первым джинчурики. Он заключил Десятихвостого в собственном теле. Рядом с человеческой фигурой появились девят",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.155"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.154",
-          "state": "Передал историю Золотого и Серебряного братьев, ответ Гьюки об Эдо Тэнсэй и готовность продолжить рассказ."
+          "seen": "s23.text.155",
+          "state": "Передал исторический рассказ Гьюки, отправил дозорного с предупреждением Райкагэ."
         },
         {
-          "state": "Передал историю Золотого и Серебряного братьев, ответ Гьюки об Эдо Тэнсэй и готовность продолжить рассказ."
+          "state": "Передал исторический рассказ Гьюки, отправил дозорного с предупреждением Райкагэ."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s23.text.154"
+        "s23.text.155"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5771,7 +5772,8 @@
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
-        "Командир отряда АНБУ"
+        "Командир отряда АНБУ",
+        "leaf_detachment_leader_s23"
       ],
       "facts": [],
       "id": "leaf_detachment_leader_s23",
@@ -5781,12 +5783,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s23.text.127",
+          "seen": "s23.text.155",
           "state": "Задержать Шики не удалось: исчез до контакта. Слышал точную реплику для Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/leaf_detachment_leader_s23.json"
+        "recovery/cast/leaf_detachment_leader_s23.json",
+        "s23.text.155"
       ]
     },
     "leaf_gate_inspector_aide_1_s16": {
@@ -7032,17 +7035,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.154",
-          "state": "Предложил уничтожить оболочку вместо пассивной обороны."
+          "seen": "s23.text.155",
+          "state": "Намеренно продолжит тренировки, не согласен оставаться в укрытии всю войну."
         },
         {
-          "state": "Предложил уничтожить оболочку вместо пассивной обороны."
+          "state": "Намеренно продолжит тренировки, не согласен оставаться в укрытии всю войну."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.154"
+        "s23.text.155"
       ]
     },
     "neji": {
@@ -10580,11 +10583,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.154",
+        "s23.text.155",
         "s23.text.150",
         "s23.text.151",
         "s23.text.152",
-        "s23.text.153"
+        "s23.text.153",
+        "s23.text.154"
       ]
     },
     "place:315f1a0b32513edf": {
@@ -25151,7 +25155,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.154",
+          "seen": "s23.text.155",
           "state": "Связал историю братьев с известными исследованиями Кабуто, задал вопрос об альтернативном способе получения чакры."
         },
         {
@@ -25160,8 +25164,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.154"
+        "recovery/HOT.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -27108,7 +27111,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 114,
+      "mention_count": 115,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27116,13 +27119,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-27T12:25:00",
-          "excerpt": "ол. **Орочимару:** — Полагаю, теперь он пытается создать себя самостоятельно. И доказать, что созданное им существо превосходит всех, кому он когда-либо служил. Саске перевёл взгляд на Шики, затем снова на Орочимару. Его пальцы легли на край раскрытого свитка.",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.136"
         },
         {
           "at": "0010-10-30T18:20:00",
@@ -27137,6 +27133,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.153"
+        },
+        {
+          "at": "0010-10-30T18:48:00",
+          "excerpt": "нул лист чистой стороной вверх. Взяв кисть, он изобразил человеческую фигуру, а рядом с ней — огромное существо с десятью хвостами. **Киллер Би:** — Гьюки говорит, что Хагоромо стал первым джинчурики. Он заключил Десятихвостого в собственном теле. Рядом с чело",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.155"
         }
       ],
       "projections": [
@@ -28814,5 +28817,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2484
+  "source_turns_indexed": 2485
 }
