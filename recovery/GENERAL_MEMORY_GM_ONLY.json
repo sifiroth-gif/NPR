@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.186",
+  "cursor": "s23.text.187",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -22118,8 +22118,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.186",
-        "s23.text.185"
+        "s23.text.187",
+        "s23.text.185",
+        "s23.text.186"
       ]
     },
     "place:e4fe86e8943b7c57": {
@@ -26577,7 +26578,7 @@
       "id": "shub_niggurath",
       "kind": "npc",
       "label": "Шуб-Ниггурат",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0010-10-03T08:49:00",
@@ -26585,13 +26586,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.006"
-        },
-        {
-          "at": "0010-10-21T06:30:00",
-          "excerpt": "ю, я оставлю Тулу прощённым. Можем возвращаться. Несколько чувствительных отростков Матери замерли. **Шуб-Ниггурат:** — Я не стану говорить ему о твоём возвращении, Кассогта. Если однажды вы встретитесь, пусть это произойдёт по твоей воле. Она отвела отростки,",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.076"
         },
         {
           "at": "0010-10-30T20:07:30",
@@ -26606,21 +26600,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.186"
+        },
+        {
+          "at": "0010-10-30T20:12:00",
+          "excerpt": "расползлись между корнями. Другие остались возле её плоти, продолжая питаться выделяемым ею веществом. **Шуб-Ниггурат:** — Если эти души сохраняются внутри него, родственник, ты говоришь о пленниках. Пожирание и уничтожение — разные вещи. Она медленно свернула",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.187"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.186",
-          "state": "Продолжает заботу о потомстве, обсуждает индивидуальность и воскрешение."
+          "seen": "s23.text.187",
+          "state": "Различила плен и уничтожение душ, попросила объяснить человеческий призыв Шинигами."
         },
         {
-          "state": "Продолжает заботу о потомстве, обсуждает индивидуальность и воскрешение."
+          "state": "Различила плен и уничтожение душ, попросила объяснить человеческий призыв Шинигами."
         }
       ],
       "sources": [
         "recovery/cast/shub_niggurath.json",
         "recovery/HOT.json",
-        "s23.text.186"
+        "s23.text.187"
       ]
     },
     "signalshchik": {
@@ -28494,7 +28495,7 @@
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -28502,13 +28503,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.044"
-        },
-        {
-          "at": "0010-10-04T15:06:00",
-          "excerpt": "одновременно воспринимаемых колебаний давления, температурных различий и движений окружающей материи. **Йог-Сотот:** — Так ты воспринимал мир прежде. У значительной части твоих воспоминаний никогда не было человеческого зрительного образа. Один и тот же фрагме",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.063"
         },
         {
           "at": "0010-10-04T15:07:00",
@@ -28523,6 +28517,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.065"
+        },
+        {
+          "at": "0010-10-30T20:12:00",
+          "excerpt": "ли при каждом сокращении окружающей грибницы. Мать направила один из отростков в ту сторону. **Шуб-Ниггурат:** — Йог-Сотот способен различить границу между твоим миром и вместилищем этих душ, если она существует. Но прежде мне хотелось бы понять, с каким сущес",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.187"
         }
       ],
       "projections": [
@@ -28967,5 +28968,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2516
+  "source_turns_indexed": 2517
 }
