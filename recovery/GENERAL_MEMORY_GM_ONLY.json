@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.070",
+  "cursor": "s24.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -23289,6 +23289,24 @@
         "s03.text.094"
       ]
     },
+    "place:ee21d36f09c9f04c": {
+      "aliases": [
+        "place:ee21d36f09c9f04c",
+        "За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы, впадина",
+        "За пределами человеческого мира",
+        "внутри первичной плоти Уббо-Сатлы"
+      ],
+      "facts": [],
+      "id": "place:ee21d36f09c9f04c",
+      "kind": "place",
+      "label": "За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы, впадина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.071"
+      ]
+    },
     "place:ee5520147d5f3836": {
       "aliases": [
         "place:ee5520147d5f3836",
@@ -28582,7 +28600,7 @@
       "id": "ubbo_sathla",
       "kind": "npc",
       "label": "Уббо-Сатла",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-03T09:20:00",
@@ -28590,13 +28608,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
-        },
-        {
-          "at": "0010-11-12T12:25:30",
-          "excerpt": "рнуть её, поблагодарил и ушёл. Расселина существует, за два часа достиг древнего озера с первичной плотью и проходом за ним. Уббо-Сатла ещё не опознана.",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.068"
         },
         {
           "at": "0010-11-12T12:37:30",
@@ -28611,21 +28622,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.070"
+        },
+        {
+          "at": "0010-11-12T12:56:30",
+          "excerpt": "адину# <text color=\"secondary\" size=\"xs\">За пределами человеческого мира · местное время</text> ### Уббо-Сатла. Впадина Первоисточника Шики упал лицом вниз. Белая субстанция приняла его тело. Под тяжестью падения она разошлась, образовав глубокое углубление, и",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.071"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.070",
-          "state": "Освободила путь в глубину, локально воспроизвела подобия древней и нынешней форм Кассогты, приблизила отросток без прикосновения."
+          "seen": "s24.text.071",
+          "state": "Приняла упавшего Кассогту, поддержала его тело, сформировала полость для дыхания. Локально воспроизвела две формы, сохраняет их отдельно от Шики."
         },
         {
-          "state": "Освободила путь в глубину, локально воспроизвела подобия древней и нынешней форм Кассогты, приблизила отросток без прикосновения."
+          "state": "Приняла упавшего Кассогту, поддержала его тело, сформировала полость для дыхания. Локально воспроизвела две формы, сохраняет их отдельно от Шики."
         }
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
         "recovery/HOT.json",
-        "s24.text.070"
+        "s24.text.071"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29715,5 +29733,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2600
+  "source_turns_indexed": 2601
 }

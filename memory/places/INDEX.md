@@ -428,4 +428,5 @@
 - За пределами человеческого мира, древние подземные полости под нижним Лесом Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-drevnie-podzemnye-polosti-` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, древние полости · `places/za-predelami-chelovecheskogo-mira-drevnie-polosti` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, глубины вместилища Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-glubiny-vmestilishcha-ubbo` · 1 ход(ов), s24–s24
+- За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 1 ход(ов), s24–s24
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
