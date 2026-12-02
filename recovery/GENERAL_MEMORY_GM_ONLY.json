@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.073",
+  "cursor": "s24.text.074",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -21203,8 +21203,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.073",
-        "s24.text.072"
+        "s24.text.074",
+        "s24.text.072",
+        "s24.text.073"
       ]
     },
     "place:cf93c43ec3495955": {
@@ -28619,7 +28620,7 @@
       "id": "ubbo_sathla",
       "kind": "npc",
       "label": "Уббо-Сатла",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-10-03T09:20:00",
@@ -28627,13 +28628,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
-        },
-        {
-          "at": "0010-11-12T12:56:30",
-          "excerpt": "адину# <text color=\"secondary\" size=\"xs\">За пределами человеческого мира · местное время</text> ### Уббо-Сатла. Впадина Первоисточника Шики упал лицом вниз. Белая субстанция приняла его тело. Под тяжестью падения она разошлась, образовав глубокое углубление, и",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.071"
         },
         {
           "at": "0010-11-12T12:59:30",
@@ -28648,21 +28642,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.073"
+        },
+        {
+          "at": "0010-11-12T13:19:30",
+          "excerpt": "аний о единении в пещере Рьючидо# <text color=\"secondary\" size=\"xs\">Время Первоисточника</text> ### Уббо-Сатла **Мугами Шики:** — Знаешь, мать, я устал. Шики позволил собственной плоти раствориться, удерживая лишь тончайшую нить воспоминания о единении в пещер",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.074"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.073",
-          "state": "Через добровольный внутренний контакт воспроизвела изменение тканей и образ новой плоти, передала три смысла, остановилась без замены тканей."
+          "seen": "s24.text.074",
+          "state": "Приняла добровольное растворение формы Шики, поддерживает сердце, оградила нить памяти, начала выращивать новые структуры."
         },
         {
-          "state": "Через добровольный внутренний контакт воспроизвела изменение тканей и образ новой плоти, передала три смысла, остановилась без замены тканей."
+          "state": "Приняла добровольное растворение формы Шики, поддерживает сердце, оградила нить памяти, начала выращивать новые структуры."
         }
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
         "recovery/HOT.json",
-        "s24.text.073"
+        "s24.text.074"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29752,5 +29753,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2603
+  "source_turns_indexed": 2604
 }
