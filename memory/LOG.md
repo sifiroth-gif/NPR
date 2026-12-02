@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.065: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
+- s24.text.064: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s24.text.063: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s24.text.062: Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
 - s24.text.061: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Шуб-Ниггурат (`npc/shub_niggurath`), план сюжета
@@ -60,5 +62,3 @@
 - s24.text.008: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Кирисава Сэйна (`npc/seina`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.007: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Данзо Шимура (`npc/danzo`), план сюжета
 - s24.text.006: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), план сюжета
-- s24.text.005: Минато Намикадзе (`npc/minato`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Курама (`npc/kurama`), вещь `hokage_genetic_sample_hashirama_s23`, вещь `hokage_genetic_sample_tobirama_s23`, вещь `hokage_genetic_sample_hiruzen_s23`, план сюжета
-- s24.text.004: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), план сюжета
