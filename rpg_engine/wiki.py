@@ -154,6 +154,10 @@ def _all_deltas(state_dir):
             if isinstance(row, dict) and isinstance(row.get("d"), dict):
                 rows.append({"id": row.get("source") or f"curated:{path.stem}",
                              "d": row["d"], "curated": True})
+    # Dated keeper evidence belongs at its source turn, not after future play.
+    # Stable sort keeps curated corrections after the same turn; undated entries
+    # retain their former final position.
+    rows.sort(key=lambda r: (_order(r.get("id")) == (0, 0), _order(r.get("id"))))
     return rows
 
 

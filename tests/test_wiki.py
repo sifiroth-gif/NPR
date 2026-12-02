@@ -115,6 +115,24 @@ class WikiTest(unittest.TestCase):
         self.assertIn("- внешность: седые виски", page)
         self.assertNotIn("лысый", page)
 
+    def test_dated_keeper_seed_cannot_overwrite_later_played_facts(self):
+        folder = self.state / wiki.CURATED_DIR
+        folder.mkdir(parents=True)
+        (folder / "session-009.json").write_text(json.dumps([
+            {"source": "s09.text.001", "d": {
+                "cast": {"kadziura": {"facts": {"состояние": "прежде"}}},
+                "things": {"sample": {"new": {"name": "Проба", "state": "не использована"}}}}}
+        ], ensure_ascii=False), encoding="utf-8")
+        self.build([turn(1, {"cast": {"kadziura": {"name": "Кадзиура Сатору"}}}),
+                    turn(2, {"cast": {"kadziura": {"facts": {"состояние": "теперь"}}},
+                             "things": {"sample": {"now": {"state": "использована"}}}})])
+        page = self.page("npc/kadziura.md")
+        self.assertIn("- состояние: теперь [s09.text.002]", page)
+        rows = wiki._all_deltas(self.state)
+        self.assertEqual([r["id"] for r in rows],
+                         ["s09.text.001", "s09.text.001", "s09.text.002"])
+        self.assertTrue(rows[1]["curated"])
+
     def test_roster_characters_from_early_sessions_have_pages(self):
         self.build([])
         page = self.page("npc/kabuto.md")
