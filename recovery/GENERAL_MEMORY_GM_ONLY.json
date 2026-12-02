@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.197",
+  "cursor": "s23.text.198",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,22 +591,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s23.text.197:0": {
-      "aliases": [
-        "canon:s23.text.197:0",
-        "s23.text.197: экспериментальные коконы четырёх освобождённых душ успешно пережили межмировой переход Шики из владений Шинигами в лабораторию Орочимару. Души не слиты и не воскрешен"
-      ],
-      "facts": [],
-      "id": "canon:s23.text.197:0",
-      "kind": "canon",
-      "label": "s23.text.197: экспериментальные коконы четырёх освобождённых душ успешно пережили межмировой переход Шики из владений Шинигами в лабораторию Орочимару. Души не слиты и не воскрешен",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s23.text.197"
       ]
     },
     "captive_guard": {
@@ -7313,7 +7297,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 317,
+      "mention_count": 318,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7321,13 +7305,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:47:30",
-          "excerpt": "# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:47</text> ### Страна Рек. Лаборатория Орочимару Шики коротко усмехнулся. **Мугами Шики:** — Хах. Искусство тёмных богов: Прыжок в бездну. Он сделал шаг — и вместо обычного пространственного смещения",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.184"
         },
         {
           "at": "0010-10-30T20:20:00",
@@ -7342,21 +7319,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.197"
+        },
+        {
+          "at": "0010-10-31T00:13:00",
+          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:13</text> ### Лаборатория Орочимару **Мугами Шики:** — Удалось забрать четыре души у Шинигами. Орочимару перестал улыбаться. Его зрачки сузились до тонких вертикальных щелей. Сангэнган ул",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.198"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.197",
-          "state": "В лаборатории ночью исследует ткань и рисунки масок. Увидел возвращение Шики через разлом, проверил цельность камня; о душах пока не знает."
+          "seen": "s23.text.198",
+          "state": "Прервал исследование образца, перечеркнул незавершённую схему обратной печати, приготовил тетрадь для новых сведений."
         },
         {
-          "state": "В лаборатории ночью исследует ткань и рисунки масок. Увидел возвращение Шики через разлом, проверил цельность камня; о душах пока не знает."
+          "state": "Прервал исследование образца, перечеркнул незавершённую схему обратной печати, приготовил тетрадь для новых сведений."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.197"
+        "s23.text.198"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -14158,13 +14142,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.197",
+        "s23.text.198",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
         "s23.text.181",
         "s23.text.182",
-        "s23.text.183"
+        "s23.text.183",
+        "s23.text.197"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -26356,7 +26341,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26364,13 +26349,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-30T20:27:00",
-          "excerpt": "альше, а я больше не заберу ни одной души у тебя никогда <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ **Мугами Шики:** — Я хочу забрать их в том виде, в котором они были принесены, даже если",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.195"
         },
         {
           "at": "0010-10-30T20:30:00",
@@ -26385,6 +26363,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.197"
+        },
+        {
+          "at": "0010-10-31T00:13:00",
+          "excerpt": "1287 года · 00:13</text> ### Лаборатория Орочимару **Мугами Шики:** — Удалось забрать четыре души у Шинигами. Орочимару перестал улыбаться. Его зрачки сузились до тонких вертикальных щелей. Сангэнган уловил резкое изменение сердечного ритма и напряжение мышц в",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.198"
         }
       ],
       "projections": [
@@ -29122,5 +29107,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2527
+  "source_turns_indexed": 2528
 }
