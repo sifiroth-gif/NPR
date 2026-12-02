@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.001: Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), план сюжета
 - s24.text.143: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.142: Карин Узумаки (`npc/karin`)
 - s24.text.141: Карин Узумаки (`npc/karin`)
@@ -61,4 +62,3 @@
 - s24.text.087: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Хаширама Сенджу (`npc/hashirama`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.086: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s24.text.085: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Гамасэй (`npc/zhaba`), вещь `shiki_new_outfit_first_s24`, вещь `shiki_light_kote_s16`, план сюжета
-- s24.text.084: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Орочимару (`npc/orochimaru`), Уббо-Сатла (`npc/ubbo_sathla`), Итачи Учиха (`npc/itachi`), план сюжета

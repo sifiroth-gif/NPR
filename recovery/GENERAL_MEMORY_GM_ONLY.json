@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.143",
+  "cursor": "s25.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2597,7 +2597,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2605,13 +2605,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-16T15:30:30",
-          "excerpt": "карандаш. Знакомые глаза позволяли узнать Шики, но открытое лицо выглядело иначе, чем четыре дня назад. **Хаширама Сенджу:** — Шики? С возвращением! Первый Хокагэ поднялся навстречу. Его улыбка стала шире, когда он убедился, что не ошибся. Тобирама перевёл взг",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.086"
         },
         {
           "at": "0010-11-16T15:37:30",
@@ -2626,11 +2619,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.089"
+        },
+        {
+          "at": "0010-11-19T08:40:00",
+          "excerpt": "ые леса. Старые дороги исчезли, реки изменили русла. Даже очертания некоторых поселений стали другими. **Хаширама Сенджу:** — Странное всё-таки ощущение. Для меня прошло совсем немного времени, а здесь люди успели прожить целую жизнь. Его взгляд ненадолго заде",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
+          "seen": "s25.text.001",
           "state": "Подтвердил согласованное отправление 19.11, продолжает подготовку.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2642,7 +2642,8 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.001"
       ]
     },
     "hiashi": {
@@ -2923,7 +2924,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2932,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-16T15:34:30",
-          "excerpt": "ого ближе. В свои нынешние тридцать пять он сам выглядел совсем не так, как в день первой встречи с Шики. **Хирузен Сарутоби:** — Пожалуй, да. Помню экзамен на тюнина. Серебристые волосы, тёмная накидка… Ты был одним из представителей Травы. Он ненадолго задум",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.087"
         },
         {
           "at": "0010-11-16T15:37:30",
@@ -2952,11 +2946,18 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.129"
+        },
+        {
+          "at": "0010-11-19T08:40:00",
+          "excerpt": "верхности едва различались выбитые иероглифы, постепенно исчезавшие под слоем лишайника. Третий провёл по ним рукой. **Хирузен Сарутоби:** — Двенадцать дней… Надеюсь, у нас действительно есть эти двенадцать дней. **Ход Шики.** В пути Итачи и Кисамэ сообщили, ч",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
+          "seen": "s25.text.001",
           "state": "Передал Шики один запечатанный подписанный экземпляр показаний, второй намерен взять на Совет."
         },
         {
@@ -3016,6 +3017,94 @@
       ],
       "sources": [
         "recovery/cast/hisato_shrine_s20.json"
+      ]
+    },
+    "hokage_genetic_sample_hashirama_s23": {
+      "aliases": [
+        "hokage genetic sample hashirama s23",
+        "Генетический образец — Хаширама Сенджу"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_hashirama_s23",
+      "kind": "item",
+      "label": "Генетический образец — Хаширама Сенджу",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
+      ]
+    },
+    "hokage_genetic_sample_hiruzen_s23": {
+      "aliases": [
+        "hokage genetic sample hiruzen s23",
+        "Генетический образец — Хирузен Сарутоби"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_hiruzen_s23",
+      "kind": "item",
+      "label": "Генетический образец — Хирузен Сарутоби",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
+      ]
+    },
+    "hokage_genetic_sample_minato_s23": {
+      "aliases": [
+        "hokage genetic sample minato s23",
+        "Генетический образец — Минато Намикадзе"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_minato_s23",
+      "kind": "item",
+      "label": "Генетический образец — Минато Намикадзе",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.003"
+        }
+      ],
+      "sources": [
+        "s24.text.003"
+      ]
+    },
+    "hokage_genetic_sample_tobirama_s23": {
+      "aliases": [
+        "hokage genetic sample tobirama s23",
+        "Генетический образец — Тобирама Сенджу"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_tobirama_s23",
+      "kind": "item",
+      "label": "Генетический образец — Тобирама Сенджу",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
       ]
     },
     "hoshina_ken": {
@@ -3262,7 +3351,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 355,
+      "mention_count": 356,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3270,13 +3359,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-17T10:48:00",
-          "excerpt": "Да, наверно. Итачи цел, важно ещё и отпускать пациента <text color=\"secondary\" size=\"xs\">Среда, 17 ноября 1287 года · 10:48</text> ### Страна Рек. Дом братьев Учиха **Мугами Шики:** — Да, нав",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.127"
         },
         {
           "at": "0010-11-18T16:40:00",
@@ -3291,15 +3373,22 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.143"
+        },
+        {
+          "at": "0010-11-19T08:40:00",
+          "excerpt": "мостоятельное, не совпадающее с ритмом чакровой системы его владельца. **Кисамэ Хошигаки:** — Шики-сан, мы с Итачи проверили два прежних пункта снабжения Акацуки. Оба оставлены. Причём довольно основательно. Итачи достал из дорожной сумки сложенный лист с нане",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
-          "state": "Вернулся с Кисамэ к согласованному выходу, отправился с группой."
+          "seen": "s25.text.001",
+          "state": "Доложил конкретные результаты разведки, показал карту."
         },
         {
-          "state": "Вернулся с Кисамэ к согласованному выходу, отправился с группой."
+          "state": "Доложил конкретные результаты разведки, показал карту."
         }
       ],
       "sources": [
@@ -3307,7 +3396,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s24.text.143"
+        "s25.text.001"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4189,8 +4278,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s24.text.143"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -5224,7 +5312,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5232,13 +5320,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-11-11T14:54:00",
-          "excerpt": "ю форму отношений. Кисамэ скрестил руки на груди. Его взгляд переместился на лежащие перед Хирузеном показания. **Кисамэ Хошигаки:** — Любопытно будет посмотреть, как они отреагируют на шестерых независимых шиноби, двое из которых основали и возглавляли одну и",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.044"
         },
         {
           "at": "0010-11-11T15:02:00",
@@ -5253,21 +5334,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.046"
+        },
+        {
+          "at": "0010-11-19T08:40:00",
+          "excerpt": "чить движение чакры внутри меча — самостоятельное, не совпадающее с ритмом чакровой системы его владельца. **Кисамэ Хошигаки:** — Шики-сан, мы с Итачи проверили два прежних пункта снабжения Акацуки. Оба оставлены. Причём довольно основательно. Итачи достал из ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
-          "state": "Вернулся с Итачи, отправился с группой."
+          "seen": "s25.text.001",
+          "state": "Сообщил результаты разведки, отметил своё отчуждение от прежней организации."
         },
         {
-          "state": "Вернулся с Итачи, отправился с группой."
+          "state": "Сообщил результаты разведки, отметил своё отчуждение от прежней организации."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s24.text.143"
+        "s25.text.001"
       ]
     },
     "konan": {
@@ -6635,7 +6723,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6643,13 +6731,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-16T15:30:30",
-          "excerpt": "ризнаки прежнего болезненного состояния больше не бросались в глаза. Минато положил карандаш рядом с чертежом. **Минато Намикадзе:** — Ты говорил, что нашёл последствия того обмена уже после нашего возвращения. Неужели тебе удалось их устранить? Хаширама оберн",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.086"
         },
         {
           "at": "0010-11-16T15:34:30",
@@ -6664,25 +6745,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.088"
+        },
+        {
+          "at": "0010-11-19T08:40:00",
+          "excerpt": "м его дыхания. Пальцы на мгновение замерли над одним из отмеченных пунктов, после чего он вернул карту владельцу. **Минато Намикадзе:** — До Совета я хотел бы связаться с Джирайей. Не для того, чтобы раскрывать наше возвращение всей Конохе. Мне необходимо знат",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.001"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.143",
-          "state": "Передал наилучшие пожелания родителям Шики.",
+          "seen": "s25.text.001",
+          "state": "Хочет связаться с Джирайей до Совета и узнать о безопасности Наруто.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Передал наилучшие пожелания родителям Шики.",
+          "state": "Хочет связаться с Джирайей до Совета и узнать о безопасности Наруто.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.001"
       ]
     },
     "missing_guard": {
@@ -11075,6 +11164,25 @@
       "projections": [],
       "sources": [
         "s15.text.005"
+      ]
+    },
+    "place:372a1c7328fb3e6e": {
+      "aliases": [
+        "place:372a1c7328fb3e6e",
+        "Страна Рек, северные предгорья, тропа в Страну Железа",
+        "Страна Рек",
+        "северные предгорья",
+        "тропа в Страну Железа"
+      ],
+      "facts": [],
+      "id": "place:372a1c7328fb3e6e",
+      "kind": "place",
+      "label": "Страна Рек, северные предгорья, тропа в Страну Железа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.001"
       ]
     },
     "place:3750f16ec939f439": {
@@ -26139,7 +26247,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
+          "seen": "s25.text.001",
           "state": "Сообщил о частичной сверке показаний Итачи, Хирузена и Орочимару; доступа к действующим архивам Конохи не получил, взял записи и вышел вместе с группой."
         },
         {
@@ -26148,8 +26256,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s24.text.143"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -27242,8 +27349,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s24.text.143"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -28766,7 +28872,7 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.143",
+          "seen": "s25.text.001",
           "state": "Выслушал сообщение о восстановлении, не стал расспрашивать о механизме.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -29240,8 +29346,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -29285,8 +29390,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s24.text.143"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -29961,8 +30065,36 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_hashirama_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_tobirama_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_minato_s23",
+      "source": "s24.text.003",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_hiruzen_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2670
+  "source_turns_indexed": 2671
 }
