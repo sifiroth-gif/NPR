@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.172",
+  "cursor": "s23.text.173",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 305,
+      "mention_count": 306,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-28T09:12:00",
-          "excerpt": "Пусть она сначала очнётся. А дальше будет видно. Есть ещё пару моментов я , Саскэ, Итачи и Кисамэ хошигаки теперь являемся объединением. Наши цели совпадают в отношении Акацуки. Думаю вам необходимо брать это в учет <text color=\"secondary\" size=\"xs\">Четверг, 2",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.148"
         },
         {
           "at": "0010-10-30T18:54:00",
@@ -3179,18 +3172,30 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.172"
+        },
+        {
+          "at": "0010-10-30T19:19:20",
+          "excerpt": "льских материалов. На длинном столе лежали развёрнутые свитки, несколько старых карт и листы, исписанные рукой Итачи. Сам старший Учиха сидел возле настольной лампы, изучая переданный Орочимару свиток Эдо Тэнсэй. Рядом стояла чашка с давно остывшим чаем. Сангэ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.173"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.155",
-          "state": "Остался с Кисамэ в лаборатории, ждёт результатов встречи с Джирайей, сохраняет пластину связи."
+          "seen": "s23.text.173",
+          "state": "Находится в лаборатории, изучает полученный от Орочимару свиток Эдо Тэнсэй, видимых признаков рецидива нет."
+        },
+        {
+          "state": "Находится в лаборатории, изучает полученный от Орочимару свиток Эдо Тэнсэй, видимых признаков рецидива нет."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s23.text.173"
       ]
     },
     "itachi_hiraishin_coin": {
@@ -3457,7 +3462,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 201,
+      "mention_count": 202,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3465,13 +3470,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:58:00",
-          "excerpt": "у, и теперь они будут драться внутри него вечно, как в петле, и выйти смогут, только когда прекратят. Джирайя медленно повернулся к Шики. На лице саннина исчезли последние следы улыбки. Его рука опустилась на стол, рядом с чашкой, которой он так и не успел вос",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.170"
         },
         {
           "at": "0010-10-30T19:16:00",
@@ -3486,21 +3484,23 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.172"
+        },
+        {
+          "at": "0010-10-30T19:19:20",
+          "excerpt": "бря 1287 года · 19:19</text> ### Восточное побережье Страны Огня **Мугами Шики:** — Да. До скорого, Джирайя. Шики положил руку на плечо Саске. Тот привычно остановился, приготовившись к пространственному переходу. Далёкая метка на деревянном косяке лаборатории",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.173"
         }
       ],
       "projections": [
         {
           "seen": "s23.text.172",
           "state": "Намеренно остаётся с Наруто и Би несколько дней, затем намерен попытаться попасть к Цунадэ."
-        },
-        {
-          "state": "Намеренно остаётся с Наруто и Би несколько дней, затем намерен попытаться попасть к Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "recovery/HOT.json",
-        "s23.text.172"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4501,8 +4501,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4543,15 +4542,10 @@
         {
           "seen": "s23.text.172",
           "state": "Назначил Наруто тренировку собственной чакры на рассвете 31 октября."
-        },
-        {
-          "state": "Назначил Наруто тренировку собственной чакры на рассвете 31 октября."
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "recovery/HOT.json",
-        "s23.text.172"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5191,13 +5185,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.172",
-          "state": "Отказался возвращаться к заданиям Акацуки, выразил готовность помочь Би. Остался в лаборатории с Итачи."
+          "seen": "s23.text.173",
+          "state": "В лаборатории, Самэхада перебинтована и подготовлена к дороге; собирался предложить поиск товарищей."
+        },
+        {
+          "state": "В лаборатории, Самэхада перебинтована и подготовлена к дороге; собирался предложить поиск товарищей."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "s23.text.172"
+        "recovery/HOT.json",
+        "s23.text.173"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7035,14 +7033,10 @@
         {
           "seen": "s23.text.172",
           "state": "Вернулся из внутреннего мира, отказался от принудительного отъёма чакры, сообщил о договорённости ежедневных разговоров."
-        },
-        {
-          "state": "Вернулся из внутреннего мира, отказался от принудительного отъёма чакры, сообщил о договорённости ежедневных разговоров."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -7268,7 +7262,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 303,
+      "mention_count": 304,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7276,13 +7270,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-28T11:24:00",
-          "excerpt": "ядом с Шики. При упоминании Данзо его взгляд сделался холоднее, однако вмешиваться в разговор он не стал. Орочимару свернул рисунок Гэдо Мазо и спрятал его за пазуху. На противоположном берегу среди корней деревьев он заметил небольшую змею, подозвал её и пере",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.149"
         },
         {
           "at": "0010-10-30T18:12:00",
@@ -7297,16 +7284,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.151"
+        },
+        {
+          "at": "0010-10-30T19:19:20",
+          "excerpt": "Да. До скорого Дижирая #кладу руку на плечо хирайшин в убежище Орочимару# <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:19</text> ### Восточное побережье Страны Огня **Мугами Шики:** — Да. До скорого, Джирайя. Шики положил рук",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.173"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.150",
-          "state": "Попрощался на переправе и отправился обратно в Страну Рек."
+          "seen": "s23.text.173",
+          "state": "Работает с неидентифицированным образцом ткани с белёсыми подвижными волокнами, прервал подачу раствора и подошёл выслушать доклад."
+        },
+        {
+          "state": "Работает с неидентифицированным образцом ткани с белёсыми подвижными волокнами, прервал подачу раствора и подошёл выслушать доклад."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s23.text.173"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -8523,6 +8522,25 @@
       "projections": [],
       "sources": [
         "s12.text.055"
+      ]
+    },
+    "place:10286cc0b77977a7": {
+      "aliases": [
+        "place:10286cc0b77977a7",
+        "Страна Рек, подземное убежище Орочимару, лаборатория",
+        "Страна Рек",
+        "подземное убежище Орочимару",
+        "лаборатория"
+      ],
+      "facts": [],
+      "id": "place:10286cc0b77977a7",
+      "kind": "place",
+      "label": "Страна Рек, подземное убежище Орочимару, лаборатория",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.173"
       ]
     },
     "place:11014cbdb7475554": {
@@ -25235,17 +25253,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.172",
-          "state": "Собрал рисунок и записи, готов к возвращению, предлагает сократить путь."
+          "seen": "s23.text.173",
+          "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         },
         {
-          "state": "Собрал рисунок и записи, готов к возвращению, предлагает сократить путь."
+          "state": "Вернулся с Шики, разложил рисунок и сообщил об установлении природы статуи; готов к докладу."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.172"
+        "s23.text.173"
       ]
     },
     "sasuke_communication_plate": {
@@ -28898,5 +28916,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2502
+  "source_turns_indexed": 2503
 }
