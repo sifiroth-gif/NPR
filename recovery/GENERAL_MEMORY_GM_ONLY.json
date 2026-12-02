@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.080",
+  "cursor": "s24.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -591,6 +591,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s24.text.081:0": {
+      "aliases": [
+        "canon:s24.text.081:0",
+        "s24.081: прямое исправление игрока — возвращение из владений Уббо-Сатлы произошло 16.11.1287, а не 12.11.1287. Коюки сообщила четыре дня отсутствия; исходное время местных сцен не "
+      ],
+      "facts": [],
+      "id": "canon:s24.text.081:0",
+      "kind": "canon",
+      "label": "s24.081: прямое исправление игрока — возвращение из владений Уббо-Сатлы произошло 16.11.1287, а не 12.11.1287. Коюки сообщила четыре дня отсутствия; исходное время местных сцен не ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.081"
       ]
     },
     "captive_guard": {
@@ -3340,7 +3356,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 339,
+      "mention_count": 340,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3348,13 +3364,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-11T18:29:00",
-          "excerpt": "и исчезла вместе с монетой. Когда дым рассеялся, Хирузен взял свои показания и отделил от них несколько страниц. Итачи придвинулся ближе. На полях документа уже появились сделанные им замечания, касавшиеся хронологии переговоров с кланом и действий Данзо. **Хи",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.048"
         },
         {
           "at": "0010-11-12T08:12:00",
@@ -3369,6 +3378,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.056"
+        },
+        {
+          "at": "0010-11-16T15:10:30",
+          "excerpt": "иков и шелест дорожных принадлежностей. Возле выхода из жилой части лежали подготовленные к путешествию свёртки. Итачи и Кисамэ продолжали разведку, а оставшиеся в убежище занимались подготовкой к предстоящему Совету. Под землёй жизнь шла своим чередом. Молоды",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.081"
         }
       ],
       "projections": [
@@ -6241,7 +6257,8 @@
     "masked_man": {
       "aliases": [
         "masked man",
-        "Человек в маске"
+        "Человек в маске",
+        "masked_man"
       ],
       "facts": [],
       "id": "masked_man",
@@ -6280,11 +6297,12 @@
       ],
       "projections": [
         {
-          "seen": "s08.text.101"
+          "seen": "s24.text.081"
         }
       ],
       "sources": [
-        "recovery/cast/masked_man.json"
+        "recovery/cast/masked_man.json",
+        "s24.text.081"
       ]
     },
     "masked_scout": {
@@ -7454,7 +7472,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 358,
+      "mention_count": 359,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7462,13 +7480,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-10T16:53:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 16:53</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Хорошо. Дома должен быть запасной, да и в прошлый раз он справился быстрее. Шики забрал котэ, маску и сумки. На поверхности маски с",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.036"
         },
         {
           "at": "0010-11-11T09:15:00",
@@ -7483,6 +7494,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.061"
+        },
+        {
+          "at": "0010-11-16T15:10:30",
+          "excerpt": "ое тело улеглось на камнях рядом с Шики, освобождая место для Коюки. **Сирамэ:** — Я забрала первый комплект у Орочимару. Его доставили в твою комнату. Всё упаковано, можешь примерить. За прошедшие четыре дня убежище заметно изменилось. В верхних помещениях сл",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.081"
         }
       ],
       "projections": [
@@ -8730,12 +8748,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.080",
+        "s24.text.081",
         "s24.text.057",
         "s24.text.058",
         "s24.text.059",
         "s24.text.060",
-        "s24.text.079"
+        "s24.text.079",
+        "s24.text.080"
       ]
     },
     "place:0f21b251e5fa7c61": {
@@ -26656,6 +26675,28 @@
         "s15.text.025"
       ]
     },
+    "shiki_new_outfit_first_s24": {
+      "aliases": [
+        "shiki new outfit first s24",
+        "Первый новый комплект формы Шики"
+      ],
+      "facts": [],
+      "id": "shiki_new_outfit_first_s24",
+      "kind": "item",
+      "label": "Первый новый комплект формы Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s24.text.081",
+          "turn": "s24.text.081"
+        }
+      ],
+      "sources": [
+        "s24.text.081"
+      ]
+    },
     "shiki_new_refuge": {
       "aliases": [
         "shiki new refuge"
@@ -26986,7 +27027,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 301,
+      "mention_count": 302,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -26994,13 +27035,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-12T08:49:30",
-          "excerpt": "** — Ладно, дорогие мои. Я пойду поговорю с матерью, хотя её ещё надо найти. Шики осторожно поднялся. Сирамэ соскользнула с его колен на камень, а Коюки перебралась на её спину. **Мугами Шики:** — Передайте гостям, что, если не вернусь к девятнадцатому ноября,",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.061"
         },
         {
           "at": "0010-11-12T15:09:30",
@@ -27015,20 +27049,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.080"
+        },
+        {
+          "at": "0010-11-16T15:10:30",
+          "excerpt": "исходило тепло, совершенно непривычное для Коюки после стольких месяцев совместной жизни. **Коюки:** — Сирамэ принесла твою новую одежду. Все собираются уходить девятнадцатого. Из соседнего прохода послышался знакомый шелест. Между камнями показалась крупная б",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.081"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.080",
-          "state": "Передала гостям слова Шики об условии возвращения к 19 ноября; Коюки подтвердила передачу. Получение формы ещё не подтверждено.",
+          "seen": "s24.text.081",
+          "state": "В отсутствие Шики передала слова гостям, получила первый комплект у Орочимару и организовала доставку в комнату. Встретила Шики 16.11 у ручья, заметила тепло кожи и отсутствие чёрных линий.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "В отсутствие Шики передала слова гостям, получила первый комплект у Орочимару и организовала доставку в комнату. Встретила Шики 16.11 у ручья, заметила тепло кожи и отсутствие чёрных линий.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "s24.text.080"
+        "recovery/HOT.json",
+        "s24.text.081"
       ]
     },
     "shiranami": {
@@ -28636,7 +28683,8 @@
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
-        "Уббо-Сатла"
+        "Уббо-Сатла",
+        "ubbo_sathla"
       ],
       "facts": [],
       "id": "ubbo_sathla",
@@ -28675,12 +28723,13 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.078",
+          "seen": "s24.text.081",
           "state": "Завершила отделение Кассогты, вытолкнула его обратно на исходный берег озера; возобновила обычное порождение живого."
         }
       ],
       "sources": [
-        "recovery/cast/ubbo_sathla.json"
+        "recovery/cast/ubbo_sathla.json",
+        "s24.text.081"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29027,7 +29076,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 288,
+      "mention_count": 289,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29035,13 +29084,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-12T08:49:30",
-          "excerpt": "атерью, хотя её ещё надо найти. Шики осторожно поднялся. Сирамэ соскользнула с его колен на камень, а Коюки перебралась на её спину. **Мугами Шики:** — Передайте гостям, что, если не вернусь к девятнадцатому ноября, я их нагоню. И заберите, пожалуйста, мою фор",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.061"
         },
         {
           "at": "0010-11-12T15:09:30",
@@ -29056,21 +29098,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.080"
+        },
+        {
+          "at": "0010-11-16T15:10:30",
+          "excerpt": "Нет я вернулся не 12, а 16 ноября поэтому и ответ коюки должен быть другим <text color=\"secondary\" size=\"xs\">Вторник, 16 ноября 1287 года · 15:10</text> ### Страна Рек. Убежище Шики. Нижние пещеры **Мугами Шики:** — Да. Но это б",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.081"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.080",
-          "state": "Услышала подтверждение помощи матери и «последний раз», сообщила время и передачу слов Сирамэ, осталась рядом с тёплой кожей."
+          "seen": "s24.text.081",
+          "state": "Встретила вернувшегося 16.11 Шики; сообщила, что прошло четыре дня, форма доставлена, выезд 19.11."
         },
         {
-          "state": "Услышала подтверждение помощи матери и «последний раз», сообщила время и передачу слов Сирамэ, осталась рядом с тёплой кожей."
+          "state": "Встретила вернувшегося 16.11 Шики; сообщила, что прошло четыре дня, форма доставлена, выезд 19.11."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s24.text.080"
+        "s24.text.081"
       ]
     },
     "white_snake_sage": {
@@ -29773,8 +29822,15 @@
       "status": "projected",
       "to": "zhaba",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_new_outfit_first_s24",
+      "source": "s24.text.081",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2608
+  "source_turns_indexed": 2609
 }

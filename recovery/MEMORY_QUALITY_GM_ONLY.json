@@ -1,18 +1,19 @@
 {
   "current_focus": [
+    "shirame",
     "western_nest_young_courier",
-    "place:0e556405ce722bdb",
-    "shirame"
+    "place:0e556405ce722bdb"
   ],
-  "cursor": "s24.text.080",
+  "cursor": "s24.text.081",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1488,
-  "index_entities": 1158,
-  "index_source_records": 2608,
-  "indexed_cursor": "s24.text.080",
+  "focus_bytes": 1502,
+  "index_entities": 1160,
+  "index_source_records": 2609,
+  "indexed_cursor": "s24.text.081",
   "kinds": {
+    "canon": 1,
     "entity": 2,
-    "item": 58,
+    "item": 59,
     "npc": 278,
     "place": 818,
     "thread": 2
@@ -24,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s24.text.081:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,9 +489,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
