@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.100: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.099: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.098: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.097: Глава Кусагакуре (`npc/kusa_head`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.043: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Саске Учиха (`npc/sasuke`), план сюжета
 - s24.text.042: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), план сюжета
 - s24.text.041: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), план сюжета
-- s24.text.040: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`), Гамасэй (`npc/zhaba`), план сюжета
