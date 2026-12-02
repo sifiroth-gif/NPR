@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.077",
+  "cursor": "s24.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12808,6 +12808,25 @@
         "s23.text.113"
       ]
     },
+    "place:50817e8c0a350b33": {
+      "aliases": [
+        "place:50817e8c0a350b33",
+        "За пределами человеческого мира, древние полости под Лесом Чёрной Козы, ближний берег белёсого озера у входа",
+        "За пределами человеческого мира",
+        "древние полости под Лесом Чёрной Козы",
+        "ближний берег белёсого озера у входа"
+      ],
+      "facts": [],
+      "id": "place:50817e8c0a350b33",
+      "kind": "place",
+      "label": "За пределами человеческого мира, древние полости под Лесом Чёрной Козы, ближний берег белёсого озера у входа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.078"
+      ]
+    },
     "place:508ea9648d092001": {
       "aliases": [
         "place:508ea9648d092001",
@@ -21203,7 +21222,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.077",
         "s24.text.072",
         "s24.text.073",
         "s24.text.074",
@@ -28615,13 +28633,14 @@
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
-        "Уббо-Сатла"
+        "Уббо-Сатла",
+        "ubbo_sathla"
       ],
       "facts": [],
       "id": "ubbo_sathla",
       "kind": "npc",
       "label": "Уббо-Сатла",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-10-03T09:20:00",
@@ -28629,13 +28648,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
-        },
-        {
-          "at": "0010-11-12T13:07:30",
-          "excerpt": "плоть в себя# видишь каким я стал <text color=\"secondary\" size=\"xs\">Время Первоисточника</text> ### Уббо-Сатла **Мугами Шики:** — Я… Шики позволил первичной плоти проникнуть в себя, не оказывая сопротивления. **Мугами Шики:** — Видишь, каким я стал? Белые воло",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.073"
         },
         {
           "at": "0010-11-12T13:19:30",
@@ -28650,20 +28662,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.075"
+        },
+        {
+          "at": "0010-11-12T15:01:30",
+          "excerpt": "Супер. А теперь сцену перерождения до конца и пусть Уббо-Сатла выплюнет Шики к началу озера в пещере в которую вошёл шики <text color=\"secondary\" size=\"xs\">За пределами человеческого мира · местное время</text> ### Последнее рожден",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.077",
-          "state": "Восстановила человеческую форму Кассогты вокруг сохранённой нити, обеспечила самостоятельное кровообращение, наблюдала устойчивое обновление ткани, оставила один контактный тяж."
+          "seen": "s24.text.078",
+          "state": "Завершила отделение Кассогты, вытолкнула его обратно на исходный берег озера; возобновила обычное порождение живого."
         },
         {
-          "state": "Восстановила человеческую форму Кассогты вокруг сохранённой нити, обеспечила самостоятельное кровообращение, наблюдала устойчивое обновление ткани, оставила один контактный тяж."
+          "state": "Завершила отделение Кассогты, вытолкнула его обратно на исходный берег озера; возобновила обычное порождение живого."
         }
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.078"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29753,5 +29773,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2605
+  "source_turns_indexed": 2606
 }
