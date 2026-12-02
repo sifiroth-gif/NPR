@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.108",
+  "cursor": "s24.text.109",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -133,8 +133,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/aki.json",
-        "s24.text.108"
+        "recovery/cast/aki.json"
       ]
     },
     "aki_letter_s19": {
@@ -212,16 +211,24 @@
           "body": "Посмотрел сначала на сына, потом на жену, заметил её стремление немедленно добиться объяснения и предложил увести разговор в частное пространство.",
           "fears": "Резкие изменения облика сына и возможная беда",
           "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
-          "seen": "s24.text.108",
+          "seen": "s24.text.109",
           "stance": "Встревожен, не знает причин",
           "state": "Собрал старую команду и семью на ужин 16.11.",
           "voice": "Сдержанная речь, срыв при волнении",
+          "wants": "Сохранить спокойствие семьи и работу клиники"
+        },
+        {
+          "fears": "Резкие изменения облика сына и возможная беда",
+          "role": "Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны",
+          "stance": "Встревожен, не знает причин",
+          "state": "Собрал старую команду и семью на ужин 16.11.",
           "wants": "Сохранить спокойствие семьи и работу клиники"
         }
       ],
       "sources": [
         "recovery/cast/akihiro.json",
-        "s24.text.108"
+        "recovery/HOT.json",
+        "s24.text.109"
       ]
     },
     "ao": {
@@ -3343,7 +3350,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 343,
+      "mention_count": 344,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3351,13 +3358,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-16T15:48:30",
-          "excerpt": "о знакомую Шики ещё с детства. **Кирисава Сэйна:** — Я вчера собиралась согласовать с Карин дальнейшее наблюдение Итачи, но пока не получилось организовать регулярный контроль. Он ведь по-прежнему чувствует себя хорошо? Она закрыла медицинский журнал. Из сосед",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.092"
         },
         {
           "at": "0010-11-16T16:34:30",
@@ -3372,6 +3372,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.102"
+        },
+        {
+          "at": "0010-11-17T09:23:00",
+          "excerpt": "в место на столе, и придвинула второе кресло. **Карин Узумаки:** — Знаешь, я столько времени наблюдала за тобой и Итачи, что успела привыкнуть к совершенно ненормальным вещам. Она снова надела очки. За окном ветер шевелил голые ветви фруктовых деревьев. В комн",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.109"
         }
       ],
       "projections": [
@@ -4248,7 +4255,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4256,13 +4263,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-09-28T18:48:00",
-          "excerpt": "илось. В области шеи возникло небольшое мышечное напряжение. Карин открыла рот, но не сразу ответила. **Карин Узумаки:** — Чёрт… Она сняла очки и положила их на стол. **Карин:** — Я действительно никогда с ней не встречалась. Но её имя мне знакомо. Девушка под",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.152"
         },
         {
           "at": "0010-10-03T07:46:00",
@@ -4277,21 +4277,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.108"
+        },
+        {
+          "at": "0010-11-17T09:23:00",
+          "excerpt": "н осторожно взяла его за кисть. Её брови поднялись, а взгляд переместился на открытое предплечье Шики. **Карин Узумаки:** — Действительно… Она повернула его ладонь вверх и положила два пальца на лучевую артерию. На стене висели небольшие часы, по которым Карин",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.109"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.108",
-          "state": "Занимается медициной в доме Учиха; узнала чакру Шики, удивилась изменённой внешности, спросила, что произошло."
+          "seen": "s24.text.109",
+          "state": "Проверила пульс протянутой руки Шики, ощутила тепло, удивлена и рада, спросила о цели визита."
         },
         {
-          "state": "Занимается медициной в доме Учиха; узнала чакру Шики, удивилась изменённой внешности, спросила, что произошло."
+          "state": "Проверила пульс протянутой руки Шики, ощутила тепло, удивлена и рада, спросила о цели визита."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s24.text.108"
+        "s24.text.109"
       ]
     },
     "kase": {
@@ -5790,8 +5797,7 @@
     "kusa_head": {
       "aliases": [
         "kusa head",
-        "Глава Кусагакуре",
-        "kusa_head"
+        "Глава Кусагакуре"
       ],
       "facts": [],
       "id": "kusa_head",
@@ -5841,15 +5847,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/kusa_head.json",
-        "s24.text.108"
+        "recovery/cast/kusa_head.json"
       ]
     },
     "kusa_leader": {
       "aliases": [
         "kusa leader",
-        "Асумага Тосэ",
-        "kusa_leader"
+        "Асумага Тосэ"
       ],
       "facts": [],
       "id": "kusa_leader",
@@ -5893,8 +5897,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kusa_leader.json",
-        "s24.text.108"
+        "recovery/cast/kusa_leader.json"
       ]
     },
     "kusa_shiki_nonaggression_copy": {
@@ -7190,8 +7193,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/nao.json",
-        "s24.text.108"
+        "recovery/cast/nao.json"
       ]
     },
     "naruto": {
@@ -11543,6 +11545,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.109",
         "s24.text.108"
       ]
     },
@@ -25150,8 +25153,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ren.json",
-        "s24.text.108"
+        "recovery/cast/ren.json"
       ]
     },
     "residence_courier_v7": {
@@ -26237,8 +26239,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s24.text.108"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -27137,7 +27138,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 317,
+      "mention_count": 318,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27145,13 +27146,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-16T15:56:30",
-          "excerpt": "еобходимо купить по дороге домой, но вскоре остановилась и повернулась к двум белым змеям. **Мугами Нао:** — Сирамэ, Коюки, вы ведь тоже останетесь? **Коюки:** — Конечно! **Сирамэ:** — Благодарю за приглашение. Акихиро достал из ящика чистый лист, на котором с",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.095"
         },
         {
           "at": "0010-11-16T16:09:30",
@@ -27166,12 +27160,19 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.108"
+        },
+        {
+          "at": "0010-11-17T09:23:00",
+          "excerpt": "о мама помогла! Мы уже были у его родителей. Они тоже очень обрадовались. Карин посмотрела на неё и улыбнулась. Сирамэ тем временем устроилась возле окна, откуда падал слабый ноябрьский свет. Девушка закрыла учебник, заложив нужную страницу полоской бумаги. Он",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.109"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.108",
+          "seen": "s24.text.109",
           "state": "Присутствовала на ужине, утром сопровождала Шики к Карин.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
@@ -27184,8 +27185,7 @@
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s24.text.108"
+        "recovery/HOT.json"
       ]
     },
     "shiranami": {
@@ -29184,7 +29184,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 304,
+      "mention_count": 305,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29192,13 +29192,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-16T15:56:30",
-          "excerpt": "о купить по дороге домой, но вскоре остановилась и повернулась к двум белым змеям. **Мугами Нао:** — Сирамэ, Коюки, вы ведь тоже останетесь? **Коюки:** — Конечно! **Сирамэ:** — Благодарю за приглашение. Акихиро достал из ящика чистый лист, на котором собирался",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.095"
         },
         {
           "at": "0010-11-16T16:09:30",
@@ -29213,21 +29206,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.108"
+        },
+        {
+          "at": "0010-11-17T09:23:00",
+          "excerpt": "я тетрадь с рисунками сердечных клапанов и собственноручно составленной таблицей физиологических показателей. Коюки оживилась, услышав знакомые слова о переменах Шики. **Коюки:** — Его мама помогла! Мы уже были у его родителей. Они тоже очень обрадовались. Кар",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.109"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.108",
-          "state": "Присутствовала на ужине, утром сопровождала Шики к Карин."
+          "seen": "s24.text.109",
+          "state": "Самостоятельно рассказала Карин о помощи матери и радости родителей Шики."
         },
         {
-          "state": "Присутствовала на ужине, утром сопровождала Шики к Карин."
+          "state": "Самостоятельно рассказала Карин о помощи матери и радости родителей Шики."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s24.text.108"
+        "s24.text.109"
       ]
     },
     "white_snake_sage": {
@@ -29940,5 +29940,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2635
+  "source_turns_indexed": 2636
 }
