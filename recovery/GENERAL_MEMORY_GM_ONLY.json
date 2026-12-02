@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.156",
+  "cursor": "s23.text.157",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3457,7 +3457,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 196,
+      "mention_count": 197,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3465,13 +3465,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:40:00",
-          "excerpt": "ушивался к Гьюки. **Киллер Би:** — Без чакры лиса сбор не завершён, Но есть одна история былых времён. Джирайя поднял голову. **Киллер Би:** — Кинкаку и Гинкаку. Золотой и Серебряный братья из Облака. Когда-то Девятихвостый проглотил их. Они выжили внутри него",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.154"
         },
         {
           "at": "0010-10-30T18:48:00",
@@ -3486,11 +3479,18 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.156"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "соразмерном его телу. На несколько мгновений собственная циркуляция чакры Наруто стала менее равномерной. Джирайя отложил записную книжку. Сангэнган позволял различить, как напряглась его правая рука. Однако саннин не вмешался, внимательно наблюдая за своим уч",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.157"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.156",
+          "seen": "s23.text.157",
           "state": "Предположил связь Гэдо Мазо с оболочкой Десятихвостого; получил записку Шизунэ о продолжающемся лечении."
         },
         {
@@ -3500,7 +3500,7 @@
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.156"
+        "s23.text.157"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4508,7 +4508,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4516,13 +4516,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-10-30T18:40:00",
-          "excerpt": "рисунок Гэдо Мазо на стол и прижал его угол чернильницей. Несколько секунд он прислушивался к Гьюки. **Киллер Би:** — Без чакры лиса сбор не завершён, Но есть одна история былых времён. Джирайя поднял голову. **Киллер Би:** — Кинкаку и Гинкаку. Золотой и Сереб",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.154"
         },
         {
           "at": "0010-10-30T18:48:00",
@@ -4537,21 +4530,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.156"
+        },
+        {
+          "at": "0010-10-30T18:57:00",
+          "excerpt": "посмотрел на собственный живот. **Наруто:** — Надо же. Даже обзываться не стал. Би удовлетворённо усмехнулся. **Киллер Би:** — Разрешенье получил, Значит, лис не позабыл. Джирайя переместился ближе к стене, освобождая пространство вокруг собеседников. Его взгл",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.157"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.156",
-          "state": "Передал позицию Гьюки: имя лиса следует узнать от него самого."
+          "seen": "s23.text.157",
+          "state": "Сел рядом с Наруто, готов помочь при нарушении контроля."
         },
         {
-          "state": "Передал позицию Гьюки: имя лиса следует узнать от него самого."
+          "state": "Сел рядом с Наруто, готов помочь при нарушении контроля."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s23.text.156"
+        "s23.text.157"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5369,12 +5369,13 @@
       ],
       "projections": [
         {
-          "seen": "s13.text.013",
-          "state": "Продолжал соблазнять Наруто собственной силой через страх потери Саске. После самостоятельного отказа Наруто красные потоки перестали достигать его, но Курама не отказался от будущих попыток и произнёс, что запомнит выбор."
+          "seen": "s23.text.157",
+          "state": "Через Наруто согласился на разговор с Шики при условии неприкосновенности печати; помнит прежний контакт."
         }
       ],
       "sources": [
-        "recovery/cast/kurama.json"
+        "recovery/cast/kurama.json",
+        "s23.text.157"
       ]
     },
     "kurihara_naoto": {
@@ -7032,17 +7033,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.156",
-          "state": "Имени лиса не знает; предложил совместный разговор с ним, сидит напротив Шики."
+          "seen": "s23.text.157",
+          "state": "Сам запросил согласие Девятихвостого, передал условное разрешение и подтвердил собственную готовность."
         },
         {
-          "state": "Имени лиса не знает; предложил совместный разговор с ним, сидит напротив Шики."
+          "state": "Сам запросил согласие Девятихвостого, передал условное разрешение и подтвердил собственную готовность."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s23.text.156"
+        "s23.text.157"
       ]
     },
     "neji": {
@@ -10580,13 +10581,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.156",
+        "s23.text.157",
         "s23.text.150",
         "s23.text.151",
         "s23.text.152",
         "s23.text.153",
         "s23.text.154",
-        "s23.text.155"
+        "s23.text.155",
+        "s23.text.156"
       ]
     },
     "place:315f1a0b32513edf": {
@@ -25153,7 +25155,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.156",
+          "seen": "s23.text.157",
           "state": "Сложил рисунок Гэдо Мазо, предложил сообщить Итачи."
         },
         {
@@ -25162,8 +25164,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s23.text.156"
+        "recovery/HOT.json"
       ]
     },
     "sasuke_communication_plate": {
@@ -27519,8 +27520,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -27566,8 +27566,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "s23.text.156"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "tetsu": {
@@ -28818,5 +28817,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2486
+  "source_turns_indexed": 2487
 }

@@ -77,6 +77,7 @@
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
 - Сунагакуре, центральный госпиталь · `places/sunagakure-tsentralnyy-gospital` · 8 ход(ов), s11–s11
+- Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
@@ -88,7 +89,6 @@
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 7 ход(ов), s19–s20
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
-- Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 7 ход(ов), s23–s23
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Конохагакуре, квартира Наруто · `places/konokhagakure-kvartira-naruto` · 6 ход(ов), s15–s15
 - Конохагакуре, поместье Хьюга · `places/konokhagakure-pomeste-khyuga` · 6 ход(ов), s19–s19
