@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.189",
+  "cursor": "s23.text.190",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7252,7 +7252,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 315,
+      "mention_count": 316,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7260,13 +7260,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-30T19:45:00",
-          "excerpt": "а <text color=\"secondary\" size=\"xs\">30 октября 1287 года · 19:45</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Не знаю. Нужно поговорить с родственниками. Но я не планировал их делать мертвецами, могущими жить. Я планировал их воскресить полн",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.182"
         },
         {
           "at": "0010-10-30T19:47:00",
@@ -7281,6 +7274,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.184"
+        },
+        {
+          "at": "0010-10-30T20:20:00",
+          "excerpt": "зличные свойства существования. Одна из поверхностей приблизилась к Шики. В ней отразилась лаборатория Орочимару: раскрытая тетрадь, изображение рогатого существа, четверо шиноби возле стола. Картина изменилась. Теперь внутри сферы находилась крыша здания, окр",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.190"
         }
       ],
       "projections": [
@@ -17274,6 +17274,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.190",
         "s23.text.189"
       ]
     },
@@ -27275,7 +27276,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 119,
+      "mention_count": 120,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -27283,13 +27284,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-10-30T19:43:00",
-          "excerpt": "тетради. Между ними обнаружился отдельный лист, покрытый мелкими иероглифами. В центре было изображено существо с длинными волосами, рогами и клинком во рту. **Орочимару:** — Шики Фудзин. Печать поглощения мёртвых демоном. Запретное искусство клана Узумаки. Са",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.181"
         },
         {
           "at": "0010-10-30T20:07:30",
@@ -27304,6 +27298,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.186"
+        },
+        {
+          "at": "0010-10-30T20:20:00",
+          "excerpt": ", окружённая фиолетовым барьером. Старый Хирузен удерживал Орочимару, а за его спиной возвышалось бледное существо. Его длинные волосы оставались неподвижными, несмотря на движение воздуха. Из раскрытого рта выступала рукоять клинка. Но Сангэнган обнаруживал н",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.190"
         }
       ],
       "projections": [
@@ -28509,7 +28510,7 @@
       "id": "yog_sothoth_s23",
       "kind": "npc",
       "label": "Йог-Сотот",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-10-04T11:36:00",
@@ -28517,13 +28518,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.044"
-        },
-        {
-          "at": "0010-10-04T15:09:00",
-          "excerpt": "1287 года · 15:09</text> ### Лес Чёрной Козы. Древние врата **Мугами Шики:** — Хорошо. Благодарю. **Йог-Сотот:** — Я запомню тебя таким, каким ты существуешь теперь. Серебристые сферы начали исчезать. Последняя из них словно вывернулась наизнанку, обнажив собс",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.065"
         },
         {
           "at": "0010-10-30T20:12:00",
@@ -28538,21 +28532,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.189"
+        },
+        {
+          "at": "0010-10-30T20:20:00",
+          "excerpt": "а. Серебристые сферы перестали вращаться. Однако находившиеся внутри них миры продолжали движение. **Йог-Сотот:** — Везде. Всегда. Но присутствовать и внимать — различные свойства существования. Одна из поверхностей приблизилась к Шики. В ней отразилась лабора",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.190"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.189",
-          "state": "Возобновил контакт через врата, показал пространственный след недавнего перехода Шики, ожидает вопроса."
+          "seen": "s23.text.190",
+          "state": "Показал наблюдаемые связи призыва Шинигами и его вместилища, предоставил возможность перехода через границу."
         },
         {
-          "state": "Возобновил контакт через врата, показал пространственный след недавнего перехода Шики, ожидает вопроса."
+          "state": "Показал наблюдаемые связи призыва Шинигами и его вместилища, предоставил возможность перехода через границу."
         }
       ],
       "sources": [
         "recovery/cast/yog_sothoth_s23.json",
         "recovery/HOT.json",
-        "s23.text.189"
+        "s23.text.190"
       ]
     },
     "zhaba": {
@@ -28987,5 +28988,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2519
+  "source_turns_indexed": 2520
 }
