@@ -146,6 +146,7 @@
 - Страна Звука, северный тракт · `places/strana-zvuka-severnyy-trakt` · 4 ход(ов), s09–s09
 - Тайная лаборатория Шики, лесистые холмы северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-lesistye-kholmy-severo-zapadnee-k` · 4 ход(ов), s04–s04
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 4 ход(ов), s23–s23
+- За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 4 ход(ов), s23–s23
 - Западная граница Страны Огня, заброшенная переправа · `places/zapadnaya-granitsa-strany-ognya-zabroshennaya-pereprava` · 4 ход(ов), s23–s23
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
@@ -238,7 +239,6 @@
 - Тайная лаборатория Шики, северо-западные известняковые холмы · `places/taynaya-laboratoriya-shiki-severo-zapadnye-izvestnyakovye-kh` · 2 ход(ов), s04–s04
 - За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 2 ход(ов), s23–s23
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
-- За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 2 ход(ов), s23–s23
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Горный уступ над заставой у северо-восточной границы Страны Водопадов со Страной Металла · `places/gornyy-ustup-nad-zastavoy-u-severo-vostochnoy-granitsy-stran` · 1 ход(ов), s08–s08

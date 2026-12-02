@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 519.67
-- at: 0010-10-30T20:23:30
+- value: 520.09
+- at: 0010-10-30T20:26:00
 - state: готов
 - why: 
 - last: turn: s23.text.192; spent: 1.0; what: Развёртывание и удержание собственных отростков, одна минута

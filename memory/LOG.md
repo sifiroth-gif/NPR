@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.194: Шинигами (`npc/shinigami_s23`)
+- s23.text.193: Шинигами (`npc/shinigami_s23`)
 - s23.text.192: Шинигами (`npc/shinigami_s23`)
 - s23.text.191: Йог-Сотот (`npc/yog_sothoth_s23`), Шуб-Ниггурат (`npc/shub_niggurath`), Шинигами (`npc/shinigami_s23`)
 - s23.text.190: Йог-Сотот (`npc/yog_sothoth_s23`)
@@ -60,5 +62,3 @@
 - s23.text.137: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`)
 - s23.text.136: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), вещь `orochimaru_edo_scroll`
 - s23.text.135: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`)
-- s23.text.134: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
-- s23.text.133: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
