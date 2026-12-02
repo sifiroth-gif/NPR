@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.147",
+  "cursor": "s23.text.148",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3100,7 +3100,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 302,
+      "mention_count": 303,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3108,13 +3108,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-27T16:48:00",
-          "excerpt": "движению её чакры, за стеной проходил небольшой ход, соединявший кабинет с другими помещениями комплекса. **Итачи:** — Шики, тогда мы с Кисамэ вернёмся. Раз существует возможность выйти на обоих джинчурики через Джирайю, нет смысла рисковать отдельной встречей",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.144"
         },
         {
           "at": "0010-10-27T20:36:00",
@@ -3129,6 +3122,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.146"
+        },
+        {
+          "at": "0010-10-28T09:12:00",
+          "excerpt": "Пусть она сначала очнётся. А дальше будет видно. Есть ещё пару моментов я , Саскэ, Итачи и Кисамэ хошигаки теперь являемся объединением. Наши цели совпадают в отношении Акацуки. Думаю вам необходимо брать это в учет <text color=\"secondary\" size=\"xs\">Четверг, 2",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.148"
         }
       ],
       "projections": [
@@ -3407,7 +3407,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 187,
+      "mention_count": 188,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3415,13 +3415,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-27T20:36:00",
-          "excerpt": "раскрытую карту, оставив на ней два мокрых следа. **Жаба:** — Ответ от Джирайи-сама. Орочимару принял письмо. Джирайя согласился встретиться завтра в девять утра у заброшенной переправы на западной границе Страны Огня. Он отдельно отметил, что не может самосто",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.145"
         },
         {
           "at": "0010-10-28T09:00:00",
@@ -3436,21 +3429,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.147"
+        },
+        {
+          "at": "0010-10-28T09:12:00",
+          "excerpt": "ляемся объединением. Наши цели совпадают в отношении Акацуки. Думаю, вам необходимо брать это в учёт. Джирайя медленно опустил руку, которой поправлял свиток за спиной. **Джирайя:** — Погоди. Итачи и Кисамэ? Он посмотрел на Саске. Взгляд саннина приобрёл ту ос",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.148"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.147",
-          "state": "Узнал гипотезу о Гэдо Мазо, отправил послание с просьбой о встрече. Сообщил о расторжении договора и коме Цунадэ."
+          "seen": "s23.text.148",
+          "state": "Узнал о составе независимого объединения, спросил его название."
         },
         {
-          "state": "Узнал гипотезу о Гэдо Мазо, отправил послание с просьбой о встрече. Сообщил о расторжении договора и коме Цунадэ."
+          "state": "Узнал о составе независимого объединения, спросил его название."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.147"
+        "s23.text.148"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -3896,8 +3896,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s23.text.147"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -5053,7 +5052,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5061,13 +5060,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-07-13T07:47:00",
-          "excerpt": "я от своих слов. Одного такого идиота мне достаточно. Кисамэ с любопытством посмотрел на младшего Учиху. **Кисамэ Хошигаки:** — Вы довольно сильно изменились, Саске-сан. Саске перестал улыбаться. **Кисамэ Хошигаки:** — Не так давно вы готовы были посвятить всю",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.075"
         },
         {
           "at": "0010-07-13T07:48:00",
@@ -5082,16 +5074,24 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.087"
+        },
+        {
+          "at": "0010-10-28T09:12:00",
+          "excerpt": "Пусть она сначала очнётся. А дальше будет видно. Есть ещё пару моментов я , Саскэ, Итачи и Кисамэ хошигаки теперь являемся объединением. Наши цели совпадают в отношении Акацуки. Думаю вам необходимо брать это в учет <text color=\"secondary\" size=\"xs\">Четверг, 2",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.148"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.146",
+          "seen": "s23.text.148",
           "state": "Отказался возвращаться к заданиям Акацуки, выразил готовность помочь Би. Остался в лаборатории с Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "s23.text.148"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -7158,7 +7158,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 299,
+      "mention_count": 300,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7166,13 +7166,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-27T20:36:00",
-          "excerpt": "color=\"secondary\" size=\"xs\">Среда, 27 октября 1287 года · 16:49</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Опять торгуетесь. Посмотрим, как отреагируют бидзю на это предложение. Орочимару тихо рассмеялся. **Орочимару:** — Справедливо. Преж",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.145"
         },
         {
           "at": "0010-10-28T09:00:00",
@@ -7187,21 +7180,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.147"
+        },
+        {
+          "at": "0010-10-28T09:12:00",
+          "excerpt": "ске:** — Да. Мой брат и Кисамэ покинули Акацуки. Мы действуем вместе, сохраняя собственную независимость. Орочимару с интересом наблюдал за реакцией старого товарища. Услышанное явно занимало его не меньше, чем недавние сведения о Кабуто. Он перестал складыват",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.148"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.147",
-          "state": "Показал Джирайе рисунок Гэдо Мазо, изложил гипотезу о её природе."
+          "seen": "s23.text.148",
+          "state": "Услышал о составе объединения и общей цели против Акацуки."
         },
         {
-          "state": "Показал Джирайе рисунок Гэдо Мазо, изложил гипотезу о её природе."
+          "state": "Услышал о составе объединения и общей цели против Акацуки."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s23.text.147"
+        "s23.text.148"
       ]
     },
     "orochimaru_edo_scroll": {
@@ -22822,8 +22822,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.147",
-        "s23.text.146"
+        "s23.text.148",
+        "s23.text.146",
+        "s23.text.147"
       ]
     },
     "place:f3b09e8fce6a4f94": {
@@ -25022,17 +25023,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.147",
-          "state": "Попросил Джирайю передать отдельное желание встретиться с Наруто при отказе в общем допуске."
+          "seen": "s23.text.148",
+          "state": "Подтвердил выход Итачи и Кисамэ из Акацуки, независимость объединения и отказ возвращаться под командование Конохи."
         },
         {
-          "state": "Попросил Джирайю передать отдельное желание встретиться с Наруто при отказе в общем допуске."
+          "state": "Подтвердил выход Итачи и Кисамэ из Акацуки, независимость объединения и отказ возвращаться под командование Конохи."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.147"
+        "s23.text.148"
       ]
     },
     "sasuke_communication_plate": {
@@ -28685,5 +28686,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2477
+  "source_turns_indexed": 2478
 }
