@@ -45,11 +45,11 @@
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 15 ход(ов), s15–s19
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
+- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 15 ход(ов), s24–s24
 - Страна Рек, предгорная деревня · `places/strana-rek-predgornaya-derevnya` · 15 ход(ов), s20–s20
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
-- Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 14 ход(ов), s24–s24
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 13 ход(ов), s10–s15
