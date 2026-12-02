@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.002",
+  "cursor": "s24.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1079,12 +1079,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.089",
+          "seen": "s24.text.003",
           "state": "Получил доклад о срыве задержания и реплику об Орочимару и лучшем друге владельца глаза; точного местонахождения Шики не установил."
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "s24.text.003"
       ]
     },
     "dark_young_guide_s23": {
@@ -4204,8 +4205,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s24.text.002"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -7323,7 +7323,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 322,
+      "mention_count": 323,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7331,13 +7331,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-10-31T00:19:00",
-          "excerpt": "<text color=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:19</text> ### Лаборатория Орочимару **Мугами Шики:** — Ага. У вас же есть генетические материалы Хокагэ? **Орочимару:** — Всех четверых. Саннин направился в смежное помещение, отделённое ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.200"
         },
         {
           "at": "0010-10-31T00:20:00",
@@ -7352,21 +7345,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.002"
+        },
+        {
+          "at": "0010-10-31T00:43:00",
+          "excerpt": "=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:43</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Я тоже умею поглощать чакру, у меня есть способности Риннегана. Нужен только источник. Я начну. Если вы не успеете, трёх других буд",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.002",
-          "state": "Начал проектировать контур внешней чакропередачи, предложил собственные резервы и помощь Кисамэ, планирует подготовить основу к утру."
+          "seen": "s24.text.003",
+          "state": "Свернул проект распределительного контура, взял пустые накопительные свитки и направился искать источник чакры."
         },
         {
-          "state": "Начал проектировать контур внешней чакропередачи, предложил собственные резервы и помощь Кисамэ, планирует подготовить основу к утру."
+          "state": "Свернул проект распределительного контура, взял пустые накопительные свитки и направился искать источник чакры."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
         "recovery/HOT.json",
-        "s24.text.002"
+        "s24.text.003"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14147,7 +14147,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.002",
+        "s24.text.003",
         "s23.text.178",
         "s23.text.179",
         "s23.text.180",
@@ -14158,7 +14158,8 @@
         "s23.text.198",
         "s23.text.199",
         "s23.text.200",
-        "s24.text.001"
+        "s24.text.001",
+        "s24.text.002"
       ]
     },
     "place:6941090117ea5c4e": {
@@ -24211,7 +24212,8 @@
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
-        "Абхот"
+        "Абхот",
+        "ravine_voice_s23"
       ],
       "facts": [],
       "id": "ravine_voice_s23",
@@ -24250,12 +24252,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.082",
+          "seen": "s24.text.003",
           "state": "Принял поправку Шики к обращению, отступил глубже в замкнутую полость."
         }
       ],
       "sources": [
-        "recovery/cast/ravine_voice_s23.json"
+        "recovery/cast/ravine_voice_s23.json",
+        "s24.text.003"
       ]
     },
     "razvedchik_zvuka": {
@@ -25472,8 +25475,7 @@
     "sehet_s23": {
       "aliases": [
         "sehet s23",
-        "Сехет",
-        "sehet_s23"
+        "Сехет"
       ],
       "facts": [],
       "id": "sehet_s23",
@@ -25517,8 +25519,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sehet_s23.json",
-        "s24.text.002"
+        "recovery/cast/sehet_s23.json"
       ]
     },
     "seina": {
@@ -29097,5 +29098,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2532
+  "source_turns_indexed": 2533
 }
