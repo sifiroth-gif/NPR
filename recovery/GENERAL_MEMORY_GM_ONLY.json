@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.006",
+  "cursor": "s24.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1079,12 +1079,13 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.003",
+          "seen": "s24.text.007",
           "state": "Получил доклад о срыве задержания и реплику об Орочимару и лучшем друге владельца глаза; точного местонахождения Шики не установил."
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "s24.text.007"
       ]
     },
     "dark_young_guide_s23": {
@@ -2629,8 +2630,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json",
-        "s24.text.006"
+        "recovery/cast/hashirama.json"
       ]
     },
     "hiashi": {
@@ -2911,7 +2911,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2919,13 +2919,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-10-31T00:20:00",
-          "excerpt": "ения. На металлическом подносе лежали четыре подписанных контейнера. Хаширама Сенджу. Тобирама Сенджу. Хирузен Сарутоби. Минато Намикадзе. Четыре человека, чьи лица были высечены в скале над Конохой, чьи решения определили судьбы нескольких поколений шиноби. О",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.001"
         },
         {
           "at": "0010-11-07T00:45:00",
@@ -2940,21 +2933,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.006"
+        },
+        {
+          "at": "0010-11-10T00:52:00",
+          "excerpt": "Хирузен тем временем закрыл книгу. Его морщинистые пальцы некоторое время оставались на потёртой обложке. **Хирузен Сарутоби:** — Смутно. Я видел тебя среди участников экзамена. Помню представителя Травы, но едва ли могу сказать, что тогда знал тебя лично. Оро",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.007"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.006",
-          "state": "Дождался пробуждения Шики, вспомнил встречу на экзамене и спрашивает об изменениях."
+          "seen": "s24.text.007",
+          "state": "Уточнил, что помнит экзамен лишь смутно, личного знакомства тогда не было; сведения о нынешнем Шики получил от Орочимару. Спросил о цели возвращения."
         },
         {
-          "state": "Дождался пробуждения Шики, вспомнил встречу на экзамене и спрашивает об изменениях."
+          "state": "Уточнил, что помнит экзамен лишь смутно, личного знакомства тогда не было; сведения о нынешнем Шики получил от Орочимару. Спросил о цели возвращения."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
         "recovery/HOT.json",
-        "s24.text.006"
+        "s24.text.007"
       ]
     },
     "hisato_shrine_s20": {
@@ -5332,8 +5332,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s24.text.006"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -6701,7 +6700,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6709,13 +6708,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-01T00:43:00",
-          "excerpt": "олову. На столе лежал человек, умерший шестнадцать лет назад. Его грудная клетка двигалась. Сердце поддерживало собственный ритм. Нервная система демонстрировала согласованную активность. Чакра циркулировала по замкнутой сети живого организма. Минато открыл гл",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.004"
         },
         {
           "at": "0010-11-07T00:45:00",
@@ -6730,26 +6722,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.006"
+        },
+        {
+          "at": "0010-11-10T00:52:00",
+          "excerpt": "а присутствующих стали приглушёнными. Минато пододвинул стул и протянул руку, готовый поддержать Шики. **Минато Намикадзе:** — Осторожнее. Ты три дня пролежал без движения. Хирузен тем временем закрыл книгу. Его морщинистые пальцы некоторое время оставались на",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.007"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s24.text.006",
-          "state": "Помог перенести потерявшего сознание Шики на стол. У кровати после пробуждения сообщил, что все четверо остались в лаборатории.",
+          "seen": "s24.text.007",
+          "state": "Пододвинул стул и предложил поддержку при попытке Шики встать.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Помог перенести потерявшего сознание Шики на стол. У кровати после пробуждения сообщил, что все четверо остались в лаборатории.",
+          "state": "Пододвинул стул и предложил поддержку при попытке Шики встать.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s24.text.006"
+        "s24.text.007"
       ]
     },
     "missing_guard": {
@@ -7439,7 +7438,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 326,
+      "mention_count": 327,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7447,13 +7446,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-01T00:43:00",
-          "excerpt": "=\"secondary\" size=\"xs\">Воскресенье, 31 октября 1287 года · 00:43</text> ### Страна Рек. Лаборатория Орочимару Шики сел. Из-под чёрных одежд медленно начали выходить отростки, распространяясь по каменному полу лаборатории. **Мугами Шики:** — Сейчас всё будет ин",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.004"
         },
         {
           "at": "0010-11-07T00:45:00",
@@ -7468,6 +7460,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.006"
+        },
+        {
+          "at": "0010-11-10T00:52:00",
+          "excerpt": "\" size=\"xs\">Среда, 10 ноября 1287 года · 00:52</text> ### Страна Рек. Медицинское крыло лаборатории Орочимару **Мугами Шики:** — Вы помните меня, господин Третий? Попытка подняться отозвалась глубокой болью вдоль позвоночника. Мышцы спины сократились, но их ус",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.007"
         }
       ],
       "projections": [
@@ -7477,8 +7476,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json",
-        "s24.text.006"
+        "recovery/cast/orochimaru.json"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -14716,6 +14714,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s24.text.007",
         "s24.text.006"
       ]
     },
@@ -26611,14 +26610,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s23.text.150",
+          "seen": "s24.text.007",
           "state": "Осталась в убежище вместе с Коюки.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s24.text.007"
       ]
     },
     "shiranami": {
@@ -28148,8 +28148,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "s24.text.006"
+        "recovery/cast/tobirama.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -29282,5 +29281,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2536
+  "source_turns_indexed": 2537
 }

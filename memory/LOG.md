@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s24.text.007: Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Сирамэ (`npc/shirame`), Данзо Шимура (`npc/danzo`), план сюжета
 - s24.text.006: Минато Намикадзе (`npc/minato`), Хирузен Сарутоби (`npc/hiruzen`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), план сюжета
 - s24.text.005: Минато Намикадзе (`npc/minato`), Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Курама (`npc/kurama`), вещь `hokage_genetic_sample_hashirama_s23`, вещь `hokage_genetic_sample_tobirama_s23`, вещь `hokage_genetic_sample_hiruzen_s23`, план сюжета
 - s24.text.004: Орочимару (`npc/orochimaru`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), план сюжета
@@ -61,4 +62,3 @@
 - s23.text.150: Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Орочимару (`npc/orochimaru`), Сирамэ (`npc/shirame`)
 - s23.text.149: Джирайя (`npc/jiraiya`), Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Кирисава Сэйна (`npc/seina`)
 - s23.text.148: Джирайя (`npc/jiraiya`), Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`)
-- s23.text.147: Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Какаши Хатакэ (`npc/kakashi`)
