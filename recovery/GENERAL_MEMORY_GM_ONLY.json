@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.074",
+  "cursor": "s24.text.075",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -21203,9 +21203,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.074",
+        "s24.text.075",
         "s24.text.072",
-        "s24.text.073"
+        "s24.text.073",
+        "s24.text.074"
       ]
     },
     "place:cf93c43ec3495955": {
@@ -28620,7 +28621,7 @@
       "id": "ubbo_sathla",
       "kind": "npc",
       "label": "Уббо-Сатла",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-10-03T09:20:00",
@@ -28628,13 +28629,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.009"
-        },
-        {
-          "at": "0010-11-12T12:59:30",
-          "excerpt": "ие# здравствуй, давно не виделись <text color=\"secondary\" size=\"xs\">Время Первоисточника</text> ### Уббо-Сатла Шики прекратил чакровое сопротивление. **Мугами Шики:** — Здравствуй. Давно не виделись. Белые волокна, до этого неподвижные возле его кистей, вновь ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.072"
         },
         {
           "at": "0010-11-12T13:07:30",
@@ -28649,21 +28643,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.074"
+        },
+        {
+          "at": "0010-11-12T14:49:30",
+          "excerpt": "Спасёшь меня? В последний раз <text color=\"secondary\" size=\"xs\">Время Первоисточника</text> ### Уббо-Сатла **Мугами Шики:** — Спасёшь меня? В последний раз. Слова уже не нуждались в голосе. Они прошли по сохранившейся связи с Первоисточником, обретая выражение",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.075"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.074",
-          "state": "Приняла добровольное растворение формы Шики, поддерживает сердце, оградила нить памяти, начала выращивать новые структуры."
+          "seen": "s24.text.075",
+          "state": "Восстановила человеческую форму Кассогты вокруг сохранённой нити, обеспечила самостоятельное кровообращение, наблюдала устойчивое обновление ткани, оставила один контактный тяж."
         },
         {
-          "state": "Приняла добровольное растворение формы Шики, поддерживает сердце, оградила нить памяти, начала выращивать новые структуры."
+          "state": "Восстановила человеческую форму Кассогты вокруг сохранённой нити, обеспечила самостоятельное кровообращение, наблюдала устойчивое обновление ткани, оставила один контактный тяж."
         }
       ],
       "sources": [
         "recovery/cast/ubbo_sathla.json",
         "recovery/HOT.json",
-        "s24.text.074"
+        "s24.text.075"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29753,5 +29754,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2604
+  "source_turns_indexed": 2605
 }
