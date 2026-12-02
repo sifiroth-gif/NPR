@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s24.text.071",
+ "cursor": "s24.text.072",
  "fold_errors": [],
  "checks": [
   {
@@ -8,6 +8,16 @@
    "kind": "cognition",
    "text": "ubbo_sathla: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s24.text.069"
+  },
+  {
+   "turn": "s24.text.072",
+   "kind": "cognition",
+   "text": "ubbo_sathla: значимый стимул (сила аффекта 1) остался без реакции"
+  },
+  {
+   "turn": "s24.text.072",
+   "kind": "will",
+   "text": "«Уббо-Сатла» появляется уже 4 раз, а воли у него нет: задай d.cast.ubbo_sathla.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

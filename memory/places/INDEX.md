@@ -242,6 +242,7 @@
 - За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 2 ход(ов), s23–s23
 - За пределами человеческого мира, нижний Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-nizhniy-les-chernoy-kozy` · 2 ход(ов), s24–s24
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
+- За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 2 ход(ов), s24–s24
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Горный уступ над заставой у северо-восточной границы Страны Водопадов со Страной Металла · `places/gornyy-ustup-nad-zastavoy-u-severo-vostochnoy-granitsy-stran` · 1 ход(ов), s08–s08
@@ -428,5 +429,4 @@
 - За пределами человеческого мира, древние подземные полости под нижним Лесом Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-drevnie-podzemnye-polosti-` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, древние полости · `places/za-predelami-chelovecheskogo-mira-drevnie-polosti` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, глубины вместилища Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-glubiny-vmestilishcha-ubbo` · 1 ход(ов), s24–s24
-- За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 1 ход(ов), s24–s24
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
