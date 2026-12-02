@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.083",
+  "cursor": "s24.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3373,14 +3373,15 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.049",
+          "seen": "s24.text.084",
           "state": "На рассвете 12.11 отправился с Кисамэ продолжать разведку."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s24.text.084"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -6761,16 +6762,10 @@
           "state": "Услышал уточнение о неизвестной потере лет; выразил надежду, что Шики не повторит жертву ради его семьи.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
-        },
-        {
-          "fears": "Угроза сыну и деревне.",
-          "state": "Услышал уточнение о неизвестной потере лет; выразил надежду, что Шики не повторит жертву ради его семьи.",
-          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "recovery/HOT.json"
+        "recovery/cast/minato.json"
       ]
     },
     "missing_guard": {
@@ -7460,7 +7455,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 359,
+      "mention_count": 360,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7468,13 +7463,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-11T09:15:00",
-          "excerpt": "t color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 16:54</text> ### Страна Рек. Лаборатория Орочимару **Мугами Шики:** — Пешком. Минато кивнул и поправил дорожный плащ. Орочимару остался в лаборатории, пообещав связаться с Шики, когда одежда будет гото",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.037"
         },
         {
           "at": "0010-11-12T08:49:30",
@@ -7489,16 +7477,24 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.081"
+        },
+        {
+          "at": "0010-11-16T15:16:30",
+          "excerpt": "но, заметив присутствие Шики и его семьи, не стал приближаться. Шаги вскоре удалились. **Сирамэ:** — Кстати, Орочимару просил передать, что хотел бы поговорить с тобой до вашего отъезда. Причину он не назвал. Она ненадолго повернула голову в сторону верхних по",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.056",
-          "state": "Остался в своей лаборатории; сообщит о готовности одежды."
+          "seen": "s24.text.084",
+          "state": "Через Сирамэ передал просьбу поговорить до выезда; причину ей не сообщил."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "s24.text.084"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -8736,7 +8732,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.083",
         "s24.text.057",
         "s24.text.058",
         "s24.text.059",
@@ -23305,6 +23300,25 @@
         "s02.text.049"
       ]
     },
+    "place:ed402ffd7395576f": {
+      "aliases": [
+        "place:ed402ffd7395576f",
+        "Страна Рек, убежище Шики, нижние пещеры у ручья",
+        "Страна Рек",
+        "убежище Шики",
+        "нижние пещеры у ручья"
+      ],
+      "facts": [],
+      "id": "place:ed402ffd7395576f",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, нижние пещеры у ручья",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.084"
+      ]
+    },
     "place:ed48d5c9e888e59b": {
       "aliases": [
         "place:ed48d5c9e888e59b",
@@ -27017,7 +27031,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 303,
+      "mention_count": 304,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27025,13 +27039,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-12T15:10:30",
-          "excerpt": "и и снова устроилась рядом, там, где могла касаться его тёплой кожи. **Коюки:** — Наверное, часов шесть. Сирамэ уже передала остальным твои слова. У ручья сохранились неглубокие углубления в песке, оставленные кольцами большой белой змеи во время утреннего раз",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.080"
         },
         {
           "at": "0010-11-16T15:10:30",
@@ -27046,25 +27053,33 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.082"
+        },
+        {
+          "at": "0010-11-16T15:16:30",
+          "excerpt": "15:16</text> ### Страна Рек. Убежище Шики **Мугами Шики:** — И то и другое. Но это в последний раз. Сирамэ некоторое время молчала. **Сирамэ:** — Тогда пусть это будет твоё последнее перерождение, а не начало очередного. Она произнесла это совершенно серьёзно,",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.084"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s24.text.083",
-          "state": "Добровольно приняла приглашение, наблюдает восстановленную тёплую кожу и спрашивает о природе изменения тела.",
+          "seen": "s24.text.084",
+          "state": "Услышала подтверждение исцеления и нового тела, последний раз. Передала просьбу Орочимару о встрече.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         },
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Добровольно приняла приглашение, наблюдает восстановленную тёплую кожу и спрашивает о природе изменения тела.",
+          "state": "Услышала подтверждение исцеления и нового тела, последний раз. Передала просьбу Орочимару о встрече.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.084"
       ]
     },
     "shiranami": {
@@ -28672,7 +28687,8 @@
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
-        "Уббо-Сатла"
+        "Уббо-Сатла",
+        "ubbo_sathla"
       ],
       "facts": [],
       "id": "ubbo_sathla",
@@ -28711,12 +28727,13 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.081",
+          "seen": "s24.text.084",
           "state": "Завершила отделение Кассогты, вытолкнула его обратно на исходный берег озера; возобновила обычное порождение живого."
         }
       ],
       "sources": [
-        "recovery/cast/ubbo_sathla.json"
+        "recovery/cast/ubbo_sathla.json",
+        "s24.text.084"
       ]
     },
     "unknown_masked_prisoner": {
@@ -29056,13 +29073,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 290,
+      "mention_count": 291,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29070,13 +29088,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-11-12T15:10:30",
-          "excerpt": "Убежище Шики. Нижние пещеры **Мугами Шики:** — Да. Но это был последний раз. Сколько времени прошло? Коюки приподняла голову над складками влажной одежды. Её раздвоенный язык ещё несколько раз коснулся воздуха возле Шики. **Коюки:** — Ты ушёл утром. Сегодня вс",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.080"
         },
         {
           "at": "0010-11-16T15:10:30",
@@ -29091,20 +29102,28 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.082"
+        },
+        {
+          "at": "0010-11-16T15:16:30",
+          "excerpt": "ии. Впрочем, расспрашивать о природе Уббо-Сатлы или обстоятельствах восстановления тела больше не стала. Коюки повернулась к старшей змее. **Коюки:** — Значит, теперь всё хорошо? **Сирамэ:** — Сейчас — да. Остальное покажет время. В соседней пещере несколько м",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.083",
-          "state": "Добровольно забралась на колени Шики, заметила тепло, ожидает ответа вместе с Сирамэ."
+          "seen": "s24.text.084",
+          "state": "Услышала ответ о новом теле и исцелении; рассказывает о жизни змей и гостей."
         },
         {
-          "state": "Добровольно забралась на колени Шики, заметила тепло, ожидает ответа вместе с Сирамэ."
+          "state": "Услышала ответ о новом теле и исцелении; рассказывает о жизни змей и гостей."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s24.text.084"
       ]
     },
     "white_snake_sage": {
@@ -29817,5 +29836,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2610
+  "source_turns_indexed": 2611
 }
