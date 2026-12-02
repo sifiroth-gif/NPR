@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.191",
+  "cursor": "s23.text.192",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -8299,6 +8299,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s23.text.192",
         "s23.text.191"
       ]
     },
@@ -26278,13 +26279,14 @@
     "shinigami_s23": {
       "aliases": [
         "shinigami s23",
-        "Шинигами"
+        "Шинигами",
+        "shinigami_s23"
       ],
       "facts": [],
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -26292,13 +26294,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-30T20:16:00",
-          "excerpt": "ой реакции на её присутствие. **Шуб-Ниггурат:** — Открой врата, Кассогта. Спроси Йог-Сотота, где пребывает этот Шинигами, когда его никто не призывает. Одна из её пастей издала короткий звук, отдалённо напоминавший смех. **Шуб-Ниггурат:** — Возможно, тебе вовс",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.188"
         },
         {
           "at": "0010-10-30T20:20:00",
@@ -26313,21 +26308,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.191"
+        },
+        {
+          "at": "0010-10-30T20:23:30",
+          "excerpt": "ей пройти #выпускаю сдерживаемые отростки из всего тела# <text color=\"secondary\" size=\"xs\">Владения Шинигами · вне человеческого времени</text> ### Обитель поглощённых душ **Мугами Шики:** — Мне интересно твоё мнение относительно этого вопроса. Кто открыл и ка",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.192"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.191",
-          "state": "В собственных владениях встретил живого незваного гостя, держит клинок, показывает знаки на ладони; не начал поглощение."
+          "seen": "s23.text.192",
+          "state": "Отступил, прикрыл удерживаемых, держит клинок остриём вниз. Выясняет, кого ищет живой незваный гость."
         },
         {
-          "state": "В собственных владениях встретил живого незваного гостя, держит клинок, показывает знаки на ладони; не начал поглощение."
+          "state": "Отступил, прикрыл удерживаемых, держит клинок остриём вниз. Выясняет, кого ищет живой незваный гость."
         }
       ],
       "sources": [
         "recovery/cast/shinigami_s23.json",
         "recovery/HOT.json",
-        "s23.text.191"
+        "s23.text.192"
       ]
     },
     "shino": {
@@ -26664,8 +26666,7 @@
     "shub_niggurath": {
       "aliases": [
         "shub niggurath",
-        "Шуб-Ниггурат",
-        "shub_niggurath"
+        "Шуб-Ниггурат"
       ],
       "facts": [],
       "id": "shub_niggurath",
@@ -26709,8 +26710,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "s23.text.191"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -28578,8 +28578,7 @@
     "yog_sothoth_s23": {
       "aliases": [
         "yog sothoth s23",
-        "Йог-Сотот",
-        "yog_sothoth_s23"
+        "Йог-Сотот"
       ],
       "facts": [],
       "id": "yog_sothoth_s23",
@@ -28623,8 +28622,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/yog_sothoth_s23.json",
-        "s23.text.191"
+        "recovery/cast/yog_sothoth_s23.json"
       ]
     },
     "zhaba": {
@@ -29059,5 +29057,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2521
+  "source_turns_indexed": 2522
 }

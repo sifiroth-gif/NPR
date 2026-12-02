@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s23.text.192: Шинигами (`npc/shinigami_s23`)
 - s23.text.191: Йог-Сотот (`npc/yog_sothoth_s23`), Шуб-Ниггурат (`npc/shub_niggurath`), Шинигами (`npc/shinigami_s23`)
 - s23.text.190: Йог-Сотот (`npc/yog_sothoth_s23`)
 - s23.text.189: Йог-Сотот (`npc/yog_sothoth_s23`)
@@ -61,4 +62,3 @@
 - s23.text.135: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`)
 - s23.text.134: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s23.text.133: Орочимару (`npc/orochimaru`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
-- s23.text.132: Орочимару (`npc/orochimaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Саске Учиха (`npc/sasuke`), Сирамэ (`npc/shirame`)
