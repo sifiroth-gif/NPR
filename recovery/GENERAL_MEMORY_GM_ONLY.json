@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s24.text.067",
+  "cursor": "s24.text.068",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -12945,6 +12945,25 @@
         "s01.text.038"
       ]
     },
+    "place:527ba169a2779339": {
+      "aliases": [
+        "place:527ba169a2779339",
+        "За пределами человеческого мира, древние подземные полости под нижним Лесом Чёрной Козы, берег белёсого озера",
+        "За пределами человеческого мира",
+        "древние подземные полости под нижним Лесом Чёрной Козы",
+        "берег белёсого озера"
+      ],
+      "facts": [],
+      "id": "place:527ba169a2779339",
+      "kind": "place",
+      "label": "За пределами человеческого мира, древние подземные полости под нижним Лесом Чёрной Козы, берег белёсого озера",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s24.text.068"
+      ]
+    },
     "place:528c1f0fabb1bc08": {
       "aliases": [
         "place:528c1f0fabb1bc08",
@@ -20126,8 +20145,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s24.text.067",
-        "s24.text.066"
+        "s24.text.066",
+        "s24.text.067"
       ]
     },
     "place:be6c14220458cf1f": {
@@ -24594,7 +24613,7 @@
       "id": "ravine_voice_s23",
       "kind": "npc",
       "label": "Абхот",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-10-04T12:53:00",
@@ -24602,13 +24621,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.048"
-        },
-        {
-          "at": "0010-11-10T02:31:00",
-          "excerpt": "темных богов: извержение бездны Мастеру: исправление с первой завесы: Жизнь — Уббо-Сатла, Болезнь — Абхот, Смерть — Кассогта; показать помощь Абхоту и отделение от Уббо-Сатлы. <text color=\"secondary\" size=\"xs\">Среда, 10 ноября 1287 года · 02:31</text> ### Стра",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.028"
         },
         {
           "at": "0010-11-12T10:20:30",
@@ -24623,21 +24635,24 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.067"
+        },
+        {
+          "at": "0010-11-12T12:25:30",
+          "excerpt": "Козы · местное время</text> ### Обсидиановый склеп **Мугами Шики:** — Я хочу её вернуть. Благодарю. Абхот не ответил сразу. Возникшие на поверхности его плоти глаза медленно погрузились обратно в белёсую массу. **Абхот:** — Тогда передай ей, что я всё ещё суще",
+          "source": "archive/session-024-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s24.text.068"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.067",
-          "state": "Узнал, что Кассогта ищет Уббо-Сатлу. Воспроизвёл образы отделения и подземных полостей; указал расселину за северным уступом, спросил о причине поиска и нынешней форме."
-        },
-        {
-          "state": "Узнал, что Кассогта ищет Уббо-Сатлу. Воспроизвёл образы отделения и подземных полостей; указал расселину за северным уступом, спросил о причине поиска и нынешней форме."
+          "seen": "s24.text.068",
+          "state": "Остался в склепе, попросил передать Уббо-Сатле, что продолжает существовать."
         }
       ],
       "sources": [
         "recovery/cast/ravine_voice_s23.json",
-        "recovery/HOT.json",
-        "s24.text.067"
+        "s24.text.068"
       ]
     },
     "razvedchik_zvuka": {
@@ -27177,14 +27192,10 @@
         {
           "seen": "s24.text.066",
           "state": "Осталась в своих владениях, открыла дорогу к Абхоту."
-        },
-        {
-          "state": "Осталась в своих владениях, открыла дорогу к Абхоту."
         }
       ],
       "sources": [
-        "recovery/cast/shub_niggurath.json",
-        "recovery/HOT.json"
+        "recovery/cast/shub_niggurath.json"
       ]
     },
     "signalshchik": {
@@ -29612,5 +29623,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2597
+  "source_turns_indexed": 2598
 }
