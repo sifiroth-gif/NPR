@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s23.text.171",
+  "cursor": "s23.text.172",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3150,7 +3150,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 304,
+      "mention_count": 305,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3158,13 +3158,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-10-28T09:00:00",
-          "excerpt": "ь дальнейшие намерения. Кисамэ отказался возвращаться к заданиям Акацуки даже под предлогом разведки. Итачи решил дождаться результатов встречи с Джирайей, а Саске подтвердил намерение сопровождать Шики. **Кисамэ:** — Если Восьмихвостому действительно угрожает",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.146"
         },
         {
           "at": "0010-10-28T09:12:00",
@@ -3179,6 +3172,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.156"
+        },
+        {
+          "at": "0010-10-30T19:19:00",
+          "excerpt": "репятствовать уходу гостей. Саске остановился возле крайнего деревянного столба. **Саске:** — Нам нужно обсудить с Итачи возможность возвращения Десятихвостого. И предупредить Кисамэ насчёт похищенной чакры. Он посмотрел на уходящую в темноту дорогу. **Саске:*",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.172"
         }
       ],
       "projections": [
@@ -3457,7 +3457,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 200,
+      "mention_count": 201,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -3465,13 +3465,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0010-10-30T18:57:10",
-          "excerpt": "ркуляцию двух различных чакровых потоков, однако красная энергия не распространялась за пределы привычных каналов. Джирайя собирался заговорить, но Киллер Би поднял ладонь, останавливая его. Би наклонился к Наруто, внимательно осмотрел его лицо и устроился ряд",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.169"
         },
         {
           "at": "0010-10-30T18:58:00",
@@ -3486,21 +3479,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.171"
+        },
+        {
+          "at": "0010-10-30T19:19:00",
+          "excerpt": "жу тебе, чему научился. **Саске:** — Постарайся не разнести половину страны. Они соприкоснулись кулаками. Джирайя проводил обоих до выхода. Морской ветер трепал его длинные белые волосы, а свет фонаря подчёркивал глубокие складки возле глаз. Саннин задержался ",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.172"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.171",
-          "state": "Услышал отказ Наруто от силового отъёма чакры и предложение Би изменить тренировку."
+          "seen": "s23.text.172",
+          "state": "Намеренно остаётся с Наруто и Би несколько дней, затем намерен попытаться попасть к Цунадэ."
         },
         {
-          "state": "Услышал отказ Наруто от силового отъёма чакры и предложение Би изменить тренировку."
+          "state": "Намеренно остаётся с Наруто и Би несколько дней, затем намерен попытаться попасть к Цунадэ."
         }
       ],
       "sources": [
         "recovery/cast/jiraiya.json",
         "recovery/HOT.json",
-        "s23.text.171"
+        "s23.text.172"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4508,7 +4508,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4516,13 +4516,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-10-30T18:57:10",
-          "excerpt": "потоков, однако красная энергия не распространялась за пределы привычных каналов. Джирайя собирался заговорить, но Киллер Би поднял ладонь, останавливая его. Би наклонился к Наруто, внимательно осмотрел его лицо и устроился рядом, положив мечи на пол. Через не",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.169"
         },
         {
           "at": "0010-10-30T18:58:00",
@@ -4537,21 +4530,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.171"
+        },
+        {
+          "at": "0010-10-30T19:19:00",
+          "excerpt": "жалуй, останусь с ними ещё на несколько дней. Потом попробую пробраться к Цунадэ. Из дома донёсся голос Би: **Киллер Би:** — Эй, Наруто! Завтра на рассвете, чтоб был готов! Начнём без лисьих хвостов! Узумаки громко запротестовал против столь раннего подъёма. З",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.172"
         }
       ],
       "projections": [
         {
-          "seen": "s23.text.171",
-          "state": "Согласился изменить тренировку, сохранив упражнения контроля собственной чакры."
+          "seen": "s23.text.172",
+          "state": "Назначил Наруто тренировку собственной чакры на рассвете 31 октября."
         },
         {
-          "state": "Согласился изменить тренировку, сохранив упражнения контроля собственной чакры."
+          "state": "Назначил Наруто тренировку собственной чакры на рассвете 31 октября."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s23.text.171"
+        "s23.text.172"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5191,12 +5191,13 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.148",
+          "seen": "s23.text.172",
           "state": "Отказался возвращаться к заданиям Акацуки, выразил готовность помочь Би. Остался в лаборатории с Итачи."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "s23.text.172"
       ]
     },
     "kisame_hiraishin_coin": {
@@ -5374,8 +5375,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kurama.json",
-        "s23.text.171"
+        "recovery/cast/kurama.json"
       ]
     },
     "kurihara_naoto": {
@@ -7033,7 +7033,7 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.171",
+          "seen": "s23.text.172",
           "state": "Вернулся из внутреннего мира, отказался от принудительного отъёма чакры, сообщил о договорённости ежедневных разговоров."
         },
         {
@@ -7042,8 +7042,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s23.text.171"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -19529,6 +19528,24 @@
         "s16.text.134"
       ]
     },
+    "place:bc6ae37aad02ed27": {
+      "aliases": [
+        "place:bc6ae37aad02ed27",
+        "Восточное побережье Страны Огня, выход из охраняемого дома у пристани",
+        "Восточное побережье Страны Огня",
+        "выход из охраняемого дома у пристани"
+      ],
+      "facts": [],
+      "id": "place:bc6ae37aad02ed27",
+      "kind": "place",
+      "label": "Восточное побережье Страны Огня, выход из охраняемого дома у пристани",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s23.text.172"
+      ]
+    },
     "place:bc8609bb71e34960": {
       "aliases": [
         "place:bc8609bb71e34960",
@@ -20565,9 +20582,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s23.text.171",
         "s23.text.169",
-        "s23.text.170"
+        "s23.text.170",
+        "s23.text.171"
       ]
     },
     "place:cec28ba7812d6eda": {
@@ -25218,17 +25235,17 @@
       ],
       "projections": [
         {
-          "seen": "s23.text.171",
-          "state": "Добавил к рисунку Гэдо Мазо сведения Гьюки, услышал решение Наруто."
+          "seen": "s23.text.172",
+          "state": "Собрал рисунок и записи, готов к возвращению, предлагает сократить путь."
         },
         {
-          "state": "Добавил к рисунку Гэдо Мазо сведения Гьюки, услышал решение Наруто."
+          "state": "Собрал рисунок и записи, готов к возвращению, предлагает сократить путь."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s23.text.171"
+        "s23.text.172"
       ]
     },
     "sasuke_communication_plate": {
@@ -27782,7 +27799,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 195,
+      "mention_count": 196,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -27790,13 +27807,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-10-28T09:08:00",
-          "excerpt": "из деревни. Саннин поправил тяжёлый свиток за спиной, слегка поморщившись при движении левого плеча. **Джирайя:** — Цунадэ по-прежнему без сознания. Когда очнётся, ей очень многое предстоит исправить. **Ход Шики.** Шики назвал цель встречи. Орочимару объяснил ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.147"
         },
         {
           "at": "0010-10-30T18:27:00",
@@ -27811,6 +27821,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.170"
+        },
+        {
+          "at": "0010-10-30T19:19:00",
+          "excerpt": "**Джирайя:** — Спасибо, Шики. Я, пожалуй, останусь с ними ещё на несколько дней. Потом попробую пробраться к Цунадэ. Из дома донёсся голос Би: **Киллер Би:** — Эй, Наруто! Завтра на рассвете, чтоб был готов! Начнём без лисьих хвостов! Узумаки громко запротесто",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.172"
         }
       ],
       "projections": [
@@ -28881,5 +28898,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2501
+  "source_turns_indexed": 2502
 }
