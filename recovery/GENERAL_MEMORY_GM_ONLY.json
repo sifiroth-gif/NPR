@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.027",
+  "cursor": "s25.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1069,7 +1069,7 @@
       "id": "danzo",
       "kind": "npc",
       "label": "Шимура Данзо",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-10-27T16:38:00",
@@ -1084,21 +1084,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.020"
+        },
+        {
+          "at": "0010-12-01T15:06:11",
+          "excerpt": "печати. **Данзо Шимура:** — Кучиёсэ но дзюцу! Галерею заволокло дымом. <AsyncImage query=\"Naruto Shippuden Danzo summon Baku giant elephant tapir chimera anime\" aspectRatio=\"16:9\" maxWidth=\"340px\"/> На широкой каменной площадке над озером возникло огромное сущ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.027",
-          "state": "Отброшен Синра Тэнсэй; контактное поражение щиколотки ихором отменено действующим Идзанаги. Поднялся с помощью Мокутона над озером, 18 м от Шики, 4 м высоты; все десять глаз ещё открыты. Не знает названия и механизма стихии Шики."
+          "seen": "s25.text.028",
+          "state": "Призвал Баку, переместился на соседнюю древесную ветвь, готовит Футон. Идзанаги продолжает действовать."
         },
         {
-          "state": "Отброшен Синра Тэнсэй; контактное поражение щиколотки ихором отменено действующим Идзанаги. Поднялся с помощью Мокутона над озером, 18 м от Шики, 4 м высоты; все десять глаз ещё открыты. Не знает названия и механизма стихии Шики."
+          "state": "Призвал Баку, переместился на соседнюю древесную ветвь, готовит Футон. Идзанаги продолжает действовать."
         }
       ],
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s25.text.027"
+        "s25.text.028"
       ]
     },
     "dark_young_guide_s23": {
@@ -6626,8 +6633,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json",
-        "s25.text.027"
+        "recovery/cast/mifune.json"
       ]
     },
     "mifune_communicator_s25": {
@@ -6823,7 +6829,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.027",
+          "seen": "s25.text.028",
           "state": "Остановился у пролома и потребовал от остальных отойти.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6836,8 +6842,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s25.text.027"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -7263,7 +7268,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 83,
+      "mention_count": 84,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -7271,13 +7276,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-08-03T11:00:00",
-          "excerpt": "а с удовлетворением посмотрела на Наруто. **Сима:** — Вот видишь, Наруто-тян. А ты всё нос воротишь. **Наруто Узумаки:** — Да при чём тут опять мой нос?! Джирайя едва сдержал смех. Коюки расположилась на подоконнике, подставив спину солнечным лучам. После охот",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.110"
         },
         {
           "at": "0010-11-27T10:15:00",
@@ -7292,6 +7290,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.020"
+        },
+        {
+          "at": "0010-12-01T15:06:11",
+          "excerpt": "ой палец и сложил печати. **Данзо Шимура:** — Кучиёсэ но дзюцу! Галерею заволокло дымом. <AsyncImage query=\"Naruto Shippuden Danzo summon Baku giant elephant tapir chimera anime\" aspectRatio=\"16:9\" maxWidth=\"340px\"/> На широкой каменной площадке над озером воз",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.028"
         }
       ],
       "projections": [
@@ -10417,9 +10422,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.027",
+        "s25.text.028",
         "s25.text.025",
-        "s25.text.026"
+        "s25.text.026",
+        "s25.text.027"
       ]
     },
     "place:29f8973e515953c3": {
@@ -26463,8 +26469,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s25.text.027"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -28462,7 +28467,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 131,
+      "mention_count": 132,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -28470,13 +28475,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-11-12T09:10:30",
-          "excerpt": "е. Ты связал своё существование с плотью, которая живёт во времени. Среди деревьев пробежало небольшое шестиногое существо. Оно остановилось возле Матери, прижалось к её телу и постепенно погрузилось в одну из мягких складок. Над ним сомкнулись защитные волокн",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.065"
         },
         {
           "at": "0010-11-12T10:20:30",
@@ -28491,6 +28489,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.069"
+        },
+        {
+          "at": "0010-12-01T15:06:11",
+          "excerpt": "chimera anime\" aspectRatio=\"16:9\" maxWidth=\"340px\"/> На широкой каменной площадке над озером возникло огромное существо с длинным хоботом, массивными когтистыми лапами и тигриной окраской. Баку распахнул пасть. Природная сенсорика Шики зарегистрировала изменен",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.028"
         }
       ],
       "projections": [
@@ -28871,8 +28876,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -28918,8 +28922,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "s25.text.027"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "tetsu": {
@@ -30294,5 +30297,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2697
+  "source_turns_indexed": 2698
 }
