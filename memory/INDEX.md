@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.034`
+# Карта мира NPR · на ходе `s25.text.036`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -8,7 +8,7 @@
 ## Персонажи (316)
 - Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo` · в сцене
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
-- Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
+- Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
@@ -330,7 +330,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (188)
+## Вещи (189)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -342,6 +342,7 @@
 - `bounty_notices` · `items/bounty_notices`
 - `cash_1184` · `items/cash_1184`
 - `contract_1184_docs` · `items/contract_1184_docs`
+- `danzo_severed_arm_s25` · `items/danzo_severed_arm_s25`
 - `fire_bounty_records_s15` · `items/fire_bounty_records_s15`
 - `fire_port_statement_receipt` · `items/fire_port_statement_receipt`
 - `fire_statement_genetic_risk` · `items/fire_statement_genetic_risk`
