@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.042: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`)
 - s26.text.041: Карин Узумаки (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s26.text.040: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.039: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
@@ -61,4 +62,3 @@
 - s25.text.161: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 2
 - s25.text.160: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), поправки игрока: 2
 - s25.text.159: Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`)
-- s25.text.158: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), поправки игрока: 1
