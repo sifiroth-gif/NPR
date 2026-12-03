@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.162: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Коюки (`npc/western_nest_young_courier`), Мифунэ (`npc/mifune`), Джирайя (`npc/jiraiya`), поправки игрока: 2
 - s25.text.161: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 2
 - s25.text.160: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), поправки игрока: 2
 - s25.text.159: Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`)
@@ -61,4 +62,3 @@
 - s25.text.105: Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.104: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`)
 - s25.text.103: Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
-- s25.text.102: Шизунэ (`npc/shizune`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
