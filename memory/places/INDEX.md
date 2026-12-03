@@ -364,6 +364,7 @@
 - Страна Огня, гавань восточного побережья · `places/strana-ognya-gavan-vostochnogo-poberezhya` · 1 ход(ов), s13–s13
 - Страна Огня, лес за границей со Страной Рек · `places/strana-ognya-les-za-granitsey-so-stranoy-rek` · 1 ход(ов), s25–s25
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
+- Страна Огня, северо-восточные предгорья · `places/strana-ognya-severo-vostochnye-predgorya` · 1 ход(ов), s25–s25
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
 - Страна Рек, дорога к Мьёбокудзану · `places/strana-rek-doroga-k-mebokudzanu` · 1 ход(ов), s22–s22
