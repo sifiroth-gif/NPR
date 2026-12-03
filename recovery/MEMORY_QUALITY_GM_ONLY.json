@@ -4,18 +4,21 @@
     "karin",
     "minato",
     "place:6e00741dc13ba584",
+    "jiraiya",
+    "shizune",
+    "tsunade",
     "western_nest_young_courier",
     "karin_move_note_s25",
-    "shiki_blank_plate_2_s19",
-    "shiki_kakashi_coin_s19"
+    "shiki_blank_plate_2_s19"
   ],
-  "cursor": "s25.text.086",
+  "cursor": "s25.text.087",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3412,
-  "index_entities": 1187,
-  "index_source_records": 2756,
-  "indexed_cursor": "s25.text.086",
+  "focus_bytes": 4313,
+  "index_entities": 1188,
+  "index_source_records": 2757,
+  "indexed_cursor": "s25.text.087",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
@@ -29,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.087:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -487,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
