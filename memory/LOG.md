@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.106: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.105: Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.104: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`)
 - s25.text.103: Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s25.text.049: вещь `iron_north_watchtower_photo_s25`, план сюжета, поправки игрока: 1
 - s25.text.048: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Кисамэ Хошигаки (`npc/kisame`), вещь `iron_north_watchtower_photo_s25`, план сюжета
 - s25.text.047: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), Итачи Учиха (`npc/itachi`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), план сюжета
-- s25.text.046: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Ао (`npc/ao`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), вещь `alliance_comms_prototype_s25`, план сюжета
