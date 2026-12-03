@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.089: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`)
 - s25.text.088: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.087: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.086: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`)
@@ -61,4 +62,3 @@
 - s25.text.032: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), план сюжета, бой
 - s25.text.031: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), Мифунэ (`npc/mifune`), вещь `sumi_sword`, план сюжета, бой
 - s25.text.030: Данзо Шимура (`npc/danzo`), план сюжета, бой
-- s25.text.029: Данзо Шимура (`npc/danzo`), план сюжета, бой
