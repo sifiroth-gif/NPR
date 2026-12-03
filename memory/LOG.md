@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.065: Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Глава Кусагакуре (`npc/kusa_head`), Мифунэ (`npc/mifune`), Такаги Рэн (`npc/takagi_ren`)
 - s26.text.064: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), поправки игрока: 1
 - s26.text.063: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), Какаши Хатакэ (`npc/kakashi`)
 - s26.text.062: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `karin_case_documents_s26`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s26.text.008: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), бой
 - s26.text.007: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s26.text.006: Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`)
-- s26.text.005: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`)
