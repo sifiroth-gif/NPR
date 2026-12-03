@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.112: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`), Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Шизунэ (`npc/shizune`)
+- s25.text.111: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Шизунэ (`npc/shizune`)
 - s25.text.110: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
 - s25.text.109: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Хината Хьюга (`npc/hinata`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.108: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
@@ -60,5 +62,3 @@
 - s25.text.055: Тобирама Сенджу (`npc/tobirama`), Хаширама Сенджу (`npc/hashirama`), Гаара (`npc/gaara`), Эй (`npc/ei`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.054: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), план сюжета
 - s25.text.053: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Тобирама Сенджу (`npc/tobirama`), план сюжета, поправки игрока: 1
-- s25.text.052: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), план сюжета
-- s25.text.051: Командир северной сторожевой башни (`npc/iron_north_watch_commander_s25`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Гаара (`npc/gaara`), Тобирама Сенджу (`npc/tobirama`), вещь `iron_north_watchtower_photo_s25`, план сюжета
