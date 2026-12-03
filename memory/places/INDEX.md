@@ -224,6 +224,7 @@
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
 - Страна Огня, лес перед старым убежищем Учиха · `places/strana-ognya-les-pered-starym-ubezhishchem-uchikha` · 2 ход(ов), s19–s20
 - Страна Огня, лесная окраина Конохагакуре · `places/strana-ognya-lesnaya-okraina-konokhagakure` · 2 ход(ов), s24–s24
+- Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 2 ход(ов), s25–s25
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
 - Страна Огня, западный пограничный пост на дороге из Страны Травы · `places/strana-ognya-zapadnyy-pogranichnyy-post-na-doroge-iz-strany-` · 2 ход(ов), s15–s15
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
