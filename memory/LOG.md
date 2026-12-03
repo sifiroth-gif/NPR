@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.042: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Эй (`npc/ei`), Саске Учиха (`npc/sasuke`), Ао (`npc/ao`), Гаара (`npc/gaara`), план сюжета, поправки игрока: 1
 - s25.text.041: Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), план сюжета, поправки игрока: 1
 - s25.text.040: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), план сюжета, бой
 - s25.text.039: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), план сюжета, бой
@@ -61,4 +62,3 @@
 - s24.text.128: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), план сюжета
 - s24.text.127: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.126: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), план сюжета
-- s24.text.125: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), план сюжета
