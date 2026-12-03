@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.069",
+  "cursor": "s25.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -729,7 +729,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -737,13 +737,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-12-01T18:00:00",
-          "excerpt": "ска с единственным отверстием для глаза. Итачи резко поднялся. Кисаме положил ладонь на рукоять Самэхады. </box> </row> **Человек в маске:** — Давно не виделись, Итачи. Кисаме. Какое любопытное собрание. Его взгляд переместился на четырёх бывших Хокагэ. На нес",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.038"
         },
         {
           "at": "0010-12-01T18:00:03",
@@ -758,6 +751,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.040"
+        },
+        {
+          "at": "0010-12-01T19:28:00",
+          "excerpt": "Не знаю человек в маске объявил войну. Поэтому все доступное. И я хотел тебе предложить перебраться ко мне до отбытия. Как ты на это смотришь? И ещё, ты сказала что хочешь попробовать встр",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.070"
         }
       ],
       "projections": [
@@ -3451,7 +3451,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 385,
+      "mention_count": 386,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3459,13 +3459,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-01T18:53:00",
-          "excerpt": "вается самой техникой. Если ты заставишь её гнить, это ещё не означает, что разрушишь связь души с вместилищем. Итачи положил ладони на стол. **Итачи Учиха:** — Двадцать седьмого октября Орочимару передал мне свиток со своей версией Эдо Тэнсэй, включая способ ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.054"
         },
         {
           "at": "0010-12-01T19:07:00",
@@ -3480,6 +3473,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.064"
+        },
+        {
+          "at": "0010-12-01T19:28:00",
+          "excerpt": "рвые за долгие годы могла распоряжаться собственным временем. **Карин Удзумаки:** — Переберусь. Только предупрежу Итачи и Саске, чтобы они не искали меня по возвращении. И заберу учебники. Надеюсь, у тебя найдётся место для моих вещей. Она вновь переплела свои",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.070"
         }
       ],
       "projections": [
@@ -4347,17 +4347,38 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.069",
-          "state": "Предложила собственные учебные цели: самостоятельная клиническая диагностика с опорой на сенсорику и обычное медицинское ниндзюцу. Спросила о длительности поездки."
+          "seen": "s25.text.071",
+          "state": "Собрала вещи и учебники для временного проживания в убежище, оставила письмо Итачи и Саске, готова отправляться."
         },
         {
-          "state": "Предложила собственные учебные цели: самостоятельная клиническая диагностика с опорой на сенсорику и обычное медицинское ниндзюцу. Спросила о длительности поездки."
+          "state": "Собрала вещи и учебники для временного проживания в убежище, оставила письмо Итачи и Саске, готова отправляться."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.069"
+        "s25.text.071"
+      ]
+    },
+    "karin_move_note_s25": {
+      "aliases": [
+        "karin move note s25"
+      ],
+      "facts": [],
+      "id": "karin_move_note_s25",
+      "kind": "item",
+      "label": "karin move note s25",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "karin",
+          "since": "s25.text.071",
+          "turn": "s25.text.071"
+        }
+      ],
+      "sources": [
+        "s25.text.071"
       ]
     },
     "kase": {
@@ -5831,28 +5852,6 @@
         "recovery/cast/kusa_border_pursuer.json"
       ]
     },
-    "kusa_family_visit_permit_s15": {
-      "aliases": [
-        "kusa family visit permit s15",
-        "Временное разрешение главы Кусы на пребывание Мугами Шики"
-      ],
-      "facts": [],
-      "id": "kusa_family_visit_permit_s15",
-      "kind": "item",
-      "label": "Временное разрешение главы Кусы на пребывание Мугами Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s15.text.052",
-          "turn": "s15.text.053"
-        }
-      ],
-      "sources": [
-        "s15.text.053"
-      ]
-    },
     "kusa_head": {
       "aliases": [
         "kusa head",
@@ -6321,7 +6320,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -6329,13 +6328,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-12-01T18:00:00",
-          "excerpt": "ска с единственным отверстием для глаза. Итачи резко поднялся. Кисаме положил ладонь на рукоять Самэхады. </box> </row> **Человек в маске:** — Давно не виделись, Итачи. Кисаме. Какое любопытное собрание. Его взгляд переместился на четырёх бывших Хокагэ. На нес",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.038"
         },
         {
           "at": "0010-12-01T18:00:03",
@@ -6350,6 +6342,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.040"
+        },
+        {
+          "at": "0010-12-01T19:28:00",
+          "excerpt": "Не знаю человек в маске объявил войну. Поэтому все доступное. И я хотел тебе предложить перебраться ко мне до отбытия. Как ты на это смотришь? И ещё, ты сказала что хочешь попробовать встр",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.070"
         }
       ],
       "projections": [
@@ -9495,9 +9494,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.069",
+        "s25.text.071",
         "s25.text.067",
-        "s25.text.068"
+        "s25.text.068",
+        "s25.text.069",
+        "s25.text.070"
       ]
     },
     "place:1644599f7ff5c658": {
@@ -30078,13 +30079,6 @@
   },
   "links": [
     {
-      "from": "kusa_family_visit_permit_s15",
-      "source": "s15.text.053",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_communication_receiver",
       "source": "s15.text.070",
       "status": "projected",
@@ -30496,8 +30490,15 @@
       "status": "projected",
       "to": "ei",
       "type": "held_by"
+    },
+    {
+      "from": "karin_move_note_s25",
+      "source": "s25.text.071",
+      "status": "projected",
+      "to": "karin",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2739
+  "source_turns_indexed": 2741
 }
