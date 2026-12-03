@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.063`
+# Карта мира NPR · на ходе `s25.text.064`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,20 +6,21 @@
 - места · `places/INDEX` (440) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (317)
-- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
-- Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b` · в сцене
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
-- Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune` · в сцене
-- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
-- Ооноки — Руководитель Ивагакуре · `npc/onoki` · в сцене
-- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
-- Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
-- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
-- Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen` · в сцене
-- Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
 - Гаара — генин, участник (на 1283, экзамен) · `npc/gaara`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki`
+- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
+- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
+- Эй — Руководитель Кумогакуре · `npc/ei`
+- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
+- Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
+- Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
+- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto`
+- Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen`
 - Ао — Мужчина средних лет, короткие синие волосы, повязка на прав… · `npc/ao`
 - Командир северной сторожевой башни — Немолодой мужчина с обветренным лицом и небольшим шрамом на… · `npc/iron_north_watch_commander_s25`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
@@ -28,7 +29,6 @@
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
-- Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
 - Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru`
 - Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
 - Асумага Тосэ (Асумага, Тосэ) — дзёнин-руководитель группы (на 1283, экзамен) · `npc/kusa_leader`
@@ -331,7 +331,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (193)
+## Вещи (197)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -345,6 +345,7 @@
 - `cash_1184` · `items/cash_1184`
 - `contract_1184_docs` · `items/contract_1184_docs`
 - `danzo_severed_arm_s25` · `items/danzo_severed_arm_s25`
+- `ei_hiraishin_coin_s25` · `items/ei_hiraishin_coin_s25`
 - `fire_bounty_records_s15` · `items/fire_bounty_records_s15`
 - `fire_port_statement_receipt` · `items/fire_port_statement_receipt`
 - `fire_statement_genetic_risk` · `items/fire_statement_genetic_risk`
@@ -353,6 +354,7 @@
 - `foreign_observation_case` · `items/foreign_observation_case`
 - `forest_signal_seal` · `items/forest_signal_seal`
 - `front_wagon_frame` · `items/front_wagon_frame`
+- `gaara_hiraishin_coin_s25` · `items/gaara_hiraishin_coin_s25`
 - `gaara_private_letter` · `items/gaara_private_letter`
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
 - `gengo_body_s21` · `items/gengo_body_s21`
@@ -440,6 +442,7 @@
 - `naruto_home_sketch_s15` · `items/naruto_home_sketch_s15`
 - `nemera_document` · `items/nemera_document`
 - `north_tripwire` · `items/north_tripwire`
+- `onoki_hiraishin_coin_s25` · `items/onoki_hiraishin_coin_s25`
 - `orochimaru_danzo_statement_s24` · `items/orochimaru_danzo_statement_s24`
 - `orochimaru_edo_scroll` · `items/orochimaru_edo_scroll`
 - `orochimaru_marrow_sample_s17` · `items/orochimaru_marrow_sample_s17`
@@ -517,6 +520,7 @@
 - `stolen_house_plan` · `items/stolen_house_plan`
 - `sumi_sword` · `items/sumi_sword`
 - `suna_shiki_nonaggression_copy` · `items/suna_shiki_nonaggression_copy`
+- `terumi_mei_hiraishin_coin_s25` · `items/terumi_mei_hiraishin_coin_s25`
 - `toad_letter_case_s17` · `items/toad_letter_case_s17`
 - `traveller_cloak` · `items/traveller_cloak`
 - `treprostinil_order_s20` · `items/treprostinil_order_s20`
