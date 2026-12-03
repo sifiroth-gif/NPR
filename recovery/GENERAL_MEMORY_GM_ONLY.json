@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.163",
+  "cursor": "s25.text.164",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -621,6 +621,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s25.text.164:0": {
+      "aliases": [
+        "canon:s25.text.164:0",
+        "s25.text.164: Шики прямо подтвердил Карин желание в будущем жениться на ней; оба согласны, что пока рано. Это не предложение, не помолвка и не брак."
+      ],
+      "facts": [],
+      "id": "canon:s25.text.164:0",
+      "kind": "canon",
+      "label": "s25.text.164: Шики прямо подтвердил Карин желание в будущем жениться на ней; оба согласны, что пока рано. Это не предложение, не помолвка и не брак.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.164"
       ]
     },
     "captive_guard": {
@@ -1469,8 +1485,7 @@
     "fire_daimyo_delegate_2_s25": {
       "aliases": [
         "fire daimyo delegate 2 s25",
-        "Второй представитель даймё Страны Огня",
-        "fire_daimyo_delegate_2_s25"
+        "Второй представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_2_s25",
@@ -1485,15 +1500,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_2_s25.json",
-        "s25.text.163"
+        "recovery/cast/fire_daimyo_delegate_2_s25.json"
       ]
     },
     "fire_daimyo_delegate_3_s25": {
       "aliases": [
         "fire daimyo delegate 3 s25",
-        "Третий представитель даймё Страны Огня",
-        "fire_daimyo_delegate_3_s25"
+        "Третий представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_3_s25",
@@ -1508,8 +1521,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_3_s25.json",
-        "s25.text.163"
+        "recovery/cast/fire_daimyo_delegate_3_s25.json"
       ]
     },
     "fire_daimyo_delegate_lead_s25": {
@@ -4422,17 +4434,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.163",
-          "state": "Обрадовалась оговорке Шики о жене, прямо спросила, хотел бы он когда-нибудь жениться. Ожидает ответа."
+          "seen": "s25.text.164",
+          "state": "Услышала подтверждение желания Шики в будущем жениться, согласна не торопиться; вспомнила мать. Собрала сумку к завтрашнему суду."
         },
         {
-          "state": "Обрадовалась оговорке Шики о жене, прямо спросила, хотел бы он когда-нибудь жениться. Ожидает ответа."
+          "state": "Услышала подтверждение желания Шики в будущем жениться, согласна не торопиться; вспомнила мать. Собрала сумку к завтрашнему суду."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.163"
+        "s25.text.164"
       ]
     },
     "karin_move_note_s25": {
@@ -4879,7 +4891,8 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би"
+        "Киллер Би",
+        "killer_b"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4918,12 +4931,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.162",
-          "state": "Переходит к упражнениям движения, выносливости и техник с добровольной оболочкой."
+          "seen": "s25.text.164",
+          "state": "Не увеличивает нагрузку до устойчивого контроля Наруто."
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json"
+        "recovery/cast/killer_b.json",
+        "s25.text.164"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6827,8 +6841,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json",
-        "s25.text.163"
+        "recovery/cast/mifune.json"
       ]
     },
     "mifune_communicator_s25": {
@@ -7025,14 +7038,15 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.162",
-          "state": "Поддержал сына после успеха.",
+          "seen": "s25.text.164",
+          "state": "Продолжает упражнения распределения чакры с Наруто.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json"
+        "recovery/cast/minato.json",
+        "s25.text.164"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7512,12 +7526,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.162",
-          "state": "19.12 по согласию Курамы удержал красную оболочку почти минуту и сам прекратил; полноценный режим не освоен."
+          "seen": "s25.text.164",
+          "state": "Удерживает добровольную оболочку Курамы в движении, несколько теневых клонов нарушают концентрацию. Полный режим не освоен."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "s25.text.164"
       ]
     },
     "neji": {
@@ -13598,10 +13613,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.163",
+        "s25.text.164",
         "s25.text.160",
         "s25.text.161",
-        "s25.text.162"
+        "s25.text.162",
+        "s25.text.163"
       ]
     },
     "place:51127835498a3131": {
@@ -28363,7 +28379,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 113,
+      "mention_count": 114,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -28371,13 +28387,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-12-09T17:06:00",
-          "excerpt": "ть лично. Итачи подошёл к брату и положил ладонь ему на плечо. Саске не отстранился. В другом конце зала Шизунэ помогала Цунадэ собрать документы. За окнами уже стемнело, и самураи зажгли масляные светильники. Один из делегатов попросил предоставить ему отдель",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.152"
         },
         {
           "at": "0010-12-10T12:20:00",
@@ -28392,16 +28401,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.157"
+        },
+        {
+          "at": "0010-12-22T19:00:00",
+          "excerpt": "казался. Минато продолжил работу с сыном над распределением чакры. Из Конохи через коммуникатор Цунадэ поступили известия от Шизунэ. **Шизунэ:** — Она опять работает больше, чем положено. Мне не удаётся добиться соблюдения установленного режима. Серьёзного уху",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.164"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.160",
-          "state": "Вернулась с Цунадэ, передала часть документов Какаши."
+          "seen": "s25.text.164",
+          "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
+        },
+        {
+          "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json"
+        "recovery/cast/shizune.json",
+        "recovery/HOT.json",
+        "s25.text.164"
       ]
     },
     "shrine_dweller_s20": {
@@ -29885,7 +29906,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 244,
+      "mention_count": 245,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -29893,13 +29914,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-12-10T12:20:00",
-          "excerpt": "**Карин Удзумаки:** — Интересно, какие животные обитают на этом острове? В этот момент ожил коммуникатор Шики. **Цунадэ:** — Мугами, мы с Шизунэ закончили дела в Стране Железа. Если у тебя сейчас есть возможность, хотелось бы вернуться в Коноху. Какаши может о",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.156"
         },
         {
           "at": "0010-12-10T12:28:00",
@@ -29914,6 +29928,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.162"
+        },
+        {
+          "at": "0010-12-22T19:00:00",
+          "excerpt": "м, но увеличивать нагрузку отказался. Минато продолжил работу с сыном над распределением чакры. Из Конохи через коммуникатор Цунадэ поступили известия от Шизунэ. **Шизунэ:** — Она опять работает больше, чем положено. Мне не удаётся добиться соблюдения установл",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.164"
         }
       ],
       "projections": [
@@ -30293,13 +30314,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 355,
+      "mention_count": 356,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30307,13 +30329,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-15T07:10:00",
-          "excerpt": "удь определённое. Связь прервалась. Карин закрыла медицинский справочник, заложив страницу карандашом. Коюки уже спала на своём деревянном выступе, свернувшись в несколько белых колец. За окном шёл дождь. Крупные капли падали с широких листьев, ударяясь о крыш",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.161"
         },
         {
           "at": "0010-12-20T18:25:00",
@@ -30328,20 +30343,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.163"
+        },
+        {
+          "at": "0010-12-22T19:00:00",
+          "excerpt": "цать второго декабря Карин собрала небольшую дорожную сумку. Впервые за всё путешествие она оставила медицинские учебники дома. Коюки наблюдала за приготовлениями с подоконника. **Коюки:** — Вы ведь ненадолго? **Карин Удзумаки:** — На судебное заседание. Думаю",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.164"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.163",
-          "state": "Привыкает к животным острова, после встречи с крупной рептилией вернулась на плечо Шики."
+          "seen": "s25.text.164",
+          "state": "Согласна остаться на острове на время суда, наблюдала за сборами."
         },
         {
-          "state": "Привыкает к животным острова, после встречи с крупной рептилией вернулась на плечо Шики."
+          "state": "Согласна остаться на острове на время суда, наблюдала за сборами."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.164"
       ]
     },
     "white_snake_sage": {
@@ -31061,5 +31084,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2832
+  "source_turns_indexed": 2833
 }
