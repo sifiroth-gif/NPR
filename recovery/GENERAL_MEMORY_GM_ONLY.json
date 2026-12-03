@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.004",
+  "cursor": "s25.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2597,7 +2597,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2605,13 +2605,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-16T15:37:30",
-          "excerpt": "винул чашку с чаем ближе к свободному месту, после чего вернулся к обсуждению дорожных припасов с братом. **Хаширама Сенджу:** — Здесь мы справимся. Девятнадцатого отправимся, как договорились. Тобирама развернул небольшой лист с перечнем необходимых вещей. По",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.088"
         },
         {
           "at": "0010-11-16T15:38:30",
@@ -2626,11 +2619,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.001"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "чай растёкся по дереву, пропитывая лежавшее рядом донесение. Главнокомандующий даже не посмотрел вниз. **Хаширама Сенджу:** — Хаширама Сенджу. Первый Хокагэ. **Тобирама Сенджу:** — Тобирама Сенджу. Второй. Мифунэ отступил на полшага. Сангэнган различал резкое ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Подтвердил согласованное отправление 19.11, продолжает подготовку.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2923,7 +2923,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2931,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-19T08:40:00",
-          "excerpt": "верхности едва различались выбитые иероглифы, постепенно исчезавшие под слоем лишайника. Третий провёл по ним рукой. **Хирузен Сарутоби:** — Двенадцать дней… Надеюсь, у нас действительно есть эти двенадцать дней. **Ход Шики.** В пути Итачи и Кисамэ сообщили, ч",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.001"
         },
         {
           "at": "0010-11-26T14:35:00",
@@ -2952,20 +2945,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.003"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "ение зрачков и мелкие непроизвольные сокращения мышц шеи. Правая рука самурая опустилась на рукоять меча. **Хирузен Сарутоби:** — Хирузен Сарутоби. Третий Хокагэ. **Минато Намикадзе:** — Минато Намикадзе. Четвёртый. **Мифунэ:** — Нет… Он особенно долго всматри",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
-          "state": "Передал Шики один запечатанный подписанный экземпляр показаний, второй намерен взять на Совет."
+          "seen": "s25.text.005",
+          "state": "Положил свой экземпляр показаний на стол для предъявления Мифунэ; передачи владения не было."
         },
         {
-          "state": "Передал Шики один запечатанный подписанный экземпляр показаний, второй намерен взять на Совет."
+          "state": "Положил свой экземпляр показаний на стол для предъявления Мифунэ; передачи владения не было."
         }
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.005"
       ]
     },
     "hisato_shrine_s20": {
@@ -3016,72 +3017,6 @@
       ],
       "sources": [
         "recovery/cast/hisato_shrine_s20.json"
-      ]
-    },
-    "hokage_genetic_sample_hashirama_s23": {
-      "aliases": [
-        "hokage genetic sample hashirama s23",
-        "Генетический образец — Хаширама Сенджу"
-      ],
-      "facts": [],
-      "id": "hokage_genetic_sample_hashirama_s23",
-      "kind": "item",
-      "label": "Генетический образец — Хаширама Сенджу",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "orochimaru",
-          "since": "s23.text.200",
-          "turn": "s24.text.005"
-        }
-      ],
-      "sources": [
-        "s24.text.005"
-      ]
-    },
-    "hokage_genetic_sample_hiruzen_s23": {
-      "aliases": [
-        "hokage genetic sample hiruzen s23",
-        "Генетический образец — Хирузен Сарутоби"
-      ],
-      "facts": [],
-      "id": "hokage_genetic_sample_hiruzen_s23",
-      "kind": "item",
-      "label": "Генетический образец — Хирузен Сарутоби",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "orochimaru",
-          "since": "s23.text.200",
-          "turn": "s24.text.005"
-        }
-      ],
-      "sources": [
-        "s24.text.005"
-      ]
-    },
-    "hokage_genetic_sample_tobirama_s23": {
-      "aliases": [
-        "hokage genetic sample tobirama s23",
-        "Генетический образец — Тобирама Сенджу"
-      ],
-      "facts": [],
-      "id": "hokage_genetic_sample_tobirama_s23",
-      "kind": "item",
-      "label": "Генетический образец — Тобирама Сенджу",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "orochimaru",
-          "since": "s23.text.200",
-          "turn": "s24.text.005"
-        }
-      ],
-      "sources": [
-        "s24.text.005"
       ]
     },
     "hoshina_ken": {
@@ -3328,7 +3263,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 359,
+      "mention_count": 360,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3336,13 +3271,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-26T14:35:00",
-          "excerpt": "как к Первому. Иногда они разговаривали о людях, чьи могилы теперь были старше тел обоих собеседников. Итачи переносил дорогу без прежних признаков болезненного истощения. В один из вечеров Саске, заметив это, посмотрел на Шики, затем убрал приготовленную для ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.002"
         },
         {
           "at": "0010-11-26T14:38:00",
@@ -3357,11 +3285,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.004"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "рнулся к Минато. **Мифунэ:** — Вы все мертвы. Хаширама открыл рот, но Тобирама предостерегающе поднял ладонь. **Итачи Учиха:** — Итачи Учиха. **Саске Учиха:** — Саске Учиха. **Кисамэ Хошигаки:** — Кисамэ Хошигаки. Бывший участник Акацуки. Последние слова заста",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Доложил конкретные результаты разведки, показал карту."
         },
         {
@@ -3372,8 +3307,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s25.text.004"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5289,7 +5223,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5297,13 +5231,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-11-19T08:40:00",
-          "excerpt": "чить движение чакры внутри меча — самостоятельное, не совпадающее с ритмом чакровой системы его владельца. **Кисамэ Хошигаки:** — Шики-сан, мы с Итачи проверили два прежних пункта снабжения Акацуки. Оба оставлены. Причём довольно основательно. Итачи достал из ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.001"
         },
         {
           "at": "0010-11-26T14:38:00",
@@ -5318,11 +5245,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.004"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "рот, но Тобирама предостерегающе поднял ладонь. **Итачи Учиха:** — Итачи Учиха. **Саске Учиха:** — Саске Учиха. **Кисамэ Хошигаки:** — Кисамэ Хошигаки. Бывший участник Акацуки. Последние слова заставили Мифунэ крепче стиснуть рукоять. На его виске проступила в",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Сообщил результаты разведки, отметил своё отчуждение от прежней организации."
         },
         {
@@ -6591,7 +6525,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6613,28 +6547,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.004"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "lor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:17</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Господа, я думаю, теперь вы все можете снять капюшоны. Хаширама первым откинул капюшон, освободив длинные тёмные волосы. За ним послед",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.004",
-          "state": "Принял группу на закрытой аудиенции, удалил охрану, запросил представление.",
+          "seen": "s25.text.005",
+          "state": "Потрясён заявленными личностями, не принял документ, держится за рукоять меча, спросил об Эдо Тэнсэй.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         },
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Принял группу на закрытой аудиенции, удалил охрану, запросил представление.",
+          "state": "Потрясён заявленными личностями, не принял документ, держится за рукоять меча, спросил об Эдо Тэнсэй.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
         "recovery/HOT.json",
-        "s25.text.004"
+        "s25.text.005"
       ]
     },
     "minagi_zen": {
@@ -6754,7 +6695,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6762,13 +6703,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-16T15:34:30",
-          "excerpt": "На мгновение изменился ритм его дыхания. Он опустил взгляд на чертёж, но почти сразу отодвинул его. **Минато Намикадзе:** — Шики, я очень хотел бы увидеть её снова. Но не такой ценой. Он выдержал короткую паузу. **Минато Намикадзе:** — Тебе не за что передо мн",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.087"
         },
         {
           "at": "0010-11-16T15:37:30",
@@ -6783,12 +6717,19 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.001"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "Правая рука самурая опустилась на рукоять меча. **Хирузен Сарутоби:** — Хирузен Сарутоби. Третий Хокагэ. **Минато Намикадзе:** — Минато Намикадзе. Четвёртый. **Мифунэ:** — Нет… Он особенно долго всматривался в Хирузена. Переводил взгляд с его лица на руки, сло",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Хочет связаться с Джирайей до Совета и узнать о безопасности Наруто.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -20411,6 +20352,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.005",
         "s25.text.004"
       ]
     },
@@ -26315,7 +26257,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Сообщил о частичной сверке показаний Итачи, Хирузена и Орочимару; доступа к действующим архивам Конохи не получил, взял записи и вышел вместе с группой."
         },
         {
@@ -27417,8 +27359,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s25.text.004"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -28908,7 +28849,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28916,13 +28857,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-16T15:30:30",
-          "excerpt": "итма дыхания Второго и движение его зрачков. На месте привычного чёрного рисунка теперь была обычная кожа. **Тобирама Сенджу:** — Вижу, ты не только сменил одежду. Хирузен сложил лежавшие перед ним листы. Он отодвинул свободный стул от стола, освобождая место ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.086"
         },
         {
           "at": "0010-11-26T14:35:00",
@@ -28937,11 +28871,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.003"
+        },
+        {
+          "at": "0010-11-27T10:17:00",
+          "excerpt": "ение. Главнокомандующий даже не посмотрел вниз. **Хаширама Сенджу:** — Хаширама Сенджу. Первый Хокагэ. **Тобирама Сенджу:** — Тобирама Сенджу. Второй. Мифунэ отступил на полшага. Сангэнган различал резкое учащение сердцебиения, расширение зрачков и мелкие непр",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.004",
+          "seen": "s25.text.005",
           "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -30134,29 +30075,8 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
-    },
-    {
-      "from": "hokage_genetic_sample_hashirama_s23",
-      "source": "s24.text.005",
-      "status": "projected",
-      "to": "orochimaru",
-      "type": "held_by"
-    },
-    {
-      "from": "hokage_genetic_sample_tobirama_s23",
-      "source": "s24.text.005",
-      "status": "projected",
-      "to": "orochimaru",
-      "type": "held_by"
-    },
-    {
-      "from": "hokage_genetic_sample_hiruzen_s23",
-      "source": "s24.text.005",
-      "status": "projected",
-      "to": "orochimaru",
-      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2674
+  "source_turns_indexed": 2675
 }
