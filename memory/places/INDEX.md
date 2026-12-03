@@ -352,6 +352,7 @@
 - Седьмой колодец, двор комплекса Кэйсин перед архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-arkhivom-p-4` · 1 ход(ов), s09–s09
 - Седьмой колодец, центральные ворота комплекса Кэйсин · `places/sedmoy-kolodets-tsentralnye-vorota-kompleksa-keysin` · 1 ход(ов), s09–s09
 - Седьмой колодец, внутренний двор у приёмного архива П-4 · `places/sedmoy-kolodets-vnutrenniy-dvor-u-priemnogo-arkhiva-p-4` · 1 ход(ов), s09–s09
+- Северная дорога к Стране Молнии, заброшенное придорожное святилище · `places/severnaya-doroga-k-strane-molnii-zabroshennoe-pridorozhnoe-s` · 1 ход(ов), s25–s25
 - Северная граница Страны Рек, снаружи убежища Орочимару · `places/severnaya-granitsa-strany-rek-snaruzhi-ubezhishcha-orochimar` · 1 ход(ов), s15–s15
 - Северная переправа, граница Страны Травы · `places/severnaya-pereprava-granitsa-strany-travy` · 1 ход(ов), s11–s11
 - Северная переправа, северная граница Страны Травы · `places/severnaya-pereprava-severnaya-granitsa-strany-travy` · 1 ход(ов), s11–s11
