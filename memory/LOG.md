@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.027: Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`)
 - s26.text.026: поправки игрока: 1
 - s26.text.025: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
 - s26.text.024: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
@@ -61,4 +62,3 @@
 - s25.text.146: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
 - s25.text.145: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Джирайя (`npc/jiraiya`), вещь `karin_return_coin_s25`
 - s25.text.144: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), вещь `cash_1184`
-- s25.text.143: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), поправки игрока: 1
