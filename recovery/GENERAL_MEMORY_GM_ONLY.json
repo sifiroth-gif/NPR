@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.002",
+  "cursor": "s25.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2630,7 +2630,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Подтвердил согласованное отправление 19.11, продолжает подготовку.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2923,7 +2923,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2931,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-17T11:15:00",
-          "excerpt": "о целое предложение, а над ним теснились четыре короткие строки. Увидев Шики, Хирузен отложил кисть. **Хирузен Сарутоби:** — Как хорошо, что ты вернулся. Он положил ладонь на один из экземпляров и выдержал паузу. **Хирузен Сарутоби:** — Я долго не мог решить, ",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.129"
         },
         {
           "at": "0010-11-19T08:40:00",
@@ -2952,11 +2945,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
+        },
+        {
+          "at": "0010-11-26T14:38:00",
+          "excerpt": "анных обстоятельствах это действительно наиболее разумное решение. Хирузен поправил ремень дорожной сумки. **Хирузен Сарутоби:** — Согласен. Наше появление должно состояться в присутствии Мифунэ, а не стать слухом, распространяющимся между пограничными караула",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Передал Шики один запечатанный подписанный экземпляр показаний, второй намерен взять на Совет."
         },
         {
@@ -2965,8 +2965,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s25.text.002"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3061,28 +3060,6 @@
       ],
       "sources": [
         "s24.text.005"
-      ]
-    },
-    "hokage_genetic_sample_minato_s23": {
-      "aliases": [
-        "hokage genetic sample minato s23",
-        "Генетический образец — Минато Намикадзе"
-      ],
-      "facts": [],
-      "id": "hokage_genetic_sample_minato_s23",
-      "kind": "item",
-      "label": "Генетический образец — Минато Намикадзе",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "orochimaru",
-          "since": "s23.text.200",
-          "turn": "s24.text.003"
-        }
-      ],
-      "sources": [
-        "s24.text.003"
       ]
     },
     "hokage_genetic_sample_tobirama_s23": {
@@ -3351,7 +3328,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 357,
+      "mention_count": 358,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3359,13 +3336,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-19T08:15:00",
-          "excerpt": "умаки:** — До встречи. Она осталась на крыльце до самого пространственного перехода. --- ### Убежище Шики Итачи и Кисамэ уже вернулись. В гостиной собрались остальные участники путешествия; возле дверей стояли дорожные сумки, а на столе лежали свёрнутые карты.",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.143"
         },
         {
           "at": "0010-11-19T08:40:00",
@@ -3380,11 +3350,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
+        },
+        {
+          "at": "0010-11-26T14:38:00",
+          "excerpt": "— Пожалуй, ваше имя сейчас вызовет меньше вопросов, чем любое из наших. **Саске Учиха:** — Не возражаю. Итачи и Минато также выразили согласие. Тобирама несколько секунд рассматривал Шики. Его взгляд переместился с серебристых волос на глаза, затем на стоявшег",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Доложил конкретные результаты разведки, показал карту."
         },
         {
@@ -3395,8 +3372,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s25.text.002"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5312,7 +5288,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5320,13 +5296,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-11-11T15:02:00",
-          "excerpt": "рекращение розыска. Отмена вознаграждения в сорок восемь миллионов рё. Отзыв всех распоряжений о захвате… **Кисамэ Хошигаки:** — О, весьма неплохо. Мне с родной деревней договориться подобным образом не удалось. Тобирама продолжил чтение. Его палец остановился",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.045"
         },
         {
           "at": "0010-11-11T15:07:00",
@@ -5341,11 +5310,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.001"
+        },
+        {
+          "at": "0010-11-26T14:38:00",
+          "excerpt": "ткинутого капюшона. Хаширама согласно кивнул. Кисамэ широко улыбнулся, покосившись на братьев Учиха. **Кисамэ Хошигаки:** — Пожалуй, ваше имя сейчас вызовет меньше вопросов, чем любое из наших. **Саске Учиха:** — Не возражаю. Итачи и Минато также выразили согл",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Сообщил результаты разведки, отметил своё отчуждение от прежней организации."
         },
         {
@@ -6756,7 +6732,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Хочет связаться с Джирайей до Совета и узнать о безопасности Наруто.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7492,12 +7468,17 @@
       ],
       "projections": [
         {
-          "seen": "s24.text.092",
+          "seen": "s25.text.003",
+          "state": "Услышал похвалу и просьбу уважать право других оставаться собой, ответить не успел."
+        },
+        {
           "state": "Услышал похвалу и просьбу уважать право других оставаться собой, ответить не успел."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s25.text.003"
       ]
     },
     "orochimaru_danzo_statement_s24": {
@@ -15288,6 +15269,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.003",
         "s25.text.002"
       ]
     },
@@ -26263,7 +26245,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Сообщил о частичной сверке показаний Итачи, Хирузена и Орочимару; доступа к действующим архивам Конохи не получил, взял записи и вышел вместе с группой."
         },
         {
@@ -26272,8 +26254,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s25.text.002"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -28856,7 +28837,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28864,13 +28845,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-12T08:28:00",
-          "excerpt": "ьных строках, но ничего не добавил. Прежних сведений явно было недостаточно для оценки произошедшего. **Тобирама Сенджу:** — Если продолжительность твоей жизни изменилась после слияния, обычные представления о старении действительно могут оказаться неприменимы",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.056"
         },
         {
           "at": "0010-11-16T15:30:30",
@@ -28885,11 +28859,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
+        },
+        {
+          "at": "0010-11-26T14:38:00",
+          "excerpt": "затем на стоявшего неподалёку самурая. Сангэнган позволял различить напряжение жевательных мышц Второго. **Тобирама Сенджу:** — Известность не всегда означает хорошую репутацию. Но в данных обстоятельствах это действительно наиболее разумное решение. Хирузен п",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.002",
+          "seen": "s25.text.003",
           "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28902,7 +28883,7 @@
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s25.text.002"
+        "s25.text.003"
       ]
     },
     "treprostinil_order_s20": {
@@ -30099,13 +30080,6 @@
       "type": "held_by"
     },
     {
-      "from": "hokage_genetic_sample_minato_s23",
-      "source": "s24.text.003",
-      "status": "projected",
-      "to": "orochimaru",
-      "type": "held_by"
-    },
-    {
       "from": "hokage_genetic_sample_hiruzen_s23",
       "source": "s24.text.005",
       "status": "projected",
@@ -30114,5 +30088,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2672
+  "source_turns_indexed": 2673
 }
