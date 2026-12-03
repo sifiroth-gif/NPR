@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.034: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), план сюжета, бой, поправки игрока: 1
 - s25.text.033: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), план сюжета, бой
 - s25.text.032: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), план сюжета, бой
 - s25.text.031: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), Мифунэ (`npc/mifune`), вещь `sumi_sword`, план сюжета, бой
@@ -61,4 +62,3 @@
 - s24.text.120: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.119: Карин Узумаки (`npc/karin`), вещь `shiki_educational_library`, план сюжета
 - s24.text.118: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), план сюжета
-- s24.text.117: Карин Узумаки (`npc/karin`), план сюжета
