@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.035: Карин Узумаки (`npc/karin`)
 - s26.text.034: Карин Узумаки (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
 - s26.text.033: Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s26.text.032: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Карин Узумаки (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.154: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Эй (`npc/ei`), Киллер Би (`npc/killer_b`), вещь `cash_1184`, вещь `karin_return_coin_s25`
 - s25.text.153: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
 - s25.text.152: Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Хаширама Сенджу (`npc/hashirama`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`)
-- s25.text.151: Итачи Учиха (`npc/itachi`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`), Цунадэ (`npc/tsunade`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), поправки игрока: 1
