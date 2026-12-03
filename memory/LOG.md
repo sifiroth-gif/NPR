@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.122: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s25.text.121: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Хината Хьюга (`npc/hinata`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`), поправки игрока: 1
 - s25.text.120: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`)
 - s25.text.119: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.065: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), вещь `minato_hiraishin_kunai_s25`
 - s25.text.064: Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), Гаара (`npc/gaara`), Эй (`npc/ei`), Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`), вещь `gaara_hiraishin_coin_s25`, вещь `terumi_mei_hiraishin_coin_s25`, вещь `onoki_hiraishin_coin_s25`, вещь `ei_hiraishin_coin_s25`, вещь `minato_hiraishin_kunai_s25`, план сюжета
 - s25.text.063: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), вещь `minato_hiraishin_kunai_s25`, план сюжета
-- s25.text.062: Эй (`npc/ei`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), вещь `kagero_alliance_cooperation_s25`, план сюжета, поправки игрока: 1
