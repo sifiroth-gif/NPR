@@ -2,35 +2,29 @@
   "current_focus": [
     "itachi",
     "gaara",
-    "hashirama",
     "hiruzen",
-    "killer_b",
-    "kisame",
     "mifune",
     "minato",
-    "naruto",
-    "onoki"
-  ],
-  "cursor": "s25.text.045",
-  "focus_byte_limit": 6600,
-  "focus_bytes": 6265,
-  "index_entities": 1180,
-  "index_source_records": 2715,
-  "indexed_cursor": "s25.text.045",
-  "kinds": {
-    "entity": 2,
-    "item": 58,
-    "npc": 281,
-    "place": 837,
-    "thread": 2
-  },
-  "missing_critical": [
-    "sasuke",
+    "onoki",
     "terumi_mei",
     "tobirama",
     "ao",
     "ei"
   ],
+  "cursor": "s25.text.046",
+  "focus_byte_limit": 6600,
+  "focus_bytes": 6134,
+  "index_entities": 1181,
+  "index_source_records": 2716,
+  "indexed_cursor": "s25.text.046",
+  "kinds": {
+    "entity": 2,
+    "item": 59,
+    "npc": 281,
+    "place": 837,
+    "thread": 2
+  },
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -53,6 +47,12 @@
       "at_1": true,
       "at_5": true,
       "id": "aki_letter_s19",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "alliance_comms_prototype_s25",
       "kind": "item"
     },
     {
@@ -185,12 +185,6 @@
       "at_1": true,
       "at_5": true,
       "id": "kiri_shiki_nonaggression_copy",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "kusa_family_visit_permit_s15",
       "kind": "item"
     },
     {
@@ -498,7 +492,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "review_required",
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }

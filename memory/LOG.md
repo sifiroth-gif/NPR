@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.046: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Ао (`npc/ao`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), вещь `alliance_comms_prototype_s25`, план сюжета
 - s25.text.045: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Мифунэ (`npc/mifune`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Хаширама Сенджу (`npc/hashirama`), Гаара (`npc/gaara`), план сюжета
 - s25.text.044: Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Ао (`npc/ao`), Минато Намикадзе (`npc/minato`), Эй (`npc/ei`), Тэруми Мэй (`npc/terumi_mei`), Итачи Учиха (`npc/itachi`), Гаара (`npc/gaara`), план сюжета
 - s25.text.043: Саске Учиха (`npc/sasuke`), Гаара (`npc/gaara`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Мифунэ (`npc/mifune`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), вещь `mifune_communicator_s25`, план сюжета
@@ -61,4 +62,3 @@
 - s24.text.132: Карин Узумаки (`npc/karin`)
 - s24.text.131: Карин Узумаки (`npc/karin`)
 - s24.text.130: Хирузен Сарутоби (`npc/hiruzen`), Карин Узумаки (`npc/karin`)
-- s24.text.129: Хирузен Сарутоби (`npc/hiruzen`)
