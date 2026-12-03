@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.025",
+  "cursor": "s25.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1088,17 +1088,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.025",
-          "state": "Атаковал Шики первым ветром, выбил в нижнюю галерею, спрыгнул следом. Десять глаз открыты, глаз Шисуи закрыт повязкой, формирует и применяет клинок ветра на кунае, начал сближение. Ран не выявлено."
+          "seen": "s25.text.027",
+          "state": "Отброшен Синра Тэнсэй; контактное поражение щиколотки ихором отменено действующим Идзанаги. Поднялся с помощью Мокутона над озером, 18 м от Шики, 4 м высоты; все десять глаз ещё открыты. Не знает названия и механизма стихии Шики."
         },
         {
-          "state": "Атаковал Шики первым ветром, выбил в нижнюю галерею, спрыгнул следом. Десять глаз открыты, глаз Шисуи закрыт повязкой, формирует и применяет клинок ветра на кунае, начал сближение. Ран не выявлено."
+          "state": "Отброшен Синра Тэнсэй; контактное поражение щиколотки ихором отменено действующим Идзанаги. Поднялся с помощью Мокутона над озером, 18 м от Шики, 4 м высоты; все десять глаз ещё открыты. Не знает названия и механизма стихии Шики."
         }
       ],
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s25.text.025"
+        "s25.text.027"
       ]
     },
     "dark_young_guide_s23": {
@@ -2665,15 +2665,14 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.025",
-          "state": "Начал складывать печати после нападения Данзо.",
+          "seen": "s25.text.026",
+          "state": "Применил Мокутон в верхнем зале против охраны Данзо; исход пока неизвестен.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json",
-        "s25.text.025"
+        "recovery/cast/hashirama.json"
       ]
     },
     "hiashi": {
@@ -2992,8 +2991,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json",
-        "s25.text.025"
+        "recovery/cast/hiruzen.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -6586,7 +6584,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6594,13 +6592,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-01T15:02:00",
-          "excerpt": "ладывал печатей и пока не атаковал, однако напряжение его правой руки заметно возросло. Фу следил за Итачи, Торуне — за Шики. Мифунэ положил ладонь на рукоять меча. **Мифунэ:** — Напоминаю всем присутствующим: это зал переговоров. **Эй:** — Тогда хватит разгов",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.022"
         },
         {
           "at": "0010-12-01T15:04:00",
@@ -6615,21 +6606,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.025"
+        },
+        {
+          "at": "0010-12-01T15:06:09",
+          "excerpt": "есные ветви. Шимура использовал их как опору, поднявшись над поверхностью озера. Наверху Мэй отозвала сопровождающих. Мифунэ приказал освободить нижние помещения. Саске, несмотря на предупреждение, остался у края пролома, наблюдая за Данзо. Шики ощущал всю соз",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.027"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.025",
-          "state": "Возмутился нарушением запрета нападения, охрана обнажила мечи.",
+          "seen": "s25.text.027",
+          "state": "Приказал освободить нижние помещения после предупреждения Шики.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
-        "s25.text.025"
+        "s25.text.027"
       ]
     },
     "mifune_communicator_s25": {
@@ -6791,7 +6789,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6799,13 +6797,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-11-27T12:06:00",
-          "excerpt": "непосредственно к Хашираме самурай ещё делал небольшие паузы. Минато тем временем отвёл Какаши в сторону. **Минато Намикадзе:** — Как Наруто? Какаши помолчал. Его взгляд ненадолго переместился на Хирузена. **Какаши Хатакэ:** — Насколько мне известно, он жив. Н",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.017"
         },
         {
           "at": "0010-11-27T12:08:00",
@@ -6820,20 +6811,33 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.021"
+        },
+        {
+          "at": "0010-12-01T15:06:09",
+          "excerpt": "*Мугами Шики:** — Никому не спускаться! Это опасно! Уводите своих людей! Минато остановился у пролома. **Минато Намикадзе:** — Все назад! Пальцы левой руки Шики сложились в последовательность печатей. *Мёртвый исток. Утонувший корень. Разомкнутая могила.* На к",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.027"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.025",
-          "state": "Переместился вслед за Саске к пролому.",
+          "seen": "s25.text.027",
+          "state": "Остановился у пролома и потребовал от остальных отойти.",
           "voice": "Сдержанная, ясная, внимательная речь.",
+          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
+        },
+        {
+          "fears": "Угроза сыну и деревне.",
+          "state": "Остановился у пролома и потребовал от остальных отойти.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "s25.text.025"
+        "recovery/HOT.json",
+        "s25.text.027"
       ]
     },
     "missing_guard": {
@@ -7616,28 +7620,6 @@
       ],
       "sources": [
         "recovery/cast/orochimaru.json"
-      ]
-    },
-    "orochimaru_danzo_statement_s24": {
-      "aliases": [
-        "orochimaru danzo statement s24",
-        "Письменное свидетельство Орочимару о модификации руки Данзо"
-      ],
-      "facts": [],
-      "id": "orochimaru_danzo_statement_s24",
-      "kind": "item",
-      "label": "Письменное свидетельство Орочимару о модификации руки Данзо",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "tobirama",
-          "since": "s24.text.026",
-          "turn": "s24.text.026"
-        }
-      ],
-      "sources": [
-        "s24.text.026"
       ]
     },
     "orochimaru_original_matrix_s17": {
@@ -10435,7 +10417,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.025"
+        "s25.text.027",
+        "s25.text.025",
+        "s25.text.026"
       ]
     },
     "place:29f8973e515953c3": {
@@ -26474,13 +26458,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.025",
-          "state": "Рванулся к Фу и Торуне у пролома."
+          "seen": "s25.text.027",
+          "state": "Остался на верхнем краю пролома, наблюдает за Данзо, не спустился."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "s25.text.025"
+        "s25.text.027"
       ]
     },
     "sayu": {
@@ -28267,11 +28251,11 @@
         {
           "holder": "shiki",
           "since": "s22.text.076",
-          "turn": "s22.text.076"
+          "turn": "s25.text.026"
         }
       ],
       "sources": [
-        "s22.text.076"
+        "s25.text.026"
       ]
     },
     "suna_advance_tracker": {
@@ -28887,7 +28871,8 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -28927,13 +28912,14 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s25.text.024",
-          "state": "Встала после раскрытия трансплантатов.",
+          "seen": "s25.text.027",
+          "state": "Отозвала сопровождающих после предупреждения.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json"
+        "recovery/cast/terumi_mei.json",
+        "s25.text.027"
       ]
     },
     "tetsu": {
@@ -30266,16 +30252,9 @@
     },
     {
       "from": "sumi_sword",
-      "source": "s22.text.076",
+      "source": "s25.text.026",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "orochimaru_danzo_statement_s24",
-      "source": "s24.text.026",
-      "status": "projected",
-      "to": "tobirama",
       "type": "held_by"
     },
     {
@@ -30315,5 +30294,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2695
+  "source_turns_indexed": 2697
 }

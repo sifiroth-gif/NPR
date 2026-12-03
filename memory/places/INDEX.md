@@ -170,6 +170,7 @@
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
+- Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 3 ход(ов), s25–s25
 - Внутреннее пространство Наруто, внутри клетки Курамы · `places/vnutrennee-prostranstvo-naruto-vnutri-kletki-kuramy` · 3 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
@@ -397,7 +398,6 @@
 - Страна Ветра, юго-западный проход скал у старого водосборника · `places/strana-vetra-yugo-zapadnyy-prokhod-skal-u-starogo-vodosborni` · 1 ход(ов), s09–s09
 - Страна Ветра, юго-западный проход возле старого водосборника · `places/strana-vetra-yugo-zapadnyy-prokhod-vozle-starogo-vodosbornik` · 1 ход(ов), s09–s09
 - Страна Водопадов, посёлок Тихий Порог · `places/strana-vodopadov-poselok-tikhiy-porog` · 1 ход(ов), s08–s08
-- Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 1 ход(ов), s25–s25
 - Страна Железа, резиденция Совета пяти Кагэ · `places/strana-zheleza-rezidentsiya-soveta-pyati-kage` · 1 ход(ов), s25–s25
 - Страна Звука, лесная дорога за западным периметром Кагэн · `places/strana-zvuka-lesnaya-doroga-za-zapadnym-perimetrom-kagen` · 1 ход(ов), s09–s09
 - Страна Звука, площадка перед воротами монастыря Кагэн · `places/strana-zvuka-ploshchadka-pered-vorotami-monastyrya-kagen` · 1 ход(ов), s08–s08

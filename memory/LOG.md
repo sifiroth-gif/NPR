@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.027: Данзо Шимура (`npc/danzo`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Тэруми Мэй (`npc/terumi_mei`), план сюжета, бой
+- s25.text.026: Данзо Шимура (`npc/danzo`), Хаширама Сенджу (`npc/hashirama`), вещь `sumi_sword`, план сюжета, бой
 - s25.text.025: Данзо Шимура (`npc/danzo`), Хирузен Сарутоби (`npc/hiruzen`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), план сюжета, бой
 - s25.text.024: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Хаширама Сенджу (`npc/hashirama`), Эй (`npc/ei`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), план сюжета
 - s25.text.023: Данзо Шимура (`npc/danzo`), Ао (`npc/ao`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), план сюжета
@@ -60,5 +62,3 @@
 - s24.text.113: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.112: Карин Узумаки (`npc/karin`), план сюжета
 - s24.text.111: Карин Узумаки (`npc/karin`), план сюжета
-- s24.text.110: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`)
-- s24.text.109: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Мугами Акихиро (`npc/akihiro`), план сюжета
