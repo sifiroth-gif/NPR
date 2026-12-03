@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.074: Мугами Карин (`npc/karin`)
 - s26.text.073: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
 - s26.text.072: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`)
 - s26.text.071: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), вещь `karin_marriage_certificate_s26`, вещь `mugami_wedding_photos_s26`
@@ -61,4 +62,3 @@
 - s26.text.017: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`, вещь `cloud_floor_cleaner_s26`
 - s26.text.016: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`
 - s26.text.015: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
-- s26.text.014: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`)

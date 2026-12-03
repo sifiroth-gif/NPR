@@ -54,6 +54,7 @@
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
+- Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 13 ход(ов), s26–s26
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 13 ход(ов), s10–s15
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
@@ -61,7 +62,6 @@
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
-- Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 12 ход(ов), s26–s26
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02

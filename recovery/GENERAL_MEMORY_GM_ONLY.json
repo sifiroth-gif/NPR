@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.073",
+  "cursor": "s26.text.074",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1514,8 +1514,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "s26.text.073"
+        "recovery/cast/ei.json"
       ]
     },
     "endo_hajime": {
@@ -4388,7 +4387,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Мугами Карин",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0011-01-28T19:21:00",
@@ -4396,13 +4395,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.034"
-        },
-        {
-          "at": "0011-02-12T16:48:00",
-          "excerpt": "ело. Карин бережно убрала свидетельство о браке во внутренний карман. Она подошла к Сэйне и обняла её. **Мугами Карин:** — Спасибо, что приехали. Для меня это очень много значит. Наставница поцеловала её в лоб. **Кирисава Сэйна:** — Будь счастлива, девочка моя",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.071"
         },
         {
           "at": "0011-02-12T16:50:00",
@@ -4417,22 +4409,29 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.073"
+        },
+        {
+          "at": "0011-02-12T16:57:00",
+          "excerpt": "ики:** — А я предлагаю вернуться хотя бы на ночь домой. Карин остановилась. Её улыбка стала мягче. **Мугами Карин:** — В наше убежище? Знаешь, это гораздо лучше ресторана. Она достала свидетельство о браке, ещё раз взглянула на него и аккуратно убрала обратно.",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.074"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.073",
-          "state": "Дождалась мужа в коридоре, предложила праздничный ужин и возвращение в апартаменты."
+          "seen": "s26.text.074",
+          "state": "Согласилась провести ночь в убежище, попросила известить Эя, хочет забрать документы матери из апартаментов и провести вечер дома."
         },
         {
-          "state": "Дождалась мужа в коридоре, предложила праздничный ужин и возвращение в апартаменты."
+          "state": "Согласилась провести ночь в убежище, попросила известить Эя, хочет забрать документы матери из апартаментов и провести вечер дома."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.073"
+        "s26.text.074"
       ]
     },
     "karin_case_documents_s26": {
@@ -14820,6 +14819,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s26.text.074",
         "s26.text.073"
       ]
     },
@@ -27800,8 +27800,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s26.text.073"
+        "recovery/cast/seina.json"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -31428,5 +31427,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2917
+  "source_turns_indexed": 2918
 }
