@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.010",
+  "cursor": "s26.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1469,8 +1469,7 @@
     "fire_daimyo_delegate_3_s25": {
       "aliases": [
         "fire daimyo delegate 3 s25",
-        "Третий представитель даймё Страны Огня",
-        "fire_daimyo_delegate_3_s25"
+        "Третий представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_3_s25",
@@ -1485,8 +1484,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_3_s25.json",
-        "s26.text.010"
+        "recovery/cast/fire_daimyo_delegate_3_s25.json"
       ]
     },
     "fire_daimyo_delegate_lead_s25": {
@@ -4259,7 +4257,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 95,
+      "mention_count": 96,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4267,13 +4265,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-28T10:51:00",
-          "excerpt": "следований — сопоставить их с настоящими двойниками пока не удалось. Би также получил результаты проверки караулов: расхождений в составе не обнаружили. **Карин Узумаки:** — Два ненормальных. Весь остров переполошили. Она рассмеялась. Наруто снова повернулся к",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.008"
         },
         {
           "at": "0011-01-28T15:20:00",
@@ -4288,12 +4279,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.010"
+        },
+        {
+          "at": "0011-01-28T15:24:00",
+          "excerpt": "сняла очки, сложила дужки и убрала их в нагрудный карман. Затем демонстративно подняла правую руку. **Карин Узумаки:** — Какая поразительная диагностическая проницательность. Наруто прыснул со смеху. Минато отвернулся, прикрывая улыбку ладонью. Карин, однако, ",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.011"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.010",
+          "seen": "s26.text.011",
           "state": "Заинтересована в исследовании полученного разведкой тела двойника."
         },
         {
@@ -4302,7 +4300,8 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.011"
       ]
     },
     "karin_move_note_s25": {
@@ -4756,7 +4755,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4764,13 +4763,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-28T10:51:00",
-          "excerpt": "сь. Преследователи оказывались позади, иногда на противоположном конце острова. С тренировочной площадки доносился громкий хохот Би. **Киллер Би:** — Вот это тренировка! Карин, стоявшая рядом с Минато, следила за перемещениями многочисленных чакровых источнико",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.008"
         },
         {
           "at": "0011-01-28T15:20:00",
@@ -4785,11 +4777,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.010"
+        },
+        {
+          "at": "0011-01-28T15:24:00",
+          "excerpt": "ой вместе со мной, а не чтобы мне потом приходилось искать его по всему континенту. Она поцеловала его в щёку. **Киллер Би:** — Голубки! Есть ответ. Тело привезут в госпиталь Кумогакуре к пяти часам. Допуск вам обоим подтвердили. Карин взяла Шики за руку и с д",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.010",
+          "seen": "s26.text.011",
           "state": "Наблюдал достижение КСМ-1 и КСМ-2 Наруто; предстоит отработка нового режима."
         },
         {
@@ -4799,7 +4798,7 @@
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s26.text.010"
+        "s26.text.011"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5596,7 +5595,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.010",
+          "seen": "s26.text.011",
           "state": "Воссоединился с половиной от Минато; добровольный КСМ-2, говорит через проявленный золотой аватар."
         },
         {
@@ -6861,7 +6860,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.010",
+          "seen": "s26.text.011",
           "state": "После переноса Курамы свободно передвигается, наблюдает за упражнениями сына.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7354,16 +7353,17 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.010",
-          "state": "Тренирует ускорение и торможение без клонов, распределяя чакру КСМ-2 по фазам движения."
+          "seen": "s26.text.011",
+          "state": "Завершил КСМ-2 после тренировок."
         },
         {
-          "state": "Тренирует ускорение и торможение без клонов, распределяя чакру КСМ-2 по фазам движения."
+          "state": "Завершил КСМ-2 после тренировок."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.011"
       ]
     },
     "neji": {
@@ -24529,7 +24529,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.010",
+        "s26.text.011",
         "s25.text.176",
         "s26.text.001",
         "s26.text.002",
@@ -24539,7 +24539,8 @@
         "s26.text.006",
         "s26.text.007",
         "s26.text.008",
-        "s26.text.009"
+        "s26.text.009",
+        "s26.text.010"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -27265,8 +27266,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s26.text.010"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -28363,7 +28363,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.010",
+          "seen": "s26.text.011",
           "state": "Намерена сегодня добиться распоряжения о сохранении материалов и сборе показаний; срок суда не решён."
         },
         {
@@ -29176,7 +29176,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 142,
+      "mention_count": 143,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29184,13 +29184,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-12-23T12:02:00",
-          "excerpt": "ня стиль я думаю ты понял, а ещё призванные существа нууууу не входят в разбирательство, призванное существо не выбирало быть призванным, а остановка атаки призванного существа нормальное явление для боя. Рука и глаз были невелированы как источники техник, пос",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.167"
         },
         {
           "at": "0011-01-20T07:46:00",
@@ -29205,6 +29198,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.009"
+        },
+        {
+          "at": "0011-01-28T15:24:00",
+          "excerpt": "ся в операционную. **Карин Узумаки:** — Если начнётся бой, я не буду лезть под удар. Но исследовать мёртвое существо в лаборатории? Шики, это моя работа. Би отошёл на несколько шагов, прислушиваясь к ответу разведывательного штаба. Над океаном постепенно собир",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.011"
         }
       ],
       "projections": [
@@ -30959,5 +30959,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2854
+  "source_turns_indexed": 2855
 }
