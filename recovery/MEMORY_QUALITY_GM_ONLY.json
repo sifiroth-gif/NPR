@@ -1,17 +1,22 @@
 {
   "current_focus": [
     "itachi",
-    "danzo",
-    "sasuke",
-    "tobirama",
-    "place:b8676a2ae8ac090b"
+    "chelovek_v_maske",
+    "gaara",
+    "hashirama",
+    "hiruzen",
+    "kisame",
+    "mifune",
+    "minato",
+    "onoki",
+    "sasuke"
   ],
-  "cursor": "s25.text.037",
+  "cursor": "s25.text.038",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4066,
+  "focus_bytes": 6399,
   "index_entities": 1180,
-  "index_source_records": 2707,
-  "indexed_cursor": "s25.text.037",
+  "index_source_records": 2708,
+  "indexed_cursor": "s25.text.038",
   "kinds": {
     "entity": 2,
     "item": 58,
@@ -19,7 +24,12 @@
     "place": 837,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "terumi_mei",
+    "tobirama",
+    "ao",
+    "ei"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -487,7 +497,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
