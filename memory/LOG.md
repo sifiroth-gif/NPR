@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.144: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), вещь `cash_1184`
 - s25.text.143: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.142: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`)
 - s25.text.141: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
@@ -61,4 +62,3 @@
 - s25.text.087: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.086: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`)
 - s25.text.085: Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`)
-- s25.text.084: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
