@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.076",
+  "cursor": "s26.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1092,6 +1092,58 @@
       ],
       "sources": [
         "s26.text.060"
+      ]
+    },
+    "cloud_lab_assistant_1": {
+      "aliases": [
+        "cloud lab assistant 1",
+        "cloud_lab_assistant_1"
+      ],
+      "facts": [],
+      "id": "cloud_lab_assistant_1",
+      "kind": "npc",
+      "label": "cloud_lab_assistant_1",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s26.text.077",
+          "state": "Представил преждевременный вывод о применимости буры, Карин потребовала исправления."
+        },
+        {
+          "state": "Представил преждевременный вывод о применимости буры, Карин потребовала исправления."
+        }
+      ],
+      "sources": [
+        "recovery/cast/cloud_lab_assistant_1.json",
+        "recovery/HOT.json",
+        "s26.text.077"
+      ]
+    },
+    "cloud_lab_assistant_2": {
+      "aliases": [
+        "cloud lab assistant 2",
+        "cloud_lab_assistant_2"
+      ],
+      "facts": [],
+      "id": "cloud_lab_assistant_2",
+      "kind": "npc",
+      "label": "cloud_lab_assistant_2",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s26.text.077",
+          "state": "Занимается препаратами в лаборатории."
+        },
+        {
+          "state": "Занимается препаратами в лаборатории."
+        }
+      ],
+      "sources": [
+        "recovery/cast/cloud_lab_assistant_2.json",
+        "recovery/HOT.json",
+        "s26.text.077"
       ]
     },
     "cloud_lab_sprayer_s26": {
@@ -4387,7 +4439,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Мугами Карин",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0011-01-28T19:21:00",
@@ -4395,13 +4447,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.034"
-        },
-        {
-          "at": "0011-02-12T16:55:00",
-          "excerpt": "гакуре. Кабинет Райкагэ **Мугами Шики:** — Ага, подожди меня немного, Карин. Верну учителя домой. **Мугами Карин:** — Хорошо, муж мой. Она явно получала удовольствие от возможности произносить эти два слова. Карин поцеловала Шики в щёку и отпустила его руку. С",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.073"
         },
         {
           "at": "0011-02-12T16:57:00",
@@ -4416,21 +4461,29 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.075"
+        },
+        {
+          "at": "0011-02-13T08:12:00",
+          "excerpt": "ыла медицинскую тетрадь. Несколько минут она просматривала собственные записи, постепенно хмурясь. **Мугами Карин:** — Чёрт. Две недели прошло, а мы до сих пор толком не знаем, как эти твари воспроизводят чужую чакру. Она постучала карандашом по странице. **Му",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.077"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.076",
-          "state": "Провела первую ночь после регистрации брака дома с мужем, приготовила завтрак, документы матери и свидетельство хранит дома."
+          "seen": "s26.text.077",
+          "state": "Вернулась к исследованиям, требует присутствия при первичном осмотре живого двойника, исправила преждевременный вывод, предложила проверяемую гипотезу физиологической маскировки."
         },
         {
-          "state": "Провела первую ночь после регистрации брака дома с мужем, приготовила завтрак, документы матери и свидетельство хранит дома."
+          "state": "Вернулась к исследованиям, требует присутствия при первичном осмотре живого двойника, исправила преждевременный вывод, предложила проверяемую гипотезу физиологической маскировки."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.077"
       ]
     },
     "karin_case_documents_s26": {
@@ -5735,16 +5788,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s26.text.076",
-          "state": "В убежище, встретила супругов, рядом за завтраком."
-        },
-        {
-          "state": "В убежище, встретила супругов, рядом за завтраком."
+          "seen": "s26.text.077",
+          "state": "Осталась в убежище, приблизилась к руке Шики."
         }
       ],
       "sources": [
         "recovery/cast/koyuki.json",
-        "recovery/HOT.json"
+        "s26.text.077"
       ]
     },
     "kurama": {
@@ -12415,6 +12465,25 @@
       "projections": [],
       "sources": [
         "s10.text.045"
+      ]
+    },
+    "place:427c46160148e49e": {
+      "aliases": [
+        "place:427c46160148e49e",
+        "Кумогакуре, госпиталь, лаборатория Карин",
+        "Кумогакуре",
+        "госпиталь",
+        "лаборатория Карин"
+      ],
+      "facts": [],
+      "id": "place:427c46160148e49e",
+      "kind": "place",
+      "label": "Кумогакуре, госпиталь, лаборатория Карин",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s26.text.077"
       ]
     },
     "place:42986100c1be9d8a": {
@@ -23235,7 +23304,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.076",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -23258,7 +23326,8 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091"
+        "s22.text.091",
+        "s22.text.092"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -28631,7 +28700,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 349,
+      "mention_count": 350,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -28639,13 +28708,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-12-02T07:35:00",
-          "excerpt": "дэ — его внучка. Поговорю со всеми троими лично. До скорой связи, господин Мугами. Коммуникатор затих. Сирамэ приблизилась к Шики, пока остальные направлялись к выходу. **Сирамэ:** — Я присмотрю за убежищем. Сегодня также навещу Орочимару и узнаю о твоём заказ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.107"
         },
         {
           "at": "0011-01-28T19:14:00",
@@ -28660,25 +28722,27 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.075"
+        },
+        {
+          "at": "0011-02-13T08:12:00",
+          "excerpt": "вании с самого начала. Коюки подползла к Шики и устроилась возле его руки, подставив голову под ладонь. Сирамэ наблюдала за сборами с противоположной стороны гостиной. На боку большой белой змеи виднелся старый тонкий рубец. **Сирамэ:** — Надолго уходите? **Му",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.077"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s26.text.076",
-          "state": "В убежище, поздравила супругов.",
+          "seen": "s26.text.077",
+          "state": "Предупредила о намерении посетить западные гнёзда; пока не подтверждено, что ушла.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "В убежище, поздравила супругов.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json"
+        "s26.text.077"
       ]
     },
     "shiranami": {
@@ -30678,7 +30742,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 364,
+      "mention_count": 365,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30686,13 +30750,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0011-01-28T20:44:00",
-          "excerpt": "егистрировать наш брак до войны. А после устроить настоящий праздник. Пригласить друзей, родителей, Сэйну… Даже Коюки, если она пообещает не пугать гостей. Акихиро вопросительно посмотрел на жену, но та лишь пожала плечами. Нао открыла старый семейный альбом. ",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.055"
         },
         {
           "at": "0011-01-28T20:46:00",
@@ -30707,6 +30764,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.075"
+        },
+        {
+          "at": "0011-02-13T08:12:00",
+          "excerpt": "ай. Если разведчики найдут живого двойника, я хочу присутствовать при его обследовании с самого начала. Коюки подползла к Шики и устроилась возле его руки, подставив голову под ладонь. Сирамэ наблюдала за сборами с противоположной стороны гостиной. На боку бол",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.077"
         }
       ],
       "projections": [
@@ -31436,5 +31500,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2919
+  "source_turns_indexed": 2920
 }
