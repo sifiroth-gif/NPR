@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.014: Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`)
 - s26.text.013: Карин Узумаки (`npc/karin`), Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
 - s26.text.012: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s26.text.011: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`)
@@ -61,4 +62,3 @@
 - s25.text.133: Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.132: Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
 - s25.text.131: Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`)
-- s25.text.130: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
