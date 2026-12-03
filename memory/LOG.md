@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.006: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s26.text.005: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s26.text.004: Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), вещь `alliance_intel_mimics_s25`
 - s26.text.003: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`)
@@ -61,4 +62,3 @@
 - s25.text.125: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
 - s25.text.124: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.123: Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
-- s25.text.122: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Шизунэ (`npc/shizune`), поправки игрока: 1
