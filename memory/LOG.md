@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.019: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
+- s26.text.018: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
 - s26.text.017: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`, вещь `cloud_floor_cleaner_s26`
 - s26.text.016: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`
 - s26.text.015: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
@@ -60,5 +62,3 @@
 - s25.text.138: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.137: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.136: Мифунэ (`npc/mifune`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Наруто Узумаки (`npc/naruto`)
-- s25.text.135: Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), вещь `cash_1184`
-- s25.text.134: Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
