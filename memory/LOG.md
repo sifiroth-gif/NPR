@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.057: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.056: Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
 - s26.text.055: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s26.text.054: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.053: Глава Кусагакуре (`npc/kusa_head`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Карин Узумаки (`npc/karin`)
@@ -60,5 +62,3 @@
 - s25.text.176: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), поправки игрока: 2
 - s25.text.175: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), Мифунэ (`npc/mifune`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
 - s25.text.174: поправки игрока: 3
-- s25.text.173: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Шизунэ (`npc/shizune`)
-- s25.text.172: Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
