@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.003",
+  "cursor": "s26.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -263,13 +263,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "minato",
           "since": "s25.text.176",
-          "turn": "s26.text.001"
+          "turn": "s26.text.004"
         }
       ],
       "sources": [
-        "s26.text.001"
+        "s26.text.004"
       ]
     },
     "ao": {
@@ -4291,17 +4291,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.003",
-          "state": "Голова на груди Шики, руки на боках. Признала, что волнуется."
+          "seen": "s26.text.004",
+          "state": "Спросила куда идти. Остаётся на площадке."
         },
         {
-          "state": "Голова на груди Шики, руки на боках. Признала, что волнуется."
+          "state": "Спросила куда идти. Остаётся на площадке."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.003"
+        "s26.text.004"
       ]
     },
     "karin_move_note_s25": {
@@ -4754,7 +4754,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4762,13 +4762,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-05T18:30:00",
-          "excerpt": "ределялась, сохраняя устойчивость внутренних контуров. Наруто создал теневого клона. Оба одновременно сформировали Расэнган. **Киллер Би:** — А теперь остановись! Клон исчез. Расэнган рассеялся, а красноватая оболочка постепенно втянулась обратно. Наруто тяжел",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.175"
         },
         {
           "at": "0011-01-20T07:40:00",
@@ -4783,11 +4776,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.002"
+        },
+        {
+          "at": "0011-01-20T18:10:00",
+          "excerpt": "ман Минато, где лежит лист. **Наруто Удзумаки:** — А если они уже здесь? На острове. Би хмыкает. Коротко. **Киллер Би:** — Тогда мы их найдём. Не надо ехать далеко. Вечер ложится на площадку без ветра. Море тихое, волны низкие. Минато уходит к жилым помещениям",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Встал, указал на риск, что свидетели уже могут быть подменены."
         },
         {
@@ -6820,7 +6820,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 116,
+      "mention_count": 117,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6828,13 +6828,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0011-01-20T07:40:00",
-          "excerpt": "нужно увидеть их. Я не могу говорить наугад, даже зная устройство техники. Минато задумчиво кивнул. **Минато Намикадзе:** — Согласен. Не будем строить стратегию на непроверенном предположении. Тогда подготовим обычные способы запечатывания, а при первом столкн",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.176"
         },
         {
           "at": "0011-01-20T07:45:00",
@@ -6849,26 +6842,33 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.003"
+        },
+        {
+          "at": "0011-01-20T18:10:00",
+          "excerpt": "те, волосы прилипли к вискам. Она смотрит на Минато, потом на Шики. **Карин:** — Куда? Минато кивает. **Минато Намикадзе:** — Пока никуда. Я связался с разведкой. Ответ придёт к вечеру. Если будут места — скажу. Если нет — тоже скажу. Наруто подходит ближе. Сы",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.004"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.003",
-          "state": "Взял на себя уточнение данных донесения, обещал ясность к вечеру.",
+          "seen": "s26.text.004",
+          "state": "Получил лист, связался с разведкой, ждёт ответа к вечеру.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Взял на себя уточнение данных донесения, обещал ясность к вечеру.",
+          "state": "Получил лист, связался с разведкой, ждёт ответа к вечеру.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s26.text.003"
+        "s26.text.004"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7348,7 +7348,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Управляет добровольным красным покровом хвостатого до двух хвостов, распределяет чакру по конечностям, держит концентрацию в учебном бою. Курама самостоятельно ограничивает поток. Полный совместный режим не освоен."
         },
         {
@@ -24523,10 +24523,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.003",
+        "s26.text.004",
         "s25.text.176",
         "s26.text.001",
-        "s26.text.002"
+        "s26.text.002",
+        "s26.text.003"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -30934,12 +30935,12 @@
     },
     {
       "from": "alliance_intel_mimics_s25",
-      "source": "s26.text.001",
+      "source": "s26.text.004",
       "status": "projected",
-      "to": "shiki",
+      "to": "minato",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2847
+  "source_turns_indexed": 2848
 }
