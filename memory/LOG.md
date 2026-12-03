@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.097: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), Карин Узумаки (`npc/karin`), поправки игрока: 1
+- s25.text.096: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), Карин Узумаки (`npc/karin`), поправки игрока: 1
+- s25.text.095: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Какаши Хатакэ (`npc/kakashi`), Шизунэ (`npc/shizune`), вещь `karin_travel_medical_study_set_s25`, поправки игрока: 1
 - s25.text.094: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`)
 - s25.text.093: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.092: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
@@ -59,6 +62,3 @@
 - s25.text.040: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), план сюжета, бой
 - s25.text.039: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), план сюжета, бой
 - s25.text.038: Данзо Шимура (`npc/danzo`), Тобирама Сенджу (`npc/tobirama`), Саске Учиха (`npc/sasuke`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Хаширама Сенджу (`npc/hashirama`), Человек в маске (`npc/chelovek_v_maske`), Мифунэ (`npc/mifune`), вещь `danzo_severed_arm_s25`, план сюжета
-- s25.text.037: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), вещь `danzo_severed_arm_s25`, план сюжета, бой
-- s25.text.036: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), план сюжета, бой
-- s25.text.035: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), вещь `danzo_severed_arm_s25`, план сюжета, бой
