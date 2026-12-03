@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.004: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`)
 - s26.text.003: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Шизунэ (`npc/shizune`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`)
 - s26.text.002: Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
 - s26.text.001: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Цунадэ (`npc/tsunade`)
@@ -61,4 +62,3 @@
 - s25.text.123: Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
 - s25.text.122: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s25.text.121: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Хината Хьюга (`npc/hinata`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`), поправки игрока: 1
-- s25.text.120: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`)

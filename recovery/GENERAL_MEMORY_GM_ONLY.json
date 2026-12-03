@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.003",
+  "cursor": "s26.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1381,17 +1381,10 @@
           "state": "Получил согласие Шики на уведомления о перемещениях; передал распоряжения сопровождению, остался в Облаке.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
-        },
-        {
-          "fears": "Новая потеря близких, предательство союзника.",
-          "role": "Руководитель Кумогакуре",
-          "state": "Получил согласие Шики на уведомления о перемещениях; передал распоряжения сопровождению, остался в Облаке.",
-          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "recovery/HOT.json"
+        "recovery/cast/ei.json"
       ]
     },
     "endo_hajime": {
@@ -3747,8 +3740,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s26.text.003"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4152,8 +4144,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s26.text.003"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -4266,7 +4257,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 89,
+      "mention_count": 90,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4274,13 +4265,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-12-03T11:41:00",
-          "excerpt": "ние, тут же расслабилась. Она отложила тетрадь на плоский камень и накрыла руки Шики своими ладонями. **Карин Узумаки:** — М-м… А это входит в программу медицинской подготовки? Она тихонько засмеялась и откинула голову ему на плечо. Красные волосы пахли дорожн",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.124"
         },
         {
           "at": "0011-01-20T07:43:00",
@@ -4295,12 +4279,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.003"
+        },
+        {
+          "at": "0011-01-20T07:53:00",
+          "excerpt": "сь понять, что именно они воспринимают с закрытыми глазами. Наконец Карин тихо заговорила, не открывая своих. **Карин Узумаки:** — В пределах моей чувствительности всё привычно. Но я ведь не знаю, какую именно чакру должна искать… **Ход Шики.** Шики расширил с",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.004"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Спросила о точности подражания и проверке сенсорами, открыла тетрадь."
         },
         {
@@ -4310,7 +4301,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.003"
+        "s26.text.004"
       ]
     },
     "karin_move_note_s25": {
@@ -4764,7 +4755,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4772,13 +4763,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-20T07:40:00",
-          "excerpt": "ка. Он свернул карту, оставив на столе несколько донесений о формировании объединённых подразделений. **Киллер Би:** — Главное, чтобы этот противник не оказался кем-нибудь вроде старика Мадары. Минато усмехнулся, но ничего не ответил. За стеной послышались шаг",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.176"
         },
         {
           "at": "0011-01-20T07:44:00",
@@ -4793,11 +4777,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.003"
+        },
+        {
+          "at": "0011-01-20T07:53:00",
+          "excerpt": "пределами. Би заметил неподвижность Шики и жестом остановил Наруто, собиравшегося что-то спросить. **Киллер Би:** — Погоди. Дай ему закончить. Карин тихо опустилась на землю рядом. Она тоже закрыла глаза, подключив собственную сенсорику. По мере расширения обл",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Передал предложение Шики Райкагэ через коммуникатор."
         },
         {
@@ -4807,7 +4798,7 @@
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s26.text.003"
+        "s26.text.004"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6704,14 +6695,15 @@
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.175",
+          "seen": "s26.text.004",
           "state": "Разочарован оправданием по гендзюцу, уважает независимость коллегии; не намерен передавать Данзо администрации Листа, согласует участие в суде Огня.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json"
+        "recovery/cast/mifune.json",
+        "s26.text.004"
       ]
     },
     "minagi_zen": {
@@ -6865,7 +6857,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Предложил передать письменные показания о лично виденных действиях Данзо.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6878,8 +6870,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s26.text.003"
+        "recovery/HOT.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7359,7 +7350,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.003",
+          "seen": "s26.text.004",
           "state": "Покров хвостатого снят после остановки учебного боя; раздражение предплечий."
         },
         {
@@ -7369,7 +7360,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s26.text.003"
+        "s26.text.004"
       ]
     },
     "neji": {
@@ -24535,10 +24526,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.003",
+        "s26.text.004",
         "s25.text.176",
         "s26.text.001",
-        "s26.text.002"
+        "s26.text.002",
+        "s26.text.003"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -27264,8 +27256,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s26.text.003"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -28364,15 +28355,10 @@
         {
           "seen": "s26.text.003",
           "state": "Намерена сегодня добиться распоряжения о сохранении материалов и сборе показаний; срок суда не решён."
-        },
-        {
-          "state": "Намерена сегодня добиться распоряжения о сохранении материалов и сборе показаний; срок суда не решён."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s26.text.003"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -30959,5 +30945,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2847
+  "source_turns_indexed": 2848
 }
