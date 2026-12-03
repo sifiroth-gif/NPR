@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.167: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Председатель суда (`npc/predsedatel_suda`)
 - s25.text.166: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s25.text.165: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Данзо Шимура (`npc/danzo`), Киллер Би (`npc/killer_b`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), вещь `turtle_island_return_mark_s25`
 - s25.text.164: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`), Шизунэ (`npc/shizune`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.110: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
 - s25.text.109: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Хината Хьюга (`npc/hinata`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.108: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
-- s25.text.107: Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
