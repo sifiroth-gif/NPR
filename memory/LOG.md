@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.066: Карин Узумаки (`npc/karin`)
 - s25.text.065: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), вещь `minato_hiraishin_kunai_s25`
 - s25.text.064: Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), Гаара (`npc/gaara`), Эй (`npc/ei`), Тэруми Мэй (`npc/terumi_mei`), Сирамэ (`npc/shirame`), вещь `gaara_hiraishin_coin_s25`, вещь `terumi_mei_hiraishin_coin_s25`, вещь `onoki_hiraishin_coin_s25`, вещь `ei_hiraishin_coin_s25`, вещь `minato_hiraishin_kunai_s25`, план сюжета
 - s25.text.063: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), вещь `minato_hiraishin_kunai_s25`, план сюжета
@@ -61,4 +62,3 @@
 - s25.text.009: Мифунэ (`npc/mifune`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), вещь `iron_kagero_friendship_agreement`, план сюжета
 - s25.text.008: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.007: Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Глава Кусагакуре (`npc/kusa_head`), план сюжета
-- s25.text.006: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), план сюжета

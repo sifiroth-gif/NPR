@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.065",
+  "cursor": "s25.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4347,17 +4347,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.065",
-          "state": "Занималась медициной, встретила Шики объятиями, заметила след повреждения плеча и спросила о ране."
+          "seen": "s25.text.066",
+          "state": "Увидела восстановление плеча, ответила на объятие поцелуем, пригласила Шики внутрь и готова выслушать его."
         },
         {
-          "state": "Занималась медициной, встретила Шики объятиями, заметила след повреждения плеча и спросила о ране."
+          "state": "Увидела восстановление плеча, ответила на объятие поцелуем, пригласила Шики внутрь и готова выслушать его."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.065"
+        "s25.text.066"
       ]
     },
     "kase": {
@@ -24055,8 +24055,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.065",
-        "s24.text.135"
+        "s25.text.066",
+        "s24.text.135",
+        "s25.text.065"
       ]
     },
     "place:ee5520147d5f3836": {
@@ -26669,8 +26670,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s25.text.065"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -27721,8 +27721,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s25.text.065"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -30479,5 +30478,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2735
+  "source_turns_indexed": 2736
 }
