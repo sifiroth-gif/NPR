@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.079: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.078: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.077: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s25.text.076: Сирамэ (`npc/shirame`), вещь `cash_1184`, вещь `shiki_living_safe_s21`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.022: Данзо Шимура (`npc/danzo`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), Ооноки (`npc/onoki`), план сюжета, поправки игрока: 1
 - s25.text.021: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), Гаара (`npc/gaara`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.020: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
-- s25.text.019: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
