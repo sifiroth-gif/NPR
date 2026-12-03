@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.156: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s25.text.155: Эй (`npc/ei`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
 - s25.text.154: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Эй (`npc/ei`), Киллер Би (`npc/killer_b`), вещь `cash_1184`, вещь `karin_return_coin_s25`
 - s25.text.153: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
@@ -61,4 +62,3 @@
 - s25.text.099: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s25.text.098: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Кирисава Сэйна (`npc/seina`), поправки игрока: 1
 - s25.text.097: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), Карин Узумаки (`npc/karin`), поправки игрока: 1
-- s25.text.096: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), Карин Узумаки (`npc/karin`), поправки игрока: 1
