@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.021: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), Гаара (`npc/gaara`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.020: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
 - s25.text.019: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
 - s25.text.018: Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_kakashi_coin_s19`, план сюжета
@@ -61,4 +62,3 @@
 - s24.text.107: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.106: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.105: Глава Кусагакуре (`npc/kusa_head`), план сюжета
-- s24.text.104: Глава Кусагакуре (`npc/kusa_head`), план сюжета
