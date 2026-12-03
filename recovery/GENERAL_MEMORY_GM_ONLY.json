@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.005",
+  "cursor": "s26.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1469,7 +1469,8 @@
     "fire_daimyo_delegate_3_s25": {
       "aliases": [
         "fire daimyo delegate 3 s25",
-        "Третий представитель даймё Страны Огня"
+        "Третий представитель даймё Страны Огня",
+        "fire_daimyo_delegate_3_s25"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_3_s25",
@@ -1479,12 +1480,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s25.text.175",
+          "seen": "s26.text.006",
           "state": "Уточнил, понимает ли Итачи риск обвинения."
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_3_s25.json"
+        "recovery/cast/fire_daimyo_delegate_3_s25.json",
+        "s26.text.006"
       ]
     },
     "fire_daimyo_delegate_lead_s25": {
@@ -4291,7 +4293,7 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.005",
+          "seen": "s26.text.006",
           "state": "Спросила о точности подражания и проверке сенсорами, открыла тетрадь."
         },
         {
@@ -4300,8 +4302,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s26.text.005"
+        "recovery/HOT.json"
       ]
     },
     "karin_move_note_s25": {
@@ -4755,7 +4756,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4763,13 +4764,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-20T07:46:00",
-          "excerpt": "хмурился. Затем протянул донесение посыльному, указав пальцем на пустое поле под последним абзацем. **Киллер Би:** — А описание где? Рост, морда, цвет кожи? Хоть что-нибудь? **Шиноби Облака:** — Пока имеются только свидетельства о двойниках. Захваченных особей",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.003"
         },
         {
           "at": "0011-01-20T07:53:00",
@@ -4784,11 +4778,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.005"
+        },
+        {
+          "at": "0011-01-20T09:50:00",
+          "excerpt": "on> ### Черепаший остров **Мугами Шики:** — Нет. Би удовлетворённо кивнул и поправил тёмные очки. **Киллер Би:** — Уже лучше. Мои ребята ещё проверяют караулы. Закончат — доложат. Карин отложила учебник, заложив страницу полоской бумаги, и подвинулась на скамь",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.005",
+          "seen": "s26.text.006",
           "state": "Передал предложение Шики Райкагэ через коммуникатор."
         },
         {
@@ -4798,7 +4799,7 @@
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s26.text.005"
+        "s26.text.006"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6822,7 +6823,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 117,
+      "mention_count": 118,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6830,13 +6831,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0011-01-20T07:43:00",
-          "excerpt": "нную их столкновением. **Наруто Узумаки:** — Так ведь и обычное превращение можно использовать для этого! **Минато Намикадзе:** — Именно. Пока мы не знаем, с какой техникой имеем дело. За пределами площадки, на извилистой тропе среди корней, двое часовых Облак",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.001"
         },
         {
           "at": "0011-01-20T07:44:00",
@@ -6851,25 +6845,33 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.003"
+        },
+        {
+          "at": "0011-01-20T09:50:00",
+          "excerpt": "ржа один из свитков за деревянную рукоять. Он дождался окончания очередной серии ударов и обратился к Шики. **Минато Намикадзе:** — Я занялся средствами обездвиживания и запечатывания противников, которых невозможно убить обычным способом. Если Эдо Тэнсэй дейс",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.006"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.005",
-          "state": "Предложил передать письменные показания о лично виденных действиях Данзо.",
+          "seen": "s26.text.006",
+          "state": "Работает над упрощённой формулой обездвиживания и запечатывания, показал Шики черновик.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Предложил передать письменные показания о лично виденных действиях Данзо.",
+          "state": "Работает над упрощённой формулой обездвиживания и запечатывания, показал Шики черновик.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.006"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7349,16 +7351,17 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.005",
-          "state": "Покров хвостатого снят после остановки учебного боя; раздражение предплечий."
+          "seen": "s26.text.006",
+          "state": "Тренирует добровольное локальное усиление рук в движении; краткая неоднородность покрова около локтя."
         },
         {
-          "state": "Покров хвостатого снят после остановки учебного боя; раздражение предплечий."
+          "state": "Тренирует добровольное локальное усиление рук в движении; краткая неоднородность покрова около локтя."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.006"
       ]
     },
     "neji": {
@@ -24524,12 +24527,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.005",
+        "s26.text.006",
         "s25.text.176",
         "s26.text.001",
         "s26.text.002",
         "s26.text.003",
-        "s26.text.004"
+        "s26.text.004",
+        "s26.text.005"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -27403,12 +27407,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.098",
+          "seen": "s26.text.006",
           "state": "Подготовила материалы, подала сигнал в 22:12, передала комплект Шики, посоветовала поддерживать самостоятельность клинических решений Карин."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "s26.text.006"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -28249,14 +28254,15 @@
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s25.text.117",
+          "seen": "s26.text.006",
           "state": "Осталась в убежище, предложила присматривать за ним и посетить Орочимару по вопросу заказа.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "s26.text.006"
       ]
     },
     "shiranami": {
@@ -30944,5 +30950,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2849
+  "source_turns_indexed": 2850
 }
