@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.048: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Кисамэ Хошигаки (`npc/kisame`), вещь `iron_north_watchtower_photo_s25`, план сюжета
+- s25.text.047: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), Итачи Учиха (`npc/itachi`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), план сюжета
 - s25.text.046: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Ао (`npc/ao`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), вещь `alliance_comms_prototype_s25`, план сюжета
 - s25.text.045: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Мифунэ (`npc/mifune`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Хаширама Сенджу (`npc/hashirama`), Гаара (`npc/gaara`), план сюжета
 - s25.text.044: Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Ао (`npc/ao`), Минато Намикадзе (`npc/minato`), Эй (`npc/ei`), Тэруми Мэй (`npc/terumi_mei`), Итачи Учиха (`npc/itachi`), Гаара (`npc/gaara`), план сюжета
@@ -60,5 +62,3 @@
 - s24.text.134: Карин Узумаки (`npc/karin`)
 - s24.text.133: Карин Узумаки (`npc/karin`)
 - s24.text.132: Карин Узумаки (`npc/karin`)
-- s24.text.131: Карин Узумаки (`npc/karin`)
-- s24.text.130: Хирузен Сарутоби (`npc/hiruzen`), Карин Узумаки (`npc/karin`)

@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.046`
+# Карта мира NPR · на ходе `s25.text.048`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -9,16 +9,16 @@
 - Ао — Мужчина средних лет, короткие синие волосы, повязка на прав… · `npc/ao` · в сцене
 - Гаара — генин, участник (на 1283, экзамен) · `npc/gaara` · в сцене
 - Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune` · в сцене
+- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
 - Ооноки — Руководитель Ивагакуре · `npc/onoki` · в сцене
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
-- Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen` · в сцене
-- Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
+- Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen`
+- Эй — Руководитель Кумогакуре · `npc/ei`
 - Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
-- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
@@ -330,7 +330,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (190)
+## Вещи (191)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -371,6 +371,7 @@
 - `inquiry_contact_token` · `items/inquiry_contact_token`
 - `iron_kagero_friendship_agreement` · `items/iron_kagero_friendship_agreement`
 - `iron_kagero_friendship_copy` · `items/iron_kagero_friendship_copy`
+- `iron_north_watchtower_photo_s25` · `items/iron_north_watchtower_photo_s25`
 - `itachi_akatsuki_cloak_s20` · `items/itachi_akatsuki_cloak_s20`
 - `itachi_akatsuki_ring_s20` · `items/itachi_akatsuki_ring_s20`
 - `itachi_hiraishin_coin` · `items/itachi_hiraishin_coin`
