@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.144",
+  "cursor": "s25.text.145",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3771,12 +3771,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.140",
+          "seen": "s25.text.145",
           "state": "Попрощался с Наруто и Шики, направился в Коноху к Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s25.text.145"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4348,17 +4349,13 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.144",
-          "state": "Отдохнула в гостиницах, продолжает вечерние занятия, остановилась после сигнала Мифунэ."
-        },
-        {
-          "state": "Отдохнула в гостиницах, продолжает вечерние занятия, остановилась после сигнала Мифунэ."
+          "seen": "s25.text.145",
+          "state": "Получила монету Хирайшина, идёт с Минато и Наруто в Облако, согласилась спросить Эя о призыве Коюки, если Шики не успеет."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s25.text.144"
+        "s25.text.145"
       ]
     },
     "karin_move_note_s25": {
@@ -4380,6 +4377,28 @@
       ],
       "sources": [
         "s25.text.071"
+      ]
+    },
+    "karin_return_coin_s25": {
+      "aliases": [
+        "karin return coin s25",
+        "Монета Карин с физической меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "karin_return_coin_s25",
+      "kind": "item",
+      "label": "Монета Карин с физической меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "karin",
+          "since": "s25.text.145",
+          "turn": "s25.text.145"
+        }
+      ],
+      "sources": [
+        "s25.text.145"
       ]
     },
     "karin_travel_medical_study_set_s25": {
@@ -5980,27 +5999,6 @@
         "recovery/cast/kusa_leader.json"
       ]
     },
-    "kusa_shiki_nonaggression_copy": {
-      "aliases": [
-        "kusa shiki nonaggression copy",
-        "Экземпляр соглашения Кусагакуре и Мугами Шики"
-      ],
-      "facts": [],
-      "id": "kusa_shiki_nonaggression_copy",
-      "kind": "item",
-      "label": "Экземпляр соглашения Кусагакуре и Мугами Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s15.text.107"
-        }
-      ],
-      "sources": [
-        "s15.text.107"
-      ]
-    },
     "leaf_detachment_leader_s23": {
       "aliases": [
         "leaf detachment leader s23",
@@ -6710,7 +6708,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6718,13 +6716,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-06T18:29:00",
-          "excerpt": "известить Цунадэ. Я ей сам наберу. За пять дней, думаю, она пришла в форму, достаточную для работы. **Мифунэ:** — Договорились. Уведомлю вас сразу после прибытия делегации. После завершения разговора Шики связался с Какаши и попросил организовать разговор с Пя",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.136"
         },
         {
           "at": "0010-12-07T18:40:00",
@@ -6739,28 +6730,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.144"
+        },
+        {
+          "at": "0010-12-09T15:14:00",
+          "excerpt": "первым поворотом. Среди окружающих человеческих сигнатур не обнаруживалось признаков непосредственной угрозы. Мифунэ всё ещё оставался на связи. **Мифунэ:** — Подготовлю помещение для переговоров. Прибытие госпожи Цунадэ существенно упростит решение вопроса о ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.145"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.144",
-          "state": "Подал сигнал меткой Хирайшина после прибытия делегации, сообщил о документах временных полномочий Цунадэ и предложил переговоры сегодня.",
+          "seen": "s25.text.145",
+          "state": "Готовит помещение для переговоров, ожидает Шики и Цунадэ.",
           "voice": "Сдержанный, прямой, формальный.",
-          "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
-        },
-        {
-          "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
-          "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Подал сигнал меткой Хирайшина после прибытия делегации, сообщил о документах временных полномочий Цунадэ и предложил переговоры сегодня.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
-        "recovery/HOT.json",
-        "s25.text.144"
+        "s25.text.145"
       ]
     },
     "mifune_communicator_s25": {
@@ -6923,7 +6914,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 109,
+      "mention_count": 110,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6931,13 +6922,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-12-06T18:54:00",
-          "excerpt": "ть ужин. Он посмотрел на обнявшуюся пару, достал из дорожной сумки запасное одеяло и протянул его Карин. **Минато Намикадзе:** — Возьмите. Ночью обещает быть холоднее. Карин поблагодарила его и укрыла им себя и Шики. Огонь освещал старые деревянные колонны свя",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.139"
         },
         {
           "at": "0010-12-07T07:25:00",
@@ -6952,26 +6936,27 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.144"
+        },
+        {
+          "at": "0010-12-09T15:14:00",
+          "excerpt": "рел направление дальнейшего пути: дорога уходила вверх, к узкому проходу между двумя скальными массивами. **Минато Намикадзе:** — Хорошо. Продолжим путь. Если возникнут сложности у ворот, свяжемся с тобой. Карин ещё раз коснулась кармана с монетой, после чего ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.145"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.144",
-          "state": "Прекратил упражнения Наруто возле постов Облака; предложил дождаться Шики у места отдыха.",
+          "seen": "s25.text.145",
+          "state": "Продолжил путь с Карин и Наруто к Кумогакуре, готов связаться с Шики при затруднениях.",
           "voice": "Сдержанная, ясная, внимательная речь.",
-          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
-        },
-        {
-          "fears": "Угроза сыну и деревне.",
-          "state": "Прекратил упражнения Наруто возле постов Облака; предложил дождаться Шики у места отдыха.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s25.text.144"
+        "s25.text.145"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7451,17 +7436,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.144",
-          "state": "Готовится к встрече с Би; упражнения возле постов прекращены."
-        },
-        {
-          "state": "Готовится к встрече с Би; упражнения возле постов прекращены."
+          "seen": "s25.text.145",
+          "state": "Рад возможной встрече с Коюки, продолжил путь с Минато и Карин."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s25.text.144"
+        "s25.text.145"
       ]
     },
     "neji": {
@@ -12646,6 +12627,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.145",
         "s25.text.144"
       ]
     },
@@ -28115,7 +28097,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 104,
+      "mention_count": 105,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -28123,13 +28105,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-12-06T18:47:00",
-          "excerpt": "нов… И клетки моего деда. Проклятый старик. Послышался стук по деревянной поверхности, вслед за которым Шизунэ потребовала, чтобы Цунадэ успокоилась. Шики продолжил рассказ. Объяснил условия сотрудничества Кагэро с формирующимся Союзом шиноби, назначение Гаары",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.137"
         },
         {
           "at": "0010-12-06T18:52:00",
@@ -28144,17 +28119,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.143"
+        },
+        {
+          "at": "0010-12-09T15:14:00",
+          "excerpt": "ой. **Цунадэ:** — Уже прибыли? Отлично. Документы у меня готовы. Послышался шум отодвигаемого кресла, затем голос Шизунэ, уточнявшей, все ли бумаги госпожа Хокагэ взяла с собой. **Цунадэ:** — Я в своём кабинете. Метка здесь. Шизунэ тоже готова сопровождать мен",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.145"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.144",
-          "state": "По сообщению Цунадэ разрешила возвращение к работе, выписка запланирована на 8 декабря."
+          "seen": "s25.text.145",
+          "state": "Подготовилась сопровождать Цунадэ в Железо."
+        },
+        {
+          "state": "Подготовилась сопровождать Цунадэ в Железо."
         }
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "s25.text.144"
+        "recovery/HOT.json",
+        "s25.text.145"
       ]
     },
     "shrine_dweller_s20": {
@@ -29638,7 +29624,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 232,
+      "mention_count": 233,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -29646,13 +29632,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-12-06T18:52:00",
-          "excerpt": "Это решать не мне а шизунэ. До встречи ещё есть время, будет видно тогда. (Мастеру: это же Цунадэ, она быстро восстанавливается и сама медик) <text color=\"secondary\" size=\"xs\">Понедельник, 6 декабря 1287 года · 18:52</text> ### Северная дорога к Стране Молнии ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.138"
         },
         {
           "at": "0010-12-07T18:40:00",
@@ -29667,17 +29646,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.144"
+        },
+        {
+          "at": "0010-12-09T15:14:00",
+          "excerpt": "грозы. Мифунэ всё ещё оставался на связи. **Мифунэ:** — Подготовлю помещение для переговоров. Прибытие госпожи Цунадэ существенно упростит решение вопроса о представительстве Листа. После разговора с самураем Шики установил связь с Конохой. **Цунадэ:** — Уже п",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.145"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.144",
-          "state": "Получила согласие Шики на перевозку; 8 декабря сообщила о выписке и возвращении в резиденцию Хокагэ."
+          "seen": "s25.text.145",
+          "state": "В кабинете Хокагэ, документы готовы, физическая метка здесь; просит взять Шизунэ."
+        },
+        {
+          "state": "В кабинете Хокагэ, документы готовы, физическая метка здесь; просит взять Шизунэ."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "s25.text.144"
+        "recovery/HOT.json",
+        "s25.text.145"
       ]
     },
     "ubbo_sathla": {
@@ -30053,7 +30043,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 346,
+      "mention_count": 347,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30061,13 +30051,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-02T06:49:00",
-          "excerpt": "онников мы не сможем, если об этом узнают в самой Конохе. За столом повисла тишина. Карин медленно поправила очки. Коюки, не понимая всех тонкостей человеческой политики, устроилась возле Сирамэ и наблюдала за собравшимися. **Мифунэ:** — Скажите, господин Муга",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.105"
         },
         {
           "at": "0010-12-02T06:51:00",
@@ -30082,6 +30065,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.107"
+        },
+        {
+          "at": "0010-12-09T15:14:00",
+          "excerpt": "росите у Райкагэ: моя змея хочет посмотреть на остров, можно ли её туда призвать? **Карин Удзумаки:** — Коюки? Конечно, спрошу. Она убрала монету во внутренний карман, застегнула его и поцеловала Шики. **Наруто Удзумаки:** — О, так Коюки тоже может приехать? З",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.145"
         }
       ],
       "projections": [
@@ -30389,13 +30379,6 @@
     }
   },
   "links": [
-    {
-      "from": "kusa_shiki_nonaggression_copy",
-      "source": "s15.text.107",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "gamamaru_nemera_dream_scroll",
       "source": "s16.text.003",
@@ -30808,8 +30791,15 @@
       "status": "projected",
       "to": "karin",
       "type": "held_by"
+    },
+    {
+      "from": "karin_return_coin_s25",
+      "source": "s25.text.145",
+      "status": "projected",
+      "to": "karin",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2814
+  "source_turns_indexed": 2815
 }

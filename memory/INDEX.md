@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.144`
+# Карта мира NPR · на ходе `s25.text.145`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,15 +6,15 @@
 - места · `places/INDEX` (451) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (317)
-- Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin` · в сцене
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
-- Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune` · в сцене
-- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
-- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
-- Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune`
+- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
+- Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune` · в сцене
+- Джирайя —  · `npc/jiraiya`
+- Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
+- Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
+- Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
-- Джирайя —  · `npc/jiraiya`
 - Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
 - Хината Хьюга (Хината) — генин, участница (на 1283, экзамен) · `npc/hinata`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
@@ -331,7 +331,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (199)
+## Вещи (200)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -399,6 +399,7 @@
 - `kakuzu_money_s15` · `items/kakuzu_money_s15`
 - `karin_mother_transfer_request_s22` · `items/karin_mother_transfer_request_s22`
 - `karin_move_note_s25` · `items/karin_move_note_s25`
+- `karin_return_coin_s25` · `items/karin_return_coin_s25`
 - `karin_travel_medical_study_set_s25` · `items/karin_travel_medical_study_set_s25`
 - `kassogtha_archive_s23` · `items/kassogtha_archive_s23`
 - `keiji_field_report` · `items/keiji_field_report`
