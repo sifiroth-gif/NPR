@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.164`
+# Карта мира NPR · на ходе `s25.text.165`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,22 +6,23 @@
 - места · `places/INDEX` (455) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (321)
+- Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
 - Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin` · в сцене
-- Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier` · в сцене
-- Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune` · в сцене
+- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
 - Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
+- Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
+- Старший представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_lead_s25`
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Наруто Узумаки (Наруто) — генин, участник (на 1283, экзамен) · `npc/naruto`
+- Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune`
 - Второй представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_2_s25`
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
 - Третий представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_3_s25`
 - Джирайя —  · `npc/jiraiya`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
-- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
 - Эй — Руководитель Кумогакуре · `npc/ei`
-- Старший представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_lead_s25`
-- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
 - Представитель даймё — по подписи в сцене · `npc/predstavitel_dayme`
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
@@ -36,7 +37,6 @@
 - Ао — Мужчина средних лет, короткие синие волосы, повязка на прав… · `npc/ao`
 - Командир северной сторожевой башни — Немолодой мужчина с обветренным лицом и небольшим шрамом на… · `npc/iron_north_watch_commander_s25`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
-- Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo`
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
 - Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru`
@@ -335,7 +335,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (201)
+## Вещи (202)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -533,6 +533,7 @@
 - `traveller_cloak` · `items/traveller_cloak`
 - `treprostinil_order_s20` · `items/treprostinil_order_s20`
 - `tsunade_hiraishin_plate_s17` · `items/tsunade_hiraishin_plate_s17`
+- `turtle_island_return_mark_s25` · `items/turtle_island_return_mark_s25`
 - `uchiha_house_hiraishin_mark_s22` · `items/uchiha_house_hiraishin_mark_s22`
 - `ward_vii_fragment_0416` · `items/ward_vii_fragment_0416`
 - `willow_dispatch` · `items/willow_dispatch`

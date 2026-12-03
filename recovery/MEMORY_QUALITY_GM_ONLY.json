@@ -1,26 +1,27 @@
 {
   "current_focus": [
+    "itachi",
+    "danzo",
     "karin",
-    "shizune",
+    "sasuke",
+    "place:023d725e90d62bd0",
+    "mifune",
     "western_nest_young_courier",
-    "place:5108bcb654a3f024",
-    "tsunade",
-    "karin_move_note_s25",
-    "karin_return_coin_s25",
-    "karin_travel_medical_study_set_s25"
+    "danzo_jurisdiction_protocol_s25",
+    "danzo_severed_arm_s25",
+    "iron_kagero_friendship_agreement"
   ],
-  "cursor": "s25.text.164",
+  "cursor": "s25.text.165",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3544,
+  "focus_bytes": 6236,
   "index_entities": 1211,
-  "index_source_records": 2833,
-  "indexed_cursor": "s25.text.164",
+  "index_source_records": 2834,
+  "indexed_cursor": "s25.text.165",
   "kinds": {
-    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 286,
-    "place": 860,
+    "place": 861,
     "thread": 2
   },
   "missing_critical": [],
@@ -30,12 +31,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s25.text.164:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -387,6 +382,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "place:023d725e90d62bd0",
+      "kind": "place"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "place:026efb632b97cc07",
       "kind": "place"
     },
@@ -477,12 +478,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "place:0651a28fafc1654d",
-      "kind": "place"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:shiki_confidentiality",
       "kind": "thread"
     },
@@ -494,9 +489,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

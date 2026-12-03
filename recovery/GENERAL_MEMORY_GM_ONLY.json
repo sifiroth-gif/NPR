@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.164",
+  "cursor": "s25.text.165",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,22 +623,6 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s25.text.164:0": {
-      "aliases": [
-        "canon:s25.text.164:0",
-        "s25.text.164: Шики прямо подтвердил Карин желание в будущем жениться на ней; оба согласны, что пока рано. Это не предложение, не помолвка и не брак."
-      ],
-      "facts": [],
-      "id": "canon:s25.text.164:0",
-      "kind": "canon",
-      "label": "s25.text.164: Шики прямо подтвердил Карин желание в будущем жениться на ней; оба согласны, что пока рано. Это не предложение, не помолвка и не брак.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s25.text.164"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1151,12 +1135,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.038",
-          "state": "Связан, передан самураям Страны Железа под охрану. Жив, кровотечение было остановлено, рука и глазные контуры не восстановлены. Суд ещё не назначен."
+          "seen": "s25.text.165",
+          "state": "Под охраной прибыл к судебной палате, правой руки нет, повреждение путей правого глаза сохраняется."
+        },
+        {
+          "state": "Под охраной прибыл к судебной палате, правой руки нет, повреждение путей правого глаза сохраняется."
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "recovery/HOT.json",
+        "s25.text.165"
       ]
     },
     "danzo_jurisdiction_protocol_s25": {
@@ -1527,7 +1516,8 @@
     "fire_daimyo_delegate_lead_s25": {
       "aliases": [
         "fire daimyo delegate lead s25",
-        "Старший представитель даймё Страны Огня"
+        "Старший представитель даймё Страны Огня",
+        "fire_daimyo_delegate_lead_s25"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_lead_s25",
@@ -1537,12 +1527,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s25.text.153",
+          "seen": "s25.text.165",
           "state": "Изложил обстоятельства выбора Данзо вместо Какаши; сообщил, что в привезённых материалах нет подтверждения окончательного голосования дзёнинов, согласился предоставить копии и предупредил о необходимости запроса полного протокола."
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_lead_s25.json"
+        "recovery/cast/fire_daimyo_delegate_lead_s25.json",
+        "s25.text.165"
       ]
     },
     "fire_leaf_gate_duty": {
@@ -3538,7 +3529,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 401,
+      "mention_count": 402,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3546,13 +3537,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-09T16:12:00",
-          "excerpt": "го голосования нет. Данзо приступил к исполнению обязанностей до завершения процедуры. Саске перевёл взгляд на Итачи. Тот сохранял внешнее спокойствие, но его пальцы неподвижно замерли на краю судебного протокола. **Цунадэ:** — Получается, человек, действия ко",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.150"
         },
         {
           "at": "0010-12-09T17:05:00",
@@ -3567,18 +3551,29 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.152"
+        },
+        {
+          "at": "0010-12-23T09:20:00",
+          "excerpt": "он пока говорит очень осторожно. Утверждает, что необходимо разграничивать осведомлённость и непосредственное участие. Итачи подошёл следом. **Итачи Учиха:** — Сегодня рассматривается не уничтожение нашего клана. Не стоит смешивать два дела, Саске. Младший Учи",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.165"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.152",
+          "seen": "s25.text.165",
+          "state": "Официально подтвердил готовность к публичным показаниям, включая собственное участие, понимает риск обвинения."
+        },
+        {
           "state": "Официально подтвердил готовность к публичным показаниям, включая собственное участие, понимает риск обвинения."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4434,17 +4429,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.164",
-          "state": "Услышала подтверждение желания Шики в будущем жениться, согласна не торопиться; вспомнила мать. Собрала сумку к завтрашнему суду."
+          "seen": "s25.text.165",
+          "state": "Провела вечер с Шики, прибыла в Железо, прошла проверку, допущена слушателем."
         },
         {
-          "state": "Услышала подтверждение желания Шики в будущем жениться, согласна не торопиться; вспомнила мать. Собрала сумку к завтрашнему суду."
+          "state": "Провела вечер с Шики, прибыла в Железо, прошла проверку, допущена слушателем."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.164"
+        "s25.text.165"
       ]
     },
     "karin_move_note_s25": {
@@ -4931,13 +4926,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.164",
+          "seen": "s25.text.165",
           "state": "Не увеличивает нагрузку до устойчивого контроля Наруто."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
-        "s25.text.164"
+        "s25.text.165"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6799,7 +6794,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 77,
+      "mention_count": 78,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6807,13 +6802,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-10T12:28:00",
-          "excerpt": "дворе резиденции Хокагэ. **Хирайшин но дзюцу.** ### Страна Железа Цунадэ и Шизунэ уже ожидали Шики возле Мифунэ. После вчерашнего отдыха состояние Хокагэ заметно улучшилось. Циркуляция её собственной чакры была устойчивой, хотя печать Бьякуго по-прежнему отсут",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.157"
         },
         {
           "at": "0010-12-20T18:25:00",
@@ -6828,6 +6816,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.163"
+        },
+        {
+          "at": "0010-12-23T09:20:00",
+          "excerpt": "ле уведомления охраны острова и подготовки отдельной физической метки для возвращения, Шики перенёс себя и Карин к Мифунэ. Холод Страны Железа резко контрастировал с влажным теплом Черепашьего острова. Карин плотнее запахнула дорожную одежду. В резиденции было",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.165"
         }
       ],
       "projections": [
@@ -7045,8 +7040,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "s25.text.164"
+        "recovery/cast/minato.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7531,8 +7525,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s25.text.164"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -8342,6 +8335,25 @@
       "projections": [],
       "sources": [
         "s02.text.081"
+      ]
+    },
+    "place:023d725e90d62bd0": {
+      "aliases": [
+        "place:023d725e90d62bd0",
+        "Страна Железа, резиденция Мифунэ, коридор судебной палаты",
+        "Страна Железа",
+        "резиденция Мифунэ",
+        "коридор судебной палаты"
+      ],
+      "facts": [],
+      "id": "place:023d725e90d62bd0",
+      "kind": "place",
+      "label": "Страна Железа, резиденция Мифунэ, коридор судебной палаты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.165"
       ]
     },
     "place:026efb632b97cc07": {
@@ -13613,11 +13625,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.164",
         "s25.text.160",
         "s25.text.161",
         "s25.text.162",
-        "s25.text.163"
+        "s25.text.163",
+        "s25.text.164"
       ]
     },
     "place:51127835498a3131": {
@@ -27289,12 +27301,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.161",
-          "state": "Не получил ответа на запрос о публичном выступлении, сообщил Шики, намерен поговорить с Хирузэном об остальных причастных."
+          "seen": "s25.text.165",
+          "state": "Сообщил о разговоре с Хирузэном, хочет выяснить степень участия остальных советников."
+        },
+        {
+          "state": "Сообщил о разговоре с Хирузэном, хочет выяснить степень участия остальных советников."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s25.text.165"
       ]
     },
     "sayu": {
@@ -28131,27 +28148,6 @@
         "recovery/cast/shima.json"
       ]
     },
-    "shima_food_s16": {
-      "aliases": [
-        "shima food s16",
-        "Свёрток еды от Симы"
-      ],
-      "facts": [],
-      "id": "shima_food_s16",
-      "kind": "item",
-      "label": "Свёрток еды от Симы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s16.text.017"
-        }
-      ],
-      "sources": [
-        "s16.text.017"
-      ]
-    },
     "shinigami_s23": {
       "aliases": [
         "shinigami s23",
@@ -28414,15 +28410,10 @@
         {
           "seen": "s25.text.164",
           "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
-        },
-        {
-          "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s25.text.164"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -29947,6 +29938,28 @@
         "recovery/cast/tsunade.json"
       ]
     },
+    "turtle_island_return_mark_s25": {
+      "aliases": [
+        "turtle island return mark s25",
+        "Стационарная метка Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "turtle_island_return_mark_s25",
+      "kind": "item",
+      "label": "Стационарная метка Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s25.text.165",
+          "turn": "s25.text.165"
+        }
+      ],
+      "sources": [
+        "s25.text.165"
+      ]
+    },
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
@@ -30354,17 +30367,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.164",
-          "state": "Согласна остаться на острове на время суда, наблюдала за сборами."
-        },
-        {
-          "state": "Согласна остаться на острове на время суда, наблюдала за сборами."
+          "seen": "s25.text.165",
+          "state": "Осталась на острове по согласованному ранее плану."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
-        "recovery/HOT.json",
-        "s25.text.164"
+        "s25.text.165"
       ]
     },
     "white_snake_sage": {
@@ -30662,13 +30671,6 @@
     }
   },
   "links": [
-    {
-      "from": "shima_food_s16",
-      "source": "s16.text.017",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "myoboku_route_sketch_s16",
       "source": "s16.text.018",
@@ -31081,8 +31083,15 @@
       "status": "projected",
       "to": "mifune",
       "type": "held_by"
+    },
+    {
+      "from": "turtle_island_return_mark_s25",
+      "source": "s25.text.165",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2833
+  "source_turns_indexed": 2834
 }
