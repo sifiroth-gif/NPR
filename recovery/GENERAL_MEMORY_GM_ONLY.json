@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.075",
+  "cursor": "s25.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,6 +623,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s25.text.077:0": {
+      "aliases": [
+        "canon:s25.text.077:0",
+        "s25.text.077: Шики переоделся в домашнее; дорожная одежда, медицинская сумка, перевязь и Суми оставлены в общей комнате. Новая оплата не производилась."
+      ],
+      "facts": [],
+      "id": "canon:s25.text.077:0",
+      "kind": "canon",
+      "label": "s25.text.077: Шики переоделся в домашнее; дорожная одежда, медицинская сумка, перевязь и Суми оставлены в общей комнате. Новая оплата не производилась.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.077"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -713,11 +729,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s21.text.078"
+          "turn": "s25.text.076"
         }
       ],
       "sources": [
-        "s21.text.078"
+        "s25.text.076"
       ]
     },
     "chelovek_v_maske": {
@@ -3451,7 +3467,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 386,
+      "mention_count": 387,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3459,13 +3475,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-01T19:07:00",
-          "excerpt": "87 года · 19:07</text> ### Страна Железа. Совет пяти Кагэ **Мугами Шики:** — У меня возражений нет. Итачи придвинул к себе документ. Он прочёл его от начала до конца, задержавшись на положениях об обмене разведывательными сведениями. **Итачи Учиха:** — Я бы то",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.061"
         },
         {
           "at": "0010-12-01T19:17:00",
@@ -3480,6 +3489,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.070"
+        },
+        {
+          "at": "0010-12-01T20:44:00",
+          "excerpt": "ходов жильцов. Последней подтверждённой крупной тратой из сейфа оставалась покупка комплекта одежды для Итачи за семьдесят восемь тысяч рё. Шики проверил содержимое сейфа, а затем пересчитал дорожную наличность в своей сумке. <box gap={2}> <caption>Наличные ср",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.076"
         }
       ],
       "projections": [
@@ -4347,17 +4363,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.075",
-          "state": "Удивилась отцовству Минато, готовит ужин на четверых, хочет узнать, что Наруто слышал о ней."
+          "seen": "s25.text.077",
+          "state": "Готовит ужин, попросила Шики помочь с овощами и рассказать о Наруто."
         },
         {
-          "state": "Удивилась отцовству Минато, готовит ужин на четверых, хочет узнать, что Наруто слышал о ней."
+          "state": "Готовит ужин, попросила Шики помочь с овощами и рассказать о Наруто."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.075"
+        "s25.text.077"
       ]
     },
     "karin_move_note_s25": {
@@ -6934,8 +6950,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "s25.text.075"
+        "recovery/cast/minato.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7098,7 +7113,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -7106,13 +7121,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0010-11-17T11:15:00",
-          "excerpt": "ном воздухе убежища ещё держался слабый запах свежих чернил. Из нижнего прохода послышался плеск воды. Обычная молодая змея пересекла порог и скрылась в щели между камнями. Хирузен дождался, пока она уползёт, прежде чем передвинуть стоявшую на полу сумку. Стар",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.129"
         },
         {
           "at": "0010-12-01T20:16:00",
@@ -7127,6 +7135,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.075"
+        },
+        {
+          "at": "0010-12-01T20:50:00",
+          "excerpt": "движения были неторопливыми, а между делом она успевала поглядывать на Коюки, устроившуюся на тёплой скамье. Молодая змея потянулась к Шики, приподняв переднюю часть туловища. Её явно больше интересовало возвращение хозяина, чем содержимое кастрюль. Карин пост",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.077"
         }
       ],
       "projections": [
@@ -7420,8 +7435,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s25.text.075"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -7722,7 +7736,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 370,
+      "mention_count": 371,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7730,13 +7744,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-27T10:57:00",
-          "excerpt": "Какаши Хатаке, но если вам нужен человек непосредственно наблюдавший за воскрешением, то нужен Орочимару <text color=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:57</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Какаши Хатаке, но есл",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.011"
         },
         {
           "at": "0010-12-01T18:47:00",
@@ -7751,6 +7758,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.054"
+        },
+        {
+          "at": "0010-12-01T20:44:00",
+          "excerpt": "вернусь #иду в гостиную проверить сколько осталось денег и сколько денег в походной сумке# Сирамэ, Орочимару не сообщал сколько я ему должен <text color=\"secondary\" size=\"xs\">Среда, 1 декабря 1287 года · 20:44</text> ### Страна Рек. Убежище Шики **Мугами Шики:",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.076"
         }
       ],
       "projections": [
@@ -15462,6 +15476,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.077",
         "s20.text.056",
         "s20.text.057",
         "s20.text.058",
@@ -15484,8 +15499,7 @@
         "s21.text.015",
         "s21.text.016",
         "s21.text.017",
-        "s21.text.018",
-        "s21.text.019"
+        "s21.text.018"
       ]
     },
     "place:6f129332a8747c06": {
@@ -25711,7 +25725,7 @@
       "id": "refuge_refrigerator_s20",
       "kind": "item",
       "label": "Холодильник",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0006-10-02T12:46:31",
@@ -25719,13 +25733,6 @@
           "source": "archive/session-006-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s06.text.033"
-        },
-        {
-          "at": "0010-05-23T21:43:00",
-          "excerpt": "и доносились звуки открывающихся шкафов и шелест упаковочной бумаги. Итачи убрал скоропортящиеся продукты в холодильник, а рис, чай и остальные сухие запасы разместил на полках. Закончив, он поставил воду нагреваться. Через некоторое время в коридоре появился ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.055"
         },
         {
           "at": "0010-05-23T22:42:00",
@@ -25740,6 +25747,13 @@
           "source": "archive/session-020-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s20.text.132"
+        },
+        {
+          "at": "0010-12-01T20:44:00",
+          "excerpt": "ь повернулась к Шики. **Сирамэ:** — Могу сама сходить к нему завтра. Заодно узнаю, готова ли твоя одежда. Из кухни донёсся запах обжариваемых овощей. Карин открыла холодильник, переставила несколько ёмкостей и принялась готовить остальные продукты. Сквозь каме",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.076"
         }
       ],
       "projections": [
@@ -27381,11 +27395,11 @@
         {
           "holder": "shiki",
           "since": "s21.text.078",
-          "turn": "s21.text.083"
+          "turn": "s25.text.076"
         }
       ],
       "sources": [
-        "s21.text.083"
+        "s25.text.076"
       ]
     },
     "shiki_minagi_marker_s20": {
@@ -27742,7 +27756,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 338,
+      "mention_count": 340,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27752,38 +27766,45 @@
           "turn": "s12.text.067"
         },
         {
-          "at": "0010-12-01T19:19:00",
-          "excerpt": "Страна Рек. Убежище Шики **Мугами Шики:** — Остались. Шики положил кунай Минато на стол в гостиной. Сирамэ подползла ближе. Белая чешуя на её длинном теле мягко поблёскивала в свете лампы; на боку виднелся знакомый тонкий рубец. Змея приподняла голову над крае",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.065"
-        },
-        {
-          "at": "0010-12-01T20:16:00",
-          "excerpt": "ние впервые, хотя знала его едва ли не так же хорошо, как дом братьев Учиха. Из глубины коридора показалась Сирамэ. Следом за ней торопливо ползла Коюки. Молодая белая змея заметно ускорилась, узнав Карин. **Коюки:** — Карин! Ты тоже вернулась! **Карин Удзумак",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.072"
-        },
-        {
           "at": "0010-12-01T20:17:00",
           "excerpt": "ьно покраснели. Она опустила взгляд, поправила очки, хотя те совершенно не нуждались в этом, и рассмеялась. Сирамэ медленно повернула голову к Коюки. **Сирамэ:** — Пойдём. **Коюки:** — Куда? **Сирамэ:** — В другое место. Молодая белая змея нехотя переползла с ",
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.073"
+        },
+        {
+          "at": "0010-12-01T20:44:00",
+          "excerpt": ", сейчас вернусь #иду в гостиную проверить сколько осталось денег и сколько денег в походной сумке# Сирамэ, Орочимару не сообщал сколько я ему должен <text color=\"secondary\" size=\"xs\">Среда, 1 декабря 1287 года · 20:44</text> ### Страна Рек. Убежище Шики **Муг",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.076"
+        },
+        {
+          "at": "0010-12-01T20:50:00",
+          "excerpt": "Спасибо Сирамэ. #иду в комнату переодеваюсь в домашнее и возвращаюсь на кухню# <text color=\"secondary\" size=\"xs\">Среда, 1 декабря 1287 года · 20:50</text> ### Страна Рек. Убежище Шики **",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.077"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s25.text.073",
-          "state": "Увела Коюки из гостиной, оставив Шики и Карин наедине.",
+          "seen": "s25.text.077",
+          "state": "Подтвердила намерение завтра узнать у Орочимару счёт и готовность одежды.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
+          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
+        },
+        {
+          "fears": "Удержание людьми или насильственное исследование Немерой",
+          "state": "Подтвердила намерение завтра узнать у Орочимару счёт и готовность одежды.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json"
+        "recovery/cast/shirame.json",
+        "recovery/HOT.json",
+        "s25.text.077"
       ]
     },
     "shiranami": {
@@ -29783,7 +29804,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 326,
+      "mention_count": 327,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -29791,13 +29812,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-01T20:16:00",
-          "excerpt": "так же хорошо, как дом братьев Учиха. Из глубины коридора показалась Сирамэ. Следом за ней торопливо ползла Коюки. Молодая белая змея заметно ускорилась, узнав Карин. **Коюки:** — Карин! Ты тоже вернулась! **Карин Удзумаки:** — Да. Теперь некоторое время пожив",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.072"
         },
         {
           "at": "0010-12-01T20:17:00",
@@ -29812,21 +29826,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.075"
+        },
+        {
+          "at": "0010-12-01T20:50:00",
+          "excerpt": "жина явно доставляло ей удовольствие: движения были неторопливыми, а между делом она успевала поглядывать на Коюки, устроившуюся на тёплой скамье. Молодая змея потянулась к Шики, приподняв переднюю часть туловища. Её явно больше интересовало возвращение хозяин",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.075",
-          "state": "Наблюдает за приготовлением ужина в кухне."
+          "seen": "s25.text.077",
+          "state": "На тёплой скамье рядом с Карин и Шики, потянулась к Шики."
         },
         {
-          "state": "Наблюдает за приготовлением ужина в кухне."
+          "state": "На тёплой скамье рядом с Карин и Шики, потянулась к Шики."
         }
       ],
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s25.text.075"
+        "s25.text.077"
       ]
     },
     "white_snake_sage": {
@@ -30371,7 +30392,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s21.text.078",
+      "source": "s25.text.076",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -30427,7 +30448,7 @@
     },
     {
       "from": "shiki_living_safe_s21",
-      "source": "s21.text.083",
+      "source": "s25.text.076",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -30546,5 +30567,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2745
+  "source_turns_indexed": 2747
 }

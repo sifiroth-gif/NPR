@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.077: Сирамэ (`npc/shirame`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
+- s25.text.076: Сирамэ (`npc/shirame`), вещь `cash_1184`, вещь `shiki_living_safe_s21`, поправки игрока: 1
 - s25.text.075: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.074: Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.073: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s25.text.020: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
 - s25.text.019: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), план сюжета, поправки игрока: 1
 - s25.text.018: Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_kakashi_coin_s19`, план сюжета
-- s25.text.017: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), план сюжета
-- s25.text.016: Какаши Хатакэ (`npc/kakashi`), Мифунэ (`npc/mifune`), вещь `shiki_kakashi_coin_s19`, план сюжета
