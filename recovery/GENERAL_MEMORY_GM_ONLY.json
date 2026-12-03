@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.001",
+  "cursor": "s25.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2630,7 +2630,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Подтвердил согласованное отправление 19.11, продолжает подготовку.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2642,8 +2642,7 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json",
-        "s25.text.001"
+        "recovery/HOT.json"
       ]
     },
     "hiashi": {
@@ -2924,7 +2923,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2932,13 +2931,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-16T15:37:30",
-          "excerpt": "очу обнять родителей. У нас три дня тут, я уверен, что вернусь к отбытию. Хирузен улыбнулся в ответ. **Хирузен Сарутоби:** — Тогда не откладывай. Родителям подобные встречи нужны не меньше, чем детям. Минато посмотрел на Третьего, затем на Шики. Его лицо на мг",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.088"
         },
         {
           "at": "0010-11-17T11:15:00",
@@ -2953,11 +2945,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.001"
+        },
+        {
+          "at": "0010-11-26T14:35:00",
+          "excerpt": "ычных морщин, не вызвало у караульного узнавания. Хирузен посмотрел на Шики и с едва заметной горечью улыбнулся. **Хирузен Сарутоби:** — Как ни странно, теперь мне придётся доказывать даже собственное имя. Итачи положил руку на плечо Саске, когда тот приблизил",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Передал Шики один запечатанный подписанный экземпляр показаний, второй намерен взять на Совет."
         },
         {
@@ -2966,7 +2965,8 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.002"
       ]
     },
     "hisato_shrine_s20": {
@@ -3351,7 +3351,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 356,
+      "mention_count": 357,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3359,13 +3359,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-18T16:40:00",
-          "excerpt": "выпустила руку. В этот момент на личном приёмнике Шики ожила одна из семи индивидуальных линий связи. Голос Итачи прозвучал отчётливо, хотя за ним слышался посторонний шум ветра. **Итачи Учиха:** — Шики, мы с Кисамэ возвращаемся. К завтрашнему выходу успеваем.",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.135"
         },
         {
           "at": "0010-11-19T08:15:00",
@@ -3380,11 +3373,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.001"
+        },
+        {
+          "at": "0010-11-26T14:35:00",
+          "excerpt": "как к Первому. Иногда они разговаривали о людях, чьи могилы теперь были старше тел обоих собеседников. Итачи переносил дорогу без прежних признаков болезненного истощения. В один из вечеров Саске, заметив это, посмотрел на Шики, затем убрал приготовленную для ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Доложил конкретные результаты разведки, показал карту."
         },
         {
@@ -3396,7 +3396,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s25.text.001"
+        "s25.text.002"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5345,7 +5345,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Сообщил результаты разведки, отметил своё отчуждение от прежней организации."
         },
         {
@@ -5354,8 +5354,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s25.text.001"
+        "recovery/HOT.json"
       ]
     },
     "konan": {
@@ -6757,7 +6756,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Хочет связаться с Джирайей до Совета и узнать о безопасности Наруто.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6770,8 +6769,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s25.text.001"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -15273,6 +15271,24 @@
       "projections": [],
       "sources": [
         "s05.text.057"
+      ]
+    },
+    "place:70551746769b20e8": {
+      "aliases": [
+        "place:70551746769b20e8",
+        "Страна Железа, южный пограничный перевал",
+        "Страна Железа",
+        "южный пограничный перевал"
+      ],
+      "facts": [],
+      "id": "place:70551746769b20e8",
+      "kind": "place",
+      "label": "Страна Железа, южный пограничный перевал",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.002"
       ]
     },
     "place:708884bb0e34fb30": {
@@ -26247,7 +26263,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
+          "seen": "s25.text.002",
           "state": "Сообщил о частичной сверке показаний Итачи, Хирузена и Орочимару; доступа к действующим архивам Конохи не получил, взял записи и вышел вместе с группой."
         },
         {
@@ -26256,7 +26272,8 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.002"
       ]
     },
     "sayu": {
@@ -28839,7 +28856,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28847,13 +28864,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-12T08:24:00",
-          "excerpt": "екаря. Второй не стал делать поспешных заключений о продолжительности жизни или состоянии внутренних органов. **Тобирама Сенджу:** — Внешне тебе теперь можно дать больше тридцати. Но я не могу определить по одному этому признаку, насколько глубоки изменения. Х",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.055"
         },
         {
           "at": "0010-11-12T08:28:00",
@@ -28868,23 +28878,31 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.086"
+        },
+        {
+          "at": "0010-11-26T14:35:00",
+          "excerpt": "с предстоящим Советом доступ к месту проведения ограничен официальными делегациями. Тобирама свернул карту. **Тобирама Сенджу:** — Нам необходима встреча с господином Мифунэ. Мы не представляем ни одну из пяти великих деревень. Самурай внимательно осмотрел пут",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.001",
-          "state": "Выслушал сообщение о восстановлении, не стал расспрашивать о механизме.",
+          "seen": "s25.text.002",
+          "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Выслушал сообщение о восстановлении, не стал расспрашивать о механизме.",
+          "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.002"
       ]
     },
     "treprostinil_order_s20": {
@@ -30096,5 +30114,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2671
+  "source_turns_indexed": 2672
 }

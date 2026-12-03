@@ -1,4 +1,4 @@
-# Итачи Учиха · разговоры с Шики (212 ходов)
+# Итачи Учиха · разговоры с Шики (213 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -9,4 +9,4 @@
 - s22: 52 ходов, s22.text.001–s22.text.153 → `memory/npc/itachi.talk.s22.md`
 - s23: 49 ходов, s23.text.089–s23.text.183 → `memory/npc/itachi.talk.s23.md`
 - s24: 9 ходов, s24.text.012–s24.text.135 → `memory/npc/itachi.talk.s24.md`
-- s25: 1 ходов, s25.text.001–s25.text.001 → `memory/npc/itachi.talk.s25.md`
+- s25: 2 ходов, s25.text.001–s25.text.002 → `memory/npc/itachi.talk.s25.md`
