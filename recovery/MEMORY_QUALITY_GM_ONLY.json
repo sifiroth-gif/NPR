@@ -1,20 +1,24 @@
 {
   "current_focus": [
+    "kakashi",
     "karin",
     "killer_b",
     "minato",
     "naruto",
     "place:073612119b10a131",
-    "karin_move_note_s25",
-    "karin_travel_medical_study_set_s25"
+    "jiraiya",
+    "shizune",
+    "tsunade",
+    "karin_move_note_s25"
   ],
-  "cursor": "s25.text.108",
+  "cursor": "s25.text.109",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3353,
-  "index_entities": 1190,
-  "index_source_records": 2778,
-  "indexed_cursor": "s25.text.108",
+  "focus_bytes": 4484,
+  "index_entities": 1191,
+  "index_source_records": 2779,
+  "indexed_cursor": "s25.text.109",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
@@ -28,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.109:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -486,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
