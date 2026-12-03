@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.062`
+# Карта мира NPR · на ходе `s25.text.063`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -16,9 +16,9 @@
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
 - Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen` · в сцене
 - Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Гаара — генин, участник (на 1283, экзамен) · `npc/gaara`
 - Ао — Мужчина средних лет, короткие синие волосы, повязка на прав… · `npc/ao`
 - Командир северной сторожевой башни — Немолодой мужчина с обветренным лицом и небольшим шрамом на… · `npc/iron_north_watch_commander_s25`
@@ -331,7 +331,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (192)
+## Вещи (193)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -432,6 +432,7 @@
 - `mifune_communicator_s25` · `items/mifune_communicator_s25`
 - `mifune_hiraishin_coin_s25` · `items/mifune_hiraishin_coin_s25`
 - `minagi_receipts` · `items/minagi_receipts`
+- `minato_hiraishin_kunai_s25` · `items/minato_hiraishin_kunai_s25`
 - `mugami_family_album` · `items/mugami_family_album`
 - `mugami_tea_gift_s15` · `items/mugami_tea_gift_s15`
 - `myoboku_rikudo_legend_book` · `items/myoboku_rikudo_legend_book`
