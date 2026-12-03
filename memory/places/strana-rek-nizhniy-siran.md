@@ -10,7 +10,7 @@
 - Кирисава Сэйна · `npc/seina` — 3 ход(ов)
 - Коюки · `npc/western_nest_young_courier` — 3 ход(ов)
 - Эндо Хадзимэ · `npc/endo_hajime` — 2 ход(ов)
-- Карин Узумаки · `npc/karin` — 2 ход(ов)
+- Мугами Карин · `npc/karin` — 2 ход(ов)
 - Морита Кай · `npc/p4_marked_hunter` — 2 ход(ов)
 - Сирамэ · `npc/shirame` — 2 ход(ов)
 - Мугами Акихиро · `npc/akihiro` — 1 ход(ов)

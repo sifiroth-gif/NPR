@@ -2,63 +2,63 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s26.text.067: Карин Узумаки (`npc/karin`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
-- s26.text.066: Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`)
-- s26.text.065: Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Глава Кусагакуре (`npc/kusa_head`), Мифунэ (`npc/mifune`), Такаги Рэн (`npc/takagi_ren`)
-- s26.text.064: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), поправки игрока: 1
-- s26.text.063: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), Какаши Хатакэ (`npc/kakashi`)
-- s26.text.062: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `karin_case_documents_s26`, поправки игрока: 1
-- s26.text.061: Карин Узумаки (`npc/karin`), вещь `karin_case_documents_s26`, вещь `karin_return_coin_s25`
-- s26.text.060: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), Кирисава Сэйна (`npc/seina`), Глава Кусагакуре (`npc/kusa_head`), Эй (`npc/ei`), вещь `mugami_family_ring`, вещь `cloud_guest_return_mark_s26`, вещь `karin_case_documents_s26`, вещь `karin_temporary_protection_s26`, поправки игрока: 2
-- s26.text.059: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.058: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.057: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.056: Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
-- s26.text.055: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
-- s26.text.054: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.053: Глава Кусагакуре (`npc/kusa_head`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Карин Узумаки (`npc/karin`)
-- s26.text.052: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), вещь `karin_temporary_protection_s26`
-- s26.text.051: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.050: Карин Узумаки (`npc/karin`)
-- s26.text.049: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`)
+- s26.text.070: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
+- s26.text.069: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`)
+- s26.text.068: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), вещь `shiki_marriage_certificate_s26`, вещь `karin_marriage_certificate_s26`, поправки игрока: 1
+- s26.text.067: Мугами Карин (`npc/karin`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
+- s26.text.066: Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`)
+- s26.text.065: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), Глава Кусагакуре (`npc/kusa_head`), Мифунэ (`npc/mifune`), Такаги Рэн (`npc/takagi_ren`)
+- s26.text.064: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), поправки игрока: 1
+- s26.text.063: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Какаши Хатакэ (`npc/kakashi`)
+- s26.text.062: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `karin_case_documents_s26`, поправки игрока: 1
+- s26.text.061: Мугами Карин (`npc/karin`), вещь `karin_case_documents_s26`, вещь `karin_return_coin_s25`
+- s26.text.060: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), Кирисава Сэйна (`npc/seina`), Глава Кусагакуре (`npc/kusa_head`), Эй (`npc/ei`), вещь `mugami_family_ring`, вещь `cloud_guest_return_mark_s26`, вещь `karin_case_documents_s26`, вещь `karin_temporary_protection_s26`, поправки игрока: 2
+- s26.text.059: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.058: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.057: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.056: Мугами Карин (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
+- s26.text.055: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
+- s26.text.054: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.053: Глава Кусагакуре (`npc/kusa_head`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Мугами Карин (`npc/karin`)
+- s26.text.052: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), вещь `karin_temporary_protection_s26`
+- s26.text.051: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.050: Мугами Карин (`npc/karin`)
+- s26.text.049: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`)
 - s26.text.048: Эй (`npc/ei`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`)
-- s26.text.047: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), Карин Узумаки (`npc/karin`), вещь `karin_return_coin_s25`
-- s26.text.046: Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), вещь `karin_return_coin_s25`
-- s26.text.045: Такаги Рэн (`npc/takagi_ren`), Глава Кусагакуре (`npc/kusa_head`), Карин Узумаки (`npc/karin`)
-- s26.text.044: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Глава Кусагакуре (`npc/kusa_head`)
-- s26.text.043: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), вещь `karin_return_coin_s25`, поправки игрока: 1
-- s26.text.042: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`)
-- s26.text.041: Карин Узумаки (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
-- s26.text.040: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.039: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
-- s26.text.038: Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `cloud_guest_return_mark_s26`, вещь `cash_1184`
-- s26.text.037: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
-- s26.text.036: Карин Узумаки (`npc/karin`)
-- s26.text.035: Карин Узумаки (`npc/karin`)
-- s26.text.034: Карин Узумаки (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
-- s26.text.033: Карин Узумаки (`npc/karin`), поправки игрока: 1
-- s26.text.032: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Карин Узумаки (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
+- s26.text.047: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), Мугами Карин (`npc/karin`), вещь `karin_return_coin_s25`
+- s26.text.046: Мугами Карин (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), вещь `karin_return_coin_s25`
+- s26.text.045: Такаги Рэн (`npc/takagi_ren`), Глава Кусагакуре (`npc/kusa_head`), Мугами Карин (`npc/karin`)
+- s26.text.044: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Глава Кусагакуре (`npc/kusa_head`)
+- s26.text.043: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), вещь `karin_return_coin_s25`, поправки игрока: 1
+- s26.text.042: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`)
+- s26.text.041: Мугами Карин (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
+- s26.text.040: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
+- s26.text.039: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
+- s26.text.038: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `cloud_guest_return_mark_s26`, вещь `cash_1184`
+- s26.text.037: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
+- s26.text.036: Мугами Карин (`npc/karin`)
+- s26.text.035: Мугами Карин (`npc/karin`)
+- s26.text.034: Мугами Карин (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
+- s26.text.033: Мугами Карин (`npc/karin`), поправки игрока: 1
+- s26.text.032: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Мугами Карин (`npc/karin`), вещь `mugami_family_ring`, поправки игрока: 1
 - s26.text.031: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `mugami_family_ring`, поправки игрока: 1
 - s26.text.030: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), бой, поправки игрока: 1
-- s26.text.029: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`)
-- s26.text.028: Карин Узумаки (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
-- s26.text.027: Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`)
+- s26.text.029: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`)
+- s26.text.028: Мугами Карин (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
+- s26.text.027: Мугами Карин (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`)
 - s26.text.026: поправки игрока: 1
-- s26.text.025: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
-- s26.text.024: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
-- s26.text.023: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`, вещь `cloud_double_corpse_s26`
-- s26.text.022: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`, вещь `cloud_borax_s26`
-- s26.text.021: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
-- s26.text.020: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`
-- s26.text.019: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
-- s26.text.018: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
-- s26.text.017: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`, вещь `cloud_floor_cleaner_s26`
-- s26.text.016: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`
-- s26.text.015: Карин Узумаки (`npc/karin`), Эй (`npc/ei`)
-- s26.text.014: Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`)
-- s26.text.013: Карин Узумаки (`npc/karin`), Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
-- s26.text.012: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Шизунэ (`npc/shizune`), поправки игрока: 1
-- s26.text.011: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`)
-- s26.text.010: Киллер Би (`npc/killer_b`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`), Саске Учиха (`npc/sasuke`)
-- s26.text.009: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`)
-- s26.text.008: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), бой
+- s26.text.025: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
+- s26.text.024: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
+- s26.text.023: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`, вещь `cloud_double_corpse_s26`
+- s26.text.022: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`, вещь `cloud_borax_s26`
+- s26.text.021: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
+- s26.text.020: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_lab_sprayer_s26`
+- s26.text.019: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
+- s26.text.018: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_borax_s26`
+- s26.text.017: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`, вещь `cloud_floor_cleaner_s26`
+- s26.text.016: Мугами Карин (`npc/karin`), Эй (`npc/ei`), вещь `cloud_double_corpse_s26`
+- s26.text.015: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
+- s26.text.014: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`)
+- s26.text.013: Мугами Карин (`npc/karin`), Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
+- s26.text.012: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), Шизунэ (`npc/shizune`), поправки игрока: 1
+- s26.text.011: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`)
