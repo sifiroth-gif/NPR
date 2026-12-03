@@ -3,21 +3,22 @@
     "karin",
     "minato",
     "naruto",
-    "shizune",
-    "tsunade",
     "place:80299e7d2ce71f17",
     "mifune",
+    "shizune",
+    "tsunade",
     "danzo_severed_arm_s25",
     "iron_kagero_friendship_agreement",
     "iron_kagero_friendship_copy"
   ],
-  "cursor": "s25.text.137",
+  "cursor": "s25.text.138",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4432,
-  "index_entities": 1197,
-  "index_source_records": 2807,
-  "indexed_cursor": "s25.text.137",
+  "focus_bytes": 4503,
+  "index_entities": 1198,
+  "index_source_records": 2808,
+  "indexed_cursor": "s25.text.138",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
@@ -31,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.138:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
