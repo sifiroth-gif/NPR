@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.131: Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`)
+- s25.text.130: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
 - s25.text.129: Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`)
 - s25.text.128: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.127: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
@@ -60,5 +62,3 @@
 - s25.text.074: Карин Узумаки (`npc/karin`), поправки игрока: 1
 - s25.text.073: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s25.text.072: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s25.text.071: Карин Узумаки (`npc/karin`), вещь `karin_move_note_s25`
-- s25.text.070: Карин Узумаки (`npc/karin`), поправки игрока: 1
