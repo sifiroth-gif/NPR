@@ -6,31 +6,40 @@
     "fire_daimyo_delegate_lead_s25",
     "hashirama",
     "mifune",
+    "predstavitel_dayme",
     "sasuke",
     "shizune",
-    "tobirama",
-    "tsunade"
+    "tobirama"
   ],
-  "cursor": "s25.text.149",
+  "cursor": "s25.text.150",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6269,
-  "index_entities": 1204,
-  "index_source_records": 2818,
-  "indexed_cursor": "s25.text.149",
+  "focus_bytes": 6385,
+  "index_entities": 1205,
+  "index_source_records": 2819,
+  "indexed_cursor": "s25.text.150",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 286,
     "place": 854,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "tsunade"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.150:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,10 +498,10 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
-  "status": "coverage_checks_passed",
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
