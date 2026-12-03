@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.173: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Шизунэ (`npc/shizune`)
 - s25.text.172: Саске Учиха (`npc/sasuke`), Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.171: Карин Узумаки (`npc/karin`), Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Хирузен Сарутоби (`npc/hiruzen`), вещь `cash_1184`, поправки игрока: 2
 - s25.text.170: Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), вещь `cash_1184`
@@ -61,4 +62,3 @@
 - s25.text.116: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
 - s25.text.115: Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
 - s25.text.114: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`)
-- s25.text.113: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`), Карин Узумаки (`npc/karin`)

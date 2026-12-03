@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.172",
+  "cursor": "s25.text.173",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4418,17 +4418,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.172",
-          "state": "Вернулась на остров. Набросала предварительную схему клиники: отдельное наружное приёмное отделение, медицинский блок для тяжёлых случаев, защита жилых помещений и гнёзд, помощь гражданским. Предложила название «Клиника Мугами», пошутила о будущей фамилии; не "
+          "seen": "s25.text.173",
+          "state": "Рада ответу Шики на её слова о будущем, обняла и поцеловала его."
         },
         {
-          "state": "Вернулась на остров. Набросала предварительную схему клиники: отдельное наружное приёмное отделение, медицинский блок для тяжёлых случаев, защита жилых помещений и гнёзд, помощь гражданским. Предложила название «Клиника Мугами», пошутила о будущей фамилии; не "
+          "state": "Рада ответу Шики на её слова о будущем, обняла и поцеловала его."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.172"
+        "s25.text.173"
       ]
     },
     "karin_move_note_s25": {
@@ -6823,8 +6823,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json",
-        "s25.text.172"
+        "recovery/cast/mifune.json"
       ]
     },
     "mifune_communicator_s25": {
@@ -7513,8 +7512,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s25.text.172"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -13637,12 +13635,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.172",
+        "s25.text.173",
         "s25.text.160",
         "s25.text.161",
         "s25.text.162",
         "s25.text.163",
-        "s25.text.164"
+        "s25.text.164",
+        "s25.text.172"
       ]
     },
     "place:51127835498a3131": {
@@ -27388,8 +27387,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s25.text.172"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -28486,12 +28484,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.164",
+          "seen": "s25.text.173",
+          "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
+        },
+        {
           "state": "Сообщила Шики через коммуникатор Цунадэ, что не удаётся обеспечить рекомендованную нагрузку; серьёзного ухудшения пока нет."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json"
+        "recovery/cast/shizune.json",
+        "recovery/HOT.json",
+        "s25.text.173"
       ]
     },
     "shrine_dweller_s20": {
@@ -30412,7 +30415,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 358,
+      "mention_count": 359,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30420,13 +30423,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-22T19:00:00",
-          "excerpt": "цать второго декабря Карин собрала небольшую дорожную сумку. Впервые за всё путешествие она оставила медицинские учебники дома. Коюки наблюдала за приготовлениями с подоконника. **Коюки:** — Вы ведь ненадолго? **Карин Удзумаки:** — На судебное заседание. Думаю",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.164"
         },
         {
           "at": "0010-12-24T12:55:00",
@@ -30441,11 +30437,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.172"
+        },
+        {
+          "at": "0010-12-26T20:11:00",
+          "excerpt": "Карин Удзумаки:** — Тогда запомни, что сам это сказал. Она вновь посмотрела на наброски будущей клиники. Коюки устроилась на краю стола, свернувшись возле блокнота, и с любопытством наблюдала за ними. **Карин Удзумаки:** — Странно. Впервые мне хочется строить ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.173"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.172",
+          "seen": "s25.text.173",
           "state": "Встречает пару на острове, рассказала о занятии с Наруто и знакомствах с животными; просит защитить гнёзда от пациентов."
         },
         {
@@ -30455,7 +30458,7 @@
       "sources": [
         "recovery/cast/western_nest_young_courier.json",
         "recovery/HOT.json",
-        "s25.text.172"
+        "s25.text.173"
       ]
     },
     "white_snake_sage": {
@@ -31175,5 +31178,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2841
+  "source_turns_indexed": 2842
 }
