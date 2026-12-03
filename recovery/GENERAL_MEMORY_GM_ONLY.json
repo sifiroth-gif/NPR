@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.073",
+  "cursor": "s25.text.074",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,20 +623,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s25.text.073:0": {
+    "canon:s25.text.074:0": {
       "aliases": [
-        "canon:s25.text.073:0",
-        "s25.text.073: Карин добровольно выбрала совместное проживание в комнате Шики, которую оба теперь называют общей; вещи ещё не размещены."
+        "canon:s25.text.074:0",
+        "s25.text.074: Карин разместила одежду и учебные материалы в общей комнате Шики и Карин; совместное проживание началось."
       ],
       "facts": [],
-      "id": "canon:s25.text.073:0",
+      "id": "canon:s25.text.074:0",
       "kind": "canon",
-      "label": "s25.text.073: Карин добровольно выбрала совместное проживание в комнате Шики, которую оба теперь называют общей; вещи ещё не размещены.",
+      "label": "s25.text.074: Карин разместила одежду и учебные материалы в общей комнате Шики и Карин; совместное проживание началось.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.073"
+        "s25.text.074"
       ]
     },
     "captive_guard": {
@@ -4363,17 +4363,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.073",
-          "state": "Добровольно согласилась сделать комнату Шики их общей комнатой, поцеловала его и предложила пройти туда."
+          "seen": "s25.text.074",
+          "state": "Разместила привезённые вещи в общей комнате, самостоятельно решила завтра связаться с Сэйной для продолжения обучения; хочет провести этот вечер с Шики без занятий."
         },
         {
-          "state": "Добровольно согласилась сделать комнату Шики их общей комнатой, поцеловала его и предложила пройти туда."
+          "state": "Разместила привезённые вещи в общей комнате, самостоятельно решила завтра связаться с Сэйной для продолжения обучения; хочет провести этот вечер с Шики без занятий."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.073"
+        "s25.text.074"
       ]
     },
     "karin_move_note_s25": {
@@ -16312,6 +16312,25 @@
         "s25.text.019"
       ]
     },
+    "place:79495e7584f08a99": {
+      "aliases": [
+        "place:79495e7584f08a99",
+        "Страна Рек, убежище Шики, общая комната Шики и Карин",
+        "Страна Рек",
+        "убежище Шики",
+        "общая комната Шики и Карин"
+      ],
+      "facts": [],
+      "id": "place:79495e7584f08a99",
+      "kind": "place",
+      "label": "Страна Рек, убежище Шики, общая комната Шики и Карин",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.074"
+      ]
+    },
     "place:79744fc92eb644ca": {
       "aliases": [
         "place:79744fc92eb644ca",
@@ -22540,7 +22559,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.073",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -22563,7 +22581,8 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091"
+        "s22.text.091",
+        "s22.text.092"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -27759,8 +27778,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s25.text.073"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -29753,8 +29771,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -29798,8 +29815,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s25.text.073"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -30519,5 +30535,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2743
+  "source_turns_indexed": 2744
 }
