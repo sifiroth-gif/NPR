@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.061: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`), Эй (`npc/ei`), Гаара (`npc/gaara`), Ооноки (`npc/onoki`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Мифунэ (`npc/mifune`), вещь `kagero_alliance_cooperation_s25`, план сюжета
 - s25.text.060: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Тэруми Мэй (`npc/terumi_mei`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Хаширама Сенджу (`npc/hashirama`), план сюжета
 - s25.text.059: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Эй (`npc/ei`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s25.text.058: Эй (`npc/ei`), Минато Намикадзе (`npc/minato`), план сюжета
@@ -61,4 +62,3 @@
 - s25.text.004: Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), план сюжета
 - s25.text.003: Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
 - s25.text.002: Саске Учиха (`npc/sasuke`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
-- s25.text.001: Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), план сюжета

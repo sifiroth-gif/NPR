@@ -1,22 +1,22 @@
 {
   "current_focus": [
+    "itachi",
     "hashirama",
+    "hiruzen",
+    "kisame",
     "mifune",
     "minato",
     "naruto",
     "onoki",
     "sasuke",
-    "terumi_mei",
-    "ei",
-    "place:3a45e99000a6cc7e",
-    "chojuro"
+    "terumi_mei"
   ],
-  "cursor": "s25.text.060",
+  "cursor": "s25.text.061",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4115,
+  "focus_bytes": 5994,
   "index_entities": 1184,
-  "index_source_records": 2730,
-  "indexed_cursor": "s25.text.060",
+  "index_source_records": 2731,
+  "indexed_cursor": "s25.text.061",
   "kinds": {
     "entity": 2,
     "item": 60,
@@ -24,7 +24,10 @@
     "place": 838,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "tobirama",
+    "ei"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -65,12 +68,6 @@
       "at_1": true,
       "at_5": true,
       "id": "danzo_severed_arm_s25",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "fire_port_statement_receipt",
       "kind": "item"
     },
     {
@@ -167,6 +164,12 @@
       "at_1": true,
       "at_5": true,
       "id": "kabuto_orientation_1278",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "kagero_alliance_cooperation_s25",
       "kind": "item"
     },
     {
@@ -492,7 +495,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
