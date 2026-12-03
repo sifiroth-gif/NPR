@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.069: Карин Узумаки (`npc/karin`)
 - s25.text.068: Карин Узумаки (`npc/karin`)
 - s25.text.067: Карин Узумаки (`npc/karin`)
 - s25.text.066: Карин Узумаки (`npc/karin`)
@@ -61,4 +62,3 @@
 - s25.text.012: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), план сюжета
 - s25.text.011: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), вещь `iron_kagero_friendship_agreement`, вещь `iron_kagero_friendship_copy`, план сюжета
 - s25.text.010: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), вещь `iron_kagero_friendship_agreement`, вещь `iron_kagero_friendship_copy`, план сюжета
-- s25.text.009: Мифунэ (`npc/mifune`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), вещь `iron_kagero_friendship_agreement`, план сюжета
