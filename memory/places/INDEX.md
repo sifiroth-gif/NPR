@@ -39,10 +39,10 @@
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 18 ход(ов), s05–s15
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
+- Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 17 ход(ов), s25–s25
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
-- Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 16 ход(ов), s25–s25
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 15 ход(ов), s15–s19
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08

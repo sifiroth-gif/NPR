@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.051: Командир северной сторожевой башни (`npc/iron_north_watch_commander_s25`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Гаара (`npc/gaara`), Тобирама Сенджу (`npc/tobirama`), вещь `iron_north_watchtower_photo_s25`, план сюжета
 - s25.text.050: Командир северной сторожевой башни (`npc/iron_north_watch_commander_s25`), Минато Намикадзе (`npc/minato`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), Ооноки (`npc/onoki`), план сюжета, поправки игрока: 1
 - s25.text.049: вещь `iron_north_watchtower_photo_s25`, план сюжета, поправки игрока: 1
 - s25.text.048: Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Наруто Узумаки (`npc/naruto`), Кисамэ Хошигаки (`npc/kisame`), вещь `iron_north_watchtower_photo_s25`, план сюжета
@@ -61,4 +62,3 @@
 - s24.text.137: Карин Узумаки (`npc/karin`)
 - s24.text.136: Карин Узумаки (`npc/karin`)
 - s24.text.135: Карин Узумаки (`npc/karin`), Итачи Учиха (`npc/itachi`), план сюжета
-- s24.text.134: Карин Узумаки (`npc/karin`)

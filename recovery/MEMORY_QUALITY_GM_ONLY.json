@@ -1,42 +1,42 @@
 {
   "current_focus": [
-    "iron_north_watch_commander_s25",
-    "place:cbe5c3462864ce05",
+    "itachi",
+    "gaara",
+    "hashirama",
+    "hiruzen",
+    "killer_b",
+    "kisame",
     "mifune",
-    "onoki",
-    "danzo_severed_arm_s25",
-    "iron_kagero_friendship_agreement",
-    "iron_kagero_friendship_copy",
-    "mifune_communicator_s25",
-    "mifune_hiraishin_coin_s25"
+    "minato",
+    "naruto",
+    "onoki"
   ],
-  "cursor": "s25.text.050",
+  "cursor": "s25.text.051",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3649,
-  "index_entities": 1185,
-  "index_source_records": 2720,
-  "indexed_cursor": "s25.text.050",
+  "focus_bytes": 6063,
+  "index_entities": 1184,
+  "index_source_records": 2721,
+  "indexed_cursor": "s25.text.051",
   "kinds": {
-    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
     "place": 838,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "sasuke",
+    "terumi_mei",
+    "tobirama",
+    "ao",
+    "ei"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s25.text.050:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -495,10 +495,10 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
-  "status": "coverage_checks_passed",
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
