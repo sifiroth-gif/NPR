@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.010",
+  "cursor": "s25.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2630,7 +2630,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Добровольно подписал договор дружбы с Железом.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2923,7 +2923,7 @@
       "id": "hiruzen",
       "kind": "npc",
       "label": "Хирузен Сарутоби",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -2931,13 +2931,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-11-27T10:17:00",
-          "excerpt": "ение зрачков и мелкие непроизвольные сокращения мышц шеи. Правая рука самурая опустилась на рукоять меча. **Хирузен Сарутоби:** — Хирузен Сарутоби. Третий Хокагэ. **Минато Намикадзе:** — Минато Намикадзе. Четвёртый. **Мифунэ:** — Нет… Он особенно долго всматри",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.005"
         },
         {
           "at": "0010-11-27T10:23:00",
@@ -2952,11 +2945,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.009"
+        },
+        {
+          "at": "0010-11-27T10:57:00",
+          "excerpt": "Третий медленно опустился на подушку возле стола. Услышав имя бывшего ученика, он заметно ссутулился. **Хирузен Сарутоби:** — Какаши знает меня и Минато лично. Что касается Хаширамы-сама и Тобирамы-сама, я был учеником обоих. Мифунэ задумался. В жаровне осыпал",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Не подписывал как неучастник Кагэро, поднял свои показания."
         },
         {
@@ -3184,17 +3184,23 @@
     },
     "iron_kagero_friendship_agreement": {
       "aliases": [
-        "iron kagero friendship agreement"
+        "iron kagero friendship agreement",
+        "Соглашение о дружбе Страны Железа и Кагэро"
       ],
       "facts": [],
       "id": "iron_kagero_friendship_agreement",
       "kind": "item",
-      "label": "iron kagero friendship agreement",
+      "label": "Соглашение о дружбе Страны Железа и Кагэро",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "mifune",
+          "since": "s25.text.011"
+        }
+      ],
       "sources": [
-        "s25.text.010"
+        "s25.text.011"
       ]
     },
     "iron_kagero_friendship_copy": {
@@ -3208,9 +3214,14 @@
       "label": "Заверенная копия соглашения о дружбе Страны Железа и Кагэро",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "mifune",
+          "since": "s25.text.011"
+        }
+      ],
       "sources": [
-        "s25.text.010"
+        "s25.text.011"
       ]
     },
     "itachi": {
@@ -3293,7 +3304,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 363,
+      "mention_count": 364,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3301,13 +3312,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-27T10:37:00",
-          "excerpt": "стниками.</caption> </box> **Мифунэ:** — На таких условиях я готов заключить соглашение. Не военный союз, а именно договор о дружбе. Итачи внимательно прочитал текст. Саске, стоявший за его плечом, задержал взгляд на пятом пункте. Кисамэ достал из дорожной сум",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.008"
         },
         {
           "at": "0010-11-27T10:43:00",
@@ -3322,11 +3326,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.010"
+        },
+        {
+          "at": "0010-11-27T10:57:00",
+          "excerpt": "— Какаши будет достаточно. Я не хотел бы посвящать Орочимару в наши нынешние договорённости без необходимости. Итачи не стал возражать брату. Мифунэ закрыл шкатулку с оригиналом соглашения. Щелчок замка прозвучал отчётливо в тихом помещении. Главнокомандующий ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Добровольно подписал договор дружбы."
         },
         {
@@ -5286,7 +5297,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Добровольно подписал договор дружбы."
         },
         {
@@ -6555,7 +6566,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6563,13 +6574,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-11-27T10:37:00",
-          "excerpt": "olor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:37</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Я готов помочь, но и я не отдаю приказов никому в объединении. Давайте так: вы можете просить нашей помощи, и кто-то, я думаю, отклик",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.008"
         },
         {
           "at": "0010-11-27T10:43:00",
@@ -6584,28 +6588,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.010"
+        },
+        {
+          "at": "0010-11-27T10:57:00",
+          "excerpt": "lor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:57</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Какаши Хатаке, но если вам нужен человек, непосредственно наблюдавший за воскрешением, то нужен Орочимару. При имени Орочимару Мифунэ ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.011"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.010",
-          "state": "Изготовил заверенную копию договора, предложил отдельный комплекс для ожидания, пообещал Саске слово при выступлении, запросил живого конфиденциального свидетеля возвращения Хокагэ.",
+          "seen": "s25.text.011",
+          "state": "Предпочёл Какаши, попросил Шики организовать конфиденциальное прибытие.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         },
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Изготовил заверенную копию договора, предложил отдельный комплекс для ожидания, пообещал Саске слово при выступлении, запросил живого конфиденциального свидетеля возвращения Хокагэ.",
+          "state": "Предпочёл Какаши, попросил Шики организовать конфиденциальное прибытие.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
         "recovery/HOT.json",
-        "s25.text.010"
+        "s25.text.011"
       ]
     },
     "minagi_zen": {
@@ -7462,7 +7473,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 367,
+      "mention_count": 368,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -7470,13 +7481,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0010-11-17T10:13:00",
-          "excerpt": "и генетике. Карин кивнула и сделала пометку на полях. **Карин Узумаки:** — Тогда понятно, почему вы с Орочимару можете часами обсуждать всякие вещи, от которых у остальных начинает болеть голова. Она усмехнулась. Впрочем, на этот раз за шуткой последовал вполн",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.118"
         },
         {
           "at": "0010-11-17T11:00:00",
@@ -7491,6 +7495,13 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.143"
+        },
+        {
+          "at": "0010-11-27T10:57:00",
+          "excerpt": "Какаши Хатаке, но если вам нужен человек непосредственно наблюдавший за воскрешением, то нужен Орочимару <text color=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:57</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Какаши Хатаке, но есл",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.011"
         }
       ],
       "projections": [
@@ -20382,13 +20393,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.010",
+        "s25.text.011",
         "s25.text.004",
         "s25.text.005",
         "s25.text.006",
         "s25.text.007",
         "s25.text.008",
-        "s25.text.009"
+        "s25.text.009",
+        "s25.text.010"
       ]
     },
     "place:bc8609bb71e34960": {
@@ -26292,7 +26304,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Самостоятельно потребовал отдельного времени выступления о судьбе клана; Мифунэ обещал слово, не гарантировал ответы Данзо."
         },
         {
@@ -26302,7 +26314,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s25.text.010"
+        "s25.text.011"
       ]
     },
     "sayu": {
@@ -28918,7 +28930,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.010",
+          "seen": "s25.text.011",
           "state": "Предложил способы управления при расширении Кагэро, обсуждение отложено.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -28930,8 +28942,7 @@
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s25.text.010"
+        "recovery/HOT.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -30112,8 +30123,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "iron_kagero_friendship_agreement",
+      "source": "s25.text.011",
+      "status": "projected",
+      "to": "mifune",
+      "type": "held_by"
+    },
+    {
+      "from": "iron_kagero_friendship_copy",
+      "source": "s25.text.011",
+      "status": "projected",
+      "to": "mifune",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2680
+  "source_turns_indexed": 2681
 }
