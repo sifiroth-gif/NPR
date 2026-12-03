@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.018: Какаши Хатакэ (`npc/kakashi`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_kakashi_coin_s19`, план сюжета
 - s25.text.017: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), план сюжета
 - s25.text.016: Какаши Хатакэ (`npc/kakashi`), Мифунэ (`npc/mifune`), вещь `shiki_kakashi_coin_s19`, план сюжета
 - s25.text.015: Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Какаши Хатакэ (`npc/kakashi`), вещь `mifune_hiraishin_coin_s25`, вещь `mifune_communicator_s25`, план сюжета
@@ -61,4 +62,3 @@
 - s24.text.104: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.103: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.102: Глава Кусагакуре (`npc/kusa_head`), план сюжета
-- s24.text.101: Глава Кусагакуре (`npc/kusa_head`), план сюжета
