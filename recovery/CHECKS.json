@@ -1,7 +1,9 @@
 {
  "schema": "npr-checks/1",
  "cursor": "s25.text.110",
- "fold_errors": [],
+ "fold_errors": [
+  "s25.text.111: сбой свёртки TypeError: 'bool' object is not iterable (live_scene.py:422); ход в истории, свернётся после исправления кода"
+ ],
  "checks": [
   {
    "turn": "s25.text.108",
