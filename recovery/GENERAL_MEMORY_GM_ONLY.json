@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.153",
+  "cursor": "s25.text.154",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -713,11 +713,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s25.text.144"
+          "turn": "s25.text.154"
         }
       ],
       "sources": [
-        "s25.text.144"
+        "s25.text.154"
       ]
     },
     "chelovek_v_maske": {
@@ -1377,14 +1377,22 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s25.text.064",
-          "state": "Принял сигнальную монету, подтвердил встречу 10 декабря.",
+          "seen": "s25.text.154",
+          "state": "Встретил группу, подтвердил условный допуск Карин, поднял вопрос связи с внешним миром.",
           "voice": "Прямой, громкий, нетерпеливый.",
+          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
+        },
+        {
+          "fears": "Новая потеря близких, предательство союзника.",
+          "role": "Руководитель Кумогакуре",
+          "state": "Встретил группу, подтвердил условный допуск Карин, поднял вопрос связи с внешним миром.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/ei.json"
+        "recovery/cast/ei.json",
+        "recovery/HOT.json",
+        "s25.text.154"
       ]
     },
     "ei_hiraishin_coin_s25": {
@@ -1469,8 +1477,7 @@
     "fire_daimyo_delegate_2_s25": {
       "aliases": [
         "fire daimyo delegate 2 s25",
-        "Второй представитель даймё Страны Огня",
-        "fire_daimyo_delegate_2_s25"
+        "Второй представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_2_s25",
@@ -1485,15 +1492,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_2_s25.json",
-        "s25.text.153"
+        "recovery/cast/fire_daimyo_delegate_2_s25.json"
       ]
     },
     "fire_daimyo_delegate_3_s25": {
       "aliases": [
         "fire daimyo delegate 3 s25",
-        "Третий представитель даймё Страны Огня",
-        "fire_daimyo_delegate_3_s25"
+        "Третий представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_3_s25",
@@ -1508,15 +1513,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_3_s25.json",
-        "s25.text.153"
+        "recovery/cast/fire_daimyo_delegate_3_s25.json"
       ]
     },
     "fire_daimyo_delegate_lead_s25": {
       "aliases": [
         "fire daimyo delegate lead s25",
-        "Старший представитель даймё Страны Огня",
-        "fire_daimyo_delegate_lead_s25"
+        "Старший представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_lead_s25",
@@ -1531,8 +1534,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_lead_s25.json",
-        "s25.text.153"
+        "recovery/cast/fire_daimyo_delegate_lead_s25.json"
       ]
     },
     "fire_leaf_gate_duty": {
@@ -4424,17 +4426,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.153",
-          "state": "Встретила Шики, обняла, попросила оставить себе монету с физической меткой. Монета остаётся у неё."
+          "seen": "s25.text.154",
+          "state": "Сохранила монету с согласия Шики, отдохнула, прибыла к воротам. Получила разрешение Эя на присутствие и медицинскую подготовку при секретности."
         },
         {
-          "state": "Встретила Шики, обняла, попросила оставить себе монету с физической меткой. Монета остаётся у неё."
+          "state": "Сохранила монету с согласия Шики, отдохнула, прибыла к воротам. Получила разрешение Эя на присутствие и медицинскую подготовку при секретности."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.153"
+        "s25.text.154"
       ]
     },
     "karin_move_note_s25": {
@@ -4473,11 +4475,11 @@
         {
           "holder": "karin",
           "since": "s25.text.145",
-          "turn": "s25.text.145"
+          "turn": "s25.text.154"
         }
       ],
       "sources": [
-        "s25.text.145"
+        "s25.text.154"
       ]
     },
     "karin_travel_medical_study_set_s25": {
@@ -4881,13 +4883,14 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би"
+        "Киллер Би",
+        "killer_b"
       ],
       "facts": [],
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4895,13 +4898,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-12-01T19:09:00",
-          "excerpt": "брат успел что-либо сказать. **Эй:** — Сам полигон находится на острове. Остальное узнаете по прибытии. **Киллер Би:** — О, старое знакомое местечко! Райкагэ неодобрительно посмотрел на брата. Би поднял обе ладони, демонстрируя, что больше ничего не скажет. Ми",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.062"
         },
         {
           "at": "0010-12-02T07:35:00",
@@ -4916,16 +4912,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.108"
+        },
+        {
+          "at": "0010-12-10T08:45:00",
+          "excerpt": "сь в толще облаков, другие были высечены непосредственно в горной породе. Возле главных ворот группу ожидали Киллер Би и несколько шиноби Облака. **Киллер Би:** — Йо! Наконец-то прибыли! Он приветственно поднял кулак. Наруто немедленно ответил тем же жестом. К",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.154"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.138",
-          "state": "Подтвердил встречу 10 декабря у главных ворот Кумогакуре, обещал передать Райкагэ просьбу Карин, завершил связь."
+          "seen": "s25.text.154",
+          "state": "Встретил группу у ворот, передал просьбу об участии Карин Эю."
+        },
+        {
+          "state": "Встретил группу у ворот, передал просьбу об участии Карин Эю."
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json"
+        "recovery/cast/killer_b.json",
+        "recovery/HOT.json",
+        "s25.text.154"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -7026,21 +7034,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.153",
-          "state": "Дошёл с Карин и Наруто до гостиницы, намерен ночевать здесь и прибыть к главным воротам утром.",
+          "seen": "s25.text.154",
+          "state": "Доставил группу к воротам в срок.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Дошёл с Карин и Наруто до гостиницы, намерен ночевать здесь и прибыть к главным воротам утром.",
+          "state": "Доставил группу к воротам в срок.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s25.text.153"
+        "s25.text.154"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7520,17 +7528,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.153",
-          "state": "Спрашивает Шики о подписи Цунадэ под соглашением."
+          "seen": "s25.text.154",
+          "state": "Узнал о подписи Цунадэ, получил её привет; встретился с Би у ворот."
         },
         {
-          "state": "Спрашивает Шики о подписи Цунадэ под соглашением."
+          "state": "Узнал о подписи Цунадэ, получил её привет; встретился с Би у ворот."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s25.text.153"
+        "s25.text.154"
       ]
     },
     "neji": {
@@ -18462,6 +18470,24 @@
         "s13.text.093",
         "s13.text.094",
         "s13.text.095"
+      ]
+    },
+    "place:968944b1d72f0042": {
+      "aliases": [
+        "place:968944b1d72f0042",
+        "Кумогакуре, главные ворота",
+        "Кумогакуре",
+        "главные ворота"
+      ],
+      "facts": [],
+      "id": "place:968944b1d72f0042",
+      "kind": "place",
+      "label": "Кумогакуре, главные ворота",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.154"
       ]
     },
     "place:97dd118ac5fd60ac": {
@@ -29800,7 +29826,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 240,
+      "mention_count": 241,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -29808,13 +29834,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-12-09T17:05:00",
-          "excerpt": "вызова свидетелей и подготовку судебных коллегий. Сам процесс решили не откладывать до окончания войны. Затем Цунадэ попросила принести соглашение, заключённое на Совете пяти Кагэ. Мифунэ достал документ из запираемого шкафа. Цунадэ внимательно изучила условия",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.151"
         },
         {
           "at": "0010-12-09T17:06:00",
@@ -29829,6 +29848,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.153"
+        },
+        {
+          "at": "0010-12-10T08:45:00",
+          "excerpt": "Да Карин Да Наруто и Цунадэ-сама передавала тебе привет #дальше по игре# <text color=\"secondary\" size=\"xs\">Четверг, 9 декабря 1287 года · 17:09</text> **Мугами Шики:** — Да, Карин. Да, Наруто, и Цунад",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.154"
         }
       ],
       "projections": [
@@ -29838,8 +29864,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s25.text.153"
+        "recovery/cast/tsunade.json"
       ]
     },
     "ubbo_sathla": {
@@ -30777,7 +30802,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s25.text.144",
+      "source": "s25.text.154",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -30959,7 +30984,7 @@
     },
     {
       "from": "karin_return_coin_s25",
-      "source": "s25.text.145",
+      "source": "s25.text.154",
       "status": "projected",
       "to": "karin",
       "type": "held_by"
@@ -30973,5 +30998,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2822
+  "source_turns_indexed": 2823
 }
