@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.002",
+  "cursor": "s26.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1377,14 +1377,21 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s25.text.156",
+          "seen": "s26.text.003",
           "state": "Получил согласие Шики на уведомления о перемещениях; передал распоряжения сопровождению, остался в Облаке.",
           "voice": "Прямой, громкий, нетерпеливый.",
+          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
+        },
+        {
+          "fears": "Новая потеря близких, предательство союзника.",
+          "role": "Руководитель Кумогакуре",
+          "state": "Получил согласие Шики на уведомления о перемещениях; передал распоряжения сопровождению, остался в Облаке.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/ei.json"
+        "recovery/cast/ei.json",
+        "recovery/HOT.json"
       ]
     },
     "endo_hajime": {
@@ -3735,12 +3742,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.170",
+          "seen": "s26.text.003",
           "state": "Сообщил о продолжающемся сопротивлении части подразделений восстановленной власти Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s26.text.003"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4139,12 +4147,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.166",
+          "seen": "s26.text.003",
           "state": "Обеспечил прибытие по физической метке во внутреннем дворе резиденции, получил документы."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s26.text.003"
       ]
     },
     "kakuzu": {
@@ -4257,7 +4266,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 88,
+      "mention_count": 89,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4265,13 +4274,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0010-12-03T11:40:00",
-          "excerpt": "цем, пока едва не споткнулась о выступающий корень. Девушка раздражённо захлопнула книгу и убрала её обратно. **Карин Узумаки:** — Шики, я решила, что каждый вечер буду самостоятельно разбирать один клинический случай. Но правильное решение заранее мне не гово",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.123"
         },
         {
           "at": "0010-12-03T11:41:00",
@@ -4286,12 +4288,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.001"
+        },
+        {
+          "at": "0011-01-20T07:46:00",
+          "excerpt": "настолько, что край её рукава коснулся его одежды. Она посмотрела на посыльного, затем на Сангэнган Шики. **Карин Узумаки:** — Если удастся добыть хотя бы одну особь, я хотела бы участвовать в обследовании. Она убрала карандаш в медицинскую сумку. С момента их",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.003"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.002",
+          "seen": "s26.text.003",
           "state": "Спросила о точности подражания и проверке сенсорами, открыла тетрадь."
         },
         {
@@ -4300,7 +4309,8 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.003"
       ]
     },
     "karin_move_note_s25": {
@@ -4754,7 +4764,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4762,13 +4772,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-05T18:30:00",
-          "excerpt": "ределялась, сохраняя устойчивость внутренних контуров. Наруто создал теневого клона. Оба одновременно сформировали Расэнган. **Киллер Би:** — А теперь остановись! Клон исчез. Расэнган рассеялся, а красноватая оболочка постепенно втянулась обратно. Наруто тяжел",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.175"
         },
         {
           "at": "0011-01-20T07:40:00",
@@ -4783,21 +4786,28 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.002"
+        },
+        {
+          "at": "0011-01-20T07:46:00",
+          "excerpt": "хмурился. Затем протянул донесение посыльному, указав пальцем на пустое поле под последним абзацем. **Киллер Би:** — А описание где? Рост, морда, цвет кожи? Хоть что-нибудь? **Шиноби Облака:** — Пока имеются только свидетельства о двойниках. Захваченных особей",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.002",
-          "state": "Изучил второй экземпляр донесения, обсуждает с Шики гипотезу копирования чакры."
+          "seen": "s26.text.003",
+          "state": "Передал предложение Шики Райкагэ через коммуникатор."
         },
         {
-          "state": "Изучил второй экземпляр донесения, обсуждает с Шики гипотезу копирования чакры."
+          "state": "Передал предложение Шики Райкагэ через коммуникатор."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s26.text.002"
+        "s26.text.003"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6821,7 +6831,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 116,
+      "mention_count": 117,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6829,13 +6839,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0011-01-20T07:40:00",
-          "excerpt": "нужно увидеть их. Я не могу говорить наугад, даже зная устройство техники. Минато задумчиво кивнул. **Минато Намикадзе:** — Согласен. Не будем строить стратегию на непроверенном предположении. Тогда подготовим обычные способы запечатывания, а при первом столкн",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.176"
         },
         {
           "at": "0011-01-20T07:43:00",
@@ -6850,12 +6853,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.002"
+        },
+        {
+          "at": "0011-01-20T07:46:00",
+          "excerpt": ", способных защитить его. Теперь он повернулся к часовым, стоявшим у тропы, и задержал на каждом взгляд. **Минато Намикадзе:** — Пусть сенсоры сравнивают свои наблюдения с данными обычных разведчиков. Пока нельзя исключать, что их способности тоже ограничены. ",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.003"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.002",
+          "seen": "s26.text.003",
           "state": "Предложил передать письменные показания о лично виденных действиях Данзо.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -6869,7 +6879,7 @@
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s26.text.002"
+        "s26.text.003"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7316,7 +7326,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 96,
+      "mention_count": 97,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -7324,13 +7334,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-12-01T19:04:00",
-          "excerpt": "задел лежавшую на краю стола папку. Минато успел придержать её, и отец с сыном невольно рассмеялись. **Наруто Узумаки:** — Интересно, какие у неё волосы… **Минато Намикадзе:** — У твоей матери были красные. Наруто остановился возле отца. Улыбка на его лице ста",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.060"
         },
         {
           "at": "0010-12-01T19:11:00",
@@ -7345,11 +7348,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.001"
+        },
+        {
+          "at": "0011-01-20T07:46:00",
+          "excerpt": "дплечий постепенно восстанавливалась нормальная микроциркуляция; чакра Курамы вновь сосредоточилась вокруг печати. **Наруто Узумаки:** — Если они уже среди наших людей, как мы вообще узнаем, кому можно доверять? С площадки были видны крыши жилых построек. Из о",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.002",
+          "seen": "s26.text.003",
           "state": "Покров хвостатого снят после остановки учебного боя; раздражение предплечий."
         },
         {
@@ -7358,7 +7368,8 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s26.text.003"
       ]
     },
     "neji": {
@@ -24524,9 +24535,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.002",
+        "s26.text.003",
         "s25.text.176",
-        "s26.text.001"
+        "s26.text.001",
+        "s26.text.002"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -27247,12 +27259,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.175",
+          "seen": "s26.text.003",
           "state": "Получил письменные показания Хирузэна и передал представителям коллегии Огня; сообщил Шики, участие остальных требует расследования."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s26.text.003"
       ]
     },
     "sayu": {
@@ -28349,7 +28362,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.002",
+          "seen": "s26.text.003",
           "state": "Намерена сегодня добиться распоряжения о сохранении материалов и сборе показаний; срок суда не решён."
         },
         {
@@ -28359,7 +28372,7 @@
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s26.text.002"
+        "s26.text.003"
       ]
     },
     "shrine_dweller_s20": {
@@ -29163,7 +29176,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 140,
+      "mention_count": 141,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29171,13 +29184,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-12-11T08:15:00",
-          "excerpt": "и. Сосредоточившись на сенсорном восприятии, она неожиданно выпрямилась. **Карин Удзумаки:** — Под нами… живое существо? Би широко улыбнулся. **Киллер Би:** — Добро пожаловать на Черепаший остров! Из воды показалась огромная голова черепахи. По сравнению с ней",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.158"
         },
         {
           "at": "0010-12-23T11:35:00",
@@ -29192,6 +29198,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.167"
+        },
+        {
+          "at": "0011-01-20T07:46:00",
+          "excerpt": "й доводилось видеть, как под руками Шики менялись свойства живой ткани. Теперь она сама предложила исследовать существо, природа которого оставалась неизвестной, и произнесла это при посторонних. Посыльный посмотрел на неё с некоторым недоумением, но промолчал",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.003"
         }
       ],
       "projections": [
@@ -30946,5 +30959,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2846
+  "source_turns_indexed": 2847
 }
