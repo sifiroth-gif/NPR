@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.016",
+  "cursor": "s26.text.017",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1018,9 +1018,35 @@
       "label": "Тело предполагаемого белого Зетцу",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "ei",
+          "since": "s26.text.017"
+        }
+      ],
       "sources": [
-        "s26.text.016"
+        "s26.text.017"
+      ]
+    },
+    "cloud_floor_cleaner_s26": {
+      "aliases": [
+        "cloud floor cleaner s26",
+        "Упаковка госпитального моющего и дезинфицирующего средства"
+      ],
+      "facts": [],
+      "id": "cloud_floor_cleaner_s26",
+      "kind": "item",
+      "label": "Упаковка госпитального моющего и дезинфицирующего средства",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "ei",
+          "since": "s26.text.017"
+        }
+      ],
+      "sources": [
+        "s26.text.017"
       ]
     },
     "collector_controller_s19": {
@@ -1393,7 +1419,7 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s26.text.016",
+          "seen": "s26.text.017",
           "state": "Услышал предположение о Зетцу из Акацуки, требует пригодного способа выявления двойников и сведений о численности.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
@@ -1408,7 +1434,7 @@
       "sources": [
         "recovery/cast/ei.json",
         "recovery/HOT.json",
-        "s26.text.016"
+        "s26.text.017"
       ]
     },
     "endo_hajime": {
@@ -4281,7 +4307,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 101,
+      "mention_count": 102,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4289,13 +4315,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-28T15:28:00",
-          "excerpt": "орошо. Но это странно… Он не в этом мире, судя по всему. Я в порядке. Карин замерла в его объятиях. **Карин Узумаки:** — Не в этом мире… Она произнесла это гораздо тише. Затем прижалась щекой к его груди, прислушиваясь к сердцебиению. После нескольких секунд м",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.014"
         },
         {
           "at": "0011-01-28T16:55:00",
@@ -4310,12 +4329,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.016"
+        },
+        {
+          "at": "0011-01-28T17:34:00",
+          "excerpt": "два заметное движение бровей. Райкагэ явно не понимал замысла, но после увиденного в лаборатории воздержался от возражений. Карин выпрямилась, поправила очки и с живым любопытством посмотрела на упаковку. Она освободила пространство возле предметных стёкол. **",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.017"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.016",
+          "seen": "s26.text.017",
           "state": "Сопоставила первичные записи с результатами Шики; задала вопрос о функциональной замене систем чакропроводящей сетью."
         },
         {
@@ -4325,7 +4351,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.016"
+        "s26.text.017"
       ]
     },
     "karin_move_note_s25": {
@@ -15378,8 +15404,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.016",
-        "s26.text.015"
+        "s26.text.017",
+        "s26.text.015",
+        "s26.text.016"
       ]
     },
     "place:6c7a0d1a1458d1c6": {
@@ -29198,7 +29225,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 144,
+      "mention_count": 145,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29206,13 +29233,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0011-01-28T15:20:00",
-          "excerpt": "н утратил человеческий облик. К донесению прилагался грубый карандашный рисунок. На нём было изображено человекоподобное существо с белой кожей, лишённое волос, с необычно гладкими чертами лица. **Киллер Би:** — Существо погибло. Тело доставляют на материк, в ",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.009"
         },
         {
           "at": "0011-01-28T15:24:00",
@@ -29227,6 +29247,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.016"
+        },
+        {
+          "at": "0011-01-28T17:34:00",
+          "excerpt": "о разжал скрещённые на груди руки. **Эй:** — Чем чистим полы? Райкагэ посмотрел на лежавшее перед ним существо, затем на Карин, словно надеясь получить объяснение столь неожиданной просьбы. Девушка лишь пожала плечами. Эй подозвал сотрудника госпиталя и распор",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.017"
         }
       ],
       "projections": [
@@ -30978,8 +31005,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "cloud_double_corpse_s26",
+      "source": "s26.text.017",
+      "status": "projected",
+      "to": "ei",
+      "type": "held_by"
+    },
+    {
+      "from": "cloud_floor_cleaner_s26",
+      "source": "s26.text.017",
+      "status": "projected",
+      "to": "ei",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2860
+  "source_turns_indexed": 2861
 }
