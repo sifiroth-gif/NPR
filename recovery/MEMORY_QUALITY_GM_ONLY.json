@@ -1,30 +1,32 @@
 {
   "current_focus": [
-    "shizune",
-    "tsunade",
-    "place:46b0343984992ce6",
+    "itachi",
+    "fire_daimyo_delegate_2_s25",
+    "fire_daimyo_delegate_3_s25",
+    "fire_daimyo_delegate_lead_s25",
+    "hashirama",
+    "kisame",
     "mifune",
-    "western_nest_young_courier",
-    "danzo_severed_arm_s25",
-    "iron_kagero_friendship_agreement",
-    "iron_kagero_friendship_copy",
-    "iron_north_watchtower_photo_s25",
-    "kagero_alliance_cooperation_s25"
+    "sasuke",
+    "shizune",
+    "tobirama"
   ],
-  "cursor": "s25.text.145",
+  "cursor": "s25.text.146",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3804,
-  "index_entities": 1199,
-  "index_source_records": 2815,
-  "indexed_cursor": "s25.text.145",
+  "focus_bytes": 6204,
+  "index_entities": 1203,
+  "index_source_records": 2816,
+  "indexed_cursor": "s25.text.146",
   "kinds": {
     "entity": 2,
     "item": 60,
-    "npc": 282,
-    "place": 853,
+    "npc": 285,
+    "place": 854,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "tsunade"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -492,7 +494,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.145",
+  "cursor": "s25.text.146",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1437,6 +1437,84 @@
         "recovery/cast/fire_bounty_station_trader.json"
       ]
     },
+    "fire_daimyo_delegate_2_s25": {
+      "aliases": [
+        "fire daimyo delegate 2 s25",
+        "Второй представитель даймё Страны Огня"
+      ],
+      "facts": [],
+      "id": "fire_daimyo_delegate_2_s25",
+      "kind": "npc",
+      "label": "Второй представитель даймё Страны Огня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s25.text.146",
+          "state": "Присутствует на переговорах."
+        },
+        {
+          "state": "Присутствует на переговорах."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fire_daimyo_delegate_2_s25.json",
+        "recovery/HOT.json",
+        "s25.text.146"
+      ]
+    },
+    "fire_daimyo_delegate_3_s25": {
+      "aliases": [
+        "fire daimyo delegate 3 s25",
+        "Третий представитель даймё Страны Огня"
+      ],
+      "facts": [],
+      "id": "fire_daimyo_delegate_3_s25",
+      "kind": "npc",
+      "label": "Третий представитель даймё Страны Огня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s25.text.146",
+          "state": "Присутствует на переговорах."
+        },
+        {
+          "state": "Присутствует на переговорах."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fire_daimyo_delegate_3_s25.json",
+        "recovery/HOT.json",
+        "s25.text.146"
+      ]
+    },
+    "fire_daimyo_delegate_lead_s25": {
+      "aliases": [
+        "fire daimyo delegate lead s25",
+        "Старший представитель даймё Страны Огня"
+      ],
+      "facts": [],
+      "id": "fire_daimyo_delegate_lead_s25",
+      "kind": "npc",
+      "label": "Старший представитель даймё Страны Огня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s25.text.146",
+          "state": "Прибыл с двумя делегатами для переговоров о Данзо; предлагает согласовать юрисдикцию и процедуру."
+        },
+        {
+          "state": "Прибыл с двумя делегатами для переговоров о Данзо; предлагает согласовать юрисдикцию и процедуру."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fire_daimyo_delegate_lead_s25.json",
+        "recovery/HOT.json",
+        "s25.text.146"
+      ]
+    },
     "fire_leaf_gate_duty": {
       "aliases": [
         "fire leaf gate duty",
@@ -2710,7 +2788,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2718,13 +2796,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-12-01T18:19:00",
-          "excerpt": "гласен. Если объединённая армия будет получать сведения с опозданием, численность не даст нам преимущества. **Хаширама Сенджу:** — На мою помощь можете рассчитывать. **Кисамэ Хошигаки:** — Я предпочёл бы разведку и уничтожение объектов Акацуки. Стоять в оборон",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.043"
         },
         {
           "at": "0010-12-01T18:56:00",
@@ -2739,18 +2810,31 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.060"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "ширама. На мгновение Первый остановился, словно не вполне поверив собственным глазам, а затем широко улыбнулся. **Хаширама Сенджу:** — Цуна! **Цунадэ:** — Дедушка… Хаширама обнял внучку. Она ответила на объятие, прикрыв глаза. Тобирама, стоявший неподалёку, не",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.063",
-          "state": "Подписал проект как член Кагэро, не от Листа.",
+          "seen": "s25.text.146",
+          "state": "Встретил выздоровевшую внучку и обнял её.",
           "voice": "Открытая, внимательная речь.",
+          "wants": "Понять произошедшее и судьбу Конохи."
+        },
+        {
+          "state": "Встретил выздоровевшую внучку и обнял её.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json"
+        "recovery/cast/hashirama.json",
+        "recovery/HOT.json",
+        "s25.text.146"
       ]
     },
     "hiashi": {
@@ -3452,7 +3536,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 395,
+      "mention_count": 396,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3460,13 +3544,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-04T18:35:00",
-          "excerpt": "жело. Спустя некоторое время поступило сообщение от Саске. **Саске Учиха:** — Твою позицию передал Мифунэ. Итачи и Кисамэ поддержали отказ от дипломатического сотрудничества при попытке скрыть преступление. Хаширама выступает за открытое разбирательство. Тобир",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.134"
         },
         {
           "at": "0010-12-06T18:20:00",
@@ -3481,18 +3558,29 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.137"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "бъятие, прикрыв глаза. Тобирама, стоявший неподалёку, не стал вмешиваться в их встречу. В коридоре показались Саске, Итачи и Кисамэ. Последний приблизился к Шики. **Кисамэ Хошигаки:** — Кстати, проверил несколько прежних укрытий Акацуки. Пусто. Похоже, они осн",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.063",
+          "seen": "s25.text.146",
+          "state": "Добился исключения обязательной передачи сведений о близких и убежищах, подписал проект."
+        },
+        {
           "state": "Добился исключения обязательной передачи сведений о близких и убежищах, подписал проект."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3776,8 +3864,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s25.text.145"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4354,8 +4441,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s25.text.145"
+        "recovery/cast/karin.json"
       ]
     },
     "karin_move_note_s25": {
@@ -5453,7 +5539,7 @@
       "id": "kisame",
       "kind": "npc",
       "label": "Кисамэ Хошигаки",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0010-05-22T09:15:00",
@@ -5461,13 +5547,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.083"
-        },
-        {
-          "at": "0010-12-01T18:47:00",
-          "excerpt": "ии волоса Саске медленно повернулся к Шики. **Саске Учиха:** — Волос?.. Серьёзно? Кисамэ издал короткий смешок. **Кисамэ Хошигаки:** — А Орочимару столько лет охотился за целым Учиха. Однако улыбка исчезла с его лица, когда Шики закончил рассказ об объединении",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.052"
         },
         {
           "at": "0010-12-01T18:50:00",
@@ -5482,16 +5561,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.061"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "лёку, не стал вмешиваться в их встречу. В коридоре показались Саске, Итачи и Кисамэ. Последний приблизился к Шики. **Кисамэ Хошигаки:** — Кстати, проверил несколько прежних укрытий Акацуки. Пусто. Похоже, они основательно изменили расположение своих баз. Он не",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.063",
-          "state": "Подписал проект, принял временное отложение вопроса Самэхады."
+          "seen": "s25.text.146",
+          "state": "Сообщил Шики о пустых прежних укрытиях Акацуки, новые базы пока не обнаружены."
+        },
+        {
+          "state": "Сообщил Шики о пустых прежних укрытиях Акацуки, новые базы пока не обнаружены."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "recovery/HOT.json",
+        "s25.text.146"
       ]
     },
     "konan": {
@@ -6708,7 +6799,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 67,
+      "mention_count": 68,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6716,13 +6807,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-07T18:40:00",
-          "excerpt": "ратился. Минато обозначил на карте возможное место ночлега и вновь прислушался к разговору. **Цунадэ:** — Когда Мифунэ сообщит о прибытии делегации, сможешь забрать меня с собой в Страну Железа? Моя старая метка Хирайшина у Шизунэ сохранилась. **Ход Шики.** Гр",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.143"
         },
         {
           "at": "0010-12-09T15:10:00",
@@ -6737,21 +6821,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.145"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "ной. **Цунадэ:** — Ну что, отправляемся? Шики коснулся обеих женщин, активировав пространственную формулу Мифунэ. **Хирайшин но дзюцу.** --- ### Страна Железа. Резиденция Мифунэ Самурай встретил прибывших в небольшом помещении, примыкавшем к залу переговоров. ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.145",
-          "state": "Готовит помещение для переговоров, ожидает Шики и Цунадэ.",
+          "seen": "s25.text.146",
+          "state": "Встретил прибывших, приветствовал Цунадэ, переговоры начались.",
           "voice": "Сдержанный, прямой, формальный.",
+          "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
+        },
+        {
+          "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
+          "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
+          "state": "Встретил прибывших, приветствовал Цунадэ, переговоры начались.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
-        "s25.text.145"
+        "recovery/HOT.json",
+        "s25.text.146"
       ]
     },
     "mifune_communicator_s25": {
@@ -6955,8 +7053,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "s25.text.145"
+        "recovery/cast/minato.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7441,8 +7538,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s25.text.145"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -12627,8 +12723,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.145",
-        "s25.text.144"
+        "s25.text.144",
+        "s25.text.145"
       ]
     },
     "place:47b68013d2118ef7": {
@@ -22022,6 +22118,25 @@
         "s02.text.061"
       ]
     },
+    "place:cdc27b0661be3fd1": {
+      "aliases": [
+        "place:cdc27b0661be3fd1",
+        "Страна Железа, резиденция Мифунэ, зал переговоров",
+        "Страна Железа",
+        "резиденция Мифунэ",
+        "зал переговоров"
+      ],
+      "facts": [],
+      "id": "place:cdc27b0661be3fd1",
+      "kind": "place",
+      "label": "Страна Железа, резиденция Мифунэ, зал переговоров",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.146"
+      ]
+    },
     "place:cdcf6a2cd1741d97": {
       "aliases": [
         "place:cdcf6a2cd1741d97",
@@ -27007,12 +27122,16 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.142",
+          "seen": "s25.text.146",
+          "state": "Передал позицию Шики Мифунэ, обсудил с союзниками, сообщил Шики результаты; ждёт ответа даймё."
+        },
+        {
           "state": "Передал позицию Шики Мифунэ, обсудил с союзниками, сообщил Шики результаты; ждёт ответа даймё."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -28097,7 +28216,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 105,
+      "mention_count": 106,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -28105,13 +28224,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-12-06T18:52:00",
-          "excerpt": "Это решать не мне а шизунэ. До встречи ещё есть время, будет видно тогда. (Мастеру: это же Цунадэ, она быстро восстанавливается и сама медик) <text color=\"secondary\" size=\"xs\">Понедельник, 6 декабря 1",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.138"
         },
         {
           "at": "0010-12-07T18:40:00",
@@ -28126,21 +28238,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.145"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "кры и значительно улучшившееся функциональное состояние организма. Однако Бьякуго ещё не восстановилось. Шизунэ держала папку с документами. По сравнению с их последней встречей она выглядела гораздо менее измождённой. **Цунадэ:** — Ну что, отправляемся? Шики ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.145",
-          "state": "Подготовилась сопровождать Цунадэ в Железо."
+          "seen": "s25.text.146",
+          "state": "Прибыла с Цунадэ, выглядит отдохнувшей, разложила документы."
         },
         {
-          "state": "Подготовилась сопровождать Цунадэ в Железо."
+          "state": "Прибыла с Цунадэ, выглядит отдохнувшей, разложила документы."
         }
       ],
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s25.text.145"
+        "s25.text.146"
       ]
     },
     "shrine_dweller_s20": {
@@ -29583,14 +29702,19 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.063",
+          "seen": "s25.text.146",
           "state": "Обсудил с Хирузеном необходимость разговора с Данзо.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Обсудил с Хирузеном необходимость разговора с Данзо.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -29624,7 +29748,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 233,
+      "mention_count": 234,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -29632,13 +29756,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-12-07T18:40:00",
-          "excerpt": "енных растений, аккуратно упаковывая их для последующего изучения. Вечером поступил вызов из Конохи. **Цунадэ:** — Мугами, хорошие новости. Шизунэ разрешила мне вернуться к работе. Завтра выписываюсь. Её голос звучал уверенно, без прежних признаков выраженной ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.143"
         },
         {
           "at": "0010-12-09T15:10:00",
@@ -29653,21 +29770,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.145"
+        },
+        {
+          "at": "0010-12-09T15:18:00",
+          "excerpt": "Ага. Я пошел. До встречи, если что на связи #хирайшин за Цунадэ и в страну металла# <text color=\"secondary\" size=\"xs\">Четверг, 9 декабря 1287 года · 15:18</text> **Мугами Шики:** — Ага. Я пошёл. До встречи, если что, на связи. **Хирайш",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.146"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.145",
-          "state": "В кабинете Хокагэ, документы готовы, физическая метка здесь; просит взять Шизунэ."
+          "seen": "s25.text.146",
+          "state": "Прибыла в Железо с Шизунэ, восстановила молодой облик и устойчивую циркуляцию чакры, Бьякуго пока не восстановлено. Встретилась с Хаширамой и заняла место за столом."
         },
         {
-          "state": "В кабинете Хокагэ, документы готовы, физическая метка здесь; просит взять Шизунэ."
+          "state": "Прибыла в Железо с Шизунэ, восстановила молодой облик и устойчивую циркуляцию чакры, Бьякуго пока не восстановлено. Встретилась с Хаширамой и заняла место за столом."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s25.text.145"
+        "s25.text.146"
       ]
     },
     "ubbo_sathla": {
@@ -30801,5 +30925,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2815
+  "source_turns_indexed": 2816
 }
