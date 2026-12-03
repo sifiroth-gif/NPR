@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.100: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Саске Учиха (`npc/sasuke`)
 - s25.text.099: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s25.text.098: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Кирисава Сэйна (`npc/seina`), поправки игрока: 1
 - s25.text.097: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), Карин Узумаки (`npc/karin`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.043: Саске Учиха (`npc/sasuke`), Гаара (`npc/gaara`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Мифунэ (`npc/mifune`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), вещь `mifune_communicator_s25`, план сюжета
 - s25.text.042: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Эй (`npc/ei`), Саске Учиха (`npc/sasuke`), Ао (`npc/ao`), Гаара (`npc/gaara`), план сюжета, поправки игрока: 1
 - s25.text.041: Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), план сюжета, поправки игрока: 1
-- s25.text.040: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Ооноки (`npc/onoki`), план сюжета, бой
