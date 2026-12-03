@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.176: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), поправки игрока: 2
 - s25.text.175: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), Мифунэ (`npc/mifune`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
 - s25.text.174: поправки игрока: 3
 - s25.text.173: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Шизунэ (`npc/shizune`)
@@ -61,4 +62,3 @@
 - s25.text.119: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s25.text.118: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), поправки игрока: 1
 - s25.text.117: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s25.text.116: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
