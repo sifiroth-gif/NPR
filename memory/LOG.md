@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.073: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s25.text.072: Карин Узумаки (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s25.text.071: Карин Узумаки (`npc/karin`), вещь `karin_move_note_s25`
 - s25.text.070: Карин Узумаки (`npc/karin`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.016: Какаши Хатакэ (`npc/kakashi`), Мифунэ (`npc/mifune`), вещь `shiki_kakashi_coin_s19`, план сюжета
 - s25.text.015: Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Какаши Хатакэ (`npc/kakashi`), вещь `mifune_hiraishin_coin_s25`, вещь `mifune_communicator_s25`, план сюжета
 - s25.text.014: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), план сюжета
-- s25.text.013: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Мифунэ (`npc/mifune`), план сюжета, поправки игрока: 1
