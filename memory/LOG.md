@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.159: Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`)
 - s25.text.158: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), поправки игрока: 1
 - s25.text.157: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Какаши Хатакэ (`npc/kakashi`), Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`)
 - s25.text.156: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s25.text.102: Шизунэ (`npc/shizune`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), поправки игрока: 1
 - s25.text.101: Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s25.text.100: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Саске Учиха (`npc/sasuke`)
-- s25.text.099: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), поправки игрока: 1

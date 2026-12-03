@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.158",
+  "cursor": "s25.text.159",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -621,22 +621,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s25.text.158:0": {
-      "aliases": [
-        "canon:s25.text.158:0",
-        "s25.text.158: 11 декабря группа прибыла на секретный Черепаший остров; его живую природу Шики установил Сангэнганом, Карин — сенсорно, Би подтвердил. Коюки ещё не призвана."
-      ],
-      "facts": [],
-      "id": "canon:s25.text.158:0",
-      "kind": "canon",
-      "label": "s25.text.158: 11 декабря группа прибыла на секретный Черепаший остров; его живую природу Шики установил Сангэнганом, Карин — сенсорно, Би подтвердил. Коюки ещё не призвана.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s25.text.158"
       ]
     },
     "captive_guard": {
@@ -4434,17 +4418,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.158",
-          "state": "Высадилась на Черепашьем острове, сенсорно обнаружила живую природу острова, напомнила о Коюки."
+          "seen": "s25.text.159",
+          "state": "Рада прибытию Коюки, погладила её, готова идти за Би."
         },
         {
-          "state": "Высадилась на Черепашьем острове, сенсорно обнаружила живую природу острова, напомнила о Коюки."
+          "state": "Рада прибытию Коюки, погладила её, готова идти за Би."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.158"
+        "s25.text.159"
       ]
     },
     "karin_move_note_s25": {
@@ -4898,7 +4882,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4906,13 +4890,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-12-10T08:47:00",
-          "excerpt": "перечень допущенных на остров лиц. Тот приготовился внести дополнение, но дождался распоряжения Райкагэ. **Киллер Би:** — Брат, одна маленькая змея погоды не сделает. Райкагэ скрестил массивные руки на груди. Сангэнган не обнаруживал признаков нарастающего раз",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.155"
         },
         {
           "at": "0010-12-10T12:28:00",
@@ -4927,21 +4904,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.158"
+        },
+        {
+          "at": "0010-12-11T08:16:00",
+          "excerpt": "о. Минато улыбнулся. Он наблюдал за маленькой змеёй с тем же интересом, с каким недавно рассматривал сам остров. **Киллер Би:** — Пойдёмте! Познакомлю вас с местными обитателями, а потом покажу, где будем жить и тренироваться. Карин подхватила сумку. В глубине",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.159"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.158",
-          "state": "Доставил группу на остров, подтвердил его название и природу, продолжает подготовку тренировки."
+          "seen": "s25.text.159",
+          "state": "Предложил познакомить группу с животными острова, показать жильё и тренировочные места."
         },
         {
-          "state": "Доставил группу на остров, подтвердил его название и природу, продолжает подготовку тренировки."
+          "state": "Предложил познакомить группу с животными острова, показать жильё и тренировочные места."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s25.text.158"
+        "s25.text.159"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -7042,21 +7026,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.158",
-          "state": "Обсуждал программу Наруто с Би, высадился на острове.",
+          "seen": "s25.text.159",
+          "state": "Наблюдает за Коюки, готов идти с группой.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Обсуждал программу Наруто с Би, высадился на острове.",
+          "state": "Наблюдает за Коюки, готов идти с группой.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s25.text.158"
+        "s25.text.159"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7536,7 +7520,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.158",
+          "seen": "s25.text.159",
           "state": "Нетерпеливо ждёт тренировок, удивлён живой природой острова."
         },
         {
@@ -7545,8 +7529,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s25.text.158"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -21124,6 +21107,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.159",
         "s25.text.158"
       ]
     },
@@ -30299,13 +30283,14 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки"
+        "Коюки",
+        "western_nest_young_courier"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 350,
+      "mention_count": 351,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30313,13 +30298,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-10T08:47:00",
-          "excerpt": "утствовать, можно? Райкагэ удивлённо приподнял бровь. **Эй:** — Призывная змея? **Карин Удзумаки:** — Коюки. Она ещё совсем молодая. Просто очень любопытная. Наруто развёл ладони, показывая приблизительные размеры змейки. Би, стоявший рядом с ним, усмехнулся и",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.155"
         },
         {
           "at": "0010-12-10T12:20:00",
@@ -30334,16 +30312,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.158"
+        },
+        {
+          "at": "0010-12-11T08:16:00",
+          "excerpt": "#призыв коюки# <text color=\"secondary\" size=\"xs\">Суббота, 11 декабря 1287 года · 08:16</text> ### Страна Молнии. Черепаший остров **Кучиёсэ но дзюцу.** Облачко белого дыма рассеялось, и",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.159"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.107",
-          "state": "Проводила путешественников до выхода, осталась в убежище."
+          "seen": "s25.text.159",
+          "state": "Добровольно прибыла на остров по призыву, на плече Шики. Удивлена живой черепахой и размерами местных животных. Согласилась на знакомство с ними в сопровождении Би."
+        },
+        {
+          "state": "Добровольно прибыла на остров по призыву, на плече Шики. Удивлена живой черепахой и размерами местных животных. Согласилась на знакомство с ними в сопровождении Би."
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json"
+        "recovery/cast/western_nest_young_courier.json",
+        "recovery/HOT.json",
+        "s25.text.159"
       ]
     },
     "white_snake_sage": {
@@ -31063,5 +31053,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2827
+  "source_turns_indexed": 2828
 }
