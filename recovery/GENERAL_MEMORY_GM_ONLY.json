@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.027",
+  "cursor": "s26.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4226,12 +4226,13 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.003",
+          "seen": "s26.text.028",
           "state": "Обеспечил прибытие по физической метке во внутреннем дворе резиденции, получил документы."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s26.text.028"
       ]
     },
     "kakuzu": {
@@ -4344,7 +4345,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 112,
+      "mention_count": 113,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4352,13 +4353,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-28T19:12:00",
-          "excerpt": "ыбу, овощи и чай с ароматом жасмина. Она распустила волосы и с удовольствием откинулась на спинку кресла. **Карин Узумаки:** — Знаешь, сегодня был хороший день. Наруто освоил новую силу, Минато выжил после передачи Курамы, а мы нашли кое-что действительно поле",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.025"
         },
         {
           "at": "0011-01-28T19:13:00",
@@ -4373,22 +4367,29 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.027"
+        },
+        {
+          "at": "0011-01-28T19:15:00",
+          "excerpt": "шее. Девушка открыла рот, намереваясь что-то сказать, но вместо слов вырвался короткий нервный смешок. **Карин Узумаки:** — Боже, Шики… Она посмотрела на их соединённые руки. Большим пальцем медленно провела по его ладони, задержалась, затем крепче сжала пальц",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.028"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.027",
-          "state": "Планирует общий дом и отдельную клинику, настаивает на самостоятельном финансовом участии и совместном выборе проекта."
+          "seen": "s26.text.028",
+          "state": "Согласна на совместный дом в Стране Воды, готова к браку до окончания войны; ждёт прямого ответа на вопрос о предложении."
         },
         {
-          "state": "Планирует общий дом и отдельную клинику, настаивает на самостоятельном финансовом участии и совместном выборе проекта."
+          "state": "Согласна на совместный дом в Стране Воды, готова к браку до окончания войны; ждёт прямого ответа на вопрос о предложении."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.027"
+        "s26.text.028"
       ]
     },
     "karin_move_note_s25": {
@@ -6783,8 +6784,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json",
-        "s26.text.027"
+        "recovery/cast/mifune.json"
       ]
     },
     "minagi_zen": {
@@ -24026,9 +24026,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.027",
+        "s26.text.028",
         "s26.text.025",
-        "s26.text.026"
+        "s26.text.026",
+        "s26.text.027"
       ]
     },
     "place:e6f54a6629c6e346": {
@@ -28385,8 +28386,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s26.text.027"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -31102,5 +31102,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2871
+  "source_turns_indexed": 2872
 }
