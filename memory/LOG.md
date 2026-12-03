@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.071: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), вещь `karin_marriage_certificate_s26`, вещь `mugami_wedding_photos_s26`
 - s26.text.070: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
 - s26.text.069: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`)
 - s26.text.068: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), вещь `shiki_marriage_certificate_s26`, вещь `karin_marriage_certificate_s26`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s26.text.014: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`)
 - s26.text.013: Мугами Карин (`npc/karin`), Курама (`npc/kurama`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`)
 - s26.text.012: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), Шизунэ (`npc/shizune`), поправки игрока: 1
-- s26.text.011: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.070",
+  "cursor": "s26.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1507,22 +1507,22 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s26.text.070",
-          "state": "Выпил за супругов, пожелал беречь друг друга, освободил место для снимка.",
+          "seen": "s26.text.071",
+          "state": "Сфотографировал супругов с Сэйной, освободил пару от работы до утра 13.02 при отсутствии чрезвычайной ситуации.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         },
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "state": "Выпил за супругов, пожелал беречь друг друга, освободил место для снимка.",
+          "state": "Сфотографировал супругов с Сэйной, освободил пару от работы до утра 13.02 при отсутствии чрезвычайной ситуации.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
         "recovery/cast/ei.json",
         "recovery/HOT.json",
-        "s26.text.070"
+        "s26.text.071"
       ]
     },
     "endo_hajime": {
@@ -4395,7 +4395,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Мугами Карин",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0011-01-28T19:21:00",
@@ -4403,13 +4403,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.034"
-        },
-        {
-          "at": "0011-02-12T16:44:00",
-          "excerpt": "иальная печать Кумогакуре. **Регистратор:** — С настоящего момента ваш брак зарегистрирован. Мугами Шики и Мугами Карин, объявляю вас мужем и женой. Карин бросилась Шики на шею и поцеловала его. Сэйна окончательно перестала скрывать слёзы. Эй громко захлопал в",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.068"
         },
         {
           "at": "0011-02-12T16:45:00",
@@ -4424,22 +4417,29 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.070"
+        },
+        {
+          "at": "0011-02-12T16:48:00",
+          "excerpt": "ело. Карин бережно убрала свидетельство о браке во внутренний карман. Она подошла к Сэйне и обняла её. **Мугами Карин:** — Спасибо, что приехали. Для меня это очень много значит. Наставница поцеловала её в лоб. **Кирисава Сэйна:** — Будь счастлива, девочка моя",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.071"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.070",
-          "state": "Отпила саке за супругов, обняла мужа, приготовилась к фотографии со свидетельством."
+          "seen": "s26.text.071",
+          "state": "Счастлива, поблагодарила Сэйну, хочет провести вечер с мужем."
         },
         {
-          "state": "Отпила саке за супругов, обняла мужа, приготовилась к фотографии со свидетельством."
+          "state": "Счастлива, поблагодарила Сэйну, хочет провести вечер с мужем."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.070"
+        "s26.text.071"
       ]
     },
     "karin_case_documents_s26": {
@@ -4500,11 +4500,12 @@
       "projections": [
         {
           "holder": "karin",
-          "since": "s26.text.068"
+          "since": "s26.text.068",
+          "turn": "s26.text.071"
         }
       ],
       "sources": [
-        "s26.text.068"
+        "s26.text.071"
       ]
     },
     "karin_move_note_s25": {
@@ -5404,27 +5405,6 @@
       ],
       "sources": [
         "recovery/cast/kiri_research_chief.json"
-      ]
-    },
-    "kiri_sample_receipt_s16": {
-      "aliases": [
-        "kiri sample receipt s16"
-      ],
-      "facts": [],
-      "id": "kiri_sample_receipt_s16",
-      "kind": "item",
-      "label": "kiri sample receipt s16",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s16.text.087",
-          "turn": "s16.text.087"
-        }
-      ],
-      "sources": [
-        "s16.text.087"
       ]
     },
     "kiri_sample_research_report": {
@@ -7378,6 +7358,27 @@
         "s26.text.060"
       ]
     },
+    "mugami_wedding_photos_s26": {
+      "aliases": [
+        "mugami wedding photos s26",
+        "Два свадебных фотокадра семьи Мугами"
+      ],
+      "facts": [],
+      "id": "mugami_wedding_photos_s26",
+      "kind": "item",
+      "label": "Два свадебных фотокадра семьи Мугами",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "seina",
+          "since": "s26.text.071"
+        }
+      ],
+      "sources": [
+        "s26.text.071"
+      ]
+    },
     "naemnik_u_shakhty": {
       "aliases": [
         "naemnik u shakhty",
@@ -8956,7 +8957,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.070",
+        "s26.text.071",
         "s26.text.062",
         "s26.text.063",
         "s26.text.064",
@@ -8964,7 +8965,8 @@
         "s26.text.066",
         "s26.text.067",
         "s26.text.068",
-        "s26.text.069"
+        "s26.text.069",
+        "s26.text.070"
       ]
     },
     "place:095a688f86e2059a": {
@@ -27748,7 +27750,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -27756,13 +27758,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0011-02-12T16:44:00",
-          "excerpt": ". Сэйна подошла к ней и обняла. Обе женщины некоторое время стояли молча. Затем наставница повернулась к Шики. **Кирисава Сэйна:** — Твоя мать меня убьёт за то, что я присутствовала здесь, а она нет. Райкагэ направился к шкафу и достал оттуда запечатанную буты",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.068"
         },
         {
           "at": "0011-02-12T16:45:00",
@@ -27777,21 +27772,28 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.070"
+        },
+        {
+          "at": "0011-02-12T16:48:00",
+          "excerpt": "деюсь, военное командование никогда не узнает, чем я занимался сегодня вместо подготовки наступления. **Кирисава Сэйна:** — Поверьте, господин Райкагэ, сегодня вы сделали очень важное дело. Карин бережно убрала свидетельство о браке во внутренний карман. Она п",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.071"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.070",
-          "state": "Предложила сделать снимок молодожёнов для Нао, приготовила фотоаппарат."
+          "seen": "s26.text.071",
+          "state": "Сделала свадебный снимок, попросила вернуть её в Траву, хочет лично известить Нао и Акихиро; родители пока не знают."
         },
         {
-          "state": "Предложила сделать снимок молодожёнов для Нао, приготовила фотоаппарат."
+          "state": "Сделала свадебный снимок, попросила вернуть её в Траву, хочет лично известить Нао и Акихиро; родители пока не знают."
         }
       ],
       "sources": [
         "recovery/cast/seina.json",
         "recovery/HOT.json",
-        "s26.text.070"
+        "s26.text.071"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -30997,13 +30999,6 @@
   },
   "links": [
     {
-      "from": "kiri_sample_receipt_s16",
-      "source": "s16.text.087",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_light_kote_s16",
       "source": "s24.text.085",
       "status": "projected",
@@ -31411,12 +31406,19 @@
     },
     {
       "from": "karin_marriage_certificate_s26",
-      "source": "s26.text.068",
+      "source": "s26.text.071",
       "status": "projected",
       "to": "karin",
+      "type": "held_by"
+    },
+    {
+      "from": "mugami_wedding_photos_s26",
+      "source": "s26.text.071",
+      "status": "projected",
+      "to": "seina",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2914
+  "source_turns_indexed": 2915
 }
