@@ -1,4 +1,4 @@
-# Карин Узумаки · разговоры с Шики (203 ходов)
+# Карин Узумаки · разговоры с Шики (204 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -8,4 +8,4 @@
 - s23: 14 ходов, s23.text.089–s23.text.124 → `memory/npc/karin.talk.s23.md`
 - s24: 35 ходов, s24.text.108–s24.text.143 → `memory/npc/karin.talk.s24.md`
 - s25: 66 ходов, s25.text.065–s25.text.175 → `memory/npc/karin.talk.s25.md`
-- s26: 19 ходов, s26.text.001–s26.text.021 → `memory/npc/karin.talk.s26.md`
+- s26: 20 ходов, s26.text.001–s26.text.022 → `memory/npc/karin.talk.s26.md`

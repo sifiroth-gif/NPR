@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.021",
+  "cursor": "s26.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1022,11 +1022,11 @@
         {
           "holder": "ei",
           "since": "s26.text.018",
-          "turn": "s26.text.021"
+          "turn": "s26.text.022"
         }
       ],
       "sources": [
-        "s26.text.021"
+        "s26.text.022"
       ]
     },
     "cloud_double_corpse_s26": {
@@ -1085,11 +1085,12 @@
       "projections": [
         {
           "holder": "ei",
-          "since": "s26.text.020"
+          "since": "s26.text.020",
+          "turn": "s26.text.022"
         }
       ],
       "sources": [
-        "s26.text.020"
+        "s26.text.022"
       ]
     },
     "collector_controller_s19": {
@@ -1462,7 +1463,7 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s26.text.021",
+          "seen": "s26.text.022",
           "state": "Распорядился сохранить донесения и показания свидетелей превращения; намерен запросить захват живого двойника при возможности.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
@@ -1477,7 +1478,7 @@
       "sources": [
         "recovery/cast/ei.json",
         "recovery/HOT.json",
-        "s26.text.021"
+        "s26.text.022"
       ]
     },
     "endo_hajime": {
@@ -4350,7 +4351,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 106,
+      "mention_count": 107,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4358,13 +4359,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-28T17:44:00",
-          "excerpt": "прежде эластичный фрагмент ткани постепенно уплотнился. Карин немедленно приблизилась к микроскопу. **Карин Узумаки:** — Ого… Девушка осторожно коснулась края биоптата лабораторной иглой. Обработанный участок утратил первоначальную пластичность. При механическ",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.019"
         },
         {
           "at": "0011-01-28T17:47:00",
@@ -4379,12 +4373,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.021"
+        },
+        {
+          "at": "0011-01-28T18:08:00",
+          "excerpt": "риготовил раствор, наполнил резервуар пульверизатора и распылил средство на собственное предплечье. **Карин Узумаки:** — Шики! Она возмущённо посмотрела на него, а затем перевела взгляд на обработанный участок кожи. Мелкие прозрачные капли задержались на повер",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.022"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.021",
+          "seen": "s26.text.022",
           "state": "Провела сравнительный опыт с человеческим посмертным контролем, отметила различие, требует проверки на живом двойнике."
         },
         {
@@ -4394,7 +4395,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.021"
+        "s26.text.022"
       ]
     },
     "karin_move_note_s25": {
@@ -15447,13 +15448,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.021",
+        "s26.text.022",
         "s26.text.015",
         "s26.text.016",
         "s26.text.017",
         "s26.text.018",
         "s26.text.019",
-        "s26.text.020"
+        "s26.text.020",
+        "s26.text.021"
       ]
     },
     "place:6c7a0d1a1458d1c6": {
@@ -31069,19 +31071,19 @@
     },
     {
       "from": "cloud_borax_s26",
-      "source": "s26.text.021",
+      "source": "s26.text.022",
       "status": "projected",
       "to": "ei",
       "type": "held_by"
     },
     {
       "from": "cloud_lab_sprayer_s26",
-      "source": "s26.text.020",
+      "source": "s26.text.022",
       "status": "projected",
       "to": "ei",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2865
+  "source_turns_indexed": 2866
 }
