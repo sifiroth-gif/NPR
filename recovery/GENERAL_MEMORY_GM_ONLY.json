@@ -250,6 +250,28 @@
         "s25.text.046"
       ]
     },
+    "alliance_intel_mimics_s25": {
+      "aliases": [
+        "alliance intel mimics s25",
+        "Срочное донесение разведки Союза о неизвестных существах"
+      ],
+      "facts": [],
+      "id": "alliance_intel_mimics_s25",
+      "kind": "item",
+      "label": "Срочное донесение разведки Союза о неизвестных существах",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s25.text.176",
+          "turn": "s25.text.176"
+        }
+      ],
+      "sources": [
+        "s25.text.176"
+      ]
+    },
     "ao": {
       "aliases": [],
       "facts": [],
@@ -1190,11 +1212,11 @@
         {
           "holder": "mifune",
           "since": "s25.text.149",
-          "turn": "s25.text.149"
+          "turn": "s25.text.172"
         }
       ],
       "sources": [
-        "s25.text.149"
+        "s25.text.172"
       ]
     },
     "dark_young_guide_s23": {
@@ -30930,7 +30952,7 @@
     },
     {
       "from": "danzo_jurisdiction_protocol_s25",
-      "source": "s25.text.149",
+      "source": "s25.text.172",
       "status": "projected",
       "to": "mifune",
       "type": "held_by"
@@ -30938,6 +30960,13 @@
     {
       "from": "turtle_island_return_mark_s25",
       "source": "s25.text.165",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "alliance_intel_mimics_s25",
+      "source": "s25.text.176",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
