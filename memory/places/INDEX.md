@@ -105,6 +105,7 @@
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 6 ход(ов), s01–s25
 - Конохагакуре, квартира Наруто · `places/konokhagakure-kvartira-naruto` · 6 ход(ов), s15–s15
 - Конохагакуре, поместье Хьюга · `places/konokhagakure-pomeste-khyuga` · 6 ход(ов), s19–s19
+- Кумогакуре, госпиталь · `places/kumogakure-gospital` · 6 ход(ов), s26–s26
 - Кусагакуре, Архив техник и печатей · `places/kusagakure-arkhiv-tekhnik-i-pechatey` · 6 ход(ов), s03–s03
 - Кусагакуре, кабинет Кирисавы Сэйны · `places/kusagakure-kabinet-kirisavy-seyny` · 6 ход(ов), s04–s05
 - Кусагакуре, хранилище В-7 · `places/kusagakure-khranilishche-v-7` · 6 ход(ов), s06–s08
@@ -122,7 +123,6 @@
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
 - Конохагакуре, торговая улица · `places/konokhagakure-torgovaya-ulitsa` · 5 ход(ов), s01–s19
 - Конохагакуре, закрытый тренировочный полигон · `places/konokhagakure-zakrytyy-trenirovochnyy-poligon` · 5 ход(ов), s15–s15
-- Кумогакуре, госпиталь · `places/kumogakure-gospital` · 5 ход(ов), s26–s26
 - Кусагакуре, личный кабинет Кирисавы Сэйны · `places/kusagakure-lichnyy-kabinet-kirisavy-seyny` · 5 ход(ов), s05–s05
 - Кусагакуре, подземное хранилище УВБ · `places/kusagakure-podzemnoe-khranilishche-uvb` · 5 ход(ов), s08–s08
 - Кусагакуре, восточный коллектор · `places/kusagakure-vostochnyy-kollektor` · 5 ход(ов), s19–s19
