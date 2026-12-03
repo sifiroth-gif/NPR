@@ -9,9 +9,9 @@
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 57 ход(ов), s15–s19
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
+- Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 51 ход(ов), s08–s26
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
 - Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 50 ход(ов), s20–s23
-- Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 49 ход(ов), s08–s26
 - Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 49 ход(ов), s23–s24
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 46 ход(ов), s09–s22
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
