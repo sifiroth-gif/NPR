@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.009: Мифунэ (`npc/mifune`), Хаширама Сенджу (`npc/hashirama`), Хирузен Сарутоби (`npc/hiruzen`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Минато Намикадзе (`npc/minato`), вещь `iron_kagero_friendship_agreement`, план сюжета
 - s25.text.008: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.007: Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s25.text.006: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.095: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.094: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), план сюжета
 - s24.text.093: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), план сюжета
-- s24.text.092: Орочимару (`npc/orochimaru`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета

@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.008`
+# Карта мира NPR · на ходе `s25.text.009`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,14 +6,14 @@
 - места · `places/INDEX` (435) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (314)
+- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune` · в сцене
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
-- Хаширама Сенджу (Хаширама, Сенджу) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
+- Тобирама Сенджу (Тобирама) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
 - Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen` · в сцене
-- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
-- Тобирама Сенджу (Тобирама) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin`
 - Мугами Акихиро (Мугами, Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro`
@@ -328,7 +328,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (184)
+## Вещи (185)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
@@ -365,6 +365,7 @@
 - `hokage_genetic_sample_tobirama_s23` · `items/hokage_genetic_sample_tobirama_s23`
 - `hoshina_journal_1184` · `items/hoshina_journal_1184`
 - `inquiry_contact_token` · `items/inquiry_contact_token`
+- `iron_kagero_friendship_agreement` · `items/iron_kagero_friendship_agreement`
 - `itachi_akatsuki_cloak_s20` · `items/itachi_akatsuki_cloak_s20`
 - `itachi_akatsuki_ring_s20` · `items/itachi_akatsuki_ring_s20`
 - `itachi_hiraishin_coin` · `items/itachi_hiraishin_coin`
