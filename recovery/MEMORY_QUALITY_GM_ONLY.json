@@ -5,44 +5,32 @@
     "gaara",
     "hashirama",
     "hiruzen",
-    "kisame",
     "mifune",
-    "minato",
     "onoki",
-    "sasuke"
+    "tobirama",
+    "ao",
+    "ei"
   ],
-  "cursor": "s25.text.022",
+  "cursor": "s25.text.024",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6320,
-  "index_entities": 1179,
-  "index_source_records": 2692,
-  "indexed_cursor": "s25.text.022",
+  "focus_bytes": 6208,
+  "index_entities": 1178,
+  "index_source_records": 2694,
+  "indexed_cursor": "s25.text.024",
   "kinds": {
-    "canon": 1,
     "entity": 2,
     "item": 58,
     "npc": 281,
     "place": 835,
     "thread": 2
   },
-  "missing_critical": [
-    "terumi_mei",
-    "tobirama",
-    "ao",
-    "ei"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s25.text.022:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -501,10 +489,10 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
-  "status": "review_required",
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
