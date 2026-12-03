@@ -1,23 +1,24 @@
 {
   "current_focus": [
-    "jiraiya",
-    "kakashi",
     "karin",
+    "mifune",
     "minato",
+    "naruto",
     "place:f981b12da5808c09",
-    "tsunade",
-    "karin_move_note_s25",
-    "karin_travel_medical_study_set_s25",
-    "shiki_blank_plate_2_s19",
-    "shiki_kakashi_coin_s19"
+    "jiraiya",
+    "danzo_severed_arm_s25",
+    "iron_kagero_friendship_agreement",
+    "iron_kagero_friendship_copy",
+    "iron_north_watchtower_photo_s25"
   ],
-  "cursor": "s25.text.120",
+  "cursor": "s25.text.121",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4250,
-  "index_entities": 1193,
-  "index_source_records": 2790,
-  "indexed_cursor": "s25.text.120",
+  "focus_bytes": 4172,
+  "index_entities": 1194,
+  "index_source_records": 2791,
+  "indexed_cursor": "s25.text.121",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
@@ -31,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.121:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
