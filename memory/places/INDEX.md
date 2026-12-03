@@ -171,6 +171,7 @@
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
+- Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
 - Страна Огня, лес у пункта выплаты наград · `places/strana-ognya-les-u-punkta-vyplaty-nagrad` · 3 ход(ов), s15–s15
 - Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 3 ход(ов), s25–s25
@@ -224,7 +225,6 @@
 - Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
-- Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 2 ход(ов), s25–s25
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 2 ход(ов), s23–s23
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
 - Страна Огня, лес перед старым убежищем Учиха · `places/strana-ognya-les-pered-starym-ubezhishchem-uchikha` · 2 ход(ов), s19–s20
