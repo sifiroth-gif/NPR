@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.019",
+  "cursor": "s25.text.020",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -233,13 +233,18 @@
       "projections": [
         {
           "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
-          "seen": "s19.text.125",
+          "seen": "s25.text.020",
           "voice": "Деловая твёрдость, точность, сдержанная резкость.",
+          "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
+        },
+        {
+          "fears": "Самовольное действие ведомства, срыв переговоров и новый международный инцидент.",
           "wants": "Согласовать приемлемые для Мэй условия урегулирования без уступки безопасности деревни."
         }
       ],
       "sources": [
-        "recovery/cast/ao.json"
+        "recovery/cast/ao.json",
+        "recovery/HOT.json"
       ]
     },
     "aoda": {
@@ -594,20 +599,20 @@
         "recovery/cast/baki.json"
       ]
     },
-    "canon:s25.text.019:0": {
+    "canon:s25.text.020:0": {
       "aliases": [
-        "canon:s25.text.019:0",
-        "Уточнение игрока s25.text.019: исходный канонический эпизод Совета — Данзо использует Котоамацуками на Мифунэ ради назначения главнокомандующим. В кампании попытка произошла, дальн"
+        "canon:s25.text.020:0",
+        "s25.text.020: напоминание игрока — на Совете должен появиться человек в маске и объявить Четвёртую мировую войну шиноби. Событие s20_war_declaration остаётся назначенным на 01.12; "
       ],
       "facts": [],
-      "id": "canon:s25.text.019:0",
+      "id": "canon:s25.text.020:0",
       "kind": "canon",
-      "label": "Уточнение игрока s25.text.019: исходный канонический эпизод Совета — Данзо использует Котоамацуками на Мифунэ ради назначения главнокомандующим. В кампании попытка произошла, дальн",
+      "label": "s25.text.020: напоминание игрока — на Совете должен появиться человек в маске и объявить Четвёртую мировую войну шиноби. Событие s20_war_declaration остаётся назначенным на 01.12; ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.019"
+        "s25.text.020"
       ]
     },
     "captive_guard": {
@@ -1084,7 +1089,7 @@
       "id": "danzo",
       "kind": "npc",
       "label": "Шимура Данзо",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0010-10-27T16:38:00",
@@ -1092,17 +1097,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.142"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "rd Tsuchikage five kage summit Naruto anime\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Ооноки** <caption>Третий Цучикагэ · Ивагакуре</caption> </box> </row> <row align=start> <AsyncImage query=\"Danzo Shimura five kage summit Naruto Shippuden\" a",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
-          "state": "На Совете; Ао публично обвинил его в воздействии на Мифунэ посредством глаза Шисуи. Кандидатура Данзо оспорена, группа Шики ещё не предстала перед ним."
+          "seen": "s25.text.020",
+          "state": "Увидел Шики на Совете, возразил против допуска разыскиваемого шиноби; личности спутников не установлены."
+        },
+        {
+          "state": "Увидел Шики на Совете, возразил против допуска разыскиваемого шиноби; личности спутников не установлены."
         }
       ],
       "sources": [
         "recovery/cast/danzo.json",
-        "s25.text.019"
+        "recovery/HOT.json",
+        "s25.text.020"
       ]
     },
     "dark_young_guide_s23": {
@@ -1281,6 +1297,36 @@
       ],
       "sources": [
         "recovery/cast/ebizo.json"
+      ]
+    },
+    "ei": {
+      "aliases": [],
+      "facts": [],
+      "id": "ei",
+      "kind": "npc",
+      "label": "Эй",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "fears": "Новая потеря близких, предательство союзника.",
+          "role": "Руководитель Кумогакуре",
+          "seen": "s25.text.020",
+          "state": "Потребовал объяснений после обвинения Данзо; спросил о новых прибывших.",
+          "voice": "Прямой, громкий, нетерпеливый.",
+          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
+        },
+        {
+          "fears": "Новая потеря близких, предательство союзника.",
+          "role": "Руководитель Кумогакуре",
+          "state": "Потребовал объяснений после обвинения Данзо; спросил о новых прибывших.",
+          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
+        }
+      ],
+      "sources": [
+        "recovery/cast/ei.json",
+        "recovery/HOT.json",
+        "s25.text.020"
       ]
     },
     "endo_hajime": {
@@ -2074,7 +2120,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 96,
+      "mention_count": 97,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2082,13 +2128,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0010-10-21T10:29:00",
-          "excerpt": "а медицинскую папку к себе, освобождая место на столе. Из пластины донёсся знакомый голос Кадзекагэ. **Гаара:** — Шики, появились новые обстоятельства. Райкагэ Эй выступил с инициативой созвать Совет пяти Кагэ в Стране Железа. Предложенная дата — первое декабр",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.091"
         },
         {
           "at": "0010-10-21T10:30:00",
@@ -2103,16 +2142,28 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.093"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "Над ними висели полотнища с обозначениями великих деревень. <box gap={3}> <row align=start> <AsyncImage query=\"Gaara five kage summit Kazekage anime Naruto Shippuden\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Гаара** <caption>Пятый Кадзекагэ · Сунаг",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
         {
-          "seen": "s24.text.012",
-          "state": "Завершил прямую связь, согласившись озвучить позицию Шики непосредственно на Совете."
+          "seen": "s25.text.020",
+          "state": "Назвал Шики по имени перед Советом."
+        },
+        {
+          "state": "Назвал Шики по имени перед Советом."
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "recovery/HOT.json",
+        "s25.text.020"
       ]
     },
     "gai": {
@@ -2647,7 +2698,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Самостоятельно расспросил Мифунэ об истории нейтралитета и положении малых стран.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2973,7 +3024,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Подготовил показания, после вести о Данзо взял их и намерен говорить лично."
         },
         {
@@ -2982,8 +3033,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s25.text.019"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3322,7 +3372,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 367,
+      "mention_count": 368,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3330,13 +3380,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-27T11:29:00",
-          "excerpt": "правил листы на подоконнике, придерживая их ладонью, пока Саске внимательно перечитывал отдельные фрагменты. Итачи присоединился к ним несколько позднее. Мифунэ не мешал их разговору. --- <text color=\"secondary\" size=\"xs\">11:26</text> Дверь открылась. Вернулся",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.012"
         },
         {
           "at": "0010-11-27T12:08:00",
@@ -3351,11 +3394,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.019"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "Шики:** — Ну что, господа… Шики надел капюшон. **Мугами Шики:** — Наш выход. Кисамэ широко улыбнулся. Итачи поправил дорожный плащ, а Хирузен прижал к боку папку с показаниями. Спутники также скрыли лица под капюшонами. Мифунэ повёл восьмерых по коридору. За м",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Услышав сообщение об обвинении и глазе Шисуи, назвал Котоамацуками; не видел применение лично."
         },
         {
@@ -3366,8 +3416,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s25.text.019"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5316,7 +5365,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Добровольно подписал договор дружбы."
         },
         {
@@ -6585,7 +6634,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6593,13 +6642,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-11-27T12:06:00",
-          "excerpt": "lor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 12:06</text> ### Страна Железа. Резиденция Мифунэ **Какаши Хатаке:** — Помимо меня, Джирайя-сама. О других осведомлённых в Конохе мне неизвестно. Мифунэ облегчённо выдохнул. Хирузен расположился напротив",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.017"
         },
         {
           "at": "0010-11-27T12:08:00",
@@ -6614,28 +6656,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.019"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "ил дорожный плащ, а Хирузен прижал к боку папку с показаниями. Спутники также скрыли лица под капюшонами. Мифунэ повёл восьмерых по коридору. За массивными дверями слышались голоса. Один из них, низкий и раскатистый, явно принадлежал человеку, утратившему терп",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.019",
-          "state": "Сообщил об обвинении Ао после собственного выдвижения Данзо; лично пригласил восьмерых на последний пункт Совета.",
+          "seen": "s25.text.020",
+          "state": "Представил Кагэро, подтвердил защиту Шики и предоставил слово.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         },
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Сообщил об обвинении Ао после собственного выдвижения Данзо; лично пригласил восьмерых на последний пункт Совета.",
+          "state": "Представил Кагэро, подтвердил защиту Шики и предоставил слово.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
         "recovery/HOT.json",
-        "s25.text.019"
+        "s25.text.020"
       ]
     },
     "mifune_communicator_s25": {
@@ -6831,7 +6880,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Спросил Какаши о Наруто, получил ограниченное подтверждение жизни без свежих координат; ожидает ответ Джирайи.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7270,7 +7319,7 @@
       "id": "naruto",
       "kind": "npc",
       "label": "Наруто Узумаки",
-      "mention_count": 82,
+      "mention_count": 83,
       "mentions": [
         {
           "at": "0001-07-03T11:27:00",
@@ -7278,13 +7327,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.092"
-        },
-        {
-          "at": "0010-08-03T10:32:00",
-          "excerpt": "лаза чуть заметно сместились к переносице. Он моргнул, посмотрел на Фукасаку, затем вновь скосил глаза. **Наруто Узумаки:** — А… **Мугами Шики:** — Ну вот, заметил. Теперь будешь какое-то время обращать на него внимание. Шики тихо рассмеялся. Наруто попытался ",
-          "source": "archive/session-022-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s22.text.109"
         },
         {
           "at": "0010-08-03T11:00:00",
@@ -7299,6 +7341,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.004"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "ями великих деревень. <box gap={3}> <row align=start> <AsyncImage query=\"Gaara five kage summit Kazekage anime Naruto Shippuden\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Гаара** <caption>Пятый Кадзекагэ · Сунагакуре</caption> </box> </row>",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
@@ -7497,6 +7546,54 @@
       ],
       "sources": [
         "recovery/cast/nori.json"
+      ]
+    },
+    "onoki": {
+      "aliases": [
+        "onoki",
+        "Ооноки"
+      ],
+      "facts": [],
+      "id": "onoki",
+      "kind": "npc",
+      "label": "Ооноки",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0010-04-23T14:09:00",
+          "excerpt": "троль 5.5. Высший уровень Кагэ, SS условная оценка угрозы, не новый официальный ранг. Джирайя в режиме отшельника, Цунадэ, Райкагэ, Ооноки, Итачи, Пэйн, Обито и Мадара способны составить конкуренцию, исход зависит от условий, опыта и костей. Шики показал малый",
+          "source": "archive/session-015-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s15.text.132"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "mit Naruto anime\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Эй** <caption>Четвёртый Райкагэ · Кумогакуре</caption> </box> </row> <row align=start> <AsyncImage query=\"Onoki third Tsuchikage five kage summit Naruto anime\" aspectRatio=\"1:1\" maxWid",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
+        }
+      ],
+      "projections": [
+        {
+          "fears": "Подчинение чужой власти и возрождение старых угроз.",
+          "role": "Руководитель Ивагакуре",
+          "seen": "s25.text.020",
+          "state": "Не знаком с Кагэро, изучает прибывших.",
+          "voice": "Сухой, скептический.",
+          "wants": "Защитить Камень, сохранить свободу политического манёвра."
+        },
+        {
+          "fears": "Подчинение чужой власти и возрождение старых угроз.",
+          "role": "Руководитель Ивагакуре",
+          "state": "Не знаком с Кагэро, изучает прибывших.",
+          "wants": "Защитить Камень, сохранить свободу политического манёвра."
+        }
+      ],
+      "sources": [
+        "recovery/cast/onoki.json",
+        "recovery/HOT.json",
+        "s25.text.020"
       ]
     },
     "orderly": {
@@ -11411,6 +11508,24 @@
       "projections": [],
       "sources": [
         "s05.text.010"
+      ]
+    },
+    "place:3a45e99000a6cc7e": {
+      "aliases": [
+        "place:3a45e99000a6cc7e",
+        "Страна Железа, зал Совета пяти Кагэ",
+        "Страна Железа",
+        "зал Совета пяти Кагэ"
+      ],
+      "facts": [],
+      "id": "place:3a45e99000a6cc7e",
+      "kind": "place",
+      "label": "Страна Железа, зал Совета пяти Кагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.020"
       ]
     },
     "place:3a62621784821063": {
@@ -26391,7 +26506,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Лично обещал Мифунэ не нападать первым; сохранил право защищать себя и свидетелей."
         },
         {
@@ -28807,13 +28922,14 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй"
+        "Тэруми Мэй",
+        "terumi_mei"
       ],
       "facts": [],
       "id": "terumi_mei",
       "kind": "npc",
       "label": "Тэруми Мэй",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-04-27T12:00:00",
@@ -28821,13 +28937,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.076"
-        },
-        {
-          "at": "0010-05-21T10:19:00",
-          "excerpt": "витие и применение его собственных способностей. <divider/> Срок действия: бессрочно. От имени Киригакуре: **Пятая Мидзукагэ — Тэруми Мэй.** Мугами Шики: ____________________ </box> Мидзукагэ подписала оба экземпляра и поставила личную печать. Ао проверил отти",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.014"
         },
         {
           "at": "0010-07-13T07:33:00",
@@ -28842,18 +28951,31 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.072"
+        },
+        {
+          "at": "0010-12-01T14:55:00",
+          "excerpt": "</row> <row align=start> <AsyncImage query=\"Mei Terumi five kage summit Naruto Shippuden\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Тэруми Мэй** <caption>Пятая Мидзукагэ · Киригакуре</caption> </box> </row> <row align=start> <AsyncImage q",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.020"
         }
       ],
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s24.text.040",
-          "state": "Поручила зафиксировать сообщение Шики, подтвердила договор, завершила разговор. При возможных требованиях Листа намерена получить письменное основание.",
+          "seen": "s25.text.020",
+          "state": "Подтвердила дипломатические отношения Кири с Шики.",
           "voice": "Мягкая, властная, не терпит перебиваний."
+        },
+        {
+          "role": "Пятая Мидзукагэ.",
+          "state": "Подтвердила дипломатические отношения Кири с Шики."
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json"
+        "recovery/cast/terumi_mei.json",
+        "recovery/HOT.json",
+        "s25.text.020"
       ]
     },
     "tetsu": {
@@ -29016,7 +29138,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.019",
+          "seen": "s25.text.020",
           "state": "Предложил подготовить выступление и согласовать объём раскрываемых сведений о человеке в маске.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -30240,5 +30362,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2689
+  "source_turns_indexed": 2690
 }

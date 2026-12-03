@@ -1,31 +1,36 @@
 {
   "current_focus": [
     "itachi",
+    "danzo",
+    "gaara",
     "hashirama",
     "hiruzen",
     "kisame",
     "mifune",
     "minato",
-    "sasuke",
-    "tobirama",
-    "place:79414ee6733ee8e5",
-    "iron_kagero_friendship_agreement"
+    "onoki",
+    "sasuke"
   ],
-  "cursor": "s25.text.019",
+  "cursor": "s25.text.020",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6142,
-  "index_entities": 1176,
-  "index_source_records": 2689,
-  "indexed_cursor": "s25.text.019",
+  "focus_bytes": 6155,
+  "index_entities": 1179,
+  "index_source_records": 2690,
+  "indexed_cursor": "s25.text.020",
   "kinds": {
     "canon": 1,
     "entity": 2,
     "item": 58,
-    "npc": 279,
-    "place": 834,
+    "npc": 281,
+    "place": 835,
     "thread": 2
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "terumi_mei",
+    "tobirama",
+    "ao",
+    "ei"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -35,7 +40,7 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s25.text.019:0",
+      "id": "canon:s25.text.020:0",
       "kind": "canon"
     },
     {
@@ -499,7 +504,7 @@
   "self_query_at_1": 77,
   "self_query_at_5": 77,
   "self_query_count": 77,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
