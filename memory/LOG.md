@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.044: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Глава Кусагакуре (`npc/kusa_head`)
+- s26.text.043: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), вещь `karin_return_coin_s25`, поправки игрока: 1
 - s26.text.042: Такаги Рэн (`npc/takagi_ren`), Карин Узумаки (`npc/karin`)
 - s26.text.041: Карин Узумаки (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s26.text.040: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
@@ -60,5 +62,3 @@
 - s25.text.163: Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
 - s25.text.162: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Коюки (`npc/western_nest_young_courier`), Мифунэ (`npc/mifune`), Джирайя (`npc/jiraiya`), поправки игрока: 2
 - s25.text.161: Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 2
-- s25.text.160: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), поправки игрока: 2
-- s25.text.159: Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`)
