@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.062: Карин Узумаки (`npc/karin`), Эй (`npc/ei`), вещь `karin_case_documents_s26`, поправки игрока: 1
+- s26.text.061: Карин Узумаки (`npc/karin`), вещь `karin_case_documents_s26`, вещь `karin_return_coin_s25`
 - s26.text.060: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), Кирисава Сэйна (`npc/seina`), Глава Кусагакуре (`npc/kusa_head`), Эй (`npc/ei`), вещь `mugami_family_ring`, вещь `cloud_guest_return_mark_s26`, вещь `karin_case_documents_s26`, вещь `karin_temporary_protection_s26`, поправки игрока: 2
 - s26.text.059: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.058: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
@@ -60,5 +62,3 @@
 - s26.text.005: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`)
 - s26.text.004: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`)
 - s26.text.003: Киллер Би (`npc/killer_b`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Шизунэ (`npc/shizune`), Джирайя (`npc/jiraiya`), Саске Учиха (`npc/sasuke`), Какаши Хатакэ (`npc/kakashi`)
-- s26.text.002: Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
-- s26.text.001: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Цунадэ (`npc/tsunade`)

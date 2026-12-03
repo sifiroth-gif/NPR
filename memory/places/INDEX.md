@@ -208,6 +208,7 @@
 - Кусагакуре, северный хозяйственный квартал · `places/kusagakure-severnyy-khozyaystvennyy-kvartal` · 2 ход(ов), s05–s11
 - Кусагакуре, северный проезд УВБ возле повозки · `places/kusagakure-severnyy-proezd-uvb-vozle-povozki` · 2 ход(ов), s05–s05
 - Кусагакуре, Северный вход в старый водоотвод · `places/kusagakure-severnyy-vkhod-v-staryy-vodootvod` · 2 ход(ов), s02–s02
+- Кусагакуре, сквер рядом со зданием суда · `places/kusagakure-skver-ryadom-so-zdaniem-suda` · 2 ход(ов), s26–s26
 - Кусагакуре, служебный двор старого административного крыла · `places/kusagakure-sluzhebnyy-dvor-starogo-administrativnogo-kryla` · 2 ход(ов), s06–s06
 - Кусагакуре, собственный дом Магами Шики · `places/kusagakure-sobstvennyy-dom-magami-shiki` · 2 ход(ов), s04–s04
 - Кусагакуре, собственный дом Мугами Шики · `places/kusagakure-sobstvennyy-dom-mugami-shiki` · 2 ход(ов), s08–s08
@@ -286,6 +287,7 @@
 - Конохагакуре, южные ворота · `places/konokhagakure-yuzhnye-vorota` · 1 ход(ов), s15–s15
 - Конохагакуре, Западное медицинское крыло главной арены · `places/konokhagakure-zapadnoe-meditsinskoe-krylo-glavnoy-areny` · 1 ход(ов), s02–s02
 - Конохагакуре, жилой квартал неподалёку от родительского дома · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-roditelskogo-doma` · 1 ход(ов), s19–s19
+- Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 1 ход(ов), s26–s26
 - Кусагакуре, боковой переулок и хозяйственная пристройка дома Мугами Шики · `places/kusagakure-bokovoy-pereulok-i-khozyaystvennaya-pristroyka-do` · 1 ход(ов), s08–s08
 - Кусагакуре, боковой переулок у дома Мугами Шики · `places/kusagakure-bokovoy-pereulok-u-doma-mugami-shiki` · 1 ход(ов), s08–s08
 - Кусагакуре, Боковой проход возле дома Мугами Шики · `places/kusagakure-bokovoy-prokhod-vozle-doma-mugami-shiki` · 1 ход(ов), s02–s02
@@ -308,7 +310,6 @@
 - Кусагакуре, северный проезд УВБ у старой котельной · `places/kusagakure-severnyy-proezd-uvb-u-staroy-kotelnoy` · 1 ход(ов), s05–s05
 - Кусагакуре, северный служебный проезд УВБ у повозки · `places/kusagakure-severnyy-sluzhebnyy-proezd-uvb-u-povozki` · 1 ход(ов), s05–s05
 - Кусагакуре, Штаб управления безопасности · `places/kusagakure-shtab-upravleniya-bezopasnosti` · 1 ход(ов), s02–s02
-- Кусагакуре, сквер рядом со зданием суда · `places/kusagakure-skver-ryadom-so-zdaniem-suda` · 1 ход(ов), s26–s26
 - Кусагакуре, Старый водоотвод за западным корпусом госпиталя · `places/kusagakure-staryy-vodootvod-za-zapadnym-korpusom-gospitalya` · 1 ход(ов), s02–s02
 - Кусагакуре, тёмный проход у западного водоотводного канала · `places/kusagakure-temnyy-prokhod-u-zapadnogo-vodootvodnogo-kanala` · 1 ход(ов), s04–s04
 - Кусагакуре, центральный административный корпус · `places/kusagakure-tsentralnyy-administrativnyy-korpus` · 1 ход(ов), s07–s07
