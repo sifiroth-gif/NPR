@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.138",
+  "cursor": "s25.text.139",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -621,22 +621,6 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
-      ]
-    },
-    "canon:s25.text.138:0": {
-      "aliases": [
-        "canon:s25.text.138:0",
-        "s25.text.138: поправка игрока ведущему — учитывать быстрый темп восстановления Цунадэ и её собственную медицинскую компетентность. По текущему докладу Цунадэ уже может применять ме"
-      ],
-      "facts": [],
-      "id": "canon:s25.text.138:0",
-      "kind": "canon",
-      "label": "s25.text.138: поправка игрока ведущему — учитывать быстрый темп восстановления Цунадэ и её собственную медицинскую компетентность. По текущему докладу Цунадэ уже может применять ме",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s25.text.138"
       ]
     },
     "captive_guard": {
@@ -4364,17 +4348,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.138",
-          "state": "Рядом с Шики у костра, укрыла их ноги одеялом."
+          "seen": "s25.text.139",
+          "state": "Согревается в объятиях Шики, хочет познакомиться с медиками Облака."
         },
         {
-          "state": "Рядом с Шики у костра, укрыла их ноги одеялом."
+          "state": "Согревается в объятиях Шики, хочет познакомиться с медиками Облака."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.138"
+        "s25.text.139"
       ]
     },
     "karin_move_note_s25": {
@@ -4799,8 +4783,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4844,8 +4827,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "s25.text.138"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6933,7 +6915,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 106,
+      "mention_count": 107,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -6941,13 +6923,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0010-12-04T18:35:00",
-          "excerpt": "тов публично дать показания. Минато внимательно выслушал сообщение, остановившись возле заснеженной сосны. **Минато Намикадзе:** — Что ж, теперь руководству Листа будет гораздо сложнее проигнорировать этот вопрос. **Саске Учиха:** — Посмотрим. Пока ждём ответа",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.134"
         },
         {
           "at": "0010-12-06T18:29:00",
@@ -6962,26 +6937,33 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.138"
+        },
+        {
+          "at": "0010-12-06T18:54:00",
+          "excerpt": "ть ужин. Он посмотрел на обнявшуюся пару, достал из дорожной сумки запасное одеяло и протянул его Карин. **Минато Намикадзе:** — Возьмите. Ночью обещает быть холоднее. Карин поблагодарила его и укрыла им себя и Шики. Огонь освещал старые деревянные колонны свя",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.139"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.138",
-          "state": "Поговорил с Цунадэ, продолжает опекать сына. Предложил Наруто выбирать места для тренировок по дороге.",
+          "seen": "s25.text.139",
+          "state": "Начал готовить ужин, поделился запасным одеялом.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Поговорил с Цунадэ, продолжает опекать сына. Предложил Наруто выбирать места для тренировок по дороге.",
+          "state": "Начал готовить ужин, поделился запасным одеялом.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s25.text.138"
+        "s25.text.139"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7461,7 +7443,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.138",
+          "seen": "s25.text.139",
           "state": "Поздоровался с Цунадэ, рад её восстановлению. Вместе с Минато изучает маршрут для тренировок."
         },
         {
@@ -7470,8 +7452,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s25.text.138"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -16970,10 +16951,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.138",
+        "s25.text.139",
         "s25.text.135",
         "s25.text.136",
-        "s25.text.137"
+        "s25.text.137",
+        "s25.text.138"
       ]
     },
     "place:80b2ed1f3327fbca": {
@@ -28121,8 +28103,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "s25.text.138"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -29644,8 +29625,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s25.text.138"
+        "recovery/cast/tsunade.json"
       ]
     },
     "ubbo_sathla": {
@@ -30779,5 +30759,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2808
+  "source_turns_indexed": 2809
 }
