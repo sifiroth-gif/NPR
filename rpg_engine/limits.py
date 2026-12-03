@@ -22,7 +22,6 @@ BRIEF_HARD = 162_240          # GM_BRIEF: предел
 # игрока стало 19 (7,6 КБ) — прежние 14/17 КБ не держались ни одним ходом. Сверх цели код ужимает сам.
 NEXT_TARGET = 67_600         # пакет хода: цель (24.11.2026: + историческая память присутствующих)
 NEXT_HARD = 84_500           # пакет хода: предел
-SESSION_TURNS = 120          # длинная сессия: пора закрыть
 WARN = 0.9                   # с какой доли предела предупреждать
 REMIND_TURNS = 15            # одно и то же предупреждение — не чаще раза в 15 ходов
 
@@ -81,14 +80,8 @@ def check(state_dir, hot, *, hot_bytes, secret_bytes, engine=ENGINE):
         if size > limit:
             add(f"rule:{name}", f"файл правил {name} (знаков)", size, limit, [ACT_RULE, ACT_RAISE])
     cursor = (hot.get("cursor") or {}).get("id") or ""
-    seq = int(cursor.rsplit(".", 1)[-1]) if cursor[-3:].isdigit() else 0
-    # Closing a session preserves the final played cursor until the next turn.
-    # Its 129 turns must not count as 129 turns of the newly opened session.
-    if (hot.get("handoff") or {}).get("last_turn") == cursor:
-        seq = 0
-    if seq >= SESSION_TURNS * WARN:
-        items.append({"key": "session", "what": f"сессия идёт {seq} ходов (рекомендуется до {SESSION_TURNS})",
-                      "acts": [ACT_CLOSE], "over": seq > SESSION_TURNS})
+    # С 03.12.2026 сессия заканчивается по решению игрока, не по числу ходов.
+    # Предупреждения о памяти и длине чата независимы от номера хода сессии.
     chat = (hot.get("fold") or {}).get("chat") or {}
     if int(chat.get("turns") or 0) >= CHAT_TURNS * WARN:
         items.append({"key": "chat", "what": f"чат ведущего идёт {chat['turns']} ходов (с {chat.get('since')}): "
