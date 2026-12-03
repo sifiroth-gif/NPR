@@ -21,12 +21,39 @@ class LimitsTest(unittest.TestCase):
         self.assertTrue(limits.check(root, hot, hot_bytes=int(limits.HOT_LIMIT * 0.95), secret_bytes=0,
                                      engine=root)["tell"])
 
-    def test_quiet_when_within_limits_and_long_session_suggests_close(self):
-        root = Path(tempfile.mkdtemp())
-        self.assertIsNone(limits.check(root, {"cursor": {"id": "s09.text.010"}}, hot_bytes=1000, secret_bytes=0,
-                                       engine=root))
-        got = limits.check(root, {"cursor": {"id": "s09.text.115"}}, hot_bytes=1000, secret_bytes=0, engine=root)
-        self.assertEqual(got["items"][0]["key"], "session")
+    def test_session_length_alone_never_warns(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for seq in (10, 108, 120, 121, 500, 9999):
+                with self.subTest(seq=seq):
+                    hot = {"cursor": {"id": f"s09.text.{seq:03}"}}
+                    self.assertIsNone(limits.check(root, hot, hot_bytes=1000,
+                                                   secret_bytes=0, engine=root))
+
+    def test_long_session_keeps_memory_and_chat_warnings_independent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            hot = {"cursor": {"id": "s25.text.500"},
+                   "fold": {"chat": {"turns": 10, "since": "s25.text.491"}}}
+            self.assertIsNone(limits.check(root, hot, hot_bytes=1000,
+                                           secret_bytes=0, engine=root))
+            hot["fold"]["chat"] = {"turns": limits.CHAT_TURNS,
+                                   "since": "s25.text.451"}
+            got = limits.check(root, hot, hot_bytes=int(limits.HOT_LIMIT * 0.95),
+                               secret_bytes=0, engine=root)
+            self.assertEqual({i["key"] for i in got["items"]}, {"chat", "hot"})
+            self.assertIn(limits.ACT_CHAT, next(i for i in got["items"]
+                                               if i["key"] == "chat")["acts"])
+
+    def test_old_session_warning_is_retired(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            state = root / limits.STATE
+            state.parent.mkdir(parents=True)
+            state.write_text(json.dumps({"said": {"session": 250120}}), encoding="utf-8")
+            self.assertIsNone(limits.check(root, {"cursor": {"id": "s25.text.121"}},
+                                           hot_bytes=1000, secret_bytes=0, engine=root))
+            self.assertNotIn("session", json.loads(state.read_text(encoding="utf-8"))["said"])
 
     def test_rule_file_only_when_over_budget(self):
         # Близость правил к пределу держат тесты; игроку — только перерасход (23.11.2026).
