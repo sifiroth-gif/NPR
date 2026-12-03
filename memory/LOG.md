@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.006: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), план сюжета
 - s25.text.005: Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), план сюжета
 - s25.text.004: Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`), Итачи Учиха (`npc/itachi`), план сюжета
 - s25.text.003: Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
@@ -61,4 +62,3 @@
 - s24.text.092: Орочимару (`npc/orochimaru`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
 - s24.text.091: Орочимару (`npc/orochimaru`), Сирамэ (`npc/shirame`), план сюжета
 - s24.text.090: Орочимару (`npc/orochimaru`), Сирамэ (`npc/shirame`), план сюжета
-- s24.text.089: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Хирузен Сарутоби (`npc/hiruzen`), Орочимару (`npc/orochimaru`), план сюжета
