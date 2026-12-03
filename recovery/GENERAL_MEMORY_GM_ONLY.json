@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.004",
+  "cursor": "s26.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4257,7 +4257,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 90,
+      "mention_count": 91,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4265,13 +4265,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-20T07:43:00",
-          "excerpt": "ин закрыла медицинскую тетрадь. Поправив очки, она приблизилась к Шики, держащему донесение разведки. **Карин Узумаки:** — Принимать чужой облик? Насколько точно? Посыльный Облака вытер мокрый от тумана лоб. Его дыхание ещё не восстановилось после быстрого под",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.001"
         },
         {
           "at": "0011-01-20T07:46:00",
@@ -4286,12 +4279,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.004"
+        },
+        {
+          "at": "0011-01-20T09:48:00",
+          "excerpt": "ыла глаза и улыбнулась. За время знакомства она успела хорошо узнать эту сторону своего наставника. **Карин Узумаки:** — Тогда увидимся нескоро. Би указал на тропу, огибающую центральную возвышенность острова. **Киллер Би:** — Только осторожнее со зверьём. Они",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.005"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.004",
+          "seen": "s26.text.005",
           "state": "Спросила о точности подражания и проверке сенсорами, открыла тетрадь."
         },
         {
@@ -4301,7 +4301,7 @@
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.004"
+        "s26.text.005"
       ]
     },
     "karin_move_note_s25": {
@@ -4755,7 +4755,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4763,13 +4763,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0011-01-20T07:44:00",
-          "excerpt": "зунэ:** — Опять вызывают. Спасибо, Шики. Передам ей твои слова. Связь прервалась. Би поднял голову от донесения. **Киллер Би:** — Шики, глянь-ка сюда. Если эти твари умеют копировать не только лица, но и чакру, у брата будут большие неприятности. **Ход Шики.**",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.002"
         },
         {
           "at": "0011-01-20T07:46:00",
@@ -4784,11 +4777,18 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.004"
+        },
+        {
+          "at": "0011-01-20T09:48:00",
+          "excerpt": "зумаки:** — Тогда увидимся нескоро. Би указал на тропу, огибающую центральную возвышенность острова. **Киллер Би:** — Только осторожнее со зверьём. Они здесь здоровенные и не все дружелюбные. Шики приступил к систематическому обследованию территории, последова",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.004",
+          "seen": "s26.text.005",
           "state": "Передал предложение Шики Райкагэ через коммуникатор."
         },
         {
@@ -4798,7 +4798,7 @@
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s26.text.004"
+        "s26.text.005"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6702,8 +6702,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json",
-        "s26.text.004"
+        "recovery/cast/mifune.json"
       ]
     },
     "minagi_zen": {
@@ -6857,7 +6856,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s26.text.004",
+          "seen": "s26.text.005",
           "state": "Предложил передать письменные показания о лично виденных действиях Данзо.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7350,7 +7349,7 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.004",
+          "seen": "s26.text.005",
           "state": "Покров хвостатого снят после остановки учебного боя; раздражение предплечий."
         },
         {
@@ -7359,8 +7358,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s26.text.004"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -24526,11 +24524,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.004",
+        "s26.text.005",
         "s25.text.176",
         "s26.text.001",
         "s26.text.002",
-        "s26.text.003"
+        "s26.text.003",
+        "s26.text.004"
       ]
     },
     "place:eecb17c595af6c43": {
@@ -30945,5 +30944,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2848
+  "source_turns_indexed": 2849
 }
