@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.052: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), вещь `karin_temporary_protection_s26`
+- s26.text.051: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.050: Карин Узумаки (`npc/karin`)
 - s26.text.049: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`)
 - s26.text.048: Эй (`npc/ei`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`)
@@ -60,5 +62,3 @@
 - s25.text.171: Карин Узумаки (`npc/karin`), Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Хирузен Сарутоби (`npc/hiruzen`), вещь `cash_1184`, поправки игрока: 2
 - s25.text.170: Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), вещь `cash_1184`
 - s25.text.169: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Тобирама Сенджу (`npc/tobirama`), Карин Узумаки (`npc/karin`)
-- s25.text.168: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`)
-- s25.text.167: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Председатель суда (`npc/predsedatel_suda`)
