@@ -1,25 +1,27 @@
 {
  "schema": "npr-pace/1",
- "cursor": "s25.text.018",
+ "cursor": "s25.text.019",
  "scene": {
   "turns": 1,
-  "since": "s25.text.018"
+  "since": "s25.text.019"
  },
  "chapters": [
   {
    "id": "ch18_five_kage",
    "title": "Пятеро",
-   "scenes": 16,
+   "scenes": 17,
    "limit": 35,
-   "last_touched": "s25.text.018"
-  }
- ],
- "next_chapters": [
+   "last_touched": "s25.text.019"
+  },
   {
    "id": "ch18b_winter_mobilization",
    "title": "Зима живых и мёртвых",
-   "starts": "0010-12-01T00:00:00"
-  },
+   "scenes": 0,
+   "limit": null,
+   "last_touched": null
+  }
+ ],
+ "next_chapters": [
   {
    "id": "ch19_fourth_war",
    "title": "Четвёртая",
@@ -30,7 +32,7 @@
   "offered": 201,
   "delivered": 59,
   "missed": 7,
-  "pending": 472,
+  "pending": 474,
   "carrying": true
  },
  "echo": {
@@ -44,7 +46,7 @@
   "grant": 0,
   "free": 0,
   "friction": 3,
-  "smooth": 1
+  "smooth": 0
  },
  "rule": "Числа для разбора ведения (OOC): отвечай по ним — что было, что меняется со следующего хода. Без извинений, покаяния и оценок себя: длину сцены выбирает игрок, ведущий отвечает за мир вокруг."
 }
