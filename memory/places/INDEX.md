@@ -240,6 +240,7 @@
 - Страна Травы, восточный склон известняковой ложбины · `places/strana-travy-vostochnyy-sklon-izvestnyakovoy-lozhbiny` · 2 ход(ов), s12–s12
 - Страна Травы, заброшенный сушильный двор возле подпольных складов · `places/strana-travy-zabroshennyy-sushilnyy-dvor-vozle-podpolnykh-sk` · 2 ход(ов), s12–s12
 - Страна Ветра, безлюдная дорога у старого водосборника · `places/strana-vetra-bezlyudnaya-doroga-u-starogo-vodosbornika` · 2 ход(ов), s09–s09
+- Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 2 ход(ов), s25–s25
 - Страна Железа, южный пограничный перевал · `places/strana-zheleza-yuzhnyy-pogranichnyy-pereval` · 2 ход(ов), s25–s25
 - Страна Звука, почтовая станция «Три сосны» · `places/strana-zvuka-pochtovaya-stantsiya-tri-sosny` · 2 ход(ов), s09–s09
 - Сунагакуре, торговый квартал · `places/sunagakure-torgovyy-kvartal` · 2 ход(ов), s12–s12
@@ -398,7 +399,6 @@
 - Страна Ветра, юго-западный проход скал у старого водосборника · `places/strana-vetra-yugo-zapadnyy-prokhod-skal-u-starogo-vodosborni` · 1 ход(ов), s09–s09
 - Страна Ветра, юго-западный проход возле старого водосборника · `places/strana-vetra-yugo-zapadnyy-prokhod-vozle-starogo-vodosbornik` · 1 ход(ов), s09–s09
 - Страна Водопадов, посёлок Тихий Порог · `places/strana-vodopadov-poselok-tikhiy-porog` · 1 ход(ов), s08–s08
-- Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 1 ход(ов), s25–s25
 - Страна Железа, резиденция Совета пяти Кагэ · `places/strana-zheleza-rezidentsiya-soveta-pyati-kage` · 1 ход(ов), s25–s25
 - Страна Звука, лесная дорога за западным периметром Кагэн · `places/strana-zvuka-lesnaya-doroga-za-zapadnym-perimetrom-kagen` · 1 ход(ов), s09–s09
 - Страна Звука, площадка перед воротами монастыря Кагэн · `places/strana-zvuka-ploshchadka-pered-vorotami-monastyrya-kagen` · 1 ход(ов), s08–s08
