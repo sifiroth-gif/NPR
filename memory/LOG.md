@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.039: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
 - s26.text.038: Карин Узумаки (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `cloud_guest_return_mark_s26`, вещь `cash_1184`
 - s26.text.037: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
 - s26.text.036: Карин Узумаки (`npc/karin`)
@@ -61,4 +62,3 @@
 - s25.text.158: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), поправки игрока: 1
 - s25.text.157: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Какаши Хатакэ (`npc/kakashi`), Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`)
 - s25.text.156: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
-- s25.text.155: Эй (`npc/ei`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
