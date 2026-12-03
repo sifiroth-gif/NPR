@@ -92,6 +92,7 @@
 - Мьёбоку, сад у дома Фукасаку и Симы · `places/meboku-sad-u-doma-fukasaku-i-simy` · 7 ход(ов), s16–s16
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
+- Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
@@ -108,7 +109,6 @@
 - Страна Огня, старая лесная дорога к центральным провинциям · `places/strana-ognya-staraya-lesnaya-doroga-k-tsentralnym-provintsiy` · 6 ход(ов), s15–s15
 - Страна Рек, каменный уступ над рекой · `places/strana-rek-kamennyy-ustup-nad-rekoy` · 6 ход(ов), s11–s12
 - Страна Травы, восточный торговый тракт к Стране Огня · `places/strana-travy-vostochnyy-torgovyy-trakt-k-strane-ognya` · 6 ход(ов), s15–s15
-- Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 6 ход(ов), s25–s25
 - Южная граница Страны Дождя, сухое возвышение у реки · `places/yuzhnaya-granitsa-strany-dozhdya-sukhoe-vozvyshenie-u-reki` · 6 ход(ов), s17–s17
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
