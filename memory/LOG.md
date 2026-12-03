@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.059: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.058: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.057: Карин Узумаки (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.056: Карин Узумаки (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s26.text.002: Шизунэ (`npc/shizune`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
 - s26.text.001: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Цунадэ (`npc/tsunade`)
 - s25.text.176: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), поправки игрока: 2
-- s25.text.175: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), Мифунэ (`npc/mifune`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
