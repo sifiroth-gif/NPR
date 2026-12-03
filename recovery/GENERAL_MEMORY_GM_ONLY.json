@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.157",
+  "cursor": "s25.text.158",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -621,6 +621,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s25.text.158:0": {
+      "aliases": [
+        "canon:s25.text.158:0",
+        "s25.text.158: 11 декабря группа прибыла на секретный Черепаший остров; его живую природу Шики установил Сангэнганом, Карин — сенсорно, Би подтвердил. Коюки ещё не призвана."
+      ],
+      "facts": [],
+      "id": "canon:s25.text.158:0",
+      "kind": "canon",
+      "label": "s25.text.158: 11 декабря группа прибыла на секретный Черепаший остров; его живую природу Шики установил Сангэнганом, Карин — сенсорно, Би подтвердил. Коюки ещё не призвана.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.158"
       ]
     },
     "captive_guard": {
@@ -3846,8 +3862,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s25.text.157"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4272,8 +4287,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s25.text.157"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -4420,17 +4434,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.157",
-          "state": "На палубе, встретила вернувшегося Шики, монета при ней."
+          "seen": "s25.text.158",
+          "state": "Высадилась на Черепашьем острове, сенсорно обнаружила живую природу острова, напомнила о Коюки."
         },
         {
-          "state": "На палубе, встретила вернувшегося Шики, монета при ней."
+          "state": "Высадилась на Черепашьем острове, сенсорно обнаружила живую природу острова, напомнила о Коюки."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.157"
+        "s25.text.158"
       ]
     },
     "karin_move_note_s25": {
@@ -4884,7 +4898,7 @@
       "id": "killer_b",
       "kind": "npc",
       "label": "Киллер Би",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0010-07-11T17:55:00",
@@ -4892,13 +4906,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.054"
-        },
-        {
-          "at": "0010-12-10T08:45:00",
-          "excerpt": "сь в толще облаков, другие были высечены непосредственно в горной породе. Возле главных ворот группу ожидали Киллер Би и несколько шиноби Облака. **Киллер Би:** — Йо! Наконец-то прибыли! Он приветственно поднял кулак. Наруто немедленно ответил тем же жестом. К",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.154"
         },
         {
           "at": "0010-12-10T08:47:00",
@@ -4913,21 +4920,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.157"
+        },
+        {
+          "at": "0010-12-11T08:15:00",
+          "excerpt": "восприятии, она неожиданно выпрямилась. **Карин Удзумаки:** — Под нами… живое существо? Би широко улыбнулся. **Киллер Би:** — Добро пожаловать на Черепаший остров! Из воды показалась огромная голова черепахи. По сравнению с ней корабль казался небольшой лодкой",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.158"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.157",
-          "state": "Предложил начать с проверки внутреннего равновесия Наруто."
+          "seen": "s25.text.158",
+          "state": "Доставил группу на остров, подтвердил его название и природу, продолжает подготовку тренировки."
         },
         {
-          "state": "Предложил начать с проверки внутреннего равновесия Наруто."
+          "state": "Доставил группу на остров, подтвердил его название и природу, продолжает подготовку тренировки."
         }
       ],
       "sources": [
         "recovery/cast/killer_b.json",
         "recovery/HOT.json",
-        "s25.text.157"
+        "s25.text.158"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5003,7 +5017,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 153,
+      "mention_count": 154,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5011,13 +5025,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-05-26T13:30:00",
-          "excerpt": "ами Шики:** — Хорошо, я могу войти? Мы не будем трогать камни, я просуну монету и перемещусь к ней. **Неизвестный:** — Входи. Только не трогай кладки. Монета упала на свободную ступень. Хирайшин перенёс Шики внутрь, оставив каменную преграду нетронутой. Сирамэ",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.161"
         },
         {
           "at": "0010-05-26T14:15:00",
@@ -5032,6 +5039,13 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.050"
+        },
+        {
+          "at": "0010-12-11T08:15:00",
+          "excerpt": "ра рядом с Шики. --- <text color=\"secondary\" size=\"xs\">Суббота, 11 декабря 1287 года · 08:15</text> ### Неизвестный остров На горизонте показалась покрытая густой растительностью возвышенность. По мере приближения судна Сангэнган позволял различить всё более н",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.158"
         }
       ],
       "projections": [
@@ -7028,20 +7042,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s25.text.157",
-          "state": "Прибыл в гавань, обсуждает с Би последовательность упражнений Наруто.",
+          "seen": "s25.text.158",
+          "state": "Обсуждал программу Наруто с Би, высадился на острове.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Прибыл в гавань, обсуждает с Би последовательность упражнений Наруто.",
+          "state": "Обсуждал программу Наруто с Би, высадился на острове.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.158"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7521,17 +7536,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.157",
-          "state": "Попросил передать привет Цунадэ, согласился с предложением Би о первых занятиях."
+          "seen": "s25.text.158",
+          "state": "Нетерпеливо ждёт тренировок, удивлён живой природой острова."
         },
         {
-          "state": "Попросил передать привет Цунадэ, согласился с предложением Би о первых занятиях."
+          "state": "Нетерпеливо ждёт тренировок, удивлён живой природой острова."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s25.text.157"
+        "s25.text.158"
       ]
     },
     "neji": {
@@ -21093,6 +21108,25 @@
         "s16.text.134"
       ]
     },
+    "place:bc226314055f1daa": {
+      "aliases": [
+        "place:bc226314055f1daa",
+        "Страна Молнии, Черепаший остров, место высадки",
+        "Страна Молнии",
+        "Черепаший остров",
+        "место высадки"
+      ],
+      "facts": [],
+      "id": "place:bc226314055f1daa",
+      "kind": "place",
+      "label": "Страна Молнии, Черепаший остров, место высадки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.158"
+      ]
+    },
     "place:bc6ae37aad02ed27": {
       "aliases": [
         "place:bc6ae37aad02ed27",
@@ -28373,8 +28407,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "s25.text.157"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -29178,7 +29211,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 137,
+      "mention_count": 138,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29186,13 +29219,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-12-01T15:06:37",
-          "excerpt": "вления конечности не происходило. Отделённые Шаринганы один за другим утрачивали устойчивую циркуляцию чакры. Существо, созданное Чёрным Генезисом, продолжало цепляться за ткани отсечённой руки. Саске посмотрел на лежавшие перед ним глаза своего клана. Его лиц",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.035"
         },
         {
           "at": "0010-12-01T15:06:39",
@@ -29207,6 +29233,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.037"
+        },
+        {
+          "at": "0010-12-11T08:15:00",
+          "excerpt": "и. Сосредоточившись на сенсорном восприятии, она неожиданно выпрямилась. **Карин Удзумаки:** — Под нами… живое существо? Би широко улыбнулся. **Киллер Би:** — Добро пожаловать на Черепаший остров! Из воды показалась огромная голова черепахи. По сравнению с ней",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.158"
         }
       ],
       "projections": [
@@ -29896,8 +29929,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s25.text.157"
+        "recovery/cast/tsunade.json"
       ]
     },
     "ubbo_sathla": {
@@ -30273,7 +30305,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 349,
+      "mention_count": 350,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -30281,13 +30313,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0010-12-09T15:14:00",
-          "excerpt": "росите у Райкагэ: моя змея хочет посмотреть на остров, можно ли её туда призвать? **Карин Удзумаки:** — Коюки? Конечно, спрошу. Она убрала монету во внутренний карман, застегнула его и поцеловала Шики. **Наруто Удзумаки:** — О, так Коюки тоже может приехать? З",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.145"
         },
         {
           "at": "0010-12-10T08:47:00",
@@ -30302,6 +30327,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.156"
+        },
+        {
+          "at": "0010-12-11T08:15:00",
+          "excerpt": "шаги крупных животных. Карин сошла на берег и посмотрела на Шики. **Карин Удзумаки:** — Представляешь, как обрадуется Коюки? **Ход Шики.** Группа вышла в море 10 декабря, утром 11 декабря достигла Черепашьего острова. Шики и Карин обнаружили живую природу остр",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.158"
         }
       ],
       "projections": [
@@ -31031,5 +31063,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2826
+  "source_turns_indexed": 2827
 }
