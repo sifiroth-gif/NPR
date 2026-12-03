@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.165",
+  "cursor": "s25.text.166",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -623,6 +623,22 @@
         "recovery/cast/baki.json"
       ]
     },
+    "canon:s25.text.166:0": {
+      "aliases": [
+        "canon:s25.text.166:0",
+        "s25.text.166: открытый суд Железа начат 23.12 в 10:00, независимая коллегия из трёх судей, Мифунэ свидетель. Данзо оспорил обвинения, требует проверки соразмерности действий Шики. "
+      ],
+      "facts": [],
+      "id": "canon:s25.text.166:0",
+      "kind": "canon",
+      "label": "s25.text.166: открытый суд Железа начат 23.12 в 10:00, независимая коллегия из трёх судей, Мифунэ свидетель. Данзо оспорил обвинения, требует проверки соразмерности действий Шики. ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.166"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1102,7 +1118,7 @@
       "id": "danzo",
       "kind": "npc",
       "label": "Шимура Данзо",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-10-27T16:38:00",
@@ -1110,13 +1126,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.142"
-        },
-        {
-          "at": "0010-12-01T14:55:00",
-          "excerpt": "rd Tsuchikage five kage summit Naruto anime\" aspectRatio=\"1:1\" maxWidth=\"78px\"/> <box gap=1> **Ооноки** <caption>Третий Цучикагэ · Ивагакуре</caption> </box> </row> <row align=start> <AsyncImage query=\"Danzo Shimura five kage summit Naruto Shippuden\" a",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.020"
         },
         {
           "at": "0010-12-01T15:06:11",
@@ -1131,21 +1140,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-23T11:35:00",
+          "excerpt": "ия клана Учиха будут рассматриваться в пределах компетенции соответствующего суда Страны Огня. **Председатель суда:** — Шимура Данзо, признаёте ли вы предъявленные обвинения? **Данзо Шимура:** — Нет. Более того, я оспариваю право Страны Железа судить руководит",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.166"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.165",
-          "state": "Под охраной прибыл к судебной палате, правой руки нет, повреждение путей правого глаза сохраняется."
+          "seen": "s25.text.166",
+          "state": "Не признал предъявленные обвинения, оспорил юрисдикцию, потребовал проверить применение силы Шики; признал трансплантаты, назвал Котоамацуками, отрицает доказанность применения."
         },
         {
-          "state": "Под охраной прибыл к судебной палате, правой руки нет, повреждение путей правого глаза сохраняется."
+          "state": "Не признал предъявленные обвинения, оспорил юрисдикцию, потребовал проверить применение силы Шики; признал трансплантаты, назвал Котоамацуками, отрицает доказанность применения."
         }
       ],
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s25.text.165"
+        "s25.text.166"
       ]
     },
     "danzo_jurisdiction_protocol_s25": {
@@ -1516,8 +1532,7 @@
     "fire_daimyo_delegate_lead_s25": {
       "aliases": [
         "fire daimyo delegate lead s25",
-        "Старший представитель даймё Страны Огня",
-        "fire_daimyo_delegate_lead_s25"
+        "Старший представитель даймё Страны Огня"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_lead_s25",
@@ -1532,8 +1547,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fire_daimyo_delegate_lead_s25.json",
-        "s25.text.165"
+        "recovery/cast/fire_daimyo_delegate_lead_s25.json"
       ]
     },
     "fire_leaf_gate_duty": {
@@ -3529,7 +3543,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 402,
+      "mention_count": 403,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3537,13 +3551,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-09T17:05:00",
-          "excerpt": "y\" size=\"xs\">Четверг, 9 декабря 1287 года · 16:15–17:05</text> ### Страна Железа. Резиденция Мифунэ Итачи закончил изучение протокола и положил его перед собой. **Итачи Учиха:** — Я готов дать открытые показания. В том числе о собственном участии в уничтожении",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.151"
         },
         {
           "at": "0010-12-09T17:06:00",
@@ -3558,22 +3565,30 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.165"
+        },
+        {
+          "at": "0010-12-23T11:35:00",
+          "excerpt": "ил Шимуру взглядом. **Саске Учиха:** — Даже сейчас он разговаривает так, словно это нас привели на суд. Итачи поправил воротник своего плаща. **Итачи Учиха:** — Для него признать законность этого суда означает признать существование власти, которой он обязан п",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.166"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.165",
-          "state": "Официально подтвердил готовность к публичным показаниям, включая собственное участие, понимает риск обвинения."
+          "seen": "s25.text.166",
+          "state": "Просит Саске не нарушать порядок, наблюдает процесс."
         },
         {
-          "state": "Официально подтвердил готовность к публичным показаниям, включая собственное участие, понимает риск обвинения."
+          "state": "Просит Саске не нарушать порядок, наблюдает процесс."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.166"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -4277,12 +4292,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.161",
+          "seen": "s25.text.166",
+          "state": "Обеспечил прибытие по физической метке во внутреннем дворе резиденции, получил документы."
+        },
+        {
           "state": "Обеспечил прибытие по физической метке во внутреннем дворе резиденции, получил документы."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "recovery/HOT.json",
+        "s25.text.166"
       ]
     },
     "kakuzu": {
@@ -4429,17 +4449,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.165",
-          "state": "Провела вечер с Шики, прибыла в Железо, прошла проверку, допущена слушателем."
+          "seen": "s25.text.166",
+          "state": "Присутствует слушателем, обеспокоена обвинительными заявлениями Данзо, поддерживает Шики."
         },
         {
-          "state": "Провела вечер с Шики, прибыла в Железо, прошла проверку, допущена слушателем."
+          "state": "Присутствует слушателем, обеспокоена обвинительными заявлениями Данзо, поддерживает Шики."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.165"
+        "s25.text.166"
       ]
     },
     "karin_move_note_s25": {
@@ -4886,8 +4906,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -4931,8 +4950,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "s25.text.165"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -6794,7 +6812,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 78,
+      "mention_count": 79,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6802,13 +6820,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-20T18:25:00",
-          "excerpt": "ей беспрепятственное возвращение к власти пока не удалось. Не все готовы признавать её распоряжения. Разбираемся. Следом поступило сообщение из Страны Железа. **Мифунэ:** — Мугами-доно, подготовка нашего судебного разбирательства завершена. Первое открытое зас",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.162"
         },
         {
           "at": "0010-12-20T18:27:00",
@@ -6823,20 +6834,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.165"
+        },
+        {
+          "at": "0010-12-23T11:35:00",
+          "excerpt": "ых приёмов. За длинным столом возвышались три кресла судебной коллегии. Позади них висело знамя Страны Железа. Мифунэ занял место среди свидетелей. Поскольку именно на его волю предположительно воздействовал Данзо, он не вошёл в состав суда. Карин сидела в пер",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.166"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.163",
-          "state": "Разрешил Карин присутствовать как слушателю после проверки безопасности, сообщил начало в 10:00 23 декабря.",
+          "seen": "s25.text.166",
+          "state": "Выступил свидетелем, в состав коллегии не входит.",
           "voice": "Сдержанный, прямой, формальный.",
+          "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
+        },
+        {
+          "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
+          "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
+          "state": "Выступил свидетелем, в состав коллегии не входит.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
-        "recovery/cast/mifune.json"
+        "recovery/cast/mifune.json",
+        "recovery/HOT.json",
+        "s25.text.166"
       ]
     },
     "mifune_communicator_s25": {
@@ -12983,6 +13009,25 @@
       "projections": [],
       "sources": [
         "s10.text.115"
+      ]
+    },
+    "place:4b90ad1d7b23361b": {
+      "aliases": [
+        "place:4b90ad1d7b23361b",
+        "Страна Железа, резиденция Мифунэ, зал судебной палаты",
+        "Страна Железа",
+        "резиденция Мифунэ",
+        "зал судебной палаты"
+      ],
+      "facts": [],
+      "id": "place:4b90ad1d7b23361b",
+      "kind": "place",
+      "label": "Страна Железа, резиденция Мифунэ, зал судебной палаты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.166"
       ]
     },
     "place:4bbc34a733d5a906": {
@@ -27301,17 +27346,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.165",
-          "state": "Сообщил о разговоре с Хирузэном, хочет выяснить степень участия остальных советников."
+          "seen": "s25.text.166",
+          "state": "Возмущён защитой Данзо, сохраняет порядок в зале."
         },
         {
-          "state": "Сообщил о разговоре с Хирузэном, хочет выяснить степень участия остальных советников."
+          "state": "Возмущён защитой Данзо, сохраняет порядок в зале."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s25.text.165"
+        "s25.text.166"
       ]
     },
     "sayu": {
@@ -29217,7 +29262,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 138,
+      "mention_count": 139,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29225,13 +29270,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0010-12-01T15:06:39",
-          "excerpt": "изу послышались шаги Тобирамы. Увидев отсечённую конечность, он остановился. Его внимание привлекло небольшое существо, всё ещё цеплявшееся за один из пересаженных Шаринганов. **Тобирама Сенджу:** — Что это за создание? Данзо опустился на одно колено. Его взгл",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.036"
         },
         {
           "at": "0010-12-01T15:07:04",
@@ -29246,6 +29284,13 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.158"
+        },
+        {
+          "at": "0010-12-23T11:35:00",
+          "excerpt": "огда я требую рассмотреть действия самого Мугами. В результате применения его техник разрушена часть здания, ранено призывное существо, а я лишился конечности. Или международное соглашение предоставляет ему право калечить представителей других государств? Неск",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.166"
         }
       ],
       "projections": [
@@ -30327,8 +30372,7 @@
     "western_nest_young_courier": {
       "aliases": [
         "western nest young courier",
-        "Коюки",
-        "western_nest_young_courier"
+        "Коюки"
       ],
       "facts": [],
       "id": "western_nest_young_courier",
@@ -30372,8 +30416,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/western_nest_young_courier.json",
-        "s25.text.165"
+        "recovery/cast/western_nest_young_courier.json"
       ]
     },
     "white_snake_sage": {
@@ -31093,5 +31136,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2834
+  "source_turns_indexed": 2835
 }

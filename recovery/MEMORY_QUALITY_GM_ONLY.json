@@ -3,25 +3,26 @@
     "itachi",
     "danzo",
     "karin",
-    "sasuke",
-    "place:023d725e90d62bd0",
     "mifune",
-    "western_nest_young_courier",
+    "sasuke",
+    "place:4b90ad1d7b23361b",
     "danzo_jurisdiction_protocol_s25",
     "danzo_severed_arm_s25",
-    "iron_kagero_friendship_agreement"
+    "iron_kagero_friendship_agreement",
+    "iron_kagero_friendship_copy"
   ],
-  "cursor": "s25.text.165",
+  "cursor": "s25.text.166",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6236,
-  "index_entities": 1211,
-  "index_source_records": 2834,
-  "indexed_cursor": "s25.text.165",
+  "focus_bytes": 6106,
+  "index_entities": 1213,
+  "index_source_records": 2835,
+  "indexed_cursor": "s25.text.166",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 286,
-    "place": 861,
+    "place": 862,
     "thread": 2
   },
   "missing_critical": [],
@@ -31,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.166:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
