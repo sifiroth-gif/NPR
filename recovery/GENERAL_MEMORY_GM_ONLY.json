@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.064",
+  "cursor": "s25.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1355,8 +1355,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "s25.text.064"
+        "recovery/cast/ei.json"
       ]
     },
     "ei_hiraishin_coin_s25": {
@@ -2188,8 +2187,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s25.text.064"
+        "recovery/cast/gaara.json"
       ]
     },
     "gaara_hiraishin_coin_s25": {
@@ -4349,12 +4347,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.006",
-          "state": "Позавтракала с Шики и попрощалась перед его отъездом, остаётся дома."
+          "seen": "s25.text.065",
+          "state": "Занималась медициной, встретила Шики объятиями, заметила след повреждения плеча и спросила о ране."
+        },
+        {
+          "state": "Занималась медициной, встретила Шики объятиями, заметила след повреждения плеча и спросила о ране."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json",
+        "s25.text.065"
       ]
     },
     "kase": {
@@ -6949,11 +6952,11 @@
         {
           "holder": "shiki",
           "since": "s25.text.063",
-          "turn": "s25.text.064"
+          "turn": "s25.text.065"
         }
       ],
       "sources": [
-        "s25.text.064"
+        "s25.text.065"
       ]
     },
     "missing_guard": {
@@ -7659,8 +7662,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/onoki.json",
-        "s25.text.064"
+        "recovery/cast/onoki.json"
       ]
     },
     "onoki_hiraishin_coin_s25": {
@@ -22500,7 +22502,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.064",
         "s21.text.084",
         "s22.text.001",
         "s22.text.002",
@@ -22523,7 +22524,8 @@
         "s22.text.088",
         "s22.text.089",
         "s22.text.090",
-        "s22.text.091"
+        "s22.text.091",
+        "s22.text.092"
       ]
     },
     "place:d8f7942c5ad1cd69": {
@@ -24053,6 +24055,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.065",
         "s24.text.135"
       ]
     },
@@ -26661,13 +26664,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.064",
+          "seen": "s25.text.065",
           "state": "Остался в Стране Железа рядом с Итачи, хочет услышать разговор Данзо и Третьего."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "s25.text.064"
+        "s25.text.065"
       ]
     },
     "sayu": {
@@ -27677,7 +27680,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 335,
+      "mention_count": 336,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -27685,13 +27688,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0010-11-19T08:15:00",
-          "excerpt": "ить о том, что мы действительно можем подтвердить. Остальное потребую проверить. У входа в убежище собрались змеи. Сирамэ и Коюки проводили Шики вместе с остальными обитателями, оставаясь дома. Хаширама задержался возле выхода, чтобы пропустить ползущую поперё",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.143"
         },
         {
           "at": "0010-12-01T19:11:00",
@@ -27706,26 +27702,27 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.064"
+        },
+        {
+          "at": "0010-12-01T19:19:00",
+          "excerpt": "Страна Рек. Убежище Шики **Мугами Шики:** — Остались. Шики положил кунай Минато на стол в гостиной. Сирамэ подползла ближе. Белая чешуя на её длинном теле мягко поблёскивала в свете лампы; на боку виднелся знакомый тонкий рубец. Змея приподняла голову над крае",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.065"
         }
       ],
       "projections": [
         {
           "fears": "Удержание людьми или насильственное исследование Немерой",
-          "seen": "s25.text.064",
-          "state": "Встретила вернувшегося Шики, спросила об остальных.",
+          "seen": "s25.text.065",
+          "state": "Осталась в убежище, обещала присмотреть за домом.",
           "voice": "Шипящие краткие реплики, нетерпимость к приказам чужих шиноби",
-          "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
-        },
-        {
-          "fears": "Удержание людьми или насильственное исследование Немерой",
-          "state": "Встретила вернувшегося Шики, спросила об остальных.",
           "wants": "Доставить ответ Шики Кабуто и уйти невредимой"
         }
       ],
       "sources": [
         "recovery/cast/shirame.json",
-        "recovery/HOT.json",
-        "s25.text.064"
+        "s25.text.065"
       ]
     },
     "shiranami": {
@@ -29039,8 +29036,7 @@
     "terumi_mei": {
       "aliases": [
         "terumi mei",
-        "Тэруми Мэй",
-        "terumi_mei"
+        "Тэруми Мэй"
       ],
       "facts": [],
       "id": "terumi_mei",
@@ -29086,8 +29082,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/terumi_mei.json",
-        "s25.text.064"
+        "recovery/cast/terumi_mei.json"
       ]
     },
     "terumi_mei_hiraishin_coin_s25": {
@@ -30449,7 +30444,7 @@
     },
     {
       "from": "minato_hiraishin_kunai_s25",
-      "source": "s25.text.064",
+      "source": "s25.text.065",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -30484,5 +30479,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2734
+  "source_turns_indexed": 2735
 }
