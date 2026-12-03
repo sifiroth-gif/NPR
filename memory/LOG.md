@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.060: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Тэруми Мэй (`npc/terumi_mei`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Хаширама Сенджу (`npc/hashirama`), план сюжета
+- s25.text.059: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Эй (`npc/ei`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s25.text.058: Эй (`npc/ei`), Минато Намикадзе (`npc/minato`), план сюжета
 - s25.text.057: Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), план сюжета
 - s25.text.056: Эй (`npc/ei`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Гаара (`npc/gaara`), Хирузен Сарутоби (`npc/hiruzen`), Ооноки (`npc/onoki`), Тэруми Мэй (`npc/terumi_mei`), план сюжета
@@ -60,5 +62,3 @@
 - s25.text.003: Тобирама Сенджу (`npc/tobirama`), Орочимару (`npc/orochimaru`), план сюжета
 - s25.text.002: Саске Учиха (`npc/sasuke`), Хирузен Сарутоби (`npc/hiruzen`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s25.text.001: Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), план сюжета
-- s24.text.143: Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), план сюжета
-- s24.text.142: Карин Узумаки (`npc/karin`)
