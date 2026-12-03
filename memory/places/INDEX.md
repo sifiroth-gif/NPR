@@ -75,6 +75,7 @@
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
 - Кусагакуре, задний двор кабинета Кирисавы Сэйны · `places/kusagakure-zadniy-dvor-kabineta-kirisavy-seyny` · 9 ход(ов), s05–s05
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
+- Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 9 ход(ов), s25–s25
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
@@ -92,7 +93,6 @@
 - Кусагакуре, управление внутренней безопасности · `places/kusagakure-upravlenie-vnutrenney-bezopasnosti` · 7 ход(ов), s04–s04
 - Мьёбоку, сад у дома Фукасаку и Симы · `places/meboku-sad-u-doma-fukasaku-i-simy` · 7 ход(ов), s16–s16
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
-- Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 7 ход(ов), s25–s25
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18

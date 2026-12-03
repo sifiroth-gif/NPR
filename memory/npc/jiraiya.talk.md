@@ -1,4 +1,4 @@
-# Джирайя · разговоры с Шики (159 ходов)
+# Джирайя · разговоры с Шики (160 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -10,4 +10,4 @@
 - s22: 9 ходов, s22.text.103–s22.text.113 → `memory/npc/jiraiya.talk.s22.md`
 - s23: 18 ходов, s23.text.079–s23.text.172 → `memory/npc/jiraiya.talk.s23.md`
 - s24: 7 ходов, s24.text.050–s24.text.056 → `memory/npc/jiraiya.talk.s24.md`
-- s25: 4 ходов, s25.text.112–s25.text.115 → `memory/npc/jiraiya.talk.s25.md`
+- s25: 5 ходов, s25.text.112–s25.text.120 → `memory/npc/jiraiya.talk.s25.md`
