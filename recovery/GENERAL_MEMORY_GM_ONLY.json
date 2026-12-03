@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.025",
+  "cursor": "s26.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -643,6 +643,22 @@
       ],
       "sources": [
         "recovery/cast/baki.json"
+      ]
+    },
+    "canon:s26.text.026:0": {
+      "aliases": [
+        "canon:s26.text.026:0",
+        "s26.text.026: расчёт по последним подтверждённым остаткам, не новая сверка: 77 312 000 у Минаги, 36 022 000 в сейфе, 304 200 при Шики, суммарно 113 638 200 рё. Устаревшее поле mone"
+      ],
+      "facts": [],
+      "id": "canon:s26.text.026:0",
+      "kind": "canon",
+      "label": "s26.text.026: расчёт по последним подтверждённым остаткам, не новая сверка: 77 312 000 у Минаги, 36 022 000 в сейфе, 304 200 при Шики, суммарно 113 638 200 рё. Устаревшее поле mone",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s26.text.026"
       ]
     },
     "captive_guard": {
@@ -1471,8 +1487,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "s26.text.025"
+        "recovery/cast/ei.json"
       ]
     },
     "endo_hajime": {
@@ -4345,7 +4360,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Карин Узумаки",
-      "mention_count": 110,
+      "mention_count": 111,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -4353,13 +4368,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0011-01-28T18:16:00",
-          "excerpt": "оженные сократительные тяжи сохраняли прежнюю структуру. Полного обездвиживания конечности не произошло. **Карин Узумаки:** — Реагирует даже неповреждённый покров. Это уже значительно интереснее. Она зарисовала границы матового участка. На соседней странице те",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.023"
         },
         {
           "at": "0011-01-28T18:21:00",
@@ -4374,12 +4382,19 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.025"
+        },
+        {
+          "at": "0011-01-28T19:13:00",
+          "excerpt": "соседней горной вершины. Девушка отпила чай и придвинула к Шики небольшую тарелку с оставшейся рыбой. **Карин Узумаки:** — Судя по тому, как долго ты считаешь, мы либо очень богаты, либо нам придётся мыть здесь посуду. Она усмехнулась и достала из сумки блокно",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.026"
         }
       ],
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.025",
+          "seen": "s26.text.026",
           "state": "Получила разрешение Эя на самостоятельное продолжение исследований в госпитальной лаборатории, обещаны два лаборанта; предлагает совместный ужин."
         },
         {
@@ -4388,8 +4403,7 @@
       ],
       "sources": [
         "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s26.text.025"
+        "recovery/HOT.json"
       ]
     },
     "karin_move_note_s25": {
@@ -24026,6 +24040,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s26.text.026",
         "s26.text.025"
       ]
     },
@@ -31099,5 +31114,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2869
+  "source_turns_indexed": 2870
 }
