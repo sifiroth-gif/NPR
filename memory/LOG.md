@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.081: Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Ооноки (`npc/onoki`)
 - s25.text.080: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.079: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`), Коюки (`npc/western_nest_young_courier`)
 - s25.text.078: Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`)
@@ -61,4 +62,3 @@
 - s25.text.024: Данзо Шимура (`npc/danzo`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Хаширама Сенджу (`npc/hashirama`), Эй (`npc/ei`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), план сюжета
 - s25.text.023: Данзо Шимура (`npc/danzo`), Ао (`npc/ao`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s25.text.022: Данзо Шимура (`npc/danzo`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Хирузен Сарутоби (`npc/hiruzen`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), Ооноки (`npc/onoki`), план сюжета, поправки игрока: 1
-- s25.text.021: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), Гаара (`npc/gaara`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), план сюжета
