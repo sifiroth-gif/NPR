@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.169",
+  "cursor": "s25.text.170",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -717,7 +717,8 @@
         }
       ],
       "sources": [
-        "s25.text.154"
+        "s25.text.154",
+        "s25.text.170"
       ]
     },
     "chelovek_v_maske": {
@@ -1135,13 +1136,16 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.169",
+          "seen": "s25.text.170",
+          "state": "Продолжает оспаривать правомерность действий Шики, сослался на государственную безопасность, не ответил на вопрос о сведениях о готовящемся нападении на Совет."
+        },
+        {
           "state": "Продолжает оспаривать правомерность действий Шики, сослался на государственную безопасность, не ответил на вопрос о сведениях о готовящемся нападении на Совет."
         }
       ],
       "sources": [
         "recovery/cast/danzo.json",
-        "s25.text.169"
+        "recovery/HOT.json"
       ]
     },
     "danzo_jurisdiction_protocol_s25": {
@@ -3136,12 +3140,16 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.063",
+          "seen": "s25.text.170",
+          "state": "Попросил Мифунэ разрешить разговор с Данзо до отъезда."
+        },
+        {
           "state": "Попросил Мифунэ разрешить разговор с Данзо до отъезда."
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json"
+        "recovery/cast/hiruzen.json",
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3523,7 +3531,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 404,
+      "mention_count": 405,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3531,13 +3539,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-23T09:20:00",
-          "excerpt": "он пока говорит очень осторожно. Утверждает, что необходимо разграничивать осведомлённость и непосредственное участие. Итачи подошёл следом. **Итачи Учиха:** — Сегодня рассматривается не уничтожение нашего клана. Не стоит смешивать два дела, Саске. Младший Учи",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.165"
         },
         {
           "at": "0010-12-23T11:35:00",
@@ -3552,18 +3553,29 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.167"
+        },
+        {
+          "at": "0010-12-24T10:00:00",
+          "excerpt": "Железа На следующее утро они вернулись в резиденцию. Данзо уже находился в зале. Перед ним лежала подготовленная письменная речь. Саске и Итачи заняли прежние места, неподалёку расположились Хирузэн и Тобирама. Карин села рядом с Шики. В десять часов двери зак",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.170"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.168",
+          "seen": "s25.text.170",
+          "state": "Просит Саске не нарушать порядок, наблюдает процесс."
+        },
+        {
           "state": "Просит Саске не нарушать порядок, наблюдает процесс."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -3842,12 +3854,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.162",
+          "seen": "s25.text.170",
           "state": "Сообщил о продолжающемся сопротивлении части подразделений восстановленной власти Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s25.text.170"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -4419,17 +4432,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s25.text.169",
-          "state": "Поддерживала Шики во время суда, предложила остаться в Железе и провести вечер вдвоём."
+          "seen": "s25.text.170",
+          "state": "Провела свидание и ночь с Шики, выразила намерение стать самостоятельным медиком. Вернулась в суд."
         },
         {
-          "state": "Поддерживала Шики во время суда, предложила остаться в Железе и провести вечер вдвоём."
+          "state": "Провела свидание и ночь с Шики, выразила намерение стать самостоятельным медиком. Вернулась в суд."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s25.text.169"
+        "s25.text.170"
       ]
     },
     "karin_move_note_s25": {
@@ -8341,8 +8354,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.169",
-        "s25.text.165"
+        "s25.text.165",
+        "s25.text.169"
       ]
     },
     "place:026efb632b97cc07": {
@@ -12990,6 +13003,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s25.text.170",
         "s25.text.166",
         "s25.text.167",
         "s25.text.168"
@@ -25745,8 +25759,7 @@
     "predsedatel_suda": {
       "aliases": [
         "predsedatel suda",
-        "Председатель суда",
-        "predsedatel_suda"
+        "Председатель суда"
       ],
       "facts": [],
       "id": "predsedatel_suda",
@@ -25785,13 +25798,16 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.169",
+          "seen": "s25.text.170",
+          "state": "Принял ответ Шики, завершил исследование основных доказательств; заключительные выступления и решение на 24.12."
+        },
+        {
           "state": "Принял ответ Шики, завершил исследование основных доказательств; заключительные выступления и решение на 24.12."
         }
       ],
       "sources": [
         "recovery/cast/predsedatel_suda.json",
-        "s25.text.169"
+        "recovery/HOT.json"
       ]
     },
     "predstavitel_dayme": {
@@ -27363,12 +27379,16 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.168",
+          "seen": "s25.text.170",
+          "state": "Возмущён защитой Данзо, сохраняет порядок в зале."
+        },
+        {
           "state": "Возмущён защитой Данзо, сохраняет порядок в зале."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -29913,7 +29933,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.169",
+          "seen": "s25.text.170",
           "state": "Дал показания о сопротивлении Данзо при медпомощи. Сообщил о препятствиях доступа к документации Корня, намерен действовать через Цунадэ.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -29925,8 +29945,7 @@
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s25.text.169"
+        "recovery/HOT.json"
       ]
     },
     "treprostinil_order_s20": {
@@ -29993,12 +30012,13 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.157",
+          "seen": "s25.text.170",
           "state": "Вернулась в Коноху с Шизунэ, состояние устойчивое, Бьякуго пока не восстановлено; намерена продолжить работу."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s25.text.170"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -31154,5 +31174,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2838
+  "source_turns_indexed": 2839
 }

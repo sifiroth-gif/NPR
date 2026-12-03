@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.170: Карин Узумаки (`npc/karin`), Джирайя (`npc/jiraiya`), Цунадэ (`npc/tsunade`), вещь `cash_1184`
 - s25.text.169: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Тобирама Сенджу (`npc/tobirama`), Карин Узумаки (`npc/karin`)
 - s25.text.168: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`)
 - s25.text.167: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Председатель суда (`npc/predsedatel_suda`)
@@ -61,4 +62,3 @@
 - s25.text.113: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`), Карин Узумаки (`npc/karin`)
 - s25.text.112: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`), Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Шизунэ (`npc/shizune`)
 - s25.text.111: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Шизунэ (`npc/shizune`)
-- s25.text.110: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Карин Узумаки (`npc/karin`)
