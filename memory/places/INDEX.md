@@ -14,8 +14,8 @@
 - Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 49 ход(ов), s23–s24
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 46 ход(ов), s09–s22
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
+- Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 40 ход(ов), s08–s26
 - Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 40 ход(ов), s08–s26
-- Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 39 ход(ов), s08–s26
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17

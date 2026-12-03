@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.037",
+  "cursor": "s26.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -226,8 +226,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/akihiro.json",
-        "s26.text.037"
+        "recovery/cast/akihiro.json"
       ]
     },
     "alliance_comms_prototype_s25": {
@@ -736,11 +735,11 @@
         {
           "holder": "shiki",
           "since": "s20.text.139",
-          "turn": "s25.text.171"
+          "turn": "s26.text.038"
         }
       ],
       "sources": [
-        "s25.text.171"
+        "s26.text.038"
       ]
     },
     "chelovek_v_maske": {
@@ -1071,6 +1070,27 @@
       ],
       "sources": [
         "s26.text.017"
+      ]
+    },
+    "cloud_guest_return_mark_s26": {
+      "aliases": [
+        "cloud guest return mark s26",
+        "Физическая метка Хирайшина в гостевых апартаментах"
+      ],
+      "facts": [],
+      "id": "cloud_guest_return_mark_s26",
+      "kind": "item",
+      "label": "Физическая метка Хирайшина в гостевых апартаментах",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s26.text.038"
+        }
+      ],
+      "sources": [
+        "s26.text.038"
       ]
     },
     "cloud_lab_sprayer_s26": {
@@ -4379,17 +4399,17 @@
       "projections": [
         {
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
-          "seen": "s26.text.037",
-          "state": "Помолвлена; впервые поговорила с родителями Шики по коммуникатору, сообщила о согласии на брак, оплатила и забрала подарки. Готовится к семейному визиту."
+          "seen": "s26.text.038",
+          "state": "Помолвлена; в Кусагакуре у Сэйны перед знакомством с родителями Шики, принесла подарки."
         },
         {
-          "state": "Помолвлена; впервые поговорила с родителями Шики по коммуникатору, сообщила о согласии на брак, оплатила и забрала подарки. Готовится к семейному визиту."
+          "state": "Помолвлена; в Кусагакуре у Сэйны перед знакомством с родителями Шики, принесла подарки."
         }
       ],
       "sources": [
         "recovery/cast/karin.json",
         "recovery/HOT.json",
-        "s26.text.037"
+        "s26.text.038"
       ]
     },
     "karin_family_visit_sweets_s26": {
@@ -7420,19 +7440,10 @@
           "state": "По семейному коммуникатору согласовала визит сына с невестой около 19:55, поздравила обоих и намерена приготовить чай.",
           "voice": "Тихая прямая речь",
           "wants": "Понять изменения сына, не упуская его самостоятельности"
-        },
-        {
-          "fears": "Непонятная перемена состояния Шики",
-          "role": "Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы",
-          "stance": "Сдержанная клиническая настороженность",
-          "state": "По семейному коммуникатору согласовала визит сына с невестой около 19:55, поздравила обоих и намерена приготовить чай.",
-          "wants": "Понять изменения сына, не упуская его самостоятельности"
         }
       ],
       "sources": [
-        "recovery/cast/nao.json",
-        "recovery/HOT.json",
-        "s26.text.037"
+        "recovery/cast/nao.json"
       ]
     },
     "naruto": {
@@ -17418,6 +17429,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s26.text.038",
         "s26.text.029"
       ]
     },
@@ -24114,7 +24126,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.037",
         "s26.text.025",
         "s26.text.026",
         "s26.text.027",
@@ -24123,7 +24134,8 @@
         "s26.text.033",
         "s26.text.034",
         "s26.text.035",
-        "s26.text.036"
+        "s26.text.036",
+        "s26.text.037"
       ]
     },
     "place:e6f54a6629c6e346": {
@@ -27594,7 +27606,7 @@
       "id": "seina",
       "kind": "npc",
       "label": "Кирисава Сэйна",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0001-07-07T09:55:00",
@@ -27602,13 +27614,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.110"
-        },
-        {
-          "at": "0010-12-01T22:24:00",
-          "excerpt": "Её взгляд невольно остановился на тёмных разветвлениях под его кожей. Затем она отпустила ладонь ученика. **Кирисава Сэйна:** — Береги себя. И не превращай Карин исключительно в помощницу. Пусть учится принимать собственные клинические решения. Пожелав наставн",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.095"
         },
         {
           "at": "0011-01-28T19:15:30",
@@ -27623,16 +27628,28 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.030"
+        },
+        {
+          "at": "0011-01-28T19:49:00",
+          "excerpt": ". Увидев Шики и Карин, женщина остановилась. Её взгляд почти сразу упал на золотое кольцо на руке девушки. **Кирисава Сэйна:** — Ну наконец-то! Она широко улыбнулась. **Кирисава Сэйна:** — Поздравляю! А я-то думала, зачем этот сумасшедший примчался ко мне с та",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.038"
         }
       ],
       "projections": [
         {
-          "seen": "s26.text.030",
-          "state": "Узнала о намерении Шики предложить Карин брак; приступила к уведомлению дозорных по его просьбе."
+          "seen": "s26.text.038",
+          "state": "Завершила работу, увидела помолвочное кольцо Карин, поздравила обоих. Подтвердила уведомление дозора о предыдущем визите Шики."
+        },
+        {
+          "state": "Завершила работу, увидела помолвочное кольцо Карин, поздравила обоих. Подтвердила уведомление дозора о предыдущем визите Шики."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "recovery/HOT.json",
+        "s26.text.038"
       ]
     },
     "seina_clinic_spare_key_s19": {
@@ -31035,7 +31052,7 @@
     },
     {
       "from": "cash_1184",
-      "source": "s25.text.171",
+      "source": "s26.text.038",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -31207,8 +31224,15 @@
       "status": "projected",
       "to": "karin",
       "type": "held_by"
+    },
+    {
+      "from": "cloud_guest_return_mark_s26",
+      "source": "s26.text.038",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2881
+  "source_turns_indexed": 2882
 }
