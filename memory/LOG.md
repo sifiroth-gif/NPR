@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.050: Карин Узумаки (`npc/karin`)
 - s26.text.049: Эй (`npc/ei`), Карин Узумаки (`npc/karin`), Глава Кусагакуре (`npc/kusa_head`)
 - s26.text.048: Эй (`npc/ei`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`)
 - s26.text.047: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Глава Кусагакуре (`npc/kusa_head`), Карин Узумаки (`npc/karin`), вещь `karin_return_coin_s25`
@@ -61,4 +62,3 @@
 - s25.text.169: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Тобирама Сенджу (`npc/tobirama`), Карин Узумаки (`npc/karin`)
 - s25.text.168: Данзо Шимура (`npc/danzo`), Председатель суда (`npc/predsedatel_suda`), Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`)
 - s25.text.167: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Карин Узумаки (`npc/karin`), Председатель суда (`npc/predsedatel_suda`)
-- s25.text.166: Данзо Шимура (`npc/danzo`), Мифунэ (`npc/mifune`), Карин Узумаки (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
