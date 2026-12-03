@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.054: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), план сюжета
 - s25.text.053: Ао (`npc/ao`), Тэруми Мэй (`npc/terumi_mei`), Кисамэ Хошигаки (`npc/kisame`), Гаара (`npc/gaara`), Тобирама Сенджу (`npc/tobirama`), план сюжета, поправки игрока: 1
 - s25.text.052: Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Хирузен Сарутоби (`npc/hiruzen`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Кисамэ Хошигаки (`npc/kisame`), Мифунэ (`npc/mifune`), Гаара (`npc/gaara`), Тэруми Мэй (`npc/terumi_mei`), Ао (`npc/ao`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), план сюжета
 - s25.text.051: Командир северной сторожевой башни (`npc/iron_north_watch_commander_s25`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Гаара (`npc/gaara`), Тобирама Сенджу (`npc/tobirama`), вещь `iron_north_watchtower_photo_s25`, план сюжета
@@ -61,4 +62,3 @@
 - s24.text.140: Карин Узумаки (`npc/karin`)
 - s24.text.139: Карин Узумаки (`npc/karin`)
 - s24.text.138: Карин Узумаки (`npc/karin`)
-- s24.text.137: Карин Узумаки (`npc/karin`)
