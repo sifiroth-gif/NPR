@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.030: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), бой, поправки игрока: 1
+- s26.text.029: Кирисава Сэйна (`npc/seina`), Карин Узумаки (`npc/karin`)
 - s26.text.028: Карин Узумаки (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
 - s26.text.027: Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`)
 - s26.text.026: поправки игрока: 1
@@ -60,5 +62,3 @@
 - s25.text.149: Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), вещь `danzo_jurisdiction_protocol_s25`
 - s25.text.148: поправки игрока: 2
 - s25.text.147: Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`)
-- s25.text.146: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
-- s25.text.145: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Джирайя (`npc/jiraiya`), вещь `karin_return_coin_s25`
