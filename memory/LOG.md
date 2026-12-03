@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.014: Мифунэ (`npc/mifune`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), план сюжета
+- s25.text.013: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Мифунэ (`npc/mifune`), план сюжета, поправки игрока: 1
 - s25.text.012: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), план сюжета
 - s25.text.011: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), вещь `iron_kagero_friendship_agreement`, вещь `iron_kagero_friendship_copy`, план сюжета
 - s25.text.010: Мифунэ (`npc/mifune`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), вещь `iron_kagero_friendship_agreement`, вещь `iron_kagero_friendship_copy`, план сюжета
@@ -60,5 +62,3 @@
 - s24.text.100: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.099: Глава Кусагакуре (`npc/kusa_head`), план сюжета
 - s24.text.098: Глава Кусагакуре (`npc/kusa_head`), план сюжета
-- s24.text.097: Глава Кусагакуре (`npc/kusa_head`), план сюжета
-- s24.text.096: Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Глава Кусагакуре (`npc/kusa_head`), план сюжета
