@@ -1,22 +1,22 @@
 {
   "current_focus": [
-    "itachi",
     "gaara",
-    "hashirama",
     "hiruzen",
     "killer_b",
-    "kisame",
     "minato",
     "naruto",
+    "onoki",
     "terumi_mei",
-    "tobirama"
+    "tobirama",
+    "ei",
+    "place:3a45e99000a6cc7e"
   ],
-  "cursor": "s25.text.055",
+  "cursor": "s25.text.058",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6115,
+  "focus_bytes": 4060,
   "index_entities": 1184,
-  "index_source_records": 2725,
-  "indexed_cursor": "s25.text.055",
+  "index_source_records": 2728,
+  "indexed_cursor": "s25.text.058",
   "kinds": {
     "entity": 2,
     "item": 60,
@@ -24,10 +24,7 @@
     "place": 838,
     "thread": 2
   },
-  "missing_critical": [
-    "ao",
-    "ei"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -495,7 +492,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "review_required",
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
