@@ -10,13 +10,14 @@
     "shiki_blank_plate_2_s19",
     "shiki_kakashi_coin_s19"
   ],
-  "cursor": "s25.text.116",
+  "cursor": "s25.text.117",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3926,
-  "index_entities": 1193,
-  "index_source_records": 2786,
-  "indexed_cursor": "s25.text.116",
+  "focus_bytes": 3949,
+  "index_entities": 1194,
+  "index_source_records": 2787,
+  "indexed_cursor": "s25.text.117",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 282,
@@ -30,6 +31,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s25.text.117:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -488,9 +495,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

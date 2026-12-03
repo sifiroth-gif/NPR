@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.117: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s25.text.116: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`)
 - s25.text.115: Джирайя (`npc/jiraiya`), Карин Узумаки (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
 - s25.text.114: Джирайя (`npc/jiraiya`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`)
@@ -61,4 +62,3 @@
 - s25.text.060: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Тэруми Мэй (`npc/terumi_mei`), Мифунэ (`npc/mifune`), Ооноки (`npc/onoki`), Хаширама Сенджу (`npc/hashirama`), план сюжета
 - s25.text.059: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Саске Учиха (`npc/sasuke`), Эй (`npc/ei`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s25.text.058: Эй (`npc/ei`), Минато Намикадзе (`npc/minato`), план сюжета
-- s25.text.057: Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Тобирама Сенджу (`npc/tobirama`), Эй (`npc/ei`), план сюжета
