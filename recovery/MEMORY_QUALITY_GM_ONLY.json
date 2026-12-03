@@ -5,18 +5,18 @@
     "fire_daimyo_delegate_3_s25",
     "fire_daimyo_delegate_lead_s25",
     "hashirama",
-    "kisame",
     "mifune",
-    "predstavitel_dayme",
     "sasuke",
-    "shizune"
+    "shizune",
+    "tobirama",
+    "tsunade"
   ],
-  "cursor": "s25.text.148",
+  "cursor": "s25.text.149",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6353,
+  "focus_bytes": 6269,
   "index_entities": 1204,
-  "index_source_records": 2817,
-  "indexed_cursor": "s25.text.148",
+  "index_source_records": 2818,
+  "indexed_cursor": "s25.text.149",
   "kinds": {
     "entity": 2,
     "item": 60,
@@ -24,10 +24,7 @@
     "place": 854,
     "thread": 2
   },
-  "missing_critical": [
-    "tobirama",
-    "tsunade"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -67,6 +64,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "danzo_jurisdiction_protocol_s25",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "danzo_severed_arm_s25",
       "kind": "item"
     },
@@ -80,12 +83,6 @@
       "at_1": true,
       "at_5": true,
       "id": "gaara_hiraishin_coin_s25",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "gamamaru_nemera_dream_scroll",
       "kind": "item"
     },
     {
@@ -495,7 +492,7 @@
   "self_query_at_1": 76,
   "self_query_at_5": 76,
   "self_query_count": 76,
-  "status": "review_required",
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }

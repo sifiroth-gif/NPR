@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.148",
+  "cursor": "s25.text.149",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1143,6 +1143,28 @@
         "recovery/cast/danzo.json"
       ]
     },
+    "danzo_jurisdiction_protocol_s25": {
+      "aliases": [
+        "danzo jurisdiction protocol s25",
+        "Протокол о юрисдикции и гарантиях публичности разбирательства по Данзо"
+      ],
+      "facts": [],
+      "id": "danzo_jurisdiction_protocol_s25",
+      "kind": "item",
+      "label": "Протокол о юрисдикции и гарантиях публичности разбирательства по Данзо",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "mifune",
+          "since": "s25.text.149",
+          "turn": "s25.text.149"
+        }
+      ],
+      "sources": [
+        "s25.text.149"
+      ]
+    },
     "danzo_severed_arm_s25": {
       "aliases": [
         "danzo severed arm s25",
@@ -1457,7 +1479,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s25.text.148",
+          "seen": "s25.text.149",
           "state": "Присутствует на переговорах."
         },
         {
@@ -1482,7 +1504,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s25.text.148",
+          "seen": "s25.text.149",
           "state": "Присутствует на переговорах."
         },
         {
@@ -1497,7 +1519,8 @@
     "fire_daimyo_delegate_lead_s25": {
       "aliases": [
         "fire daimyo delegate lead s25",
-        "Старший представитель даймё Страны Огня"
+        "Старший представитель даймё Страны Огня",
+        "fire_daimyo_delegate_lead_s25"
       ],
       "facts": [],
       "id": "fire_daimyo_delegate_lead_s25",
@@ -1507,16 +1530,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Готов согласовать независимый состав суда и сохранение стражи Железа, предлагает закрывать отдельные заседания о военной тайне при публичном процессе, ждёт ответа Шики."
+          "seen": "s25.text.149",
+          "state": "Согласовал и подписал протокол публичности и юрисдикций."
         },
         {
-          "state": "Готов согласовать независимый состав суда и сохранение стражи Железа, предлагает закрывать отдельные заседания о военной тайне при публичном процессе, ждёт ответа Шики."
+          "state": "Согласовал и подписал протокол публичности и юрисдикций."
         }
       ],
       "sources": [
         "recovery/cast/fire_daimyo_delegate_lead_s25.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "fire_leaf_gate_duty": {
@@ -2397,28 +2421,6 @@
         "recovery/cast/gamamaru.json"
       ]
     },
-    "gamamaru_nemera_dream_scroll": {
-      "aliases": [
-        "gamamaru nemera dream scroll",
-        "Свиток сновидения Гамамару о Немере"
-      ],
-      "facts": [],
-      "id": "gamamaru_nemera_dream_scroll",
-      "kind": "item",
-      "label": "Свиток сновидения Гамамару о Немере",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s15.text.207",
-          "turn": "s16.text.003"
-        }
-      ],
-      "sources": [
-        "s16.text.003"
-      ]
-    },
     "gengo_contract_s20": {
       "aliases": [
         "gengo contract s20",
@@ -2792,7 +2794,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2800,13 +2802,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-12-01T18:56:00",
-          "excerpt": "имаю. Ради проверки пришлось бы пожертвовать живым человеком. Хаширама положил ладонь на плечо брата. **Хаширама Сенджу:** — И без того достаточно людей погибнет из-за твоего изобретения. Второй не ответил. Он аккуратно сложил свои записи, оставив отдельно лис",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.055"
         },
         {
           "at": "0010-12-01T19:04:00",
@@ -2821,23 +2816,31 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.146"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "ся, что Данзо сознательно удерживал своих людей от защиты деревни, это станет отдельным основанием для обвинения. **Хаширама Сенджу:** — Он оставил собственную деревню без помощи? В голосе Первого прозвучало неподдельное возмущение. **Цунадэ:** — Это я и намер",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Встретил выздоровевшую внучку и обнял её.",
+          "seen": "s25.text.149",
+          "state": "Поддержал условия доступа к доказательствам, возмущён сообщением о возможном бездействии Корня.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         },
         {
-          "state": "Встретил выздоровевшую внучку и обнял её.",
+          "state": "Поддержал условия доступа к доказательствам, возмущён сообщением о возможном бездействии Корня.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "hiashi": {
@@ -3539,7 +3542,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 397,
+      "mention_count": 398,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3547,13 +3550,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-12-06T18:47:00",
-          "excerpt": "Кагэ и достигнутые договорённости. Он рассказал о вещественных доказательствах, показаниях Хирузэна и Итачи, признании самого Данзо в разговоре с Саске. Особое внимание уделил тому, что Данзо отказывается сложить полномочия Хокагэ, несмотря на пребывание под с",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.137"
         },
         {
           "at": "0010-12-09T15:18:00",
@@ -3568,22 +3564,30 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "*Цунадэ:** — Это я и намерена установить, дедушка. Мифунэ распорядился пригласить братьев Учиха. Через несколько минут Итачи и Саске вошли в зал. Саске внимательно прочитал переданный ему протокол, особенно долго изучая положения о публичности. **Саске Учиха:*",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Добился исключения обязательной передачи сведений о близких и убежищах, подписал проект."
+          "seen": "s25.text.149",
+          "state": "Приглашён в зал, получил протокол от Саске для ознакомления."
         },
         {
-          "state": "Добился исключения обязательной передачи сведений о близких и убежищах, подписал проект."
+          "state": "Приглашён в зал, получил протокол от Саске для ознакомления."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5577,14 +5581,10 @@
         {
           "seen": "s25.text.148",
           "state": "Сообщил Шики о пустых прежних укрытиях Акацуки, новые базы пока не обнаружены."
-        },
-        {
-          "state": "Сообщил Шики о пустых прежних укрытиях Акацуки, новые базы пока не обнаружены."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "recovery/HOT.json"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -6801,7 +6801,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6809,13 +6809,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-12-09T15:14:00",
-          "excerpt": "первым поворотом. Среди окружающих человеческих сигнатур не обнаруживалось признаков непосредственной угрозы. Мифунэ всё ещё оставался на связи. **Мифунэ:** — Подготовлю помещение для переговоров. Прибытие госпожи Цунадэ существенно упростит решение вопроса о ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.145"
         },
         {
           "at": "0010-12-09T15:18:00",
@@ -6830,27 +6823,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "secondary\" size=\"xs\">Четверг, 9 декабря 1287 года · 15:43–16:10</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Этот вопрос не ко мне. Я настаиваю лишь на том, чтобы судебный процесс не стал внутренним документооборотом Конохи в его полновесном ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.148",
-          "state": "Отстаивает юрисдикцию Железа и сохранение стражи до завершения разбирательства.",
+          "seen": "s25.text.149",
+          "state": "Подписал протокол, сохраняет Данзо под стражей Железа, пригласил братьев Учиха.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         },
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Отстаивает юрисдикцию Железа и сохранение стражи до завершения разбирательства.",
+          "state": "Подписал протокол, сохраняет Данзо под стражей Железа, пригласил братьев Учиха.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "mifune_communicator_s25": {
@@ -22135,7 +22136,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.148",
+        "s25.text.149",
         "s25.text.146",
         "s25.text.147"
       ]
@@ -25615,7 +25616,7 @@
       "id": "predstavitel_dayme",
       "kind": "npc",
       "label": "Представитель даймё",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-12-07T18:40:00",
@@ -25637,20 +25638,23 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "чтобы судебный процесс не стал внутренним документооборотом Конохи в его полновесном варианте. Старший представитель даймё медленно кивнул и сделал пометку на лежавшем перед ним листе. **Представитель даймё:** — В таком случае мы предусмотрим публичное оглашен",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
           "seen": "s25.text.148"
-        },
-        {
-          "role": "по подписи в сцене"
         }
       ],
       "sources": [
-        "recovery/cast/predstavitel_dayme.json",
-        "recovery/HOT.json"
+        "recovery/cast/predstavitel_dayme.json"
       ]
     },
     "prinimayushchiy_sluzhashchiy": {
@@ -27172,16 +27176,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Передал позицию Шики Мифунэ, обсудил с союзниками, сообщил Шики результаты; ждёт ответа даймё."
+          "seen": "s25.text.149",
+          "state": "Приглашён в зал, прочёл протокол, одобрил достигнутое соглашение и передал документ Итачи."
         },
         {
-          "state": "Передал позицию Шики Мифунэ, обсудил с союзниками, сообщил Шики результаты; ждёт ответа даймё."
+          "state": "Приглашён в зал, прочёл протокол, одобрил достигнутое соглашение и передал документ Итачи."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "sayu": {
@@ -28266,7 +28271,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 107,
+      "mention_count": 108,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -28274,13 +28279,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0010-12-09T15:14:00",
-          "excerpt": "ой. **Цунадэ:** — Уже прибыли? Отлично. Документы у меня готовы. Послышался шум отодвигаемого кресла, затем голос Шизунэ, уточнявшей, все ли бумаги госпожа Хокагэ взяла с собой. **Цунадэ:** — Я в своём кабинете. Метка здесь. Шизунэ тоже готова сопровождать мен",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.145"
         },
         {
           "at": "0010-12-09T15:18:00",
@@ -28295,11 +28293,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "аширама поддержал брата. Он посмотрел на Шики, одобрительно кивнув. Самурай-писец внёс необходимые изменения. Шизунэ сверила окончательную редакцию с документами о полномочиях Цунадэ. После этого Мифунэ, Хокагэ и представители даймё подписали протокол о разгра",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
+          "seen": "s25.text.149",
           "state": "Следит за переносимостью нагрузки Цунадэ, подала воду в перерыве."
         },
         {
@@ -29718,7 +29723,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -29726,13 +29731,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-12-01T18:56:00",
-          "excerpt": "ь это в бою. Тобирама посмотрел на нарисованную им схему человеческого тела, затем перевернул лист. **Тобирама Сенджу:** — Понимаю. Ради проверки пришлось бы пожертвовать живым человеком. Хаширама положил ладонь на плечо брата. **Хаширама Сенджу:** — И без тог",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.055"
         },
         {
           "at": "0010-12-01T19:00:00",
@@ -29747,23 +29745,31 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.061"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "ным проектом соглашения и внимательно прочёл его, задержавшись на разделе о вещественных доказательствах. **Тобирама Сенджу:** — Документы и материалы, относящиеся к обоим разбирательствам, должны быть доступны обеим судебным коллегиям. Иначе возникнет возможн",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Обсудил с Хирузеном необходимость разговора с Данзо.",
+          "seen": "s25.text.149",
+          "state": "Предложил доступ обеих коллегий к общим доказательствам; следит за начатой проверкой Корня.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Обсудил с Хирузеном необходимость разговора с Данзо.",
+          "state": "Предложил доступ обеих коллегий к общим доказательствам; следит за начатой проверкой Корня.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "treprostinil_order_s20": {
@@ -29797,7 +29803,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 235,
+      "mention_count": 236,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -29805,13 +29811,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0010-12-09T15:14:00",
-          "excerpt": "грозы. Мифунэ всё ещё оставался на связи. **Мифунэ:** — Подготовлю помещение для переговоров. Прибытие госпожи Цунадэ существенно упростит решение вопроса о представительстве Листа. После разговора с самураем Шики установил связь с Конохой. **Цунадэ:** — Уже п",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.145"
         },
         {
           "at": "0010-12-09T15:18:00",
@@ -29826,20 +29825,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.147"
+        },
+        {
+          "at": "0010-12-09T16:10:00",
+          "excerpt": "* — В таком случае мы предусмотрим публичное оглашение обвинений, судебного решения и его обоснования. **Цунадэ:** — А закрытие отдельных заседаний должно быть мотивировано судебной коллегией, а не распоряжением администрации Конохи. Делегаты согласились. С ра",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.149"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.148",
-          "state": "Требует независимой коллегии без причастных лиц, официального принятия показаний и не допускает сокрытия преступления ради репутации."
+          "seen": "s25.text.149",
+          "state": "Подписала протокол, сообщила о начатой проверке действий Корня при нападении Пейна."
         },
         {
-          "state": "Требует независимой коллегии без причастных лиц, официального принятия показаний и не допускает сокрытия преступления ради репутации."
+          "state": "Подписала протокол, сообщила о начатой проверке действий Корня при нападении Пейна."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.149"
       ]
     },
     "ubbo_sathla": {
@@ -30552,13 +30559,6 @@
   },
   "links": [
     {
-      "from": "gamamaru_nemera_dream_scroll",
-      "source": "s16.text.003",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shima_food_s16",
       "source": "s16.text.017",
       "status": "projected",
@@ -30970,8 +30970,15 @@
       "status": "projected",
       "to": "karin",
       "type": "held_by"
+    },
+    {
+      "from": "danzo_jurisdiction_protocol_s25",
+      "source": "s25.text.149",
+      "status": "projected",
+      "to": "mifune",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2817
+  "source_turns_indexed": 2818
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s25.text.149: Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Хаширама Сенджу (`npc/hashirama`), Тобирама Сенджу (`npc/tobirama`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), вещь `danzo_jurisdiction_protocol_s25`
 - s25.text.148: поправки игрока: 2
 - s25.text.147: Мифунэ (`npc/mifune`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`)
 - s25.text.146: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`), Хаширама Сенджу (`npc/hashirama`), Мифунэ (`npc/mifune`), Кисамэ Хошигаки (`npc/kisame`), Старший представитель даймё Страны Огня (`npc/fire_daimyo_delegate_lead_s25`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`)
@@ -61,4 +62,3 @@
 - s25.text.092: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s25.text.091: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`)
 - s25.text.090: Какаши Хатакэ (`npc/kakashi`), Карин Узумаки (`npc/karin`), Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s25.text.089: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Коюки (`npc/western_nest_young_courier`), Карин Узумаки (`npc/karin`)

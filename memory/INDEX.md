@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s25.text.148`
+# Карта мира NPR · на ходе `s25.text.149`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -8,9 +8,7 @@
 ## Персонажи (321)
 - Второй представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_2_s25` · в сцене
 - Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune` · в сцене
-- Представитель даймё — по подписи в сцене · `npc/predstavitel_dayme` · в сцене
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke` · в сцене
 - Старший представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_lead_s25` · в сцене
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama` · в сцене
@@ -18,6 +16,8 @@
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
 - Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune` · в сцене
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
+- Представитель даймё — по подписи в сцене · `npc/predstavitel_dayme`
 - Джирайя —  · `npc/jiraiya`
 - Карин Узумаки (Карин, Узумаки) — Носит очки; старые рубцы укусов на обоих предплечьях устран… · `npc/karin`
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
@@ -335,7 +335,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (200)
+## Вещи (201)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -348,6 +348,7 @@
 - `bounty_notices` · `items/bounty_notices`
 - `cash_1184` · `items/cash_1184`
 - `contract_1184_docs` · `items/contract_1184_docs`
+- `danzo_jurisdiction_protocol_s25` · `items/danzo_jurisdiction_protocol_s25`
 - `danzo_severed_arm_s25` · `items/danzo_severed_arm_s25`
 - `ei_hiraishin_coin_s25` · `items/ei_hiraishin_coin_s25`
 - `fire_bounty_records_s15` · `items/fire_bounty_records_s15`
