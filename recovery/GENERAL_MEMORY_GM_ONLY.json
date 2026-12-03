@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s25.text.009",
+  "cursor": "s25.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2597,7 +2597,7 @@
       "id": "hashirama",
       "kind": "npc",
       "label": "Хаширама Сенджу",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0010-10-31T00:20:00",
@@ -2605,13 +2605,6 @@
           "source": "archive/session-024-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s24.text.001"
-        },
-        {
-          "at": "0010-11-27T10:17:00",
-          "excerpt": "чай растёкся по дереву, пропитывая лежавшее рядом донесение. Главнокомандующий даже не посмотрел вниз. **Хаширама Сенджу:** — Хаширама Сенджу. Первый Хокагэ. **Тобирама Сенджу:** — Тобирама Сенджу. Второй. Мифунэ отступил на полшага. Сангэнган различал резкое ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.005"
         },
         {
           "at": "0010-11-27T10:31:00",
@@ -2626,11 +2619,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.009"
+        },
+        {
+          "at": "0010-11-27T10:55:00",
+          "excerpt": "жу:** — Могу предложить несколько способов организации управления. Хаширама тут же повернулся к брату. **Хаширама Сенджу:** — Вот только этого нам сейчас не хватало! Кисамэ расхохотался. Даже Мифунэ позволил себе короткую улыбку. Самурай самостоятельно изготов",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
+          "seen": "s25.text.010",
           "state": "Добровольно подписал договор дружбы с Железом.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -2642,8 +2642,7 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json",
-        "s25.text.009"
+        "recovery/HOT.json"
       ]
     },
     "hiashi": {
@@ -2957,7 +2956,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
+          "seen": "s25.text.010",
           "state": "Не подписывал как неучастник Кагэро, поднял свои показания."
         },
         {
@@ -2966,8 +2965,7 @@
       ],
       "sources": [
         "recovery/cast/hiruzen.json",
-        "recovery/HOT.json",
-        "s25.text.009"
+        "recovery/HOT.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3186,18 +3184,33 @@
     },
     "iron_kagero_friendship_agreement": {
       "aliases": [
-        "iron kagero friendship agreement",
-        "Соглашение о дружбе Страны Железа и Кагэро"
+        "iron kagero friendship agreement"
       ],
       "facts": [],
       "id": "iron_kagero_friendship_agreement",
       "kind": "item",
-      "label": "Соглашение о дружбе Страны Железа и Кагэро",
+      "label": "iron kagero friendship agreement",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.009"
+        "s25.text.010"
+      ]
+    },
+    "iron_kagero_friendship_copy": {
+      "aliases": [
+        "iron kagero friendship copy",
+        "Заверенная копия соглашения о дружбе Страны Железа и Кагэро"
+      ],
+      "facts": [],
+      "id": "iron_kagero_friendship_copy",
+      "kind": "item",
+      "label": "Заверенная копия соглашения о дружбе Страны Железа и Кагэро",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s25.text.010"
       ]
     },
     "itachi": {
@@ -3280,7 +3293,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 362,
+      "mention_count": 363,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -3288,13 +3301,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0010-11-27T10:17:00",
-          "excerpt": "рнулся к Минато. **Мифунэ:** — Вы все мертвы. Хаширама открыл рот, но Тобирама предостерегающе поднял ладонь. **Итачи Учиха:** — Итачи Учиха. **Саске Учиха:** — Саске Учиха. **Кисамэ Хошигаки:** — Кисамэ Хошигаки. Бывший участник Акацуки. Последние слова заста",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.005"
         },
         {
           "at": "0010-11-27T10:37:00",
@@ -3309,11 +3315,18 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.009"
+        },
+        {
+          "at": "0010-11-27T10:55:00",
+          "excerpt": "ремя для выступления на Совете. Я не хочу, чтобы о судьбе моего клана снова говорили исключительно другие люди. Итачи поднял глаза на брата. На его лице не появилось ни возражения, ни одобрения. Он лишь немного отодвинулся, позволяя Саске самостоятельно вести ",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
+          "seen": "s25.text.010",
           "state": "Добровольно подписал договор дружбы."
         },
         {
@@ -3324,8 +3337,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s25.text.009"
+        "recovery/HOT.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -5274,7 +5286,7 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
+          "seen": "s25.text.010",
           "state": "Добровольно подписал договор дружбы."
         },
         {
@@ -5283,8 +5295,7 @@
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s25.text.009"
+        "recovery/HOT.json"
       ]
     },
     "konan": {
@@ -6544,7 +6555,7 @@
       "id": "mifune",
       "kind": "npc",
       "label": "Мифунэ",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-11-26T14:35:00",
@@ -6552,13 +6563,6 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.002"
-        },
-        {
-          "at": "0010-11-27T10:31:00",
-          "excerpt": "lor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:31</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — И ещё. Шики достал соглашения с деревнями и список участников Кагэро, расположив документы перед главнокомандующим. **Мугами Шики:** —",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.007"
         },
         {
           "at": "0010-11-27T10:37:00",
@@ -6573,28 +6577,35 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.009"
+        },
+        {
+          "at": "0010-11-27T10:55:00",
+          "excerpt": "lor=\"secondary\" size=\"xs\">Суббота, 27 ноября 1287 года · 10:55</text> ### Страна Железа. Резиденция Мифунэ **Мугами Шики:** — Да, теперь осталось придумать, как действовать, если нас станет больше. Чёрт! Шики рассмеялся. **Мугами Шики:** — Я валюсь в бюрократи",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.010"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "seen": "s25.text.009",
-          "state": "Утвердил соглашение с Кагэро печатью, заказал второй экземпляр, вернул ранее предъявленные бумаги и предложил рукопожатие.",
+          "seen": "s25.text.010",
+          "state": "Изготовил заверенную копию договора, предложил отдельный комплекс для ожидания, пообещал Саске слово при выступлении, запросил живого конфиденциального свидетеля возвращения Хокагэ.",
           "voice": "Сдержанный, прямой, формальный.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         },
         {
           "fears": "Нарушение нейтралитета и вооружённый конфликт на его территории.",
           "role": "Главнокомандующий самураями Страны Железа, организатор Совета",
-          "state": "Утвердил соглашение с Кагэро печатью, заказал второй экземпляр, вернул ранее предъявленные бумаги и предложил рукопожатие.",
+          "state": "Изготовил заверенную копию договора, предложил отдельный комплекс для ожидания, пообещал Саске слово при выступлении, запросил живого конфиденциального свидетеля возвращения Хокагэ.",
           "wants": "Сохранить нейтралитет, безопасность Совета и определить правомерность участия независимых шиноби."
         }
       ],
       "sources": [
         "recovery/cast/mifune.json",
         "recovery/HOT.json",
-        "s25.text.009"
+        "s25.text.010"
       ]
     },
     "minagi_zen": {
@@ -6761,8 +6772,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s25.text.009"
+        "recovery/HOT.json"
       ]
     },
     "missing_guard": {
@@ -20372,12 +20382,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s25.text.009",
+        "s25.text.010",
         "s25.text.004",
         "s25.text.005",
         "s25.text.006",
         "s25.text.007",
-        "s25.text.008"
+        "s25.text.008",
+        "s25.text.009"
       ]
     },
     "place:bc8609bb71e34960": {
@@ -26281,17 +26292,17 @@
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
-          "state": "Добровольно подписал, отдельно сохранил требования к Данзо; Мифунэ подтвердил право говорить."
+          "seen": "s25.text.010",
+          "state": "Самостоятельно потребовал отдельного времени выступления о судьбе клана; Мифунэ обещал слово, не гарантировал ответы Данзо."
         },
         {
-          "state": "Добровольно подписал, отдельно сохранил требования к Данзо; Мифунэ подтвердил право говорить."
+          "state": "Самостоятельно потребовал отдельного времени выступления о судьбе клана; Мифунэ обещал слово, не гарантировал ответы Данзо."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s25.text.009"
+        "s25.text.010"
       ]
     },
     "sayu": {
@@ -28874,7 +28885,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -28882,13 +28893,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-11-26T14:35:00",
-          "excerpt": "с предстоящим Советом доступ к месту проведения ограничен официальными делегациями. Тобирама свернул карту. **Тобирама Сенджу:** — Нам необходима встреча с господином Мифунэ. Мы не представляем ни одну из пяти великих деревень. Самурай внимательно осмотрел пут",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.002"
         },
         {
           "at": "0010-11-26T14:38:00",
@@ -28903,23 +28907,31 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.005"
+        },
+        {
+          "at": "0010-11-27T10:55:00",
+          "excerpt": "и рассмеялся. **Мугами Шики:** — Я валюсь в бюрократию, которую терпеть не могу. Ладно, решим потом. **Тобирама Сенджу:** — Могу предложить несколько способов организации управления. Хаширама тут же повернулся к брату. **Хаширама Сенджу:** — Вот только этого н",
+          "source": "archive/session-025-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s25.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s25.text.009",
-          "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
+          "seen": "s25.text.010",
+          "state": "Предложил способы управления при расширении Кагэро, обсуждение отложено.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Попросил о встрече с Мифунэ, обозначил независимость группы.",
+          "state": "Предложил способы управления при расширении Кагэро, обсуждение отложено.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s25.text.010"
       ]
     },
     "treprostinil_order_s20": {
@@ -30103,5 +30115,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2679
+  "source_turns_indexed": 2680
 }
