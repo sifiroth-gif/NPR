@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.008: Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), бой
 - s26.text.007: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Курама (`npc/kurama`), Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`), Второй представитель даймё Страны Огня (`npc/fire_daimyo_delegate_2_s25`), Шизунэ (`npc/shizune`), поправки игрока: 1
 - s26.text.006: Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Третий представитель даймё Страны Огня (`npc/fire_daimyo_delegate_3_s25`), Кирисава Сэйна (`npc/seina`), Сирамэ (`npc/shirame`)
 - s26.text.005: Карин Узумаки (`npc/karin`), Киллер Би (`npc/killer_b`)
@@ -61,4 +62,3 @@
 - s25.text.127: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.126: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
 - s25.text.125: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
-- s25.text.124: Карин Узумаки (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`)
