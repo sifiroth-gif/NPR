@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.087: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
 - s26.text.086: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.085: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.084: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
@@ -61,4 +62,3 @@
 - s26.text.030: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), бой, поправки игрока: 1
 - s26.text.029: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`)
 - s26.text.028: Мугами Карин (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
-- s26.text.027: Мугами Карин (`npc/karin`), Мифунэ (`npc/mifune`), Сирамэ (`npc/shirame`)
