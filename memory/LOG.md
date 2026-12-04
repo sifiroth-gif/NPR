@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.031: Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `mu_visibility`, бой
 - s28.text.030: Муу (`npc/mu`), Ооноки (`npc/onoki`), бой
 - s28.text.029: Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `eye_hiraishin_range`, линия `obsidian_combat`, бой
 - s28.text.028: Ооноки (`npc/onoki`), Муу (`npc/mu`), бой
@@ -60,4 +61,3 @@
 - s27.text.036: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
 - s27.text.035: Конан (`npc/konan`), поправки игрока: 1
 - s27.text.034: Конан (`npc/konan`), поправки игрока: 1
-- s27.text.033: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
