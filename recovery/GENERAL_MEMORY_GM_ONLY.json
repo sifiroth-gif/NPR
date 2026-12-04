@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.054",
+  "cursor": "s28.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6328,7 +6328,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6336,13 +6336,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-03-01T14:46:20",
-          "excerpt": "На лице и руках сохранялись характерные трещины воскрешённого тела, но процесс его разрушения остановился. **Мадара Учиха.** Его пальцы завершили последовательность печатей. Последние остатки управляющей структуры исчезли, тогда как собственная чакровая систем",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.052"
         },
         {
           "at": "0011-03-01T14:46:30",
@@ -6357,21 +6350,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.054"
+        },
+        {
+          "at": "0011-03-01T14:46:36",
+          "excerpt": "енно с ним# <caption>Вторник, 1 марта 1288 года · 14:46:36</caption> ### Подземное убежище Кабуто **Мадара Учиха и Мугами Шики: — Баншо Тэнин!** Обе техники сработали практически одновременно. Гравитационные воздействия не погасили друг друга: каждый из шиноби",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.054",
-          "state": "Прямо объявил намерение сражаться для оценки угрозы, начал подготовку Баншо Тэнин."
+          "seen": "s28.text.055",
+          "state": "Применил Баншо Тэнин одновременно с Шики, удивился встречной технике, переключился на формирование скелетной руки Сусаноо."
         },
         {
-          "state": "Прямо объявил намерение сражаться для оценки угрозы, начал подготовку Баншо Тэнин."
+          "state": "Применил Баншо Тэнин одновременно с Шики, удивился встречной технике, переключился на формирование скелетной руки Сусаноо."
         }
       ],
       "sources": [
         "recovery/cast/madara.json",
         "recovery/HOT.json",
-        "s28.text.054"
+        "s28.text.055"
       ]
     },
     "manda": {
@@ -15880,7 +15880,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.054",
+        "s28.text.055",
         "s28.text.044",
         "s28.text.045",
         "s28.text.046",
@@ -15890,7 +15890,8 @@
         "s28.text.050",
         "s28.text.051",
         "s28.text.052",
-        "s28.text.053"
+        "s28.text.053",
+        "s28.text.054"
       ]
     },
     "place:6a39e1c661d8256a": {
@@ -32652,5 +32653,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3106
+  "source_turns_indexed": 3107
 }
