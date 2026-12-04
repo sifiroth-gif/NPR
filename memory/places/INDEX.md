@@ -56,6 +56,7 @@
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
+- Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 13 ход(ов), s26–s26
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 13 ход(ов), s10–s15
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
@@ -67,7 +68,6 @@
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
-- Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 11 ход(ов), s26–s26
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
 - Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 11 ход(ов), s22–s22
 - Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 11 ход(ов), s25–s25
