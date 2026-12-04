@@ -5,13 +5,14 @@
     "place:08e51004467a9a9f",
     "konan_hiraishin_coin_s27"
   ],
-  "cursor": "s27.text.046",
+  "cursor": "s27.text.047",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1792,
-  "index_entities": 1246,
-  "index_source_records": 3039,
-  "indexed_cursor": "s27.text.046",
+  "focus_bytes": 1700,
+  "index_entities": 1247,
+  "index_source_records": 3040,
+  "indexed_cursor": "s27.text.047",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 54,
     "npc": 295,
@@ -25,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s27.text.047:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -483,9 +490,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
