@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.077: Эй (`npc/ei`), Сота (`npc/belyy_dzetsu`), линия `obito_intercept_s28`
 - s28.text.076: Эй (`npc/ei`), Кабуто Якуши (`npc/kabuto`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), линия `obito_intercept_s28`
 - s28.text.075: Человек в маске (`npc/chelovek_v_maske`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.074: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
@@ -61,4 +62,3 @@
 - s28.text.020: Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), бой
 - s28.text.019: Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), линия `edo_countermeasure`, бой
 - s28.text.018: Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), бой
-- s28.text.017: Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), бой
