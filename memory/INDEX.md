@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.119`
+# Карта мира NPR · на ходе `s28.text.120`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,12 +6,19 @@
 - места · `places/INDEX` (497) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (339)
+- Гаара — генин, участник (на 1283, экзамен) · `npc/gaara` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi` · в сцене
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina` · в сцене
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
 - Мугами Акихиро (Акихиро) — Отец Шики, фармацевт и снабженец; работает в кабинете Кирисавы Сэйны · `npc/akihiro` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin` · в сцене
 - Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao` · в сцене
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki` · в сцене
+- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
+- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
+- Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
 - Конан — Волосы немного длиннее, тёмно-синяя одежда с высоким воротн… · `npc/konan`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
@@ -21,14 +28,9 @@
 - madara_uchikha —  · `npc/madara_uchikha`
 - Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
-- Эй — Руководитель Кумогакуре · `npc/ei`
 - Манда —  · `npc/manda`
-- Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - mei —  · `npc/mei`
-- Гаара — генин, участник (на 1283, экзамен) · `npc/gaara`
 - Муу —  · `npc/mu`
-- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
-- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
 - Змеиная посланница Манды —  · `npc/manda_messenger_s28`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - ay —  · `npc/ay`
@@ -60,12 +62,10 @@
 - Старший представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_lead_s25`
 - Коюки (Молодая змея, Молодая посланница) — Молодая белая змея (s13.text.058). · `npc/western_nest_young_courier`
 - Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo`
-- Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
 - Председатель суда — Судья за центральным местом коллегии судебной палаты Железа. · `npc/predsedatel_suda`
 - Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen`
-- Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
+- Тобирама Сенджу (Тобирама) — Белые волосы, красные глаза, собственное живое тело биологи… · `npc/tobirama`
 - Представитель даймё — по подписи в сцене · `npc/predstavitel_dayme`
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Хината Хьюга (Хината) — генин, участница (на 1283, экзамен) · `npc/hinata`
 - Ао — Мужчина средних лет, короткие синие волосы, повязка на прав… · `npc/ao`
 - Командир северной сторожевой башни — Немолодой мужчина с обветренным лицом и небольшим шрамом на… · `npc/iron_north_watch_commander_s25`
@@ -361,7 +361,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (228)
+## Вещи (229)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -555,6 +555,7 @@
 - `shiki_nail_sample_1287` · `items/shiki_nail_sample_1287`
 - `shiki_new_outfit_first_s24` · `items/shiki_new_outfit_first_s24`
 - `shiki_new_refuge` · `items/shiki_new_refuge`
+- `shiki_old_communicator_s28` · `items/shiki_old_communicator_s28`
 - `shiki_private_line_gaara_plate` · `items/shiki_private_line_gaara_plate`
 - `shiki_private_line_kiri_plate` · `items/shiki_private_line_kiri_plate`
 - `shiki_ryuchido_marker_s20` · `items/shiki_ryuchido_marker_s20`
