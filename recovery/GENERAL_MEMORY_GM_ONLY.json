@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s27.text.022",
+  "cursor": "s27.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -696,20 +696,20 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s27.text.022:0": {
+    "canon:s27.text.023:0": {
       "aliases": [
-        "canon:s27.text.022:0",
-        "s27.text.022: Конан жива и находится в Амэгакурэ на 17.02.1288; встретила Шики лично у причала. Статус тела Нагато и глаз по-прежнему неизвестен Шики."
+        "canon:s27.text.023:0",
+        "s27.text.023: 17.02.1288 19:53 тела Яхико и Нагато находятся в скрытой усыпальнице Амэгакурэ; Конан жива и лично контролирует доступ, оба Риннегана Нагато ещё на месте, подтвержден"
       ],
       "facts": [],
-      "id": "canon:s27.text.022:0",
+      "id": "canon:s27.text.023:0",
       "kind": "canon",
-      "label": "s27.text.022: Конан жива и находится в Амэгакурэ на 17.02.1288; встретила Шики лично у причала. Статус тела Нагато и глаз по-прежнему неизвестен Шики.",
+      "label": "s27.text.023: 17.02.1288 19:53 тела Яхико и Нагато находятся в скрытой усыпальнице Амэгакурэ; Конан жива и лично контролирует доступ, оба Риннегана Нагато ещё на месте, подтвержден",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s27.text.022"
+        "s27.text.023"
       ]
     },
     "captive_guard": {
@@ -818,7 +818,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -826,13 +826,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0011-02-14T12:06:00",
-          "excerpt": "Нет. Теперь я. Человек в маске Учиха Обито? <caption>Понедельник, 14 февраля 1288 года · 12:06</caption> ### Кумогакуре. Госпиталь **Мугами Шики:** — Нет. Теперь я. Человек в маске — Учиха Обито",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.099"
         },
         {
           "at": "0011-02-15T13:57:00",
@@ -847,6 +840,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.129"
+        },
+        {
+          "at": "0011-02-17T19:53:00",
+          "excerpt": "Человек в маске Обито именуемый себя мадарой, он прийдёт за его глазами. Веди меня будем охранять <caption>Четверг, 17 февраля 1288 года · 19:35</caption> ### Амэгакурэ. Нижние яр",
+          "source": "archive/session-027-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s27.text.023"
         }
       ],
       "projections": [
@@ -1074,28 +1074,6 @@
         "recovery/cast/clinic_assistant.json"
       ]
     },
-    "cloud_double_corpse_s26": {
-      "aliases": [
-        "cloud double corpse s26",
-        "Тело предполагаемого белого Зетцу"
-      ],
-      "facts": [],
-      "id": "cloud_double_corpse_s26",
-      "kind": "item",
-      "label": "Тело предполагаемого белого Зетцу",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "ei",
-          "since": "s26.text.017",
-          "turn": "s26.text.023"
-        }
-      ],
-      "sources": [
-        "s26.text.023"
-      ]
-    },
     "cloud_guest_return_mark_s26": {
       "aliases": [
         "cloud guest return mark s26",
@@ -1202,34 +1180,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s26.text.128",
+          "seen": "s27.text.023",
           "state": "Получил лист наблюдений, убрал его в конверт и ушёл в исследовательское крыло."
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_2.json"
-      ]
-    },
-    "cloud_lab_sprayer_s26": {
-      "aliases": [
-        "cloud lab sprayer s26",
-        "Лабораторный пульверизатор"
-      ],
-      "facts": [],
-      "id": "cloud_lab_sprayer_s26",
-      "kind": "item",
-      "label": "Лабораторный пульверизатор",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "ei",
-          "since": "s26.text.020",
-          "turn": "s26.text.023"
-        }
-      ],
-      "sources": [
-        "s26.text.023"
+        "recovery/cast/cloud_lab_assistant_2.json",
+        "s27.text.023"
       ]
     },
     "cloud_marriage_registrar_s26": {
@@ -1629,8 +1586,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "s27.text.022"
+        "recovery/cast/ei.json"
       ]
     },
     "endo_hajime": {
@@ -5698,7 +5654,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -5706,13 +5662,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0010-10-21T06:32:00",
-          "excerpt": "ождая проход. **Шиноби Конохи:** — Проходите, Мугами-сан. **Ход Шики.** Караул рассказал об атаке шести тел Пэйна и Конан, совместном бое Наруто и Джирайи, выжившей Пятой. Наруто вчера у госпиталя. Допуск открыт, посыльный направлен в штаб.",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.078"
         },
         {
           "at": "0011-02-17T19:30:00",
@@ -5727,21 +5676,28 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.022"
+        },
+        {
+          "at": "0011-02-17T19:53:00",
+          "excerpt": ", Обито, именующий себя Мадарой. Он придёт за его глазами. Веди меня, будем охранять. При имени Обито Конан слегка нахмурилась. Однако гораздо сильнее она отреагировала на упоминание глаз Нагато. Несколько бумажных листов отделились от её рукава и замерли в во",
+          "source": "archive/session-027-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s27.text.023"
         }
       ],
       "projections": [
         {
-          "seen": "s27.text.022",
-          "state": "Прибыла к крытому причалу, узнала Шики, требует объяснения угрозы телу Нагато."
+          "seen": "s27.text.023",
+          "state": "Жива, в усыпальнице; ожидает угрозу человеку в маске, допускает Шики условно, сохраняет бдительность."
         },
         {
-          "state": "Прибыла к крытому причалу, узнала Шики, требует объяснения угрозы телу Нагато."
+          "state": "Жива, в усыпальнице; ожидает угрозу человеку в маске, допускает Шики условно, сохраняет бдительность."
         }
       ],
       "sources": [
         "recovery/cast/konan.json",
         "recovery/HOT.json",
-        "s27.text.022"
+        "s27.text.023"
       ]
     },
     "kotetsu": {
@@ -6590,7 +6546,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -6598,13 +6554,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0011-02-14T12:06:00",
-          "excerpt": "Нет. Теперь я. Человек в маске Учиха Обито? <caption>Понедельник, 14 февраля 1288 года · 12:06</caption> ### Кумогакуре. Госпиталь **Мугами Шики:** — Нет. Теперь я. Человек в маске — Учиха Обито",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.099"
         },
         {
           "at": "0011-02-15T13:57:00",
@@ -6619,6 +6568,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.129"
+        },
+        {
+          "at": "0011-02-17T19:53:00",
+          "excerpt": "Человек в маске Обито именуемый себя мадарой, он прийдёт за его глазами. Веди меня будем охранять <caption>Четверг, 17 февраля 1288 года · 19:35</caption> ### Амэгакурэ. Нижние яр",
+          "source": "archive/session-027-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s27.text.023"
         }
       ],
       "projections": [
@@ -9338,8 +9294,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s27.text.022",
-        "s27.text.021"
+        "s27.text.021",
+        "s27.text.022"
       ]
     },
     "place:10286cc0b77977a7": {
@@ -14823,6 +14779,24 @@
       "projections": [],
       "sources": [
         "s09.text.091"
+      ]
+    },
+    "place:5d420d3ed1e0e0a1": {
+      "aliases": [
+        "place:5d420d3ed1e0e0a1",
+        "Амэгакурэ, скрытая усыпальница Нагато и Яхико",
+        "Амэгакурэ",
+        "скрытая усыпальница Нагато и Яхико"
+      ],
+      "facts": [],
+      "id": "place:5d420d3ed1e0e0a1",
+      "kind": "place",
+      "label": "Амэгакурэ, скрытая усыпальница Нагато и Яхико",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s27.text.023"
       ]
     },
     "place:5dc97759116207a6": {
@@ -31881,20 +31855,6 @@
       "type": "held_by"
     },
     {
-      "from": "cloud_double_corpse_s26",
-      "source": "s26.text.023",
-      "status": "projected",
-      "to": "ei",
-      "type": "held_by"
-    },
-    {
-      "from": "cloud_lab_sprayer_s26",
-      "source": "s26.text.023",
-      "status": "projected",
-      "to": "ei",
-      "type": "held_by"
-    },
-    {
       "from": "mugami_family_ring",
       "source": "s26.text.060",
       "status": "projected",
@@ -31952,5 +31912,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3015
+  "source_turns_indexed": 3016
 }
