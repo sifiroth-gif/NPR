@@ -1,19 +1,19 @@
-# Карта мира NPR · на ходе `s28.text.078`
+# Карта мира NPR · на ходе `s28.text.080`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (487) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (488) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (338)
+- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi` · в сцене
+- Конан — Синие волосы, оранжевые глаза, белый бумажный цветок; при т… · `npc/konan` · в сцене
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
+- Саскэ Учиха (Саскэ) — по подписи в сцене · `npc/saske_uchikha` · в сцене
 - Сота — по подписи в сцене · `npc/belyy_dzetsu` · в сцене
+- Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske` · в сцене
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
-- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
-- Конан — Синие волосы, оранжевые глаза, белый бумажный цветок; при т… · `npc/konan`
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
-- Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
-- Саскэ Учиха (Саскэ) — по подписи в сцене · `npc/saske_uchikha`
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Манда —  · `npc/manda`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
@@ -361,12 +361,12 @@
 - `kabuto_identity` — s28.063: добровольный перенос к Эю. Эй гарантировал безопасность Кабу… · `threads/kabuto_identity`
 - `madara_deployment` — s28.066: Шики сообщил Кабуто и Эю, что Обито не завладел глазами Нага… · `threads/madara_deployment`
 - `susanoo_active` — s28.060: Шики деактивировал завершённое Сусаноо; аура отчаяния и все … · `threads/susanoo_active`
-- `obito_intercept_s28` — s28.078: Сота добровольно согласился на встречу с Обито, взял записи … · `threads/obito_intercept_s28`
+- `obito_intercept_s28` — s28.080: Обито узнал от Соты о мосте, допускает ложность плана, намер… · `threads/obito_intercept_s28`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (226)
+## Вещи (227)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -576,6 +576,7 @@
 - `shrine_signal_marks_s21` · `items/shrine_signal_marks_s21`
 - `signaller_contract_tube` · `items/signaller_contract_tube`
 - `sluice_saboteur_remains` · `items/sluice_saboteur_remains`
+- `sota_hana_portrait` · `items/sota_hana_portrait`
 - `sota_ward_hiraishin_mark` · `items/sota_ward_hiraishin_mark`
 - `stolen_house_plan` · `items/stolen_house_plan`
 - `sumi_sword` · `items/sumi_sword`

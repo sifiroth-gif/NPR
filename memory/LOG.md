@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.080: Человек в маске (`npc/chelovek_v_maske`), Сота (`npc/belyy_dzetsu`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), вещь `sota_hana_portrait`, линия `obito_intercept_s28`
+- s28.text.079: Сота (`npc/belyy_dzetsu`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), вещь `sota_hana_portrait`, линия `obito_intercept_s28`
 - s28.text.078: Сота (`npc/belyy_dzetsu`), вещь `sota_ward_hiraishin_mark`, линия `obito_intercept_s28`
 - s28.text.077: Эй (`npc/ei`), Сота (`npc/belyy_dzetsu`), линия `obito_intercept_s28`
 - s28.text.076: Эй (`npc/ei`), Кабуто Якуши (`npc/kabuto`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), линия `obito_intercept_s28`
@@ -60,5 +62,3 @@
 - s28.text.023: Момочи Забуза (`npc/zabuza`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), вещь `zabuza_edo_talisman_s28`, линия `edo_countermeasure`, бой
 - s28.text.022: Момочи Забуза (`npc/zabuza`), Хаку (`npc/haku`), бой
 - s28.text.021: Момочи Забуза (`npc/zabuza`), Хаку (`npc/haku`), бой
-- s28.text.020: Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), бой
-- s28.text.019: Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), линия `edo_countermeasure`, бой
