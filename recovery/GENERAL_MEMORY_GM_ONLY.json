@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.132",
+  "cursor": "s28.text.133",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -714,20 +714,20 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s28.text.132:0": {
+    "canon:s28.text.133:0": {
       "aliases": [
-        "canon:s28.text.132:0",
-        "s28.132: дело Учиха завершено судом Огня в 1289 году. Итачи, Хирузэн, Орочимару и Обито дали показания. Данзо пожизненно, после 12-летнего срока в Железе передача Огню; Итачи услов"
+        "canon:s28.text.133:0",
+        "s28.133: по личному рассказу Цунадэ отношения с возвращённым Хаширамой близкие; после первоначальной непривычности к его молодому телу общаются как дед и внучка и как взрослые, про"
       ],
       "facts": [],
-      "id": "canon:s28.text.132:0",
+      "id": "canon:s28.text.133:0",
       "kind": "canon",
-      "label": "s28.132: дело Учиха завершено судом Огня в 1289 году. Итачи, Хирузэн, Орочимару и Обито дали показания. Данзо пожизненно, после 12-летнего срока в Железе передача Огню; Итачи услов",
+      "label": "s28.133: по личному рассказу Цунадэ отношения с возвращённым Хаширамой близкие; после первоначальной непривычности к его молодому телу общаются как дед и внучка и как взрослые, про",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.132"
+        "s28.text.133"
       ]
     },
     "captive_guard": {
@@ -1403,8 +1403,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json",
-        "s28.text.132"
+        "recovery/cast/danzo.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -3411,8 +3410,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json",
-        "s28.text.132"
+        "recovery/cast/hiruzen.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -3770,8 +3768,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s28.text.132"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_induction_meds_s20": {
@@ -11122,8 +11119,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.132",
-        "s28.text.131"
+        "s28.text.133",
+        "s28.text.131",
+        "s28.text.132"
       ]
     },
     "place:284bd0e4a7545be6": {
@@ -31960,7 +31958,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 257,
+      "mention_count": 258,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -31968,13 +31966,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0013-03-10T17:44:00",
-          "excerpt": "По коммуникатору: Цунадэ-сама я завтра загляну? Мастеру: по канону: Какаши Хатаке стал Шестым Хокаге Скрытого Листа через несколько месяцев после окончания Четвёртой мировой войны ниндзя придумай по",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.130"
         },
         {
           "at": "0013-03-11T09:56:00",
@@ -31989,21 +31980,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.132"
+        },
+        {
+          "at": "0013-03-11T09:59:00",
+          "excerpt": "но. Как у вас дела с дедом? <caption>11 марта 1290 года · 09:59</caption> ### Конохагакурэ. Кабинет Цунадэ **Мугами Шики:** — Не знаю, что сказать. Сменю-ка я тему на более приятную, наверное. Как у вас дела с дедом? Цунадэ откинулась на спинку кресла и рассме",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.133"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.132",
-          "state": "Показала Шики копии решений суда Огня по делу Учиха и сообщила о публичном раскрытии трагедии и мемориале."
+          "seen": "s28.text.133",
+          "state": "Рассказала Шики о восстановленных семейных отношениях с Хаширамой и Тобирамой, благодарна за их возвращение. Чувствует себя внучкой, общается с ними и как самостоятельный взрослый человек."
         },
         {
-          "state": "Показала Шики копии решений суда Огня по делу Учиха и сообщила о публичном раскрытии трагедии и мемориале."
+          "state": "Рассказала Шики о восстановленных семейных отношениях с Хаширамой и Тобирамой, благодарна за их возвращение. Чувствует себя внучкой, общается с ними и как самостоятельный взрослый человек."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s28.text.132"
+        "s28.text.133"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -33231,5 +33229,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3183
+  "source_turns_indexed": 3184
 }

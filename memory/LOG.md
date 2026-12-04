@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.133: Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s28.text.132: Цунадэ (`npc/tsunade`), Данзо Шимура (`npc/danzo`), Итачи Учиха (`npc/itachi`), Хирузен Сарутоби (`npc/hiruzen`), поправки игрока: 1
 - s28.text.131: Цунадэ (`npc/tsunade`), Данзо Шимура (`npc/danzo`), поправки игрока: 1
 - s28.text.130: Цунадэ (`npc/tsunade`), Какаши Хатакэ (`npc/kakashi`), Мугами Карин (`npc/karin`), Человек в маске (`npc/chelovek_v_maske`), план сюжета, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s28.text.076: Эй (`npc/ei`), Кабуто Якуши (`npc/kabuto`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), линия `obito_intercept_s28`
 - s28.text.075: Человек в маске (`npc/chelovek_v_maske`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.074: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
-- s28.text.073: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
