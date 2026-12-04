@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.017: Хаку (`npc/haku`), Момочи Забуза (`npc/zabuza`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), бой
 - s28.text.016: Момочи Забуза (`npc/zabuza`), Хаку (`npc/haku`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), бой
 - s28.text.015: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.014: Какаши Хатакэ (`npc/kakashi`), линия `zetsu_war_losses`, бой
@@ -60,4 +61,3 @@
 - s27.text.022: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
 - s27.text.021: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), поправки игрока: 1
 - s27.text.020: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
-- s27.text.019: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Мугами Карин (`npc/karin`), поправки игрока: 1

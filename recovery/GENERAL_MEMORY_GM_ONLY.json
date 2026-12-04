@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.016",
+  "cursor": "s28.text.017",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1553,7 +1553,8 @@
     "edo_armored_s26": {
       "aliases": [
         "edo armored s26",
-        "Воскрешённый мужчина в старых доспехах"
+        "Воскрешённый мужчина в старых доспехах",
+        "edo_armored_s26"
       ],
       "facts": [],
       "id": "edo_armored_s26",
@@ -1563,17 +1564,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.016",
-          "state": "Тот же первый призванный, виденный s26.124. Имя не раскрыто; готовит технику."
+          "seen": "s28.text.017",
+          "state": "Отброшен, техника прервана, восстанавливает кисти."
         },
         {
-          "state": "Тот же первый призванный, виденный s26.124. Имя не раскрыто; готовит технику."
+          "state": "Отброшен, техника прервана, восстанавливает кисти."
         }
       ],
       "sources": [
         "recovery/cast/edo_armored_s26.json",
         "recovery/HOT.json",
-        "s28.text.016"
+        "s28.text.017"
       ]
     },
     "ei": {
@@ -2806,7 +2807,7 @@
       "id": "haku",
       "kind": "npc",
       "label": "Хаку",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -2814,13 +2815,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0010-04-27T12:08:40",
-          "excerpt": "го отдела:** — Вы хотите сказать, что даже при исследовании ваших тканей мы уже не обнаружим наследственность Хаку и Второго Мидзукагэ в её исходном виде? Что сами способности сохранились, но их биологический носитель теперь исключительно ваш? Ао внимательно с",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.083"
         },
         {
           "at": "0010-05-21T10:10:00",
@@ -2835,21 +2829,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.016"
+        },
+        {
+          "at": "0011-03-01T06:18:19",
+          "excerpt": "редовая линия Союза шиноби **Шинра Тэнсэй.** Пространство вокруг Шики содрогнулось. Ледяная преграда Хаку разлетелась на тысячи осколков. Забузу отбросило вместе с обнажённым мечом, а третий воскрешённый потерял опору прежде, чем успел завершить собственную те",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.017"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.016",
-          "state": "Призван Эдо Тэнсэй; возвёл ледяную преграду."
+          "seen": "s28.text.017",
+          "state": "Поражён ледяными иглами, восстанавливается, пытается сформировать зеркало; удивлён Хётоном незнакомца."
         },
         {
-          "state": "Призван Эдо Тэнсэй; возвёл ледяную преграду."
+          "state": "Поражён ледяными иглами, восстанавливается, пытается сформировать зеркало; удивлён Хётоном незнакомца."
         }
       ],
       "sources": [
         "recovery/cast/haku.json",
         "recovery/HOT.json",
-        "s28.text.016"
+        "s28.text.017"
       ]
     },
     "haru": {
@@ -22996,10 +22997,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.016",
+        "s28.text.017",
         "s28.text.013",
         "s28.text.014",
-        "s28.text.015"
+        "s28.text.015",
+        "s28.text.016"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -31626,7 +31628,7 @@
       "id": "zabuza",
       "kind": "npc",
       "label": "Момочи Забуза",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0011-03-01T06:18:17",
@@ -31634,21 +31636,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.016"
+        },
+        {
+          "at": "0011-03-01T06:18:19",
+          "excerpt": "кровоточили. Частицы, напоминающие серый пепел, собирались вокруг ран, восстанавливая утраченную структуру тел. **Момочи Забуза:** — Хаку! Не стой столбом! Юноша смотрел на ледяные иглы. Даже когда его пальцы начали восстанавливаться, он продолжал рассматриват",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.017"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.016",
-          "state": "Призван Эдо Тэнсэй; с обычным клинком, обходит ледяную преграду справа."
+          "seen": "s28.text.017",
+          "state": "Отброшен и поражён иглами, освобождает руку, готовит Суйтон."
         },
         {
-          "state": "Призван Эдо Тэнсэй; с обычным клинком, обходит ледяную преграду справа."
+          "state": "Отброшен и поражён иглами, освобождает руку, готовит Суйтон."
         }
       ],
       "sources": [
         "recovery/cast/zabuza.json",
         "recovery/HOT.json",
-        "s28.text.016"
+        "s28.text.017"
       ]
     },
     "zetsu_graveyard_photo_s26": {
@@ -32070,5 +32079,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3068
+  "source_turns_indexed": 3069
 }
