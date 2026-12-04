@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.155: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
+- s26.text.154: Мугами Карин (`npc/karin`), Эй (`npc/ei`), поправки игрока: 1
 - s26.text.153: Мугами Карин (`npc/karin`), Эй (`npc/ei`), поправки игрока: 1
 - s26.text.152: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s26.text.151: Мугами Карин (`npc/karin`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s26.text.098: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.097: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.096: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
-- s26.text.095: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
-- s26.text.094: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
