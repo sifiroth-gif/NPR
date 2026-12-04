@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.100",
+  "cursor": "s26.text.101",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -655,7 +655,7 @@
       "id": "belyy_dzetsu",
       "kind": "npc",
       "label": "Белый Дзэцу",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0011-02-14T11:37:00",
@@ -663,13 +663,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.081"
-        },
-        {
-          "at": "0011-02-14T12:05:00",
-          "excerpt": "нистых структур шеи. Реакция оказалась значительно выраженнее, чем при упоминании Хидана или Кабуто. **Белый Дзэцу:** — О-о-о… Вот даже как. Существо снова улыбнулось, но теперь уже не спешило продолжать разговор. Оно перевело взгляд на разведчиков, словно впе",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.098"
         },
         {
           "at": "0011-02-14T12:06:00",
@@ -684,23 +677,30 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.100"
+        },
+        {
+          "at": "0011-02-14T12:08:00",
+          "excerpt": "ами Шики:** — Мы не заключали сделок, насколько я помню. Но я так полагаю, ты хочешь жить? Почему? **Белый Дзэцу:** — А почему я должен хотеть умереть? Он произнёс это почти возмущённо. Затем повернул голову к окну. Солнечный свет падал на его лицо, отчего заи",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.101"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s26.text.100",
-          "state": "Удерживается печатями. Рассмеялся после признания Шики, требует гарантии сохранения тела в обмен на дальнейшие ответы."
+          "seen": "s26.text.101",
+          "state": "Удерживается печатями. Заявляет, что хочет жить ради новых впечатлений и наблюдения за людьми. Не испытывает печати, продолжает разговор."
         },
         {
           "role": "по подписи в сцене",
-          "state": "Удерживается печатями. Рассмеялся после признания Шики, требует гарантии сохранения тела в обмен на дальнейшие ответы."
+          "state": "Удерживается печатями. Заявляет, что хочет жить ради новых впечатлений и наблюдения за людьми. Не испытывает печати, продолжает разговор."
         }
       ],
       "sources": [
         "recovery/cast/belyy_dzetsu.json",
         "recovery/HOT.json",
-        "s26.text.100"
+        "s26.text.101"
       ]
     },
     "captive_guard": {
@@ -12509,7 +12509,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.100",
+        "s26.text.101",
         "s26.text.077",
         "s26.text.079",
         "s26.text.081",
@@ -12530,7 +12530,8 @@
         "s26.text.096",
         "s26.text.097",
         "s26.text.098",
-        "s26.text.099"
+        "s26.text.099",
+        "s26.text.100"
       ]
     },
     "place:42986100c1be9d8a": {
@@ -29693,7 +29694,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 163,
+      "mention_count": 164,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29701,13 +29702,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0011-02-14T12:05:00",
-          "excerpt": "ки:** — А ты про него. Я думал, ты про Мадару. Улыбка Дзэцу исчезла. На протяжении нескольких секунд существо неподвижно смотрело на Шики. Сангэнган различил резкое изменение циркуляции чакры в центральном узле и напряжение волокнистых структур шеи. Реакция ок",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.098"
         },
         {
           "at": "0011-02-14T12:06:00",
@@ -29722,6 +29716,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.100"
+        },
+        {
+          "at": "0011-02-14T12:08:00",
+          "excerpt": "ну. Солнечный свет падал на его лицо, отчего заимствованная человеческая кожа казалась полупрозрачной. Существо несколько раз медленно согнуло пальцы, наблюдая за их движениями. **Белый Дзэцу:** — Мне нравится ходить под землёй. Нравится выбираться на поверхно",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.101"
         }
       ],
       "projections": [
@@ -31532,5 +31533,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2941
+  "source_turns_indexed": 2942
 }
