@@ -1430,28 +1430,6 @@
         "recovery/cast/danzo.json"
       ]
     },
-    "danzo_jurisdiction_protocol_s25": {
-      "aliases": [
-        "danzo jurisdiction protocol s25",
-        "Протокол о юрисдикции и гарантиях публичности разбирательства по Данзо"
-      ],
-      "facts": [],
-      "id": "danzo_jurisdiction_protocol_s25",
-      "kind": "item",
-      "label": "Протокол о юрисдикции и гарантиях публичности разбирательства по Данзо",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "mifune",
-          "since": "s25.text.149",
-          "turn": "s25.text.172"
-        }
-      ],
-      "sources": [
-        "s25.text.172"
-      ]
-    },
     "dark_young_guide_s23": {
       "aliases": [
         "dark young guide s23",
@@ -4608,28 +4586,6 @@
         "s26.text.075"
       ]
     },
-    "karin_family_visit_sweets_s26": {
-      "aliases": [
-        "karin family visit sweets s26",
-        "Две подарочные коробки сладостей для родителей Шики"
-      ],
-      "facts": [],
-      "id": "karin_family_visit_sweets_s26",
-      "kind": "item",
-      "label": "Две подарочные коробки сладостей для родителей Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "nao",
-          "since": "s26.text.037",
-          "turn": "s26.text.039"
-        }
-      ],
-      "sources": [
-        "s26.text.039"
-      ]
-    },
     "karin_marriage_certificate_s26": {
       "aliases": [
         "karin marriage certificate s26",
@@ -7508,27 +7464,6 @@
       ],
       "sources": [
         "s26.text.060"
-      ]
-    },
-    "mugami_wedding_photos_s26": {
-      "aliases": [
-        "mugami wedding photos s26",
-        "Два свадебных фотокадра семьи Мугами"
-      ],
-      "facts": [],
-      "id": "mugami_wedding_photos_s26",
-      "kind": "item",
-      "label": "Два свадебных фотокадра семьи Мугами",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "seina",
-          "since": "s26.text.071"
-        }
-      ],
-      "sources": [
-        "s26.text.071"
       ]
     },
     "naemnik_u_shakhty": {
@@ -31780,13 +31715,6 @@
       "type": "held_by"
     },
     {
-      "from": "danzo_jurisdiction_protocol_s25",
-      "source": "s25.text.172",
-      "status": "projected",
-      "to": "mifune",
-      "type": "held_by"
-    },
-    {
       "from": "turtle_island_return_mark_s25",
       "source": "s25.text.165",
       "status": "projected",
@@ -31836,13 +31764,6 @@
       "type": "held_by"
     },
     {
-      "from": "karin_family_visit_sweets_s26",
-      "source": "s26.text.039",
-      "status": "projected",
-      "to": "nao",
-      "type": "held_by"
-    },
-    {
       "from": "cloud_guest_return_mark_s26",
       "source": "s26.text.060",
       "status": "projected",
@@ -31875,13 +31796,6 @@
       "source": "s26.text.075",
       "status": "projected",
       "to": "karin",
-      "type": "held_by"
-    },
-    {
-      "from": "mugami_wedding_photos_s26",
-      "source": "s26.text.071",
-      "status": "projected",
-      "to": "seina",
       "type": "held_by"
     },
     {
