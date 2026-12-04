@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.018",
+  "cursor": "s28.text.019",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1564,17 +1564,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.018",
-          "state": "Частично отделённая душа, тело удерживается Шики; сопротивляется, цепляется за предплечье."
+          "seen": "s28.text.019",
+          "state": "Эдо прекращено: душа извлечена и исчезла, искусственная оболочка распалась. Имя не установлено."
         },
         {
-          "state": "Частично отделённая душа, тело удерживается Шики; сопротивляется, цепляется за предплечье."
+          "state": "Эдо прекращено: душа извлечена и исчезла, искусственная оболочка распалась. Имя не установлено."
         }
       ],
       "sources": [
         "recovery/cast/edo_armored_s26.json",
         "recovery/HOT.json",
-        "s28.text.018"
+        "s28.text.019"
       ]
     },
     "ei": {
@@ -2807,7 +2807,7 @@
       "id": "haku",
       "kind": "npc",
       "label": "Хаку",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -2815,13 +2815,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0011-03-01T06:18:17",
-          "excerpt": "и. В затылочной области каждого Сангэнган различал чужеродную управляющую структуру. **Момочи Забуза:** — Хаку, осторожно! Юноша мгновенно сложил одноручную печать. Между ним и Шики выросла ледяная преграда. Её поверхность покрылась инеем, отражая изумрудное с",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.016"
         },
         {
           "at": "0011-03-01T06:18:19",
@@ -2836,21 +2829,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.018"
+        },
+        {
+          "at": "0011-03-01T06:18:27",
+          "excerpt": "т призыва, хотя её окончательное уничтожение не установлено. Забуза увидел произошедшее. **Момочи Забуза:** — Хаку! Не позволяй ему коснуться тебя! Он выбросил вперёд руку, и пространство заполнил густой туман. Обычное зрение стало практически бесполезным, но ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.019"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.018",
-          "state": "Услышал заявление о своих генах в теле Шики, атаковал из зеркала, сенбоны остановлены покровом."
+          "seen": "s28.text.019",
+          "state": "Создал зеркала, лично видел освобождение души третьего, спросил о возможности освободить их; управляющая печать продолжает принуждение."
         },
         {
-          "state": "Услышал заявление о своих генах в теле Шики, атаковал из зеркала, сенбоны остановлены покровом."
+          "state": "Создал зеркала, лично видел освобождение души третьего, спросил о возможности освободить их; управляющая печать продолжает принуждение."
         }
       ],
       "sources": [
         "recovery/cast/haku.json",
         "recovery/HOT.json",
-        "s28.text.018"
+        "s28.text.019"
       ]
     },
     "haru": {
@@ -5071,7 +5071,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 155,
+      "mention_count": 156,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5079,13 +5079,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0010-10-04T13:01:00",
-          "excerpt": "крочакру на поверхность, вернул три сенбона. Контакт порождения вызвал локальный распад. У провала масса отступила; неизвестный голос узнал сходство.",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.050"
         },
         {
           "at": "0010-12-11T08:15:00",
@@ -5100,6 +5093,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.018"
+        },
+        {
+          "at": "0011-03-01T06:18:27",
+          "excerpt": "вой структуры, одновременно продолжая извлечение души. Воскрешённый внезапно перестал сопротивляться. **Неизвестный шиноби:** — Наконец-то… Его лицо расслабилось. Из тела вышла полупрозрачная человеческая фигура. На мгновение она сохранила очертания лица, уже ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.019"
         }
       ],
       "projections": [
@@ -22997,12 +22997,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.018",
+        "s28.text.019",
         "s28.text.013",
         "s28.text.014",
         "s28.text.015",
         "s28.text.016",
-        "s28.text.017"
+        "s28.text.017",
+        "s28.text.018"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -30735,6 +30736,27 @@
         "recovery/cast/tetsu.json"
       ]
     },
+    "thread:edo_countermeasure": {
+      "aliases": [
+        "thread:edo countermeasure",
+        "edo countermeasure",
+        "edo_countermeasure"
+      ],
+      "facts": [],
+      "id": "thread:edo_countermeasure",
+      "kind": "thread",
+      "label": "edo countermeasure",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "s28.text.019: первый подтверждённый случай нейтрализации одного Эдо Тэнсэй сочетанием локального нарушения чакровой организации отростками и извлечения души Путём человека после частичного отделения. Прекращение регенерации, распад оболочки, исчезновение души. Не универсальный автоматический успех, не отмена всей техники, не док"
+        }
+      ],
+      "sources": [
+        "s28.text.019"
+      ]
+    },
     "thread:shiki_confidentiality": {
       "aliases": [
         "thread:shiki confidentiality",
@@ -31629,7 +31651,7 @@
       "id": "zabuza",
       "kind": "npc",
       "label": "Момочи Забуза",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0011-03-01T06:18:17",
@@ -31651,21 +31673,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.018"
+        },
+        {
+          "at": "0011-03-01T06:18:27",
+          "excerpt": "Душа освобождена от призыва, хотя её окончательное уничтожение не установлено. Забуза увидел произошедшее. **Момочи Забуза:** — Хаку! Не позволяй ему коснуться тебя! Он выбросил вперёд руку, и пространство заполнил густой туман. Обычное зрение стало практическ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.019"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.018",
-          "state": "Услышал заявление о генах Хаку, требует объяснения; атаковал Суйтоном, покров выдержал."
+          "seen": "s28.text.019",
+          "state": "Предупредил Хаку избегать касания, создал туман и приближается слева с мечом."
         },
         {
-          "state": "Услышал заявление о генах Хаку, требует объяснения; атаковал Суйтоном, покров выдержал."
+          "state": "Предупредил Хаку избегать касания, создал туман и приближается слева с мечом."
         }
       ],
       "sources": [
         "recovery/cast/zabuza.json",
         "recovery/HOT.json",
-        "s28.text.018"
+        "s28.text.019"
       ]
     },
     "zetsu_graveyard_photo_s26": {
@@ -32087,5 +32116,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3070
+  "source_turns_indexed": 3071
 }
