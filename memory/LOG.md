@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.107: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `return_nagato_yahiko`, линия `shiki_postwar_recovery`, план сюжета
 - s28.text.106: Мугами Карин (`npc/karin`)
 - s28.text.105: Мугами Карин (`npc/karin`), линия `shiki_postwar_recovery`, план сюжета
 - s28.text.104: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), вещь `cash_1184`, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s28.text.050: Кабуто Якуши (`npc/kabuto`), Мадара Учиха (`npc/madara`), линия `kabuto_identity`, линия `edo_countermeasure`, линия `madara_deployment`
 - s28.text.049: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`, линия `madara_deployment`
 - s28.text.048: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
-- s28.text.047: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
