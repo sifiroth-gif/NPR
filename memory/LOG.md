@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.088: Человек в маске (`npc/chelovek_v_maske`), Хаширама Сенджу (`npc/hashirama`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
+- s28.text.087: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), Эй (`npc/ei`), Хаширама Сенджу (`npc/hashirama`), линия `obito_intercept_s28`
 - s28.text.086: Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.085: Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.084: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), линия `obito_intercept_s28`
@@ -60,5 +62,3 @@
 - s28.text.031: Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `mu_visibility`, бой
 - s28.text.030: Муу (`npc/mu`), Ооноки (`npc/onoki`), бой
 - s28.text.029: Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `eye_hiraishin_range`, линия `obsidian_combat`, бой
-- s28.text.028: Ооноки (`npc/onoki`), Муу (`npc/mu`), бой
-- s28.text.027: Какаши Хатакэ (`npc/kakashi`), Ооноки (`npc/onoki`), ay (`npc/ay`), линия `zetsu_war_losses`, линия `edo_mu_front`
