@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.031`
+# Карта мира NPR · на ходе `s28.text.033`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -346,7 +346,7 @@
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — s28.025: после прекращения Эдо управляющий кунай Забузы хранит остато… · `threads/edo_countermeasure`
+- `edo_countermeasure` — s28.032: исследована активная печать внешней половины Муу: сигнатура … · `threads/edo_countermeasure`
 - `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
 - `edo_mu_front` — Ооноки лично сообщил о столкновении с Муу, узнанным по технике; сообщ… · `threads/edo_mu_front`
 - `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
@@ -356,7 +356,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (223)
+## Вещи (224)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -476,6 +476,7 @@
 - `mifune_hiraishin_coin_s25` · `items/mifune_hiraishin_coin_s25`
 - `minagi_receipts` · `items/minagi_receipts`
 - `minato_hiraishin_kunai_s25` · `items/minato_hiraishin_kunai_s25`
+- `mu_edo_talisman_s28` · `items/mu_edo_talisman_s28`
 - `mugami_family_album` · `items/mugami_family_album`
 - `mugami_family_ring` · `items/mugami_family_ring`
 - `mugami_tea_gift_s15` · `items/mugami_tea_gift_s15`
