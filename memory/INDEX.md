@@ -1,22 +1,24 @@
-# Карта мира NPR · на ходе `s28.text.096`
+# Карта мира NPR · на ходе `s28.text.097`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (490) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (491) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (339)
-- madara_uchikha —  · `npc/madara_uchikha`
-- Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara`
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
-- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
-- Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
+- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Конан — Синие волосы, оранжевые глаза, белый бумажный цветок; при т… · `npc/konan`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
+- Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin`
+- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Саскэ Учиха (Саскэ) — по подписи в сцене · `npc/saske_uchikha`
 - Сота — по подписи в сцене · `npc/belyy_dzetsu`
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
+- madara_uchikha —  · `npc/madara_uchikha`
+- Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara`
+- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Эй — Руководитель Кумогакуре · `npc/ei`
-- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Манда —  · `npc/manda`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - mei —  · `npc/mei`
@@ -31,14 +33,12 @@
 - Хаку —  · `npc/haku`
 - Воскрешённый мужчина в старых доспехах —  · `npc/edo_armored_s26`
 - Момочи Забуза (Момочи, Забуза) —  · `npc/zabuza`
-- Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin`
 - Абхот (Голос из провала) — Источник речи скрыт в глубине; видны белёсые ткани и времен… · `npc/ravine_voice_s23`
 - Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig`
 - Шуб-Ниггурат — внешность: Огромное изменчивое тело, переплетение подвижных… · `npc/shub_niggurath`
 - cloud_lab_assistant_2 —  · `npc/cloud_lab_assistant_2`
 - cloud_lab_assistant_1 —  · `npc/cloud_lab_assistant_1`
 - Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
-- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26`
 - Гьюки —  · `npc/gyuki`
 - Курама (Девятихвостый) — Гигантский рыжий девятихвостый лис с красными глазами и вер… · `npc/kurama`
@@ -346,23 +346,14 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (16)
-- `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
-- `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
-- `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — s28.052: исключение из добровольной отмены s28.050 — Мадара самостоят… · `threads/edo_countermeasure`
+## Линии (7)
 - `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
-- `edo_mu_front` — Ооноки лично сообщил о столкновении с Муу, узнанным по технике; сообщ… · `threads/edo_mu_front`
 - `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
 - `obsidian_combat` — s28.029: впервые боевое применение Обсидианового склепа под названием… · `threads/obsidian_combat`
 - `mu_visibility` — s28.031: прямая поправка игрока и подтверждённое наблюдение при сближ… · `threads/mu_visibility`
 - `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
 - `manda_wager` — s28.043: Манда доставил Шики к полости, из которой тот непосредственн… · `threads/manda_wager`
-- `kabuto_location` — s28.045: разговор с Кабуто продолжается. Он лично назвал мотивы сотру… · `threads/kabuto_location`
-- `kabuto_identity` — s28.063: добровольный перенос к Эю. Эй гарантировал безопасность Кабу… · `threads/kabuto_identity`
-- `madara_deployment` — s28.066: Шики сообщил Кабуто и Эю, что Обито не завладел глазами Нага… · `threads/madara_deployment`
-- `susanoo_active` — s28.060: Шики деактивировал завершённое Сусаноо; аура отчаяния и все … · `threads/susanoo_active`
-- `obito_intercept_s28` — s28.090: Мадара знает, что Шики контролирует глаза Нагато, но не знае… · `threads/obito_intercept_s28`
+- `susanoo_active` — После Вырождения и восстановления человеческой формы покров не активе… · `threads/susanoo_active`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
