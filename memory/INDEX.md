@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s27.text.013`
+# Карта мира NPR · на ходе `s27.text.014`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,14 +6,14 @@
 - места · `places/INDEX` (469) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (329)
+- Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b` · в сцене
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin` · в сцене
-- Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26` · в сцене
-- Сота — по подписи в сцене · `npc/belyy_dzetsu` · в сцене
+- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
+- Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26`
 - cloud_lab_assistant_1 —  · `npc/cloud_lab_assistant_1`
+- Сота — по подписи в сцене · `npc/belyy_dzetsu`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
-- Киллер Би (Киллер) — Высокий мускулистый темнокожий мужчина со светлыми волосами… · `npc/killer_b`
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
-- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - cloud_lab_assistant_2 —  · `npc/cloud_lab_assistant_2`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
@@ -343,7 +343,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (216)
+## Вещи (217)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -518,6 +518,7 @@
 - `shiki_hospital_gown_gloves` · `items/shiki_hospital_gown_gloves`
 - `shiki_hyuga_biopsy_ao` · `items/shiki_hyuga_biopsy_ao`
 - `shiki_kakashi_coin_s19` · `items/shiki_kakashi_coin_s19`
+- `shiki_karin_dragon_cups_s27` · `items/shiki_karin_dragon_cups_s27`
 - `shiki_kiri_coin_s19` · `items/shiki_kiri_coin_s19`
 - `shiki_kiri_emergency_coin` · `items/shiki_kiri_emergency_coin`
 - `shiki_light_kote_s16` · `items/shiki_light_kote_s16`
