@@ -1,14 +1,15 @@
-# Карта мира NPR · на ходе `s28.text.039`
+# Карта мира NPR · на ходе `s28.text.040`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (478) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (336)
-- Манда —  · `npc/manda` · в сцене
-- Ооноки — Руководитель Ивагакуре · `npc/onoki` · в сцене
+## Персонажи (337)
+- Змеиная посланница Манды —  · `npc/manda_messenger_s28` · в сцене
+- Манда —  · `npc/manda`
 - Муу —  · `npc/mu`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - ay —  · `npc/ay`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Шиноби подразделения запечатывания —  · `npc/sealing_specialist_s28`
@@ -353,8 +354,8 @@
 - `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
 - `obsidian_combat` — s28.029: впервые боевое применение Обсидианового склепа под названием… · `threads/obsidian_combat`
 - `mu_visibility` — s28.031: прямая поправка игрока и подтверждённое наблюдение при сближ… · `threads/mu_visibility`
-- `mu_alliance` — Муу предложил сотрудничество Союзу против иных Эдо, прежде всего Втор… · `threads/mu_alliance`
-- `manda_wager` — s28.039: Шики извлёк меч и полностью восстановил две нанесённые Мандe… · `threads/manda_wager`
+- `mu_alliance` — s28.040: Муу добровольно присоединился к подразделениям Камня; Ооноки… · `threads/mu_alliance`
+- `manda_wager` — s28.040: единственная просьба — найти Кабуто Якуши. Манда принял и от… · `threads/manda_wager`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
