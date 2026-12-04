@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.094",
+  "cursor": "s28.text.095",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6328,7 +6328,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6336,13 +6336,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-03-01T16:07:50",
-          "excerpt": "ернулся. Его взгляд следил не столько за руками Шики, сколько за изменением плотности чакры вокруг них. **Мадара Учиха:** — Медицинское ниндзюцу? Любопытно. Вместо очередного широкого удара Учиха начал изменять собственное Сусаноо. Поверх скелетной конструкции",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.092"
         },
         {
           "at": "0011-03-01T16:07:53",
@@ -6357,6 +6350,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.094"
+        },
+        {
+          "at": "0011-03-01T16:08:00",
+          "excerpt": "алеко за горизонт. **Мугами Шики — Кассогта:** — Мне жаль тебя, человек. Мадара впервые перестал улыбаться. **Мадара Учиха:** — Что… ты такое?! Отростки проникли через повреждённые участки его защиты. Учиха попытался поглотить их энергию, одновременно удержива",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.095"
         }
       ],
       "projections": [
@@ -6382,13 +6382,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.094",
-          "state": "Перенесён против воли в открытое море иного мира, освободился от захвата, сохраняет Эдо и Сусаноо. Местоположение не понимает."
+          "seen": "s28.text.095",
+          "state": "Удерживается отростками, Сусаноо распалось; душа частично извлечена, связана с телом Эдо, уничтожение не завершено."
+        },
+        {
+          "state": "Удерживается отростками, Сусаноо распалось; душа частично извлечена, связана с телом Эдо, уничтожение не завершено."
         }
       ],
       "sources": [
         "recovery/cast/madara_uchikha.json",
-        "s28.text.094"
+        "recovery/HOT.json",
+        "s28.text.095"
       ]
     },
     "manda": {
@@ -7231,8 +7235,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "s28.text.094"
+        "recovery/cast/minato.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -22676,6 +22679,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.095",
         "s28.text.094"
       ]
     },
@@ -30793,7 +30797,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 175,
+      "mention_count": 176,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -30801,13 +30805,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0011-02-17T20:02:00",
-          "excerpt": "ыми конечностями и раскрывающимися пастями. Шуб-Ниггурат. Один из её отростков бережно освобождал новорождённое существо от родовой оболочки. Конан смотрела на эту картину, постепенно переставая дышать ровно. Её зрачки расширились. Она несколько раз пыталась п",
-          "source": "archive/session-027-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s27.text.033"
         },
         {
           "at": "0011-02-17T20:02:00",
@@ -30822,6 +30819,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.087"
+        },
+        {
+          "at": "0011-03-01T16:08:00",
+          "excerpt": "отделилась от первичной плоти Уббо-Сатлы. **Кассогта.** Мадара поднял голову. В его Риннегане отражалось существо, которому становилось тесно внутри привычных представлений о живом организме. Учиха ударил гравитационной волной. Вода разошлась вокруг него, обна",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.095"
         }
       ],
       "projections": [
@@ -32991,5 +32995,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3146
+  "source_turns_indexed": 3147
 }
