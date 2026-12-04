@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.117: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), Хаширама Сенджу (`npc/hashirama`)
 - s28.text.116: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`)
 - s28.text.115: поправки игрока: 1
 - s28.text.114: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), линия `return_nagato_yahiko`, линия `shiki_postwar_recovery`
@@ -61,4 +62,3 @@
 - s28.text.060: Манда (`npc/manda`), Кабуто Якуши (`npc/kabuto`), линия `susanoo_active`, линия `kabuto_identity`
 - s28.text.059: Манда (`npc/manda`), Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
 - s28.text.058: Мадара Учиха (`npc/madara`), линия `madara_deployment`, линия `susanoo_active`, бой
-- s28.text.057: Мадара Учиха (`npc/madara`), линия `madara_deployment`, линия `susanoo_active`, бой
