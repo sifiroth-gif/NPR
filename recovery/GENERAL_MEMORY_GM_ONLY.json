@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s27.text.021",
+  "cursor": "s27.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -696,20 +696,20 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s27.text.021:0": {
+    "canon:s27.text.022:0": {
       "aliases": [
-        "canon:s27.text.021:0",
-        "s27.text.021: Шики покинул ужин и перенёсся один в Амэгакурэ к знакомому причалу из s17.028; Карин попросила выйти на связь. Дождь в доступном пространстве не содержит прежней чакр"
+        "canon:s27.text.022:0",
+        "s27.text.022: Конан жива и находится в Амэгакурэ на 17.02.1288; встретила Шики лично у причала. Статус тела Нагато и глаз по-прежнему неизвестен Шики."
       ],
       "facts": [],
-      "id": "canon:s27.text.021:0",
+      "id": "canon:s27.text.022:0",
       "kind": "canon",
-      "label": "s27.text.021: Шики покинул ужин и перенёсся один в Амэгакурэ к знакомому причалу из s17.028; Карин попросила выйти на связь. Дождь в доступном пространстве не содержит прежней чакр",
+      "label": "s27.text.022: Конан жива и находится в Амэгакурэ на 17.02.1288; встретила Шики лично у причала. Статус тела Нагато и глаз по-прежнему неизвестен Шики.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s27.text.021"
+        "s27.text.022"
       ]
     },
     "captive_guard": {
@@ -1074,28 +1074,6 @@
         "recovery/cast/clinic_assistant.json"
       ]
     },
-    "cloud_borax_s26": {
-      "aliases": [
-        "cloud borax s26",
-        "Лабораторный тетраборат натрия, декагидрат"
-      ],
-      "facts": [],
-      "id": "cloud_borax_s26",
-      "kind": "item",
-      "label": "Лабораторный тетраборат натрия, декагидрат",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "ei",
-          "since": "s26.text.018",
-          "turn": "s26.text.022"
-        }
-      ],
-      "sources": [
-        "s26.text.022"
-      ]
-    },
     "cloud_double_corpse_s26": {
       "aliases": [
         "cloud double corpse s26",
@@ -1208,8 +1186,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_1.json",
-        "s27.text.021"
+        "recovery/cast/cloud_lab_assistant_1.json"
       ]
     },
     "cloud_lab_assistant_2": {
@@ -1645,14 +1622,15 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s27.text.001",
+          "seen": "s27.text.022",
           "state": "Вне сцены; распоряжение охране передано.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/ei.json"
+        "recovery/cast/ei.json",
+        "s27.text.022"
       ]
     },
     "endo_hajime": {
@@ -4569,8 +4547,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s27.text.021"
+        "recovery/cast/karin.json"
       ]
     },
     "karin_case_documents_s26": {
@@ -5041,8 +5018,7 @@
     "killer_b": {
       "aliases": [
         "killer b",
-        "Киллер Би",
-        "killer_b"
+        "Киллер Би"
       ],
       "facts": [],
       "id": "killer_b",
@@ -5086,8 +5062,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/killer_b.json",
-        "s27.text.021"
+        "recovery/cast/killer_b.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -5723,7 +5698,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -5731,13 +5706,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0010-05-21T10:39:00",
-          "excerpt": "неганом. Кисть Мэй остановилась. Она оставила между записями несколько пустых строк. **Мугами Шики:** — Конан. Женщина с синими волосами, бумажным цветком в причёске и пирсингом под нижней губой. Находится в непосредственном окружении Пэйна. Ао отыскал среди б",
-          "source": "archive/session-019-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s19.text.019"
         },
         {
           "at": "0010-10-21T06:32:00",
@@ -5752,16 +5720,28 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.021"
+        },
+        {
+          "at": "0011-02-17T19:35:00",
+          "excerpt": "Где Конан и тело Нагато, их нужно защитить? <caption>Четверг, 17 февраля 1288 года · 19:31</caption> ### Амэгакурэ. Нижние ярусы **Мугами Шики:** — Где Конан и тело Нагато? Их нужно",
+          "source": "archive/session-027-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s27.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s17.text.072",
-          "state": "Проводила обоих до крытого причала к 19:36, осталась в Амэгакурэ."
+          "seen": "s27.text.022",
+          "state": "Прибыла к крытому причалу, узнала Шики, требует объяснения угрозы телу Нагато."
+        },
+        {
+          "state": "Прибыла к крытому причалу, узнала Шики, требует объяснения угрозы телу Нагато."
         }
       ],
       "sources": [
-        "recovery/cast/konan.json"
+        "recovery/cast/konan.json",
+        "recovery/HOT.json",
+        "s27.text.022"
       ]
     },
     "kotetsu": {
@@ -7181,8 +7161,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minato.json",
-        "s27.text.021"
+        "recovery/cast/minato.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -7667,8 +7646,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s27.text.021"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -9360,6 +9338,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s27.text.022",
         "s27.text.021"
       ]
     },
@@ -31909,13 +31888,6 @@
       "type": "held_by"
     },
     {
-      "from": "cloud_borax_s26",
-      "source": "s26.text.022",
-      "status": "projected",
-      "to": "ei",
-      "type": "held_by"
-    },
-    {
       "from": "cloud_lab_sprayer_s26",
       "source": "s26.text.023",
       "status": "projected",
@@ -31980,5 +31952,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3014
+  "source_turns_indexed": 3015
 }

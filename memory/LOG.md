@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.022: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
 - s27.text.021: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), поправки игрока: 1
 - s27.text.020: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
 - s27.text.019: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Мугами Карин (`npc/karin`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s26.text.120: Сота (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), бой, поправки игрока: 1
 - s26.text.119: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), Эй (`npc/ei`), вещь `zetsu_graveyard_photo_s26`, поправки игрока: 1
 - s26.text.118: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), поправки игрока: 1
-- s26.text.117: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`), поправки игрока: 1
