@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.100: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.099: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.098: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.097: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
@@ -61,4 +62,3 @@
 - s26.text.043: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), вещь `karin_return_coin_s25`, поправки игрока: 1
 - s26.text.042: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`)
 - s26.text.041: Мугами Карин (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
-- s26.text.040: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)

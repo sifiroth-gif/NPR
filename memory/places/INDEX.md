@@ -18,7 +18,7 @@
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 40 ход(ов), s08–s26
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
-- Кумогакуре, госпиталь · `places/kumogakure-gospital` · 31 ход(ов), s26–s26
+- Кумогакуре, госпиталь · `places/kumogakure-gospital` · 32 ход(ов), s26–s26
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
 - Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 29 ход(ов), s25–s25

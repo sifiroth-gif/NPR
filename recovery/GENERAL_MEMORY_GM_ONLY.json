@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.099",
+  "cursor": "s26.text.100",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -655,7 +655,7 @@
       "id": "belyy_dzetsu",
       "kind": "npc",
       "label": "Белый Дзэцу",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0011-02-14T11:37:00",
@@ -663,13 +663,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.081"
-        },
-        {
-          "at": "0011-02-14T12:04:00",
-          "excerpt": "а его лаборанту, указав на папку исследовательского отдела. Помощник убрал лист в отдельный конверт. **Белый Дзэцу:** — Может, и видел. Меня при каждой его встрече с тобой не было. Существо нахмурилось. Его взгляд задержался на рисунке радужек Шики, затем пере",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.097"
         },
         {
           "at": "0011-02-14T12:05:00",
@@ -684,23 +677,30 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.099"
+        },
+        {
+          "at": "0011-02-14T12:07:00",
+          "excerpt": "чнее, не был уверен. Я не знаю Обито. Дзэцу несколько секунд смотрел на него совершенно неподвижно. **Белый Дзэцу:** — Ах ты… Он вдруг расхохотался так громко, что один из разведчиков невольно усмехнулся. Носилки задрожали от резких сокращений тела пленника. С",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.100"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s26.text.099",
-          "state": "Удерживается печатями. Услышал отрицание встречи с настоящим Мадарой и вопрос об Обито; добровольно подтвердил имя, спрашивает об источнике знания Шики."
+          "seen": "s26.text.100",
+          "state": "Удерживается печатями. Рассмеялся после признания Шики, требует гарантии сохранения тела в обмен на дальнейшие ответы."
         },
         {
           "role": "по подписи в сцене",
-          "state": "Удерживается печатями. Услышал отрицание встречи с настоящим Мадарой и вопрос об Обито; добровольно подтвердил имя, спрашивает об источнике знания Шики."
+          "state": "Удерживается печатями. Рассмеялся после признания Шики, требует гарантии сохранения тела в обмен на дальнейшие ответы."
         }
       ],
       "sources": [
         "recovery/cast/belyy_dzetsu.json",
         "recovery/HOT.json",
-        "s26.text.099"
+        "s26.text.100"
       ]
     },
     "captive_guard": {
@@ -12509,7 +12509,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.099",
+        "s26.text.100",
         "s26.text.077",
         "s26.text.079",
         "s26.text.081",
@@ -12529,7 +12529,8 @@
         "s26.text.095",
         "s26.text.096",
         "s26.text.097",
-        "s26.text.098"
+        "s26.text.098",
+        "s26.text.099"
       ]
     },
     "place:42986100c1be9d8a": {
@@ -29692,7 +29693,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 162,
+      "mention_count": 163,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -29700,13 +29701,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0011-02-14T12:04:00",
-          "excerpt": "т в отдельный конверт. **Белый Дзэцу:** — Может, и видел. Меня при каждой его встрече с тобой не было. Существо нахмурилось. Его взгляд задержался на рисунке радужек Шики, затем переместился на переносицу. Сангэнган позволял различить изменение напряжения воло",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.097"
         },
         {
           "at": "0011-02-14T12:05:00",
@@ -29721,6 +29715,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.099"
+        },
+        {
+          "at": "0011-02-14T12:07:00",
+          "excerpt": "носилок на полшага, предоставляя Шики пространство для продолжения разговора. Дзэцу постепенно успокоился. Существо снова принялось разглядывать присутствующих, но теперь его внимание задерживалось не столько на оружии и удерживающих печатях, сколько на лицах ",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.100"
         }
       ],
       "projections": [
@@ -31531,5 +31532,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2940
+  "source_turns_indexed": 2941
 }
