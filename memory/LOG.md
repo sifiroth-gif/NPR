@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.130: Цунадэ (`npc/tsunade`), Какаши Хатакэ (`npc/kakashi`), Мугами Карин (`npc/karin`), Человек в маске (`npc/chelovek_v_maske`), план сюжета, поправки игрока: 1
 - s28.text.129: Мугами Карин (`npc/karin`), Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), план сюжета
 - s28.text.128: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), поправки игрока: 1
 - s28.text.127: Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`), Джирайя (`npc/jiraiya`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s28.text.073: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
 - s28.text.072: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.071: Человек в маске (`npc/chelovek_v_maske`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
-- s28.text.070: Конан (`npc/konan`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
