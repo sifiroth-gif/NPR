@@ -1,24 +1,24 @@
 {
   "current_focus": [
-    "karin",
+    "recipient6",
     "tsunade",
-    "place:32bb18e8861a87b9",
-    "karin_return_coin_s25",
-    "mugami_home_key_shiki"
+    "place:27d06f1e3f3b55ea",
+    "jiraiya_hiraishin_coin_s24"
   ],
-  "cursor": "s28.text.130",
+  "cursor": "s28.text.131",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2282,
-  "index_entities": 1299,
-  "index_source_records": 3181,
-  "indexed_cursor": "s28.text.130",
+  "focus_bytes": 2270,
+  "index_entities": 1301,
+  "index_source_records": 3182,
+  "indexed_cursor": "s28.text.131",
   "kinds": {
     "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 305,
-    "place": 925,
-    "thread": 9
+    "place": 926,
+    "thread": 9,
+    "unresolved": 1
   },
   "missing_critical": [],
   "notes": [
@@ -30,7 +30,7 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s28.text.130:0",
+      "id": "canon:s28.text.131:0",
       "kind": "canon"
     },
     {
@@ -530,12 +530,18 @@
       "at_5": true,
       "id": "thread:susanoo_active",
       "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "jiraiya_hiraishin_coin_s24",
+      "kind": "unresolved"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 84,
-  "self_query_at_5": 84,
-  "self_query_count": 84,
+  "self_query_at_1": 85,
+  "self_query_at_5": 85,
+  "self_query_count": 85,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
