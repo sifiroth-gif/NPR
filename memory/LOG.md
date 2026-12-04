@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.013: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.012: Мугами Карин (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
 - s28.text.011: Эй (`npc/ei`), Мугами Карин (`npc/karin`), план сюжета
 - s28.text.010: Мугами Карин (`npc/karin`), Эй (`npc/ei`), план сюжета
@@ -59,4 +60,3 @@
 - s27.text.019: Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s27.text.018: Наруто Узумаки (`npc/naruto`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
 - s27.text.016: Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
-- s27.text.015: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Гьюки (`npc/gyuki`), Курама (`npc/kurama`), вещь `shiki_karin_dragon_cups_s27`, поправки игрока: 1
