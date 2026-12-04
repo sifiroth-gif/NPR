@@ -239,6 +239,7 @@
 - Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
+- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 2 ход(ов), s28–s28
 - Страна Молнии, закрытая прибрежная гавань · `places/strana-molnii-zakrytaya-pribrezhnaya-gavan` · 2 ход(ов), s25–s25
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 2 ход(ов), s23–s23
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
@@ -387,7 +388,6 @@
 - Страна Горячих Источников, Куромори · `places/strana-goryachikh-istochnikov-kuromori` · 1 ход(ов), s09–s09
 - Страна Горячих Источников, южная торговая станция «Трёх переправ» · `places/strana-goryachikh-istochnikov-yuzhnaya-torgovaya-stantsiya-t` · 1 ход(ов), s09–s09
 - Страна Камня, скалы над старой гранитной каменоломней · `places/strana-kamnya-skaly-nad-staroy-granitnoy-kamenolomney` · 1 ход(ов), s21–s21
-- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 1 ход(ов), s28–s28
 - Страна Молнии, западные предгорья · `places/strana-molnii-zapadnye-predgorya` · 1 ход(ов), s25–s25
 - Страна Огня, гавань восточного побережья · `places/strana-ognya-gavan-vostochnogo-poberezhya` · 1 ход(ов), s13–s13
 - Страна Огня, лес за границей со Страной Рек · `places/strana-ognya-les-za-granitsey-so-stranoy-rek` · 1 ход(ов), s25–s25

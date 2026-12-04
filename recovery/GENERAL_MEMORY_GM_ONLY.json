@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.013",
+  "cursor": "s28.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4291,7 +4291,7 @@
       "id": "kakashi",
       "kind": "npc",
       "label": "Какаши Хатакэ",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0001-08-07T12:24:31",
@@ -4299,13 +4299,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.052"
-        },
-        {
-          "at": "0010-12-02T09:48:00",
-          "excerpt": "вернул карту и приблизился к Шики. Наруто тоже поднялся, оставив недопитую флягу возле походной сумки. **Какаши Хатакэ:** — Сначала хорошие новости. Сегодня утром я говорил с Шизунэ. Цунадэ-сама снова проснулась, самостоятельно поела немного и уже пыталась рас",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.109"
         },
         {
           "at": "0010-12-02T11:25:00",
@@ -4320,21 +4313,28 @@
           "source": "archive/session-025-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s25.text.150"
+        },
+        {
+          "at": "0011-03-01T06:17:12",
+          "excerpt": "и Шики:** — Нет, встречать могу на выходе. Видимо, те уничтоженные три-пять тысяч не сильно повлияли. **Какаши Хатакэ:** — Три-пять тысяч?! Какаши резко повернул голову, однако продолжить разговор ему не позволило движение противника. Из земли возле медицинско",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.014"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.013",
-          "state": "На передовой, действует против Белых Дзэцу, убрал монету и метнул кунай; приказывает отводить союзников, просит Шики поразить подземную группу."
+          "seen": "s28.text.014",
+          "state": "Атакует Дзэцу у медицинского укрытия Райкири, удивлён озвученной оценкой потерь противника."
         },
         {
-          "state": "На передовой, действует против Белых Дзэцу, убрал монету и метнул кунай; приказывает отводить союзников, просит Шики поразить подземную группу."
+          "state": "Атакует Дзэцу у медицинского укрытия Райкири, удивлён озвученной оценкой потерь противника."
         }
       ],
       "sources": [
         "recovery/cast/kakashi.json",
         "recovery/HOT.json",
-        "s28.text.013"
+        "s28.text.014"
       ]
     },
     "kakuzu": {
@@ -22920,6 +22920,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.014",
         "s28.text.013"
       ]
     },
@@ -30695,6 +30696,27 @@
         "s14.text.059"
       ]
     },
+    "thread:zetsu_war_losses": {
+      "aliases": [
+        "thread:zetsu war losses",
+        "zetsu war losses",
+        "zetsu_war_losses"
+      ],
+      "facts": [],
+      "id": "thread:zetsu_war_losses",
+      "kind": "thread",
+      "label": "zetsu war losses",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "Потери Горного кладбища 15.02 сохраняются: тысячи погибших (оценка Шики 3000–5000), разрушенные корневые ответвления, три повреждённые полости, выжившие бежали; статуя цела. Не считать противника восстановившим потери без установленного события. Точная оставшаяся численность неизвестна."
+        }
+      ],
+      "sources": [
+        "s28.text.014"
+      ]
+    },
     "tikhiy_porog_seller": {
       "aliases": [
         "tikhiy porog seller",
@@ -31936,5 +31958,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3065
+  "source_turns_indexed": 3066
 }
