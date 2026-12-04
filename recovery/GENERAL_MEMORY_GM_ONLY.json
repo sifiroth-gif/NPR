@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.128",
+  "cursor": "s26.text.129",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -696,6 +696,22 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
+    "canon:s26.text.129:0": {
+      "aliases": [
+        "canon:s26.text.129:0",
+        "s26.129: Шики передал Эю и начальнику разведки доклад об увиденном и услышанном на Горном кладбище. Другие Кагэ пока не получили подтверждённого доклада. Эй приказал созвать их и з"
+      ],
+      "facts": [],
+      "id": "canon:s26.text.129:0",
+      "kind": "canon",
+      "label": "s26.129: Шики передал Эю и начальнику разведки доклад об увиденном и услышанном на Горном кладбище. Другие Кагэ пока не получили подтверждённого доклада. Эй приказал созвать их и з",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s26.text.129"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -802,7 +818,7 @@
       "id": "chelovek_v_maske",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -810,13 +826,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-12-03T09:15:00",
-          "excerpt": "ин отвернулся. Его пальцы медленно сжались в кулак. Шики продолжил рассказ. **Мугами Шики:** — Затем появился человек в маске, называющий себя Мадарой Учиха. Он потребовал передать ему Наруто и Би. Получив отказ, объявил Четвёртую мировую войну шиноби. Однако ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.114"
         },
         {
           "at": "0011-02-14T12:06:00",
@@ -831,6 +840,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.127"
+        },
+        {
+          "at": "0011-02-15T14:16:00",
+          "excerpt": "Они напоминают то, что я видел в воспоминаниях Соты. — В убежище присутствовали Кабуто, Чёрный Дзэцу и человек в маске. Последнего, согласно показаниям Соты, зовут Учиха Обито. Эй медленно опустился в кресло. **Мугами Шики:** — Кабуто освоил сендзюцу Рьючидо. ",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.129"
         }
       ],
       "projections": [
@@ -1188,17 +1204,13 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.128",
-          "state": "В зале командования, подготовил карту и лист для записи доклада."
-        },
-        {
-          "state": "В зале командования, подготовил карту и лист для записи доклада."
+          "seen": "s26.text.129",
+          "state": "Записал доклад, ушёл выполнять распоряжение о срочном совещании."
         }
       ],
       "sources": [
         "recovery/cast/cloud_intelligence_chief_s26.json",
-        "recovery/HOT.json",
-        "s26.text.128"
+        "s26.text.129"
       ]
     },
     "cloud_lab_assistant_1": {
@@ -1219,8 +1231,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_1.json",
-        "s26.text.128"
+        "recovery/cast/cloud_lab_assistant_1.json"
       ]
     },
     "cloud_lab_assistant_2": {
@@ -1241,8 +1252,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_2.json",
-        "s26.text.128"
+        "recovery/cast/cloud_lab_assistant_2.json"
       ]
     },
     "cloud_lab_sprayer_s26": {
@@ -1679,22 +1689,22 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s26.text.128",
-          "state": "В зале командования, встретил вернувшегося Шики, ожидает доклада.",
+          "seen": "s26.text.129",
+          "state": "Получил личный доклад Шики о разведке, распорядился созвать Кагэ, спрашивает о превентивном ударе.",
           "voice": "Прямой, громкий, нетерпеливый.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         },
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "state": "В зале командования, встретил вернувшегося Шики, ожидает доклада.",
+          "state": "Получил личный доклад Шики о разведке, распорядился созвать Кагэ, спрашивает о превентивном ударе.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
         "recovery/cast/ei.json",
         "recovery/HOT.json",
-        "s26.text.128"
+        "s26.text.129"
       ]
     },
     "endo_hajime": {
@@ -6671,7 +6681,7 @@
       "id": "masked_man",
       "kind": "npc",
       "label": "Человек в маске",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0006-09-22T17:57:05",
@@ -6679,13 +6689,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.086"
-        },
-        {
-          "at": "0010-12-03T09:15:00",
-          "excerpt": "ин отвернулся. Его пальцы медленно сжались в кулак. Шики продолжил рассказ. **Мугами Шики:** — Затем появился человек в маске, называющий себя Мадарой Учиха. Он потребовал передать ему Наруто и Би. Получив отказ, объявил Четвёртую мировую войну шиноби. Однако ",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.114"
         },
         {
           "at": "0011-02-14T12:06:00",
@@ -6700,6 +6703,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.127"
+        },
+        {
+          "at": "0011-02-15T14:16:00",
+          "excerpt": "Они напоминают то, что я видел в воспоминаниях Соты. — В убежище присутствовали Кабуто, Чёрный Дзэцу и человек в маске. Последнего, согласно показаниям Соты, зовут Учиха Обито. Эй медленно опустился в кресло. **Мугами Шики:** — Кабуто освоил сендзюцу Рьючидо. ",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.129"
         }
       ],
       "projections": [
@@ -24991,12 +25001,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.128",
+        "s26.text.129",
         "s26.text.115",
         "s26.text.116",
         "s26.text.117",
         "s26.text.118",
-        "s26.text.119"
+        "s26.text.119",
+        "s26.text.128"
       ]
     },
     "place:ebb2c4cddc6e205b": {
@@ -31792,5 +31803,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2968
+  "source_turns_indexed": 2969
 }
