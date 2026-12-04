@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.140: Мугами Карин (`npc/karin`), поправки игрока: 1
+- s26.text.139: Мугами Карин (`npc/karin`), Эй (`npc/ei`)
 - s26.text.138: Мугами Карин (`npc/karin`), Эй (`npc/ei`), поправки игрока: 1
 - s26.text.137: Эй (`npc/ei`), Мугами Карин (`npc/karin`), поправки игрока: 2
 - s26.text.136: Эй (`npc/ei`)
@@ -60,5 +62,3 @@
 - s26.text.083: Мугами Карин (`npc/karin`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), Пленный предполагаемый разведчик Облака (`npc/cloud_suspect_s26`), Белый Дзэцу (`npc/belyy_dzetsu`), поправки игрока: 1
 - s26.text.082: Мугами Карин (`npc/karin`), Пленный предполагаемый разведчик Облака (`npc/cloud_suspect_s26`), поправки игрока: 1
 - s26.text.081: Мугами Карин (`npc/karin`), Пленный предполагаемый разведчик Облака (`npc/cloud_suspect_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
-- s26.text.080: Пленный предполагаемый разведчик Облака (`npc/cloud_suspect_s26`), поправки игрока: 1
-- s26.text.079: Мугами Карин (`npc/karin`), Пленный предполагаемый разведчик Облака (`npc/cloud_suspect_s26`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`)
