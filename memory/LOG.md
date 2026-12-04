@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.083: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.082: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), Сота (`npc/belyy_dzetsu`)
 - s28.text.081: Сота (`npc/belyy_dzetsu`), Минато Намикадзе (`npc/minato`), Человек в маске (`npc/chelovek_v_maske`), линия `obito_intercept_s28`
 - s28.text.080: Человек в маске (`npc/chelovek_v_maske`), Сота (`npc/belyy_dzetsu`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), вещь `sota_hana_portrait`, линия `obito_intercept_s28`
@@ -61,4 +62,3 @@
 - s28.text.026: Какаши Хатакэ (`npc/kakashi`), Шиноби подразделения запечатывания (`npc/sealing_specialist_s28`), вещь `zabuza_edo_talisman_s28`, вещь `haku_edo_talisman_s28`
 - s28.text.025: Какаши Хатакэ (`npc/kakashi`), Шиноби подразделения запечатывания (`npc/sealing_specialist_s28`), вещь `zabuza_edo_talisman_s28`, вещь `haku_edo_talisman_s28`, линия `edo_countermeasure`, бой
 - s28.text.024: Хаку (`npc/haku`), Какаши Хатакэ (`npc/kakashi`), вещь `haku_edo_talisman_s28`, линия `edo_countermeasure`, линия `haku_legacy_promise`
-- s28.text.023: Момочи Забуза (`npc/zabuza`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), Хаку (`npc/haku`), вещь `zabuza_edo_talisman_s28`, линия `edo_countermeasure`, бой
