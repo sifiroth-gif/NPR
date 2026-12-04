@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.128: Эй (`npc/ei`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.127: Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
 - s26.text.126: Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), Мадара Учиха (`npc/madara`), поправки игрока: 1
 - s26.text.125: поправки игрока: 1
@@ -61,4 +62,3 @@
 - s26.text.071: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), вещь `karin_marriage_certificate_s26`, вещь `mugami_wedding_photos_s26`
 - s26.text.070: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
 - s26.text.069: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`)
-- s26.text.068: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`), Регистратор гражданского управления Облака (`npc/cloud_marriage_registrar_s26`), вещь `shiki_marriage_certificate_s26`, вещь `karin_marriage_certificate_s26`, поправки игрока: 1

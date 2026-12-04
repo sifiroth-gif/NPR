@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.127",
+  "cursor": "s26.text.128",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -696,22 +696,6 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s26.text.127:0": {
-      "aliases": [
-        "canon:s26.text.127:0",
-        "s26.127: Шики непосредственно услышал от Обито предполагаемую дату начала войны — 01.03.1288; Кабуто обещал закончить подготовку к началу марта. В увиденном перечне присутствуют бы"
-      ],
-      "facts": [],
-      "id": "canon:s26.text.127:0",
-      "kind": "canon",
-      "label": "s26.127: Шики непосредственно услышал от Обито предполагаемую дату начала войны — 01.03.1288; Кабуто обещал закончить подготовку к началу марта. В увиденном перечне присутствуют бы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s26.text.127"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -812,8 +796,7 @@
     "chelovek_v_maske": {
       "aliases": [
         "chelovek v maske",
-        "Человек в маске",
-        "chelovek_v_maske"
+        "Человек в маске"
       ],
       "facts": [],
       "id": "chelovek_v_maske",
@@ -857,8 +840,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chelovek_v_maske.json",
-        "s26.text.127"
+        "recovery/cast/chelovek_v_maske.json"
       ]
     },
     "chiriku": {
@@ -1166,7 +1148,8 @@
     "cloud_intelligence_chief_s26": {
       "aliases": [
         "cloud intelligence chief s26",
-        "Начальник разведывательного управления"
+        "Начальник разведывательного управления",
+        "cloud_intelligence_chief_s26"
       ],
       "facts": [],
       "id": "cloud_intelligence_chief_s26",
@@ -1205,12 +1188,17 @@
       ],
       "projections": [
         {
-          "seen": "s26.text.118",
-          "state": "Собирает материалы совещания, записал распоряжение подготовить проверку возможностей Бьякугана с Конохой."
+          "seen": "s26.text.128",
+          "state": "В зале командования, подготовил карту и лист для записи доклада."
+        },
+        {
+          "state": "В зале командования, подготовил карту и лист для записи доклада."
         }
       ],
       "sources": [
-        "recovery/cast/cloud_intelligence_chief_s26.json"
+        "recovery/cast/cloud_intelligence_chief_s26.json",
+        "recovery/HOT.json",
+        "s26.text.128"
       ]
     },
     "cloud_lab_assistant_1": {
@@ -1226,12 +1214,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s26.text.115",
+          "seen": "s26.text.128",
           "state": "Покинул лабораторию с папкой для исследовательского отдела."
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_1.json"
+        "recovery/cast/cloud_lab_assistant_1.json",
+        "s26.text.128"
       ]
     },
     "cloud_lab_assistant_2": {
@@ -1247,12 +1236,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s26.text.118",
+          "seen": "s26.text.128",
           "state": "Получил лист наблюдений, убрал его в конверт и ушёл в исследовательское крыло."
         }
       ],
       "sources": [
-        "recovery/cast/cloud_lab_assistant_2.json"
+        "recovery/cast/cloud_lab_assistant_2.json",
+        "s26.text.128"
       ]
     },
     "cloud_lab_sprayer_s26": {
@@ -1689,14 +1679,22 @@
         {
           "fears": "Новая потеря близких, предательство союзника.",
           "role": "Руководитель Кумогакуре",
-          "seen": "s26.text.119",
-          "state": "Передал Шики снимки и карту для согласованной разведки, местонахождение армии не подтверждено.",
+          "seen": "s26.text.128",
+          "state": "В зале командования, встретил вернувшегося Шики, ожидает доклада.",
           "voice": "Прямой, громкий, нетерпеливый.",
+          "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
+        },
+        {
+          "fears": "Новая потеря близких, предательство союзника.",
+          "role": "Руководитель Кумогакуре",
+          "state": "В зале командования, встретил вернувшегося Шики, ожидает доклада.",
           "wants": "Объединить силы против Акацуки, защитить брата и джинчурики, не допустить подчинения Данзо."
         }
       ],
       "sources": [
-        "recovery/cast/ei.json"
+        "recovery/cast/ei.json",
+        "recovery/HOT.json",
+        "s26.text.128"
       ]
     },
     "endo_hajime": {
@@ -4245,8 +4243,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s26.text.127"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kadziura_satoru": {
@@ -14305,11 +14302,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.127",
         "s26.text.122",
         "s26.text.123",
         "s26.text.124",
-        "s26.text.126"
+        "s26.text.126",
+        "s26.text.127"
       ]
     },
     "place:549fe34ef8551b22": {
@@ -24994,6 +24991,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s26.text.128",
         "s26.text.115",
         "s26.text.116",
         "s26.text.117",
@@ -31794,5 +31792,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2967
+  "source_turns_indexed": 2968
 }
