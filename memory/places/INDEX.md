@@ -321,6 +321,7 @@
 - Конохагакуре, Временная резиденция делегации Кусагакуре · `places/konokhagakure-vremennaya-rezidentsiya-delegatsii-kusagakure` · 1 ход(ов), s02–s02
 - Конохагакуре, южные ворота · `places/konokhagakure-yuzhnye-vorota` · 1 ход(ов), s15–s15
 - Конохагакуре, Западное медицинское крыло главной арены · `places/konokhagakure-zapadnoe-meditsinskoe-krylo-glavnoy-areny` · 1 ход(ов), s02–s02
+- Конохагакурэ, западные ворота · `places/konokhagakure-zapadnye-vorota` · 1 ход(ов), s28–s28
 - Конохагакуре, жилой квартал неподалёку от родительского дома · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-roditelskogo-doma` · 1 ход(ов), s19–s19
 - Кумогакуре, штаб объединённых сил шиноби · `places/kumogakure-shtab-obedinennykh-sil-shinobi` · 1 ход(ов), s28–s28
 - Кумогакуре, заведение общественного питания · `places/kumogakure-zavedenie-obshchestvennogo-pitaniya` · 1 ход(ов), s26–s26
