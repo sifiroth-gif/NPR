@@ -11,13 +11,14 @@
     "karin_temporary_protection_s26",
     "mugami_family_ring"
   ],
-  "cursor": "s27.text.011",
+  "cursor": "s27.text.012",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4263,
-  "index_entities": 1244,
-  "index_source_records": 3006,
-  "indexed_cursor": "s27.text.011",
+  "focus_bytes": 4186,
+  "index_entities": 1245,
+  "index_source_records": 3007,
+  "indexed_cursor": "s27.text.012",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 56,
     "npc": 295,
@@ -31,6 +32,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s27.text.012:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -489,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

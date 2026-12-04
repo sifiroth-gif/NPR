@@ -2,9 +2,10 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s27.text.011: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`)
-- s27.text.010: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`)
-- s27.text.009: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`)
+- s27.text.012: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
+- s27.text.011: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`)
+- s27.text.010: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`)
+- s27.text.009: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`)
 - s27.text.008: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`)
 - s27.text.007: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
 - s27.text.006: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
@@ -48,17 +49,16 @@
 - s26.text.123: Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
 - s26.text.122: Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), бой, поправки игрока: 1
 - s26.text.121: поправки игрока: 1
-- s26.text.120: Белый Дзэцу (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), бой, поправки игрока: 1
-- s26.text.119: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), Эй (`npc/ei`), вещь `zetsu_graveyard_photo_s26`, поправки игрока: 1
-- s26.text.118: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), поправки игрока: 1
+- s26.text.120: Сота (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), бой, поправки игрока: 1
+- s26.text.119: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), Эй (`npc/ei`), вещь `zetsu_graveyard_photo_s26`, поправки игрока: 1
+- s26.text.118: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), поправки игрока: 1
 - s26.text.117: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`), поправки игрока: 1
-- s26.text.116: Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Белый Дзэцу (`npc/belyy_dzetsu`)
+- s26.text.116: Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Сота (`npc/belyy_dzetsu`)
 - s26.text.115: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
-- s26.text.114: Белый Дзэцу (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s26.text.114: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s26.text.113: Мугами Карин (`npc/karin`)
 - s26.text.112: Мугами Карин (`npc/karin`)
-- s26.text.111: Белый Дзэцу (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), поправки игрока: 1
-- s26.text.110: Белый Дзэцу (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
-- s26.text.109: Белый Дзэцу (`npc/belyy_dzetsu`), поправки игрока: 1
-- s26.text.108: Белый Дзэцу (`npc/belyy_dzetsu`)
-- s26.text.107: Белый Дзэцу (`npc/belyy_dzetsu`)
+- s26.text.111: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s26.text.110: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
+- s26.text.109: Сота (`npc/belyy_dzetsu`), поправки игрока: 1
+- s26.text.108: Сота (`npc/belyy_dzetsu`)
