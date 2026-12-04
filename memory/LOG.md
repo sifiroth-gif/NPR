@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.025: Конан (`npc/konan`), поправки игрока: 1
 - s27.text.024: Конан (`npc/konan`), поправки игрока: 1
 - s27.text.023: Конан (`npc/konan`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), поправки игрока: 1
 - s27.text.022: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s26.text.123: Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
 - s26.text.122: Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), бой, поправки игрока: 1
 - s26.text.121: поправки игрока: 1
-- s26.text.120: Сота (`npc/belyy_dzetsu`), Ооноки (`npc/onoki`), бой, поправки игрока: 1
