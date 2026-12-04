@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.070: Конан (`npc/konan`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.069: Конан (`npc/konan`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.068: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.067: Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
@@ -61,4 +62,3 @@
 - s28.text.013: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.012: Мугами Карин (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)
 - s28.text.011: Эй (`npc/ei`), Мугами Карин (`npc/karin`), план сюжета
-- s28.text.010: Мугами Карин (`npc/karin`), Эй (`npc/ei`), план сюжета
