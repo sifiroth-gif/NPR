@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.049: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`, линия `madara_deployment`
 - s28.text.048: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
 - s28.text.047: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
 - s28.text.046: Кабуто Якуши (`npc/kabuto`), линия `kabuto_identity`
@@ -60,4 +61,3 @@
 - s27.text.054: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s27.text.053: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s27.text.052: Мугами Карин (`npc/karin`), поправки игрока: 1
-- s27.text.051: Мугами Карин (`npc/karin`), поправки игрока: 1
