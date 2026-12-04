@@ -78,6 +78,7 @@
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19
+- Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 9 ход(ов), s26–s26
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
 - Кусагакуре, задний двор кабинета Кирисавы Сэйны · `places/kusagakure-zadniy-dvor-kabineta-kirisavy-seyny` · 9 ход(ов), s05–s05
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
@@ -95,7 +96,6 @@
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
-- Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 7 ход(ов), s26–s26
 - Кусагакуре, частный врачебный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-vrachebnyy-kabinet-kirisavy-seyny` · 7 ход(ов), s08–s08
 - Кусагакуре, Северный водоотвод · `places/kusagakure-severnyy-vodootvod` · 7 ход(ов), s03–s03
 - Кусагакуре, управление внутренней безопасности · `places/kusagakure-upravlenie-vnutrenney-bezopasnosti` · 7 ход(ов), s04–s04
