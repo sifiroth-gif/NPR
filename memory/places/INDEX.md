@@ -473,4 +473,5 @@
 - За пределами человеческого мира, древние полости · `places/za-predelami-chelovecheskogo-mira-drevnie-polosti` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, древние полости под Лесом Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-drevnie-polosti-pod-lesom-` · 1 ход(ов), s24–s24
 - За пределами человеческого мира, глубины вместилища Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-glubiny-vmestilishcha-ubbo` · 1 ход(ов), s24–s24
+- За пределами человеческого мира, северное побережье · `places/za-predelami-chelovecheskogo-mira-severnoe-poberezhe` · 1 ход(ов), s27–s27
 - За пределами Кусагакуре, старая переправа и дорожная развилка · `places/za-predelami-kusagakure-staraya-pereprava-i-dorozhnaya-razvi` · 1 ход(ов), s11–s11
