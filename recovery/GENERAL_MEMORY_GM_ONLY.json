@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.015",
+  "cursor": "s28.text.016",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1550,6 +1550,32 @@
         "recovery/cast/ebizo.json"
       ]
     },
+    "edo_armored_s26": {
+      "aliases": [
+        "edo armored s26",
+        "Воскрешённый мужчина в старых доспехах"
+      ],
+      "facts": [],
+      "id": "edo_armored_s26",
+      "kind": "npc",
+      "label": "Воскрешённый мужчина в старых доспехах",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s28.text.016",
+          "state": "Тот же первый призванный, виденный s26.124. Имя не раскрыто; готовит технику."
+        },
+        {
+          "state": "Тот же первый призванный, виденный s26.124. Имя не раскрыто; готовит технику."
+        }
+      ],
+      "sources": [
+        "recovery/cast/edo_armored_s26.json",
+        "recovery/HOT.json",
+        "s28.text.016"
+      ]
+    },
     "ei": {
       "aliases": [],
       "facts": [],
@@ -2769,6 +2795,61 @@
       ],
       "sources": [
         "recovery/cast/gyuki.json"
+      ]
+    },
+    "haku": {
+      "aliases": [
+        "haku",
+        "Хаку"
+      ],
+      "facts": [],
+      "id": "haku",
+      "kind": "npc",
+      "label": "Хаку",
+      "mention_count": 21,
+      "mentions": [
+        {
+          "at": "0006-09-19T07:23:00",
+          "excerpt": "ходства над Шисуи в шарингане, предугадывании атак или общем боевом мастерстве. ## Генетическая ассимиляция [![Haku (NARUTO) Image by Studio Pierrot #3616926 - Zerochan Anime Image Board](https://images.openai.com/static-rsc-4/XaJFfv-h6opFLuRmTCkU9Pbp3ScXzQy-x",
+          "source": "archive/session-002-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s02.text.068"
+        },
+        {
+          "at": "0010-04-27T12:08:40",
+          "excerpt": "го отдела:** — Вы хотите сказать, что даже при исследовании ваших тканей мы уже не обнаружим наследственность Хаку и Второго Мидзукагэ в её исходном виде? Что сами способности сохранились, но их биологический носитель теперь исключительно ваш? Ао внимательно с",
+          "source": "archive/session-016-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s16.text.083"
+        },
+        {
+          "at": "0010-05-21T10:10:00",
+          "excerpt": "? Ветеран открыл папку, нашёл нужные листы и передал их Мэй. Та некоторое время читала молча. **Мэй:** — Хаку… Генгэцу Ходзуки. При имени Второго Мидзукагэ она невольно посмотрела на стену, где среди портретов прежних правителей Киригакуре находилось изображен",
+          "source": "archive/session-019-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s19.text.013"
+        },
+        {
+          "at": "0011-03-01T06:18:17",
+          "excerpt": "и. В затылочной области каждого Сангэнган различал чужеродную управляющую структуру. **Момочи Забуза:** — Хаку, осторожно! Юноша мгновенно сложил одноручную печать. Между ним и Шики выросла ледяная преграда. Её поверхность покрылась инеем, отражая изумрудное с",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.016"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s28.text.016",
+          "state": "Призван Эдо Тэнсэй; возвёл ледяную преграду."
+        },
+        {
+          "state": "Призван Эдо Тэнсэй; возвёл ледяную преграду."
+        }
+      ],
+      "sources": [
+        "recovery/cast/haku.json",
+        "recovery/HOT.json",
+        "s28.text.016"
       ]
     },
     "haru": {
@@ -4326,15 +4407,10 @@
         {
           "seen": "s28.text.015",
           "state": "Впервые видел компактное Сусаноо Шики и его воздействие на союзника; отвёл людей за 100 м и ограничил приближение."
-        },
-        {
-          "state": "Впервые видел компактное Сусаноо Шики и его воздействие на союзника; отвёл людей за 100 м и ограничил приближение."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "recovery/HOT.json",
-        "s28.text.015"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -22920,9 +22996,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.015",
+        "s28.text.016",
         "s28.text.013",
-        "s28.text.014"
+        "s28.text.014",
+        "s28.text.015"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -31540,6 +31617,40 @@
         "recovery/cast/yog_sothoth_s23.json"
       ]
     },
+    "zabuza": {
+      "aliases": [
+        "zabuza",
+        "Момочи Забуза"
+      ],
+      "facts": [],
+      "id": "zabuza",
+      "kind": "npc",
+      "label": "Момочи Забуза",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0011-03-01T06:18:17",
+          "excerpt": "темы функционировали. В затылочной области каждого Сангэнган различал чужеродную управляющую структуру. **Момочи Забуза:** — Хаку, осторожно! Юноша мгновенно сложил одноручную печать. Между ним и Шики выросла ледяная преграда. Её поверхность покрылась инеем, о",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.016"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s28.text.016",
+          "state": "Призван Эдо Тэнсэй; с обычным клинком, обходит ледяную преграду справа."
+        },
+        {
+          "state": "Призван Эдо Тэнсэй; с обычным клинком, обходит ледяную преграду справа."
+        }
+      ],
+      "sources": [
+        "recovery/cast/zabuza.json",
+        "recovery/HOT.json",
+        "s28.text.016"
+      ]
+    },
     "zetsu_graveyard_photo_s26": {
       "aliases": [
         "zetsu graveyard photo s26",
@@ -31959,5 +32070,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3067
+  "source_turns_indexed": 3068
 }
