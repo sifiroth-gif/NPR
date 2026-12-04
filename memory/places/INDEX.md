@@ -185,6 +185,7 @@
 - Кусагакуре, резиденция Кагэ · `places/kusagakure-rezidentsiya-kage` · 3 ход(ов), s05–s11
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
+- Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
@@ -239,7 +240,6 @@
 - Рьючидо, зал первого испытания · `places/ryuchido-zal-pervogo-ispytaniya` · 2 ход(ов), s10–s10
 - Седьмой колодец, двор комплекса Кэйсин перед приёмным архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-priemnym-arkhivo` · 2 ход(ов), s09–s09
 - Севернее Горного кладбища, подземные галереи · `places/severnee-gornogo-kladbishcha-podzemnye-galerei` · 2 ход(ов), s28–s28
-- Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 2 ход(ов), s28–s28
 - Старая переправа, северная граница Страны Травы · `places/staraya-pereprava-severnaya-granitsa-strany-travy` · 2 ход(ов), s11–s11
 - Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
@@ -280,6 +280,7 @@
 - За пределами человеческого мира, нижний Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-nizhniy-les-chernoy-kozy` · 2 ход(ов), s24–s24
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
+- Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
 - Горное кладбище, поверхность над центральной частью убежища · `places/gornoe-kladbishche-poverkhnost-nad-tsentralnoy-chastyu-ubezh` · 1 ход(ов), s26–s26

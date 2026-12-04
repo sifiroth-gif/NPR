@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.066: Конан (`npc/konan`), Кабуто Якуши (`npc/kabuto`), линия `madara_deployment`
+- s28.text.065: Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`
 - s28.text.064: Эй (`npc/ei`), Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`
 - s28.text.063: Манда (`npc/manda`), Кабуто Якуши (`npc/kabuto`), Эй (`npc/ei`), линия `kabuto_identity`
 - s28.text.062: Кабуто Якуши (`npc/kabuto`), Манда (`npc/manda`), Эй (`npc/ei`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`, линия `kabuto_identity`
@@ -60,5 +62,3 @@
 - s28.text.009: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Эй (`npc/ei`), план сюжета
 - s28.text.008: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`)
 - s28.text.007: Минато Намикадзе (`npc/minato`), вещь `obito_portrait_s28`
-- s28.text.006: Минато Намикадзе (`npc/minato`)
-- s28.text.005: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
