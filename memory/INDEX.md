@@ -1,12 +1,15 @@
-# Карта мира NPR · на ходе `s28.text.024`
+# Карта мира NPR · на ходе `s28.text.027`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (477) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (332)
+## Персонажи (334)
+- ay —  · `npc/ay`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki`
+- Шиноби подразделения запечатывания —  · `npc/sealing_specialist_s28`
 - Хаку —  · `npc/haku`
 - Воскрешённый мужчина в старых доспехах —  · `npc/edo_armored_s26`
 - Момочи Забуза (Момочи, Забуза) —  · `npc/zabuza`
@@ -25,7 +28,6 @@
 - Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26`
 - Гьюки —  · `npc/gyuki`
 - Курама (Девятихвостый) — Гигантский рыжий девятихвостый лис с красными глазами и вер… · `npc/kurama`
-- Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
 - Мадара Учиха (Мадара) — Длинные чёрные волосы, резкие черты лица, багровые пластинч… · `npc/madara`
@@ -339,12 +341,13 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (5)
+## Линии (6)
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
-- `zetsu_war_losses` — Потери Горного кладбища 15.02 сохраняются: тысячи погибших (оценка Ши… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — s28.019, .023–024: Гари, Забуза и Хаку освобождены в мир мёртвых; пос… · `threads/edo_countermeasure`
+- `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
+- `edo_countermeasure` — s28.025: после прекращения Эдо управляющий кунай Забузы хранит остато… · `threads/edo_countermeasure`
 - `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
+- `edo_mu_front` — Ооноки лично сообщил о столкновении с Муу, узнанным по технике; сообщ… · `threads/edo_mu_front`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`

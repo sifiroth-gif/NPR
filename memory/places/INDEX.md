@@ -52,6 +52,7 @@
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 15 ход(ов), s15–s19
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
+- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 15 ход(ов), s28–s28
 - Страна Рек, предгорная деревня · `places/strana-rek-predgornaya-derevnya` · 15 ход(ов), s20–s20
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
@@ -66,7 +67,6 @@
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
-- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 12 ход(ов), s28–s28
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
