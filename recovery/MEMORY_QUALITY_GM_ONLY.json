@@ -1,24 +1,25 @@
 {
   "current_focus": [
     "karin",
-    "place:adc28207cc753ac0",
+    "place:c7c65695c6efdab8",
     "karin_case_documents_s26",
     "karin_marriage_certificate_s26",
     "karin_return_coin_s25",
     "karin_temporary_protection_s26",
     "mugami_family_ring"
   ],
-  "cursor": "s27.text.001",
+  "cursor": "s27.text.002",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2888,
-  "index_entities": 1240,
-  "index_source_records": 2996,
-  "indexed_cursor": "s27.text.001",
+  "focus_bytes": 2905,
+  "index_entities": 1243,
+  "index_source_records": 2997,
+  "indexed_cursor": "s27.text.002",
   "kinds": {
+    "canon": 2,
     "entity": 2,
     "item": 56,
     "npc": 294,
-    "place": 886,
+    "place": 887,
     "thread": 2
   },
   "missing_critical": [],
@@ -28,6 +29,18 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s27.text.002:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s27.text.002:1",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -486,9 +499,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
