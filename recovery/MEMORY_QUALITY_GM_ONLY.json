@@ -1,26 +1,25 @@
 {
   "current_focus": [
-    "akihiro",
+    "jiraiya",
     "karin",
+    "naruto",
+    "place:fe80694069759583",
     "konan",
-    "nao",
-    "place:28968333e9d27e7f",
     "karin_return_coin_s25",
     "mugami_home_key_shiki"
   ],
-  "cursor": "s28.text.124",
+  "cursor": "s28.text.126",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3603,
+  "focus_bytes": 2952,
   "index_entities": 1298,
-  "index_source_records": 3175,
-  "indexed_cursor": "s28.text.124",
+  "index_source_records": 3177,
+  "indexed_cursor": "s28.text.126",
   "kinds": {
-    "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 305,
-    "place": 923,
-    "thread": 10
+    "place": 925,
+    "thread": 9
   },
   "missing_critical": [],
   "notes": [
@@ -29,12 +28,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s28.text.124:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -518,12 +511,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:return_nagato_yahiko",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:shiki_otherworld_call",
       "kind": "thread"
     },
@@ -541,9 +528,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 85,
-  "self_query_at_5": 85,
-  "self_query_count": 85,
+  "self_query_at_1": 83,
+  "self_query_at_5": 83,
+  "self_query_count": 83,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

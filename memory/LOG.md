@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.126: Конан (`npc/konan`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`)
+- s28.text.125: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), линия `return_nagato_yahiko`, поправки игрока: 1
 - s28.text.124: Конан (`npc/konan`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s28.text.123: Мугами Карин (`npc/karin`)
 - s28.text.122: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Конан (`npc/konan`)
@@ -60,5 +62,3 @@
 - s28.text.069: Конан (`npc/konan`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.068: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.067: Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
-- s28.text.066: Конан (`npc/konan`), Кабуто Якуши (`npc/kabuto`), линия `madara_deployment`
-- s28.text.065: Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`
