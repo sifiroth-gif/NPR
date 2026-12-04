@@ -469,6 +469,7 @@
 - Тайная лаборатория Шики, лесистые холмы к северо-западу от Кусагакуре · `places/taynaya-laboratoriya-shiki-lesistye-kholmy-k-severo-zapadu-o` · 1 ход(ов), s04–s04
 - Тайная лаборатория Шики, северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-severo-zapadnee-kusagakure` · 1 ход(ов), s04–s04
 - Вход в прежнюю подземную лабораторию Орочимару · `places/vkhod-v-prezhnyuyu-podzemnuyu-laboratoriyu-orochimaru` · 1 ход(ов), s23–s23
+- Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 1 ход(ов), s28–s28
 - Внутреннее пространство Наруто перед вратами Девятихвостого, внешнее время неподвижно · `places/vnutrennee-prostranstvo-naruto-pered-vratami-devyatikhvostog` · 1 ход(ов), s12–s12
 - Внутреннее пространство Наруто, перед запертой решёткой · `places/vnutrennee-prostranstvo-naruto-pered-zapertoy-reshetkoy` · 1 ход(ов), s12–s12
 - Внутреннее пространство Наруто, снаружи мост Тэнти · `places/vnutrennee-prostranstvo-naruto-snaruzhi-most-tenti` · 1 ход(ов), s12–s12
