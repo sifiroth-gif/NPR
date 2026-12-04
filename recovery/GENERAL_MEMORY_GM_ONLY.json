@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.066",
+  "cursor": "s28.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4229,8 +4229,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s28.text.066"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kadziura_satoru": {
@@ -5661,7 +5660,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -5669,13 +5668,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0011-02-17T22:48:00",
-          "excerpt": "Буду и я должен признаться что бы вернуть Конан в деревню ее нужно было обнять. Прости <caption>Четверг, 17 февраля 1288 года · 22:48</caption> ### Черепаший остров. Дом Шики и Карин **Мугами Шики:** — Буду. И я должен п",
-          "source": "archive/session-027-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s27.text.050"
         },
         {
           "at": "0011-02-17T22:53:00",
@@ -5690,21 +5682,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.066"
+        },
+        {
+          "at": "0011-03-01T14:53:00",
+          "excerpt": "ный шанс встретить Обито <caption>Вторник, 1 марта 1288 года · 14:53</caption> ### Амэгакурэ. Башня Конан **Мугами Шики:** — Нет. Но если Обито придёт, то это произойдёт очень скоро. Война идёт не в его сторону. Поэтому теперь я побуду тут, но не один. Конан м",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.066",
-          "state": "Занимается текущими делами Амэгакурэ в башне; Шики неожиданно прибыл к её монете. Спрашивает о судьбе Нагато и Яхико."
+          "seen": "s28.text.067",
+          "state": "Услышала предупреждение Шики о вероятном приходе Обито и намерении собрать Минато и Какаши. Узнала имя Четвёртого по разговору; сопоставила с Обито. Предлагает подготовленный участок вне жилой застройки и готова показать его группе."
         },
         {
-          "state": "Занимается текущими делами Амэгакурэ в башне; Шики неожиданно прибыл к её монете. Спрашивает о судьбе Нагато и Яхико."
+          "state": "Услышала предупреждение Шики о вероятном приходе Обито и намерении собрать Минато и Какаши. Узнала имя Четвёртого по разговору; сопоставила с Обито. Предлагает подготовленный участок вне жилой застройки и готова показать его группе."
         }
       ],
       "sources": [
         "recovery/cast/konan.json",
         "recovery/HOT.json",
-        "s28.text.066"
+        "s28.text.067"
       ]
     },
     "kotetsu": {
@@ -7174,7 +7173,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 140,
+      "mention_count": 141,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -7182,13 +7181,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0011-02-18T11:54:00",
-          "excerpt": "ля 1288 года · 11:54</caption> ### Черепаший остров. Дом Шики и Карин **Мугами Шики:** — Конечно. **Минато Намикадзе:** — Спасибо. Минато аккуратно сложил рисунок, стараясь, чтобы сгиб не прошёл через лицо Обито, и убрал его во внутренний карман жилета. Затем ",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.007"
         },
         {
           "at": "0011-03-01T14:46:00",
@@ -7203,19 +7195,33 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.061"
+        },
+        {
+          "at": "0011-03-01T14:53:00",
+          "excerpt": "акаши. Я тоже к нему. У нас есть огромный шанс встретить Обито. Ответ последовал спустя несколько секунд. **Минато Намикадзе:** — Понял. Встречаемся у Какаши. Я предупрежу его. Конан обернулась. **Конан:** — Минато Намикадзе? Четвёртый Хокагэ? Она на мгновение",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.067"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s28.text.061",
-          "state": "Получил предупреждение, предположил, что Мадара ищет Обито.",
+          "seen": "s28.text.067",
+          "state": "По связи согласился встретить Шики у Какаши, обещал предупредить Какаши. Прибытие ещё не подтверждено.",
           "voice": "Сдержанная, ясная, внимательная речь.",
+          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
+        },
+        {
+          "fears": "Угроза сыну и деревне.",
+          "state": "По связи согласился встретить Шики у Какаши, обещал предупредить Какаши. Прибытие ещё не подтверждено.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json"
+        "recovery/cast/minato.json",
+        "recovery/HOT.json",
+        "s28.text.067"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -18293,6 +18299,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.067",
         "s28.text.066"
       ]
     },
@@ -31311,6 +31318,27 @@
         "s28.text.031"
       ]
     },
+    "thread:obito_intercept_s28": {
+      "aliases": [
+        "thread:obito intercept s28",
+        "obito intercept s28",
+        "obito_intercept_s28"
+      ],
+      "facts": [],
+      "id": "thread:obito_intercept_s28",
+      "kind": "thread",
+      "label": "obito intercept s28",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "s28.067: Шики считает вероятным скорый визит Обито за глазами Нагато; Конан предлагает встречу вне жилых кварталов, на ранее подготовленном участке. Минато согласился встретиться у Какаши и предупредить его. Шики ещё в башне Конан. Обито не обнаружен, его знание о пустой гробнице не установлено."
+        }
+      ],
+      "sources": [
+        "s28.text.067"
+      ]
+    },
     "thread:obsidian_combat": {
       "aliases": [
         "thread:obsidian combat",
@@ -32750,5 +32778,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3118
+  "source_turns_indexed": 3119
 }

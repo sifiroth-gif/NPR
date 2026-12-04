@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.066`
+# Карта мира NPR · на ходе `s28.text.067`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,11 +7,11 @@
 
 ## Персонажи (338)
 - Конан — Синие волосы, оранжевые глаза, белый бумажный цветок; при т… · `npc/konan` · в сцене
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - Манда —  · `npc/manda`
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara`
 - mei —  · `npc/mei`
@@ -345,7 +345,7 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (15)
+## Линии (16)
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
@@ -361,6 +361,7 @@
 - `kabuto_identity` — s28.063: добровольный перенос к Эю. Эй гарантировал безопасность Кабу… · `threads/kabuto_identity`
 - `madara_deployment` — s28.066: Шики сообщил Кабуто и Эю, что Обито не завладел глазами Нага… · `threads/madara_deployment`
 - `susanoo_active` — s28.060: Шики деактивировал завершённое Сусаноо; аура отчаяния и все … · `threads/susanoo_active`
+- `obito_intercept_s28` — s28.067: Шики считает вероятным скорый визит Обито за глазами Нагато;… · `threads/obito_intercept_s28`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
