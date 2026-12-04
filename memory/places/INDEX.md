@@ -184,6 +184,7 @@
 - Кусагакуре, резиденция Кагэ · `places/kusagakure-rezidentsiya-kage` · 3 ход(ов), s05–s11
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
+- Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
@@ -237,7 +238,6 @@
 - Рьючидо, Зал неподвижной воды · `places/ryuchido-zal-nepodvizhnoy-vody` · 2 ход(ов), s10–s10
 - Рьючидо, зал первого испытания · `places/ryuchido-zal-pervogo-ispytaniya` · 2 ход(ов), s10–s10
 - Седьмой колодец, двор комплекса Кэйсин перед приёмным архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-priemnym-arkhivo` · 2 ход(ов), s09–s09
-- Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 2 ход(ов), s28–s28
 - Старая переправа, северная граница Страны Травы · `places/staraya-pereprava-severnaya-granitsa-strany-travy` · 2 ход(ов), s11–s11
 - Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
