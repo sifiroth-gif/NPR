@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.028",
+  "cursor": "s28.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7425,17 +7425,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.028",
-          "state": "Эдо Тэнсэй, проявился в момент подготовки Дзинтона, видит прибытие незнакомого шиноби."
+          "seen": "s28.text.029",
+          "state": "Разделил тело; одна половина удерживается в обсидиановой оболочке, вторая скрыта поблизости; противодействует захвату."
         },
         {
-          "state": "Эдо Тэнсэй, проявился в момент подготовки Дзинтона, видит прибытие незнакомого шиноби."
+          "state": "Разделил тело; одна половина удерживается в обсидиановой оболочке, вторая скрыта поблизости; противодействует захвату."
         }
       ],
       "sources": [
         "recovery/cast/mu.json",
         "recovery/HOT.json",
-        "s28.text.028"
+        "s28.text.029"
       ]
     },
     "naemnik_u_shakhty": {
@@ -7827,7 +7827,7 @@
       "id": "onoki",
       "kind": "npc",
       "label": "Ооноки",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0010-04-23T14:09:00",
@@ -7835,13 +7835,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.132"
-        },
-        {
-          "at": "0011-02-15T17:20:00",
-          "excerpt": "частки остались незакрашенными. Предложение о превентивном ударе вызвало продолжительную дискуссию. **Ооноки:** — Мы впервые получили возможность навязать противнику собственные условия. Ждать, пока Кабуто закончит подготовку, было бы глупостью. Эй поддержал Ц",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.132"
         },
         {
           "at": "0011-03-01T09:42:00",
@@ -7856,28 +7849,35 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.028"
+        },
+        {
+          "at": "0011-03-01T09:42:05",
+          "excerpt": "иже Второго Цутикагэ. Муу резко повернулся. Геометрическая фигура между его ладонями сместилась, однако Ооноки уже направил навстречу ей собственную технику. Два белых свечения столкнулись. По плато прокатился низкий гул. Шики сложил обеими руками интуитивные ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.029"
         }
       ],
       "projections": [
         {
           "fears": "Подчинение чужой власти и возрождение старых угроз.",
           "role": "Руководитель Ивагакуре",
-          "seen": "s28.text.028",
-          "state": "Сражается с Муу, бывшим учителем; парит, готовит противодействие Дзинтону, предупредил о скрытности.",
+          "seen": "s28.text.029",
+          "state": "Контрприёмом помешал Дзинтону Муу, опознал разделение тела, сообщил об ограничении Дзинтона после разделения; приказал союзникам укрыться.",
           "voice": "Сухой, скептический.",
           "wants": "Защитить Камень, сохранить свободу политического манёвра."
         },
         {
           "fears": "Подчинение чужой власти и возрождение старых угроз.",
           "role": "Руководитель Ивагакуре",
-          "state": "Сражается с Муу, бывшим учителем; парит, готовит противодействие Дзинтону, предупредил о скрытности.",
+          "state": "Контрприёмом помешал Дзинтону Муу, опознал разделение тела, сообщил об ограничении Дзинтона после разделения; приказал союзникам укрыться.",
           "wants": "Защитить Камень, сохранить свободу политического манёвра."
         }
       ],
       "sources": [
         "recovery/cast/onoki.json",
         "recovery/HOT.json",
-        "s28.text.028"
+        "s28.text.029"
       ]
     },
     "orderly": {
@@ -16171,6 +16171,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.029",
         "s28.text.028"
       ]
     },
@@ -30902,6 +30903,27 @@
         "s28.text.027"
       ]
     },
+    "thread:eye_hiraishin_range": {
+      "aliases": [
+        "thread:eye hiraishin range",
+        "eye hiraishin range",
+        "eye_hiraishin_range"
+      ],
+      "facts": [],
+      "id": "thread:eye_hiraishin_range",
+      "kind": "thread",
+      "label": "eye hiraishin range",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "s28.029: впервые успешно выполнен глазной переход на расстояние порядка 70 м, с вертикальным отклонением; не абсолютный предел и не подтверждение точности на любой дистанции."
+        }
+      ],
+      "sources": [
+        "s28.text.029"
+      ]
+    },
     "thread:haku_legacy_promise": {
       "aliases": [
         "thread:haku legacy promise",
@@ -30921,6 +30943,27 @@
       ],
       "sources": [
         "s28.text.024"
+      ]
+    },
+    "thread:obsidian_combat": {
+      "aliases": [
+        "thread:obsidian combat",
+        "obsidian combat",
+        "obsidian_combat"
+      ],
+      "facts": [],
+      "id": "thread:obsidian_combat",
+      "kind": "thread",
+      "label": "obsidian combat",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "s28.029: впервые боевое применение Обсидианового склепа под названием Обсидиановый саркофаг; преобразование породы, захвачена одна половина Муу, другая избежала. Не доказана прочность против Дзинтона или невозможность побега."
+        }
+      ],
+      "sources": [
+        "s28.text.029"
       ]
     },
     "thread:shiki_confidentiality": {
@@ -32313,5 +32356,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3080
+  "source_turns_indexed": 3081
 }
