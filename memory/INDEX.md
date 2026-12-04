@@ -1,15 +1,16 @@
-# Карта мира NPR · на ходе `s26.text.080`
+# Карта мира NPR · на ходе `s26.text.082`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (459) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (326)
-- cloud_lab_assistant_1 —  · `npc/cloud_lab_assistant_1` · в сцене
-- cloud_lab_assistant_2 —  · `npc/cloud_lab_assistant_2` · в сцене
+## Персонажи (327)
+- Белый Дзэцу (Белый, Дзэцу) — по подписи в сцене · `npc/belyy_dzetsu` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin` · в сцене
 - Пленный предполагаемый разведчик Облака — На вид около 35 лет, форма разведывательного подразделения,… · `npc/cloud_suspect_s26` · в сцене
+- cloud_lab_assistant_1 —  · `npc/cloud_lab_assistant_1`
+- cloud_lab_assistant_2 —  · `npc/cloud_lab_assistant_2`
 - Регистратор гражданского управления Облака —  · `npc/cloud_marriage_registrar_s26`
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - koyuki —  · `npc/koyuki`
