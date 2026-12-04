@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.035: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`)
 - s28.text.034: Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `edo_countermeasure`, линия `mu_alliance`
 - s28.text.033: Муу (`npc/mu`), Ооноки (`npc/onoki`)
 - s28.text.032: Муу (`npc/mu`), Ооноки (`npc/onoki`), вещь `mu_edo_talisman_s28`, линия `edo_countermeasure`, бой
@@ -60,4 +61,3 @@
 - s27.text.040: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Эй (`npc/ei`), Конан (`npc/konan`), поправки игрока: 1
 - s27.text.039: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s27.text.038: Эй (`npc/ei`), Конан (`npc/konan`), поправки игрока: 1
-- s27.text.037: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
