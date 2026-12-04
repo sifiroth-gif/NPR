@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.091",
+  "cursor": "s28.text.092",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3067,7 +3067,7 @@
       ],
       "projections": [
         {
-          "seen": "s28.text.091",
+          "seen": "s28.text.092",
           "state": "Согласился отвести группу, предупредил Шики об Эдо; уводит группу к ущелью.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
@@ -3079,8 +3079,7 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json",
-        "recovery/HOT.json",
-        "s28.text.091"
+        "recovery/HOT.json"
       ]
     },
     "hiashi": {
@@ -4441,7 +4440,7 @@
       ],
       "projections": [
         {
-          "seen": "s28.text.091",
+          "seen": "s28.text.092",
           "state": "Открыл Шаринган, остался рядом с Обито."
         },
         {
@@ -6338,7 +6337,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6346,13 +6345,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-03-01T16:07:00",
-          "excerpt": "эй, в обоих глазах виднелись кольца Риннегана. Мадара остановился приблизительно в тридцати метрах от группы. **Мадара Учиха:** — Обито. Объясни мне, почему белые Дзэцу оставляют свои позиции. **Обито Учиха:** — Я приказал им остановиться. Нам необходимо погов",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.089"
         },
         {
           "at": "0011-03-01T16:07:45",
@@ -6367,11 +6359,18 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.091"
+        },
+        {
+          "at": "0011-03-01T16:07:50",
+          "excerpt": "ернулся. Его взгляд следил не столько за руками Шики, сколько за изменением плотности чакры вокруг них. **Мадара Учиха:** — Медицинское ниндзюцу? Любопытно. Вместо очередного широкого удара Учиха начал изменять собственное Сусаноо. Поверх скелетной конструкции",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.091",
+          "seen": "s28.text.092",
           "state": "Покинул подземное убежище, движется по поверхности в направлении Горного кладбища. Не побеждён, автономное Эдо сохраняется."
         },
         {
@@ -6396,17 +6395,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.091",
-          "state": "Скелетное Сусаноо активно, повреждённые рёбра восстанавливаются, готовит захват двумя руками. Телесных ран нет."
+          "seen": "s28.text.092",
+          "state": "Захват не удался, рёбра Сусаноо надрезаны, телесных ран нет. Уплотняет Сусаноо, готовит поглощение чакры правой ладонью."
         },
         {
-          "state": "Скелетное Сусаноо активно, повреждённые рёбра восстанавливаются, готовит захват двумя руками. Телесных ран нет."
+          "state": "Захват не удался, рёбра Сусаноо надрезаны, телесных ран нет. Уплотняет Сусаноо, готовит поглощение чакры правой ладонью."
         }
       ],
       "sources": [
         "recovery/cast/madara_uchikha.json",
         "recovery/HOT.json",
-        "s28.text.091"
+        "s28.text.092"
       ]
     },
     "manda": {
@@ -7242,7 +7241,7 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s28.text.091",
+          "seen": "s28.text.092",
           "state": "Организует отход разведчиков с Хаширамой.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
@@ -7255,8 +7254,7 @@
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "recovery/HOT.json",
-        "s28.text.091"
+        "recovery/HOT.json"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -15793,6 +15791,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.092",
         "s28.text.091"
       ]
     },
@@ -32995,5 +32994,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3143
+  "source_turns_indexed": 3144
 }

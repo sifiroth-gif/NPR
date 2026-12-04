@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.092: madara_uchikha (`npc/madara_uchikha`), бой
 - s28.text.091: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), madara_uchikha (`npc/madara_uchikha`), бой
 - s28.text.090: madara_uchikha (`npc/madara_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.089: Человек в маске (`npc/chelovek_v_maske`), madara_uchikha (`npc/madara_uchikha`), Хаширама Сенджу (`npc/hashirama`), Конан (`npc/konan`), линия `obito_intercept_s28`
@@ -61,4 +62,3 @@
 - s28.text.035: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`)
 - s28.text.034: Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `edo_countermeasure`, линия `mu_alliance`
 - s28.text.033: Муу (`npc/mu`), Ооноки (`npc/onoki`)
-- s28.text.032: Муу (`npc/mu`), Ооноки (`npc/onoki`), вещь `mu_edo_talisman_s28`, линия `edo_countermeasure`, бой
