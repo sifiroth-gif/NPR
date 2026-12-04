@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.137: Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
 - s28.text.136: Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
 - s28.text.135: Какаши Хатакэ (`npc/kakashi`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s28.text.134: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s28.text.080: Человек в маске (`npc/chelovek_v_maske`), Сота (`npc/belyy_dzetsu`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), вещь `sota_hana_portrait`, линия `obito_intercept_s28`
 - s28.text.079: Сота (`npc/belyy_dzetsu`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), вещь `sota_hana_portrait`, линия `obito_intercept_s28`
 - s28.text.078: Сота (`npc/belyy_dzetsu`), вещь `sota_ward_hiraishin_mark`, линия `obito_intercept_s28`
-- s28.text.077: Эй (`npc/ei`), Сота (`npc/belyy_dzetsu`), линия `obito_intercept_s28`
