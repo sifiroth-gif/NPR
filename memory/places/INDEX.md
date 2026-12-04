@@ -198,6 +198,7 @@
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
+- Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
 - Внутреннее пространство Наруто, внутри клетки Курамы · `places/vnutrennee-prostranstvo-naruto-vnutri-kletki-kuramy` · 3 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
@@ -280,7 +281,6 @@
 - Сунагакуре, улица у западной мастерской кукловодов · `places/sunagakure-ulitsa-u-zapadnoy-masterskoy-kuklovodov` · 2 ход(ов), s18–s18
 - Тайная лаборатория Шики, бывшая водосборная известняковая галерея северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-byvshaya-vodosbornaya-izvestnyako` · 2 ход(ов), s04–s04
 - Тайная лаборатория Шики, северо-западные известняковые холмы · `places/taynaya-laboratoriya-shiki-severo-zapadnye-izvestnyakovye-kh` · 2 ход(ов), s04–s04
-- Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 2 ход(ов), s28–s28
 - За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 2 ход(ов), s23–s23
 - За пределами человеческого мира, нижний Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-nizhniy-les-chernoy-kozy` · 2 ход(ов), s24–s24
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23

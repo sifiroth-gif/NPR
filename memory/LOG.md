@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.096: madara_uchikha (`npc/madara_uchikha`), Мадара Учиха (`npc/madara`), бой
 - s28.text.095: madara_uchikha (`npc/madara_uchikha`), бой
 - s28.text.094: madara_uchikha (`npc/madara_uchikha`), Минато Намикадзе (`npc/minato`), бой
 - s28.text.093: madara_uchikha (`npc/madara_uchikha`), Человек в маске (`npc/chelovek_v_maske`), бой
@@ -61,4 +62,3 @@
 - s28.text.039: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `manda_wager`
 - s28.text.038: Манда (`npc/manda`), Ооноки (`npc/onoki`), линия `manda_wager`, бой
 - s28.text.037: Манда (`npc/manda`), Муу (`npc/mu`), Ооноки (`npc/onoki`), бой
-- s28.text.036: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `manda_wager`, бой

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.095",
+  "cursor": "s28.text.096",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6328,7 +6328,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6336,13 +6336,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-03-01T16:07:53",
-          "excerpt": "ли подвижность, но мелкие повреждения воссозданных тканей перестали восстанавливаться с прежней скоростью. **Мадара Учиха:** — Что это такое?.. Чёрный дождь проникал сквозь повреждённые участки его Сусаноо. Чакровая оболочка сопротивлялась воздействию, продолж",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.093"
         },
         {
           "at": "0011-03-01T16:07:56",
@@ -6357,16 +6350,24 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.095"
+        },
+        {
+          "at": "0011-03-01T16:08:03",
+          "excerpt": "шее тело Эдо Тэнсэй рассыпалось над морем. Волны подхватили его бесформенные останки и унесли их в глубину. Мадара Учиха больше не существовал. Океан постепенно возвращался к своему прежнему движению. Исполинские обитатели глубин начали удаляться от места стол",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.096"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.093",
-          "state": "Покинул подземное убежище, движется по поверхности в направлении Горного кладбища. Не побеждён, автономное Эдо сохраняется."
+          "seen": "s28.text.096",
+          "state": "Душа Мадары уничтожена s28.096; исторический идентификатор того же персонажа, не отдельный актор."
         }
       ],
       "sources": [
-        "recovery/cast/madara.json"
+        "recovery/cast/madara.json",
+        "s28.text.096"
       ]
     },
     "madara_uchikha": {
@@ -6382,17 +6383,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s28.text.095",
-          "state": "Удерживается отростками, Сусаноо распалось; душа частично извлечена, связана с телом Эдо, уничтожение не завершено."
-        },
-        {
-          "state": "Удерживается отростками, Сусаноо распалось; душа частично извлечена, связана с телом Эдо, уничтожение не завершено."
+          "seen": "s28.text.096",
+          "state": "Душа уничтожена s28.096, тело Эдо распалось; не вернулся в мир мёртвых."
         }
       ],
       "sources": [
         "recovery/cast/madara_uchikha.json",
-        "recovery/HOT.json",
-        "s28.text.095"
+        "s28.text.096"
       ]
     },
     "manda": {
@@ -22679,8 +22676,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.095",
-        "s28.text.094"
+        "s28.text.096",
+        "s28.text.094",
+        "s28.text.095"
       ]
     },
     "place:c30663863915c376": {
@@ -32995,5 +32993,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3147
+  "source_turns_indexed": 3148
 }
