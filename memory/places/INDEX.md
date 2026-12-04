@@ -385,6 +385,7 @@
 - Северная переправа, граница Страны Травы · `places/severnaya-pereprava-granitsa-strany-travy` · 1 ход(ов), s11–s11
 - Северная переправа, северная граница Страны Травы · `places/severnaya-pereprava-severnaya-granitsa-strany-travy` · 1 ход(ов), s11–s11
 - Севернее Горного кладбища, карстовая полость · `places/severnee-gornogo-kladbishcha-karstovaya-polost` · 1 ход(ов), s28–s28
+- Северные предгорья Горного кладбища · `places/severnye-predgorya-gornogo-kladbishcha` · 1 ход(ов), s28–s28
 - Склон над тайной лабораторией Шики, старая известняковая водосборная галерея к северо-западу от Кусагакуре · `places/sklon-nad-taynoy-laboratoriey-shiki-staraya-izvestnyakovaya-` · 1 ход(ов), s08–s08
 - Старая переправа, граница Страны Травы · `places/staraya-pereprava-granitsa-strany-travy` · 1 ход(ов), s11–s11
 - Старый учебный полигон госпиталя · `places/staryy-uchebnyy-poligon-gospitalya` · 1 ход(ов), s01–s01
