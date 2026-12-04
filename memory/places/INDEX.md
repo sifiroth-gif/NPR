@@ -419,6 +419,7 @@
 - Страна Рек, лес перед пограничным постом Страны Огня · `places/strana-rek-les-pered-pogranichnym-postom-strany-ognya` · 1 ход(ов), s25–s25
 - Страна Рек, лесная дорога от северного святилища · `places/strana-rek-lesnaya-doroga-ot-severnogo-svyatilishcha` · 1 ход(ов), s15–s15
 - Страна Рек, нижний каменный уступ у реки · `places/strana-rek-nizhniy-kamennyy-ustup-u-reki` · 1 ход(ов), s11–s11
+- Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 1 ход(ов), s28–s28
 - Страна Рек, пещера убежища Акацуки · `places/strana-rek-peshchera-ubezhishcha-akatsuki` · 1 ход(ов), s11–s11
 - Страна Рек, подземное убежище Шики в южных известняковых горах · `places/strana-rek-podzemnoe-ubezhishche-shiki-v-yuzhnykh-izvestnyak` · 1 ход(ов), s20–s20
 - Страна Рек, северные предгорья · `places/strana-rek-severnye-predgorya` · 1 ход(ов), s25–s25
