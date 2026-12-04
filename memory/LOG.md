@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.116: Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.115: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
 - s26.text.114: Белый Дзэцу (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s26.text.113: Мугами Карин (`npc/karin`)
@@ -61,4 +62,3 @@
 - s26.text.059: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.058: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
 - s26.text.057: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.056: Мугами Карин (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), поправки игрока: 1
