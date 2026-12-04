@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.023`
+# Карта мира NPR · на ходе `s28.text.024`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,10 +6,10 @@
 - места · `places/INDEX` (477) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (332)
-- Хаку —  · `npc/haku` · в сцене
+- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
+- Хаку —  · `npc/haku`
 - Воскрешённый мужчина в старых доспехах —  · `npc/edo_armored_s26`
 - Момочи Забуза (Момочи, Забуза) —  · `npc/zabuza`
-- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin`
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
@@ -339,16 +339,17 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (4)
+## Линии (5)
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — Потери Горного кладбища 15.02 сохраняются: тысячи погибших (оценка Ши… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — Подтверждённое повторение s28.023 на добровольно содействовавшем Забу… · `threads/edo_countermeasure`
+- `edo_countermeasure` — s28.019, .023–024: Гари, Забуза и Хаку освобождены в мир мёртвых; пос… · `threads/edo_countermeasure`
+- `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (222)
+## Вещи (223)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -384,6 +385,7 @@
 - `gengo_body_s21` · `items/gengo_body_s21`
 - `gengo_contract_s20` · `items/gengo_contract_s20`
 - `groceries_s20` · `items/groceries_s20`
+- `haku_edo_talisman_s28` · `items/haku_edo_talisman_s28`
 - `haru_travel_funds_s20` · `items/haru_travel_funds_s20`
 - `hiraishin_mark_orochimaru_lab_s17` · `items/hiraishin_mark_orochimaru_lab_s17`
 - `hiraishin_mark_suna_courtyard` · `items/hiraishin_mark_suna_courtyard`

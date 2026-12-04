@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.023",
+  "cursor": "s28.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1553,8 +1553,7 @@
     "edo_armored_s26": {
       "aliases": [
         "edo armored s26",
-        "Воскрешённый мужчина в старых доспехах",
-        "edo_armored_s26"
+        "Воскрешённый мужчина в старых доспехах"
       ],
       "facts": [],
       "id": "edo_armored_s26",
@@ -1569,8 +1568,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/edo_armored_s26.json",
-        "s28.text.023"
+        "recovery/cast/edo_armored_s26.json"
       ]
     },
     "ei": {
@@ -2803,7 +2801,7 @@
       "id": "haku",
       "kind": "npc",
       "label": "Хаку",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -2811,13 +2809,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0011-03-01T06:18:36",
-          "excerpt": "спехов. Усиленные сендзюцу рефлексы позволяли отслеживать движение мечника ещё до начала самого удара. Хаку выпустил очередной рой ледяных сенбонов. На границе поглощающего контура их чакровая структура распалась. Лёд рассыпался, а освобождённая энергия начала",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.021"
         },
         {
           "at": "0011-03-01T06:18:40",
@@ -2832,21 +2823,40 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.023"
+        },
+        {
+          "at": "0011-03-01T06:18:55",
+          "excerpt": "55</caption> ### Передовая линия Союза шиноби Отростки Шики осторожно проникли в затылочную область Хаку и извлекли управляющий кунай. Юноша глубоко вздохнул по старой человеческой привычке, хотя его тело уже не нуждалось в дыхании. Ледяные оковы начали распад",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.024"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.023",
-          "state": "По собственной воле сковал руки и ноги Хётоном и просит освобождения. Управляющая печать ещё действует."
-        },
-        {
-          "state": "По собственной воле сковал руки и ноги Хётоном и просит освобождения. Управляющая печать ещё действует."
+          "seen": "s28.text.024",
+          "state": "Эдо прекращено, передатчик извлечён, душа вернулась в мир мёртвых. Перед освобождением услышал объяснение Шики об образце и обещание не передавать Хётон другим, кроме возможного наследования детьми; пожелал им благополучия."
         }
       ],
       "sources": [
         "recovery/cast/haku.json",
-        "recovery/HOT.json",
-        "s28.text.023"
+        "s28.text.024"
+      ]
+    },
+    "haku_edo_talisman_s28": {
+      "aliases": [
+        "haku edo talisman s28",
+        "Управляющий кунай Эдо Тэнсэй Хаку"
+      ],
+      "facts": [],
+      "id": "haku_edo_talisman_s28",
+      "kind": "item",
+      "label": "Управляющий кунай Эдо Тэнсэй Хаку",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s28.text.024"
       ]
     },
     "haru": {
@@ -4369,7 +4379,7 @@
       "id": "kakashi",
       "kind": "npc",
       "label": "Какаши Хатакэ",
-      "mention_count": 42,
+      "mention_count": 43,
       "mentions": [
         {
           "at": "0001-08-07T12:24:31",
@@ -4377,13 +4387,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.052"
-        },
-        {
-          "at": "0010-12-09T16:12:00",
-          "excerpt": "чтобы лучше слышать объяснения делегата. **Представитель даймё:** — Первоначально обсуждалась кандидатура Какаши Хатакэ. Однако господин Шимура выступил с резкой критикой политики Третьего Хокагэ. Он утверждал, что излишняя мягкость руководства привела к разру",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.150"
         },
         {
           "at": "0011-03-01T06:17:12",
@@ -4398,16 +4401,24 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.015"
+        },
+        {
+          "at": "0011-03-01T06:18:55",
+          "excerpt": "выступ. Увидев прекращение сражения, он удержал рукой собиравшегося приблизиться офицера и воспользовался связью. **Какаши Хатакэ:** — Шики, что с воскрешёнными? Мы можем возвращаться на позиции? Сусаноо и его ауры всё ещё активны. Союзники сохраняют безопасну",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.024"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.015",
-          "state": "Впервые видел компактное Сусаноо Шики и его воздействие на союзника; отвёл людей за 100 м и ограничил приближение."
+          "seen": "s28.text.024",
+          "state": "Увидел прекращение боя издали, удерживает людей вне аур, запросил по связи исход и разрешение вернуться на позиции."
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json"
+        "recovery/cast/kakashi.json",
+        "s28.text.024"
       ]
     },
     "kakuzu": {
@@ -22993,7 +23004,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.023",
+        "s28.text.024",
         "s28.text.013",
         "s28.text.014",
         "s28.text.015",
@@ -23003,7 +23014,8 @@
         "s28.text.019",
         "s28.text.020",
         "s28.text.021",
-        "s28.text.022"
+        "s28.text.022",
+        "s28.text.023"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -30750,11 +30762,32 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Подтверждённое повторение s28.023 на добровольно содействовавшем Забузе: извлечение управляющего передатчика, нарушение локальной чакровой организации и Путь человека освобождают душу в мир мёртвых. Гари также возвращён в мир мёртвых согласно прямому уточнению игрока. Не уничтожение души и не доказанная невозможность повторного "
+          "state": "s28.019, .023–024: Гари, Забуза и Хаку освобождены в мир мёртвых; последние двое добровольно содействовали извлечению управляющих кунаев и Пути человека. Не доказано предотвращение повторного призыва."
         }
       ],
       "sources": [
-        "s28.text.023"
+        "s28.text.024"
+      ]
+    },
+    "thread:haku_legacy_promise": {
+      "aliases": [
+        "thread:haku legacy promise",
+        "haku legacy promise",
+        "haku_legacy_promise"
+      ],
+      "facts": [],
+      "id": "thread:haku_legacy_promise",
+      "kind": "thread",
+      "label": "haku legacy promise",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "s28.024: Шики лично обещал Хаку не передавать его наследие никому, кроме возможной естественной передачи собственным детям; не может определять, что они унаследуют. Хаку пожелал беречь детей."
+        }
+      ],
+      "sources": [
+        "s28.text.024"
       ]
     },
     "thread:shiki_confidentiality": {
@@ -31689,24 +31722,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/zabuza.json",
-        "s28.text.023"
-      ]
-    },
-    "zabuza_edo_talisman_s28": {
-      "aliases": [
-        "zabuza edo talisman s28",
-        "Управляющий кунай Эдо Тэнсэй Забузы"
-      ],
-      "facts": [],
-      "id": "zabuza_edo_talisman_s28",
-      "kind": "item",
-      "label": "Управляющий кунай Эдо Тэнсэй Забузы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s28.text.023"
+        "recovery/cast/zabuza.json"
       ]
     },
     "zetsu_graveyard_photo_s26": {
@@ -32128,5 +32144,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3075
+  "source_turns_indexed": 3076
 }

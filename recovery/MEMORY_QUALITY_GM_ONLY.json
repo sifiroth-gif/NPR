@@ -1,20 +1,20 @@
 {
   "current_focus": [
-    "haku",
-    "place:cf1105b695003eb5"
+    "place:cf1105b695003eb5",
+    "haku"
   ],
-  "cursor": "s28.text.023",
+  "cursor": "s28.text.024",
   "focus_byte_limit": 6600,
-  "focus_bytes": 893,
-  "index_entities": 1252,
-  "index_source_records": 3075,
-  "indexed_cursor": "s28.text.023",
+  "focus_bytes": 1016,
+  "index_entities": 1253,
+  "index_source_records": 3076,
+  "indexed_cursor": "s28.text.024",
   "kinds": {
     "entity": 2,
     "item": 50,
     "npc": 298,
     "place": 898,
-    "thread": 4
+    "thread": 5
   },
   "missing_critical": [],
   "notes": [
@@ -75,6 +75,12 @@
       "at_1": true,
       "at_5": true,
       "id": "groceries_s20",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "haku_edo_talisman_s28",
       "kind": "item"
     },
     {
@@ -171,12 +177,6 @@
       "at_1": true,
       "at_5": true,
       "id": "refuge_oxygen_kit_s20",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "refuge_refrigerator_s20",
       "kind": "item"
     },
     {
@@ -476,6 +476,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:haku_legacy_promise",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:shiki_confidentiality",
       "kind": "thread"
     },
@@ -493,9 +499,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 78,
-  "self_query_at_5": 78,
-  "self_query_count": 78,
+  "self_query_at_1": 79,
+  "self_query_at_5": 79,
+  "self_query_count": 79,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
