@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.140",
+  "cursor": "s28.text.141",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -714,6 +714,22 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
+    "canon:s28.text.141:0": {
+      "aliases": [
+        "canon:s28.text.141:0",
+        "s28.141: Обито добровольно принял предупреждённый Шики риск отката или утраты глазного додзюцу при восстановлении тела и глаз. Согласие документировано Цунадэ. Глаз Какаши остаётся"
+      ],
+      "facts": [],
+      "id": "canon:s28.text.141:0",
+      "kind": "canon",
+      "label": "s28.141: Обито добровольно принял предупреждённый Шики риск отката или утраты глазного додзюцу при восстановлении тела и глаз. Согласие документировано Цунадэ. Глаз Какаши остаётся",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s28.text.141"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -854,17 +870,17 @@
       ],
       "projections": [
         {
-          "seen": "s28.text.140",
-          "state": "Прибыл в госпиталь, снял куртку, сел на кушетку, сохраняет добровольное согласие на восстановление, пошутил о внешности."
+          "seen": "s28.text.141",
+          "state": "После предупреждения Шики о риске отката Шарингана добровольно согласился на полное восстановление тела и глаз, даже если больше не сможет использовать Шаринган. Глаз Какаши остаётся у Какаши."
         },
         {
-          "state": "Прибыл в госпиталь, снял куртку, сел на кушетку, сохраняет добровольное согласие на восстановление, пошутил о внешности."
+          "state": "После предупреждения Шики о риске отката Шарингана добровольно согласился на полное восстановление тела и глаз, даже если больше не сможет использовать Шаринган. Глаз Какаши остаётся у Какаши."
         }
       ],
       "sources": [
         "recovery/cast/chelovek_v_maske.json",
         "recovery/HOT.json",
-        "s28.text.140"
+        "s28.text.141"
       ]
     },
     "chiriku": {
@@ -2866,28 +2882,6 @@
         "recovery/cast/haku.json"
       ]
     },
-    "haku_edo_talisman_s28": {
-      "aliases": [
-        "haku edo talisman s28",
-        "Управляющий кунай Эдо Тэнсэй Хаку"
-      ],
-      "facts": [],
-      "id": "haku_edo_talisman_s28",
-      "kind": "item",
-      "label": "Управляющий кунай Эдо Тэнсэй Хаку",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "sealing_specialist_s28",
-          "since": "s28.text.025",
-          "turn": "s28.text.026"
-        }
-      ],
-      "sources": [
-        "s28.text.026"
-      ]
-    },
     "haru": {
       "aliases": [
         "haru",
@@ -4197,7 +4191,7 @@
       "id": "kabuto",
       "kind": "npc",
       "label": "Кабуто Якуши",
-      "mention_count": 148,
+      "mention_count": 149,
       "mentions": [
         {
           "at": "0001-07-01T14:18:00",
@@ -4205,13 +4199,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.011"
-        },
-        {
-          "at": "0013-03-11T10:44:00",
-          "excerpt": "ь о том, что завтра кто-то обязательно попытается меня убить или захватить. Кабуто тихо рассмеялся. **Кабуто Якуши:** — Дети? Вот уж новость. Хотя, знаешь, я вполне могу представить тебя отцом. Он задумчиво повертел очки в руках. При последних словах Шики улыб",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.137"
         },
         {
           "at": "0013-03-11T17:25:00",
@@ -4226,21 +4213,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.140"
+        },
+        {
+          "at": "0013-03-11T17:50:00",
+          "excerpt": "ние Шики, он перевёл взгляд на Обито, предоставляя пациенту возможность самостоятельно принять решение. **Кабуто Якуши:** — В таком случае я буду отдельно контролировать состояние зрительных нервов и глазных чакропроводящих путей. Цунадэ придвинула аппарат рег",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.140",
-          "state": "По приглашению Цунадэ готов помогать наблюдением, осмотрел интегрированные ткани Обито без применения техники."
+          "seen": "s28.text.141",
+          "state": "Услышал предупреждение о риске отката додзюцу, предложил контролировать зрительные нервы и глазные чакропроводящие пути."
         },
         {
-          "state": "По приглашению Цунадэ готов помогать наблюдением, осмотрел интегрированные ткани Обито без применения техники."
+          "state": "Услышал предупреждение о риске отката додзюцу, предложил контролировать зрительные нервы и глазные чакропроводящие пути."
         }
       ],
       "sources": [
         "recovery/cast/kabuto.json",
         "recovery/HOT.json",
-        "s28.text.140"
+        "s28.text.141"
       ]
     },
     "kadziura_satoru": {
@@ -4451,8 +4445,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kakashi.json",
-        "s28.text.140"
+        "recovery/cast/kakashi.json"
       ]
     },
     "kakuzu": {
@@ -7988,7 +7981,7 @@
       "id": "obito_uchikha",
       "kind": "npc",
       "label": "Обито Учиха",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0011-02-17T19:27:00",
@@ -7996,13 +7989,6 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.019"
-        },
-        {
-          "at": "0013-03-11T17:25:00",
-          "excerpt": "у шиноби, коротко обсудил завтрашнюю работу и расписался в журнале возвращения. Заметив Шики, он остановился. **Обито Учиха:** — А ведь Какаши не соврал. Он подошёл ближе. Сангэнган позволял различить сохранившуюся неоднородность тканей его организма и знакому",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.138"
         },
         {
           "at": "0013-03-11T17:26:00",
@@ -8017,16 +8003,27 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.140"
+        },
+        {
+          "at": "0013-03-11T17:50:00",
+          "excerpt": "нгэнган различал привычное скопление чакры, связанное с давно сформировавшимися структурами додзюцу. **Обито Учиха:** — Значит, я могу потерять и Камуи? Он не сразу продолжил разговор. За прошедшие десятилетия пространственная техника стала для него почти таки",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.141"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s28.text.139"
+          "seen": "s28.text.141"
+        },
+        {
+          "role": "по подписи в сцене"
         }
       ],
       "sources": [
-        "recovery/cast/obito_uchikha.json"
+        "recovery/cast/obito_uchikha.json",
+        "recovery/HOT.json"
       ]
     },
     "onoki": {
@@ -12962,6 +12959,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.141",
         "s28.text.140"
       ]
     },
@@ -30724,28 +30722,6 @@
         "recovery/cast/sota.json"
       ]
     },
-    "sota_hana_portrait": {
-      "aliases": [
-        "sota hana portrait",
-        "Рисунок Ханы, выполненный Сотой по восстановленным воспоминаниям"
-      ],
-      "facts": [],
-      "id": "sota_hana_portrait",
-      "kind": "item",
-      "label": "Рисунок Ханы, выполненный Сотой по восстановленным воспоминаниям",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "belyy_dzetsu",
-          "since": "s28.text.079",
-          "turn": "s28.text.080"
-        }
-      ],
-      "sources": [
-        "s28.text.080"
-      ]
-    },
     "sota_ward_hiraishin_mark": {
       "aliases": [
         "sota ward hiraishin mark",
@@ -31788,132 +31764,6 @@
         "recovery/cast/tetsu.json"
       ]
     },
-    "thread:eye_hiraishin_range": {
-      "aliases": [
-        "thread:eye hiraishin range",
-        "eye hiraishin range",
-        "eye_hiraishin_range"
-      ],
-      "facts": [],
-      "id": "thread:eye_hiraishin_range",
-      "kind": "thread",
-      "label": "eye hiraishin range",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.029: впервые успешно выполнен глазной переход на расстояние порядка 70 м, с вертикальным отклонением; не абсолютный предел и не подтверждение точности на любой дистанции."
-        }
-      ],
-      "sources": [
-        "s28.text.029"
-      ]
-    },
-    "thread:haku_legacy_promise": {
-      "aliases": [
-        "thread:haku legacy promise",
-        "haku legacy promise",
-        "haku_legacy_promise"
-      ],
-      "facts": [],
-      "id": "thread:haku_legacy_promise",
-      "kind": "thread",
-      "label": "haku legacy promise",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.024: Шики лично обещал Хаку не передавать его наследие никому, кроме возможной естественной передачи собственным детям; не может определять, что они унаследуют. Хаку пожелал беречь детей."
-        }
-      ],
-      "sources": [
-        "s28.text.024"
-      ]
-    },
-    "thread:manda_wager": {
-      "aliases": [
-        "thread:manda wager",
-        "manda wager",
-        "manda_wager"
-      ],
-      "facts": [],
-      "id": "thread:manda_wager",
-      "kind": "thread",
-      "label": "manda wager",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.043: Манда доставил Шики к полости, из которой тот непосредственно обнаружил Кабуто. Единственная просьба исполнена. Манда добровольно остался."
-        }
-      ],
-      "sources": [
-        "s28.text.043"
-      ]
-    },
-    "thread:mu_alliance": {
-      "aliases": [
-        "thread:mu alliance",
-        "mu alliance",
-        "mu_alliance"
-      ],
-      "facts": [],
-      "id": "thread:mu_alliance",
-      "kind": "thread",
-      "label": "mu alliance",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.041: донесение по связи подтверждает содействие автономного Муу в запечатывании ещё одного Эдо."
-        }
-      ],
-      "sources": [
-        "s28.text.041"
-      ]
-    },
-    "thread:mu_visibility": {
-      "aliases": [
-        "thread:mu visibility",
-        "mu visibility",
-        "mu_visibility"
-      ],
-      "facts": [],
-      "id": "thread:mu_visibility",
-      "kind": "thread",
-      "label": "mu visibility",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.031: прямая поправка игрока и подтверждённое наблюдение при сближении — Сангэнган различает тело и внутреннюю чакровую циркуляцию Муу при его оптическом сокрытии, несмотря на подавление внешнего излучения. Не универсальное снятие любой маскировки."
-        }
-      ],
-      "sources": [
-        "s28.text.031"
-      ]
-    },
-    "thread:obsidian_combat": {
-      "aliases": [
-        "thread:obsidian combat",
-        "obsidian combat",
-        "obsidian_combat"
-      ],
-      "facts": [],
-      "id": "thread:obsidian_combat",
-      "kind": "thread",
-      "label": "obsidian combat",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "s28.029: впервые боевое применение Обсидианового склепа под названием Обсидиановый саркофаг; преобразование породы, захвачена одна половина Муу, другая избежала. Не доказана прочность против Дзинтона или невозможность побега."
-        }
-      ],
-      "sources": [
-        "s28.text.029"
-      ]
-    },
     "thread:shiki_otherworld_call": {
       "aliases": [
         "thread:shiki otherworld call",
@@ -32080,7 +31930,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 262,
+      "mention_count": 263,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -32088,13 +31938,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0013-03-11T10:42:00",
-          "excerpt": "Кабуто работает в реабилитационном отделении Конохи. Обито должен вернуться к вечеру. Я предупрежу его. Цунадэ поднялась с кресла, забрав со стола несколько медицинских документов. **Цунадэ:** — Пойдём. Мне как раз нужно проверить пациентов в том отделении. **",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.135"
         },
         {
           "at": "0013-03-11T17:25:00",
@@ -32109,21 +31952,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.140"
+        },
+        {
+          "at": "0013-03-11T17:50:00",
+          "excerpt": "В таком случае я буду отдельно контролировать состояние зрительных нервов и глазных чакропроводящих путей. Цунадэ придвинула аппарат регистрации сердечной деятельности ближе к кушетке. На экране равномерно появлялись комплексы электрической активности сердца. ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.141"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.140",
-          "state": "Подготовила процедурную и контроль сердечной деятельности, пригласила Кабуто, предложила медицинское наблюдение."
+          "seen": "s28.text.141",
+          "state": "Внесла добровольное согласие Обито с принятием риска в медицинскую документацию; обеспечивает контроль сердца."
         },
         {
-          "state": "Подготовила процедурную и контроль сердечной деятельности, пригласила Кабуто, предложила медицинское наблюдение."
+          "state": "Внесла добровольное согласие Обито с принятием риска в медицинскую документацию; обеспечивает контроль сердца."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s28.text.140"
+        "s28.text.141"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -32854,28 +32704,6 @@
         "recovery/cast/zabuza.json"
       ]
     },
-    "zabuza_edo_talisman_s28": {
-      "aliases": [
-        "zabuza edo talisman s28",
-        "Управляющий кунай Эдо Тэнсэй Забузы"
-      ],
-      "facts": [],
-      "id": "zabuza_edo_talisman_s28",
-      "kind": "item",
-      "label": "Управляющий кунай Эдо Тэнсэй Забузы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "sealing_specialist_s28",
-          "since": "s28.text.025",
-          "turn": "s28.text.026"
-        }
-      ],
-      "sources": [
-        "s28.text.026"
-      ]
-    },
     "zetsu_graveyard_photo_s26": {
       "aliases": [
         "zetsu graveyard photo s26",
@@ -33287,20 +33115,6 @@
       "type": "held_by"
     },
     {
-      "from": "zabuza_edo_talisman_s28",
-      "source": "s28.text.026",
-      "status": "projected",
-      "to": "sealing_specialist_s28",
-      "type": "held_by"
-    },
-    {
-      "from": "haku_edo_talisman_s28",
-      "source": "s28.text.026",
-      "status": "projected",
-      "to": "sealing_specialist_s28",
-      "type": "held_by"
-    },
-    {
       "from": "mu_edo_talisman_s28",
       "source": "s28.text.032",
       "status": "projected",
@@ -33319,13 +33133,6 @@
       "source": "s28.text.078",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "sota_hana_portrait",
-      "source": "s28.text.080",
-      "status": "projected",
-      "to": "belyy_dzetsu",
       "type": "held_by"
     },
     {
@@ -33351,5 +33158,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3191
+  "source_turns_indexed": 3192
 }

@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.140`
+# Карта мира NPR · на ходе `s28.text.141`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,10 +7,10 @@
 
 ## Персонажи (340)
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto` · в сцене
+- Обито Учиха (Обито) — по подписи в сцене · `npc/obito_uchikha` · в сцене
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske` · в сцене
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
-- Обито Учиха (Обито) — по подписи в сцене · `npc/obito_uchikha`
 - Сота — по подписи в сцене · `npc/belyy_dzetsu`
 - Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo`
 - Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
@@ -347,19 +347,13 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (9)
-- `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
-- `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
-- `obsidian_combat` — s28.029: впервые боевое применение Обсидианового склепа под названием… · `threads/obsidian_combat`
-- `mu_visibility` — s28.031: прямая поправка игрока и подтверждённое наблюдение при сближ… · `threads/mu_visibility`
-- `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
-- `manda_wager` — s28.043: Манда доставил Шики к полости, из которой тот непосредственн… · `threads/manda_wager`
+## Линии (3)
 - `susanoo_active` — После Вырождения и восстановления человеческой формы покров не активе… · `threads/susanoo_active`
 - `shiki_postwar_recovery` — Контрольный осмотр 04.03: прежние нарушения ритма не зарегистрированы… · `threads/shiki_postwar_recovery`
 - `shiki_otherworld_call` — Шики прямо отложил исследование повторившегося зова, предпочёл время … · `threads/shiki_otherworld_call`
 
-## Давние линии (35, в архиве)
-`threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
+## Давние линии (41, в архиве)
+`threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
 ## Вещи (229)
 - `aki_home_address_s15` · `items/aki_home_address_s15`

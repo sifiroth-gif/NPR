@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.141: Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s28.text.140: Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Какаши Хатакэ (`npc/kakashi`)
 - s28.text.139: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
 - s28.text.138: Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Какаши Хатакэ (`npc/kakashi`), Человек в маске (`npc/chelovek_v_maske`), Сота (`npc/belyy_dzetsu`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s28.text.084: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), линия `obito_intercept_s28`
 - s28.text.083: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.082: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), Сота (`npc/belyy_dzetsu`)
-- s28.text.081: Сота (`npc/belyy_dzetsu`), Минато Намикадзе (`npc/minato`), Человек в маске (`npc/chelovek_v_maske`), линия `obito_intercept_s28`

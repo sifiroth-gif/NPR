@@ -2,22 +2,24 @@
   "current_focus": [
     "chelovek_v_maske",
     "kabuto",
+    "obito_uchikha",
     "tsunade",
     "place:4059b5106a99abf5",
     "shiki_communicator_s28"
   ],
-  "cursor": "s28.text.140",
+  "cursor": "s28.text.141",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2216,
-  "index_entities": 1304,
-  "index_source_records": 3191,
-  "indexed_cursor": "s28.text.140",
+  "focus_bytes": 2625,
+  "index_entities": 1296,
+  "index_source_records": 3192,
+  "indexed_cursor": "s28.text.141",
   "kinds": {
+    "canon": 1,
     "entity": 2,
-    "item": 57,
+    "item": 54,
     "npc": 306,
     "place": 930,
-    "thread": 9
+    "thread": 3
   },
   "missing_critical": [],
   "notes": [
@@ -26,6 +28,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.141:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -78,12 +86,6 @@
       "at_1": true,
       "at_5": true,
       "id": "groceries_s20",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "haku_edo_talisman_s28",
       "kind": "item"
     },
     {
@@ -180,6 +182,12 @@
       "at_1": true,
       "at_5": true,
       "id": "mugami_home_key_shiki",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "orochimaru_original_matrix_s17",
       "kind": "item"
     },
     {
@@ -473,42 +481,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:eye_hiraishin_range",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:haku_legacy_promise",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:manda_wager",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:mu_alliance",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:mu_visibility",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:obsidian_combat",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:shiki_otherworld_call",
       "kind": "thread"
     },
@@ -526,9 +498,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 83,
-  "self_query_at_5": 83,
-  "self_query_count": 83,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
