@@ -271,6 +271,7 @@
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
 - Горное кладбище, поверхность над центральной частью убежища · `places/gornoe-kladbishche-poverkhnost-nad-tsentralnoy-chastyu-ubezh` · 1 ход(ов), s26–s26
+- Горное кладбище, центр подземной полости скопления белых Дзэцу · `places/gornoe-kladbishche-tsentr-podzemnoy-polosti-skopleniya-belyk` · 1 ход(ов), s26–s26
 - Горное кладбище, ущелье у скальной арки · `places/gornoe-kladbishche-ushchele-u-skalnoy-arki` · 1 ход(ов), s26–s26
 - Горный уступ над заставой у северо-восточной границы Страны Водопадов со Страной Металла · `places/gornyy-ustup-nad-zastavoy-u-severo-vostochnoy-granitsy-stran` · 1 ход(ов), s08–s08
 - Гостиница «Белая цапля» · `places/gostinitsa-belaya-tsaplya` · 1 ход(ов), s01–s01
