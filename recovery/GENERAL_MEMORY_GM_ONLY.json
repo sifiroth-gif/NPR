@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.053",
+  "cursor": "s28.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4229,8 +4229,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s28.text.053"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kadziura_satoru": {
@@ -6329,7 +6328,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6337,13 +6336,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-02-15T13:39:00",
-          "excerpt": "же видел этого человека, хотя прежде его облик был высечен в камне над водопадом Долины Завершения. **Мадара Учиха.** В отличие от предыдущего воскрешённого, он самостоятельно вышел из гроба и осмотрел помещение. В его глазах вращались томоэ Шарингана. Обито н",
-          "source": "archive/session-026-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s26.text.126"
         },
         {
           "at": "0011-03-01T14:46:20",
@@ -6358,21 +6350,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.053"
+        },
+        {
+          "at": "0011-03-01T14:46:35",
+          "excerpt": "**Мугами Шики:** — Мне не интересны такие вопросы. Скажите, вы сейчас нацелены вести бой со мной? **Мадара Учиха:** — Теперь — да. Он ответил без малейшего колебания. **Мадара Учиха:** — Мне необходимо понять, насколько серьёзным препятствием ты можешь стать. ",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.053",
-          "state": "Не препятствовал отходу Кабуто, узнал имя Шики, предполагает его причастность к прекращению Эдо, спрашивает о Хашираме и сильнейших нынешних шиноби."
+          "seen": "s28.text.054",
+          "state": "Прямо объявил намерение сражаться для оценки угрозы, начал подготовку Баншо Тэнин."
         },
         {
-          "state": "Не препятствовал отходу Кабуто, узнал имя Шики, предполагает его причастность к прекращению Эдо, спрашивает о Хашираме и сильнейших нынешних шиноби."
+          "state": "Прямо объявил намерение сражаться для оценки угрозы, начал подготовку Баншо Тэнин."
         }
       ],
       "sources": [
         "recovery/cast/madara.json",
         "recovery/HOT.json",
-        "s28.text.053"
+        "s28.text.054"
       ]
     },
     "manda": {
@@ -15881,7 +15880,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.053",
+        "s28.text.054",
         "s28.text.044",
         "s28.text.045",
         "s28.text.046",
@@ -15890,7 +15889,8 @@
         "s28.text.049",
         "s28.text.050",
         "s28.text.051",
-        "s28.text.052"
+        "s28.text.052",
+        "s28.text.053"
       ]
     },
     "place:6a39e1c661d8256a": {
@@ -32652,5 +32652,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3105
+  "source_turns_indexed": 3106
 }
