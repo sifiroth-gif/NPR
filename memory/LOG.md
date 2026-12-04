@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.011: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`)
 - s27.text.010: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`)
 - s27.text.009: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`)
 - s27.text.008: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`)
@@ -61,4 +62,3 @@
 - s26.text.109: Белый Дзэцу (`npc/belyy_dzetsu`), поправки игрока: 1
 - s26.text.108: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.107: Белый Дзэцу (`npc/belyy_dzetsu`)
-- s26.text.106: Белый Дзэцу (`npc/belyy_dzetsu`)
