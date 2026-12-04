@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.112: Мугами Карин (`npc/karin`)
+- s28.text.111: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s28.text.110: Мугами Карин (`npc/karin`), вещь `mugami_home_key_shiki`, линия `shiki_otherworld_call`, поправки игрока: 1
 - s28.text.109: Мугами Карин (`npc/karin`)
 - s28.text.108: Мугами Карин (`npc/karin`), Конан (`npc/konan`), линия `shiki_otherworld_call`, поправки игрока: 2
@@ -60,5 +62,3 @@
 - s28.text.055: Мадара Учиха (`npc/madara`), бой
 - s28.text.054: Мадара Учиха (`npc/madara`), бой
 - s28.text.053: Кабуто Якуши (`npc/kabuto`), Мадара Учиха (`npc/madara`), вещь `shiki_communicator_s28`, линия `kabuto_identity`, линия `madara_deployment`
-- s28.text.052: Мадара Учиха (`npc/madara`), Кабуто Якуши (`npc/kabuto`), линия `madara_deployment`, линия `edo_countermeasure`
-- s28.text.051: Кабуто Якуши (`npc/kabuto`), Муу (`npc/mu`), Эй (`npc/ei`), Ооноки (`npc/onoki`), mei (`npc/mei`), Гаара (`npc/gaara`), Цунадэ (`npc/tsunade`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), линия `kabuto_identity`, линия `edo_countermeasure`

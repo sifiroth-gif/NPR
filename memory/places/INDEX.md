@@ -198,6 +198,7 @@
 - Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 3 ход(ов), s25–s25
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
+- Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 3 ход(ов), s28–s28
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
@@ -420,7 +421,6 @@
 - Страна Рек, лес перед пограничным постом Страны Огня · `places/strana-rek-les-pered-pogranichnym-postom-strany-ognya` · 1 ход(ов), s25–s25
 - Страна Рек, лесная дорога от северного святилища · `places/strana-rek-lesnaya-doroga-ot-severnogo-svyatilishcha` · 1 ход(ов), s15–s15
 - Страна Рек, нижний каменный уступ у реки · `places/strana-rek-nizhniy-kamennyy-ustup-u-reki` · 1 ход(ов), s11–s11
-- Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 1 ход(ов), s28–s28
 - Страна Рек, пещера убежища Акацуки · `places/strana-rek-peshchera-ubezhishcha-akatsuki` · 1 ход(ов), s11–s11
 - Страна Рек, подземное убежище Шики в южных известняковых горах · `places/strana-rek-podzemnoe-ubezhishche-shiki-v-yuzhnykh-izvestnyak` · 1 ход(ов), s20–s20
 - Страна Рек, северные предгорья · `places/strana-rek-severnye-predgorya` · 1 ход(ов), s25–s25
