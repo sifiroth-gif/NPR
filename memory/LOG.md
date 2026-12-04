@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.124: Конан (`npc/konan`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s28.text.123: Мугами Карин (`npc/karin`)
+- s28.text.122: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Конан (`npc/konan`)
 - s28.text.121: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`)
 - s28.text.120: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `shiki_old_communicator_s28`, поправки игрока: 1
 - s28.text.119: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Минато Намикадзе (`npc/minato`)
@@ -59,6 +62,3 @@
 - s28.text.067: Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.066: Конан (`npc/konan`), Кабуто Якуши (`npc/kabuto`), линия `madara_deployment`
 - s28.text.065: Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`
-- s28.text.064: Эй (`npc/ei`), Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`
-- s28.text.063: Манда (`npc/manda`), Кабуто Якуши (`npc/kabuto`), Эй (`npc/ei`), линия `kabuto_identity`
-- s28.text.062: Кабуто Якуши (`npc/kabuto`), Манда (`npc/manda`), Эй (`npc/ei`), Хаширама Сенджу (`npc/hashirama`), линия `madara_deployment`, линия `kabuto_identity`

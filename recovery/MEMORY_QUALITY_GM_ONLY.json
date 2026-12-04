@@ -1,42 +1,40 @@
 {
   "current_focus": [
-    "itachi",
     "akihiro",
-    "gaara",
-    "hashirama",
     "karin",
-    "kisame",
-    "minato",
-    "onoki",
-    "sasuke",
-    "seina"
+    "konan",
+    "nao",
+    "place:28968333e9d27e7f",
+    "karin_return_coin_s25",
+    "mugami_home_key_shiki"
   ],
-  "cursor": "s28.text.121",
+  "cursor": "s28.text.124",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6586,
-  "index_entities": 1297,
-  "index_source_records": 3172,
-  "indexed_cursor": "s28.text.121",
+  "focus_bytes": 3603,
+  "index_entities": 1298,
+  "index_source_records": 3175,
+  "indexed_cursor": "s28.text.124",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 305,
     "place": 923,
     "thread": 10
   },
-  "missing_critical": [
-    "terumi_mei",
-    "tobirama",
-    "tsunade",
-    "ei",
-    "nao"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.124:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -543,10 +541,10 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 84,
-  "self_query_at_5": 84,
-  "self_query_count": 84,
-  "status": "review_required",
+  "self_query_at_1": 85,
+  "self_query_at_5": 85,
+  "self_query_count": 85,
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
