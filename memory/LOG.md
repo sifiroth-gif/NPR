@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s29.text.008: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`)
+- s29.text.007: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
 - s29.text.006: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s29.text.005: Какаши Хатакэ (`npc/kakashi`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.004: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`)
@@ -60,5 +62,3 @@
 - s28.text.092: madara_uchikha (`npc/madara_uchikha`), бой
 - s28.text.091: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), madara_uchikha (`npc/madara_uchikha`), бой
 - s28.text.090: madara_uchikha (`npc/madara_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
-- s28.text.089: Человек в маске (`npc/chelovek_v_maske`), madara_uchikha (`npc/madara_uchikha`), Хаширама Сенджу (`npc/hashirama`), Конан (`npc/konan`), линия `obito_intercept_s28`
-- s28.text.088: Человек в маске (`npc/chelovek_v_maske`), Хаширама Сенджу (`npc/hashirama`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
