@@ -72,6 +72,7 @@
 - Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 11 ход(ов), s22–s22
 - Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 11 ход(ов), s25–s25
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
+- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 10 ход(ов), s27–s27
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
 - Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 10 ход(ов), s05–s08
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
@@ -84,7 +85,6 @@
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
-- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 8 ход(ов), s27–s27
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
