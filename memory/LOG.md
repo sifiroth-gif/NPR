@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.073: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Конан (`npc/konan`), линия `obito_intercept_s28`
 - s28.text.072: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.071: Человек в маске (`npc/chelovek_v_maske`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.070: Конан (`npc/konan`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
@@ -61,4 +62,3 @@
 - s28.text.016: Момочи Забуза (`npc/zabuza`), Хаку (`npc/haku`), Воскрешённый мужчина в старых доспехах (`npc/edo_armored_s26`), бой
 - s28.text.015: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.014: Какаши Хатакэ (`npc/kakashi`), линия `zetsu_war_losses`, бой
-- s28.text.013: Какаши Хатакэ (`npc/kakashi`), бой
