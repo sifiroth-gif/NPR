@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.051`
+# Карта мира NPR · на ходе `s28.text.053`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,17 +6,17 @@
 - места · `places/INDEX` (480) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (338)
-- Гаара — генин, участник (на 1283, экзамен) · `npc/gaara` · в сцене
-- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto` · в сцене
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
-- Ооноки — Руководитель Ивагакуре · `npc/onoki` · в сцене
-- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama` · в сцене
-- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade` · в сцене
-- Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
+- Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara` · в сцене
+- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - mei —  · `npc/mei`
+- Гаара — генин, участник (на 1283, экзамен) · `npc/gaara`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Муу —  · `npc/mu`
-- Мадара Учиха (Мадара) — Длинные чёрные волосы, резкие черты лица, багровые пластинч… · `npc/madara`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki`
+- Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
+- Эй — Руководитель Кумогакуре · `npc/ei`
 - Манда —  · `npc/manda`
 - Змеиная посланница Манды —  · `npc/manda_messenger_s28`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
@@ -349,7 +349,7 @@
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — s28.051: Эй подтвердил донесения об исчезновении Эдо на нескольких на… · `threads/edo_countermeasure`
+- `edo_countermeasure` — s28.052: исключение из добровольной отмены s28.050 — Мадара самостоят… · `threads/edo_countermeasure`
 - `haku_legacy_promise` — s28.024: Шики лично обещал Хаку не передавать его наследие никому, кр… · `threads/haku_legacy_promise`
 - `edo_mu_front` — Ооноки лично сообщил о столкновении с Муу, узнанным по технике; сообщ… · `threads/edo_mu_front`
 - `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
@@ -358,13 +358,13 @@
 - `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
 - `manda_wager` — s28.043: Манда доставил Шики к полости, из которой тот непосредственн… · `threads/manda_wager`
 - `kabuto_location` — s28.045: разговор с Кабуто продолжается. Он лично назвал мотивы сотру… · `threads/kabuto_location`
-- `kabuto_identity` — s28.051: Шики публично взял Кабуто под защиту и заявил о готовности к… · `threads/kabuto_identity`
-- `madara_deployment` — s28.050: Кабуто отменил Эдо Тэнсэй, Мадара по последнему подтверждённ… · `threads/madara_deployment`
+- `kabuto_identity` — s28.053: Шики передал Кабуто личный коммуникатор и направил его к Ман… · `threads/kabuto_identity`
+- `madara_deployment` — s28.053: Мадара не препятствовал уходу Кабуто. Шики представился, Мад… · `threads/madara_deployment`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (224)
+## Вещи (225)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -538,6 +538,7 @@
 - `shiki_blood_vial` · `items/shiki_blood_vial`
 - `shiki_cigarette_pack` · `items/shiki_cigarette_pack`
 - `shiki_communication_receiver` · `items/shiki_communication_receiver`
+- `shiki_communicator_s28` · `items/shiki_communicator_s28`
 - `shiki_educational_library` · `items/shiki_educational_library`
 - `shiki_finances` · `items/shiki_finances`
 - `shiki_hair_markers` · `items/shiki_hair_markers`
