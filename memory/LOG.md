@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.015: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.014: Какаши Хатакэ (`npc/kakashi`), линия `zetsu_war_losses`, бой
 - s28.text.013: Какаши Хатакэ (`npc/kakashi`), бой
 - s28.text.012: Мугами Карин (`npc/karin`), Какаши Хатакэ (`npc/kakashi`)

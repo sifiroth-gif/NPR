@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.014",
+  "cursor": "s28.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4291,7 +4291,7 @@
       "id": "kakashi",
       "kind": "npc",
       "label": "Какаши Хатакэ",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-08-07T12:24:31",
@@ -4299,13 +4299,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.052"
-        },
-        {
-          "at": "0010-12-02T11:25:00",
-          "excerpt": "25</text> ### Страна Рек. Путь к границе **Мугами Шики:** — Думаю, к завтрашнему утру будем рядом. **Какаши Хатакэ:** — Тогда встретимся возле того самого бука в лесу, где мы оставляли метку Хирайшина. На девять утра. Я предупрежу Джирайю и Хинату. Какаши нена",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.110"
         },
         {
           "at": "0010-12-09T16:12:00",
@@ -4320,21 +4313,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.014"
+        },
+        {
+          "at": "0011-03-01T06:18:15",
+          "excerpt": "ше Дзэцу ещё сохраняли подвижность и начали уходить под землю. Какаши наблюдал происходящее из-за скального выступа. **Какаши Хатакэ:** — Всем держаться подальше от Мугами. Даже если он попросит подкрепление, сначала свяжитесь со мной. За первую минуту боя вос",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.015"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.014",
-          "state": "Атакует Дзэцу у медицинского укрытия Райкири, удивлён озвученной оценкой потерь противника."
+          "seen": "s28.text.015",
+          "state": "Впервые видел компактное Сусаноо Шики и его воздействие на союзника; отвёл людей за 100 м и ограничил приближение."
         },
         {
-          "state": "Атакует Дзэцу у медицинского укрытия Райкири, удивлён озвученной оценкой потерь противника."
+          "state": "Впервые видел компактное Сусаноо Шики и его воздействие на союзника; отвёл людей за 100 м и ограничил приближение."
         }
       ],
       "sources": [
         "recovery/cast/kakashi.json",
         "recovery/HOT.json",
-        "s28.text.014"
+        "s28.text.015"
       ]
     },
     "kakuzu": {
@@ -22920,8 +22920,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.014",
-        "s28.text.013"
+        "s28.text.015",
+        "s28.text.013",
+        "s28.text.014"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -31958,5 +31959,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3066
+  "source_turns_indexed": 3067
 }
