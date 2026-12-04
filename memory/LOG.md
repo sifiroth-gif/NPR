@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.016: Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
+- s27.text.015: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Гьюки (`npc/gyuki`), Курама (`npc/kurama`), вещь `shiki_karin_dragon_cups_s27`, поправки игрока: 1
 - s27.text.014: Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), вещь `shiki_karin_dragon_cups_s27`, поправки игрока: 1
 - s27.text.013: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), поправки игрока: 1
 - s27.text.012: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
@@ -59,6 +61,3 @@
 - s26.text.115: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
 - s26.text.114: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s26.text.113: Мугами Карин (`npc/karin`)
-- s26.text.112: Мугами Карин (`npc/karin`)
-- s26.text.111: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), поправки игрока: 1
-- s26.text.110: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1

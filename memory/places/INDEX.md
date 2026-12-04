@@ -147,6 +147,7 @@
 - Сунагакуре, северный жилой квартал · `places/sunagakure-severnyy-zhiloy-kvartal` · 5 ход(ов), s18–s18
 - За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 5 ход(ов), s24–s24
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
+- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 4 ход(ов), s27–s27
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
 - Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19
 - Кусагакуре, северный проезд УВБ у повозки · `places/kusagakure-severnyy-proezd-uvb-u-povozki` · 4 ход(ов), s05–s05
@@ -190,7 +191,6 @@
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
-- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 2 ход(ов), s27–s27
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01

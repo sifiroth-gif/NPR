@@ -5,22 +5,21 @@
     "minato",
     "naruto",
     "place:f2edd65f47d1d6c8",
-    "gamamaru",
-    "gyuki",
-    "kurama",
     "karin_case_documents_s26",
-    "karin_marriage_certificate_s26"
+    "karin_marriage_certificate_s26",
+    "karin_return_coin_s25",
+    "karin_temporary_protection_s26",
+    "mugami_family_ring"
   ],
-  "cursor": "s27.text.014",
+  "cursor": "s27.text.017",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4038,
-  "index_entities": 1246,
-  "index_source_records": 3009,
-  "indexed_cursor": "s27.text.014",
+  "focus_bytes": 4044,
+  "index_entities": 1244,
+  "index_source_records": 3011,
+  "indexed_cursor": "s27.text.017",
   "kinds": {
-    "canon": 1,
     "entity": 2,
-    "item": 57,
+    "item": 56,
     "npc": 295,
     "place": 889,
     "thread": 2
@@ -32,12 +31,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s27.text.014:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -84,12 +77,6 @@
       "at_1": true,
       "at_5": true,
       "id": "cloud_double_corpse_s26",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "cloud_floor_cleaner_s26",
       "kind": "item"
     },
     {
@@ -192,6 +179,12 @@
       "at_1": true,
       "at_5": true,
       "id": "kiri_guest_house_keys",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "kiri_sample_research_report",
       "kind": "item"
     },
     {
@@ -496,9 +489,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
