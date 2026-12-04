@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.118: Эй (`npc/ei`), Ооноки (`npc/onoki`), Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`), поправки игрока: 1
 - s26.text.117: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`), поправки игрока: 1
 - s26.text.116: Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Эй (`npc/ei`), Ооноки (`npc/onoki`), Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.115: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
@@ -61,4 +62,3 @@
 - s26.text.061: Мугами Карин (`npc/karin`), вещь `karin_case_documents_s26`, вещь `karin_return_coin_s25`
 - s26.text.060: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Такаги Рэн (`npc/takagi_ren`), Кирисава Сэйна (`npc/seina`), Глава Кусагакуре (`npc/kusa_head`), Эй (`npc/ei`), вещь `mugami_family_ring`, вещь `cloud_guest_return_mark_s26`, вещь `karin_case_documents_s26`, вещь `karin_temporary_protection_s26`, поправки игрока: 2
 - s26.text.059: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.058: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
