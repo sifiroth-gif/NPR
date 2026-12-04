@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.077`
+# Карта мира NPR · на ходе `s28.text.078`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -361,12 +361,12 @@
 - `kabuto_identity` — s28.063: добровольный перенос к Эю. Эй гарантировал безопасность Кабу… · `threads/kabuto_identity`
 - `madara_deployment` — s28.066: Шики сообщил Кабуто и Эю, что Обито не завладел глазами Нага… · `threads/madara_deployment`
 - `susanoo_active` — s28.060: Шики деактивировал завершённое Сусаноо; аура отчаяния и все … · `threads/susanoo_active`
-- `obito_intercept_s28` — s28.077: Шики прибыл в Кумогакуре и встретился с Сотой в охраняемой п… · `threads/obito_intercept_s28`
+- `obito_intercept_s28` — s28.078: Сота добровольно согласился на встречу с Обито, взял записи … · `threads/obito_intercept_s28`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (225)
+## Вещи (226)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -576,6 +576,7 @@
 - `shrine_signal_marks_s21` · `items/shrine_signal_marks_s21`
 - `signaller_contract_tube` · `items/signaller_contract_tube`
 - `sluice_saboteur_remains` · `items/sluice_saboteur_remains`
+- `sota_ward_hiraishin_mark` · `items/sota_ward_hiraishin_mark`
 - `stolen_house_plan` · `items/stolen_house_plan`
 - `sumi_sword` · `items/sumi_sword`
 - `suna_shiki_nonaggression_copy` · `items/suna_shiki_nonaggression_copy`

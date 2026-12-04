@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.077",
+  "cursor": "s28.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -673,7 +673,7 @@
       "id": "belyy_dzetsu",
       "kind": "npc",
       "label": "Сота",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0011-02-14T12:16:00",
@@ -681,13 +681,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.105"
-        },
-        {
-          "at": "0011-02-18T12:24:00",
-          "excerpt": "ку с медицинскими записями, а в другой руке — коммуникатор. **Мугами Карин:** — Шики, хорошие новости. Сота до сих пор помнит свою семью. Она положила папку на стол и раскрыла её. Между исписанными листами лежали сравнительные изображения тканей Белых Дзэцу, п",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.008"
         },
         {
           "at": "0011-03-01T15:17:00",
@@ -702,23 +695,30 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.077"
+        },
+        {
+          "at": "0011-03-01T15:24:00",
+          "excerpt": ", прежде равномерно распределённые по тканям, сосредоточились в верхней части туловища и конечностях. **Сота:** — Он знает, что я вспомнил? Шики приложил ладонь к стене. На светлой поверхности проступили концентрические кольца индивидуальной формулы Хирайшина,",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.078"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s28.text.077",
-          "state": "В охраняемой палате, рисует дом и семью, знает из сообщения госпиталя о находке моста. Рад возвращению Шики, спрашивает о цели визита."
+          "seen": "s28.text.078",
+          "state": "Добровольно согласился на встречу с Обито после обещания защиты и возвращения, взял записи и портрет Ханы, протянул Шики руку."
         },
         {
           "role": "по подписи в сцене",
-          "state": "В охраняемой палате, рисует дом и семью, знает из сообщения госпиталя о находке моста. Рад возвращению Шики, спрашивает о цели визита."
+          "state": "Добровольно согласился на встречу с Обито после обещания защиты и возвращения, взял записи и портрет Ханы, протянул Шики руку."
         }
       ],
       "sources": [
         "recovery/cast/belyy_dzetsu.json",
         "recovery/HOT.json",
-        "s28.text.077"
+        "s28.text.078"
       ]
     },
     "captive_guard": {
@@ -1615,8 +1615,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ei.json",
-        "s28.text.077"
+        "recovery/cast/ei.json"
       ]
     },
     "endo_hajime": {
@@ -20561,12 +20560,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.077",
+        "s28.text.078",
         "s27.text.009",
         "s27.text.010",
         "s27.text.011",
         "s27.text.012",
-        "s27.text.013"
+        "s27.text.013",
+        "s28.text.077"
       ]
     },
     "place:aa2f3d0661ed9258": {
@@ -30101,7 +30101,7 @@
       "id": "sota",
       "kind": "npc",
       "label": "Сота",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0011-02-14T12:16:00",
@@ -30109,13 +30109,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.105"
-        },
-        {
-          "at": "0011-02-18T12:24:00",
-          "excerpt": "ку с медицинскими записями, а в другой руке — коммуникатор. **Мугами Карин:** — Шики, хорошие новости. Сота до сих пор помнит свою семью. Она положила папку на стол и раскрыла её. Между исписанными листами лежали сравнительные изображения тканей Белых Дзэцу, п",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.008"
         },
         {
           "at": "0011-03-01T15:17:00",
@@ -30130,6 +30123,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.077"
+        },
+        {
+          "at": "0011-03-01T15:24:00",
+          "excerpt": ", прежде равномерно распределённые по тканям, сосредоточились в верхней части туловища и конечностях. **Сота:** — Он знает, что я вспомнил? Шики приложил ладонь к стене. На светлой поверхности проступили концентрические кольца индивидуальной формулы Хирайшина,",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.078"
         }
       ],
       "projections": [
@@ -30140,6 +30140,27 @@
       ],
       "sources": [
         "recovery/cast/sota.json"
+      ]
+    },
+    "sota_ward_hiraishin_mark": {
+      "aliases": [
+        "sota ward hiraishin mark",
+        "Физическая метка Хирайшина в палате Соты"
+      ],
+      "facts": [],
+      "id": "sota_ward_hiraishin_mark",
+      "kind": "item",
+      "label": "Физическая метка Хирайшина в палате Соты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s28.text.078"
+        }
+      ],
+      "sources": [
+        "s28.text.078"
       ]
     },
     "sotrudnik_snabzheniya": {
@@ -31387,11 +31408,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "s28.077: Шики прибыл в Кумогакуре и встретился с Сотой в охраняемой палате. Сота ещё не слышал просьбы о встрече с Обито. Остальные остались в Дожде."
+          "state": "s28.078: Сота добровольно согласился на встречу с Обито, взял записи и портрет Ханы. Шики обещал защиту и возвращение, нанёс метку на стену палаты. Условие Эя выполнено, перенос ещё не состоялся."
         }
       ],
       "sources": [
-        "s28.text.077"
+        "s28.text.078"
       ]
     },
     "thread:obsidian_combat": {
@@ -32830,8 +32851,15 @@
       "status": "projected",
       "to": "kabuto",
       "type": "held_by"
+    },
+    {
+      "from": "sota_ward_hiraishin_mark",
+      "source": "s28.text.078",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3129
+  "source_turns_indexed": 3130
 }
