@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.013: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), поправки игрока: 1
 - s27.text.012: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
 - s27.text.011: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`)
 - s27.text.010: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`)
@@ -61,4 +62,3 @@
 - s26.text.111: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s26.text.110: Сота (`npc/belyy_dzetsu`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
 - s26.text.109: Сота (`npc/belyy_dzetsu`), поправки игрока: 1
-- s26.text.108: Сота (`npc/belyy_dzetsu`)
