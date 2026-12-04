@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.131: Эй (`npc/ei`), поправки игрока: 1
+- s26.text.130: Эй (`npc/ei`), поправки игрока: 1
 - s26.text.129: Эй (`npc/ei`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
 - s26.text.128: Эй (`npc/ei`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.127: Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s26.text.074: Мугами Карин (`npc/karin`)
 - s26.text.073: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
 - s26.text.072: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`)
-- s26.text.071: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Кирисава Сэйна (`npc/seina`), вещь `karin_marriage_certificate_s26`, вещь `mugami_wedding_photos_s26`
-- s26.text.070: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Эй (`npc/ei`)
