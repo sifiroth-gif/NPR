@@ -1,13 +1,14 @@
-# Карта мира NPR · на ходе `s28.text.042`
+# Карта мира NPR · на ходе `s28.text.044`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (478) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (480) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (337)
-- Змеиная посланница Манды —  · `npc/manda_messenger_s28` · в сцене
-- Манда —  · `npc/manda` · в сцене
+- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto` · в сцене
+- Манда —  · `npc/manda`
+- Змеиная посланница Манды —  · `npc/manda_messenger_s28`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Муу —  · `npc/mu`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
@@ -32,7 +33,6 @@
 - Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26`
 - Гьюки —  · `npc/gyuki`
 - Курама (Девятихвостый) — Гигантский рыжий девятихвостый лис с красными глазами и вер… · `npc/kurama`
-- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
 - Мадара Учиха (Мадара) — Длинные чёрные волосы, резкие черты лица, багровые пластинч… · `npc/madara`
 - Саскэ Учиха (Саскэ) — по подписи в сцене · `npc/saske_uchikha`
@@ -344,7 +344,7 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (11)
+## Линии (12)
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — К 09:42 01.03 поступили первые сводные донесения о неравномерном наст… · `threads/zetsu_war_losses`
@@ -355,7 +355,8 @@
 - `obsidian_combat` — s28.029: впервые боевое применение Обсидианового склепа под названием… · `threads/obsidian_combat`
 - `mu_visibility` — s28.031: прямая поправка игрока и подтверждённое наблюдение при сближ… · `threads/mu_visibility`
 - `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
-- `manda_wager` — s28.042: Манда призван повторно после подтверждения местонахождения К… · `threads/manda_wager`
+- `manda_wager` — s28.043: Манда доставил Шики к полости, из которой тот непосредственн… · `threads/manda_wager`
+- `kabuto_location` — s28.044: Шики открыто прошёл к обнаруженному Кабуто. Кабуто узнал его… · `threads/kabuto_location`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`

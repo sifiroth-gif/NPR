@@ -1,21 +1,21 @@
 {
   "current_focus": [
-    "manda",
-    "manda_messenger_s28",
-    "place:6cf9d999d3f09cb7"
+    "kabuto",
+    "place:6a0a6d85be81dc1d",
+    "manda"
   ],
-  "cursor": "s28.text.042",
+  "cursor": "s28.text.044",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1434,
-  "index_entities": 1266,
-  "index_source_records": 3094,
-  "indexed_cursor": "s28.text.042",
+  "focus_bytes": 1410,
+  "index_entities": 1269,
+  "index_source_records": 3096,
+  "indexed_cursor": "s28.text.044",
   "kinds": {
     "entity": 2,
     "item": 51,
     "npc": 303,
-    "place": 899,
-    "thread": 11
+    "place": 901,
+    "thread": 12
   },
   "missing_critical": [],
   "notes": [
@@ -495,6 +495,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:kabuto_location",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:manda_wager",
       "kind": "thread"
     },
@@ -536,9 +542,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 85,
-  "self_query_at_5": 85,
-  "self_query_count": 85,
+  "self_query_at_1": 86,
+  "self_query_at_5": 86,
+  "self_query_count": 86,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
