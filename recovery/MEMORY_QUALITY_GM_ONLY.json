@@ -2,16 +2,16 @@
   "current_focus": [
     "karin",
     "place:ca1e7427bdcc8022",
-    "orochimaru",
     "karin_return_coin_s25"
   ],
-  "cursor": "s28.text.102",
+  "cursor": "s28.text.103",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1838,
-  "index_entities": 1286,
-  "index_source_records": 3154,
-  "indexed_cursor": "s28.text.102",
+  "focus_bytes": 1426,
+  "index_entities": 1287,
+  "index_source_records": 3155,
+  "indexed_cursor": "s28.text.103",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 305,
@@ -25,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.103:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -525,9 +531,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 83,
-  "self_query_at_5": 83,
-  "self_query_count": 83,
+  "self_query_at_1": 84,
+  "self_query_at_5": 84,
+  "self_query_count": 84,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
