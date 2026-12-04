@@ -1,22 +1,22 @@
 {
   "current_focus": [
     "karin",
-    "konan",
-    "place:169eea6e05a00675",
+    "place:a7ad1683e4e591f9",
     "karin_return_coin_s25"
   ],
-  "cursor": "s28.text.107",
+  "cursor": "s28.text.108",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1941,
-  "index_entities": 1288,
-  "index_source_records": 3159,
-  "indexed_cursor": "s28.text.107",
+  "focus_bytes": 1442,
+  "index_entities": 1292,
+  "index_source_records": 3160,
+  "indexed_cursor": "s28.text.108",
   "kinds": {
+    "canon": 2,
     "entity": 2,
     "item": 55,
     "npc": 305,
-    "place": 917,
-    "thread": 9
+    "place": 918,
+    "thread": 10
   },
   "missing_critical": [],
   "notes": [
@@ -25,6 +25,18 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.108:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.108:1",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -514,6 +526,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:shiki_otherworld_call",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:shiki_postwar_recovery",
       "kind": "thread"
     },
@@ -525,9 +543,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 83,
-  "self_query_at_5": 83,
-  "self_query_count": 83,
+  "self_query_at_1": 86,
+  "self_query_at_5": 86,
+  "self_query_count": 86,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

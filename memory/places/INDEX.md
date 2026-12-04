@@ -143,6 +143,7 @@
 - Страна Камня, старая гранитная каменоломня · `places/strana-kamnya-staraya-granitnaya-kamenolomnya` · 5 ход(ов), s21–s21
 - Страна Огня, Храм Огня · `places/strana-ognya-khram-ognya` · 5 ход(ов), s15–s15
 - Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 5 ход(ов), s23–s23
+- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 5 ход(ов), s28–s28
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
@@ -163,7 +164,6 @@
 - Кусагакуре, Восточный смотровой колодец · `places/kusagakure-vostochnyy-smotrovoy-kolodets` · 4 ход(ов), s03–s03
 - Мьёбоку, источник жабьего масла · `places/meboku-istochnik-zhabego-masla` · 4 ход(ов), s16–s16
 - Мьёбокудзан, долина у входа · `places/mebokudzan-dolina-u-vkhoda` · 4 ход(ов), s22–s22
-- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
