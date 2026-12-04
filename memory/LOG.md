@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.028: Ооноки (`npc/onoki`), Муу (`npc/mu`), бой
 - s28.text.027: Какаши Хатакэ (`npc/kakashi`), Ооноки (`npc/onoki`), ay (`npc/ay`), линия `zetsu_war_losses`, линия `edo_mu_front`
 - s28.text.026: Какаши Хатакэ (`npc/kakashi`), Шиноби подразделения запечатывания (`npc/sealing_specialist_s28`), вещь `zabuza_edo_talisman_s28`, вещь `haku_edo_talisman_s28`
 - s28.text.025: Какаши Хатакэ (`npc/kakashi`), Шиноби подразделения запечатывания (`npc/sealing_specialist_s28`), вещь `zabuza_edo_talisman_s28`, вещь `haku_edo_talisman_s28`, линия `edo_countermeasure`, бой
@@ -60,4 +61,3 @@
 - s27.text.033: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
 - s27.text.032: Эй (`npc/ei`), Конан (`npc/konan`), вещь `konan_hiraishin_coin_s27`, поправки игрока: 1
 - s27.text.031: Конан (`npc/konan`), Эй (`npc/ei`), поправки игрока: 1
-- s27.text.030: Конан (`npc/konan`), Эй (`npc/ei`), вещь `konan_hiraishin_coin_s27`, поправки игрока: 1
