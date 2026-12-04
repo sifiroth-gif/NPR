@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s26.text.120",
+  "cursor": "s26.text.121",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -648,8 +648,7 @@
     "belyy_dzetsu": {
       "aliases": [
         "belyy dzetsu",
-        "Белый Дзэцу",
-        "belyy_dzetsu"
+        "Белый Дзэцу"
       ],
       "facts": [],
       "id": "belyy_dzetsu",
@@ -694,24 +693,23 @@
         }
       ],
       "sources": [
-        "recovery/cast/belyy_dzetsu.json",
-        "s26.text.120"
+        "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s26.text.120:0": {
+    "canon:s26.text.121:0": {
       "aliases": [
-        "canon:s26.text.120:0",
-        "s26.120: Шаг в бездну по старой фотографии Горного кладбища успешен. Шики лично обнаружил подземных белых Дзэцу, ближайшую камеру с десятками неподвижных тел и дальний мощный источ"
+        "canon:s26.text.121:0",
+        "s26.121: Шики лично скрытно наблюдал тысячи белых Дзэцу в комплексе Горного кладбища, девятиглазую статую с корнеподобными образованиями и мощной чакрой, присутствие Обито и Кабуто"
       ],
       "facts": [],
-      "id": "canon:s26.text.120:0",
+      "id": "canon:s26.text.121:0",
       "kind": "canon",
-      "label": "s26.120: Шаг в бездну по старой фотографии Горного кладбища успешен. Шики лично обнаружил подземных белых Дзэцу, ближайшую камеру с десятками неподвижных тел и дальний мощный источ",
+      "label": "s26.121: Шики лично скрытно наблюдал тысячи белых Дзэцу в комплексе Горного кладбища, девятиглазую статую с корнеподобными образованиями и мощной чакрой, присутствие Обито и Кабуто",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s26.text.120"
+        "s26.text.121"
       ]
     },
     "captive_guard": {
@@ -4207,7 +4205,7 @@
       "id": "kabuto",
       "kind": "npc",
       "label": "Кабуто Якуши",
-      "mention_count": 119,
+      "mention_count": 120,
       "mentions": [
         {
           "at": "0001-07-01T14:18:00",
@@ -4215,13 +4213,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.011"
-        },
-        {
-          "at": "0010-05-12T20:53:00",
-          "excerpt": ", но естественное восстановление уже возобновилось. Дверь открылась. Вошёл Кабуто, держа медицинский журнал. **Кабуто Якуши:** — С возвращением, Шики-сан. Он остановился возле койки. **Кабуто Якуши:** — Орочимару-сама жив. За прошедшие часы никаких признаков п",
-          "source": "archive/session-017-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s17.text.081"
         },
         {
           "at": "0010-07-11T13:20:00",
@@ -4236,6 +4227,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.115"
+        },
+        {
+          "at": "0011-02-15T13:18:00",
+          "excerpt": "о правому Шарингану и неоднородной структуре тела. Обито. Второго — по лицу, очкам и знакомой организации чакры. Кабуто Якуши. Его тело претерпело заметные изменения со времени последних встреч: присутствовали выраженные змеиные особенности и признаки освоения",
+          "source": "archive/session-026-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s26.text.121"
         }
       ],
       "projections": [
@@ -7942,8 +7940,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/onoki.json",
-        "s26.text.120"
+        "recovery/cast/onoki.json"
       ]
     },
     "orderly": {
@@ -24674,6 +24671,24 @@
         "s15.text.122"
       ]
     },
+    "place:e9392331780491ee": {
+      "aliases": [
+        "place:e9392331780491ee",
+        "Горное кладбище, поверхность над центральной частью убежища",
+        "Горное кладбище",
+        "поверхность над центральной частью убежища"
+      ],
+      "facts": [],
+      "id": "place:e9392331780491ee",
+      "kind": "place",
+      "label": "Горное кладбище, поверхность над центральной частью убежища",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s26.text.121"
+      ]
+    },
     "place:e98c8605d584c4e9": {
       "aliases": [
         "place:e98c8605d584c4e9",
@@ -31704,5 +31719,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 2961
+  "source_turns_indexed": 2962
 }
