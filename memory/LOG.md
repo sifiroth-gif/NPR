@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s26.text.099: Белый Дзэцу (`npc/belyy_dzetsu`)
+- s26.text.098: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.097: Мугами Карин (`npc/karin`), Белый Дзэцу (`npc/belyy_dzetsu`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.096: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
 - s26.text.095: Белый Дзэцу (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), cloud_lab_assistant_2 (`npc/cloud_lab_assistant_2`)
@@ -60,5 +62,3 @@
 - s26.text.042: Такаги Рэн (`npc/takagi_ren`), Мугами Карин (`npc/karin`)
 - s26.text.041: Мугами Карин (`npc/karin`), Такаги Рэн (`npc/takagi_ren`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), поправки игрока: 1
 - s26.text.040: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`)
-- s26.text.039: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), вещь `karin_family_visit_sweets_s26`
-- s26.text.038: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `cloud_guest_return_mark_s26`, вещь `cash_1184`
