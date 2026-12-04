@@ -46,6 +46,7 @@
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
+- Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
@@ -58,7 +59,6 @@
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
-- Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 14 ход(ов), s28–s28
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
@@ -238,6 +238,7 @@
 - Рьючидо, Зал неподвижной воды · `places/ryuchido-zal-nepodvizhnoy-vody` · 2 ход(ов), s10–s10
 - Рьючидо, зал первого испытания · `places/ryuchido-zal-pervogo-ispytaniya` · 2 ход(ов), s10–s10
 - Седьмой колодец, двор комплекса Кэйсин перед приёмным архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-priemnym-arkhivo` · 2 ход(ов), s09–s09
+- Севернее Горного кладбища, подземные галереи · `places/severnee-gornogo-kladbishcha-podzemnye-galerei` · 2 ход(ов), s28–s28
 - Старая переправа, северная граница Страны Травы · `places/staraya-pereprava-severnaya-granitsa-strany-travy` · 2 ход(ов), s11–s11
 - Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09

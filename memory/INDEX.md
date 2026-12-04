@@ -1,23 +1,23 @@
-# Карта мира NPR · на ходе `s28.text.057`
+# Карта мира NPR · на ходе `s28.text.061`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (480) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (481) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (338)
-- Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara` · в сцене
-- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
+- Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto` · в сцене
+- Манда —  · `npc/manda` · в сцене
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
+- Ооноки — Руководитель Ивагакуре · `npc/onoki`
+- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
+- Эй — Руководитель Кумогакуре · `npc/ei`
+- Мадара Учиха (Мадара) — Длинные чёрные волосы, багровые пластинчатые доспехи, трещи… · `npc/madara`
 - mei —  · `npc/mei`
 - Гаара — генин, участник (на 1283, экзамен) · `npc/gaara`
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
 - Муу —  · `npc/mu`
-- Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
-- Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
-- Эй — Руководитель Кумогакуре · `npc/ei`
-- Манда —  · `npc/manda`
 - Змеиная посланница Манды —  · `npc/manda_messenger_s28`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - ay —  · `npc/ay`
@@ -358,9 +358,9 @@
 - `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
 - `manda_wager` — s28.043: Манда доставил Шики к полости, из которой тот непосредственн… · `threads/manda_wager`
 - `kabuto_location` — s28.045: разговор с Кабуто продолжается. Он лично назвал мотивы сотру… · `threads/kabuto_location`
-- `kabuto_identity` — s28.053: Шики передал Кабуто личный коммуникатор и направил его к Ман… · `threads/kabuto_identity`
-- `madara_deployment` — s28.057: по напоминанию игрока учитывается приоритет самостоятельного… · `threads/madara_deployment`
-- `susanoo_active` — s28.057: компактное завершённое Сусаноо активно, постоянная аура отча… · `threads/susanoo_active`
+- `kabuto_identity` — s28.061: Кабуто вернул личный коммуникатор Шики и подтвердил утрату к… · `threads/kabuto_identity`
+- `madara_deployment` — s28.061: Шики передал предупреждение о самостоятельном Мадаре с Ринне… · `threads/madara_deployment`
+- `susanoo_active` — s28.060: Шики деактивировал завершённое Сусаноо; аура отчаяния и все … · `threads/susanoo_active`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
