@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s27.text.007: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
+- s27.text.006: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
 - s27.text.005: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`)
 - s27.text.004: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
 - s27.text.003: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), поправки игрока: 2
@@ -60,5 +62,3 @@
 - s26.text.105: Белый Дзэцу (`npc/belyy_dzetsu`), поправки игрока: 1
 - s26.text.104: Белый Дзэцу (`npc/belyy_dzetsu`)
 - s26.text.103: Белый Дзэцу (`npc/belyy_dzetsu`)
-- s26.text.102: Белый Дзэцу (`npc/belyy_dzetsu`), бой, поправки игрока: 1
-- s26.text.101: Белый Дзэцу (`npc/belyy_dzetsu`)
