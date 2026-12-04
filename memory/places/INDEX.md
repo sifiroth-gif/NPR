@@ -82,6 +82,7 @@
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
 - Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 10 ход(ов), s22–s22
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
+- Конохагакурэ, центральный госпиталь · `places/konokhagakure-tsentralnyy-gospital` · 9 ход(ов), s28–s29
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
@@ -91,7 +92,6 @@
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
-- Конохагакурэ, центральный госпиталь · `places/konokhagakure-tsentralnyy-gospital` · 8 ход(ов), s28–s29
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
 - Северная дорога к Стране Молнии, заброшенное придорожное святилище · `places/severnaya-doroga-k-strane-molnii-zabroshennoe-pridorozhnoe-s` · 8 ход(ов), s25–s25
