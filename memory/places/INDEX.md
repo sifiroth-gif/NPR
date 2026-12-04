@@ -125,6 +125,7 @@
 - Кусагакуре, западный шлюз · `places/kusagakure-zapadnyy-shlyuz` · 6 ход(ов), s11–s11
 - Рьючидо, галерея последней линьки · `places/ryuchido-galereya-posledney-linki` · 6 ход(ов), s14–s14
 - Страна Огня, старая лесная дорога к центральным провинциям · `places/strana-ognya-staraya-lesnaya-doroga-k-tsentralnym-provintsiy` · 6 ход(ов), s15–s15
+- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 6 ход(ов), s28–s28
 - Страна Рек, каменный уступ над рекой · `places/strana-rek-kamennyy-ustup-nad-rekoy` · 6 ход(ов), s11–s12
 - Страна Травы, восточный торговый тракт к Стране Огня · `places/strana-travy-vostochnyy-torgovyy-trakt-k-strane-ognya` · 6 ход(ов), s15–s15
 - Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 6 ход(ов), s25–s25
@@ -143,7 +144,6 @@
 - Страна Камня, старая гранитная каменоломня · `places/strana-kamnya-staraya-granitnaya-kamenolomnya` · 5 ход(ов), s21–s21
 - Страна Огня, Храм Огня · `places/strana-ognya-khram-ognya` · 5 ход(ов), s15–s15
 - Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 5 ход(ов), s23–s23
-- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 5 ход(ов), s28–s28
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
@@ -420,6 +420,7 @@
 - Страна Рек, лес перед пограничным постом Страны Огня · `places/strana-rek-les-pered-pogranichnym-postom-strany-ognya` · 1 ход(ов), s25–s25
 - Страна Рек, лесная дорога от северного святилища · `places/strana-rek-lesnaya-doroga-ot-severnogo-svyatilishcha` · 1 ход(ов), s15–s15
 - Страна Рек, нижний каменный уступ у реки · `places/strana-rek-nizhniy-kamennyy-ustup-u-reki` · 1 ход(ов), s11–s11
+- Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 1 ход(ов), s28–s28
 - Страна Рек, пещера убежища Акацуки · `places/strana-rek-peshchera-ubezhishcha-akatsuki` · 1 ход(ов), s11–s11
 - Страна Рек, подземное убежище Шики в южных известняковых горах · `places/strana-rek-podzemnoe-ubezhishche-shiki-v-yuzhnykh-izvestnyak` · 1 ход(ов), s20–s20
 - Страна Рек, северные предгорья · `places/strana-rek-severnye-predgorya` · 1 ход(ов), s25–s25

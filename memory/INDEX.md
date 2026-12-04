@@ -1,9 +1,9 @@
-# Карта мира NPR · на ходе `s28.text.108`
+# Карта мира NPR · на ходе `s28.text.110`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (494) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (495) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (339)
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin` · в сцене
@@ -356,12 +356,12 @@
 - `susanoo_active` — После Вырождения и восстановления человеческой формы покров не активе… · `threads/susanoo_active`
 - `return_nagato_yahiko` — Конан подтвердила по связи 02.03 сохранность обоих тел и глаз Нагато.… · `threads/return_nagato_yahiko`
 - `shiki_postwar_recovery` — Заключение передано, ритм заметно улучшился; рекомендованы несколько … · `threads/shiki_postwar_recovery`
-- `shiki_otherworld_call` — Новый зов s28.108: тот же знакомый по прежним видениям облик в незнак… · `threads/shiki_otherworld_call`
+- `shiki_otherworld_call` — Шики прямо отложил исследование повторившегося зова, предпочёл время … · `threads/shiki_otherworld_call`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (227)
+## Вещи (228)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -484,6 +484,7 @@
 - `mu_edo_talisman_s28` · `items/mu_edo_talisman_s28`
 - `mugami_family_album` · `items/mugami_family_album`
 - `mugami_family_ring` · `items/mugami_family_ring`
+- `mugami_home_key_shiki` · `items/mugami_home_key_shiki`
 - `mugami_tea_gift_s15` · `items/mugami_tea_gift_s15`
 - `mugami_wedding_photos_s26` · `items/mugami_wedding_photos_s26`
 - `myoboku_rikudo_legend_book` · `items/myoboku_rikudo_legend_book`
