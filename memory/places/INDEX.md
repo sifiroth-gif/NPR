@@ -83,6 +83,7 @@
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
 - Кусагакуре, задний двор кабинета Кирисавы Сэйны · `places/kusagakure-zadniy-dvor-kabineta-kirisavy-seyny` · 9 ход(ов), s05–s05
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
+- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 9 ход(ов), s28–s28
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
@@ -90,7 +91,6 @@
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
 - Северная дорога к Стране Молнии, заброшенное придорожное святилище · `places/severnaya-doroga-k-strane-molnii-zabroshennoe-pridorozhnoe-s` · 8 ход(ов), s25–s25
-- Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 8 ход(ов), s28–s28
 - Страна Огня, северо-восточные предгорья · `places/strana-ognya-severo-vostochnye-predgorya` · 8 ход(ов), s25–s25
 - Сунагакуре, центральный госпиталь · `places/sunagakure-tsentralnyy-gospital` · 8 ход(ов), s11–s11
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23

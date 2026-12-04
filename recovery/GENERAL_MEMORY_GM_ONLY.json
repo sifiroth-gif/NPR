@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.020",
+  "cursor": "s28.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1553,8 +1553,7 @@
     "edo_armored_s26": {
       "aliases": [
         "edo armored s26",
-        "Воскрешённый мужчина в старых доспехах",
-        "edo_armored_s26"
+        "Воскрешённый мужчина в старых доспехах"
       ],
       "facts": [],
       "id": "edo_armored_s26",
@@ -1569,8 +1568,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/edo_armored_s26.json",
-        "s28.text.020"
+        "recovery/cast/edo_armored_s26.json"
       ]
     },
     "ei": {
@@ -2803,7 +2801,7 @@
       "id": "haku",
       "kind": "npc",
       "label": "Хаку",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0006-09-19T07:23:00",
@@ -2811,13 +2809,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.068"
-        },
-        {
-          "at": "0011-03-01T06:18:23",
-          "excerpt": "би **Мугами Шики:** — Эй, Кабуто, даже познакомиться не дашь с человеком, чьи гены во мне. Неучтиво. Хаку замер. **Хаку:** — Мои… гены? **Момочи Забуза:** — Что ты сделал с его телом?! Ответа не последовало. **Шуншин: Нулевая ступень.** Шики оказался перед вос",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.018"
         },
         {
           "at": "0011-03-01T06:18:27",
@@ -2832,21 +2823,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.020"
+        },
+        {
+          "at": "0011-03-01T06:18:36",
+          "excerpt": "спехов. Усиленные сендзюцу рефлексы позволяли отслеживать движение мечника ещё до начала самого удара. Хаку выпустил очередной рой ледяных сенбонов. На границе поглощающего контура их чакровая структура распалась. Лёд рассыпался, а освобождённая энергия начала",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.020",
-          "state": "Назвал услышанное от Кабуто имя Гари, спрашивает о происхождении генетического материала, под принуждением атакует сенбонами."
+          "seen": "s28.text.021",
+          "state": "Сенбоны поглощены Прета, переместился из разрушающегося зеркала; предупредил Забузу."
         },
         {
-          "state": "Назвал услышанное от Кабуто имя Гари, спрашивает о происхождении генетического материала, под принуждением атакует сенбонами."
+          "state": "Сенбоны поглощены Прета, переместился из разрушающегося зеркала; предупредил Забузу."
         }
       ],
       "sources": [
         "recovery/cast/haku.json",
         "recovery/HOT.json",
-        "s28.text.020"
+        "s28.text.021"
       ]
     },
     "haru": {
@@ -22993,14 +22991,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.020",
+        "s28.text.021",
         "s28.text.013",
         "s28.text.014",
         "s28.text.015",
         "s28.text.016",
         "s28.text.017",
         "s28.text.018",
-        "s28.text.019"
+        "s28.text.019",
+        "s28.text.020"
       ]
     },
     "place:cf3bca1825511ed5": {
@@ -31648,7 +31647,7 @@
       "id": "zabuza",
       "kind": "npc",
       "label": "Момочи Забуза",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0011-03-01T06:18:17",
@@ -31656,13 +31655,6 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.016"
-        },
-        {
-          "at": "0011-03-01T06:18:23",
-          "excerpt": "же познакомиться не дашь с человеком, чьи гены во мне. Неучтиво. Хаку замер. **Хаку:** — Мои… гены? **Момочи Забуза:** — Что ты сделал с его телом?! Ответа не последовало. **Шуншин: Нулевая ступень.** Шики оказался перед воскрешённым в старых доспехах. Тот едв",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.018"
         },
         {
           "at": "0011-03-01T06:18:27",
@@ -31677,21 +31669,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.020"
+        },
+        {
+          "at": "0011-03-01T06:18:36",
+          "excerpt": "в чакропроводящую систему Шики. Забуза сменил тактику. Отступив на несколько метров, он сложил печати. **Момочи Забуза:** — Суйтон: Водяная пуля! Водяной снаряд потерял форму при столкновении с поглощающим полем. Часть воды пролилась на землю, но поддерживавша",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.020",
-          "state": "Ударил по покрову мечом, отдёрнул его; предупреждает Хаку избегать касания."
+          "seen": "s28.text.021",
+          "state": "Промахнулся мечом, водяная пуля поглощена. Стоит в 4 м, выразил отвращение к роли чужого оружия."
         },
         {
-          "state": "Ударил по покрову мечом, отдёрнул его; предупреждает Хаку избегать касания."
+          "state": "Промахнулся мечом, водяная пуля поглощена. Стоит в 4 м, выразил отвращение к роли чужого оружия."
         }
       ],
       "sources": [
         "recovery/cast/zabuza.json",
         "recovery/HOT.json",
-        "s28.text.020"
+        "s28.text.021"
       ]
     },
     "zetsu_graveyard_photo_s26": {
@@ -32113,5 +32112,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3072
+  "source_turns_indexed": 3073
 }
