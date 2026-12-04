@@ -224,6 +224,7 @@
 - Конохагакуре, Тренировочный полигон за восточной оградой госпиталя · `places/konokhagakure-trenirovochnyy-poligon-za-vostochnoy-ogradoy-g` · 2 ход(ов), s01–s01
 - Конохагакуре, учебный павильон закрытого полигона · `places/konokhagakure-uchebnyy-pavilon-zakrytogo-poligona` · 2 ход(ов), s17–s17
 - Конохагакуре, улица Красных клёнов · `places/konokhagakure-ulitsa-krasnykh-klenov` · 2 ход(ов), s01–s01
+- Конохагакурэ, западные ворота · `places/konokhagakure-zapadnye-vorota` · 2 ход(ов), s28–s28
 - Конохагакуре, западный квартал · `places/konokhagakure-zapadnyy-kvartal` · 2 ход(ов), s15–s15
 - Конохагакуре, Западный медицинский переход · `places/konokhagakure-zapadnyy-meditsinskiy-perekhod` · 2 ход(ов), s02–s02
 - Кумогакуре, главные ворота · `places/kumogakure-glavnye-vorota` · 2 ход(ов), s25–s25
@@ -321,7 +322,6 @@
 - Конохагакуре, Временная резиденция делегации Кусагакуре · `places/konokhagakure-vremennaya-rezidentsiya-delegatsii-kusagakure` · 1 ход(ов), s02–s02
 - Конохагакуре, южные ворота · `places/konokhagakure-yuzhnye-vorota` · 1 ход(ов), s15–s15
 - Конохагакуре, Западное медицинское крыло главной арены · `places/konokhagakure-zapadnoe-meditsinskoe-krylo-glavnoy-areny` · 1 ход(ов), s02–s02
-- Конохагакурэ, западные ворота · `places/konokhagakure-zapadnye-vorota` · 1 ход(ов), s28–s28
 - Конохагакуре, жилой квартал неподалёку от родительского дома · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-roditelskogo-doma` · 1 ход(ов), s19–s19
 - Кумогакуре, штаб объединённых сил шиноби · `places/kumogakure-shtab-obedinennykh-sil-shinobi` · 1 ход(ов), s28–s28
 - Кумогакуре, заведение общественного питания · `places/kumogakure-zavedenie-obshchestvennogo-pitaniya` · 1 ход(ов), s26–s26
