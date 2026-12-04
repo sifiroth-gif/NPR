@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.040`
+# Карта мира NPR · на ходе `s28.text.042`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,7 +7,8 @@
 
 ## Персонажи (337)
 - Змеиная посланница Манды —  · `npc/manda_messenger_s28` · в сцене
-- Манда —  · `npc/manda`
+- Манда —  · `npc/manda` · в сцене
+- Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Муу —  · `npc/mu`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - ay —  · `npc/ay`
@@ -102,7 +103,6 @@
 - Хару — генин Конохи, товарищ Такэру и раненого Кэйдзи на втором этапе экзамена · `npc/haru`
 - Неизвестный — Мужчина около 45 лет, короткие чёрные волосы с проседью, ру… · `npc/kiri_guest_visitor`
 - Хисато — Взрослый шиноби Листа, нёс Маю на спине. · `npc/fire_road_hisato`
-- Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Старая змея святилища — Старая змея с потускневшей чешуёй. · `npc/river_shrine_elder_snake_s16`
 - Акамару — ниндзюкэн, напарник Кибы (на 1283, экзамен) · `npc/akamaru`
 - Пэйн — Рыжеволосый мужчина с лицом Яхико, Риннеганом, металлически… · `npc/pain`
@@ -354,8 +354,8 @@
 - `eye_hiraishin_range` — s28.029: впервые успешно выполнен глазной переход на расстояние поряд… · `threads/eye_hiraishin_range`
 - `obsidian_combat` — s28.029: впервые боевое применение Обсидианового склепа под названием… · `threads/obsidian_combat`
 - `mu_visibility` — s28.031: прямая поправка игрока и подтверждённое наблюдение при сближ… · `threads/mu_visibility`
-- `mu_alliance` — s28.040: Муу добровольно присоединился к подразделениям Камня; Ооноки… · `threads/mu_alliance`
-- `manda_wager` — s28.040: единственная просьба — найти Кабуто Якуши. Манда принял и от… · `threads/manda_wager`
+- `mu_alliance` — s28.041: донесение по связи подтверждает содействие автономного Муу в… · `threads/mu_alliance`
+- `manda_wager` — s28.042: Манда призван повторно после подтверждения местонахождения К… · `threads/manda_wager`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`

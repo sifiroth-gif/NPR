@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.042: Манда (`npc/manda`), Змеиная посланница Манды (`npc/manda_messenger_s28`), линия `manda_wager`
+- s28.text.041: Змеиная посланница Манды (`npc/manda_messenger_s28`), Манда (`npc/manda`), Муу (`npc/mu`), линия `manda_wager`, линия `mu_alliance`
 - s28.text.040: Манда (`npc/manda`), Змеиная посланница Манды (`npc/manda_messenger_s28`), Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `manda_wager`, линия `mu_alliance`
 - s28.text.039: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `manda_wager`
 - s28.text.038: Манда (`npc/manda`), Ооноки (`npc/onoki`), линия `manda_wager`, бой
@@ -59,5 +61,3 @@
 - s27.text.047: Эй (`npc/ei`), Конан (`npc/konan`), поправки игрока: 1
 - s27.text.046: Эй (`npc/ei`), Мугами Карин (`npc/karin`), Конан (`npc/konan`)
 - s27.text.045: Мугами Карин (`npc/karin`), Эй (`npc/ei`), Конан (`npc/konan`), поправки игрока: 1
-- s27.text.044: поправки игрока: 1
-- s27.text.043: Эй (`npc/ei`), Конан (`npc/konan`), Мугами Карин (`npc/karin`), вещь `nagato_body_s27`, вещь `yahiko_body_s27`, поправки игрока: 1
