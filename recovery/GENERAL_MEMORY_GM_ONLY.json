@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.141",
+  "cursor": "s29.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -714,22 +714,6 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s28.text.141:0": {
-      "aliases": [
-        "canon:s28.text.141:0",
-        "s28.141: Обито добровольно принял предупреждённый Шики риск отката или утраты глазного додзюцу при восстановлении тела и глаз. Согласие документировано Цунадэ. Глаз Какаши остаётся"
-      ],
-      "facts": [],
-      "id": "canon:s28.text.141:0",
-      "kind": "canon",
-      "label": "s28.141: Обито добровольно принял предупреждённый Шики риск отката или утраты глазного додзюцу при восстановлении тела и глаз. Согласие документировано Цунадэ. Глаз Какаши остаётся",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s28.text.141"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -830,8 +814,7 @@
     "chelovek_v_maske": {
       "aliases": [
         "chelovek v maske",
-        "Человек в маске",
-        "chelovek_v_maske"
+        "Человек в маске"
       ],
       "facts": [],
       "id": "chelovek_v_maske",
@@ -870,7 +853,7 @@
       ],
       "projections": [
         {
-          "seen": "s28.text.141",
+          "seen": "s29.text.001",
           "state": "После предупреждения Шики о риске отката Шарингана добровольно согласился на полное восстановление тела и глаз, даже если больше не сможет использовать Шаринган. Глаз Какаши остаётся у Какаши."
         },
         {
@@ -879,8 +862,7 @@
       ],
       "sources": [
         "recovery/cast/chelovek_v_maske.json",
-        "recovery/HOT.json",
-        "s28.text.141"
+        "recovery/HOT.json"
       ]
     },
     "chiriku": {
@@ -4224,7 +4206,7 @@
       ],
       "projections": [
         {
-          "seen": "s28.text.141",
+          "seen": "s29.text.001",
           "state": "Услышал предупреждение о риске отката додзюцу, предложил контролировать зрительные нервы и глазные чакропроводящие пути."
         },
         {
@@ -4233,8 +4215,7 @@
       ],
       "sources": [
         "recovery/cast/kabuto.json",
-        "recovery/HOT.json",
-        "s28.text.141"
+        "recovery/HOT.json"
       ]
     },
     "kadziura_satoru": {
@@ -7975,13 +7956,14 @@
     "obito_uchikha": {
       "aliases": [
         "obito uchikha",
-        "Обито Учиха"
+        "Обито Учиха",
+        "obito_uchikha"
       ],
       "facts": [],
       "id": "obito_uchikha",
       "kind": "npc",
       "label": "Обито Учиха",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0011-02-17T19:27:00",
@@ -7989,13 +7971,6 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.019"
-        },
-        {
-          "at": "0013-03-11T17:26:00",
-          "excerpt": "яли существенные различия в строении и циркуляции чакры. Обито посмотрел на сопровождавшего его шиноби. **Обито Учиха:** — Я ведь могу принимать медицинскую помощь? **Шиноби:** — Разумеется. Но о восстановлении додзюцу я должен уведомить Хокагэ. Он достал комм",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.139"
         },
         {
           "at": "0013-03-11T17:49:00",
@@ -8010,20 +7985,30 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.141"
+        },
+        {
+          "at": "0013-03-11T17:51:00",
+          "excerpt": "вающей усмешки. Затем взглянул на собственную правую ладонь, медленно согнул пальцы и снова распрямил их. **Обито Учиха:** — Знаешь, когда меня восстанавливали в прошлый раз, моего согласия никто не спрашивал. Он произнёс это негромко, почти буднично. Однако р",
+          "source": "archive/session-029-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s29.text.001"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s28.text.141"
+          "seen": "s29.text.001",
+          "state": "Добровольное согласие сохраняется; просит подтвердить право остановить процедуру."
         },
         {
-          "role": "по подписи в сцене"
+          "role": "по подписи в сцене",
+          "state": "Добровольное согласие сохраняется; просит подтвердить право остановить процедуру."
         }
       ],
       "sources": [
         "recovery/cast/obito_uchikha.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s29.text.001"
       ]
     },
     "onoki": {
@@ -12959,8 +12944,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.141",
-        "s28.text.140"
+        "s29.text.001",
+        "s28.text.140",
+        "s28.text.141"
       ]
     },
     "place:417265e73653a9ec": {
@@ -31930,7 +31916,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 263,
+      "mention_count": 264,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -31938,13 +31924,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0013-03-11T17:25:00",
-          "excerpt": "лась перевязка. Медик забрал историю болезни и попрощался с Шики, пообещав сообщить о решении комиссии. Цунадэ, закончив обход, подошла к выходу. **Цунадэ:** — Знаешь, два года назад я бы не поверила, что смогу спокойно доверить ему пациентов. Но работает он д",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.138"
         },
         {
           "at": "0013-03-11T17:49:00",
@@ -31959,11 +31938,18 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.141"
+        },
+        {
+          "at": "0013-03-11T17:51:00",
+          "excerpt": "над его плечом. Он придвинул стул к изголовью кушетки, оставив достаточно пространства для работы Шики. Цунадэ закончила запись в медицинской карте и положила ручку поперёк страницы. **Цунадэ:** — Согласие получено. Но прежде чем начнёшь, объясни мне, за каким",
+          "source": "archive/session-029-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s29.text.001"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.141",
+          "seen": "s29.text.001",
           "state": "Внесла добровольное согласие Обито с принятием риска в медицинскую документацию; обеспечивает контроль сердца."
         },
         {
@@ -31972,8 +31958,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s28.text.141"
+        "recovery/HOT.json"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -33158,5 +33143,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3192
+  "source_turns_indexed": 3193
 }
