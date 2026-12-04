@@ -5,13 +5,14 @@
     "karin_return_coin_s25",
     "mugami_home_key_shiki"
   ],
-  "cursor": "s28.text.112",
+  "cursor": "s28.text.113",
   "focus_byte_limit": 6600,
   "focus_bytes": 1754,
-  "index_entities": 1293,
-  "index_source_records": 3164,
-  "indexed_cursor": "s28.text.112",
+  "index_entities": 1294,
+  "index_source_records": 3165,
+  "indexed_cursor": "s28.text.113",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 56,
     "npc": 305,
@@ -25,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s28.text.113:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -531,9 +538,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 84,
-  "self_query_at_5": 84,
-  "self_query_count": 84,
+  "self_query_at_1": 85,
+  "self_query_at_5": 85,
+  "self_query_count": 85,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
