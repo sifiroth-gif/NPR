@@ -1,4 +1,4 @@
-# Кабуто Якуши · разговоры с Шики (167 ходов)
+# Кабуто Якуши · разговоры с Шики (168 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -12,4 +12,4 @@
 - s17: 15 ходов, s17.text.071–s17.text.097 → `memory/npc/kabuto.talk.s17.md`
 - s26: 5 ходов, s26.text.122–s26.text.127 → `memory/npc/kabuto.talk.s26.md`
 - s28: 22 ходов, s28.text.044–s28.text.141 → `memory/npc/kabuto.talk.s28.md`
-- s29: 3 ходов, s29.text.002–s29.text.005 → `memory/npc/kabuto.talk.s29.md`
+- s29: 4 ходов, s29.text.002–s29.text.006 → `memory/npc/kabuto.talk.s29.md`
