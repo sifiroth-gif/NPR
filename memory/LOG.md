@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s29.text.002: Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Обито Учиха (`npc/obito_uchikha`)
 - s29.text.001: Обито Учиха (`npc/obito_uchikha`)
 - s28.text.141: Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
 - s28.text.140: Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Какаши Хатакэ (`npc/kakashi`)
@@ -61,4 +62,3 @@
 - s28.text.086: Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
 - s28.text.085: Конан (`npc/konan`), Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), линия `obito_intercept_s28`
 - s28.text.084: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), линия `obito_intercept_s28`
-- s28.text.083: Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), линия `obito_intercept_s28`
