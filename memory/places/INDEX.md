@@ -32,6 +32,7 @@
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 21 ход(ов), s20–s23
+- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 20 ход(ов), s27–s28
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Страна Рек, Седьмой колодец · `places/strana-rek-sedmoy-kolodets` · 20 ход(ов), s10–s10
@@ -40,7 +41,6 @@
 - Страна Огня, Долина Завершения · `places/strana-ognya-dolina-zaversheniya` · 19 ход(ов), s09–s10
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
-- Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 18 ход(ов), s27–s28
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 18 ход(ов), s05–s15
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
