@@ -461,6 +461,7 @@
 - Внутреннее пространство Наруто у ворот Девятихвостого · `places/vnutrennee-prostranstvo-naruto-u-vorot-devyatikhvostogo` · 1 ход(ов), s12–s12
 - Внутреннее пространство печати Наруто, у ворот Девятихвостого · `places/vnutrennee-prostranstvo-pechati-naruto-u-vorot-devyatikhvost` · 1 ход(ов), s12–s12
 - Внутреннее пространство печати Наруто, внешнее время неподвижно · `places/vnutrennee-prostranstvo-pechati-naruto-vneshnee-vremya-nepod` · 1 ход(ов), s12–s12
+- Внутренний мир Шики в добровольном гендзюцу, физически дом на Черепашьем острове · `places/vnutrenniy-mir-shiki-v-dobrovolnom-gendzyutsu-fizicheski-dom` · 1 ход(ов), s27–s27
 - Восточная седловина у речных ущелий, северо-восточный тракт Страны Ветра · `places/vostochnaya-sedlovina-u-rechnykh-ushcheliy-severo-vostochnyy` · 1 ход(ов), s11–s11
 - Восточное побережье Страны Огня, выход из охраняемого дома у пристани · `places/vostochnoe-poberezhe-strany-ognya-vykhod-iz-okhranyaemogo-do` · 1 ход(ов), s23–s23
 - Восточный госпиталь, Тренировочный полигон · `places/vostochnyy-gospital-trenirovochnyy-poligon` · 1 ход(ов), s01–s01
