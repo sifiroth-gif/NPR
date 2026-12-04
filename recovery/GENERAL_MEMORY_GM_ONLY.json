@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.055",
+  "cursor": "s28.text.056",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6328,7 +6328,7 @@
       "id": "madara",
       "kind": "npc",
       "label": "Мадара Учиха",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-06-09T09:07:00",
@@ -6336,13 +6336,6 @@
           "source": "archive/session-022-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s22.text.014"
-        },
-        {
-          "at": "0011-03-01T14:46:30",
-          "excerpt": "занная с его телом белая змея. Мадара не стал препятствовать его уходу. **Мугами Шики:** — Мугами Шики. **Мадара Учиха:** — Мугами? Не припоминаю такого клана. Он скрестил руки на груди. Его взгляд задержался на Сангэнгане, затем переместился на рукоять Суми. ",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.053"
         },
         {
           "at": "0011-03-01T14:46:35",
@@ -6357,21 +6350,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.055"
+        },
+        {
+          "at": "0011-03-01T14:46:37",
+          "excerpt": "лкие фрагменты воскрешённого тела возвращались на прежнее место, постепенно закрывая образовавшуюся рану. **Мадара Учиха:** — Хирайшин без метки? Тобирама был бы заинтригован. Он повернулся к Шики. Сангэнган позволял различить перестройку чакровой оболочки: во",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.056"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.055",
-          "state": "Применил Баншо Тэнин одновременно с Шики, удивился встречной технике, переключился на формирование скелетной руки Сусаноо."
+          "seen": "s28.text.056",
+          "state": "Удар Сусаноо промахнулся из-за глазного перехода Шики, получил рану спины, Эдо восстанавливает ткани. Наращивает Сусаноо и готовит Прету."
         },
         {
-          "state": "Применил Баншо Тэнин одновременно с Шики, удивился встречной технике, переключился на формирование скелетной руки Сусаноо."
+          "state": "Удар Сусаноо промахнулся из-за глазного перехода Шики, получил рану спины, Эдо восстанавливает ткани. Наращивает Сусаноо и готовит Прету."
         }
       ],
       "sources": [
         "recovery/cast/madara.json",
         "recovery/HOT.json",
-        "s28.text.055"
+        "s28.text.056"
       ]
     },
     "manda": {
@@ -15880,7 +15880,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s28.text.055",
+        "s28.text.056",
         "s28.text.044",
         "s28.text.045",
         "s28.text.046",
@@ -15891,7 +15891,8 @@
         "s28.text.051",
         "s28.text.052",
         "s28.text.053",
-        "s28.text.054"
+        "s28.text.054",
+        "s28.text.055"
       ]
     },
     "place:6a39e1c661d8256a": {
@@ -32653,5 +32654,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3107
+  "source_turns_indexed": 3108
 }

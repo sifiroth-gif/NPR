@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.056: Мадара Учиха (`npc/madara`), бой
 - s28.text.055: Мадара Учиха (`npc/madara`), бой
 - s28.text.054: Мадара Учиха (`npc/madara`), бой
 - s28.text.053: Кабуто Якуши (`npc/kabuto`), Мадара Учиха (`npc/madara`), вещь `shiki_communicator_s28`, линия `kabuto_identity`, линия `madara_deployment`
@@ -60,4 +61,3 @@
 - s27.text.061: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s27.text.060: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s27.text.059: Мугами Карин (`npc/karin`), поправки игрока: 1
-- s27.text.058: Мугами Карин (`npc/karin`), поправки игрока: 1
