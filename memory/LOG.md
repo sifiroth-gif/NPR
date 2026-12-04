@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.098: Человек в маске (`npc/chelovek_v_maske`), линия `return_nagato_yahiko`, план сюжета
 - s28.text.097: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Сота (`npc/belyy_dzetsu`), Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Кабуто Якуши (`npc/kabuto`), Наруто Узумаки (`npc/naruto`), Саскэ Учиха (`npc/saske_uchikha`), линия `obito_intercept_s28`, линия `madara_deployment`, линия `kabuto_identity`, линия `kabuto_location`, линия `edo_countermeasure`, линия `edo_mu_front`, линия `zetsu_war_losses`, линия `shiki_underground_career`, линия `shiki_confidentiality`, линия `susanoo_active`, план сюжета, поправки игрока: 2
 - s28.text.096: madara_uchikha (`npc/madara_uchikha`), Мадара Учиха (`npc/madara`), бой
 - s28.text.095: madara_uchikha (`npc/madara_uchikha`), бой
@@ -61,4 +62,3 @@
 - s28.text.041: Змеиная посланница Манды (`npc/manda_messenger_s28`), Манда (`npc/manda`), Муу (`npc/mu`), линия `manda_wager`, линия `mu_alliance`
 - s28.text.040: Манда (`npc/manda`), Змеиная посланница Манды (`npc/manda_messenger_s28`), Муу (`npc/mu`), Ооноки (`npc/onoki`), линия `manda_wager`, линия `mu_alliance`
 - s28.text.039: Манда (`npc/manda`), Ооноки (`npc/onoki`), Муу (`npc/mu`), линия `manda_wager`
-- s28.text.038: Манда (`npc/manda`), Ооноки (`npc/onoki`), линия `manda_wager`, бой

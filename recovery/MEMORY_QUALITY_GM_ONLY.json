@@ -1,20 +1,20 @@
 {
   "current_focus": [
-    "place:fa1b5970f831cfd3"
+    "place:fbabd4e08b64df6c",
+    "konan"
   ],
-  "cursor": "s28.text.097",
+  "cursor": "s28.text.098",
   "focus_byte_limit": 6600,
-  "focus_bytes": 562,
-  "index_entities": 1292,
-  "index_source_records": 3149,
-  "indexed_cursor": "s28.text.097",
+  "focus_bytes": 859,
+  "index_entities": 1283,
+  "index_source_records": 3150,
+  "indexed_cursor": "s28.text.098",
   "kinds": {
-    "canon": 2,
     "entity": 2,
     "item": 54,
     "npc": 305,
-    "place": 913,
-    "thread": 16
+    "place": 914,
+    "thread": 8
   },
   "missing_critical": [],
   "notes": [
@@ -23,18 +23,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s28.text.097:0",
-      "kind": "canon"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s28.text.097:1",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,18 +470,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:edo_countermeasure",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:edo_mu_front",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:eye_hiraishin_range",
       "kind": "thread"
     },
@@ -501,24 +477,6 @@
       "at_1": true,
       "at_5": true,
       "id": "thread:haku_legacy_promise",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:kabuto_identity",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:kabuto_location",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:madara_deployment",
       "kind": "thread"
     },
     {
@@ -542,25 +500,13 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:obito_intercept_s28",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "thread:obsidian_combat",
       "kind": "thread"
     },
     {
       "at_1": true,
       "at_5": true,
-      "id": "thread:shiki_confidentiality",
-      "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:shiki_underground_career",
+      "id": "thread:return_nagato_yahiko",
       "kind": "thread"
     },
     {
@@ -568,18 +514,12 @@
       "at_5": true,
       "id": "thread:susanoo_active",
       "kind": "thread"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:zetsu_war_losses",
-      "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 92,
-  "self_query_at_5": 92,
-  "self_query_count": 92,
+  "self_query_at_1": 82,
+  "self_query_at_5": 82,
+  "self_query_count": 82,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
