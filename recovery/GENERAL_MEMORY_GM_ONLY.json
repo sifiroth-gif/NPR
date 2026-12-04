@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s28.text.098",
+  "cursor": "s28.text.099",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -814,8 +814,7 @@
     "chelovek_v_maske": {
       "aliases": [
         "chelovek v maske",
-        "Человек в маске",
-        "chelovek_v_maske"
+        "Человек в маске"
       ],
       "facts": [],
       "id": "chelovek_v_maske",
@@ -859,8 +858,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chelovek_v_maske.json",
-        "s28.text.098"
+        "recovery/cast/chelovek_v_maske.json"
       ]
     },
     "chiriku": {
@@ -5662,7 +5660,7 @@
       "id": "konan",
       "kind": "npc",
       "label": "Конан",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0010-04-25T10:28:00",
@@ -5670,13 +5668,6 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.010"
-        },
-        {
-          "at": "0011-03-01T15:54:00",
-          "excerpt": "**Какаши Хатакэ:** — Я и не собирался его возвращать. Подарки не принято забирать обратно. Обито слабо усмехнулся. Конан тем временем сняла с плеча бумажную бабочку и развернула её на ладони. На тонком листе проступили несколько строк. Она прочитала сообщение,",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.088"
         },
         {
           "at": "0011-03-01T16:07:00",
@@ -5691,16 +5682,28 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.098"
+        },
+        {
+          "at": "0013-03-01T16:12:00",
+          "excerpt": "лась стая бумажных бабочек. Белые листы собрались под навесом, постепенно приобретая человеческие очертания. Конан. Её волосы стали немного длиннее. Вместо плаща Акацуки на ней была тёмно-синяя одежда с высоким воротником. Бумажный цветок по-прежнему украшал в",
+          "source": "archive/session-028-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s28.text.099"
         }
       ],
       "projections": [
         {
-          "seen": "s28.text.097",
-          "state": "За два года охрана Дождя восстановлена. Нагато и Яхико ещё не возвращены; о возвращении Шики не знает."
+          "seen": "s28.text.099",
+          "state": "Увидела вернувшегося Шики и два кокона у ворот. Вызвала подготовку закрытой смотровой, спросила о связи с Карин."
+        },
+        {
+          "state": "Увидела вернувшегося Шики и два кокона у ворот. Вызвала подготовку закрытой смотровой, спросила о связи с Карин."
         }
       ],
       "sources": [
-        "recovery/cast/konan.json"
+        "recovery/cast/konan.json",
+        "recovery/HOT.json",
+        "s28.text.099"
       ]
     },
     "kotetsu": {
@@ -26795,6 +26798,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s28.text.099",
         "s28.text.098"
       ]
     },
@@ -32864,5 +32868,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3150
+  "source_turns_indexed": 3151
 }
