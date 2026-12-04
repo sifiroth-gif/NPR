@@ -98,6 +98,7 @@
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
+- Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 7 ход(ов), s28–s28
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
@@ -130,7 +131,6 @@
 - Южная граница Страны Дождя, сухое возвышение у реки · `places/yuzhnaya-granitsa-strany-dozhdya-sukhoe-vozvyshenie-u-reki` · 6 ход(ов), s17–s17
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
-- Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 5 ход(ов), s28–s28
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Конохагакуре, торговая улица · `places/konokhagakure-torgovaya-ulitsa` · 5 ход(ов), s01–s19
 - Конохагакуре, закрытый тренировочный полигон · `places/konokhagakure-zakrytyy-trenirovochnyy-poligon` · 5 ход(ов), s15–s15
