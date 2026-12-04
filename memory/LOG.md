@@ -2,6 +2,11 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s28.text.010: Мугами Карин (`npc/karin`), Эй (`npc/ei`), план сюжета
+- s28.text.009: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`), Минато Намикадзе (`npc/minato`), Какаши Хатакэ (`npc/kakashi`), Эй (`npc/ei`), план сюжета
+- s28.text.008: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`)
+- s28.text.007: Минато Намикадзе (`npc/minato`), вещь `obito_portrait_s28`
+- s28.text.006: Минато Намикадзе (`npc/minato`)
 - s28.text.005: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s28.text.004: Мугами Карин (`npc/karin`)
 - s28.text.003: Мугами Карин (`npc/karin`)
@@ -55,8 +60,3 @@
 - s27.text.015: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Киллер Би (`npc/killer_b`), Минато Намикадзе (`npc/minato`), Гьюки (`npc/gyuki`), Курама (`npc/kurama`), вещь `shiki_karin_dragon_cups_s27`, поправки игрока: 1
 - s27.text.014: Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Киллер Би (`npc/killer_b`), Наруто Узумаки (`npc/naruto`), вещь `shiki_karin_dragon_cups_s27`, поправки игрока: 1
 - s27.text.013: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), поправки игрока: 1
-- s27.text.012: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), поправки игрока: 1
-- s27.text.011: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`), Ооноки (`npc/onoki`)
-- s27.text.010: Сота (`npc/belyy_dzetsu`), Мугами Карин (`npc/karin`)
-- s27.text.009: Мугами Карин (`npc/karin`), Сота (`npc/belyy_dzetsu`)
-- s27.text.008: Мугами Карин (`npc/karin`), Киллер Би (`npc/killer_b`), cloud_lab_assistant_1 (`npc/cloud_lab_assistant_1`), Начальник разведывательного управления (`npc/cloud_intelligence_chief_s26`)

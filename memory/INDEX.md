@@ -1,15 +1,17 @@
-# Карта мира NPR · на ходе `s28.text.005`
+# Карта мира NPR · на ходе `s28.text.010`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (474) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (476) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (329)
-- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato` · в сцене
+- Эй — Руководитель Кумогакуре · `npc/ei` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin`
+- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
+- Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
+- Сота — по подписи в сцене · `npc/belyy_dzetsu`
 - Конан — Синие волосы, оранжевые глаза, белый бумажный цветок; при т… · `npc/konan`
-- Эй — Руководитель Кумогакуре · `npc/ei`
 - Абхот (Голос из провала) — Источник речи скрыт в глубине; видны белёсые ткани и времен… · `npc/ravine_voice_s23`
 - Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig`
 - Шуб-Ниггурат — внешность: Огромное изменчивое тело, переплетение подвижных… · `npc/shub_niggurath`
@@ -20,7 +22,6 @@
 - Начальник разведывательного управления — Немолодой мужчина, короткие седые волосы, глубокие складки … · `npc/cloud_intelligence_chief_s26`
 - Гьюки —  · `npc/gyuki`
 - Курама (Девятихвостый) — Гигантский рыжий девятихвостый лис с красными глазами и вер… · `npc/kurama`
-- Сота — по подписи в сцене · `npc/belyy_dzetsu`
 - Ооноки — Руководитель Ивагакуре · `npc/onoki`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
@@ -36,7 +37,6 @@
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
 - Такаги Рэн (Такаги) — Старший личной охраны главы Кусагакуре, командует шестью прибывшими шиноби из р… · `npc/takagi_ren`
-- Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Третий представитель даймё Страны Огня —  · `npc/fire_daimyo_delegate_3_s25`
@@ -343,7 +343,7 @@
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (220)
+## Вещи (221)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -472,6 +472,7 @@
 - `naruto_home_sketch_s15` · `items/naruto_home_sketch_s15`
 - `nemera_document` · `items/nemera_document`
 - `north_tripwire` · `items/north_tripwire`
+- `obito_portrait_s28` · `items/obito_portrait_s28`
 - `onoki_hiraishin_coin_s25` · `items/onoki_hiraishin_coin_s25`
 - `orochimaru_danzo_statement_s24` · `items/orochimaru_danzo_statement_s24`
 - `orochimaru_edo_scroll` · `items/orochimaru_edo_scroll`
