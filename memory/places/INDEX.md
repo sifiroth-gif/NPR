@@ -288,6 +288,7 @@
 - Конохагакуре, южные ворота · `places/konokhagakure-yuzhnye-vorota` · 1 ход(ов), s15–s15
 - Конохагакуре, Западное медицинское крыло главной арены · `places/konokhagakure-zapadnoe-meditsinskoe-krylo-glavnoy-areny` · 1 ход(ов), s02–s02
 - Конохагакуре, жилой квартал неподалёку от родительского дома · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-roditelskogo-doma` · 1 ход(ов), s19–s19
+- Кумогакуре, заведение общественного питания · `places/kumogakure-zavedenie-obshchestvennogo-pitaniya` · 1 ход(ов), s26–s26
 - Кусагакуре, боковой переулок и хозяйственная пристройка дома Мугами Шики · `places/kusagakure-bokovoy-pereulok-i-khozyaystvennaya-pristroyka-do` · 1 ход(ов), s08–s08
 - Кусагакуре, боковой переулок у дома Мугами Шики · `places/kusagakure-bokovoy-pereulok-u-doma-mugami-shiki` · 1 ход(ов), s08–s08
 - Кусагакуре, Боковой проход возле дома Мугами Шики · `places/kusagakure-bokovoy-prokhod-vozle-doma-mugami-shiki` · 1 ход(ов), s02–s02
