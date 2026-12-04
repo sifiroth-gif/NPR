@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s28.text.022`
+# Карта мира NPR · на ходе `s28.text.023`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,9 +6,9 @@
 - места · `places/INDEX` (477) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (332)
-- Момочи Забуза (Момочи, Забуза) —  · `npc/zabuza` · в сцене
 - Хаку —  · `npc/haku` · в сцене
 - Воскрешённый мужчина в старых доспехах —  · `npc/edo_armored_s26`
+- Момочи Забуза (Момочи, Забуза) —  · `npc/zabuza`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Мугами Карин (Карин Узумаки, Мугами) — Самостоятельный сенсор и развивающийся медик, ученица Шики и Сэйны, законная су… · `npc/karin`
 - Эй — Руководитель Кумогакуре · `npc/ei`
@@ -343,12 +343,12 @@
 - `shiki_confidentiality` — Кадзиура держит две опечатанные пробы крови Шики: запрос на уничтожен… · `threads/shiki_confidentiality`
 - `shiki_underground_career` — МД-091 сверён 13.04; новое убежище куплено и обставлено 14–15.04, ост… · `threads/shiki_underground_career`
 - `zetsu_war_losses` — Потери Горного кладбища 15.02 сохраняются: тысячи погибших (оценка Ши… · `threads/zetsu_war_losses`
-- `edo_countermeasure` — s28.text.019: первый подтверждённый случай нейтрализации одного Эдо Т… · `threads/edo_countermeasure`
+- `edo_countermeasure` — Подтверждённое повторение s28.023 на добровольно содействовавшем Забу… · `threads/edo_countermeasure`
 
 ## Давние линии (35, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/market_shadow`, `threads/minagi_commission`, `threads/nemera`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (221)
+## Вещи (222)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -569,4 +569,5 @@
 - `willow_dispatch` · `items/willow_dispatch`
 - `yahiko_body_s27` · `items/yahiko_body_s27`
 - `yeb_gate_stone_s23` · `items/yeb_gate_stone_s23`
+- `zabuza_edo_talisman_s28` · `items/zabuza_edo_talisman_s28`
 - `zetsu_graveyard_photo_s26` · `items/zetsu_graveyard_photo_s26`
