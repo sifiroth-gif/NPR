@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s29.text.069`
+# Карта мира NPR · на ходе `s30.text.001`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -10,6 +10,7 @@
 - Мугами Рику (Рику) — Младший сын · `npc/mugami_riku` · в сцене
 - Мугами Юи — Старшая дочь · `npc/mugami_yui` · в сцене
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame` · в сцене
+- Манда —  · `npc/manda`
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Какаши Хатакэ (Какаши, Хатакэ) — дзёнин, наставник Команды 7 (на 1283, экзамен) · `npc/kakashi`
 - Коюки (Молодая змея, Молодая посланница) — Белая разумная змея, около 1,5 м длиной на 11.03.1290, туло… · `npc/western_nest_young_courier`
@@ -51,7 +52,6 @@
 - Эй — Руководитель Кумогакуре · `npc/ei`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Йиг — Высокое массивное гуманоидное существо с широкой человеческ… · `npc/yig`
-- Манда —  · `npc/manda`
 - Сехет — Змееподобное существо с развитой парой рук и вытянутым туло… · `npc/sehet_s23`
 - Тёмная змея у кладок — Крупная тёмная змея среди камней. · `npc/river_shrine_dark_snake_s16`
 - Человек в маске — Чёрный плащ с красными облаками, оранжевая спиральная маска… · `npc/chelovek_v_maske`
@@ -353,7 +353,7 @@
 
 ## Линии (2)
 - `shiki_postwar_recovery` — Контрольный осмотр 04.03: прежние нарушения ритма не зарегистрированы… · `threads/shiki_postwar_recovery`
-- `shiki_otherworld_call` — Шики прямо отложил исследование повторившегося зова, предпочёл время … · `threads/shiki_otherworld_call`
+- `shiki_otherworld_call` — Новый отклик s30.text.001: образ каменного изолятора, печатей, людей … · `threads/shiki_otherworld_call`
 
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
