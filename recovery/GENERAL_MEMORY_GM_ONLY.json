@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.008",
+  "cursor": "s31.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T11:09:00",
-          "excerpt": "ткрыл рот, собираясь возразить, но остановился. Опустил взгляд на стол и задумчиво потёр переносицу. **Кагэцу Арата:** — Ах… Да, я опять говорю о вас как о двух отдельных существах. Извини. Из ножен раздался голос Дзанму. **Дзанму-но-Гайо:** — Значит, за Сайто",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.006"
         },
         {
           "at": "0023-03-24T11:11:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
+        },
+        {
+          "at": "0023-03-24T11:57:00",
+          "excerpt": "спел заметно остыть. На последних словах капитан рассмеялся и откинулся назад, опираясь ладонями на татами. **Кагэцу Арата:** — Ненавидишь бюрократию? А говоришь так, словно половину жизни занимался государственным управлением. Он потянулся за коммуникатором. ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.009"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.008",
-          "state": "Показал карту и дал вводное объяснение; предложил Шики учебник, готов познакомить с городом при его желании.",
+          "seen": "s31.text.009",
+          "state": "Связался с Кёраку по статусу гостя, записал условия, должен подготовить обоснование оплаты.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Показал карту и дал вводное объяснение; предложил Шики учебник, готов познакомить с городом при его желании.",
+          "state": "Связался с Кёраку по статусу гостя, записал условия, должен подготовить обоснование оплаты.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.008"
+        "s31.text.009"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T11:06:00",
-          "excerpt": "ьным любопытством, временами задерживая взгляд на его нечеловеческих глазах. На поясе Араты тихо звякнула гарда Дзанму-но-Гайо, когда капитан переменил положение. Он машинально придержал ножны рукой, посмотрел на клинок, затем снова на Шики. **Кагэцу Арата:** ",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.003"
         },
         {
           "at": "0023-03-24T11:08:00",
@@ -1567,20 +1560,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.006"
+        },
+        {
+          "at": "0023-03-24T11:57:00",
+          "excerpt": "щего и не дипломатического представителя, поскольку никто не устанавливал официальных отношений с твоим государством. **Дзанму-но-Гайо:** — И не объекта исследования. **Кагэцу Арата:** — Именно. Арата посмотрел на ножны своего занпакто. Рядом с ними лежала сде",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.009"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.008",
-          "state": "Запечатан; отреагировал облегчением на уточнение цены."
+          "seen": "s31.text.009",
+          "state": "Сопоставил наблюдения с рисунком Араты, недостаёт механизма отделения удерживающих связей."
         },
         {
-          "state": "Запечатан; отреагировал облегчением на уточнение цены."
+          "state": "Сопоставил наблюдения с рисунком Араты, недостаёт механизма отделения удерживающих связей."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s31.text.009"
       ]
     },
     "dzyun": {
@@ -27351,13 +27352,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.008",
+        "s31.text.009",
         "s31.text.002",
         "s31.text.003",
         "s31.text.004",
         "s31.text.005",
         "s31.text.006",
-        "s31.text.007"
+        "s31.text.007",
+        "s31.text.008"
       ]
     },
     "place:efdf2a7511d666db": {
@@ -31863,7 +31865,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31871,13 +31873,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:09:00",
-          "excerpt": "ет <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:50</text> ### Дом Араты и Сой Фон. Гостиная **Мугами Шики:** — Капитан, я знаю природу существа. Я им являюсь. Мы не разные, мы — одно существо. И отправка души по назначению не требует ",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.006"
         },
         {
           "at": "0023-03-24T11:11:00",
@@ -31892,6 +31887,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
+        },
+        {
+          "at": "0023-03-24T11:57:00",
+          "excerpt": "окомандующий осведомлён о твоём появлении и участии в операции. Капитан Котэцу наблюдала твоё физическое состояние. Сой Фон лично руководила обеспечением безопасности при первом контакте. Куроцучи располагает сведениями о проведённых пробах. Повторно устанавли",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.009"
         }
       ],
       "projections": [
@@ -31905,8 +31907,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/soifon.json",
-        "s31.text.008"
+        "recovery/cast/soifon.json"
       ]
     },
     "sota": {
@@ -32487,7 +32488,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 181,
+      "mention_count": 182,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -32495,13 +32496,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-03-24T09:01:00",
-          "excerpt": "вы его сейчас видите #указываю на чешую# мы с этим божеством соединились в одно #улыбка# черт хах, существо, не люблю это слово. Поэтому сейчас я и тот человек и то божество одновременно. Зов был ко второй части. Первый, второй и третий были сравнительно тихим",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.018"
         },
         {
           "at": "0023-03-24T11:07:00",
@@ -32516,6 +32510,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.006"
+        },
+        {
+          "at": "0023-03-24T11:57:00",
+          "excerpt": "оследствии не объяснять каждому встречному офицеру, почему по Сейрейтею разгуливает неизвестное хтоническое существо с мечом и медицинским образованием. Ибо я ненавижу бюрократию <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 07:32</text> ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.009"
         }
       ],
       "projections": [
@@ -34334,5 +34335,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3331
+  "source_turns_indexed": 3332
 }
