@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.059: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Исанэ Котэцу (`npc/isane`), Куробэ (`npc/kurobe`), Фурофуси Сайто (`npc/saito`)
 - s30.text.058: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.057: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.056: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
@@ -61,4 +62,3 @@
 - s30.text.002: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`)
 - s30.text.001: Мугами Карин (`npc/karin`), Манда (`npc/manda`), линия `shiki_otherworld_call`, план сюжета
 - s29.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`)
-- s29.text.068: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`)
