@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.029: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.028: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
 - s30.text.027: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.026: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s29.text.041: Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`)
 - s29.text.040: Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`)
 - s29.text.039: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
-- s29.text.038: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
