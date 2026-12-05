@@ -1,4 +1,4 @@
-# Коюки · разговоры с Шики (225 ходов)
+# Коюки · разговоры с Шики (238 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -14,3 +14,4 @@
 - s23: 2 ходов, s23.text.121–s23.text.124 → `memory/npc/western_nest_young_courier.talk.s23.md`
 - s24: 17 ходов, s24.text.057–s24.text.125 → `memory/npc/western_nest_young_courier.talk.s24.md`
 - s25: 11 ходов, s25.text.072–s25.text.172 → `memory/npc/western_nest_young_courier.talk.s25.md`
+- s29: 13 ходов, s29.text.024–s29.text.041 → `memory/npc/western_nest_young_courier.talk.s29.md`

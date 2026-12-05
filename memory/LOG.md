@@ -2,63 +2,63 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s29.text.066: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), Какаши Хатакэ (`npc/kakashi`), Рин Нохара (`npc/rin_nohara`), Кабуто Якуши (`npc/kabuto`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Коюки (`npc/western_nest_young_courier`), план сюжета, поправки игрока: 3
+- s29.text.065: Мугами Карин (`npc/karin`), Обито Учиха (`npc/obito_uchikha`), Рин Нохара (`npc/rin_nohara`), Гаара (`npc/gaara`), поправки игрока: 1
+- s29.text.064: Мугами Карин (`npc/karin`), Цунадэ (`npc/tsunade`), Сота (`npc/belyy_dzetsu`), Орочимару (`npc/orochimaru`), поправки игрока: 1
+- s29.text.063: Мугами Карин (`npc/karin`), Мидзухара Аки (`npc/aki`), Хаясэ Рэн (`npc/ren`), Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Конан (`npc/konan`), Кабуто Якуши (`npc/kabuto`), Обито Учиха (`npc/obito_uchikha`), Рин Нохара (`npc/rin_nohara`), Кушина Узумаки (`npc/kushina_uzumaki`)
+- s29.text.062: Мугами Карин (`npc/karin`)
+- s29.text.061: Мугами Карин (`npc/karin`), поправки игрока: 1
+- s29.text.060: Мугами Карин (`npc/karin`)
+- s29.text.059: Мугами Карин (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
+- s29.text.058: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Кабуто Якуши (`npc/kabuto`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
+- s29.text.057: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
+- s29.text.056: Обито Учиха (`npc/obito_uchikha`), Какаши Хатакэ (`npc/kakashi`), Рин Нохара (`npc/rin_nohara`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Наруто Узумаки (`npc/naruto`)
+- s29.text.055: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Минато Намикадзе (`npc/minato`), Рин Нохара (`npc/rin_nohara`), поправки игрока: 1
+- s29.text.054: Минато Намикадзе (`npc/minato`), Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
+- s29.text.053: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Обито Учиха (`npc/obito_uchikha`)
+- s29.text.052: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Обито Учиха (`npc/obito_uchikha`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s29.text.051: Рин Нохара (`npc/rin_nohara`), Кушина Узумаки (`npc/kushina_uzumaki`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s29.text.050: Какаши Хатакэ (`npc/kakashi`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Обито Учиха (`npc/obito_uchikha`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`)
+- s29.text.049: Рин Нохара (`npc/rin_nohara`), поправки игрока: 1
+- s29.text.048: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
+- s29.text.047: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
+- s29.text.046: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
+- s29.text.045: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), поправки игрока: 2
+- s29.text.044: Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
+- s29.text.043: Мугами Карин (`npc/karin`), поправки игрока: 2
+- s29.text.042: Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
+- s29.text.041: Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`)
+- s29.text.040: Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.039: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
+- s29.text.038: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
+- s29.text.037: Сехет (`npc/sehet_s23`), Йиг (`npc/yig`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
+- s29.text.036: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
+- s29.text.035: Йиг (`npc/yig`), Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.034: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
+- s29.text.033: Йиг (`npc/yig`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.032: Йиг (`npc/yig`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
+- s29.text.031: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.030: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.029: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
+- s29.text.028: Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Коюки (`npc/western_nest_young_courier`), Тёмная змея у кладок (`npc/river_shrine_dark_snake_s16`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
+- s29.text.027: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`)
+- s29.text.026: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`), поправки игрока: 1
+- s29.text.025: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Мугами Карин (`npc/karin`)
+- s29.text.024: Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Мугами Карин (`npc/karin`)
+- s29.text.023: Мугами Карин (`npc/karin`)
+- s29.text.022: Мугами Карин (`npc/karin`)
+- s29.text.021: Мугами Карин (`npc/karin`), поправки игрока: 1
+- s29.text.020: Мугами Карин (`npc/karin`)
+- s29.text.019: Мугами Карин (`npc/karin`), поправки игрока: 2
+- s29.text.018: Мугами Карин (`npc/karin`)
+- s29.text.017: Мугами Карин (`npc/karin`)
+- s29.text.016: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.015: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.014: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.013: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.012: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.011: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
+- s29.text.010: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.009: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.008: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`)
 - s29.text.007: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
-- s29.text.006: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
-- s29.text.005: Какаши Хатакэ (`npc/kakashi`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
-- s29.text.004: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`)
-- s29.text.003: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 2
-- s29.text.002: Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Обито Учиха (`npc/obito_uchikha`)
-- s29.text.001: Обито Учиха (`npc/obito_uchikha`)
-- s28.text.141: Человек в маске (`npc/chelovek_v_maske`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
-- s28.text.140: Человек в маске (`npc/chelovek_v_maske`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Какаши Хатакэ (`npc/kakashi`)
-- s28.text.139: Человек в маске (`npc/chelovek_v_maske`), Какаши Хатакэ (`npc/kakashi`), поправки игрока: 1
-- s28.text.138: Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Какаши Хатакэ (`npc/kakashi`), Человек в маске (`npc/chelovek_v_maske`), Сота (`npc/belyy_dzetsu`), поправки игрока: 1
-- s28.text.137: Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
-- s28.text.136: Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
-- s28.text.135: Какаши Хатакэ (`npc/kakashi`), Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`), поправки игрока: 1
-- s28.text.134: Какаши Хатакэ (`npc/kakashi`), Цунадэ (`npc/tsunade`), Кабуто Якуши (`npc/kabuto`), Человек в маске (`npc/chelovek_v_maske`), поправки игрока: 1
-- s28.text.133: Цунадэ (`npc/tsunade`), поправки игрока: 1
-- s28.text.132: Цунадэ (`npc/tsunade`), Данзо Шимура (`npc/danzo`), Итачи Учиха (`npc/itachi`), Хирузен Сарутоби (`npc/hiruzen`), поправки игрока: 1
-- s28.text.131: Цунадэ (`npc/tsunade`), Данзо Шимура (`npc/danzo`), поправки игрока: 1
-- s28.text.130: Цунадэ (`npc/tsunade`), Какаши Хатакэ (`npc/kakashi`), Мугами Карин (`npc/karin`), Человек в маске (`npc/chelovek_v_maske`), план сюжета, поправки игрока: 1
-- s28.text.129: Мугами Карин (`npc/karin`), Кабуто Якуши (`npc/kabuto`), Хаширама Сенджу (`npc/hashirama`), план сюжета
-- s28.text.128: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), Конан (`npc/konan`), поправки игрока: 1
-- s28.text.127: Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`), Джирайя (`npc/jiraiya`), поправки игрока: 1
-- s28.text.126: Конан (`npc/konan`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`)
-- s28.text.125: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Джирайя (`npc/jiraiya`), Наруто Узумаки (`npc/naruto`), линия `return_nagato_yahiko`, поправки игрока: 1
-- s28.text.124: Конан (`npc/konan`), Мугами Карин (`npc/karin`), поправки игрока: 1
-- s28.text.123: Мугами Карин (`npc/karin`)
-- s28.text.122: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Конан (`npc/konan`)
-- s28.text.121: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`)
-- s28.text.120: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), вещь `shiki_old_communicator_s28`, поправки игрока: 1
-- s28.text.119: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Минато Намикадзе (`npc/minato`)
-- s28.text.118: Мугами Карин (`npc/karin`), Кирисава Сэйна (`npc/seina`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), линия `shiki_postwar_recovery`
-- s28.text.117: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), Хаширама Сенджу (`npc/hashirama`)
-- s28.text.116: Мугами Нао (`npc/nao`), Мугами Акихиро (`npc/akihiro`), Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`)
-- s28.text.115: поправки игрока: 1
-- s28.text.114: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), линия `return_nagato_yahiko`, линия `shiki_postwar_recovery`
-- s28.text.113: Мугами Карин (`npc/karin`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), поправки игрока: 1
-- s28.text.112: Мугами Карин (`npc/karin`)
-- s28.text.111: Мугами Карин (`npc/karin`), поправки игрока: 1
-- s28.text.110: Мугами Карин (`npc/karin`), вещь `mugami_home_key_shiki`, линия `shiki_otherworld_call`, поправки игрока: 1
-- s28.text.109: Мугами Карин (`npc/karin`)
-- s28.text.108: Мугами Карин (`npc/karin`), Конан (`npc/konan`), линия `shiki_otherworld_call`, поправки игрока: 2
-- s28.text.107: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Минато Намикадзе (`npc/minato`), линия `return_nagato_yahiko`, линия `shiki_postwar_recovery`, план сюжета
-- s28.text.106: Мугами Карин (`npc/karin`)
-- s28.text.105: Мугами Карин (`npc/karin`), линия `shiki_postwar_recovery`, план сюжета
-- s28.text.104: Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`), вещь `cash_1184`, поправки игрока: 1
-- s28.text.103: Мугами Карин (`npc/karin`), Кабуто Якуши (`npc/kabuto`), поправки игрока: 1
-- s28.text.102: Мугами Карин (`npc/karin`), Конан (`npc/konan`), вещь `karin_return_coin_s25`
-- s28.text.101: Мугами Карин (`npc/karin`), линия `shiki_postwar_recovery`
-- s28.text.100: Мугами Карин (`npc/karin`), Конан (`npc/konan`), линия `return_nagato_yahiko`
-- s28.text.099: Конан (`npc/konan`)
-- s28.text.098: Человек в маске (`npc/chelovek_v_maske`), линия `return_nagato_yahiko`, план сюжета
-- s28.text.097: Мугами Карин (`npc/karin`), Конан (`npc/konan`), Сота (`npc/belyy_dzetsu`), Человек в маске (`npc/chelovek_v_maske`), Минато Намикадзе (`npc/minato`), Хаширама Сенджу (`npc/hashirama`), Кабуто Якуши (`npc/kabuto`), Наруто Узумаки (`npc/naruto`), Саскэ Учиха (`npc/saske_uchikha`), линия `obito_intercept_s28`, линия `madara_deployment`, линия `kabuto_identity`, линия `kabuto_location`, линия `edo_countermeasure`, линия `edo_mu_front`, линия `zetsu_war_losses`, линия `shiki_underground_career`, линия `shiki_confidentiality`, линия `susanoo_active`, план сюжета, поправки игрока: 2
-- s28.text.096: madara_uchikha (`npc/madara_uchikha`), Мадара Учиха (`npc/madara`), бой
-- s28.text.095: madara_uchikha (`npc/madara_uchikha`), бой
-- s28.text.094: madara_uchikha (`npc/madara_uchikha`), Минато Намикадзе (`npc/minato`), бой
-- s28.text.093: madara_uchikha (`npc/madara_uchikha`), Человек в маске (`npc/chelovek_v_maske`), бой
-- s28.text.092: madara_uchikha (`npc/madara_uchikha`), бой
-- s28.text.091: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), madara_uchikha (`npc/madara_uchikha`), бой
