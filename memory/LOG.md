@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.007: Кагэцу Арата (`npc/arata`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), линия `shiki_otherworld_call`
+- s30.text.006: поправки игрока: 1
 - s30.text.005: Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`), линия `shiki_otherworld_call`
 - s30.text.004: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`), линия `shiki_otherworld_call`, линия `shiki_postwar_recovery`
 - s30.text.003: Мугами Карин (`npc/karin`), линия `shiki_otherworld_call`
@@ -60,5 +62,3 @@
 - s29.text.019: Мугами Карин (`npc/karin`), поправки игрока: 2
 - s29.text.018: Мугами Карин (`npc/karin`)
 - s29.text.017: Мугами Карин (`npc/karin`)
-- s29.text.016: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
-- s29.text.015: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
