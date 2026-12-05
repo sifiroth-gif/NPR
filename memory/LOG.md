@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.037: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Сой Фон (`npc/soifon`), Куробэ (`npc/kurobe`)
+- s30.text.036: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
 - s30.text.035: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), вещь `shiki_hiraishin_coin_s30`
 - s30.text.034: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s30.text.033: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`)
@@ -60,5 +62,3 @@
 - s29.text.049: Рин Нохара (`npc/rin_nohara`), поправки игрока: 1
 - s29.text.048: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
 - s29.text.047: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
-- s29.text.046: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), Сирамэ (`npc/shirame`)
-- s29.text.045: Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), Рин Нохара (`npc/rin_nohara`), поправки игрока: 2
