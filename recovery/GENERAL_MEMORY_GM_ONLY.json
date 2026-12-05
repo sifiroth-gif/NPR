@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s30.text.063",
+  "cursor": "s31.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 54,
+      "mention_count": 55,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T10:47:00",
-          "excerpt": "никуда не исчезло. Арата посмотрел на пустую посуду, затем на лежавший возле его чашки коммуникатор. **Кагэцу Арата:** — Тогда давайте исходить из состояния самого Ада, а не количества погребений. Сайто уже заметно уменьшила нагрузку. На экране появилось сообщ",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.061"
         },
         {
           "at": "0023-03-24T10:49:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.063"
+        },
+        {
+          "at": "0023-03-24T10:59:00",
+          "excerpt": "аметно дрогнул. **Сой Фон:** — Мне сто шестьдесят лет. Пожалуй, переживу. Арата негромко рассмеялся. **Кагэцу Арата:** — Поосторожнее, Шики. Сейчас ещё выяснится, что из нас троих ты самый молодой. Они вышли на улицу. Сейрейтей постепенно пробуждался: за дерев",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.001"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s30.text.063",
-          "state": "Передал дежурство и два вопроса для Куробэ: количество капитанских душ, условия окончания удержания.",
+          "seen": "s31.text.001",
+          "state": "Дома, проверяет кухонные запасы.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Передал дежурство и два вопроса для Куробэ: количество капитанских душ, условия окончания удержания.",
+          "state": "Дома, проверяет кухонные запасы.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s30.text.063"
+        "s31.text.001"
       ]
     },
     "archive_custodian": {
@@ -772,22 +772,6 @@
       ],
       "sources": [
         "recovery/cast/belyy_dzetsu.json"
-      ]
-    },
-    "canon:s30.text.063:0": {
-      "aliases": [
-        "canon:s30.text.063:0",
-        "s30.text.063: директива игрока — включить всех каноничных капитанов Ада в кроссовер с сохранением сыгранных судеб."
-      ],
-      "facts": [],
-      "id": "canon:s30.text.063:0",
-      "kind": "canon",
-      "label": "s30.text.063: директива игрока — включить всех каноничных капитанов Ада в кроссовер с сохранением сыгранных судеб.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s30.text.063"
       ]
     },
     "captive_guard": {
@@ -1587,7 +1571,7 @@
       ],
       "projections": [
         {
-          "seen": "s30.text.063",
+          "seen": "s31.text.001",
           "state": "Различил понятия наказания за вину и удержания из-за плотности души."
         },
         {
@@ -1596,8 +1580,7 @@
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json",
-        "s30.text.063"
+        "recovery/HOT.json"
       ]
     },
     "dzyun": {
@@ -7198,12 +7181,18 @@
       "projections": [
         {
           "role": "Капитан Двенадцатого отряда",
-          "seen": "s30.text.036",
+          "seen": "s31.text.001",
+          "state": "Наблюдал три перемещения, предложил Шики переговорник, пока держит его сам."
+        },
+        {
+          "role": "Капитан Двенадцатого отряда",
           "state": "Наблюдал три перемещения, предложил Шики переговорник, пока держит его сам."
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json"
+        "recovery/cast/mayuri.json",
+        "recovery/HOT.json",
+        "s31.text.001"
       ]
     },
     "meat_purchase_s21": {
@@ -9530,6 +9519,26 @@
       "projections": [],
       "sources": [
         "s22.text.097"
+      ]
+    },
+    "place:080ac6f6918ff8ed": {
+      "aliases": [
+        "place:080ac6f6918ff8ed",
+        "Общество душ, Сейрейтей, владения семьи Фон, дом Араты и Сой Фон",
+        "Общество душ",
+        "Сейрейтей",
+        "владения семьи Фон",
+        "дом Араты и Сой Фон"
+      ],
+      "facts": [],
+      "id": "place:080ac6f6918ff8ed",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, владения семьи Фон, дом Араты и Сой Фон",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.001"
       ]
     },
     "place:081b3f5568ef2b99": {
@@ -24779,14 +24788,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s30.text.063",
         "s30.text.056",
         "s30.text.057",
         "s30.text.058",
         "s30.text.059",
         "s30.text.060",
         "s30.text.061",
-        "s30.text.062"
+        "s30.text.062",
+        "s30.text.063"
       ]
     },
     "place:d07d27b1b8ef5601": {
@@ -30054,8 +30063,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/saito.json",
-        "s30.text.063"
+        "recovery/cast/saito.json"
       ]
     },
     "saizen_gengo": {
@@ -31834,7 +31842,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31842,13 +31850,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T10:47:00",
-          "excerpt": "собрал пустые тарелки и поставил их на поднос. За дверью послышались лёгкие, быстрые шаги. В комнату вошла Сой Фон. Она сняла перчатки и села рядом с Аратой. На её лице всё ещё сохранялось напряжение после ночного дежурства. **Сой Фон:** — Дома есть свободная ",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.061"
         },
         {
           "at": "0023-03-24T10:49:00",
@@ -31863,28 +31864,35 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.063"
+        },
+        {
+          "at": "0023-03-24T10:59:00",
+          "excerpt": "Ведите господа капитаны. И капитан Сой фон, видел как вы отреагировали на слово \"девушка\" прошу простить. Вы просто достаточно молодо выглядите, не хотел вас обидеть <text color=\"secondary\" size=\"xs\">Воскресенье, 1",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.001"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s30.text.063",
-          "state": "У порога приглашает домой, предложила сначала получить сведения Куробэ.",
+          "seen": "s31.text.001",
+          "state": "Дома, сняла хаори, предложила гостю комнату и ванную.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
         },
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "state": "У порога приглашает домой, предложила сначала получить сведения Куробэ.",
+          "state": "Дома, сняла хаори, предложила гостю комнату и ванную.",
           "wants": "Удержать кордон и защитить людей."
         }
       ],
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s30.text.063"
+        "s31.text.001"
       ]
     },
     "sota": {
@@ -34312,5 +34320,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3323
+  "source_turns_indexed": 3324
 }
