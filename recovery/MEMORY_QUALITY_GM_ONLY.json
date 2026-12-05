@@ -5,13 +5,14 @@
     "mayuri",
     "place:087e76f448c23a42"
   ],
-  "cursor": "s30.text.025",
+  "cursor": "s30.text.026",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1911,
-  "index_entities": 1321,
-  "index_source_records": 3285,
-  "indexed_cursor": "s30.text.025",
+  "focus_bytes": 1941,
+  "index_entities": 1322,
+  "index_source_records": 3286,
+  "indexed_cursor": "s30.text.026",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 52,
     "npc": 316,
@@ -25,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s30.text.026:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -477,9 +484,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
