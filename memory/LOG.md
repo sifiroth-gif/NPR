@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.057: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.056: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.055: Кагэцу Арата (`npc/arata`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Фурофуси Сайто (`npc/saito`)
 - s30.text.054: Дзанму-но-Гайо (`npc/dzanmu`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`)
@@ -61,4 +62,3 @@
 - s29.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`)
 - s29.text.068: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`)
 - s29.text.067: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
-- s29.text.066: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), Какаши Хатакэ (`npc/kakashi`), Рин Нохара (`npc/rin_nohara`), Кабуто Якуши (`npc/kabuto`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Коюки (`npc/western_nest_young_courier`), план сюжета, поправки игрока: 3
