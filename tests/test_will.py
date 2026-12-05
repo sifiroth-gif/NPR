@@ -123,6 +123,18 @@ class WillFoldTest(unittest.TestCase):
     setUp, tearDown = test_hot.HotFilesTest.setUp, test_hot.HotFilesTest.tearDown
     git, commit, put = test_hot.HotFilesTest.git, test_hot.HotFilesTest.commit, test_hot.HotFilesTest.put
 
+    def test_legacy_list_intent_folds_and_is_retained(self):
+        plan = {"key": "repair", "goal": "восстановить мост",
+                "next": "привезти доски", "due": "0006-10-02T09:00:00"}
+        incoming = turn(45, "0006-10-01T07:14:00",
+                        d={"scene": {}, "cast": {"nori": {"intent": [plan]}}})
+        self.put(incoming)
+        self.assertEqual(hot.fold(self.root)["errors"], [])
+        secret = json.loads((self.root / hot.SECRET_PATH).read_text(encoding="utf-8"))
+        self.assertEqual(secret["psyche"]["nori"]["intent"]["repair"]["next"], "привезти доски")
+        raw = json.loads((self.root / hot.TURN_PATH).read_text(encoding="utf-8"))
+        self.assertEqual(raw["d"]["cast"]["nori"]["intent"], [plan])
+
     def test_seed_reaches_gm_only_and_brief(self):
         seed = {"kabuto": {"psyche": {"decides": "по приказу"},
                           "intent": {"report": {"goal": "доложить", "next": "отнести рапорт",
