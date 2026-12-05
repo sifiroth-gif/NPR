@@ -92,6 +92,7 @@
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
+- Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 8 ход(ов), s30–s30
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
@@ -102,7 +103,6 @@
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
-- Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 7 ход(ов), s30–s30
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
