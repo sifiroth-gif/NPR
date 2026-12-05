@@ -206,7 +206,12 @@ def review(hot, turns):
     from . import news
     for turn in turns or []:
         for key, own in (((turn.get("d") or {}).get("cast") or {}).items()):
-            for name, plan in ((own or {}).get("intent") or {}).items() if isinstance(own, dict) else ():
+            intents = own.get("intent") if isinstance(own, dict) else None
+            if isinstance(intents, list):
+                intents, _ = npc_memory.normalize_intent_list(intents)
+            if not isinstance(intents, dict):
+                continue
+            for name, plan in npc_memory._flat(intents).items():
                 closing = str(plan.get("status") or "") if isinstance(plan, dict) else ""
                 outcome = str(plan.get("outcome") or "") if isinstance(plan, dict) else ""
                 from .arcs import EVASION
