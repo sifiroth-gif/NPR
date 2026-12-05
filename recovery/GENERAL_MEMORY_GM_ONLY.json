@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s30.text.004",
+  "cursor": "s30.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3619,7 +3619,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -3627,28 +3627,35 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
+        },
+        {
+          "at": "0023-03-24T08:36:00",
+          "excerpt": "авливая подчинённого, уже готового приблизиться к Шики. **Сой Фон:** — Оставайтесь на позициях. Позади неё Исанэ Котэцу с помощью двух медиков переместила пациента на носилки. Цепь последовала за его телом, с тяжёлым металлическим скрежетом протянувшись сквозь",
+          "source": "archive/session-030-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s30.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s30.text.004",
-          "state": "Поддерживает пациента, запрещает трогать цепь.",
+          "seen": "s30.text.005",
+          "state": "Пациент перенесён на носилки, эвакуация начата; цепь сохраняет связь.",
           "voice": "Собранная, решительная в медицинском кризисе.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
         },
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "state": "Поддерживает пациента, запрещает трогать цепь.",
+          "state": "Пациент перенесён на носилки, эвакуация начата; цепь сохраняет связь.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
         "recovery/cast/isane.json",
         "recovery/HOT.json",
-        "s30.text.004"
+        "s30.text.005"
       ]
     },
     "itachi": {
@@ -4616,8 +4623,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s30.text.004"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -5120,7 +5126,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 157,
+      "mention_count": 158,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5128,13 +5134,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0011-03-01T06:18:23",
-          "excerpt": "еца начала выступать полупрозрачная духовная субстанция. Воскрешённый судорожно схватил Шики за предплечье. **Неизвестный шиноби:** — Что… ты делаешь?! Его пальцы постепенно разрушались от соприкосновения с Сусаноо, но продолжали восстанавливаться. Могильный х",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.018"
         },
         {
           "at": "0011-03-01T06:18:27",
@@ -5149,6 +5148,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
+        },
+        {
+          "at": "0023-03-24T08:36:00",
+          "excerpt": "Сой Фон достала небольшое переговорное устройство. **Сой Фон:** — Капитан Кагэцу. В изоляционном секторе появился неизвестный. Проник через пространственный разрыв, представился Мугами Шики. Утверждает, что его звали. Спрашивает о человеке, призывающем гроб. Н",
+          "source": "archive/session-030-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s30.text.005"
         }
       ],
       "projections": [
@@ -7622,8 +7628,7 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику",
-        "mugami_riku"
+        "Мугами Рику"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -7671,15 +7676,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "s30.text.004"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -7727,8 +7730,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json",
-        "s30.text.004"
+        "recovery/cast/mugami_yui.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -10755,6 +10757,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s30.text.005",
         "s30.text.004"
       ]
     },
@@ -30899,8 +30902,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shirame.json",
-        "s30.text.004"
+        "recovery/cast/shirame.json"
       ]
     },
     "shiranami": {
@@ -31307,7 +31309,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31315,13 +31317,20 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
+        },
+        {
+          "at": "0023-03-24T08:36:00",
+          "excerpt": "и:** — Мугами Шики. Я не хочу сражаться, но защищаться буду. Меня звали. Где тот, кто призывает гроб? Сой Фон едва заметно изменилась в лице. В свете аварийных печатей она внимательно оглядела незнакомца: глубокий чёрный капюшон, маска, серые змеи на плечах мо",
+          "source": "archive/session-030-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s30.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s30.text.004",
+          "seen": "s30.text.005",
           "state": "Прикрывает медицинскую группу, требует назвать себя.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -31336,7 +31345,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s30.text.004"
+        "s30.text.005"
       ]
     },
     "sota": {
@@ -32445,28 +32454,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики по доступному резонансу пересёк границу в незнакомый мир. Услышал название Сейрейтей, увидел духовно-энергетическую аномалию и медиков; источник зова ближе, ещё не идентифицирован."
+          "state": "s30.text.005: Шики услышал имя капитана Кагэцу Араты и сообщение того по связи: Дзанму сказал, что кто-то пришёл. Сой Фон вызывает Арату. Связь с зовом вероятна, родство и тождество не доказаны."
         }
       ],
       "sources": [
-        "s30.text.004"
-      ]
-    },
-    "thread:shiki_postwar_recovery": {
-      "aliases": [
-        "thread:shiki postwar recovery",
-        "shiki postwar recovery",
-        "shiki_postwar_recovery"
-      ],
-      "facts": [],
-      "id": "thread:shiki_postwar_recovery",
-      "kind": "thread",
-      "label": "shiki postwar recovery",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s30.text.004"
+        "s30.text.005"
       ]
     },
     "tikhiy_porog_seller": {
@@ -33781,5 +33773,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3265
+  "source_turns_indexed": 3266
 }
