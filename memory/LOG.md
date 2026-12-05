@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.020: Дзанму-но-Гайо (`npc/dzanmu`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Маюри Куроцучи (`npc/mayuri`), линия `shiki_otherworld_call`
 - s30.text.019: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`), линия `shiki_otherworld_call`
 - s30.text.018: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), линия `shiki_otherworld_call`
 - s30.text.017: Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`)
@@ -61,4 +62,3 @@
 - s29.text.032: Йиг (`npc/yig`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s29.text.031: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
 - s29.text.030: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
-- s29.text.029: Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`)
