@@ -329,8 +329,13 @@ def apply(hot, turn, inner):
                                  "until": until, "turn": turn_id}
         if "dread" in own:
             _dread.apply(hot, key, own["dread"], turn_id, at)
-        if isinstance(own.get("intent"), dict):
-            _intents(hot, profile, own["intent"], turn_id, at)
+        raw_intent = own.get("intent")
+        if isinstance(raw_intent, list):
+            raw_intent, bad = normalize_intent_list(raw_intent)
+            if bad:
+                _check(hot, turn_id, "intent", f"{key}: {bad} неподдерживаемых элементов списка намерений; исходный ход сохранён")
+        if isinstance(raw_intent, dict):
+            _intents(hot, profile, raw_intent, turn_id, at)
         if isinstance(own.get("psyche"), dict):
             facets = profile.setdefault("psyche", {})
             for facet, value in own["psyche"].items():
@@ -438,6 +443,39 @@ def _flat(patch):
         return patch
     key = "_".join(str(patch["plan"]).split())[:40] if patch.get("plan") else "own_plan"
     return {key: {k: v for k, v in patch.items() if k != "plan"}}
+
+
+
+def normalize_intent_list(rows):
+    """Recover historical list-form intents without rewriting the turn log."""
+    plans, bad = {}, 0
+    for row in rows:
+        if isinstance(row, str) and row.strip():
+            entries = {"own_plan": {"goal": row}}
+        elif isinstance(row, dict):
+            if set(row) & {"goal", "next", "status"}:
+                flat = {k: v for k, v in row.items() if k in PLAN_FIELDS}
+                if not flat.get("plan"):
+                    flat["plan"] = row.get("key") or row.get("id") or row.get("name") or "own_plan"
+                entries = _flat(flat)
+            elif row and all(isinstance(k, str) and
+                             (isinstance(v, (dict, str)) or v is None)
+                             for k, v in row.items()):
+                entries = row
+            else:
+                bad += 1
+                continue
+        else:
+            bad += 1
+            continue
+        for key, value in entries.items():
+            name = key
+            suffix = 2
+            while name in plans:
+                name = f"{key}_{suffix}"
+                suffix += 1
+            plans[name] = value
+    return plans, bad
 
 
 def _intents(hot, profile, patch, turn_id, at):
