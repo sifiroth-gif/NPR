@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.005",
+  "cursor": "s31.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T11:06:00",
-          "excerpt": "а, и по отражению утреннего неба побежали круги. Из кухни доносилось тихое бульканье нагревающейся воды. **Кагэцу Арата:** — Подожди. Ты сейчас совершенно буднично сообщил нам, что существовал до появления времени, и предлагаешь после этого удивить тебя своим ",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.003"
         },
         {
           "at": "0023-03-24T11:07:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.005"
+        },
+        {
+          "at": "0023-03-24T11:09:00",
+          "excerpt": "ткрыл рот, собираясь возразить, но остановился. Опустил взгляд на стол и задумчиво потёр переносицу. **Кагэцу Арата:** — Ах… Да, я опять говорю о вас как о двух отдельных существах. Извини. Из ножен раздался голос Дзанму. **Дзанму-но-Гайо:** — Значит, за Сайто",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.006"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.005",
-          "state": "В гостиной, серьёзно обеспокоен возможной ценой освобождения душ.",
+          "seen": "s31.text.006",
+          "state": "Зарисовывает наблюдавшиеся контуры кокона и накопителей; не установил воспроизводимый механизм.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В гостиной, серьёзно обеспокоен возможной ценой освобождения душ.",
+          "state": "Зарисовывает наблюдавшиеся контуры кокона и накопителей; не установил воспроизводимый механизм.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.005"
+        "s31.text.006"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T10:51:00",
-          "excerpt": "же личности на протяжении вечности. Но существует ли установленный момент освобождения — нам неизвестно. **Дзанму-но-Гайо:** — И ещё нужно различать наказание и удержание. Если душа оказалась там исключительно из-за своей силы, за что ей отбывать наказание? Со",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.063"
         },
         {
           "at": "0023-03-24T11:06:00",
@@ -1567,21 +1560,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.005"
+        },
+        {
+          "at": "0023-03-24T11:09:00",
+          "excerpt": "Ах… Да, я опять говорю о вас как о двух отдельных существах. Извини. Из ножен раздался голос Дзанму. **Дзанму-но-Гайо:** — Значит, за Сайто ты не отдал ни одного дня? Клинок оставался совершенно неподвижным. После произнесённых слов наступило короткое молчание",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.005",
-          "state": "Запечатан; самостоятельно спросил о цене освобождения Сайто."
+          "seen": "s31.text.006",
+          "state": "Запечатан; отреагировал облегчением на уточнение цены."
         },
         {
-          "state": "Запечатан; самостоятельно спросил о цене освобождения Сайто."
+          "state": "Запечатан; отреагировал облегчением на уточнение цены."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
         "recovery/HOT.json",
-        "s31.text.005"
+        "s31.text.006"
       ]
     },
     "dzyun": {
@@ -27352,10 +27352,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.005",
+        "s31.text.006",
         "s31.text.002",
         "s31.text.003",
-        "s31.text.004"
+        "s31.text.004",
+        "s31.text.005"
       ]
     },
     "place:efdf2a7511d666db": {
@@ -31861,7 +31862,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31869,13 +31870,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:06:00",
-          "excerpt": "те <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:47</text> ### Дом Араты и Сой Фон. Гостиная Шики улыбнулся. **Мугами Шики:** — И тут выяснилось, кто самый младший, как вы успели заметить. Мне тридцать шесть. Хотя Коссогта родился до с",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.003"
         },
         {
           "at": "0023-03-24T11:07:00",
@@ -31890,20 +31884,35 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.005"
+        },
+        {
+          "at": "0023-03-24T11:09:00",
+          "excerpt": "ет <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:50</text> ### Дом Араты и Сой Фон. Гостиная **Мугами Шики:** — Капитан, я знаю природу существа. Я им являюсь. Мы не разные, мы — одно существо. И отправка души по назначению не требует ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.006"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s31.text.004",
-          "state": "Ушла из гостиной готовить ванную.",
+          "seen": "s31.text.006",
+          "state": "Вернулась после подготовки ванной, открыла проход гостю.",
           "voice": "Короткая, резкая, предметная речь.",
+          "wants": "Удержать кордон и защитить людей."
+        },
+        {
+          "fears": "Необратимые потери близких и прорыв опасного контура.",
+          "role": "Капитан Второго отряда и Онмицукидо.",
+          "state": "Вернулась после подготовки ванной, открыла проход гостю.",
           "wants": "Удержать кордон и защитить людей."
         }
       ],
       "sources": [
-        "recovery/cast/soifon.json"
+        "recovery/cast/soifon.json",
+        "recovery/HOT.json",
+        "s31.text.006"
       ]
     },
     "sota": {
@@ -32484,7 +32493,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 180,
+      "mention_count": 181,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -32492,13 +32501,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-03-24T08:54:00",
-          "excerpt": ". **Сой Фон:** — Куроцучи, не сейчас. **Маюри Куроцучи:** — Именно сейчас. Вы собираетесь отправить в Ад существо, о котором ничего не знаете. Сой Фон не ответила. Она распорядилась выставить дополнительную охрану возле соседней камеры и передать главнокоманду",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.014"
         },
         {
           "at": "0023-03-24T09:01:00",
@@ -32513,6 +32515,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.004"
+        },
+        {
+          "at": "0023-03-24T11:09:00",
+          "excerpt": "Капитан я знаю природу существа, я им являюсь. Мы не разные, мы одно существо. И отправка души по назначению не трубует обмена. А возвращение к жизни, а это именно новое рождение, требует <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.006"
         }
       ],
       "projections": [
@@ -34331,5 +34340,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3328
+  "source_turns_indexed": 3329
 }
