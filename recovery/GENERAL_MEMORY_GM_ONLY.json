@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.007",
+  "cursor": "s31.text.008",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T11:08:00",
-          "excerpt": "л голову. На его лице мелькнуло неподдельное изумление, сменившееся совершенно серьёзным выражением. **Кагэцу Арата:** — Ты отдал им годы собственной жизни?! Из глубины дома доносился шум набирающейся воды. За перегородкой сад понемногу наполнялся солнечным св",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.005"
         },
         {
           "at": "0023-03-24T11:09:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.007"
+        },
+        {
+          "at": "0023-03-24T11:44:00",
+          "excerpt": "**Мугами Шики:** — Капитаны, мне для начала нужно очень подробно узнать, где я. Но это после ванны. **Кагэцу Арата:** — О, это надолго. Хорошо, я принесу карту. --- Ванная оказалась просторной, отделанной тёмным деревом и гладким серым камнем. Через небольшое ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.008"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.007",
-          "state": "Подготовил неотправленное сообщение Исанэ; ожидает ответа о предпочтениях Шики.",
+          "seen": "s31.text.008",
+          "state": "Показал карту и дал вводное объяснение; предложил Шики учебник, готов познакомить с городом при его желании.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Подготовил неотправленное сообщение Исанэ; ожидает ответа о предпочтениях Шики.",
+          "state": "Показал карту и дал вводное объяснение; предложил Шики учебник, готов познакомить с городом при его желании.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.007"
+        "s31.text.008"
       ]
     },
     "archive_custodian": {
@@ -1571,7 +1571,7 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.007",
+          "seen": "s31.text.008",
           "state": "Запечатан; отреагировал облегчением на уточнение цены."
         },
         {
@@ -1580,8 +1580,7 @@
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json",
-        "s31.text.007"
+        "recovery/HOT.json"
       ]
     },
     "dzyun": {
@@ -3734,7 +3733,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -3742,13 +3741,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T08:53:00",
-          "excerpt": "оцучи:** — Суммарная нагрузка практически не изменилась. Искать нужно не в телах этих подопытных, а там, где их цепи сходятся. **Исанэ Котэцу:** — Пациентов, Куроцучи. **Маюри Куроцучи:** — Какая существенная терминологическая поправка. Шики ещё раз осмотрел п",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.013"
         },
         {
           "at": "0023-03-24T10:30:00",
@@ -3763,6 +3755,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.055"
+        },
+        {
+          "at": "0023-03-24T11:44:00",
+          "excerpt": "лейтенант и офицеры. Главнокомандующий — Сюнсуй Кёраку. Арата начал отмечать на карте расположение нескольких подразделений. | Отряд | Капитан | Основная сфера | |---|---|---| | I | Сюнсуй Кёраку | Общее командование | | II | Сой Фон | Тайные операции и безопа",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.008"
         }
       ],
       "projections": [
@@ -7148,7 +7147,7 @@
       "id": "mayuri",
       "kind": "npc",
       "label": "Маюри Куроцучи",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7156,13 +7155,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0023-03-24T09:46:00",
-          "excerpt": "ядом Арата сформировал небольшую устойчивую конструкцию из духовной энергии, лишённую собственной души. **Маюри Куроцучи:** — Регистрация начата. #### Аура холода Из-под истлевшей мантии потянулся низкий белёсый туман. Изумрудные глаза остались единственной ра",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.034"
         },
         {
           "at": "0023-03-24T09:48:00",
@@ -7177,6 +7169,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.036"
+        },
+        {
+          "at": "0023-03-24T11:44:00",
+          "excerpt": "ующий — Сюнсуй Кёраку. Арата начал отмечать на карте расположение нескольких подразделений. | Отряд | Капитан | Основная сфера | |---|---|---| | I | Сюнсуй Кёраку | Общее командование | | II | Сой Фон | Тайные операции и безопасность | | IV | Исанэ Котэцу | Ме",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.008"
         }
       ],
       "projections": [
@@ -27352,12 +27351,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.007",
+        "s31.text.008",
         "s31.text.002",
         "s31.text.003",
         "s31.text.004",
         "s31.text.005",
-        "s31.text.006"
+        "s31.text.006",
+        "s31.text.007"
       ]
     },
     "place:efdf2a7511d666db": {
@@ -31863,7 +31863,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31871,13 +31871,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:08:00",
-          "excerpt": "ил <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:49</text> ### Дом Араты и Сой Фон. Гостиная **Мугами Шики:** — Неизвестно, но я немного надеюсь, что да. Ведь неизвестно, что будет, когда я умру. Моя жизнь хоть и дольше, но не бесконеч",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.005"
         },
         {
           "at": "0023-03-24T11:09:00",
@@ -31892,21 +31885,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.007"
+        },
+        {
+          "at": "0023-03-24T11:44:00",
+          "excerpt": "гда Шики вернулся в гостиную, на столе лежали несколько книг, свёрнутые карты и письменные принадлежности. Сой Фон принесла свежий чай. Арата убрал свои зарисовки духовной структуры Сайто и развернул большую карту. В её центре располагался окружённый стенами г",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.008"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s31.text.007",
-          "state": "Подтвердила гостеприимство, ушла на кухню с пустой чашкой.",
+          "seen": "s31.text.008",
+          "state": "Ушла по служебной необходимости связываться с Исанэ о заключённых.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
         }
       ],
       "sources": [
         "recovery/cast/soifon.json",
-        "s31.text.007"
+        "s31.text.008"
       ]
     },
     "sota": {
@@ -34334,5 +34334,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3330
+  "source_turns_indexed": 3331
 }
