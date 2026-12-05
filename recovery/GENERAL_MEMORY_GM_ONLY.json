@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s30.text.059",
+  "cursor": "s30.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T10:33:00",
-          "excerpt": "пряжение лицевых мышц. Капитан опустил чашку и взглянул на закрытую дверь. Улыбку он скрывать не стал. **Кагэцу Арата:** — Только ей этого не говорите при подчинённых. Мне потом достанется. Он тихо рассмеялся и принялся отделять палочками мясо рыбы от костей. ",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.057"
         },
         {
           "at": "0023-03-24T10:38:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.059"
+        },
+        {
+          "at": "0023-03-24T10:42:00",
+          "excerpt": "капитанах заставил его вновь вернуться к служебным делам. **Мугами Шики:** — Сколько капитанов там? **Кагэцу Арата:** — Всех? Не знаю. Готэй существует больше тысячи лет. За это время погибло немало капитанов, а переписи обитателей Ада у нас никогда не было. О",
+          "source": "archive/session-030-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s30.text.060"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s30.text.059",
-          "state": "Принял объяснение Шики о временном риске; получил доклад о стабильности узников и опор, предложил пожить в своём с Сой Фон доме, запросил её согласие.",
+          "seen": "s30.text.060",
+          "state": "Ответил, что не знает полного числа капитанов в Аду; ожидает запрошенный список проведённых церемоний.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Принял объяснение Шики о временном риске; получил доклад о стабильности узников и опор, предложил пожить в своём с Сой Фон доме, запросил её согласие.",
+          "state": "Ответил, что не знает полного числа капитанов в Аду; ожидает запрошенный список проведённых церемоний.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s30.text.059"
+        "s30.text.060"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T10:33:00",
-          "excerpt": "е сопровождалось прежним влечением через границу миров. Теперь оно воспринималось гораздо ближе и спокойнее. **Дзанму-но-Гайо:** — У тебя есть дети, Коссогта? Арата отложил палочки. Вопрос, судя по его реакции, оказался для него не менее интересным, чем для за",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.057"
         },
         {
           "at": "0023-03-24T10:38:00",
@@ -1567,21 +1560,28 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.059"
+        },
+        {
+          "at": "0023-03-24T10:42:00",
+          "excerpt": ". Его голос был спокойным, лишённым прежнего напряжения, сопровождавшего контакт с удерживающими цепями. **Дзанму-но-Гайо:** — Я ощущал множество крупных духовных очагов. Но плотность души ничего не говорит о её прежнем звании. Арата согласно кивнул. Он сложил",
+          "source": "archive/session-030-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s30.text.060"
         }
       ],
       "projections": [
         {
-          "seen": "s30.text.059",
-          "state": "Выразил желание когда-нибудь увидеть семью Шики, не инициируя зов или переход."
+          "seen": "s30.text.060",
+          "state": "Сообщил, что высокая духовная плотность не позволяет определить бывшее капитанское звание."
         },
         {
-          "state": "Выразил желание когда-нибудь увидеть семью Шики, не инициируя зов или переход."
+          "state": "Сообщил, что высокая духовная плотность не позволяет определить бывшее капитанское звание."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
         "recovery/HOT.json",
-        "s30.text.059"
+        "s30.text.060"
       ]
     },
     "dzyun": {
@@ -3776,8 +3776,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/isane.json",
-        "s30.text.059"
+        "recovery/cast/isane.json"
       ]
     },
     "itachi": {
@@ -6055,8 +6054,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kurobe.json",
-        "s30.text.059"
+        "recovery/cast/kurobe.json"
       ]
     },
     "kuroda_mayu": {
@@ -24765,10 +24763,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s30.text.059",
+        "s30.text.060",
         "s30.text.056",
         "s30.text.057",
-        "s30.text.058"
+        "s30.text.058",
+        "s30.text.059"
       ]
     },
     "place:d07d27b1b8ef5601": {
@@ -30036,8 +30035,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/saito.json",
-        "s30.text.059"
+        "recovery/cast/saito.json"
       ]
     },
     "saizen_gengo": {
@@ -34286,5 +34284,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3319
+  "source_turns_indexed": 3320
 }
