@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.028: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
+- s30.text.027: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.026: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s30.text.025: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.024: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`)
@@ -60,5 +62,3 @@
 - s29.text.040: Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`)
 - s29.text.039: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
 - s29.text.038: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), Йиг (`npc/yig`)
-- s29.text.037: Сехет (`npc/sehet_s23`), Йиг (`npc/yig`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
-- s29.text.036: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), Йиг (`npc/yig`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
