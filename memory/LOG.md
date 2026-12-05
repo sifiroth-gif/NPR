@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.032: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`)
 - s30.text.031: Дзанму-но-Гайо (`npc/dzanmu`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
 - s30.text.030: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
 - s30.text.029: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
@@ -61,4 +62,3 @@
 - s29.text.044: Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
 - s29.text.043: Мугами Карин (`npc/karin`), поправки игрока: 2
 - s29.text.042: Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s29.text.041: Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`), Коюки (`npc/western_nest_young_courier`), Манда (`npc/manda`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Йиг (`npc/yig`)
