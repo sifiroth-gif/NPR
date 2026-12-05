@@ -21,7 +21,7 @@
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 37 ход(ов), s28–s30
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
-- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 33 ход(ов), s30–s30
+- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 34 ход(ов), s30–s30
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
 - Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 29 ход(ов), s25–s25
