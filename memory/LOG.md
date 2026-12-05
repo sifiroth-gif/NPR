@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.045: Кагэцу Арата (`npc/arata`), Куробэ (`npc/kurobe`), Фурофуси Сайто (`npc/saito`), план сюжета
 - s30.text.044: Фурофуси Сайто (`npc/saito`), Куробэ (`npc/kurobe`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), план сюжета
 - s30.text.043: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), Фурофуси Сайто (`npc/saito`), план сюжета
 - s30.text.042: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), план сюжета, бой
@@ -61,4 +62,3 @@
 - s29.text.057: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
 - s29.text.056: Обито Учиха (`npc/obito_uchikha`), Какаши Хатакэ (`npc/kakashi`), Рин Нохара (`npc/rin_nohara`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Наруто Узумаки (`npc/naruto`)
 - s29.text.055: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Минато Намикадзе (`npc/minato`), Рин Нохара (`npc/rin_nohara`), поправки игрока: 1
-- s29.text.054: Минато Намикадзе (`npc/minato`), Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
