@@ -11,8 +11,8 @@
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
 - Кумогакуре, госпиталь · `places/kumogakure-gospital` · 52 ход(ов), s26–s28
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
+- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 51 ход(ов), s30–s31
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
-- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 50 ход(ов), s30–s31
 - Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 50 ход(ов), s20–s23
 - Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 49 ход(ов), s23–s24
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 46 ход(ов), s09–s22
