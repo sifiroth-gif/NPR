@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.048: Куробэ (`npc/kurobe`), Кагэцу Арата (`npc/arata`), Фурофуси Сайто (`npc/saito`)
 - s30.text.047: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), план сюжета
 - s30.text.046: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Куробэ (`npc/kurobe`), план сюжета
 - s30.text.045: Кагэцу Арата (`npc/arata`), Куробэ (`npc/kurobe`), Фурофуси Сайто (`npc/saito`), план сюжета
@@ -61,4 +62,3 @@
 - s29.text.060: Мугами Карин (`npc/karin`)
 - s29.text.059: Мугами Карин (`npc/karin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
 - s29.text.058: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Кабуто Якуши (`npc/kabuto`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), поправки игрока: 1
-- s29.text.057: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), поправки игрока: 1
