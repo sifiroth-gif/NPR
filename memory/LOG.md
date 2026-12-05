@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s30.text.002: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`)
 - s30.text.001: Мугами Карин (`npc/karin`), Манда (`npc/manda`), линия `shiki_otherworld_call`, план сюжета
 - s29.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`)
 - s29.text.068: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`)
@@ -61,4 +62,3 @@
 - s29.text.014: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.013: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.012: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
-- s29.text.011: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
