@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.004",
+  "cursor": "s31.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T11:04:00",
-          "excerpt": "у. **Сой Фон:** — Сто шестьдесят. Не прибавляйте мне лишнего. Арата прикрыл рот ладонью, сдерживая смех. **Кагэцу Арата:** — Нет, Шики, совершенно серьёзно. Мы ведь не люди в привычном тебе смысле. **Сой Фон:** — Я поступила в тайные силы задолго до твоего рож",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.002"
         },
         {
           "at": "0023-03-24T11:06:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.004"
+        },
+        {
+          "at": "0023-03-24T11:08:00",
+          "excerpt": "л голову. На его лице мелькнуло неподдельное изумление, сменившееся совершенно серьёзным выражением. **Кагэцу Арата:** — Ты отдал им годы собственной жизни?! Из глубины дома доносился шум набирающейся воды. За перегородкой сад понемногу наполнялся солнечным св",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.005"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.004",
-          "state": "В гостиной, спросил о наследовании природы Шики детьми.",
+          "seen": "s31.text.005",
+          "state": "В гостиной, серьёзно обеспокоен возможной ценой освобождения душ.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В гостиной, спросил о наследовании природы Шики детьми.",
+          "state": "В гостиной, серьёзно обеспокоен возможной ценой освобождения душ.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.004"
+        "s31.text.005"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T10:49:00",
-          "excerpt": "Он посмотрел на единственное имя в правой колонке. Кончик кисти оставил на бумаге маленькую чёрную точку. **Дзанму-но-Гайо:** — Коссогта, если мы установим связь с удерживающим контуром снова, можно искать именно души, поступившие вследствие этих ритуалов. Не ",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.062"
         },
         {
           "at": "0023-03-24T10:51:00",
@@ -1567,20 +1560,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.003"
+        },
+        {
+          "at": "0023-03-24T11:08:00",
+          "excerpt": "ил чашку. Некоторое время он молчал, глядя на собственные ладони. Затем провёл большим пальцем по рукояти Дзанму-но-Гайо. Под тканью обмотки проступали небольшие неровности, оставленные многолетним использованием клинка. **Кагэцу Арата:** — Знаешь, я прожил со",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.005"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.004",
-          "state": "Различил понятия наказания за вину и удержания из-за плотности души."
+          "seen": "s31.text.005",
+          "state": "Запечатан; самостоятельно спросил о цене освобождения Сайто."
         },
         {
-          "state": "Различил понятия наказания за вину и удержания из-за плотности души."
+          "state": "Запечатан; самостоятельно спросил о цене освобождения Сайто."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s31.text.005"
       ]
     },
     "dzyun": {
@@ -27351,9 +27352,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.004",
+        "s31.text.005",
         "s31.text.002",
-        "s31.text.003"
+        "s31.text.003",
+        "s31.text.004"
       ]
     },
     "place:efdf2a7511d666db": {
@@ -31859,7 +31861,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31867,13 +31869,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:04:00",
-          "excerpt": "а? <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:45</text> ### Дом Араты и Сой Фон. Гостиная **Мугами Шики:** — Спасибо. Оставив обувь и верхний плащ в прихожей, Шики прошёл в гостевую комнату. Здесь пахло сухим деревом и чистым постел",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.002"
         },
         {
           "at": "0023-03-24T11:06:00",
@@ -31888,6 +31883,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.004"
+        },
+        {
+          "at": "0023-03-24T11:08:00",
+          "excerpt": "ил <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:49</text> ### Дом Араты и Сой Фон. Гостиная **Мугами Шики:** — Неизвестно, но я немного надеюсь, что да. Ведь неизвестно, что будет, когда я умру. Моя жизнь хоть и дольше, но не бесконеч",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.005"
         }
       ],
       "projections": [
@@ -31901,8 +31903,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/soifon.json",
-        "s31.text.004"
+        "recovery/cast/soifon.json"
       ]
     },
     "sota": {
@@ -34330,5 +34331,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3327
+  "source_turns_indexed": 3328
 }
