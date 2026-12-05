@@ -19,8 +19,8 @@
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 40 ход(ов), s08–s26
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 37 ход(ов), s28–s30
+- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 36 ход(ов), s30–s30
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
-- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 35 ход(ов), s30–s30
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
