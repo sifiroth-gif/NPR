@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s29.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), Мугами Карин (`npc/karin`)
 - s29.text.068: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сирамэ (`npc/shirame`)
 - s29.text.067: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s29.text.066: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Обито Учиха (`npc/obito_uchikha`), Наруто Узумаки (`npc/naruto`), Какаши Хатакэ (`npc/kakashi`), Рин Нохара (`npc/rin_nohara`), Кабуто Якуши (`npc/kabuto`), Саске Учиха (`npc/sasuke`), Орочимару (`npc/orochimaru`), Коюки (`npc/western_nest_young_courier`), план сюжета, поправки игрока: 3
@@ -61,4 +62,3 @@
 - s29.text.012: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.011: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
 - s29.text.010: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
-- s29.text.009: Обито Учиха (`npc/obito_uchikha`), Человек в маске (`npc/chelovek_v_maske`)
