@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.003",
+  "cursor": "s31.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T10:59:00",
-          "excerpt": "аметно дрогнул. **Сой Фон:** — Мне сто шестьдесят лет. Пожалуй, переживу. Арата негромко рассмеялся. **Кагэцу Арата:** — Поосторожнее, Шики. Сейчас ещё выяснится, что из нас троих ты самый молодой. Они вышли на улицу. Сейрейтей постепенно пробуждался: за дерев",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.001"
         },
         {
           "at": "0023-03-24T11:04:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.003"
+        },
+        {
+          "at": "0023-03-24T11:07:00",
+          "excerpt": "Арата несколько секунд смотрел на него, а затем неожиданно рассмеялся. Напряжение в его плечах спало. **Кагэцу Арата:** — Ха! А я-то приготовился выслушать какую-нибудь фундаментальную теорию существования. **Сой Фон:** — Это ты у нас любишь усложнять простые ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.004"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.003",
-          "state": "В гостиной, спросил Шики о предпочтении человеческой идентичности.",
+          "seen": "s31.text.004",
+          "state": "В гостиной, спросил о наследовании природы Шики детьми.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В гостиной, спросил Шики о предпочтении человеческой идентичности.",
+          "state": "В гостиной, спросил о наследовании природы Шики детьми.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.003"
+        "s31.text.004"
       ]
     },
     "archive_custodian": {
@@ -1571,7 +1571,7 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.003",
+          "seen": "s31.text.004",
           "state": "Различил понятия наказания за вину и удержания из-за плотности души."
         },
         {
@@ -1580,8 +1580,7 @@
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json",
-        "s31.text.003"
+        "recovery/HOT.json"
       ]
     },
     "dzyun": {
@@ -27352,8 +27351,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.003",
-        "s31.text.002"
+        "s31.text.004",
+        "s31.text.002",
+        "s31.text.003"
       ]
     },
     "place:efdf2a7511d666db": {
@@ -31859,7 +31859,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 35,
+      "mention_count": 36,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31867,13 +31867,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T10:59:00",
-          "excerpt": "Ведите господа капитаны. И капитан Сой фон, видел как вы отреагировали на слово \"девушка\" прошу простить. Вы просто достаточно молодо выглядите, не хотел вас обидеть <text color=\"secondary\" size=\"xs\">Воскресенье, 1",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.001"
         },
         {
           "at": "0023-03-24T11:04:00",
@@ -31888,28 +31881,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.003"
+        },
+        {
+          "at": "0023-03-24T11:07:00",
+          "excerpt": "ок <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 06:48</text> ### Дом Араты и Сой Фон. Гостиная Шики потёр затылок, слегка шевельнув серебристыми прядями волос. **Мугами Шики:** — Потому что хочу, наверное. Арата несколько секунд смотрел ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.004"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s31.text.003",
-          "state": "Сидит рядом с Аратой, удивлена заявлением Шики о времени и молодым обликом.",
+          "seen": "s31.text.004",
+          "state": "Ушла из гостиной готовить ванную.",
           "voice": "Короткая, резкая, предметная речь.",
-          "wants": "Удержать кордон и защитить людей."
-        },
-        {
-          "fears": "Необратимые потери близких и прорыв опасного контура.",
-          "role": "Капитан Второго отряда и Онмицукидо.",
-          "state": "Сидит рядом с Аратой, удивлена заявлением Шики о времени и молодым обликом.",
           "wants": "Удержать кордон и защитить людей."
         }
       ],
       "sources": [
         "recovery/cast/soifon.json",
-        "recovery/HOT.json",
-        "s31.text.003"
+        "s31.text.004"
       ]
     },
     "sota": {
@@ -32490,7 +32483,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 179,
+      "mention_count": 180,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -32498,13 +32491,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0013-03-01T16:08:03",
-          "excerpt": "з глубины показался исполинский обитатель океана. Его чувствительные органы коснулись неподвижных отростков. Существо некоторое время исследовало незнакомую плоть, после чего удалилось. Оно не пришло спасать Шики и не собиралось его убивать. Здесь не существов",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.097"
         },
         {
           "at": "0023-03-24T08:54:00",
@@ -32519,6 +32505,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.018"
+        },
+        {
+          "at": "0023-03-24T11:07:00",
+          "excerpt": "ди привычных вещей, это несоответствие стало особенно заметным. **Сой Фон:** — Никогда бы не подумала, что существо старше самого времени будет смущённо чесать затылок. Снаружи негромко зашелестели листья клёна. Утренний свет постепенно проникал глубже в комна",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.004"
         }
       ],
       "projections": [
@@ -34337,5 +34330,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3326
+  "source_turns_indexed": 3327
 }
