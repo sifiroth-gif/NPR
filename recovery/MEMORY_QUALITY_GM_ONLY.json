@@ -10,13 +10,14 @@
     "place:04fb08535c94f557",
     "kurobe"
   ],
-  "cursor": "s31.text.031",
+  "cursor": "s31.text.032",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3878,
-  "index_entities": 1340,
-  "index_source_records": 3354,
-  "indexed_cursor": "s31.text.031",
+  "focus_bytes": 3989,
+  "index_entities": 1341,
+  "index_source_records": 3355,
+  "indexed_cursor": "s31.text.032",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 52,
     "npc": 321,
@@ -30,6 +31,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s31.text.032:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,9 +489,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
