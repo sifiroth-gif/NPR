@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.086: Исанэ Котэцу (`npc/isane`), вещь `sumi_sword`
 - s32.text.085: Исанэ Котэцу (`npc/isane`)
 - s32.text.084: Исанэ Котэцу (`npc/isane`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s32.text.083: Исанэ Котэцу (`npc/isane`), Хаяси (`npc/hayashi_iv`), Юмитика Аясэгава (`npc/yumichika`), поправки игрока: 1
@@ -58,4 +59,3 @@
 - s32.text.029: Рецу Унохана (`npc/unohana`), Кагэцу Арата (`npc/arata`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s32.text.028: Рецу Унохана (`npc/unohana`)
 - s32.text.027: Рецу Унохана (`npc/unohana`), поправки игрока: 1
-- s32.text.026: Кагэцу Арата (`npc/arata`)
