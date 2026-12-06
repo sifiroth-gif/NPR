@@ -1,21 +1,20 @@
 {
   "current_focus": [
-    "arata",
-    "dzanmu",
-    "place:0aee5f2f63385e6c",
+    "place:1ac484742c64941a",
     "kurobe"
   ],
-  "cursor": "s31.text.038",
+  "cursor": "s31.text.039",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1835,
-  "index_entities": 1345,
-  "index_source_records": 3360,
-  "indexed_cursor": "s31.text.038",
+  "focus_bytes": 863,
+  "index_entities": 1347,
+  "index_source_records": 3361,
+  "indexed_cursor": "s31.text.039",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 321,
-    "place": 966,
+    "place": 967,
     "thread": 1
   },
   "missing_critical": [],
@@ -25,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s31.text.039:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -477,9 +482,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
