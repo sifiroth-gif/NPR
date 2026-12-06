@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.058",
+  "cursor": "s32.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -831,22 +831,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s32.text.058:0": {
-      "aliases": [
-        "canon:s32.text.058:0",
-        "s32.text.058: по наблюдению игрока и собственному представлению Иккаку — лейтенант XI; предыдущие доступные текстовые фрагменты Bleach III S39–46 не установили его звание, принято "
-      ],
-      "facts": [],
-      "id": "canon:s32.text.058:0",
-      "kind": "canon",
-      "label": "s32.text.058: по наблюдению игрока и собственному представлению Иккаку — лейтенант XI; предыдущие доступные текстовые фрагменты Bleach III S39–46 не установили его звание, принято ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s32.text.058"
       ]
     },
     "captive_guard": {
@@ -6790,7 +6774,7 @@
       "id": "madarame",
       "kind": "npc",
       "label": "Иккаку Мадарамэ",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-03-30T15:44:20",
@@ -6805,21 +6789,28 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.058"
+        },
+        {
+          "at": "0023-03-30T15:46:20",
+          "excerpt": "отя, может, просто базовый, который вы потом развиваете. На слове «однообразен» Иккаку прищурился. **Иккаку Мадарамэ:** — Однообразен? А сколько разных способов разрубить человека тебе требуется? Он рассмеялся, но в его голосе появилось заметное раздражение. *",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.059"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.058",
-          "state": "Прочёл документы, распорядился изменить распределение двух бойцов, спрашивает о мире Шики."
+          "seen": "s32.text.059",
+          "state": "Предложил бой до первой крови с настоящими клинками, без высвобождения занпакто; ждёт согласия."
         },
         {
-          "state": "Прочёл документы, распорядился изменить распределение двух бойцов, спрашивает о мире Шики."
+          "state": "Предложил бой до первой крови с настоящими клинками, без высвобождения занпакто; ждёт согласия."
         }
       ],
       "sources": [
         "recovery/cast/madarame.json",
         "recovery/HOT.json",
-        "s32.text.058"
+        "s32.text.059"
       ]
     },
     "manda": {
@@ -17084,7 +17075,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.058",
+        "s32.text.059",
         "s32.text.047",
         "s32.text.048",
         "s32.text.049",
@@ -17094,7 +17085,8 @@
         "s32.text.054",
         "s32.text.055",
         "s32.text.056",
-        "s32.text.057"
+        "s32.text.057",
+        "s32.text.058"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32135,7 +32127,7 @@
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32143,13 +32135,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
-        },
-        {
-          "at": "0023-03-30T15:43:30",
-          "excerpt": "лекцию? Не дожидаясь ответа, лысый синигами повернулся к Гэнде. **Мадарамэ:** — Покажи, как ты на него пошёл. Гэнда нехотя поднялся. Он взял другое тренировочное оружие и воспроизвёл первый замах, остановив клинок в воздухе. Мадарамэ подошёл сбоку и толкнул ег",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.056"
         },
         {
           "at": "0023-03-30T15:44:20",
@@ -32164,6 +32149,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.058"
+        },
+        {
+          "at": "0023-03-30T15:46:20",
+          "excerpt": "мой удар. Главное, чтобы ты его пропустил. Лейтенант извлёк занпакто. Металл коротко блеснул на солнце. Гэнда, заметив обнажённый клинок, поспешно убрал корзину с оружием под навес. Несколько синигами, уже вернувшихся к своим занятиям, вновь собрались возле пл",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.059"
         }
       ],
       "projections": [
@@ -35165,5 +35157,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3435
+  "source_turns_indexed": 3436
 }
