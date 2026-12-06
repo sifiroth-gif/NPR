@@ -3,17 +3,17 @@
     "arata",
     "dzanmu",
     "kyoraku",
-    "yamamoto",
     "place:04fb08535c94f557",
     "kurobe"
   ],
-  "cursor": "s31.text.053",
+  "cursor": "s31.text.054",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2425,
-  "index_entities": 1350,
-  "index_source_records": 3375,
-  "indexed_cursor": "s31.text.053",
+  "focus_bytes": 2079,
+  "index_entities": 1351,
+  "index_source_records": 3376,
+  "indexed_cursor": "s31.text.054",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 323,
@@ -27,6 +27,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s31.text.054:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -479,9 +485,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
