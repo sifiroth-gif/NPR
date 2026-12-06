@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.050",
+  "cursor": "s32.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17027,10 +17027,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.050",
+        "s32.text.051",
         "s32.text.047",
         "s32.text.048",
-        "s32.text.049"
+        "s32.text.049",
+        "s32.text.050"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32053,7 +32054,7 @@
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32075,23 +32076,30 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.050"
+        },
+        {
+          "at": "0023-03-30T15:40:40",
+          "excerpt": ", захват бакена рукой разрушение и удар в солнечное сплетение# <caption>Сейрейтей · 11:22</caption> Гэнда выдержал несколько секунд, ожидая встречной атаки. Шики не двигался. Со стороны помоста донёсся чей-то нетерпеливый свист. Гэнда бросил короткий взгляд на",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.051"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.050",
-          "state": "Не сумел попасть по Шики даже при закрытых глазах; сменил тактику на удержание пространства и встречную атаку."
+          "seen": "s32.text.051",
+          "state": "Проиграл Шики, временно затруднено дыхание, пришёл в себя, унижен насмешкой товарища."
         },
         {
           "role": "по подписи в сцене",
-          "state": "Не сумел попасть по Шики даже при закрытых глазах; сменил тактику на удержание пространства и встречную атаку."
+          "state": "Проиграл Шики, временно затруднено дыхание, пришёл в себя, унижен насмешкой товарища."
         }
       ],
       "sources": [
         "recovery/cast/shirokoplechiy_sinigami.json",
         "recovery/HOT.json",
-        "s32.text.050"
+        "s32.text.051"
       ]
     },
     "shizune": {
@@ -35046,5 +35054,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3427
+  "source_turns_indexed": 3428
 }
