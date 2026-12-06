@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.011",
+  "cursor": "s31.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 65,
+      "mention_count": 66,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T11:57:00",
-          "excerpt": "спел заметно остыть. На последних словах капитан рассмеялся и откинулся назад, опираясь ладонями на татами. **Кагэцу Арата:** — Ненавидишь бюрократию? А говоришь так, словно половину жизни занимался государственным управлением. Он потянулся за коммуникатором. ",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.009"
         },
         {
           "at": "0023-03-24T12:02:00",
@@ -505,20 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.011"
+        },
+        {
+          "at": "0023-03-24T20:28:00",
+          "excerpt": "и. Со стороны входа послышались шаги. Кто-то снял обувь и прошёл по коридору. Походка была знакомой. **Кагэцу Арата:** — Шики? Ты уже закончил? Капитан остановился у открытой перегородки. На нём было белое хаори, а под мышкой он держал тонкую папку. На рукаве ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.012"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.011",
-          "state": "Не мешал восстановлению Шики; ушёл заниматься делами.",
+          "seen": "s31.text.012",
+          "state": "Вернулся домой с папкой схем, документы и аванс не выданы.",
           "voice": "Предметная, внимательная речь.",
+          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
+        },
+        {
+          "role": "Капитан Тринадцатого отряда",
+          "state": "Вернулся домой с папкой схем, документы и аванс не выданы.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "s31.text.011"
+        "recovery/HOT.json",
+        "s31.text.012"
       ]
     },
     "archive_custodian": {
@@ -1532,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1540,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T11:09:00",
-          "excerpt": "Ах… Да, я опять говорю о вас как о двух отдельных существах. Извини. Из ножен раздался голос Дзанму. **Дзанму-но-Гайо:** — Значит, за Сайто ты не отдал ни одного дня? Клинок оставался совершенно неподвижным. После произнесённых слов наступило короткое молчание",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.006"
         },
         {
           "at": "0023-03-24T11:57:00",
@@ -1561,16 +1560,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.010"
+        },
+        {
+          "at": "0023-03-24T20:28:00",
+          "excerpt": "и ещё неделю будут переписываться. Он тяжело опустился на татами возле порога и положил папку на колени. **Дзанму-но-Гайо:** — Кассогта, самостоятельно установить связь с удерживающим контуром Ада нам не удалось. Арата расстегнул застёжку папки. Внутри лежали ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.010",
-          "state": "Предложил самостоятельно с Аратой проверить доступность связи с удерживающим контуром Ада при следующем посещении пограничной камеры."
+          "seen": "s31.text.012",
+          "state": "При Арате, сообщил о неудаче установления связи с контуром."
+        },
+        {
+          "state": "При Арате, сообщил о неудаче установления связи с контуром."
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json"
+        "recovery/cast/dzanmu.json",
+        "recovery/HOT.json",
+        "s31.text.012"
       ]
     },
     "dzyun": {
@@ -10227,6 +10238,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s31.text.012",
         "s31.text.011"
       ]
     },
@@ -31919,7 +31931,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 42,
+      "mention_count": 43,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31927,13 +31939,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:44:00",
-          "excerpt": "гда Шики вернулся в гостиную, на столе лежали несколько книг, свёрнутые карты и письменные принадлежности. Сой Фон принесла свежий чай. Арата убрал свои зарисовки духовной структуры Сайто и развернул большую карту. В её центре располагался окружённый стенами г",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.008"
         },
         {
           "at": "0023-03-24T11:57:00",
@@ -31948,6 +31953,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.011"
+        },
+        {
+          "at": "0023-03-24T20:28:00",
+          "excerpt": "е# <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 16:09</text> ### Дом Араты и Сой Фон. Гостевая комната Шики забрал поднос и аккуратно разместил его на низком столике возле стены. Вода оставалась прохладной, а чай успел остыть. Рисовые ле",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.012"
         }
       ],
       "projections": [
@@ -34389,5 +34401,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3334
+  "source_turns_indexed": 3335
 }
