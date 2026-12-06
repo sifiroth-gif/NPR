@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.013",
+  "cursor": "s31.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 67,
+      "mention_count": 68,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T20:25:00",
-          "excerpt": "опросы. Арата с любопытством посмотрел на светлую чешую Шики, но воздержался от очередного вопроса. **Кагэцу Арата:** — Хорошо. Я буду заниматься своими делами. Отдыхай. Шики вернулся в гостевую комнату. Суми находился там же, где его оставили утром, рядом с о",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.011"
         },
         {
           "at": "0023-03-24T20:28:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.013"
+        },
+        {
+          "at": "0023-03-24T20:53:00",
+          "excerpt": "больше о тех, за кем мы идём. Некоторые, как сказала та милая девушка, совершенно не захотят назад. **Кагэцу Арата:** — Милая девушка… Сайто? Ха! Видел бы ты её несколько месяцев назад. Арата дождался Шики у выхода из дома. За воротами семейных владений начина",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.014"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.013",
-          "state": "Готовится вернуться на пост, уведомил дежурного, запросил подготовку камеры и состояние накопителей.",
+          "seen": "s31.text.014",
+          "state": "Прибыл с Шики к внешнему периметру; желает лично говорить с Укитакэ при контакте.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Готовится вернуться на пост, уведомил дежурного, запросил подготовку камеры и состояние накопителей.",
+          "state": "Прибыл с Шики к внешнему периметру; желает лично говорить с Укитакэ при контакте.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.013"
+        "s31.text.014"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 42,
+      "mention_count": 43,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T12:02:00",
-          "excerpt": "должен написать обоснование, подготовить помещение и разобраться с твоим удостоверением. Из ножен донёсся голос Дзанму. **Дзанму-но-Гайо:** — А я намерен выяснить, можно ли установить связь с удерживающим контуром Ада без повторного вмешательства Кассогты. Ара",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.010"
         },
         {
           "at": "0023-03-24T20:28:00",
@@ -1567,11 +1560,18 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.013"
+        },
+        {
+          "at": "0023-03-24T20:53:00",
+          "excerpt": "му наставнику. Он действительно старался сохранить жизнь даже там, где остальные считали её потерю неизбежной. **Дзанму-но-Гайо:** — Его присутствие по ту сторону границы уже наблюдалось. **Кагэцу Арата:** — Да. Если мы встретим его, я хотел бы сначала поговор",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.014"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.013",
+          "seen": "s31.text.014",
           "state": "При Арате, сообщил о неудаче установления связи с контуром."
         },
         {
@@ -1581,7 +1581,7 @@
       "sources": [
         "recovery/cast/dzanmu.json",
         "recovery/HOT.json",
-        "s31.text.013"
+        "s31.text.014"
       ]
     },
     "dzyun": {
@@ -7230,8 +7230,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json",
-        "s31.text.013"
+        "recovery/cast/mayuri.json"
       ]
     },
     "meat_purchase_s21": {
@@ -10239,9 +10238,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.013",
         "s31.text.011",
-        "s31.text.012"
+        "s31.text.012",
+        "s31.text.013"
       ]
     },
     "place:13116ab4a56694b4": {
@@ -15266,6 +15265,25 @@
         "s10.text.090",
         "s10.text.091",
         "s10.text.097"
+      ]
+    },
+    "place:52aa0043c8856400": {
+      "aliases": [
+        "place:52aa0043c8856400",
+        "Общество душ, Сейрейтей, внешний периметр пограничного поста",
+        "Общество душ",
+        "Сейрейтей",
+        "внешний периметр пограничного поста"
+      ],
+      "facts": [],
+      "id": "place:52aa0043c8856400",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, внешний периметр пограничного поста",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.014"
       ]
     },
     "place:52c5a18e986ac3ad": {
@@ -29161,7 +29179,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -29169,13 +29187,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0013-03-22T10:43:00",
-          "excerpt": "й это приглашением <caption>Пятница, 22 марта 1290 года · 10:41</caption> ### Конохагакуре. Кабинет Шестого Хокагэ **Мугами Шики:** — Хорошо. Кстати, Шестой, я хотел пригласить Обито в Кагэро и, соответственно, взять покровительство и надзор. Обито, считай это",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.055"
         },
         {
           "at": "0013-03-22T10:46:00",
@@ -29190,6 +29201,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.057"
+        },
+        {
+          "at": "0023-03-24T20:53:00",
+          "excerpt": "ешность его спутника. **Кагэцу Арата:** — Фурофуси Сайто принадлежала к первому поколению Готэя. Капитан Шестого отряда. Тогда наша организация была гораздо менее благородной, чем принято изображать в учебниках. Он ненадолго замолчал. **Кагэцу Арата:** — Что к",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.014"
         }
       ],
       "projections": [],
@@ -30116,7 +30134,7 @@
       "id": "saito",
       "kind": "npc",
       "label": "Фурофуси Сайто",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0023-03-24T10:00:00",
@@ -30124,13 +30142,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.039"
-        },
-        {
-          "at": "0023-03-24T10:01:00",
-          "excerpt": "тделяя её от собственной плоти Коссогты. Сайто испуганно посмотрела на смыкающиеся вокруг неё стенки. **Фурофуси Сайто:** — Только не вздумай меня переварить! Через подключённые к цепям отростки Шики ощутил встречное воздействие. Ад исследовал формирующийся ко",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.046"
         },
         {
           "at": "0023-03-24T10:12:00",
@@ -30145,6 +30156,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.051"
+        },
+        {
+          "at": "0023-03-24T20:53:00",
+          "excerpt": "апитана, однако второй невольно обернулся, заметив необычную внешность его спутника. **Кагэцу Арата:** — Фурофуси Сайто принадлежала к первому поколению Готэя. Капитан Шестого отряда. Тогда наша организация была гораздо менее благородной, чем принято изображат",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.014"
         }
       ],
       "projections": [
@@ -34403,5 +34421,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3336
+  "source_turns_indexed": 3337
 }
