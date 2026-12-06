@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.012",
+  "cursor": "s31.text.013",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T12:02:00",
-          "excerpt": "е о добровольности сотрудничества. Гражданские вопросы вынесем отдельно, если они действительно возникнут. **Кагэцу Арата:** — Я могу предоставить ему отдельную комнату при Тринадцатом отряде. **Сюнсуй Кёраку:** — Предоставь, если господин Мугами захочет перее",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.010"
         },
         {
           "at": "0023-03-24T20:25:00",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.012"
+        },
+        {
+          "at": "0023-03-24T20:30:00",
+          "excerpt": "перестал собирать посуду. Его взгляд задержался на Шики, затем капитан выпрямился и отложил чайник. **Кагэцу Арата:** — Полностью восстановился? Хорошо. Тогда можно возвращаться на пограничный пост. Он достал коммуникатор и связался с дежурным офицером. Устало",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.013"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.012",
-          "state": "Вернулся домой с папкой схем, документы и аванс не выданы.",
+          "seen": "s31.text.013",
+          "state": "Готовится вернуться на пост, уведомил дежурного, запросил подготовку камеры и состояние накопителей.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Вернулся домой с папкой схем, документы и аванс не выданы.",
+          "state": "Готовится вернуться на пост, уведомил дежурного, запросил подготовку камеры и состояние накопителей.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.012"
+        "s31.text.013"
       ]
     },
     "archive_custodian": {
@@ -1538,7 +1538,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1546,13 +1546,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T11:57:00",
-          "excerpt": "щего и не дипломатического представителя, поскольку никто не устанавливал официальных отношений с твоим государством. **Дзанму-но-Гайо:** — И не объекта исследования. **Кагэцу Арата:** — Именно. Арата посмотрел на ножны своего занпакто. Рядом с ними лежала сде",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.009"
         },
         {
           "at": "0023-03-24T12:02:00",
@@ -1567,11 +1560,18 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.012"
+        },
+        {
+          "at": "0023-03-24T20:30:00",
+          "excerpt": "зволял различить изменение мышечного тонуса предплечья и едва заметное напряжение в области шеи капитана. **Дзанму-но-Гайо:** — На этот раз я постараюсь проследить не только за движением освобождённой души, но и за изменением её связей с Адом. Арата развернул ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.013"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.012",
+          "seen": "s31.text.013",
           "state": "При Арате, сообщил о неудаче установления связи с контуром."
         },
         {
@@ -1581,7 +1581,7 @@
       "sources": [
         "recovery/cast/dzanmu.json",
         "recovery/HOT.json",
-        "s31.text.012"
+        "s31.text.013"
       ]
     },
     "dzyun": {
@@ -7225,12 +7225,13 @@
       "projections": [
         {
           "role": "Капитан Двенадцатого отряда",
-          "seen": "s31.text.001",
+          "seen": "s31.text.013",
           "state": "Наблюдал три перемещения, предложил Шики переговорник, пока держит его сам."
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json"
+        "recovery/cast/mayuri.json",
+        "s31.text.013"
       ]
     },
     "meat_purchase_s21": {
@@ -10238,8 +10239,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.012",
-        "s31.text.011"
+        "s31.text.013",
+        "s31.text.011",
+        "s31.text.012"
       ]
     },
     "place:13116ab4a56694b4": {
@@ -31931,7 +31933,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 43,
+      "mention_count": 44,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -31939,13 +31941,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T11:57:00",
-          "excerpt": "окомандующий осведомлён о твоём появлении и участии в операции. Капитан Котэцу наблюдала твоё физическое состояние. Сой Фон лично руководила обеспечением безопасности при первом контакте. Куроцучи располагает сведениями о проведённых пробах. Повторно устанавли",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.009"
         },
         {
           "at": "0023-03-24T20:25:00",
@@ -31960,6 +31955,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.012"
+        },
+        {
+          "at": "0023-03-24T20:30:00",
+          "excerpt": "ым <text color=\"secondary\" size=\"xs\">Воскресенье, 1 ноября 2015 года · 16:11</text> ### Дом Араты и Сой Фон. Гостевая комната **Мугами Шики:** — В целом, я готов идти за вторым. Арата перестал собирать посуду. Его взгляд задержался на Шики, затем капитан выпря",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.013"
         }
       ],
       "projections": [
@@ -34401,5 +34403,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3335
+  "source_turns_indexed": 3336
 }
