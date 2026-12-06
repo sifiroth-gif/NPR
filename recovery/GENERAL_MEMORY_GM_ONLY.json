@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.109",
+  "cursor": "s32.text.110",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -833,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.109:0": {
+    "canon:s32.text.110:0": {
       "aliases": [
-        "canon:s32.text.109:0",
-        "s32.text.109: Сигё услышал утверждение о круговороте, не подтвердил его истинность и не согласился на извлечение. Спросил о добровольности ранее освобождённых. Шики не тратил чакру"
+        "canon:s32.text.110:0",
+        "s32.text.110: Шики прямо сообщил Сигё о разнице добровольности извлечений. Это сведения, переданные в разговоре, не реткон последующего возвращения Укитакэ к жизни. Сигё пока не со"
       ],
       "facts": [],
-      "id": "canon:s32.text.109:0",
+      "id": "canon:s32.text.110:0",
       "kind": "canon",
-      "label": "s32.text.109: Сигё услышал утверждение о круговороте, не подтвердил его истинность и не согласился на извлечение. Спросил о добровольности ранее освобождённых. Шики не тратил чакру",
+      "label": "s32.text.110: Шики прямо сообщил Сигё о разнице добровольности извлечений. Это сведения, переданные в разговоре, не реткон последующего возвращения Укитакэ к жизни. Сигё пока не со",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.109"
+        "s32.text.110"
       ]
     },
     "captive_guard": {
@@ -3306,13 +3306,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s32.text.109"
+          "seen": "s32.text.110"
         }
       ],
       "sources": [
         "recovery/cast/hell.json",
         "recovery/HOT.json",
-        "s32.text.109"
+        "s32.text.110"
       ]
     },
     "hell_contour": {
@@ -8554,7 +8554,7 @@
       "id": "nobutsuna_shigyo",
       "kind": "npc",
       "label": "Нобуцуна Сигё",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-03-30T00:44:20",
@@ -8576,21 +8576,28 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.109"
+        },
+        {
+          "at": "0023-03-31T07:28:20",
+          "excerpt": "на пошли по своей воле. Сигё резко поднял голову. Острие меча с сухим звуком соскользнуло с камня. **Нобуцуна Сигё:** — Гэнрюсай?! В его голосе впервые прозвучало неподдельное удивление. Он машинально посмотрел в сторону скал, словно названный человек мог нахо",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.110"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.109",
-          "state": "Вооружён, осторожен, выслушал объяснение и спросил о добровольности освобождённых."
+          "seen": "s32.text.110",
+          "state": "Поражён сообщением о добровольном уходе двух старых соратников; не уверен, что его отказ будет принят."
         },
         {
-          "state": "Вооружён, осторожен, выслушал объяснение и спросил о добровольности освобождённых."
+          "state": "Поражён сообщением о добровольном уходе двух старых соратников; не уверен, что его отказ будет принят."
         }
       ],
       "sources": [
         "recovery/cast/nobutsuna_shigyo.json",
         "recovery/HOT.json",
-        "s32.text.109"
+        "s32.text.110"
       ]
     },
     "nori": {
@@ -15112,8 +15119,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.109",
-        "s32.text.108"
+        "s32.text.110",
+        "s32.text.108",
+        "s32.text.109"
       ]
     },
     "place:4ddd00d240fb366f": {
@@ -35622,5 +35630,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3486
+  "source_turns_indexed": 3487
 }
