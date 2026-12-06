@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.022",
+  "cursor": "s32.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s32.text.022"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -834,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.022:0": {
+    "canon:s32.text.023:0": {
       "aliases": [
-        "canon:s32.text.022:0",
-        "s32.text.022: полное восстановление чакры в гостевой комнате XIII отряда к 09:30 07.11.2015 (0023-03-30T13:48:20). Первая архивная папка передана через оставление у двери, ещё не и"
+        "canon:s32.text.023:0",
+        "s32.text.023: игрок просит при самостоятельном передвижении в Обществе душ допускать естественные случайные встречи, реакции на иномирную природу и внешность Шики, проверки докумен"
       ],
       "facts": [],
-      "id": "canon:s32.text.022:0",
+      "id": "canon:s32.text.023:0",
       "kind": "canon",
-      "label": "s32.text.022: полное восстановление чакры в гостевой комнате XIII отряда к 09:30 07.11.2015 (0023-03-30T13:48:20). Первая архивная папка передана через оставление у двери, ещё не и",
+      "label": "s32.text.023: игрок просит при самостоятельном передвижении в Обществе душ допускать естественные случайные встречи, реакции на иномирную природу и внешность Шики, проверки докумен",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.022"
+        "s32.text.023"
       ]
     },
     "captive_guard": {
@@ -3243,8 +3242,7 @@
     },
     "hell_contour": {
       "aliases": [
-        "hell contour",
-        "hell_contour"
+        "hell contour"
       ],
       "facts": [],
       "id": "hell_contour",
@@ -3259,8 +3257,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_contour.json",
-        "s32.text.022"
+        "recovery/cast/hell_contour.json"
       ]
     },
     "hiashi": {
@@ -7330,8 +7327,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json",
-        "s32.text.022"
+        "recovery/cast/mayuri.json"
       ]
     },
     "meat_purchase_s21": {
@@ -9943,9 +9939,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.022",
         "s31.text.037",
-        "s31.text.038"
+        "s31.text.038",
+        "s32.text.022"
       ]
     },
     "place:0b94fce5b4e376d9": {
@@ -18184,6 +18180,25 @@
       "projections": [],
       "sources": [
         "s06.text.033"
+      ]
+    },
+    "place:73e6621b91bafa89": {
+      "aliases": [
+        "place:73e6621b91bafa89",
+        "Общество душ, Сейрейтей, внешний пост пограничной камеры",
+        "Общество душ",
+        "Сейрейтей",
+        "внешний пост пограничной камеры"
+      ],
+      "facts": [],
+      "id": "place:73e6621b91bafa89",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, внешний пост пограничной камеры",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.023"
       ]
     },
     "place:740450797f60c148": {
@@ -33709,8 +33724,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ukitake.json",
-        "s32.text.022"
+        "recovery/cast/ukitake.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -34859,5 +34873,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3400
+  "source_turns_indexed": 3401
 }
