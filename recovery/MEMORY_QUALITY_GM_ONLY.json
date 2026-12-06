@@ -1,15 +1,16 @@
 {
   "current_focus": [
+    "kyoraku",
     "place:53fef4d9aa8db78f"
   ],
-  "cursor": "s32.text.117",
+  "cursor": "s32.text.120",
   "focus_byte_limit": 6600,
-  "focus_bytes": 471,
-  "index_entities": 1379,
-  "index_source_records": 3494,
-  "indexed_cursor": "s32.text.117",
+  "focus_bytes": 1029,
+  "index_entities": 1380,
+  "index_source_records": 3495,
+  "indexed_cursor": "s32.text.120",
   "kinds": {
-    "canon": 1,
+    "canon": 2,
     "entity": 2,
     "item": 55,
     "npc": 331,
@@ -25,7 +26,13 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s32.text.117:0",
+      "id": "canon:s32.text.120:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s32.text.120:1",
       "kind": "canon"
     },
     {
@@ -474,9 +481,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
