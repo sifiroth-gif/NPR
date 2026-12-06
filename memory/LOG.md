@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.117: поправки игрока: 1
 - s32.text.116: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
 - s32.text.115: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
 - s32.text.114: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
@@ -59,4 +60,3 @@
 - s32.text.060: Иккаку Мадарамэ (`npc/madarame`), бой
 - s32.text.059: Иккаку Мадарамэ (`npc/madarame`)
 - s32.text.058: Иккаку Мадарамэ (`npc/madarame`), поправки игрока: 1
-- s32.text.057: Иккаку Мадарамэ (`npc/madarame`), Гэнда (`npc/shirokoplechiy_sinigami`), вещь `sumi_sword`, поправки игрока: 1

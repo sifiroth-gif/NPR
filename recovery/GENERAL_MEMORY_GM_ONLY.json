@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.116",
+  "cursor": "s32.text.117",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -833,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.116:0": {
+    "canon:s32.text.117:0": {
       "aliases": [
-        "canon:s32.text.116:0",
-        "s32.text.116: Нобуцуна Сигё добровольно возвращён в круговорот. Всего пять освобождённых: Сайто, Укитакэ (возвращён к жизни), Ямамото, Унохана, Сигё. В Аду десять. Дзанму отсутству"
+        "canon:s32.text.117:0",
+        "s32.text.117: Шики несёт дзанпакто Сигё главнокомандующему, передача ещё не состоялась. Пустой кокон убран перед уходом, чёрные линии исчезли. NEXT отстал до s32.115, учтён подтвер"
       ],
       "facts": [],
-      "id": "canon:s32.text.116:0",
+      "id": "canon:s32.text.117:0",
       "kind": "canon",
-      "label": "s32.text.116: Нобуцуна Сигё добровольно возвращён в круговорот. Всего пять освобождённых: Сайто, Укитакэ (возвращён к жизни), Ямамото, Унохана, Сигё. В Аду десять. Дзанму отсутству",
+      "label": "s32.text.117: Шики несёт дзанпакто Сигё главнокомандующему, передача ещё не состоялась. Пустой кокон убран перед уходом, чёрные линии исчезли. NEXT отстал до s32.115, учтён подтвер",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.116"
+        "s32.text.117"
       ]
     },
     "captive_guard": {
@@ -3311,8 +3311,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell.json",
-        "s32.text.116"
+        "recovery/cast/hell.json"
       ]
     },
     "hell_contour": {
@@ -8547,8 +8546,7 @@
     "nobutsuna_shigyo": {
       "aliases": [
         "nobutsuna shigyo",
-        "Нобуцуна Сигё",
-        "nobutsuna_shigyo"
+        "Нобуцуна Сигё"
       ],
       "facts": [],
       "id": "nobutsuna_shigyo",
@@ -8592,8 +8590,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/nobutsuna_shigyo.json",
-        "s32.text.116"
+        "recovery/cast/nobutsuna_shigyo.json"
       ]
     },
     "nori": {
@@ -9537,7 +9534,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.116",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9560,7 +9556,8 @@
         "s31.text.055",
         "s31.text.056",
         "s32.text.025",
-        "s32.text.026"
+        "s32.text.026",
+        "s32.text.029"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -15932,6 +15929,25 @@
         "s23.text.060",
         "s23.text.065",
         "s23.text.075"
+      ]
+    },
+    "place:53fef4d9aa8db78f": {
+      "aliases": [
+        "place:53fef4d9aa8db78f",
+        "Общество душ, Сейрейтей, ворота Первого отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "ворота Первого отряда"
+      ],
+      "facts": [],
+      "id": "place:53fef4d9aa8db78f",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, ворота Первого отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.117"
       ]
     },
     "place:53ff6fe85b09da23": {
@@ -35630,5 +35646,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3493
+  "source_turns_indexed": 3494
 }
