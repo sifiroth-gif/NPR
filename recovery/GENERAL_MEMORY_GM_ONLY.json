@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.092",
+  "cursor": "s32.text.093",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 133,
+      "mention_count": 134,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-30T21:46:20",
-          "excerpt": "в твоём мире. Арата нахмурился. Он уже не смотрел на фотографию, целиком сосредоточившись на разговоре. **Кагэцу Арата:** — Погоди. У тебя действительно есть объяснение? За оградой сада прошла группа синигами. Один из них заметил капитана и поклонился, однако ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.090"
         },
         {
           "at": "0023-03-30T21:54:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.092"
+        },
+        {
+          "at": "0023-03-30T21:59:20",
+          "excerpt": "ости к алкоголю. Арата наклонился вперёд. Его взгляд несколько раз переместился с лица Шики на стакан виски. **Кагэцу Арата:** — Знаешь, я впервые вижу, чтобы кому-то приходилось настолько основательно готовиться к пьянке. Он негромко рассмеялся и отставил бут",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.093"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.092",
+          "seen": "s32.text.093",
           "state": "Удивился попытке Шики ослабить защиту ради выпивки, показал коллекцию, выбрал Macallan 12.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s32.text.092"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -840,36 +839,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.092:0": {
+    "canon:s32.text.093:0": {
       "aliases": [
-        "canon:s32.text.092:0",
-        "s32.text.092: проверен Bleach-RPG- game-state accepted/III_S40_SOURCE_FRAGMENT.md L5318–5374, L5381–5433: шкаф со стеклянными дверцами, пустая Glenfiddich 12, начатые Black Label, "
+        "canon:s32.text.093:0",
+        "s32.text.093: сверены s10.text.049,053,057 и FUSION.md: автоматическая регуляция сенчакры и постоянный режим дракона; Пустой клык закреплён Нулевым Геномом в клетках и действует вн"
       ],
       "facts": [],
-      "id": "canon:s32.text.092:0",
+      "id": "canon:s32.text.093:0",
       "kind": "canon",
-      "label": "s32.text.092: проверен Bleach-RPG- game-state accepted/III_S40_SOURCE_FRAGMENT.md L5318–5374, L5381–5433: шкаф со стеклянными дверцами, пустая Glenfiddich 12, начатые Black Label, ",
+      "label": "s32.text.093: сверены s10.text.049,053,057 и FUSION.md: автоматическая регуляция сенчакры и постоянный режим дракона; Пустой клык закреплён Нулевым Геномом в клетках и действует вн",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.092"
-      ]
-    },
-    "canon:s32.text.092:1": {
-      "aliases": [
-        "canon:s32.text.092:1",
-        "s32.text.092: первая пробная обратимая регуляция устойчивости именно к алкоголю с помощью Нулевого Генома; частичное изменение, степень и срок не установлены, опьянения пока нет, П"
-      ],
-      "facts": [],
-      "id": "canon:s32.text.092:1",
-      "kind": "canon",
-      "label": "s32.text.092: первая пробная обратимая регуляция устойчивости именно к алкоголю с помощью Нулевого Генома; частичное изменение, степень и срок не установлены, опьянения пока нет, П",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s32.text.092"
+        "s32.text.093"
       ]
     },
     "captive_guard": {
@@ -1636,7 +1619,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 84,
+      "mention_count": 85,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1644,13 +1627,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-30T21:46:20",
-          "excerpt": "а, и немного повернулся, чтобы ножны не упирались в деревянную ступеньку. Ответ последовал не сразу. **Дзанму-но-Гайо:** — Да, Кассогта. Я слышал её сейчас. И прежде слышал от Араты. Клинок оставался в ножнах. Сангэнган не обнаруживал признаков высвобождения з",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.090"
         },
         {
           "at": "0023-03-30T21:54:20",
@@ -1665,11 +1641,18 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.092"
+        },
+        {
+          "at": "0023-03-30T21:59:20",
+          "excerpt": "обы кому-то приходилось настолько основательно готовиться к пьянке. Он негромко рассмеялся и отставил бутылку. **Дзанму-но-Гайо:** — Арата, полагаю, это можно считать одним из наиболее необычных научных экспериментов, проведённых в твоём кабинете. **Кагэцу Ара",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.093"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.092",
+          "seen": "s32.text.093",
           "state": "Запечатан, голосом прокомментировал необычную попытку ослабить защиту."
         },
         {
@@ -1678,8 +1661,7 @@
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json",
-        "s32.text.092"
+        "recovery/HOT.json"
       ]
     },
     "dzyun": {
@@ -5185,7 +5167,7 @@
       "id": "khakudzya_sennin",
       "kind": "npc",
       "label": "Хакудзя-сэннин",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0010-03-04T07:29:25",
@@ -5193,13 +5175,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.041"
-        },
-        {
-          "at": "0013-03-12T11:50:00",
-          "excerpt": "строили жилища, держали детёнышей. Хакудзя остановилась перед изображением Йига, окружённого маленькими детьми. **Хакудзя-сэннин:** — Отец никогда не рассказывал мне об этом городе… В погребальном зале они увидели каменную игрушку в форме рыбы, которую Йиг ког",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.039"
         },
         {
           "at": "0013-03-12T11:53:00",
@@ -5214,6 +5189,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.072"
+        },
+        {
+          "at": "0023-03-30T21:59:20",
+          "excerpt": "а, а не только следствием циркуляции сенчакры. Но обнаружилось и другое обстоятельство. Шики вспомнил слова Хакудзя-сэннин во время обучения «Пустому клыку». Она специально добивалась того, чтобы устойчивость к ядам сохранялась даже после выхода из режима отше",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.093"
         }
       ],
       "projections": [
@@ -14838,8 +14820,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.092",
-        "s32.text.091"
+        "s32.text.093",
+        "s32.text.091",
+        "s32.text.092"
       ]
     },
     "place:4c3c99a9c6c19173": {
@@ -35528,5 +35511,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3469
+  "source_turns_indexed": 3470
 }
