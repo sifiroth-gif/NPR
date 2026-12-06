@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s31.text.045: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`), поправки игрока: 1
 - s31.text.044: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s31.text.043: Ад (`npc/hell_contour`), Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`)
 - s31.text.042: Ад (`npc/hell_contour`)
@@ -61,4 +62,3 @@
 - s30.text.051: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), план сюжета, поправки игрока: 1
 - s30.text.050: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s30.text.049: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
-- s30.text.048: Куробэ (`npc/kurobe`), Кагэцу Арата (`npc/arata`), Фурофуси Сайто (`npc/saito`)

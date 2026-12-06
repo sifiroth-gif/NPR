@@ -217,6 +217,7 @@
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
+- Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 2 ход(ов), s31–s31
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
@@ -303,7 +304,6 @@
 - За границей проёма святилища Отца змей, древняя дорога у подножия гор · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevnyaya-dorog` · 2 ход(ов), s23–s23
 - За пределами человеческого мира, нижний Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-nizhniy-les-chernoy-kozy` · 2 ход(ов), s24–s24
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
-- Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 1 ход(ов), s31–s31
 - Амэгакурэ, мемориальный сад · `places/amegakure-memorialnyy-sad` · 1 ход(ов), s28–s28
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
