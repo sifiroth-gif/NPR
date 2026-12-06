@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.048",
+  "cursor": "s32.text.049",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17027,8 +17027,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.048",
-        "s32.text.047"
+        "s32.text.049",
+        "s32.text.047",
+        "s32.text.048"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32044,13 +32045,14 @@
     "shirokoplechiy_sinigami": {
       "aliases": [
         "shirokoplechiy sinigami",
-        "Гэнда"
+        "Гэнда",
+        "shirokoplechiy_sinigami"
       ],
       "facts": [],
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32058,23 +32060,30 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
+        },
+        {
+          "at": "0023-03-30T15:40:23",
+          "excerpt": "нган для анализа# <caption>Сейрейтей · 11:22</caption> **Шуншин: Нулевая ступень.** В момент, когда Гэнда завершал сближение, Шики ушёл с линии атаки. Деревянный клинок рассёк воздух там, где только что находилось его плечо. Гэнда резко затормозил. Под сандали",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.049"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.048",
-          "state": "Вызвал Шики без ставки, начал атаку после сигнала."
+          "seen": "s32.text.049",
+          "state": "Промахнулся дважды, сменил стойку, ждёт сближения."
         },
         {
           "role": "по подписи в сцене",
-          "state": "Вызвал Шики без ставки, начал атаку после сигнала."
+          "state": "Промахнулся дважды, сменил стойку, ждёт сближения."
         }
       ],
       "sources": [
         "recovery/cast/shirokoplechiy_sinigami.json",
         "recovery/HOT.json",
-        "s32.text.048"
+        "s32.text.049"
       ]
     },
     "shizune": {
@@ -35029,5 +35038,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3425
+  "source_turns_indexed": 3426
 }
