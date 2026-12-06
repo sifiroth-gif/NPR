@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.048",
+  "cursor": "s31.text.049",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -831,6 +831,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s31.text.049:0": {
+      "aliases": [
+        "canon:s31.text.049:0",
+        "s31.text.049: Ямамото добровольно извлечён Путём человека, в поддерживающем коконе; тело осталось в Аду, удерживающая цепь снята самим Адом. Шики забрал Рюдзин Дзякка в ножнах (ору"
+      ],
+      "facts": [],
+      "id": "canon:s31.text.049:0",
+      "kind": "canon",
+      "label": "s31.text.049: Ямамото добровольно извлечён Путём человека, в поддерживающем коконе; тело осталось в Аду, удерживающая цепь снята самим Адом. Шики забрал Рюдзин Дзякка в ножнах (ору",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.049"
       ]
     },
     "captive_guard": {
@@ -3226,7 +3242,8 @@
     },
     "hell_contour": {
       "aliases": [
-        "hell contour"
+        "hell contour",
+        "hell_contour"
       ],
       "facts": [],
       "id": "hell_contour",
@@ -3236,12 +3253,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s31.text.044",
-          "state": "Сообщил численность выделенных душ: 15, освобождены две, осталось 13."
+          "seen": "s31.text.049",
+          "state": "Снял удерживающую связь третьей души по согласованному порядку."
         }
       ],
       "sources": [
-        "recovery/cast/hell_contour.json"
+        "recovery/cast/hell_contour.json",
+        "s31.text.049"
       ]
     },
     "hiashi": {
@@ -9344,6 +9362,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s31.text.049",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -18782,11 +18801,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.048",
         "s31.text.044",
         "s31.text.045",
         "s31.text.046",
-        "s31.text.047"
+        "s31.text.047",
+        "s31.text.048"
       ]
     },
     "place:7ac77ca854d6436d": {
@@ -34101,17 +34120,17 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.048",
-          "state": "Согласие подтвердил, добровольно снизил давление, отложил меч. Готов к началу извлечения, просит забрать меч и устроить прощание."
+          "seen": "s31.text.049",
+          "state": "Душа в коконе, тело оставлено в Аду, цепь снята, сохраняет личность и сознание. Адские изменения сохраняются. Меч перенесён Шики. Ожидает прощания."
         },
         {
-          "state": "Согласие подтвердил, добровольно снизил давление, отложил меч. Готов к началу извлечения, просит забрать меч и устроить прощание."
+          "state": "Душа в коконе, тело оставлено в Аду, цепь снята, сохраняет личность и сознание. Адские изменения сохраняются. Меч перенесён Шики. Ожидает прощания."
         }
       ],
       "sources": [
         "recovery/cast/yamamoto.json",
         "recovery/HOT.json",
-        "s31.text.048"
+        "s31.text.049"
       ]
     },
     "yamato": {
@@ -34798,5 +34817,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3370
+  "source_turns_indexed": 3371
 }
