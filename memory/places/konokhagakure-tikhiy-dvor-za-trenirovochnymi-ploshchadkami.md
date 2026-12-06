@@ -8,6 +8,7 @@
 - Наруто Узумаки · `npc/naruto` — 8 ход(ов)
 - Сима · `npc/shima` — 5 ход(ов)
 - Коюки · `npc/western_nest_young_courier` — 2 ход(ов)
+- Аямэ Морита · `npc/ayame_morita_iv` — 1 ход(ов)
 
 ## Ходы
 - s15.text.145 0010-04-23T16:17:00
