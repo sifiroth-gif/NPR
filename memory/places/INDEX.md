@@ -48,9 +48,9 @@
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
 - Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 17 ход(ов), s05–s28
+- Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 17 ход(ов), s32–s32
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
-- Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 16 ход(ов), s32–s32
 - Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
