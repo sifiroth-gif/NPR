@@ -1,21 +1,21 @@
 {
   "current_focus": [
-    "hell_contour",
     "yamamoto",
-    "place:f01d04eaf36337b6",
+    "place:7ab81e53d5db1294",
     "kurobe"
   ],
-  "cursor": "s31.text.043",
+  "cursor": "s31.text.044",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1781,
-  "index_entities": 1349,
-  "index_source_records": 3365,
-  "indexed_cursor": "s31.text.043",
+  "focus_bytes": 1304,
+  "index_entities": 1351,
+  "index_source_records": 3366,
+  "indexed_cursor": "s31.text.044",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 323,
-    "place": 968,
+    "place": 969,
     "thread": 1
   },
   "missing_critical": [],
@@ -25,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s31.text.044:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -477,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
