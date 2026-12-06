@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.104: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s32.text.103: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s32.text.102: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s32.text.101: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
@@ -56,4 +57,3 @@
 - s32.text.050: Гэнда (`npc/shirokoplechiy_sinigami`), бой
 - s32.text.049: Гэнда (`npc/shirokoplechiy_sinigami`), бой
 - s32.text.048: Гэнда (`npc/shirokoplechiy_sinigami`)
-- s32.text.044: поправки игрока: 1
