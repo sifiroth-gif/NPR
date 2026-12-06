@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.086",
+  "cursor": "s32.text.088",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3911,8 +3911,7 @@
       ],
       "sources": [
         "recovery/cast/isane.json",
-        "recovery/HOT.json",
-        "s32.text.086"
+        "recovery/HOT.json"
       ]
     },
     "itachi": {
@@ -28827,6 +28826,26 @@
         "s11.text.072"
       ]
     },
+    "place:f9c6d0fee84200fb": {
+      "aliases": [
+        "place:f9c6d0fee84200fb",
+        "Общество душ, Сейрейтей, ворота территории XIII",
+        "Общество душ",
+        "Сейрейтей",
+        "ворота территории XIII"
+      ],
+      "facts": [],
+      "id": "place:f9c6d0fee84200fb",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, ворота территории XIII",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.088",
+        "s32.text.087"
+      ]
+    },
     "place:fa01db8a6e77b0e0": {
       "aliases": [
         "place:fa01db8a6e77b0e0",
@@ -32384,12 +32403,17 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.082",
+          "seen": "s32.text.088",
+          "state": "Остался в XI после тренировки."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json"
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "recovery/HOT.json"
       ]
     },
     "shizune": {
@@ -35430,5 +35454,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3463
+  "source_turns_indexed": 3465
 }

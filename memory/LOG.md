@@ -57,5 +57,3 @@
 - s32.text.031: Рецу Унохана (`npc/unohana`), Исанэ Котэцу (`npc/isane`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s32.text.030: Рецу Унохана (`npc/unohana`), Исанэ Котэцу (`npc/isane`)
 - s32.text.029: Рецу Унохана (`npc/unohana`), Кагэцу Арата (`npc/arata`), Ад (`npc/hell_contour`), поправки игрока: 1
-- s32.text.028: Рецу Унохана (`npc/unohana`)
-- s32.text.027: Рецу Унохана (`npc/unohana`), поправки игрока: 1
