@@ -1,87 +1,86 @@
 {
   "schema": "npr-shiki-next-session-events/1",
-  "access": "GM_ONLY. Keeper preparation, not a played turn and not a compulsory plot.",
-  "prepared_real_at": "2026-12-05",
-  "closed_session": 29,
-  "next_session": 30,
-  "cursor": "s29.text.069",
-  "at": "0013-03-24T08:27:00",
+  "access": "GM_ONLY. Preparation only, no compulsory outcome.",
+  "prepared_real_at": "2026-12-06",
+  "closed_session": 31,
+  "next_session": 32,
+  "cursor": "s31.text.056",
+  "at": "0023-03-30T01:03:20",
   "sources": [
-    "campaigns/shiki/continuity/SESSION_029_TO_030_HANDOFF.json",
     "recovery/NEXT.json",
+    "archive/session-031-chronicle.md",
     "story/hell-crossover/ENTRY.md",
-    "story/hell-crossover/HELL_GM_ONLY.md",
     "story/hell-crossover/CAST_GM_ONLY.md",
-    "Bleach-RPG-:game-state/accepted/III_S46_CLEAN.md#L752-L858",
-    "Bleach-RPG-:game-state/working/III_S47_WORLD_RUNTIME.json"
+    "Bleach-RPG-:game-state/accepted/III_S42_CLEAN.md#L317-L484",
+    "Bleach-RPG-:game-state/accepted/III_S44_CLEAN.md#L1886-L1968",
+    "Bleach-RPG-:game-state/accepted/III_S46_CLEAN.md#L461-L519"
   ],
   "binding": [
-    "Игрок ведёт только Шики; Арата самостоятельный NPC. Никаких NPC Naruto в кроссовере. До сыгранного ухода сохранять домашнюю сцену, обещание Карин предупредить и фактические позиции. Не пересчитывать календарь миров арифметически.",
-    "Bleach: 01.11.2015 04:13, медицинский проход только открыт; эвакуация не завершена. Первое появление Шики — по его заявке после доступной зацепки, не автоматический перенос. Не переигрывать сцену.",
-    "Ведущий открывает новую главу по действующей схеме d.plot в первом подходящем ходе (или штатной OOC-регистрацией), не выдавая концовки. Не ставить таймеры Bleach по календарю Naruto. Не создавать новых расследований вне основной арки."
+    "No game action on handoff. Shiki remains in boundary chamber, dinner invitation unanswered; sword transfer not played. Preserve time, resources, pending news and clocks; read NEXT after close.",
+    "Existing Hell chapter continues; do not reopen old investigations or force the next encounter. Twelve marked souls remain after S31.055; no new result in this preparation.",
+    "Use expanded ENTRY S32+ source-grounded lore. Player owns Shiki only; Arata and all other NPCs act independently. Do not copy secret past into Shiki knowledge."
   ],
   "events": [
     {
-      "id": "ch30_hell_crossover",
-      "kind": "chapter",
-      "parent": "main",
-      "status": "candidate",
-      "trigger": "Прямая просьба игрока завершить Ад за Шики; доступное продолжение линии зова, война и семейная арка завершены.",
-      "question": "Что произойдёт с кризисом Ада и связью Кассогты с Дзанму, если их миры вступят в контакт?",
-      "endings": [
-        "Кризис прекращён устойчивым вмешательством, причины и судьбы основных сторон установлены в достаточной мере.",
-        "Система Ада необратимо изменена или частично отсечена с ценой и определёнными последствиями.",
-        "Шики отказывается либо попытка не удаётся; стороны действуют сами и приходят к частичному решению или определённому провалу без бесконечной новой загадки."
-      ],
-      "limit": {
-        "scenes": 24
-      },
-      "notes": [
-        "Это верхняя граница драматических сцен, не требование набрать 24 и не гарантированный успех. Сжимать рутину. Крупный ход с реальным результатом может закрыть главу раньше. Истину не раскрывать авторским голосом."
-      ]
-    },
-    {
-      "id": "s30.hell_contact",
+      "id": "s32.bleach_lived_world",
       "kind": "side",
       "parent": "ch30_hell_crossover",
       "status": "candidate",
-      "trigger": "Продолжающийся кризис цепей и доступный Шики резонанс; только после игровой заявки.",
-      "question": "Удастся ли установить реальный контакт и источник резонанса?",
+      "trigger": "Shiki accepts dinner or otherwise enters an ordinary social/service setting with a genuine link to Bleach history.",
+      "question": "What relationship or consequence of earlier Bleach events becomes concrete in Shiki's current visit?",
       "endings": [
-        "Найдена проверяемая граница или адрес, Шики решает, идти ли.",
-        "Контакт ограничен или сорван по конкретной причине; стороны получают последствия.",
-        "Шики не отвечает либо выбирает иной путь; действия Готэя продолжаются самостоятельно."
+        "A meaningful encounter, choice or exchange changes a relationship or supplies a genuine piece of local history.",
+        "Independent duty or conflict interrupts the encounter with a concrete consequence.",
+        "Shiki declines or leaves; the local life proceeds without him."
       ],
       "limit": {
-        "scenes": 5
+        "scenes": 3
       },
       "notes": [
-        "Не принуждать к переходу и не придумывать новый барьер после успешной заявки. Не повторять одинаковые зовы."
+        "Choose a source-grounded connection, not a parade of cameos. Avoid exposition dumps. Do not name a second restaurant without source."
       ]
     },
     {
-      "id": "s30.hell_resolution",
+      "id": "s32.ukitake_return",
       "kind": "side",
       "parent": "ch30_hell_crossover",
       "status": "candidate",
-      "trigger": "Установлена достаточная причинная связь кризиса или стороны получили реальную возможность воздействовать на него.",
-      "question": "Можно ли изменить удержание без разрушения внешних миров?",
+      "trigger": "Ukitake's already recorded intention to seek a role after recovery reaches a relevant decision or accessible consequence.",
+      "question": "How do XIII and Ukitake reconcile the return of a former captain with current command and obligations?",
       "endings": [
-        "Стабилизация подтверждена наблюдаемым эффектом.",
-        "Изменение/отсечение с необратимой ценой и последствиями.",
-        "Попытка срывается или стороны избирают иное конечное решение; зафиксировать остаточный конфликт, не выдавать его за полную победу."
+        "A defined role accepted by relevant actors, with boundaries and consequences.",
+        "A proposal is refused or deferred for a concrete reason, with a real independent decision.",
+        "Shiki does not participate; the competent actors settle or continue it independently."
       ],
       "limit": {
-        "scenes": 10
+        "scenes": 3
       },
       "notes": [
-        "Не требовать посетить все опоры; действующие Сайто, Куробэ, Готэй и узники остаются автономны. Сцена кульминации определяется поступками и сопротивлением."
+        "No automatic restoration of captaincy. Rukia and Arata have agency; check existing NPC plans and later played facts before resolving."
+      ]
+    },
+    {
+      "id": "s32.hell_next_resolution",
+      "kind": "side",
+      "parent": "ch30_hell_crossover",
+      "status": "candidate",
+      "trigger": "Existing Hell clock or an independent actor produces a real opening after the completed Yamamoto cycle; Shiki may also choose to pursue it.",
+      "question": "Can the existing arrangement reduce the crisis further without sacrificing the freedom of choice of those involved or repeating resolved procedures?",
+      "endings": [
+        "Another material reduction or stable result with demonstrable price and impact.",
+        "A refusal or failed attempt produces a definite changed situation and an alternative for the responsible actors.",
+        "Shiki chooses another course; existing parties act within their own capabilities."
+      ],
+      "limit": {
+        "scenes": 4
+      },
+      "notes": [
+        "Do not manufacture a new mystery or repeat a full extraction procedure beat for beat. Do not advance Shiki's clock or spend resources in preparation."
       ]
     }
   ],
   "carry_next": [
-    "S29: семейные отношения и обязательства сохранить, не грузить карточки NPC Naruto после сыгранного ухода.",
-    "S30: CAST_GM_ONLY.md читать один раз, потом адресно; Naruto NPC не активировать без возврата/прямой заявки.",
-    "Новые события записывать только в NPR. Старый HEAD Bleach неизменен."
+    "Prior S30 plan is historical; existing active plot and played closures remain authoritative in state.",
+    "No new Naruto NPC in Bleach without a played return. Original Bleach save remains unchanged."
   ]
 }
