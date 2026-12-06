@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.004: Кагэцу Арата (`npc/arata`)
 - s32.text.003: Кагэцу Арата (`npc/arata`), поправки игрока: 1
 - s32.text.002: Кагэцу Арата (`npc/arata`), линия `shiki_otherworld_call`
 - s32.text.001: Кагэцу Арата (`npc/arata`)
@@ -61,4 +62,3 @@
 - s31.text.003: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s31.text.002: Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), Фурофуси Сайто (`npc/saito`), вещь `sumi_sword`, вещь `shiki_new_outfit_first_s24`
 - s31.text.001: Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
-- s30.text.063: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`), Фурофуси Сайто (`npc/saito`), поправки игрока: 1
