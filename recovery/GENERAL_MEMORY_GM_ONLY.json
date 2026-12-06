@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.054",
+  "cursor": "s32.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -833,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.054:0": {
+    "canon:s32.text.055:0": {
       "aliases": [
-        "canon:s32.text.054:0",
-        "s32.text.054: прямая поправка игрока — распоряжение предъявлено раненому, вся реплика адресована ему. Не переносить слова Шики на другого NPC без основания. Первый, не записанный в"
+        "canon:s32.text.055:0",
+        "s32.text.055: игрок подтвердил, что самостоятельное появление Мадарамэ в предыдущем варианте было удачным; встреча реализована после исправления адресата без отмены иных событий."
       ],
       "facts": [],
-      "id": "canon:s32.text.054:0",
+      "id": "canon:s32.text.055:0",
       "kind": "canon",
-      "label": "s32.text.054: прямая поправка игрока — распоряжение предъявлено раненому, вся реплика адресована ему. Не переносить слова Шики на другого NPC без основания. Первый, не записанный в",
+      "label": "s32.text.055: игрок подтвердил, что самостоятельное появление Мадарамэ в предыдущем варианте было удачным; встреча реализована после исправления адресата без отмены иных событий.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.054"
+        "s32.text.055"
       ]
     },
     "captive_guard": {
@@ -6779,6 +6779,40 @@
       ],
       "sources": [
         "recovery/cast/madara_uchikha.json"
+      ]
+    },
+    "madarame": {
+      "aliases": [
+        "madarame",
+        "Мадарамэ"
+      ],
+      "facts": [],
+      "id": "madarame",
+      "kind": "npc",
+      "label": "Мадарамэ",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-03-30T15:42:40",
+          "excerpt": "Мастеру: А чего убрал мадарамэ? Это было хорошо По игре: нет тобэ, ты извинишься помяни мое слово #пристально и зло, ловью его взгляд тихо команда# споткнись <caption>Сейрейтей · 11:24</caption> **Муга",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.055"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s32.text.055",
+          "state": "Пришёл после рассказа о победе Шики над Гэндой; спрашивает о Суми."
+        },
+        {
+          "state": "Пришёл после рассказа о победе Шики над Гэндой; спрашивает о Суми."
+        }
+      ],
+      "sources": [
+        "recovery/cast/madarame.json",
+        "recovery/HOT.json",
+        "s32.text.055"
       ]
     },
     "manda": {
@@ -17043,13 +17077,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.054",
+        "s32.text.055",
         "s32.text.047",
         "s32.text.048",
         "s32.text.049",
         "s32.text.050",
         "s32.text.051",
-        "s32.text.053"
+        "s32.text.053",
+        "s32.text.054"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32084,14 +32119,13 @@
     "shirokoplechiy_sinigami": {
       "aliases": [
         "shirokoplechiy sinigami",
-        "Гэнда",
-        "shirokoplechiy_sinigami"
+        "Гэнда"
       ],
       "facts": [],
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32099,13 +32133,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
-        },
-        {
-          "at": "0023-03-30T15:41:20",
-          "excerpt": "ибо за подсказку по дороге. Женщина молча кивнула и принялась собирать обломки тренировочного оружия. Гэнда тем временем поднялся на ноги. Он всё ещё дышал с некоторым затруднением и зло отмахнулся от товарища, предложившего ему помощь. Шики направился к выход",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.052"
         },
         {
           "at": "0023-03-30T15:41:23",
@@ -32120,12 +32147,19 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.054"
+        },
+        {
+          "at": "0023-03-30T15:42:40",
+          "excerpt": "ла развита равномерно, без заметных компенсаторных движений, характерных для большинства присутствующих бойцов. Гэнда со вздохом опустил голову. **Гэнда:** — Мадарамэ-сан… Лысый синигами подошёл к корзине со сломанным оружием и вытащил оттуда остатки боккэна Г",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.055"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.054",
+          "seen": "s32.text.055",
           "state": "Сидит на помосте, признаёт фактическое превосходство Шики, не поддерживает Тобэ."
         },
         {
@@ -32135,8 +32169,7 @@
       ],
       "sources": [
         "recovery/cast/shirokoplechiy_sinigami.json",
-        "recovery/HOT.json",
-        "s32.text.054"
+        "recovery/HOT.json"
       ]
     },
     "shizune": {
@@ -33658,7 +33691,7 @@
       "id": "tobe",
       "kind": "npc",
       "label": "Тобэ",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-03-30T15:42:20",
@@ -33666,21 +33699,28 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.054"
+        },
+        {
+          "at": "0023-03-30T15:42:40",
+          "excerpt": "Мастеру: А чего убрал мадарамэ? Это было хорошо По игре: нет тобэ, ты извинишься помяни мое слово #пристально и зло, ловью его взгляд тихо команда# споткнись <caption>Сейрейтей · 11:24</caption> **Мугами Шики:** — Нет, Тобэ, ты извинишься.",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.054",
-          "state": "Вынужден уйти в IV на лечение, отказался извиняться."
+          "seen": "s32.text.055",
+          "state": "После краткого нарушения проприоцепции упал, поднялся и ушёл к IV; причина падения ему не установлена."
         },
         {
-          "state": "Вынужден уйти в IV на лечение, отказался извиняться."
+          "state": "После краткого нарушения проприоцепции упал, поднялся и ушёл к IV; причина падения ему не установлена."
         }
       ],
       "sources": [
         "recovery/cast/tobe.json",
         "recovery/HOT.json",
-        "s32.text.054"
+        "s32.text.055"
       ]
     },
     "tobirama": {
@@ -35125,5 +35165,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3431
+  "source_turns_indexed": 3432
 }
