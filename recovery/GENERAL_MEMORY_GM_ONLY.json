@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.021",
+  "cursor": "s31.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 75,
+      "mention_count": 76,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T21:11:10",
-          "excerpt": "амого погребального обряда. Вместе с теми, кто продолжает считать его необходимым. Арата поднял голову. **Кагэцу Арата:** — Сэнсэй, обряд уже приостановлен. **Дзюсиро Укитакэ:** — Приостановлен. Какое замечательное слово. Укитакэ тихо засмеялся. Сангэнган разл",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.019"
         },
         {
           "at": "0023-03-24T21:12:10",
@@ -505,12 +498,19 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.021"
+        },
+        {
+          "at": "0023-03-24T21:12:16",
+          "excerpt": "вспыхнули ярче, компенсируя воздействие безысходности на своего владельца. Кагэцу решительно вышел из-за выступа. **Кагэцу Арата:** — Шики, не уничтожай его душу. Пожалуйста. Укитакэ резко повернулся к ученику. **Дзюсиро Укитакэ:** — Ты уже говоришь обо мне ка",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.022"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.021",
+          "seen": "s31.text.022",
           "state": "Предупредил Шики о способности Согё-но-Котовари.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.021"
+        "s31.text.022"
       ]
     },
     "archive_custodian": {
@@ -1571,12 +1571,17 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.020",
-          "state": "Шикай активен при Арате, наблюдает Укитакэ."
+          "seen": "s31.text.022",
+          "state": "В шикае, компенсирует воздействие безысходности на Арату."
+        },
+        {
+          "state": "В шикае, компенсирует воздействие безысходности на Арату."
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json"
+        "recovery/cast/dzanmu.json",
+        "recovery/HOT.json",
+        "s31.text.022"
       ]
     },
     "dzyun": {
@@ -6011,7 +6016,7 @@
       "id": "kurobe",
       "kind": "npc",
       "label": "Куробэ",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0023-03-24T09:02:00",
@@ -6019,13 +6024,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.020"
-        },
-        {
-          "at": "0023-03-24T21:11:10",
-          "excerpt": "згляда от наставника. Кровотечение постепенно ослабевало, но повреждённое запястье ещё оставалось неподвижным. Куробэ переместился ближе к боковому выступу. Оттуда он мог одновременно наблюдать за Укитакэ и прикрывать подчинённых. Никто из стражей не покидал с",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.019"
         },
         {
           "at": "0023-03-24T21:12:10",
@@ -6040,11 +6038,18 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.021"
+        },
+        {
+          "at": "0023-03-24T21:12:16",
+          "excerpt": "етров. Он перехватил клинки, удерживая себя в боевой стойке. **Дзюсиро Укитакэ:** — Так вот… кто пришёл за нами. Куробэ опустил оружие. Один из оставшихся стражей прислонился спиной к каменному выступу, тяжело дыша. Лишь Арата сохранил прежнюю собранность. Лаз",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.021",
+          "seen": "s31.text.022",
           "state": "Отводит стражей из зоны боя."
         },
         {
@@ -6054,7 +6059,7 @@
       "sources": [
         "recovery/cast/kurobe.json",
         "recovery/HOT.json",
-        "s31.text.021"
+        "s31.text.022"
       ]
     },
     "kuroda_mayu": {
@@ -15934,11 +15939,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.021",
+        "s31.text.022",
         "s31.text.017",
         "s31.text.018",
         "s31.text.019",
-        "s31.text.020"
+        "s31.text.020",
+        "s31.text.021"
       ]
     },
     "place:5be5a442ce3db538": {
@@ -33375,7 +33381,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -33383,13 +33389,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-03-24T21:11:10",
-          "excerpt": "к камню. Он несколько раз провёл большим пальцем по рукояти, словно перебирая давно знакомые чётки. **Дзюсиро Укитакэ:** — Хочу увидеть Сюнсуя. Узнать, почему он позволил отправить меня сюда. Посмотреть ему в глаза. Арата осторожно подложил свёрнутую ткань под",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.019"
         },
         {
           "at": "0023-03-24T21:12:10",
@@ -33404,21 +33403,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.021"
+        },
+        {
+          "at": "0023-03-24T21:12:16",
+          "excerpt": "Укитакэ стиснул зубы и отступил ещё на несколько метров. Он перехватил клинки, удерживая себя в боевой стойке. **Дзюсиро Укитакэ:** — Так вот… кто пришёл за нами. Куробэ опустил оружие. Один из оставшихся стражей прислонился спиной к каменному выступу, тяжело ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.021",
-          "state": "Ранен Чидори в бок, кровотечение; сохраняет оба клинка и боеспособность, перестроил стойку."
+          "seen": "s31.text.022",
+          "state": "Ранен, сохраняет боеспособность, отступил под воздействием безысходности; готовит энергетическую атаку правым клинком."
         },
         {
-          "state": "Ранен Чидори в бок, кровотечение; сохраняет оба клинка и боеспособность, перестроил стойку."
+          "state": "Ранен, сохраняет боеспособность, отступил под воздействием безысходности; готовит энергетическую атаку правым клинком."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s31.text.021"
+        "s31.text.022"
       ]
     },
     "unknown_masked_prisoner": {
@@ -34517,5 +34523,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3344
+  "source_turns_indexed": 3345
 }
