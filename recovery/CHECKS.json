@@ -1,12 +1,17 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s32.text.105",
+ "cursor": "s32.text.107",
  "fold_errors": [],
  "checks": [
   {
    "turn": "s31.text.039",
    "kind": "fight",
    "text": "Бросок «Самостоятельный Шаг в бездну к известной границе Ада, опора на два прежних посещения»: не найден участник (shiki → None) — vs: id противника из d.fight.foes или число-уровень."
+  },
+  {
+   "turn": "s32.text.107",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты archive/turns/s32/s32.text.032.md, archive/turns/s32/s32.text.033.md, archive/turns/s32/s32.text.024.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
