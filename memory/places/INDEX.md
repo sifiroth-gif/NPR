@@ -162,6 +162,7 @@
 - Сунагакуре, северный жилой квартал · `places/sunagakure-severnyy-zhiloy-kvartal` · 5 ход(ов), s18–s18
 - За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 5 ход(ов), s24–s24
 - Ад, глубинная полость · `places/ad-glubinnaya-polost` · 4 ход(ов), s31–s31
+- Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 4 ход(ов), s31–s31
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
@@ -217,7 +218,6 @@
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
-- Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 2 ход(ов), s31–s31
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
