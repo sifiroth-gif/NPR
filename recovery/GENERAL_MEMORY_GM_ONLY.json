@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.049",
+  "cursor": "s31.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 89,
+      "mention_count": 90,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-29T23:54:10",
-          "excerpt": "комнату. Укитакэ неожиданно повернулся к Арате. **Дзюсиро Укитакэ:** — Вы с Сой Фон живёте вместе? **Кагэцу Арата:** — Да, сэнсэй. На лице Укитакэ появилась широкая улыбка. **Дзюсиро Укитакэ:** — Вот уж чего я не ожидал. И давно она терпит твои эксперименты? *",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.037"
         },
         {
           "at": "0023-03-29T23:56:10",
@@ -505,19 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.039"
+        },
+        {
+          "at": "0023-03-30T00:26:20",
+          "excerpt": "лавнокомандующего, он остановился настолько резко, что следовавший за ним офицер едва не столкнулся с ним. **Кагэцу Арата:** — Генрюсай-сама… Арата глубоко поклонился. **Ямамото Гэнрюсай:** — Кагэцу. Так вот кому Дзюсиро оставил свой отряд. Следом появился Кёр",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.050"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.041",
-          "state": "Остался в гостевой комнате, видел самостоятельный переход Шики.",
+          "seen": "s31.text.050",
+          "state": "Прибыл по вызову, увидел Ямамото в коконе и поклонился.",
           "voice": "Предметная, внимательная речь.",
+          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
+        },
+        {
+          "role": "Капитан Тринадцатого отряда",
+          "state": "Прибыл по вызову, увидел Ямамото в коконе и поклонился.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json"
+        "recovery/cast/arata.json",
+        "recovery/HOT.json",
+        "s31.text.050"
       ]
     },
     "archive_custodian": {
@@ -831,22 +838,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s31.text.049:0": {
-      "aliases": [
-        "canon:s31.text.049:0",
-        "s31.text.049: Ямамото добровольно извлечён Путём человека, в поддерживающем коконе; тело осталось в Аду, удерживающая цепь снята самим Адом. Шики забрал Рюдзин Дзякка в ножнах (ору"
-      ],
-      "facts": [],
-      "id": "canon:s31.text.049:0",
-      "kind": "canon",
-      "label": "s31.text.049: Ямамото добровольно извлечён Путём человека, в поддерживающем коконе; тело осталось в Аду, удерживающая цепь снята самим Адом. Шики забрал Рюдзин Дзякка в ножнах (ору",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s31.text.049"
       ]
     },
     "captive_guard": {
@@ -1646,12 +1637,17 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.039",
-          "state": "Остался запечатанным при Арате в Сейрейтее."
+          "seen": "s31.text.050",
+          "state": "При Арате, не вмешивается в прощание."
+        },
+        {
+          "state": "При Арате, не вмешивается в прощание."
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json"
+        "recovery/cast/dzanmu.json",
+        "recovery/HOT.json",
+        "s31.text.050"
       ]
     },
     "dzyun": {
@@ -3242,8 +3238,7 @@
     },
     "hell_contour": {
       "aliases": [
-        "hell contour",
-        "hell_contour"
+        "hell contour"
       ],
       "facts": [],
       "id": "hell_contour",
@@ -3258,8 +3253,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_contour.json",
-        "s31.text.049"
+        "recovery/cast/hell_contour.json"
       ]
     },
     "hiashi": {
@@ -6508,7 +6502,7 @@
       "id": "kyoraku",
       "kind": "npc",
       "label": "Сюнсуй Кёраку",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-03-24T11:44:00",
@@ -6516,13 +6510,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
-        },
-        {
-          "at": "0023-03-24T21:27:10",
-          "excerpt": "ого друга. **Дзюсиро Укитакэ:** — Ты когда-нибудь задумывался, что происходит с нами после погребения? **Сюнсуй Кёраку:** — До недавнего времени я верил, что мы оказываем погибшим последнюю честь. **Дзюсиро Укитакэ:** — Я тоже в это верил. Кёраку опустил голов",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.030"
         },
         {
           "at": "0023-03-24T21:45:10",
@@ -6537,16 +6524,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.032"
+        },
+        {
+          "at": "0023-03-30T00:26:20",
+          "excerpt": "енной шляпы. При виде своего учителя он остановился возле порога. Несколько секунд оба смотрели друг на друга. **Сюнсуй Кёраку:** — Яма-дзи… Ямамото нахмурился. **Ямамото Гэнрюсай:** — Главнокомандующий, а всё ещё не научился обращаться к старшим. Кёраку тихо ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.050"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.036",
-          "state": "Не разрешил Укитакэ вернуться к службе до решения его положения."
+          "seen": "s31.text.050",
+          "state": "Прибыл по вызову, опустился на колени перед учителем, готов лично ответить о Тёдзиро."
+        },
+        {
+          "state": "Прибыл по вызову, опустился на колени перед учителем, готов лично ответить о Тёдзиро."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json"
+        "recovery/cast/kyoraku.json",
+        "recovery/HOT.json",
+        "s31.text.050"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -9362,7 +9361,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.049",
+        "s31.text.050",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9375,7 +9374,8 @@
         "s31.text.029",
         "s31.text.030",
         "s31.text.031",
-        "s31.text.032"
+        "s31.text.032",
+        "s31.text.049"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -34120,17 +34120,17 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.049",
-          "state": "Душа в коконе, тело оставлено в Аду, цепь снята, сохраняет личность и сознание. Адские изменения сохраняются. Меч перенесён Шики. Ожидает прощания."
+          "seen": "s31.text.050",
+          "state": "Встретил Арату и Кёраку, попросил объяснить судьбу Сасакибэ."
         },
         {
-          "state": "Душа в коконе, тело оставлено в Аду, цепь снята, сохраняет личность и сознание. Адские изменения сохраняются. Меч перенесён Шики. Ожидает прощания."
+          "state": "Встретил Арату и Кёраку, попросил объяснить судьбу Сасакибэ."
         }
       ],
       "sources": [
         "recovery/cast/yamamoto.json",
         "recovery/HOT.json",
-        "s31.text.049"
+        "s31.text.050"
       ]
     },
     "yamato": {
@@ -34817,5 +34817,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3371
+  "source_turns_indexed": 3372
 }
