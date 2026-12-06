@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.126: Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
 - s32.text.125: Аямэ Морита (`npc/ayame_morita_iv`), Такада (`npc/takada_s32`), поправки игрока: 1
 - s32.text.124: Такада (`npc/takada_s32`), поправки игрока: 1
 - s32.text.123: Такада (`npc/takada_s32`), бой, поправки игрока: 1
@@ -59,4 +60,3 @@
 - s32.text.069: Исанэ Котэцу (`npc/isane`)
 - s32.text.068: Исанэ Котэцу (`npc/isane`), Иккаку Мадарамэ (`npc/madarame`), Ад (`npc/hell_contour`)
 - s32.text.067: Исанэ Котэцу (`npc/isane`), Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Ад (`npc/hell_contour`), поправки игрока: 1
-- s32.text.066: Тобэ (`npc/tobe`), Иккаку Мадарамэ (`npc/madarame`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
