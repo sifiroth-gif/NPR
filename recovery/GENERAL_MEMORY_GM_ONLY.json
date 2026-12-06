@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.036",
+  "cursor": "s31.text.037",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 86,
+      "mention_count": 87,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-29T22:19:10",
-          "excerpt": "Она отступила, позволяя Шики видеть остальных. В дверях появился Арата. Его волосы были растрёпаны, под глазами обозначились тени. **Кагэцу Арата:** — Наконец-то. Он придвинул стул к кровати и тяжело опустился на него. **Кагэцу Арата:** — Укитакэ здоров. По кр",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.033"
         },
         {
           "at": "0023-03-29T22:21:10",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.036"
+        },
+        {
+          "at": "0023-03-29T23:54:10",
+          "excerpt": "комнату. Укитакэ неожиданно повернулся к Арате. **Дзюсиро Укитакэ:** — Вы с Сой Фон живёте вместе? **Кагэцу Арата:** — Да, сэнсэй. На лице Укитакэ появилась широкая улыбка. **Дзюсиро Укитакэ:** — Вот уж чего я не ожидал. И давно она терпит твои эксперименты? *",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.037"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.036",
-          "state": "Доставил оформленное гостевое удостоверение и сообщил об утверждённом авансе.",
+          "seen": "s31.text.037",
+          "state": "Сопроводил Шики в Первый отряд и хозяйственную службу, предоставил комнату XIII, оставил ключ, предложил обсудить добровольную работу с Исанэ.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Доставил оформленное гостевое удостоверение и сообщил об утверждённом авансе.",
+          "state": "Сопроводил Шики в Первый отряд и хозяйственную службу, предоставил комнату XIII, оставил ключ, предложил обсудить добровольную работу с Исанэ.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.036"
+        "s31.text.037"
       ]
     },
     "archive_custodian": {
@@ -774,20 +774,102 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "canon:s31.text.036:0": {
+    "bleach_advance": {
       "aliases": [
-        "canon:s31.text.036:0",
-        "s31.text.036: прямое уточнение игрока — около 50 лет отдано из собственного срока жизни Шики; это не устанавливает длительность новой жизни Укитакэ. Остаток Шики 63 года, текущий в"
+        "bleach advance",
+        "Аванс за помощь в кризисе Ада"
       ],
       "facts": [],
-      "id": "canon:s31.text.036:0",
-      "kind": "canon",
-      "label": "s31.text.036: прямое уточнение игрока — около 50 лет отдано из собственного срока жизни Шики; это не устанавливает длительность новой жизни Укитакэ. Остаток Шики 63 года, текущий в",
+      "id": "bleach_advance",
+      "kind": "item",
+      "label": "Аванс за помощь в кризисе Ада",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.036"
+        "s31.text.037"
+      ]
+    },
+    "bleach_guest_id": {
+      "aliases": [
+        "bleach guest id",
+        "Гостевое удостоверение временного допуска"
+      ],
+      "facts": [],
+      "id": "bleach_guest_id",
+      "kind": "item",
+      "label": "Гостевое удостоверение временного допуска",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s31.text.037",
+          "turn": "s31.text.037"
+        }
+      ],
+      "sources": [
+        "s31.text.037"
+      ]
+    },
+    "bleach_guest_room_key": {
+      "aliases": [
+        "bleach guest room key",
+        "Ключ от отдельной гостевой комнаты XIII"
+      ],
+      "facts": [],
+      "id": "bleach_guest_room_key",
+      "kind": "item",
+      "label": "Ключ от отдельной гостевой комнаты XIII",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s31.text.037",
+          "turn": "s31.text.037"
+        }
+      ],
+      "sources": [
+        "s31.text.037"
+      ]
+    },
+    "bleach_legal_folder": {
+      "aliases": [
+        "bleach legal folder",
+        "Папка нормативных материалов"
+      ],
+      "facts": [],
+      "id": "bleach_legal_folder",
+      "kind": "item",
+      "label": "Папка нормативных материалов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s31.text.037",
+          "turn": "s31.text.037"
+        }
+      ],
+      "sources": [
+        "s31.text.037"
+      ]
+    },
+    "canon:s31.text.037:0": {
+      "aliases": [
+        "canon:s31.text.037:0",
+        "s31.text.037: оформленные условия гостя по s31.text.010 реализованы; отдельная комната XIII за счёт операции, аванс 100000 местных иен предоставлен (сумма установлена ведущим), отк"
+      ],
+      "facts": [],
+      "id": "canon:s31.text.037:0",
+      "kind": "canon",
+      "label": "s31.text.037: оформленные условия гостя по s31.text.010 реализованы; отдельная комната XIII за счёт операции, аванс 100000 местных иен предоставлен (сумма установлена ведущим), отк",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.037"
       ]
     },
     "captive_guard": {
@@ -1587,7 +1669,7 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.036",
+          "seen": "s31.text.037",
           "state": "Обещал не требовать новых воскрешений ради местных задач."
         },
         {
@@ -3784,22 +3866,15 @@
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s31.text.036",
-          "state": "Наблюдала устойчивую ходьбу Шики, сделала запись, готова выписать при отсутствии головокружения.",
+          "seen": "s31.text.037",
+          "state": "Выдала выписку, готова обсудить возможную работу Шики.",
           "voice": "Собранная, решительная в медицинском кризисе.",
-          "wants": "Сохранить жизнь пациента, не разрушая удержание."
-        },
-        {
-          "fears": "Потеря пациента при следующем натяжении.",
-          "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "state": "Наблюдала устойчивую ходьбу Шики, сделала запись, готова выписать при отсутствии головокружения.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
         "recovery/cast/isane.json",
-        "recovery/HOT.json",
-        "s31.text.036"
+        "s31.text.037"
       ]
     },
     "itachi": {
@@ -6477,8 +6552,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json",
-        "s31.text.036"
+        "recovery/cast/kyoraku.json"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -9845,6 +9919,27 @@
       "sources": [
         "s02.text.023",
         "s02.text.024"
+      ]
+    },
+    "place:0aee5f2f63385e6c": {
+      "aliases": [
+        "place:0aee5f2f63385e6c",
+        "Общество душ, Сейрейтей, XIII отряд, гостевой корпус, комната Шики",
+        "Общество душ",
+        "Сейрейтей",
+        "XIII отряд",
+        "гостевой корпус",
+        "комната Шики"
+      ],
+      "facts": [],
+      "id": "place:0aee5f2f63385e6c",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, XIII отряд, гостевой корпус, комната Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.037"
       ]
     },
     "place:0b94fce5b4e376d9": {
@@ -24345,9 +24440,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.036",
         "s31.text.033",
-        "s31.text.035"
+        "s31.text.035",
+        "s31.text.036"
       ]
     },
     "place:c8af079883bf664a": {
@@ -32091,7 +32186,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -32099,13 +32194,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-24T21:19:10",
-          "excerpt": "вать клинки наставника и поднялся. **Кагэцу Арата:** — Сой, вызови Исанэ. Я свяжусь с главнокомандующим. Сой Фон коротко кивнула и вышла в коридор. Арата достал переговорное устройство и отошёл к стене, сообщив Кёраку о возвращении Укитакэ и ограниченном време",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.029"
         },
         {
           "at": "0023-03-24T21:45:10",
@@ -32120,6 +32208,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.032"
+        },
+        {
+          "at": "0023-03-29T23:54:10",
+          "excerpt": "ой, поэтому мне бы всё же комнату. Укитакэ неожиданно повернулся к Арате. **Дзюсиро Укитакэ:** — Вы с Сой Фон живёте вместе? **Кагэцу Арата:** — Да, сэнсэй. На лице Укитакэ появилась широкая улыбка. **Дзюсиро Укитакэ:** — Вот уж чего я не ожидал. И давно она т",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.037"
         }
       ],
       "projections": [
@@ -33474,7 +33569,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -33482,13 +33577,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-03-29T22:19:10",
-          "excerpt": "временной гибели. До семидесяти четырёх лет. --- Возле окна сидел беловолосый мужчина, одетый в простое светлое кимоно. Дзюсиро Укитакэ. Сангэнган различал спокойное дыхание, устойчивое кровообращение и полноценное функционирование лёгких. За время бессознател",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.033"
         },
         {
           "at": "0023-03-29T22:21:10",
@@ -33503,21 +33591,24 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.036"
+        },
+        {
+          "at": "0023-03-29T23:54:10",
+          "excerpt": "стеснять вас с капитаном Сой, поэтому мне бы всё же комнату. Укитакэ неожиданно повернулся к Арате. **Дзюсиро Укитакэ:** — Вы с Сой Фон живёте вместе? **Кагэцу Арата:** — Да, сэнсэй. На лице Укитакэ появилась широкая улыбка. **Дзюсиро Укитакэ:** — Вот уж чего ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.037"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.036",
-          "state": "Намеривается выяснить дальнейшее положение и возможность полезной деятельности; к службе пока не допущен."
-        },
-        {
-          "state": "Намеривается выяснить дальнейшее положение и возможность полезной деятельности; к службе пока не допущен."
+          "seen": "s31.text.037",
+          "state": "Остался вне сцены после выписки Шики, намерен определить своё положение."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
-        "recovery/HOT.json",
-        "s31.text.036"
+        "s31.text.037"
       ]
     },
     "unknown_masked_prisoner": {
@@ -34613,8 +34704,29 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "bleach_guest_id",
+      "source": "s31.text.037",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "bleach_legal_folder",
+      "source": "s31.text.037",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "bleach_guest_room_key",
+      "source": "s31.text.037",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3358
+  "source_turns_indexed": 3359
 }
