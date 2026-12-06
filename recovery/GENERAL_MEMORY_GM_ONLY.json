@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.057",
+  "cursor": "s32.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -833,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.057:0": {
+    "canon:s32.text.058:0": {
       "aliases": [
-        "canon:s32.text.057:0",
-        "s32.text.057: прямая поправка игрока — Иккаку не знает, кто перед ним. До получения сведений не приписывать ему осведомлённость о происхождении, имени, Аде или статусе Шики. Реплик"
+        "canon:s32.text.058:0",
+        "s32.text.058: по наблюдению игрока и собственному представлению Иккаку — лейтенант XI; предыдущие доступные текстовые фрагменты Bleach III S39–46 не установили его звание, принято "
       ],
       "facts": [],
-      "id": "canon:s32.text.057:0",
+      "id": "canon:s32.text.058:0",
       "kind": "canon",
-      "label": "s32.text.057: прямая поправка игрока — Иккаку не знает, кто перед ним. До получения сведений не приписывать ему осведомлённость о происхождении, имени, Аде или статусе Шики. Реплик",
+      "label": "s32.text.058: по наблюдению игрока и собственному представлению Иккаку — лейтенант XI; предыдущие доступные текстовые фрагменты Bleach III S39–46 не установили его звание, принято ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.057"
+        "s32.text.058"
       ]
     },
     "captive_guard": {
@@ -6790,7 +6790,7 @@
       "id": "madarame",
       "kind": "npc",
       "label": "Иккаку Мадарамэ",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-03-30T15:44:20",
@@ -6798,21 +6798,28 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.057"
+        },
+        {
+          "at": "0023-03-30T15:45:20",
+          "excerpt": "яда. **Мугами Шики:** — Повязку узнаю, лейтенант. Одного довелось увидеть. Я же прав, вы лейтенант? **Иккаку Мадарамэ:** — Иккаку Мадарамэ, лейтенант Одиннадцатого. Он наклонился к документам. Сначала пробежал глазами несколько строк, затем вернулся к началу и",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.058"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.057",
-          "state": "Наблюдал демонстрацию кэндзюцу, пытается оценить незнакомца, спрашивает его личность."
+          "seen": "s32.text.058",
+          "state": "Прочёл документы, распорядился изменить распределение двух бойцов, спрашивает о мире Шики."
         },
         {
-          "state": "Наблюдал демонстрацию кэндзюцу, пытается оценить незнакомца, спрашивает его личность."
+          "state": "Прочёл документы, распорядился изменить распределение двух бойцов, спрашивает о мире Шики."
         }
       ],
       "sources": [
         "recovery/cast/madarame.json",
         "recovery/HOT.json",
-        "s32.text.057"
+        "s32.text.058"
       ]
     },
     "manda": {
@@ -17077,7 +17084,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.057",
+        "s32.text.058",
         "s32.text.047",
         "s32.text.048",
         "s32.text.049",
@@ -17086,7 +17093,8 @@
         "s32.text.053",
         "s32.text.054",
         "s32.text.055",
-        "s32.text.056"
+        "s32.text.056",
+        "s32.text.057"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32121,14 +32129,13 @@
     "shirokoplechiy_sinigami": {
       "aliases": [
         "shirokoplechiy sinigami",
-        "Гэнда",
-        "shirokoplechiy_sinigami"
+        "Гэнда"
       ],
       "facts": [],
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32136,13 +32143,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
-        },
-        {
-          "at": "0023-03-30T15:42:40",
-          "excerpt": "ла развита равномерно, без заметных компенсаторных движений, характерных для большинства присутствующих бойцов. Гэнда со вздохом опустил голову. **Гэнда:** — Мадарамэ-сан… Лысый синигами подошёл к корзине со сломанным оружием и вытащил оттуда остатки боккэна Г",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.055"
         },
         {
           "at": "0023-03-30T15:43:30",
@@ -32157,23 +32157,24 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.057"
+        },
+        {
+          "at": "0023-03-30T15:45:20",
+          "excerpt": "тает. Он потёр ладонью бритую голову. **Иккаку Мадарамэ:** — Слушай, Мугами. А в твоём мире сильные бойцы водятся? Гэнда, услышав этот вопрос, покачал головой и принялся убирать тренировочное оружие. Офицер же окончательно оставил попытки отвлечь лейтенанта и ",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.058"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.057",
-          "state": "Воспроизвёл неудачный замах по просьбе Мадарамэ, получил замечание и отрабатывает исправленное движение."
-        },
-        {
-          "role": "по подписи в сцене",
+          "seen": "s32.text.058",
           "state": "Воспроизвёл неудачный замах по просьбе Мадарамэ, получил замечание и отрабатывает исправленное движение."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json",
-        "recovery/HOT.json",
-        "s32.text.057"
+        "recovery/cast/shirokoplechiy_sinigami.json"
       ]
     },
     "shizune": {
@@ -33714,16 +33715,12 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.057",
-          "state": "После краткого нарушения проприоцепции упал, поднялся и ушёл к IV; причина падения ему не установлена."
-        },
-        {
+          "seen": "s32.text.058",
           "state": "После краткого нарушения проприоцепции упал, поднялся и ушёл к IV; причина падения ему не установлена."
         }
       ],
       "sources": [
-        "recovery/cast/tobe.json",
-        "recovery/HOT.json"
+        "recovery/cast/tobe.json"
       ]
     },
     "tobirama": {
@@ -35168,5 +35165,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3434
+  "source_turns_indexed": 3435
 }
