@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.056",
+  "cursor": "s32.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 95,
+      "mention_count": 96,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-30T00:47:20",
-          "excerpt": "го. Он придвинул проверенный накопитель ближе к кокону, оставив достаточно пространства для работы Шики. **Кагэцу Арата:** — Генрюсай-сама, полагаю, даже я видел далеко не всё. Внутри капсулы произошло очередное сокращение чёрных образований. На лице Ямамото п",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.053"
         },
         {
           "at": "0023-03-30T01:01:20",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.056"
+        },
+        {
+          "at": "0023-03-30T01:29:20",
+          "excerpt": "* — Кагэцу-сан! Давно вас не было. Только не говорите, что опять захотели поставить надо мной эксперимент. **Кагэцу Арата:** — Сегодня исключительно гастрономический интерес. Хозяин недоверчиво хмыкнул. Его взгляд переместился на Шики. Под краем чёрного капюшо",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.001"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.056",
-          "state": "Предложил Шики посетить знакомую рамэнную в Западном Руконгае, ожидает ответа.",
+          "seen": "s32.text.001",
+          "state": "Пришёл с Шики в знакомую рамэнную, заказал еду и сакэ.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Предложил Шики посетить знакомую рамэнную в Западном Руконгае, ожидает ответа.",
+          "state": "Пришёл с Шики в знакомую рамэнную, заказал еду и сакэ.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.056"
+        "s32.text.001"
       ]
     },
     "archive_custodian": {
@@ -838,22 +838,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s31.text.056:0": {
-      "aliases": [
-        "canon:s31.text.056:0",
-        "s31.text.056: проверен первоисточник Bleach-RPG- game-state, sources/BLEACH_RPG_CANONICAL_S01-S38_3_ACTS.zip.part.000–004, акт III, L150909–151213, 11.08.2015 17:38–17:50: знакомая"
-      ],
-      "facts": [],
-      "id": "canon:s31.text.056:0",
-      "kind": "canon",
-      "label": "s31.text.056: проверен первоисточник Bleach-RPG- game-state, sources/BLEACH_RPG_CANONICAL_S01-S38_3_ACTS.zip.part.000–004, акт III, L150909–151213, 11.08.2015 17:38–17:50: знакомая",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s31.text.056"
       ]
     },
     "captive_guard": {
@@ -1653,7 +1637,7 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.056",
+          "seen": "s32.text.001",
           "state": "Проверил натяжение границы через Зрение Пути, подтвердил снижение, возвращён в ножны."
         },
         {
@@ -6552,15 +6536,10 @@
         {
           "seen": "s31.text.056",
           "state": "Получил результаты пограничной проверки, распорядился оставить пост под наблюдением."
-        },
-        {
-          "state": "Получил результаты пограничной проверки, распорядился оставить пост под наблюдением."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json",
-        "recovery/HOT.json",
-        "s31.text.056"
+        "recovery/cast/kyoraku.json"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -9376,7 +9355,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.056",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9396,7 +9374,8 @@
         "s31.text.052",
         "s31.text.053",
         "s31.text.054",
-        "s31.text.055"
+        "s31.text.055",
+        "s31.text.056"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -11809,6 +11788,25 @@
       "projections": [],
       "sources": [
         "s01.text.096"
+      ]
+    },
+    "place:2747b7e8468bf519": {
+      "aliases": [
+        "place:2747b7e8468bf519",
+        "Общество душ, Западный Руконгай, рамэнная",
+        "Общество душ",
+        "Западный Руконгай",
+        "рамэнная"
+      ],
+      "facts": [],
+      "id": "place:2747b7e8468bf519",
+      "kind": "place",
+      "label": "Общество душ, Западный Руконгай, рамэнная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.001"
       ]
     },
     "place:2752672b7aa198c9": {
@@ -34833,5 +34831,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3378
+  "source_turns_indexed": 3379
 }
