@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.082: Исанэ Котэцу (`npc/isane`), Хаяси (`npc/hayashi_iv`), Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Гэнда (`npc/shirokoplechiy_sinigami`), вещь `sumi_sword`, поправки игрока: 1
 - s32.text.081: Исанэ Котэцу (`npc/isane`)
 - s32.text.080: Исанэ Котэцу (`npc/isane`), Хаяси (`npc/hayashi_iv`)
 - s32.text.079: Исанэ Котэцу (`npc/isane`), Хаяси (`npc/hayashi_iv`)
@@ -58,4 +59,3 @@
 - s32.text.025: Маюри Куроцучи (`npc/mayuri`)
 - s32.text.024: Кагэцу Арата (`npc/arata`), Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 1
 - s32.text.023: поправки игрока: 1
-- s32.text.022: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзюсиро Укитакэ (`npc/ukitake`), Ад (`npc/hell_contour`), поправки игрока: 1

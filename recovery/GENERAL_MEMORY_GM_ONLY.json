@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.081",
+  "cursor": "s32.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -831,6 +831,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s32.text.082:0": {
+      "aliases": [
+        "canon:s32.text.082:0",
+        "s32.text.082: совместная микрохирургия Шики и кайдо Исанэ с направленной медчакрой Шики восстановила анатомическую непрерывность срединного нерва Хаяси. Функция пока не проверена; "
+      ],
+      "facts": [],
+      "id": "canon:s32.text.082:0",
+      "kind": "canon",
+      "label": "s32.text.082: совместная микрохирургия Шики и кайдо Исанэ с направленной медчакрой Шики восстановила анатомическую непрерывность срединного нерва Хаяси. Функция пока не проверена; ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.082"
       ]
     },
     "captive_guard": {
@@ -3227,13 +3243,14 @@
     "hayashi_iv": {
       "aliases": [
         "hayashi iv",
-        "Хаяси"
+        "Хаяси",
+        "hayashi_iv"
       ],
       "facts": [],
       "id": "hayashi_iv",
       "kind": "npc",
       "label": "Хаяси",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-03-30T14:13:20",
@@ -3241,13 +3258,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.024"
-        },
-        {
-          "at": "0023-03-30T16:37:20",
-          "excerpt": "ления пальцами. При этом кровоснабжение сохранено, мышцы жизнеспособны. С мечом прощаться пока рано. Хаяси заметно расслабил плечи. До этого момента он сидел, крепко сжимая здоровой рукой край кровати. Исанэ вновь открыла медицинскую карточку и внимательно изу",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.078"
         },
         {
           "at": "0023-03-30T16:40:20",
@@ -3262,20 +3272,35 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.080"
+        },
+        {
+          "at": "0023-03-30T20:24:20",
+          "excerpt": "и лотки с микрохирургическими инструментами. Двое хирургов уже закончили подготовку операционного поля. Хаяси находился в сознании. Правая рука была обезболена и неподвижно лежала на отдельной опоре. **Хаяси:** — Ну что, лекарь из другого мира. Надеюсь, у вас ",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.082"
         }
       ],
       "projections": [
         {
           "fears": "Остаться неспособным уверенно держать меч.",
           "role": "Синигами, пациент госпиталя IV.",
-          "seen": "s32.text.080",
-          "state": "По сообщению Исанэ подготовлен к согласованной операции; сама операция ещё не началась.",
+          "seen": "s32.text.082",
+          "state": "Операция завершена, сохраняется местное обезболивание; кровоснабжение кисти сохранено.",
           "voice": "Раздражён затянувшимся лечением, говорит прямо.",
+          "wants": "Выписаться и восстановить возможность нормально пользоваться правой кистью."
+        },
+        {
+          "fears": "Остаться неспособным уверенно держать меч.",
+          "role": "Синигами, пациент госпиталя IV.",
+          "state": "Операция завершена, сохраняется местное обезболивание; кровоснабжение кисти сохранено.",
           "wants": "Выписаться и восстановить возможность нормально пользоваться правой кистью."
         }
       ],
       "sources": [
-        "recovery/cast/hayashi_iv.json"
+        "recovery/cast/hayashi_iv.json",
+        "recovery/HOT.json",
+        "s32.text.082"
       ]
     },
     "hell_contour": {
@@ -3862,7 +3887,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -3870,13 +3895,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-30T16:40:20",
-          "excerpt": "1</caption> **Мугами Шики:** — Давайте через три часа, но мне нужно будет место посидеть. Хорошо? **Исанэ Котэцу:** — Разумеется. Тогда назначим операцию на пятнадцать двадцать. Она сделала соответствующую отметку в карточке Хаяси и передала её дежурному лекар",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.079"
         },
         {
           "at": "0023-03-30T19:33:20",
@@ -3891,21 +3909,35 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.081"
+        },
+        {
+          "at": "0023-03-30T20:24:20",
+          "excerpt": "еюсь, у вас руки работают лучше моих. Один из ассистентов усмехнулся. Исанэ заняла место напротив Шики. **Исанэ Котэцу:** — Начинайте. Я готова. ### 15:23. Операция После вскрытия тканей обнаружилась истинная протяжённость повреждения. Срединный нерв был окруж",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.082"
         }
       ],
       "projections": [
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s32.text.081",
-          "state": "Предоставила место для вещей, ключ и одежду; ждёт Шики в галерее.",
+          "seen": "s32.text.082",
+          "state": "Завершила совместную операцию, поручила зафиксировать невролиз и разобрать прежнюю тактику.",
           "voice": "Собранная, решительная в медицинском кризисе.",
+          "wants": "Сохранить жизнь пациента, не разрушая удержание."
+        },
+        {
+          "fears": "Потеря пациента при следующем натяжении.",
+          "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
+          "state": "Завершила совместную операцию, поручила зафиксировать невролиз и разобрать прежнюю тактику.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
         "recovery/cast/isane.json",
-        "s32.text.081"
+        "recovery/HOT.json",
+        "s32.text.082"
       ]
     },
     "itachi": {
@@ -6862,12 +6894,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.068",
+          "seen": "s32.text.082",
           "state": "Порез закрыт кайдо, ушёл из госпиталя в направлении XIII после напоминания Тобэ о докладе."
         }
       ],
       "sources": [
-        "recovery/cast/madarame.json"
+        "recovery/cast/madarame.json",
+        "s32.text.082"
       ]
     },
     "manda": {
@@ -11724,9 +11757,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.081",
         "s32.text.079",
-        "s32.text.080"
+        "s32.text.080",
+        "s32.text.081"
       ]
     },
     "place:248b15f6818ec9a6": {
@@ -25515,6 +25548,26 @@
         "s30.text.063"
       ]
     },
+    "place:d027c6f01a55d388": {
+      "aliases": [
+        "place:d027c6f01a55d388",
+        "Общество душ, Сейрейтей, госпиталь IV, малая операционная",
+        "Общество душ",
+        "Сейрейтей",
+        "госпиталь IV",
+        "малая операционная"
+      ],
+      "facts": [],
+      "id": "place:d027c6f01a55d388",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, госпиталь IV, малая операционная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.082"
+      ]
+    },
     "place:d07d27b1b8ef5601": {
       "aliases": [
         "place:d07d27b1b8ef5601",
@@ -32295,7 +32348,8 @@
     "shirokoplechiy_sinigami": {
       "aliases": [
         "shirokoplechiy sinigami",
-        "Гэнда"
+        "Гэнда",
+        "shirokoplechiy_sinigami"
       ],
       "facts": [],
       "id": "shirokoplechiy_sinigami",
@@ -32335,12 +32389,13 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.065",
+          "seen": "s32.text.082",
           "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json"
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "s32.text.082"
       ]
     },
     "shizune": {
@@ -33108,11 +33163,11 @@
         {
           "holder": "shiki",
           "since": "s22.text.076",
-          "turn": "s32.text.062"
+          "turn": "s32.text.082"
         }
       ],
       "sources": [
-        "s32.text.062"
+        "s32.text.082"
       ]
     },
     "suna_advance_tracker": {
@@ -33895,12 +33950,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.067",
+          "seen": "s32.text.082",
           "state": "Рассечение обработано кайдо, кровотечение прекращено, лекарь накладывает повязку."
         }
       ],
       "sources": [
-        "recovery/cast/tobe.json"
+        "recovery/cast/tobe.json",
+        "s32.text.082"
       ]
     },
     "tobirama": {
@@ -35262,7 +35318,7 @@
     },
     {
       "from": "sumi_sword",
-      "source": "s32.text.062",
+      "source": "s32.text.082",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -35381,5 +35437,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3458
+  "source_turns_indexed": 3459
 }
