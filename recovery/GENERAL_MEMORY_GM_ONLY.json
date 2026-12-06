@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.039",
+  "cursor": "s31.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s31.text.039"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -834,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s31.text.039:0": {
+    "canon:s31.text.040:0": {
       "aliases": [
-        "canon:s31.text.039:0",
-        "s31.text.039: первое успешное самостоятельное пересечение известной лично границы Ада из гостевой комнаты Сейрейтея посредством Шага в бездну, без контролируемого поста; 30 фактиче"
+        "canon:s31.text.040:0",
+        "s31.text.040: Шики достиг доступного глубинного узла наблюдаемых связей Ада; сходящиеся цепи, сокращающееся сердцеобразное образование. Ад инициировал различимый вибрационный сигна"
       ],
       "facts": [],
-      "id": "canon:s31.text.039:0",
+      "id": "canon:s31.text.040:0",
       "kind": "canon",
-      "label": "s31.text.039: первое успешное самостоятельное пересечение известной лично границы Ада из гостевой комнаты Сейрейтея посредством Шага в бездну, без контролируемого поста; 30 фактиче",
+      "label": "s31.text.040: Шики достиг доступного глубинного узла наблюдаемых связей Ада; сходящиеся цепи, сокращающееся сердцеобразное образование. Ад инициировал различимый вибрационный сигна",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.039"
+        "s31.text.040"
       ]
     },
     "captive_guard": {
@@ -1652,8 +1651,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json",
-        "s31.text.039"
+        "recovery/cast/dzanmu.json"
       ]
     },
     "dzyun": {
@@ -3240,6 +3238,31 @@
       ],
       "sources": [
         "recovery/cast/hashirama.json"
+      ]
+    },
+    "hell_contour": {
+      "aliases": [
+        "hell contour"
+      ],
+      "facts": [],
+      "id": "hell_contour",
+      "kind": "npc",
+      "label": "Ад",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s31.text.040",
+          "state": "Узнал Кассогту, констатировал отсутствие второй души в круговороте и потребовал объяснения."
+        },
+        {
+          "state": "Узнал Кассогту, констатировал отсутствие второй души в круговороте и потребовал объяснения."
+        }
+      ],
+      "sources": [
+        "recovery/cast/hell_contour.json",
+        "recovery/HOT.json",
+        "s31.text.040"
       ]
     },
     "hiashi": {
@@ -27676,6 +27699,24 @@
         "s05.text.035"
       ]
     },
+    "place:f01d04eaf36337b6": {
+      "aliases": [
+        "place:f01d04eaf36337b6",
+        "Ад, глубинная полость, центральный узел удерживающего контура",
+        "глубинная полость",
+        "центральный узел удерживающего контура"
+      ],
+      "facts": [],
+      "id": "place:f01d04eaf36337b6",
+      "kind": "place",
+      "label": "Ад, глубинная полость, центральный узел удерживающего контура",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s31.text.040"
+      ]
+    },
     "place:f032a052af83d923": {
       "aliases": [
         "place:f032a052af83d923",
@@ -34720,5 +34761,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3361
+  "source_turns_indexed": 3362
 }
