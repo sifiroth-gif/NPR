@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.069: Исанэ Котэцу (`npc/isane`)
+- s32.text.068: Исанэ Котэцу (`npc/isane`), Иккаку Мадарамэ (`npc/madarame`), Ад (`npc/hell_contour`)
 - s32.text.067: Исанэ Котэцу (`npc/isane`), Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s32.text.066: Тобэ (`npc/tobe`), Иккаку Мадарамэ (`npc/madarame`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
 - s32.text.065: Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Юмитика Аясэгава (`npc/yumichika`), Гэнда (`npc/shirokoplechiy_sinigami`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
@@ -57,5 +59,3 @@
 - s32.text.012: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
 - s32.text.011: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s32.text.010: Кагэцу Арата (`npc/arata`), поправки игрока: 1
-- s32.text.009: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
-- s32.text.008: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
