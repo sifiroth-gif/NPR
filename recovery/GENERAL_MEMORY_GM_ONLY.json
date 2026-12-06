@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.041",
+  "cursor": "s31.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s31.text.041"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -832,22 +831,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s31.text.041:0": {
-      "aliases": [
-        "canon:s31.text.041:0",
-        "s31.text.041: Ад принял исключение возрождения Укитакэ после объяснения Кассогты, не отменил дальнейшие последовательные передачи, вновь обозначил условие круговорота. Следующая це"
-      ],
-      "facts": [],
-      "id": "canon:s31.text.041:0",
-      "kind": "canon",
-      "label": "s31.text.041: Ад принял исключение возрождения Укитакэ после объяснения Кассогты, не отменил дальнейшие последовательные передачи, вновь обозначил условие круговорота. Следующая це",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s31.text.041"
       ]
     },
     "captive_guard": {
@@ -3254,17 +3237,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s31.text.041",
-          "state": "Принял исключение второй передачи, продолжение обусловил круговоротом; выделил направление следующей души без освобождения, спросил о цене."
+          "seen": "s31.text.043",
+          "state": "Открыл сопряжение к третьей душе по просьбе Кассогты, предупредил о разрушительной силе; удержание не снято."
         },
         {
-          "state": "Принял исключение второй передачи, продолжение обусловил круговоротом; выделил направление следующей души без освобождения, спросил о цене."
+          "state": "Открыл сопряжение к третьей душе по просьбе Кассогты, предупредил о разрушительной силе; удержание не снято."
         }
       ],
       "sources": [
         "recovery/cast/hell_contour.json",
         "recovery/HOT.json",
-        "s31.text.041"
+        "s31.text.043"
       ]
     },
     "hiashi": {
@@ -27716,8 +27699,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s31.text.043",
+        "s31.text.040",
         "s31.text.041",
-        "s31.text.040"
+        "s31.text.042"
       ]
     },
     "place:f032a052af83d923": {
@@ -34080,6 +34065,40 @@
         "recovery/cast/willow_observer.json"
       ]
     },
+    "yamamoto": {
+      "aliases": [
+        "yamamoto",
+        "Ямамото Гэнрюсай Сигэкуни"
+      ],
+      "facts": [],
+      "id": "yamamoto",
+      "kind": "npc",
+      "label": "Ямамото Гэнрюсай Сигэкуни",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-03-30T00:06:20",
+          "excerpt": "кло. Посреди равнины стоял одинокий старик. <row align=start> <AsyncImage query=\"Bleach Genryusai Shigekuni Yamamoto elderly bald long white beard stern scarred face sword anime\" aspectRatio=\"3:4\" maxWidth=\"132px\"/> <box gap=1> **Ямамото Гэнрюсай Сигэкуни** <t",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.043"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s31.text.043",
+          "state": "Стоит на раскалённой равнине, заметил открытие сопряжения, держит оружие, спрашивает кто открыл проход."
+        },
+        {
+          "state": "Стоит на раскалённой равнине, заметил открытие сопряжения, держит оружие, спрашивает кто открыл проход."
+        }
+      ],
+      "sources": [
+        "recovery/cast/yamamoto.json",
+        "recovery/HOT.json",
+        "s31.text.043"
+      ]
+    },
     "yamato": {
       "aliases": [
         "yamato",
@@ -34764,5 +34783,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3363
+  "source_turns_indexed": 3365
 }
