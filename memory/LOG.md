@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s31.text.034: поправки игрока: 1
 - s31.text.033: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Исанэ Котэцу (`npc/isane`), Дзанму-но-Гайо (`npc/dzanmu`), Сюнсуй Кёраку (`npc/kyoraku`), Маюри Куроцучи (`npc/mayuri`), поправки игрока: 1
 - s31.text.032: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`), Кучики Рукия (`npc/rukia`), Маюри Куроцучи (`npc/mayuri`), бой, поправки игрока: 1
 - s31.text.031: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Кучики Рукия (`npc/rukia`), Сюнсуй Кёраку (`npc/kyoraku`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
@@ -61,4 +62,3 @@
 - s30.text.040: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Куробэ (`npc/kurobe`), Дзанму-но-Гайо (`npc/dzanmu`), бой
 - s30.text.039: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Куробэ (`npc/kurobe`), план сюжета
 - s30.text.038: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), план сюжета
-- s30.text.037: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Сой Фон (`npc/soifon`), Куробэ (`npc/kurobe`)
