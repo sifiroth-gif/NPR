@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.046",
+  "cursor": "s32.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17011,6 +17011,25 @@
         "s10.text.081"
       ]
     },
+    "place:6735e1510bc6814c": {
+      "aliases": [
+        "place:6735e1510bc6814c",
+        "Общество душ, Сейрейтей, тренировочный двор Одиннадцатого отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "тренировочный двор Одиннадцатого отряда"
+      ],
+      "facts": [],
+      "id": "place:6735e1510bc6814c",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, тренировочный двор Одиннадцатого отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.047"
+      ]
+    },
     "place:6777a530513d85d1": {
       "aliases": [
         "place:6777a530513d85d1",
@@ -20241,9 +20260,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.046",
         "s32.text.043",
-        "s32.text.045"
+        "s32.text.045",
+        "s32.text.046"
       ]
     },
     "place:8f5418daf915f332": {
@@ -32030,7 +32049,7 @@
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Широкоплечий синигами",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-03-30T15:37:20",
@@ -32052,12 +32071,19 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.046"
+        },
+        {
+          "at": "0023-03-30T15:39:40",
+          "excerpt": "— Сюмпо — это что такое? Широкоплечий уставился на Шики, затем недоверчиво посмотрел на остальных. **Широкоплечий синигами:** — Ты из какой дыры вылез? Женщина, стоявшая возле него, неожиданно исчезла с прежнего места. Под её сандалиями взметнулась пыль, а в с",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.047"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.046"
+          "seen": "s32.text.047"
         },
         {
           "role": "по подписи в сцене"
@@ -35020,5 +35046,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3423
+  "source_turns_indexed": 3424
 }
