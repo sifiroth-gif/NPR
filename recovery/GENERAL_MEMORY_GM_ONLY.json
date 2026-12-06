@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.093",
+  "cursor": "s32.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 134,
+      "mention_count": 135,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-30T21:54:20",
-          "excerpt": "ии тоже перескочили, как и зов. Другого объяснения у меня нет. Арата медленно повернулся к Дзанму. **Кагэцу Арата:** — Приснились?.. Он несколько раз моргнул. Затем посмотрел на Шики, на занпакто и снова на Шики. **Кагэцу Арата:** — Подожди. Получается, ты мог",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.091"
         },
         {
           "at": "0023-03-30T21:57:20",
@@ -505,25 +498,33 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.093"
+        },
+        {
+          "at": "0023-03-30T22:01:20",
+          "excerpt": "е. Как это пить и что это? Арата посмотрел на бутылку, затем на Шики. Уголки его губ приподнялись. **Кагэцу Арата:** — Ты никогда не пробовал виски? Он с удовольствием придвинул бутылку, развернув этикеткой к собеседнику. **Кагэцу Арата:** — Macallan, двенадца",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.094"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.093",
-          "state": "Удивился попытке Шики ослабить защиту ради выпивки, показал коллекцию, выбрал Macallan 12.",
+          "seen": "s32.text.094",
+          "state": "Показал Шики способ дегустации Macallan 12, отдыхает, отложил служебное обсуждение и шутит с Дзанму.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Удивился попытке Шики ослабить защиту ради выпивки, показал коллекцию, выбрал Macallan 12.",
+          "state": "Показал Шики способ дегустации Macallan 12, отдыхает, отложил служебное обсуждение и шутит с Дзанму.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s32.text.094"
       ]
     },
     "archive_custodian": {
@@ -839,20 +840,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.093:0": {
+    "canon:s32.text.094:0": {
       "aliases": [
-        "canon:s32.text.093:0",
-        "s32.text.093: сверены s10.text.049,053,057 и FUSION.md: автоматическая регуляция сенчакры и постоянный режим дракона; Пустой клык закреплён Нулевым Геномом в клетках и действует вн"
+        "canon:s32.text.094:0",
+        "s32.text.094: по вопросу игрока загружен новый расширенный профиль Араты story/hell-crossover/ARATA_GM_ONLY.md (редакция 06.12.2026 после s32.text.092, SHA b6c0c713c135d02013596b40"
       ],
       "facts": [],
-      "id": "canon:s32.text.093:0",
+      "id": "canon:s32.text.094:0",
       "kind": "canon",
-      "label": "s32.text.093: сверены s10.text.049,053,057 и FUSION.md: автоматическая регуляция сенчакры и постоянный режим дракона; Пустой клык закреплён Нулевым Геномом в клетках и действует вн",
+      "label": "s32.text.094: по вопросу игрока загружен новый расширенный профиль Араты story/hell-crossover/ARATA_GM_ONLY.md (редакция 06.12.2026 после s32.text.092, SHA b6c0c713c135d02013596b40",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.093"
+        "s32.text.094"
       ]
     },
     "captive_guard": {
@@ -1652,16 +1653,17 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.093",
-          "state": "Запечатан, голосом прокомментировал необычную попытку ослабить защиту."
+          "seen": "s32.text.094",
+          "state": "Запечатан на столе, на шутку Араты не ответил."
         },
         {
-          "state": "Запечатан, голосом прокомментировал необычную попытку ослабить защиту."
+          "state": "Запечатан на столе, на шутку Араты не ответил."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s32.text.094"
       ]
     },
     "dzyun": {
@@ -14820,9 +14822,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.093",
+        "s32.text.094",
         "s32.text.091",
-        "s32.text.092"
+        "s32.text.092",
+        "s32.text.093"
       ]
     },
     "place:4c3c99a9c6c19173": {
@@ -35511,5 +35514,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3470
+  "source_turns_indexed": 3471
 }
