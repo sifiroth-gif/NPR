@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.124: Такада (`npc/takada_s32`), поправки игрока: 1
+- s32.text.123: Такада (`npc/takada_s32`), бой, поправки игрока: 1
 - s32.text.122: Такада (`npc/takada_s32`), поправки игрока: 1
 - s32.text.121: Сюнсуй Кёраку (`npc/kyoraku`), Такада (`npc/takada_s32`), вещь `shigyo_zanpakuto`, поправки игрока: 1
 - s32.text.120: Сюнсуй Кёраку (`npc/kyoraku`), поправки игрока: 2
@@ -58,5 +60,3 @@
 - s32.text.067: Исанэ Котэцу (`npc/isane`), Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s32.text.066: Тобэ (`npc/tobe`), Иккаку Мадарамэ (`npc/madarame`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
 - s32.text.065: Иккаку Мадарамэ (`npc/madarame`), Тобэ (`npc/tobe`), Юмитика Аясэгава (`npc/yumichika`), Гэнда (`npc/shirokoplechiy_sinigami`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
-- s32.text.064: Иккаку Мадарамэ (`npc/madarame`), Юмитика Аясэгава (`npc/yumichika`), поправки игрока: 1
-- s32.text.063: Иккаку Мадарамэ (`npc/madarame`), Юмитика Аясэгава (`npc/yumichika`), поправки игрока: 1
