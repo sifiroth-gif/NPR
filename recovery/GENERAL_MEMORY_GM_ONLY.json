@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.037",
+  "cursor": "s31.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 87,
+      "mention_count": 88,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-29T22:21:10",
-          "excerpt": "достал из-за пазухи небольшую тетрадь. Между страницами лежали зарисовки двух коконов и схемы духовных потоков. **Кагэцу Арата:** — Мы с Дзанму сравнили обе процедуры. При возвращении Сайто в круговорот ничего подобного обмену временем не происходило. А накопи",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.035"
         },
         {
           "at": "0023-03-29T22:23:10",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.037"
+        },
+        {
+          "at": "0023-03-29T23:56:10",
+          "excerpt": "правлять лежавшие на столе документы. Он повернулся к Шики и прислонился плечом к деревянному косяку. **Кагэцу Арата:** — Твои пространственные техники здесь работают. Мы это проверили ещё до первого посещения Ада. Что касается наших искусств, обычный Сэнкаймо",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.038"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.037",
-          "state": "Сопроводил Шики в Первый отряд и хозяйственную службу, предоставил комнату XIII, оставил ключ, предложил обсудить добровольную работу с Исанэ.",
+          "seen": "s31.text.038",
+          "state": "Готов проводить Шики до пограничного поста, согласовал подготовку камеры и отсутствие сопровождения в Аду.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Сопроводил Шики в Первый отряд и хозяйственную службу, предоставил комнату XIII, оставил ключ, предложил обсудить добровольную работу с Исанэ.",
+          "state": "Готов проводить Шики до пограничного поста, согласовал подготовку камеры и отсутствие сопровождения в Аду.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.037"
+        "s31.text.038"
       ]
     },
     "archive_custodian": {
@@ -774,22 +774,6 @@
         "recovery/cast/belyy_dzetsu.json"
       ]
     },
-    "bleach_advance": {
-      "aliases": [
-        "bleach advance",
-        "Аванс за помощь в кризисе Ада"
-      ],
-      "facts": [],
-      "id": "bleach_advance",
-      "kind": "item",
-      "label": "Аванс за помощь в кризисе Ада",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s31.text.037"
-      ]
-    },
     "bleach_guest_id": {
       "aliases": [
         "bleach guest id",
@@ -852,22 +836,6 @@
           "turn": "s31.text.037"
         }
       ],
-      "sources": [
-        "s31.text.037"
-      ]
-    },
-    "canon:s31.text.037:0": {
-      "aliases": [
-        "canon:s31.text.037:0",
-        "s31.text.037: оформленные условия гостя по s31.text.010 реализованы; отдельная комната XIII за счёт операции, аванс 100000 местных иен предоставлен (сумма установлена ведущим), отк"
-      ],
-      "facts": [],
-      "id": "canon:s31.text.037:0",
-      "kind": "canon",
-      "label": "s31.text.037: оформленные условия гостя по s31.text.010 реализованы; отдельная комната XIII за счёт операции, аванс 100000 местных иен предоставлен (сумма установлена ведущим), отк",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
       "sources": [
         "s31.text.037"
       ]
@@ -1636,7 +1604,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1644,13 +1612,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-24T22:19:10",
-          "excerpt": "гия Ада была вытеснена в обособленную периферическую полость. Дзанму резко приподнялся над полом в руке Араты. **Дзанму-но-Гайо:** — Кассогта! Ты решил дать ему новую жизнь?! Внутри камеры изменилось движение рейши. Свободные духовные частицы устремились к пов",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.032"
         },
         {
           "at": "0023-03-29T22:19:10",
@@ -1665,20 +1626,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.035"
+        },
+        {
+          "at": "0023-03-29T23:56:10",
+          "excerpt": "же существующим пограничным проходом. Он достал переговорное устройство, но пока не стал его включать. **Дзанму-но-Гайо:** — Кассогта, ты уже воспринимал границу Ада непосредственно. Возможно, теперь ты способен пересечь её самостоятельно, своим искусством. Но",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.038"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.037",
-          "state": "Обещал не требовать новых воскрешений ради местных задач."
+          "seen": "s31.text.038",
+          "state": "Запечатан; допускает возможность самостоятельного перехода Шики, не считает её доказанной. Останется снаружи."
         },
         {
-          "state": "Обещал не требовать новых воскрешений ради местных задач."
+          "state": "Запечатан; допускает возможность самостоятельного перехода Шики, не считает её доказанной. Останется снаружи."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s31.text.038"
       ]
     },
     "dzyun": {
@@ -3873,8 +3842,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/isane.json",
-        "s31.text.037"
+        "recovery/cast/isane.json"
       ]
     },
     "itachi": {
@@ -9939,6 +9907,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s31.text.038",
         "s31.text.037"
       ]
     },
@@ -33607,8 +33576,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ukitake.json",
-        "s31.text.037"
+        "recovery/cast/ukitake.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -34728,5 +34696,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3359
+  "source_turns_indexed": 3360
 }

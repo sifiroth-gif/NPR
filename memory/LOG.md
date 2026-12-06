@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s31.text.038: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s31.text.037: Кагэцу Арата (`npc/arata`), Дзюсиро Укитакэ (`npc/ukitake`), Исанэ Котэцу (`npc/isane`), вещь `bleach_guest_id`, вещь `bleach_advance`, вещь `bleach_legal_folder`, вещь `bleach_guest_room_key`, поправки игрока: 1
 - s31.text.036: Кагэцу Арата (`npc/arata`), Дзюсиро Укитакэ (`npc/ukitake`), Исанэ Котэцу (`npc/isane`), Сюнсуй Кёраку (`npc/kyoraku`), поправки игрока: 1
 - s31.text.035: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s30.text.044: Фурофуси Сайто (`npc/saito`), Куробэ (`npc/kurobe`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), план сюжета
 - s30.text.043: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), Фурофуси Сайто (`npc/saito`), план сюжета
 - s30.text.042: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), план сюжета, бой
-- s30.text.041: Фурофуси Сайто (`npc/saito`), Кагэцу Арата (`npc/arata`), бой
