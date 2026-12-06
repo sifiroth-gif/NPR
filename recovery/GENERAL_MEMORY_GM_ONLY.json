@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.051",
+  "cursor": "s32.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17027,11 +17027,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.051",
         "s32.text.047",
         "s32.text.048",
         "s32.text.049",
-        "s32.text.050"
+        "s32.text.050",
+        "s32.text.051"
       ]
     },
     "place:6777a530513d85d1": {
@@ -19355,6 +19355,25 @@
         "s19.text.130",
         "s19.text.131",
         "s19.text.132"
+      ]
+    },
+    "place:80c3854c6d7a164d": {
+      "aliases": [
+        "place:80c3854c6d7a164d",
+        "Общество душ, Сейрейтей, улица у тренировочного двора Одиннадцатого отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "улица у тренировочного двора Одиннадцатого отряда"
+      ],
+      "facts": [],
+      "id": "place:80c3854c6d7a164d",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, улица у тренировочного двора Одиннадцатого отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.052"
       ]
     },
     "place:810392b04745def4": {
@@ -32054,7 +32073,7 @@
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32062,13 +32081,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
-        },
-        {
-          "at": "0023-03-30T15:40:23",
-          "excerpt": "нган для анализа# <caption>Сейрейтей · 11:22</caption> **Шуншин: Нулевая ступень.** В момент, когда Гэнда завершал сближение, Шики ушёл с линии атаки. Деревянный клинок рассёк воздух там, где только что находилось его плечо. Гэнда резко затормозил. Под сандали",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.049"
         },
         {
           "at": "0023-03-30T15:40:29",
@@ -32083,23 +32095,30 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.051"
+        },
+        {
+          "at": "0023-03-30T15:41:20",
+          "excerpt": "ибо за подсказку по дороге. Женщина молча кивнула и принялась собирать обломки тренировочного оружия. Гэнда тем временем поднялся на ноги. Он всё ещё дышал с некоторым затруднением и зло отмахнулся от товарища, предложившего ему помощь. Шики направился к выход",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.052"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.051",
-          "state": "Проиграл Шики, временно затруднено дыхание, пришёл в себя, унижен насмешкой товарища."
+          "seen": "s32.text.052",
+          "state": "Поднялся после поражения, дыхание ещё затруднено, отверг помощь и потребовал не вовлекать его в отдельный конфликт."
         },
         {
           "role": "по подписи в сцене",
-          "state": "Проиграл Шики, временно затруднено дыхание, пришёл в себя, унижен насмешкой товарища."
+          "state": "Поднялся после поражения, дыхание ещё затруднено, отверг помощь и потребовал не вовлекать его в отдельный конфликт."
         }
       ],
       "sources": [
         "recovery/cast/shirokoplechiy_sinigami.json",
         "recovery/HOT.json",
-        "s32.text.051"
+        "s32.text.052"
       ]
     },
     "shizune": {
@@ -35054,5 +35073,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3428
+  "source_turns_indexed": 3429
 }
