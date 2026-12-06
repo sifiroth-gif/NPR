@@ -4,18 +4,18 @@
     "dzanmu",
     "place:2747b7e8468bf519"
   ],
-  "cursor": "s32.text.001",
+  "cursor": "s32.text.003",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1291,
+  "focus_bytes": 1342,
   "index_entities": 1351,
-  "index_source_records": 3379,
-  "indexed_cursor": "s32.text.001",
+  "index_source_records": 3381,
+  "indexed_cursor": "s32.text.003",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 323,
-    "place": 970,
-    "thread": 1
+    "place": 970
   },
   "missing_critical": [],
   "notes": [
@@ -24,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s32.text.003:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -467,12 +473,6 @@
       "at_5": true,
       "id": "place:05ef300898e88541",
       "kind": "place"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "thread:shiki_otherworld_call",
-      "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",

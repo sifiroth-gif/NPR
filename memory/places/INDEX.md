@@ -202,6 +202,7 @@
 - Кусагакуре, резиденция Кагэ · `places/kusagakure-rezidentsiya-kage` · 3 ход(ов), s05–s11
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
+- Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 3 ход(ов), s32–s32
 - Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
@@ -394,7 +395,6 @@
 - Медицинский учебный кабинет · `places/meditsinskiy-uchebnyy-kabinet` · 1 ход(ов), s01–s01
 - Неизвестное подземное сооружение, Диагностический шлюз Седьмой палаты · `places/neizvestnoe-podzemnoe-sooruzhenie-diagnosticheskiy-shlyuz-se` · 1 ход(ов), s03–s03
 - Неизвестное подземное сооружение, Внешний приёмный предел · `places/neizvestnoe-podzemnoe-sooruzhenie-vneshniy-priemnyy-predel` · 1 ход(ов), s03–s03
-- Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 1 ход(ов), s32–s32
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08
 - Передовой пост Сунагакуре, сухая долина на дороге к Стране Ветра · `places/peredovoy-post-sunagakure-sukhaya-dolina-na-doroge-k-strane-` · 1 ход(ов), s11–s11
 - Полевой штаб дивизии Какаши · `places/polevoy-shtab-divizii-kakashi` · 1 ход(ов), s28–s28
