@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.050: Гэнда (`npc/shirokoplechiy_sinigami`), бой
 - s32.text.049: Гэнда (`npc/shirokoplechiy_sinigami`), бой
 - s32.text.048: Гэнда (`npc/shirokoplechiy_sinigami`)
 - s32.text.044: поправки игрока: 1
@@ -58,4 +59,3 @@
 - s31.text.049: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`), Ад (`npc/hell_contour`), поправки игрока: 1
 - s31.text.048: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`)
 - s31.text.047: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`)
-- s31.text.046: Ямамото Гэнрюсай Сигэкуни (`npc/yamamoto`), поправки игрока: 1

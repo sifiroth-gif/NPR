@@ -1,17 +1,12 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s32.text.049",
+ "cursor": "s32.text.050",
  "fold_errors": [],
  "checks": [
   {
    "turn": "s31.text.039",
    "kind": "fight",
    "text": "Бросок «Самостоятельный Шаг в бездну к известной границе Ада, опора на два прежних посещения»: не найден участник (shiki → None) — vs: id противника из d.fight.foes или число-уровень."
-  },
-  {
-   "turn": "s32.text.047",
-   "kind": "horror",
-   "text": "4 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (shirokoplechiy_sinigami). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
   },
   {
    "turn": "s32.text.048",
@@ -32,11 +27,6 @@
    "turn": "s32.text.048",
    "kind": "read",
    "text": "«Кадзунэ» вернулся в сцену, а его страница `npc/fire_road_jonin` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/fire_road_jonin.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
-  },
-  {
-   "turn": "s32.text.049",
-   "kind": "will",
-   "text": "«Гэнда» появляется уже 4 раз, а воли у него нет: задай d.cast.shirokoplechiy_sinigami.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   },
   {
    "turn": "s32.text.049",
