@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.059",
+  "cursor": "s32.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6774,7 +6774,7 @@
       "id": "madarame",
       "kind": "npc",
       "label": "Иккаку Мадарамэ",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-03-30T15:44:20",
@@ -6796,21 +6796,28 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.059"
+        },
+        {
+          "at": "0023-03-30T15:46:27",
+          "excerpt": "з. Затем поднял глаза на Шики. Широкая улыбка исчезла, уступив место сосредоточенному, почти сердитому выражению. **Иккаку Мадарамэ:** — Чёрт. Он провёл большим пальцем по ране. **Иккаку Мадарамэ:** — Твоя взяла. Гэнда, стоявший возле помоста, открыл рот, но т",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.060"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.059",
-          "state": "Предложил бой до первой крови с настоящими клинками, без высвобождения занпакто; ждёт согласия."
+          "seen": "s32.text.060",
+          "state": "Получил поверхностный порез предплечья, признал поражение по первой крови и убрал занпакто. Недоволен краткостью боя."
         },
         {
-          "state": "Предложил бой до первой крови с настоящими клинками, без высвобождения занпакто; ждёт согласия."
+          "state": "Получил поверхностный порез предплечья, признал поражение по первой крови и убрал занпакто. Недоволен краткостью боя."
         }
       ],
       "sources": [
         "recovery/cast/madarame.json",
         "recovery/HOT.json",
-        "s32.text.059"
+        "s32.text.060"
       ]
     },
     "manda": {
@@ -17075,7 +17082,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.059",
+        "s32.text.060",
         "s32.text.047",
         "s32.text.048",
         "s32.text.049",
@@ -17086,7 +17093,8 @@
         "s32.text.055",
         "s32.text.056",
         "s32.text.057",
-        "s32.text.058"
+        "s32.text.058",
+        "s32.text.059"
       ]
     },
     "place:6777a530513d85d1": {
@@ -32127,7 +32135,7 @@
       "id": "shirokoplechiy_sinigami",
       "kind": "npc",
       "label": "Гэнда",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-03-30T15:40:20",
@@ -32135,13 +32143,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.048"
-        },
-        {
-          "at": "0023-03-30T15:44:20",
-          "excerpt": "Слушай, чешуйчатый, а ты кто вообще такой? Не из Академии, не из Готэя. На обычного жителя Руконгая тоже не похож. Гэнда открыл рот, собираясь что-то сказать, но Иккаку остановил его поднятой ладонью. **Иккаку Мадарамэ:** — У него спрашиваю, не у тебя. На прот",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.057"
         },
         {
           "at": "0023-03-30T15:45:20",
@@ -32156,6 +32157,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.059"
+        },
+        {
+          "at": "0023-03-30T15:46:27",
+          "excerpt": "итому выражению. **Иккаку Мадарамэ:** — Чёрт. Он провёл большим пальцем по ране. **Иккаку Мадарамэ:** — Твоя взяла. Гэнда, стоявший возле помоста, открыл рот, но так ничего и не сказал. Один из зрителей поспешно отвернулся, когда лейтенант посмотрел в его стор",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.060"
         }
       ],
       "projections": [
@@ -35157,5 +35165,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3436
+  "source_turns_indexed": 3437
 }
