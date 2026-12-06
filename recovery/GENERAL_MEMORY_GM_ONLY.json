@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.107",
+  "cursor": "s32.text.108",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -833,20 +833,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.107:0": {
+    "canon:s32.text.108:0": {
       "aliases": [
-        "canon:s32.text.107:0",
-        "s32.text.107: по заявке «дальше» выполнен обычный допуск по имеющимся удостоверению и разрешению; новый переход в Ад не заявлен и не совершен. Безымянный караульный бывший медик уз"
+        "canon:s32.text.108:0",
+        "s32.text.108: пятая душа определена как Нобуцуна Сигё, первый капитан VII, известный Шики по свидетельству Ямамото s31.051. Конкретный контакт и обстановка установлены ведущим здес"
       ],
       "facts": [],
-      "id": "canon:s32.text.107:0",
+      "id": "canon:s32.text.108:0",
       "kind": "canon",
-      "label": "s32.text.107: по заявке «дальше» выполнен обычный допуск по имеющимся удостоверению и разрешению; новый переход в Ад не заявлен и не совершен. Безымянный караульный бывший медик уз",
+      "label": "s32.text.108: пятая душа определена как Нобуцуна Сигё, первый капитан VII, известный Шики по свидетельству Ямамото s31.051. Конкретный контакт и обстановка установлены ведущим здес",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.107"
+        "s32.text.108"
       ]
     },
     "captive_guard": {
@@ -3306,12 +3306,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s32.text.107"
+          "seen": "s32.text.108"
         }
       ],
       "sources": [
         "recovery/cast/hell.json",
-        "s32.text.107"
+        "recovery/HOT.json",
+        "s32.text.108"
       ]
     },
     "hell_contour": {
@@ -5411,7 +5412,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 160,
+      "mention_count": 161,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5419,13 +5420,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0023-03-24T08:36:00",
-          "excerpt": "Сой Фон достала небольшое переговорное устройство. **Сой Фон:** — Капитан Кагэцу. В изоляционном секторе появился неизвестный. Проник через пространственный разрыв, представился Мугами Шики. Утверждает, что его звали. Спрашивает о человеке, призывающем гроб. Н",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.005"
         },
         {
           "at": "0023-03-24T08:59:00",
@@ -5440,6 +5434,13 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.019"
+        },
+        {
+          "at": "0023-03-31T07:23:20",
+          "excerpt": "ждом движении вооружённой руки. Мужчина прекратил точить меч ещё до того, как Шики оказался в пределах впадины. **Неизвестный капитан:** — Значит, это ты забираешь отсюда мертвецов. Он поднялся. Лезвие оставалось направленным к земле, однако положение ног и ра",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.108"
         }
       ],
       "projections": [
@@ -8543,6 +8544,47 @@
         "recovery/cast/night_icu_physician.json"
       ]
     },
+    "nobutsuna_shigyo": {
+      "aliases": [
+        "nobutsuna shigyo",
+        "Нобуцуна Сигё"
+      ],
+      "facts": [],
+      "id": "nobutsuna_shigyo",
+      "kind": "npc",
+      "label": "Нобуцуна Сигё",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0023-03-30T00:44:20",
+          "excerpt": "прежнюю жажду сражений, переговоры могут оказаться бесполезными. Старик немного помолчал. **Ямамото Гэнрюсай:** — Нобуцуна Сигё, мой первый капитан Седьмого отряда. Встретил его здесь. Он нападал на стражей даже тогда, когда не собирался покидать Ад. Насилие д",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.051"
+        },
+        {
+          "at": "0023-03-31T07:23:20",
+          "excerpt": "ле, однако положение ног и разворот плеч позволяли ему начать движение практически без предварительной подготовки. **Нобуцуна Сигё:** — Бывший капитан Седьмого отряда. Шики вспомнил предупреждение Ямамото. Именно этого человека бывший главнокомандующий называл",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.108"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s32.text.108",
+          "state": "Первоначальный капитан VII, удерживается Адом, вооружён, не атаковал, требует объяснения участи освобождённых."
+        },
+        {
+          "state": "Первоначальный капитан VII, удерживается Адом, вооружён, не атаковал, требует объяснения участи освобождённых."
+        }
+      ],
+      "sources": [
+        "recovery/cast/nobutsuna_shigyo.json",
+        "recovery/HOT.json",
+        "s32.text.108"
+      ]
+    },
     "nori": {
       "aliases": [
         "nori",
@@ -9484,7 +9526,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.107",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9507,7 +9548,8 @@
         "s31.text.055",
         "s31.text.056",
         "s32.text.025",
-        "s32.text.026"
+        "s32.text.026",
+        "s32.text.029"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -15045,6 +15087,24 @@
         "s01.text.014",
         "s01.text.015",
         "s01.text.018"
+      ]
+    },
+    "place:4dce73806b7214d5": {
+      "aliases": [
+        "place:4dce73806b7214d5",
+        "Ад, внутренний периметр, впадина Сигё",
+        "внутренний периметр",
+        "впадина Сигё"
+      ],
+      "facts": [],
+      "id": "place:4dce73806b7214d5",
+      "kind": "place",
+      "label": "Ад, внутренний периметр, впадина Сигё",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.108"
       ]
     },
     "place:4ddd00d240fb366f": {
@@ -35553,5 +35613,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3484
+  "source_turns_indexed": 3485
 }
