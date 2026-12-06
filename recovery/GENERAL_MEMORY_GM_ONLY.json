@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.045",
+  "cursor": "s32.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -20241,8 +20241,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.045",
-        "s32.text.043"
+        "s32.text.046",
+        "s32.text.043",
+        "s32.text.045"
       ]
     },
     "place:8f5418daf915f332": {
@@ -32020,6 +32021,53 @@
         "recovery/cast/shiranami.json"
       ]
     },
+    "shirokoplechiy_sinigami": {
+      "aliases": [
+        "shirokoplechiy sinigami",
+        "Широкоплечий синигами"
+      ],
+      "facts": [],
+      "id": "shirokoplechiy_sinigami",
+      "kind": "npc",
+      "label": "Широкоплечий синигами",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0023-03-30T15:37:20",
+          "excerpt": "дние движения бойцов: широкоплечий действительно переступил обозначенную мелом границу непосредственно перед ударом. **Широкоплечий синигами:** — Какой ещё свидетель? Он только пришёл! Мужчина подошёл ближе. Его взгляд задержался на оружии Шики, затем перемест",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.043"
+        },
+        {
+          "at": "0023-03-30T15:38:20",
+          "excerpt": "Шики. Нижняя челюсть мужчины заметно выдвинулась вперёд, а пальцы крепче стиснули деревянную рукоять. **Широкоплечий синигами:** — Тебя, урод, вообще кто сюда звал? Несколько зрителей засмеялись. Кто-то с помоста предложил широкоплечему отработать поражение пр",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.045"
+        },
+        {
+          "at": "0023-03-30T15:39:20",
+          "excerpt": "диннадцатого отряда **Мугами Шики:** — Использовать можно всё что угодно? Широкоплечий осклабился. **Широкоплечий синигами:** — А ты без своих фокусов драться не умеешь? Он перехватил деревянный меч обеими руками. Под его одеждой напряглись мышцы плечевого поя",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.046"
+        }
+      ],
+      "projections": [
+        {
+          "role": "по подписи в сцене",
+          "seen": "s32.text.046"
+        },
+        {
+          "role": "по подписи в сцене"
+        }
+      ],
+      "sources": [
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "recovery/HOT.json"
+      ]
+    },
     "shizune": {
       "aliases": [
         "shizune",
@@ -34972,5 +35020,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3422
+  "source_turns_indexed": 3423
 }
