@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s31.text.026: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`)
 - s31.text.025: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), бой
 - s31.text.024: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Куробэ (`npc/kurobe`), бой
 - s31.text.023: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), бой
@@ -61,4 +62,3 @@
 - s30.text.032: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`)
 - s30.text.031: Дзанму-но-Гайо (`npc/dzanmu`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
 - s30.text.030: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`)
-- s30.text.029: Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`)
