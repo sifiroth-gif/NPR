@@ -1,7 +1,9 @@
 {
  "schema": "npr-checks/1",
  "cursor": "s32.text.117",
- "fold_errors": [],
+ "fold_errors": [
+  "recovery/TURN.json: directive_ops: add requires explicit ongoing instruction, not question/one-shot"
+ ],
  "checks": [
   {
    "turn": "s31.text.039",
