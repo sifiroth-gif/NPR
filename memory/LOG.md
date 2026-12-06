@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s31.text.031: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Кучики Рукия (`npc/rukia`), Сюнсуй Кёраку (`npc/kyoraku`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s31.text.030: Кагэцу Арата (`npc/arata`), Дзюсиро Укитакэ (`npc/ukitake`), Кучики Рукия (`npc/rukia`), Исанэ Котэцу (`npc/isane`), Сюнсуй Кёраку (`npc/kyoraku`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s31.text.029: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`), Маюри Куроцучи (`npc/mayuri`)
 - s31.text.028: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Сой Фон (`npc/soifon`), Маюри Куроцучи (`npc/mayuri`)
@@ -61,4 +62,3 @@
 - s30.text.037: Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Сой Фон (`npc/soifon`), Куробэ (`npc/kurobe`)
 - s30.text.036: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
 - s30.text.035: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), вещь `shiki_hiraishin_coin_s30`
-- s30.text.034: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзанму-но-Гайо (`npc/dzanmu`), поправки игрока: 1
