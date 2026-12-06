@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.023",
+  "cursor": "s32.text.025",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -510,7 +510,7 @@
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.022",
+          "seen": "s32.text.024",
           "state": "Оставил Шики первую архивную папку и записку о положении дел, не прерывая его медитацию.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -831,22 +831,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s32.text.023:0": {
-      "aliases": [
-        "canon:s32.text.023:0",
-        "s32.text.023: игрок просит при самостоятельном передвижении в Обществе душ допускать естественные случайные встречи, реакции на иномирную природу и внешность Шики, проверки докумен"
-      ],
-      "facts": [],
-      "id": "canon:s32.text.023:0",
-      "kind": "canon",
-      "label": "s32.text.023: игрок просит при самостоятельном передвижении в Обществе душ допускать естественные случайные встречи, реакции на иномирную природу и внешность Шики, проверки докумен",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s32.text.023"
       ]
     },
     "captive_guard": {
@@ -7322,12 +7306,13 @@
       "projections": [
         {
           "role": "Капитан Двенадцатого отряда",
-          "seen": "s32.text.022",
+          "seen": "s32.text.025",
           "state": "Наблюдал три перемещения, предложил Шики переговорник, пока держит его сам."
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json"
+        "recovery/cast/mayuri.json",
+        "s32.text.025"
       ]
     },
     "meat_purchase_s21": {
@@ -9360,6 +9345,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s32.text.025",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -18198,7 +18184,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.023"
+        "s32.text.023",
+        "s32.text.024"
       ]
     },
     "place:740450797f60c148": {
@@ -33719,7 +33706,7 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.022",
+          "seen": "s32.text.024",
           "state": "Остался вне сцены после выписки Шики, намерен определить своё положение."
         }
       ],
@@ -34873,5 +34860,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3401
+  "source_turns_indexed": 3403
 }
