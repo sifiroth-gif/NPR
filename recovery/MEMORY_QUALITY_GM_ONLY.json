@@ -1,19 +1,21 @@
 {
   "current_focus": [
     "madarame",
-    "place:6735e1510bc6814c",
-    "shirokoplechiy_sinigami"
+    "shirokoplechiy_sinigami",
+    "yumichika",
+    "place:6735e1510bc6814c"
   ],
-  "cursor": "s32.text.060",
+  "cursor": "s32.text.061",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1504,
-  "index_entities": 1361,
-  "index_source_records": 3437,
-  "indexed_cursor": "s32.text.060",
+  "focus_bytes": 1774,
+  "index_entities": 1363,
+  "index_source_records": 3438,
+  "indexed_cursor": "s32.text.061",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
-    "npc": 327,
+    "npc": 328,
     "place": 977
   },
   "missing_critical": [],
@@ -23,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s32.text.061:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -469,9 +477,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
