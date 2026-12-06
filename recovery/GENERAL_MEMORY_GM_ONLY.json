@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s31.text.020",
+  "cursor": "s31.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 74,
+      "mention_count": 75,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-24T21:10:10",
-          "excerpt": "исел рядом и потянулся к ране. Укитакэ преградил ему путь клинком. **Дзюсиро Укитакэ:** — Не трогай его. **Кагэцу Арата:** — Я хочу помочь. **Дзюсиро Укитакэ:** — Он под моей защитой. Арата поднял глаза. Несколько секунд ученик и наставник смотрели друг на дру",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.018"
         },
         {
           "at": "0023-03-24T21:11:10",
@@ -505,26 +498,33 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.020"
+        },
+        {
+          "at": "0023-03-24T21:12:12",
+          "excerpt": "еждённого участка корпуса потекла кровь. **Дзюсиро Укитакэ:** — Что это за энергия?! Арата резко поднял Дзанму. **Кагэцу Арата:** — Шики! Его занпакто способен принимать и перенаправлять энергетические атаки! Сангэнган обнаружил, что возле повреждённых тканей ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.021"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s31.text.020",
-          "state": "Передал раненого двум стражам, поднял Дзанму у края площадки, пока не атакует.",
+          "seen": "s31.text.021",
+          "state": "Предупредил Шики о способности Согё-но-Котовари.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Передал раненого двум стражам, поднял Дзанму у края площадки, пока не атакует.",
+          "state": "Предупредил Шики о способности Согё-но-Котовари.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s31.text.020"
+        "s31.text.021"
       ]
     },
     "archive_custodian": {
@@ -1576,8 +1576,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json",
-        "s31.text.020"
+        "recovery/cast/dzanmu.json"
       ]
     },
     "dzyun": {
@@ -6012,7 +6011,7 @@
       "id": "kurobe",
       "kind": "npc",
       "label": "Куробэ",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0023-03-24T09:02:00",
@@ -6020,13 +6019,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.020"
-        },
-        {
-          "at": "0023-03-24T21:10:10",
-          "excerpt": "гэцу медленно отвёл клинок Укитакэ в сторону гардой Дзанму. **Кагэцу Арата:** — Тогда позволь мне его вылечить. Куробэ жестом отвёл своих людей дальше. Стражи заняли позиции возле каменных выступов, оставив свободным пространство перед Шики. Сам начальник кара",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.018"
         },
         {
           "at": "0023-03-24T21:11:10",
@@ -6041,21 +6033,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.020"
+        },
+        {
+          "at": "0023-03-24T21:12:12",
+          "excerpt": "нулась от чёрных участков вдоль позвоночника. Края раны дрогнули, хотя полноценного восстановления пока не произошло. Куробэ отдал приказ своим людям покинуть непосредственную зону столкновения. Огромная цепь за спиной Укитакэ с грохотом легла на камень. Бывши",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.020",
-          "state": "Направил двух стражей эвакуировать раненого."
+          "seen": "s31.text.021",
+          "state": "Отводит стражей из зоны боя."
         },
         {
-          "state": "Направил двух стражей эвакуировать раненого."
+          "state": "Отводит стражей из зоны боя."
         }
       ],
       "sources": [
         "recovery/cast/kurobe.json",
         "recovery/HOT.json",
-        "s31.text.020"
+        "s31.text.021"
       ]
     },
     "kuroda_mayu": {
@@ -15935,10 +15934,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s31.text.020",
+        "s31.text.021",
         "s31.text.017",
         "s31.text.018",
-        "s31.text.019"
+        "s31.text.019",
+        "s31.text.020"
       ]
     },
     "place:5be5a442ce3db538": {
@@ -33375,7 +33375,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -33383,13 +33383,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-03-24T21:10:10",
-          "excerpt": "ющее напряжение мышц его предплечья. Духовная энергия начала плотнее концентрироваться вокруг кистей. **Дзюсиро Укитакэ:** — В круговорот? Вы предлагаете мне умереть ещё раз? Арата тем временем приблизился к раненому. Мужчина попытался отползти, оставляя на ка",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.018"
         },
         {
           "at": "0023-03-24T21:11:10",
@@ -33404,21 +33397,28 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.020"
+        },
+        {
+          "at": "0023-03-24T21:12:12",
+          "excerpt": "дплечье Шики. Капитан отскочил. Его дыхание стало прерывистым. Из повреждённого участка корпуса потекла кровь. **Дзюсиро Укитакэ:** — Что это за энергия?! Арата резко поднял Дзанму. **Кагэцу Арата:** — Шики! Его занпакто способен принимать и перенаправлять эне",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s31.text.020",
-          "state": "Отверг круговорот, начал атаку на Шики, не препятствовал выносу раненого."
+          "seen": "s31.text.021",
+          "state": "Ранен Чидори в бок, кровотечение; сохраняет оба клинка и боеспособность, перестроил стойку."
         },
         {
-          "state": "Отверг круговорот, начал атаку на Шики, не препятствовал выносу раненого."
+          "state": "Ранен Чидори в бок, кровотечение; сохраняет оба клинка и боеспособность, перестроил стойку."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s31.text.020"
+        "s31.text.021"
       ]
     },
     "unknown_masked_prisoner": {
@@ -34517,5 +34517,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3343
+  "source_turns_indexed": 3344
 }
