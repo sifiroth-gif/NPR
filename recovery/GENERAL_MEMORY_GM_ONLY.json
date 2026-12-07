@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.169",
+  "cursor": "s32.text.170",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 149,
+      "mention_count": 150,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-31T23:19:20",
-          "excerpt": "накомый голос. **Сюнсуй Кёраку:** — Арата, я ведь предупреждал, что не собираюсь сегодня обсуждать работу. **Кагэцу Арата:** — Я тоже. Поэтому убери папку со стола. В гостиной уже находились Кёраку и Рукия. Главнокомандующий сидел возле открытого окна, сняв со",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.167"
         },
         {
           "at": "0023-03-31T23:24:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.169"
+        },
+        {
+          "at": "0023-03-31T23:31:20",
+          "excerpt": "ьную тарелку. Из кухни ещё тянуло теплом. На поверхности супа постепенно оседали капельки красного масла. **Кагэцу Арата:** — Зато ему никогда не приходилось объяснять, почему чужая жизнь чего-то стоит. Кёраку перестал улыбаться. Он провёл пальцем по краю чашк",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.170"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.169",
+          "seen": "s32.text.170",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s32.text.169"
+        "s32.text.170"
       ]
     },
     "archive_custodian": {
@@ -890,20 +890,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.169:0": {
+    "canon:s32.text.170:0": {
       "aliases": [
-        "canon:s32.text.169:0",
-        "s32.text.169: игрок уточнил, что Рукия замужем за Абараи Рэндзи; принять как канон текущей кампании. Рэндзи сегодня остался дома по своему выбору, не из-за конфликта. Факт его прис"
+        "canon:s32.text.170:0",
+        "s32.text.170: Шики сравнил Ичиго с неназванным знакомым, NPC не знают его имени и не угадывают. Мнение каждого о характере Ичиго — личная оценка. Три минуты обычной регенерации, +0"
       ],
       "facts": [],
-      "id": "canon:s32.text.169:0",
+      "id": "canon:s32.text.170:0",
       "kind": "canon",
-      "label": "s32.text.169: игрок уточнил, что Рукия замужем за Абараи Рэндзи; принять как канон текущей кампании. Рэндзи сегодня остался дома по своему выбору, не из-за конфликта. Факт его прис",
+      "label": "s32.text.170: Шики сравнил Ичиго с неназванным знакомым, NPC не знают его имени и не угадывают. Мнение каждого о характере Ичиго — личная оценка. Три минуты обычной регенерации, +0",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.169"
+        "s32.text.170"
       ]
     },
     "captive_guard": {
@@ -6745,7 +6745,7 @@
       "id": "kyoraku",
       "kind": "npc",
       "label": "Сюнсуй Кёраку",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0023-03-24T11:44:00",
@@ -6753,13 +6753,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
-        },
-        {
-          "at": "0023-03-31T23:19:20",
-          "excerpt": "дежда. **Сой Фон:** — Вовремя. Проходите. Только не удивляйтесь. Из глубины дома донёсся знакомый голос. **Сюнсуй Кёраку:** — Арата, я ведь предупреждал, что не собираюсь сегодня обсуждать работу. **Кагэцу Арата:** — Я тоже. Поэтому убери папку со стола. В гос",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.167"
         },
         {
           "at": "0023-03-31T23:24:20",
@@ -6774,11 +6767,18 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.169"
+        },
+        {
+          "at": "0023-03-31T23:31:20",
+          "excerpt": "иот. Арата рассмеялся. Кёраку поставил чашку на стол и откинулся назад, опираясь ладонью на циновку. **Сюнсуй Кёраку:** — У этого молодого человека есть замечательная способность превращать чужие неприятности в собственные. **Сой Фон:** — И создавать новые неп",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.170"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.169",
+          "seen": "s32.text.170",
           "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
         },
         {
@@ -6787,8 +6787,7 @@
       ],
       "sources": [
         "recovery/cast/kyoraku.json",
-        "recovery/HOT.json",
-        "s32.text.169"
+        "recovery/HOT.json"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -11728,9 +11727,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.169",
+        "s32.text.170",
         "s32.text.167",
-        "s32.text.168"
+        "s32.text.168",
+        "s32.text.169"
       ]
     },
     "place:1f89f4b911373863": {
@@ -31317,7 +31317,7 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.169",
+          "seen": "s32.text.170",
           "state": "За ужином рассказала о дружбе с Ичиго, сообщила об оставшемся дома Рэндзи, спросила Шики о друзьях."
         },
         {
@@ -31326,8 +31326,7 @@
       ],
       "sources": [
         "recovery/cast/rukia.json",
-        "recovery/HOT.json",
-        "s32.text.169"
+        "recovery/HOT.json"
       ]
     },
     "rybak": {
@@ -33468,7 +33467,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 78,
+      "mention_count": 79,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33476,13 +33475,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-31T23:19:20",
-          "excerpt": "ворот и последующей тренировки отступило. Получив у дежурного XIII указания, как пройти к дому Араты и Сой Фон, Шики отправился на ужин. ### Дом семьи Кагэцу · 19:00 Ещё с улицы ощущался запах жареной рыбы, имбиря и пряностей. За невысокой оградой находился ух",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.167"
         },
         {
           "at": "0023-03-31T23:24:20",
@@ -33497,13 +33489,20 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.169"
+        },
+        {
+          "at": "0023-03-31T23:31:20",
+          "excerpt": "У этого молодого человека есть замечательная способность превращать чужие неприятности в собственные. **Сой Фон:** — И создавать новые неприятности для тех, кого он собирается спасать. Рукия открыла рот, намереваясь возразить, но вместо этого улыбнулась и прин",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.170"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s32.text.169",
+          "seen": "s32.text.170",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -35513,7 +35512,8 @@
     "xii_specimen_keeper_s32": {
       "aliases": [
         "xii specimen keeper s32",
-        "Нагиса Окабэ"
+        "Нагиса Окабэ",
+        "xii_specimen_keeper_s32"
       ],
       "facts": [],
       "id": "xii_specimen_keeper_s32",
@@ -35538,12 +35538,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.167",
+          "seen": "s32.text.170",
           "state": "Уходит в XII с возвращённым образцом №17, доложила о пропаже второго контейнера и запросила поиск."
         }
       ],
       "sources": [
-        "recovery/cast/xii_specimen_keeper_s32.json"
+        "recovery/cast/xii_specimen_keeper_s32.json",
+        "s32.text.170"
       ]
     },
     "yamamoto": {
@@ -36309,5 +36310,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3543
+  "source_turns_indexed": 3544
 }
