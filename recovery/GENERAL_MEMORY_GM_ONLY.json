@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.077",
+  "cursor": "s34.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3568,13 +3568,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:32:23",
-          "excerpt": "дзанами. Некоторое время она молчала, затем подняла руку и коснулась прозрачной стенки своего вместилища. **Бацуунсай Катори:** — Да. Пожалуйста. Вдали между каменными выступами двигались шесть фигур. Мори один раз остановился и оглянулся на арку, после чего п",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.075"
         },
         {
           "at": "0023-04-02T09:34:23",
@@ -3589,26 +3582,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.077"
+        },
+        {
+          "at": "0023-04-02T09:37:23",
+          "excerpt": "нему требовали отдельного лечения. Внутри кокона Катори внезапно улыбнулась. По её щеке скользнула слеза. **Бацуунсай Катори:** — Садзанами… Она не открыла глаз. Мори хотел окликнуть её, но Тацу осторожно коснулся его плеча, удерживая от этого. **Мугами Шики:*",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.078"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.077",
-          "state": "Очищенная душа в коконе. Уточнила просьбу о голосе меча; в отсутствие возможности вести группу доверила Мори самостоятельное решение.",
+          "seen": "s34.text.078",
+          "state": "В очищенном коконе, сообщает, что слышит Садзанами.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Очищенная душа в коконе. Уточнила просьбу о голосе меча; в отсутствие возможности вести группу доверила Мори самостоятельное решение.",
+          "state": "В очищенном коконе, сообщает, что слышит Садзанами.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.077"
+        "s34.text.078"
       ]
     },
     "hell_contour": {
@@ -3641,7 +3641,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3649,13 +3649,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T09:32:23",
-          "excerpt": "вместилища. **Бацуунсай Катори:** — Да. Пожалуйста. Вдали между каменными выступами двигались шесть фигур. Мори один раз остановился и оглянулся на арку, после чего помог Тацу поправить носилки. Группа продолжила уходить из долины, не возвращаясь к месту боя. ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.075"
         },
         {
           "at": "0023-04-02T09:34:23",
@@ -3670,21 +3663,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.077"
+        },
+        {
+          "at": "0023-04-02T09:37:23",
+          "excerpt": "л постепенное изменение циркуляции собственного рэйрёку внутри души, уже свободной от адских включений. Мори подозвал Тацу. Тот оставил носилки на попечение товарищей и подошёл к арке. На его предплечье под грязной обмоткой обнаружились неглубокие повреждения ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.077",
-          "state": "Выслушал Катори; снял белую повязку и убрал за пазуху, пока остаётся рядом."
+          "seen": "s34.text.078",
+          "state": "Подозвал Тацу, простился с капитаном и возвращается к группе."
         },
         {
-          "state": "Выслушал Катори; снял белую повязку и убрал за пазуху, пока остаётся рядом."
+          "state": "Подозвал Тацу, простился с капитаном и возвращается к группе."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
         "recovery/HOT.json",
-        "s34.text.077"
+        "s34.text.078"
       ]
     },
     "hell_inmate_nakamura": {
@@ -3696,7 +3696,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -3704,13 +3704,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0023-04-02T09:17:08",
-          "excerpt": "елали, не зная последствий. Мне это никогда не мешало отдавать приказы. Из-под арки раздался глухой стук. Накамура попытался самостоятельно перебраться на носилки и соскользнул с них. Тацу подхватил его за плечи. Мори оставил рогатину у стены и поспешил на пом",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.067"
         },
         {
           "at": "0023-04-02T09:19:19",
@@ -3725,6 +3718,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.076"
+        },
+        {
+          "at": "0023-04-02T09:37:23",
+          "excerpt": "отростком, предложил Катори обратиться к мечу внутри себя. Тацу подошёл и получил лечение поверхностных повреждений; Накамура не лечился. Катори сообщила, что слышит Садзанами.",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.078"
         }
       ],
       "projections": [
@@ -3740,13 +3740,14 @@
     "hell_inmate_tatsu": {
       "aliases": [
         "hell inmate tatsu",
-        "Тацу"
+        "Тацу",
+        "hell_inmate_tatsu"
       ],
       "facts": [],
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3754,13 +3755,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
-        },
-        {
-          "at": "0023-04-02T09:32:23",
-          "excerpt": "ду каменными выступами двигались шесть фигур. Мори один раз остановился и оглянулся на арку, после чего помог Тацу поправить носилки. Группа продолжила уходить из долины, не возвращаясь к месту боя. Катори проводила их взглядом. Она села внутри кокона, обхвати",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.075"
         },
         {
           "at": "0023-04-02T09:34:23",
@@ -3775,20 +3769,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.077"
+        },
+        {
+          "at": "0023-04-02T09:37:23",
+          "excerpt": "#отростком забираю меч# обратитесь во внутрь себя, думаю что теперь вы услышите. #отросток к тацу вылечить# господа, нам пора <caption>10 ноября 2015 года · 05:18</caption> ### Ад. Долина белого пепла Шики протянул отросток, забирая меч с пепла. Садзанами подн",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.078"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.076",
-          "state": "Остался с Накамурой и группой у выступов; дальнейший уход приостановлен."
+          "seen": "s34.text.078",
+          "state": "Поверхностные повреждения предплечья восстановлены; возвращается к Накамуре."
         },
         {
-          "state": "Остался с Накамурой и группой у выступов; дальнейший уход приостановлен."
+          "state": "Поверхностные повреждения предплечья восстановлены; возвращается к Накамуре."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_tatsu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s34.text.078"
       ]
     },
     "hell_report_s32": {
@@ -5598,7 +5600,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5606,13 +5608,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T09:20:23",
-          "excerpt": "удалялась от арки по проходу между каменными выступами. На белом пепле возле оставленного тела лежал запечатанный Садзанами. Иней вокруг чёрных доспехов Шики не таял. Кокон сохранял целостность, а внутри него Катори смотрела вслед своим людям. **Чакра: 538,45 ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.074"
         },
         {
           "at": "0023-04-02T09:32:23",
@@ -5627,16 +5622,24 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.077"
+        },
+        {
+          "at": "0023-04-02T09:37:23",
+          "excerpt": "015 года · 05:18</caption> ### Ад. Долина белого пепла Шики протянул отросток, забирая меч с пепла. Садзанами поднялся над оставленным телом Катори. На ножнах сохранились многочисленные царапины, а под обмоткой рукояти виднелись потемневшие от времени участки ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.078"
         }
       ],
       "projections": [
         {
-          "holder": "ground",
-          "since": "s34.text.074"
+          "holder": "shiki",
+          "since": "s34.text.074",
+          "turn": "s34.text.078"
         }
       ],
       "sources": [
-        "s34.text.074"
+        "s34.text.078"
       ]
     },
     "keiji": {
@@ -19828,7 +19831,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.077",
+        "s34.text.078",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
@@ -19844,7 +19847,8 @@
         "s34.text.073",
         "s34.text.074",
         "s34.text.075",
-        "s34.text.076"
+        "s34.text.076",
+        "s34.text.077"
       ]
     },
     "place:777c32076f85da92": {
@@ -37501,9 +37505,9 @@
     },
     {
       "from": "katori_sazanami",
-      "source": "s34.text.074",
+      "source": "s34.text.078",
       "status": "projected",
-      "to": "ground",
+      "to": "shiki",
       "type": "held_by"
     },
     {
@@ -37522,5 +37526,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3675
+  "source_turns_indexed": 3676
 }
