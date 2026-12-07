@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s33.text.016: Кагэцу Арата (`npc/arata`)
 - s33.text.015: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), поправки игрока: 1
 - s33.text.014: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
 - s33.text.013: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`), Хаяси (`npc/hayashi_iv`), поправки игрока: 3
@@ -60,4 +61,3 @@
 - s32.text.134: Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
 - s32.text.133: Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
 - s32.text.132: Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
-- s32.text.131: поправки игрока: 1
