@@ -60,4 +60,3 @@
 - s34.text.001: Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
 - s33.text.067: поправки игрока: 1
 - s33.text.066: поправки игрока: 1
-- s33.text.065: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), Тика Сихоин (`npc/tika_shihoin`)
