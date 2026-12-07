@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.102: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.101: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.100: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.099: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
@@ -57,4 +58,3 @@
 - s34.text.045: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`
 - s34.text.044: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`, поправки игрока: 1
 - s34.text.043: Хаяси (`npc/hayashi_iii`), Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), поправки игрока: 1
-- s34.text.042: Хаяси (`npc/hayashi_iii`)
