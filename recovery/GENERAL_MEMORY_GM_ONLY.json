@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.092",
+  "cursor": "s34.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s34.text.094:0": {
+      "aliases": [
+        "canon:s34.text.094:0",
+        "s34.text.094: Шики передал Садзанами Лизе Ядомару в исполнение просьбы Катори (.081); меч принят и находится на подставке в капитанском кабинете VIII, больше не у Шики."
+      ],
+      "facts": [],
+      "id": "canon:s34.text.094:0",
+      "kind": "canon",
+      "label": "s34.text.094: Шики передал Садзанами Лизе Ядомару в исполнение просьбы Катори (.081); меч принят и находится на подставке в капитанском кабинете VIII, больше не у Шики.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.094"
       ]
     },
     "captive_guard": {
@@ -3582,7 +3598,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3590,13 +3606,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T10:23:23",
-          "excerpt": "ё ещё дышала несколько чаще обычного, однако ритм сердца был устойчивым. Её пальцы сжали край одеяла. **Бацуунсай Катори:** — Завтра… Как приятно иметь завтра. Она улыбнулась, прикрыла глаза и больше не пыталась подняться. Один из медиков начал готовить перено",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.086"
         },
         {
           "at": "0023-04-02T10:31:23",
@@ -3611,6 +3620,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.092"
+        },
+        {
+          "at": "0023-04-02T10:50:23",
+          "excerpt": ", усмехнулась и снова посмотрела на Садзанами. Из стопки документов она извлекла чистый лист, записала имя Бацуунсай Катори и оставила ниже свободное пространство. Прежде чем продолжить запись, капитан некоторое время рассматривала старую оплётку рукояти. Зате",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.094"
         }
       ],
       "projections": [
@@ -5603,7 +5619,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5611,13 +5627,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T10:43:23",
-          "excerpt": "журных отложил молоток. Его взгляд задержался на драконьей чешуе незнакомца, а затем на потёртой рукояти Садзанами. Пальцы на мгновение сжались, но он не потянулся к собственному оружию. **Дежурный Восьмого отряда:** — Доброе утро. Чем могу помочь? Его товарищ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.090"
         },
         {
           "at": "0023-04-02T10:45:23",
@@ -5632,17 +5641,24 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.092"
+        },
+        {
+          "at": "0023-04-02T10:50:23",
+          "excerpt": "ого отряда **Мугами Шики:** — Да, меня зовут Мугами Шики. Шики протянул ей меч. Лиза Ядомару приняла Садзанами обеими руками и положила перед собой. Поправив очки, она внимательно осмотрела ножны, затем немного выдвинула клинок. На металле отразился свет из ок",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.094"
         }
       ],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "lisa_yadomaru",
           "since": "s34.text.074",
-          "turn": "s34.text.078"
+          "turn": "s34.text.094"
         }
       ],
       "sources": [
-        "s34.text.078"
+        "s34.text.094"
       ]
     },
     "keiji": {
@@ -7504,6 +7520,42 @@
       ],
       "sources": [
         "recovery/cast/lee.json"
+      ]
+    },
+    "lisa_yadomaru": {
+      "aliases": [
+        "lisa yadomaru",
+        "Лиза Ядомару"
+      ],
+      "facts": [],
+      "id": "lisa_yadomaru",
+      "kind": "npc",
+      "label": "Лиза Ядомару",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-02T10:50:23",
+          "excerpt": "абинет капитана Восьмого отряда **Мугами Шики:** — Да, меня зовут Мугами Шики. Шики протянул ей меч. Лиза Ядомару приняла Садзанами обеими руками и положила перед собой. Поправив очки, она внимательно осмотрела ножны, затем немного выдвинула клинок. На металле",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.094"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Действующий капитан VIII отряда",
+          "seen": "s34.text.094",
+          "state": "Приняла Садзанами, выясняет волю и судьбу прежней владелицы."
+        },
+        {
+          "role": "Действующий капитан VIII отряда",
+          "state": "Приняла Садзанами, выясняет волю и судьбу прежней владелицы."
+        }
+      ],
+      "sources": [
+        "recovery/cast/lisa_yadomaru.json",
+        "recovery/HOT.json",
+        "s34.text.094"
       ]
     },
     "madara": {
@@ -28530,6 +28582,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s34.text.094",
         "s34.text.092"
       ]
     },
@@ -37552,9 +37605,9 @@
     },
     {
       "from": "katori_sazanami",
-      "source": "s34.text.078",
+      "source": "s34.text.094",
       "status": "projected",
-      "to": "shiki",
+      "to": "lisa_yadomaru",
       "type": "held_by"
     },
     {
@@ -37580,5 +37633,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3690
+  "source_turns_indexed": 3691
 }

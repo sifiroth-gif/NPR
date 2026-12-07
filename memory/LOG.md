@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.094: Лиза Ядомару (`npc/lisa_yadomaru`), вещь `katori_sazanami`, поправки игрока: 1
+- s34.text.093: поправки игрока: 1
 - s34.text.089: Кисукэ Урахара (`npc/urahara`)
 - s34.text.088: Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
 - s34.text.087: Бацуунсай Катори (`npc/hell_captain_08`), Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
@@ -55,5 +57,3 @@
 - s34.text.037: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`
 - s34.text.036: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1
 - s34.text.035: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`, поправки игрока: 1
-- s34.text.034: Кинроку Идзухара (`npc/hell_captain_07`), бой
-- s34.text.033: Кинроку Идзухара (`npc/hell_captain_07`), бой
