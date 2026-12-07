@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.019",
+  "cursor": "s33.text.020",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 172,
+      "mention_count": 173,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:44:20",
-          "excerpt": "затем на Сой Фон. Она немного приподняла голову с его плеча, высвободив прижатые покрывалом волосы. **Кагэцу Арата:** — Шики, я ведь сам предложил тебе ещё выпить. **Сой Фон:** — Можете остаться до девяти. Потом я хотела бы провести остаток вечера вдвоём с Ара",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.017"
         },
         {
           "at": "0023-04-01T00:47:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.019"
+        },
+        {
+          "at": "0023-04-01T00:52:20",
+          "excerpt": "н посмотрел в сторону горшков с растениями, стоявших возле окна, и нехотя выбрался из-под покрывала. **Кагэцу Арата:** — Так, пока не забыл. Он принёс из комнаты деревянный поддон и начал переносить на него горшки. С одним из растений обращался особенно осторо",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.020"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.019",
+          "seen": "s33.text.020",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s33.text.019"
+        "s33.text.020"
       ]
     },
     "archive_custodian": {
@@ -28897,11 +28897,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.019",
+        "s33.text.020",
         "s33.text.015",
         "s33.text.016",
         "s33.text.017",
-        "s33.text.018"
+        "s33.text.018",
+        "s33.text.019"
       ]
     },
     "place:f04cc18692fea801": {
@@ -33483,7 +33484,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 101,
+      "mention_count": 102,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33491,13 +33492,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:44:20",
-          "excerpt": "деть, я бы посидел. Но если мне лучше уйти, скажите прямо, хорошо? Арата посмотрел на Шики, затем на Сой Фон. Она немного приподняла голову с его плеча, высвободив прижатые покрывалом волосы. **Кагэцу Арата:** — Шики, я ведь сам предложил тебе ещё выпить. **Со",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.017"
         },
         {
           "at": "0023-04-01T00:47:20",
@@ -33512,13 +33506,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.019"
+        },
+        {
+          "at": "0023-04-01T00:52:20",
+          "excerpt": "n>8 ноября 2015 года · 20:33</caption> **Мугами Шики:** — Да, в каком-то смысле проще, чем у нас. **Сой Фон:** — У нас, по крайней мере, существует единое командование. Насколько я поняла из ваших рассказов, в вашем мире его нет. Арата приподнял голову. Подул ",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.020"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.019",
+          "seen": "s33.text.020",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33533,7 +33534,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s33.text.019"
+        "s33.text.020"
       ]
     },
     "sota": {
@@ -36325,5 +36326,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3566
+  "source_turns_indexed": 3567
 }
