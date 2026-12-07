@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.026",
+  "cursor": "s34.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 189,
+      "mention_count": 190,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T05:36:20",
-          "excerpt": "аемую извне духовную энергию. Как только воздействие прекратилось, показатели вернулись к исходному состоянию. **Кагэцу Арата:** — Пока это потенциально живое тело. Не живой человек. Нам предстоит добиться того, чтобы оно самостоятельно поддерживало собственны",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.053"
         },
         {
           "at": "0023-04-01T05:39:20",
@@ -505,19 +498,33 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.057"
+        },
+        {
+          "at": "0023-04-01T20:45:25",
+          "excerpt": "ылено, под глазами заметны следы усталости. Он принёс с собой две чашки и небольшую бутылку холодного чая. **Кагэцу Арата:** — Шики, ты закончил медитировать? Я оставил тебе программу испытаний. Хочу попробовать обойтись без твоего непосредственного участия в ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.027"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.058",
-          "state": "Помог Шики сесть у стены, покинул пограничную камеру до утра.",
+          "seen": "s34.text.027",
+          "state": "Передал программу через сотрудника, лично пришёл обсудить испытания на неживых моделях; ждёт ответа Шики.",
           "voice": "Предметная, внимательная речь.",
+          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
+        },
+        {
+          "role": "Капитан Тринадцатого отряда",
+          "state": "Передал программу через сотрудника, лично пришёл обсудить испытания на неживых моделях; ждёт ответа Шики.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json"
+        "recovery/cast/arata.json",
+        "recovery/HOT.json",
+        "s34.text.027"
       ]
     },
     "archive_custodian": {
@@ -881,22 +888,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s34.text.026:0": {
-      "aliases": [
-        "canon:s34.text.026:0",
-        "s34.text.026: прямое указание игрока ведущему — «не затягивай его восстановление, дня 2 до формирования чакра путей и ещё один до выписки». При нормальном течении сеть Тики формиру"
-      ],
-      "facts": [],
-      "id": "canon:s34.text.026:0",
-      "kind": "canon",
-      "label": "s34.text.026: прямое указание игрока ведущему — «не затягивай его восстановление, дня 2 до формирования чакра путей и ещё один до выписки». При нормальном течении сеть Тики формиру",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.026"
       ]
     },
     "captive_guard": {
@@ -1265,8 +1256,7 @@
       "aliases": [
         "clock:tika chakra maturation",
         "Естественное формирование чакропроводящих путей Тики; пассивное наблюдение.",
-        "tika_chakra_maturation",
-        "tika chakra maturation"
+        "tika_chakra_maturation"
       ],
       "facts": [],
       "id": "clock:tika_chakra_maturation",
@@ -1282,16 +1272,14 @@
         }
       ],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s34.text.026"
+        "recovery/GM_ONLY.json"
       ]
     },
     "clock:tika_discharge": {
       "aliases": [
         "clock:tika discharge",
         "Завершить стационарное восстановление Тики и выписать.",
-        "tika_discharge",
-        "tika discharge"
+        "tika_discharge"
       ],
       "facts": [],
       "id": "clock:tika_discharge",
@@ -1307,8 +1295,7 @@
         }
       ],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s34.text.026"
+        "recovery/GM_ONLY.json"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -10324,10 +10311,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.026",
+        "s34.text.027",
         "s31.text.037",
         "s31.text.038",
-        "s32.text.022"
+        "s32.text.022",
+        "s34.text.026"
       ]
     },
     "place:0b94fce5b4e376d9": {
@@ -34946,8 +34934,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -34994,8 +34981,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s34.text.026"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tikhiy_porog_seller": {
@@ -35481,8 +35467,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json",
-        "s34.text.026"
+        "recovery/cast/urahara.json"
       ]
     },
     "utsuro": {
@@ -36770,5 +36755,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3628
+  "source_turns_indexed": 3629
 }
