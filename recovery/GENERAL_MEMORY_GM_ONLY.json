@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.025",
+  "cursor": "s34.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,6 +883,22 @@
         "s31.text.037"
       ]
     },
+    "canon:s34.text.026:0": {
+      "aliases": [
+        "canon:s34.text.026:0",
+        "s34.text.026: прямое указание игрока ведущему — «не затягивай его восстановление, дня 2 до формирования чакра путей и ещё один до выписки». При нормальном течении сеть Тики формиру"
+      ],
+      "facts": [],
+      "id": "canon:s34.text.026:0",
+      "kind": "canon",
+      "label": "s34.text.026: прямое указание игрока ведущему — «не затягивай его восстановление, дня 2 до формирования чакра путей и ещё один до выписки». При нормальном течении сеть Тики формиру",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.026"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1243,6 +1259,56 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
+      ]
+    },
+    "clock:tika_chakra_maturation": {
+      "aliases": [
+        "clock:tika chakra maturation",
+        "Естественное формирование чакропроводящих путей Тики; пассивное наблюдение.",
+        "tika_chakra_maturation",
+        "tika chakra maturation"
+      ],
+      "facts": [],
+      "id": "clock:tika_chakra_maturation",
+      "kind": "clock",
+      "label": "Естественное формирование чакропроводящих путей Тики; пассивное наблюдение.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "due": "0023-04-03T16:07:25",
+          "owner": "tika_shihoin",
+          "what": "Естественное формирование чакропроводящих путей Тики; пассивное наблюдение."
+        }
+      ],
+      "sources": [
+        "recovery/GM_ONLY.json",
+        "s34.text.026"
+      ]
+    },
+    "clock:tika_discharge": {
+      "aliases": [
+        "clock:tika discharge",
+        "Завершить стационарное восстановление Тики и выписать.",
+        "tika_discharge",
+        "tika discharge"
+      ],
+      "facts": [],
+      "id": "clock:tika_discharge",
+      "kind": "clock",
+      "label": "Завершить стационарное восстановление Тики и выписать.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "due": "0023-04-04T16:07:25",
+          "owner": "isane",
+          "what": "Завершить стационарное восстановление Тики и выписать."
+        }
+      ],
+      "sources": [
+        "recovery/GM_ONLY.json",
+        "s34.text.026"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -4014,18 +4080,10 @@
           "state": "Покинула палату, вернулась к обязанностям IV. Сообщила о предстоящем обеде Тики.",
           "voice": "Собранная, решительная в медицинском кризисе.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
-        },
-        {
-          "fears": "Потеря пациента при следующем натяжении.",
-          "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "state": "Покинула палату, вернулась к обязанностям IV. Сообщила о предстоящем обеде Тики.",
-          "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
-        "recovery/cast/isane.json",
-        "recovery/HOT.json",
-        "s34.text.025"
+        "recovery/cast/isane.json"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -10266,6 +10324,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s34.text.026",
         "s31.text.037",
         "s31.text.038",
         "s32.text.022"
@@ -21085,7 +21144,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.025",
         "s34.text.011",
         "s34.text.012",
         "s34.text.013",
@@ -21097,7 +21155,8 @@
         "s34.text.019",
         "s34.text.020",
         "s34.text.023",
-        "s34.text.024"
+        "s34.text.024",
+        "s34.text.025"
       ]
     },
     "place:8ea7dab6d4a701e4": {
@@ -34894,7 +34953,7 @@
       "id": "tika_shihoin",
       "kind": "npc",
       "label": "Тика Сихоин",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0023-03-30T00:44:20",
@@ -34902,13 +34961,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.051"
-        },
-        {
-          "at": "0023-04-01T16:03:25",
-          "excerpt": "дом, пока господин Сихоин находится у нас. Она повернулась к пациенту. **Исанэ Котэцу:** — Вы согласны? **Тика Сихоин:** — Вполне. Только не называйте его моим учителем при посторонних. Урахара прикрыл рот веером, скрывая улыбку. Исанэ внесла соответствующую з",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.023"
         },
         {
           "at": "0023-04-01T16:05:25",
@@ -34923,26 +34975,27 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.025"
+        },
+        {
+          "at": "0023-04-01T17:24:25",
+          "excerpt": "Шики:** — Я тоже пойду, пора вздремнуть хоть немного. До завтра. Буду заходить к вам после занятий. **Тика Сихоин:** — До завтра, учитель. Последнее слово он произнёс с такой же издевательской интонацией, какую несколькими минутами ранее использовал сам Шики. ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.026"
         }
       ],
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s34.text.025",
-          "state": "Самостоятельно прекратил удержание печати при утомлении пальцев, зарисовывает её форму; активную чакровую практику не начал.",
+          "seen": "s34.text.026",
+          "state": "Остался в палате IV, зарисовывает печать, наблюдение без активных манипуляций.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
-          "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
-        },
-        {
-          "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "state": "Самостоятельно прекратил удержание печати при утомлении пальцев, зарисовывает её форму; активную чакровую практику не начал.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
-        "recovery/HOT.json",
-        "s34.text.025"
+        "s34.text.026"
       ]
     },
     "tikhiy_porog_seller": {
@@ -35422,18 +35475,14 @@
       ],
       "projections": [
         {
-          "seen": "s34.text.025",
-          "state": "Переписал перечень учебных дисциплин, направился к выходу искать книги; книги не доставлены.",
+          "seen": "s34.text.026",
+          "state": "Попрощался с Шики, направился за учебниками.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
-        },
-        {
-          "state": "Переписал перечень учебных дисциплин, направился к выходу искать книги; книги не доставлены."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "recovery/HOT.json",
-        "s34.text.025"
+        "s34.text.026"
       ]
     },
     "utsuro": {
@@ -36704,8 +36753,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "clock:tika_chakra_maturation",
+      "source": "recovery/GM_ONLY.json",
+      "status": "projected",
+      "to": "tika_shihoin",
+      "type": "owned_by"
+    },
+    {
+      "from": "clock:tika_discharge",
+      "source": "recovery/GM_ONLY.json",
+      "status": "projected",
+      "to": "isane",
+      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3627
+  "source_turns_indexed": 3628
 }
