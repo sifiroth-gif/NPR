@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.073: Бацуунсай Катори (`npc/hell_captain_08`), Мори (`npc/hell_inmate_mori`), бой, поправки игрока: 1
 - s34.text.072: Бацуунсай Катори (`npc/hell_captain_08`), бой, поправки игрока: 1
 - s34.text.071: Бацуунсай Катори (`npc/hell_captain_08`), бой, поправки игрока: 1
 - s34.text.070: Бацуунсай Катори (`npc/hell_captain_08`), бой
@@ -59,4 +60,3 @@
 - s34.text.016: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
 - s34.text.015: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
 - s34.text.014: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
-- s34.text.013: Тика Сихоин (`npc/tika_shihoin`), Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
