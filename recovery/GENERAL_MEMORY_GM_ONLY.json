@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.053",
+  "cursor": "s33.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 187,
+      "mention_count": 188,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T05:10:20",
-          "excerpt": "r=\"secondary\" size=\"xs\">9 ноября 2015 года · 00:37–00:51</text> ### Сейрейтей. Пограничная камера **Кагэцу Арата:** — Погоди… А гигаи? Сой Фон повернулась к нему. **Кагэцу Арата:** — Нам ведь необязательно начинать с полноценного духовного тела. Если удастся о",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.049"
         },
         {
           "at": "0023-04-01T05:35:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.053"
+        },
+        {
+          "at": "0023-04-01T05:39:20",
+          "excerpt": "зко повернулась к нему. Урахара замер с инструментом в руках. **Исанэ Котэцу:** — Внутрь живой ткани? **Кагэцу Арата:** — Нулевой Геном? Маюри немедленно отодвинул своего помощника от оборудования и самостоятельно развернул один из датчиков в сторону Шики. **М",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.054"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "Прибыл с Сой Фон, у измерительной рамы; спрашивает о сохранённом рэйрёку Сихоина.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,7 +523,8 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.054"
       ]
     },
     "archive_custodian": {
@@ -887,22 +888,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s33.text.053:0": {
-      "aliases": [
-        "canon:s33.text.053:0",
-        "s33.053: локальное пояснение принципа гигая в RPG, не установленный рецепт изготовления из манги: искусственно организованная материальная оболочка с сопряжением души; точный соста"
-      ],
-      "facts": [],
-      "id": "canon:s33.text.053:0",
-      "kind": "canon",
-      "label": "s33.053: локальное пояснение принципа гигая в RPG, не установленный рецепт изготовления из манги: искусственно организованная материальная оболочка с сопряжением души; точный соста",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s33.text.053"
       ]
     },
     "captive_guard": {
@@ -3997,7 +3982,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -4005,13 +3990,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-30T22:15:20",
-          "excerpt": "л конверт на стол рядом с бокалом. Поклонившись, он покинул кабинет. На конверте стояла печать госпиталя и имя Исанэ Котэцу. **Кагэцу Арата:** — Ты уже успел обзавестись пациентами? Он взглянул на конверт, но не стал пытаться прочитать чужую корреспонденцию. *",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.096"
         },
         {
           "at": "0023-03-30T22:16:20",
@@ -4026,13 +4004,20 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.166"
+        },
+        {
+          "at": "0023-04-01T05:39:20",
+          "excerpt": "нужно понимать обе структуры. Исанэ резко повернулась к нему. Урахара замер с инструментом в руках. **Исанэ Котэцу:** — Внутрь живой ткани? **Кагэцу Арата:** — Нулевой Геном? Маюри немедленно отодвинул своего помощника от оборудования и самостоятельно разверну",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.054"
         }
       ],
       "projections": [
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "Осмотрела грудную клетку гигая, попросила подготовить средства для поддержания дыхания.",
           "voice": "Собранная, решительная в медицинском кризисе.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
@@ -4047,7 +4032,7 @@
       "sources": [
         "recovery/cast/isane.json",
         "recovery/HOT.json",
-        "s33.text.053"
+        "s33.text.054"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -7584,7 +7569,7 @@
       "id": "mayuri",
       "kind": "npc",
       "label": "Маюри Куроцучи",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7592,13 +7577,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0023-04-01T05:10:20",
-          "excerpt": "тейнер. Куроцучи снял крышку одного из приборов, проверил соединения и лишь затем приблизился к пленнику. **Маюри Куроцучи:** — Великолепно. Капитан первого поколения в состоянии изолированной души. **Тика Сихоин:** — А ты ещё что за раскрашенная обезьяна? Маю",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.049"
         },
         {
           "at": "0023-04-01T05:35:20",
@@ -7613,12 +7591,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.053"
+        },
+        {
+          "at": "0023-04-01T05:39:20",
+          "excerpt": "о отодвинул своего помощника от оборудования и самостоятельно развернул один из датчиков в сторону Шики. **Маюри Куроцучи:** — Вот это уже становится интересно. **Исанэ Котэцу:** — Куроцучи, не мешайте. Урахара отделил небольшой образец искусственной ткани. Ис",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.054"
         }
       ],
       "projections": [
         {
           "role": "Капитан Двенадцатого отряда",
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "Перестроил принимающий контур для нагрузки Сихоина; успешен только малый образец рейши."
         },
         {
@@ -7629,7 +7614,7 @@
       "sources": [
         "recovery/cast/mayuri.json",
         "recovery/HOT.json",
-        "s33.text.053"
+        "s33.text.054"
       ]
     },
     "meat_purchase_s21": {
@@ -9712,7 +9697,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.053",
+        "s33.text.054",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -32566,6 +32551,27 @@
         "s28.text.053"
       ]
     },
+    "shiki_gigai_sample": {
+      "aliases": [
+        "shiki gigai sample",
+        "Малый образец специального гигая"
+      ],
+      "facts": [],
+      "id": "shiki_gigai_sample",
+      "kind": "item",
+      "label": "Малый образец специального гигая",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s33.text.054"
+        }
+      ],
+      "sources": [
+        "s33.text.054"
+      ]
+    },
     "shiki_kakashi_coin_s19": {
       "aliases": [
         "shiki kakashi coin s19",
@@ -32905,6 +32911,27 @@
       ],
       "sources": [
         "s18.text.054"
+      ]
+    },
+    "shiki_wound_gigai_sample": {
+      "aliases": [
+        "shiki wound gigai sample",
+        "Хирургическая рана предплечья Шики"
+      ],
+      "facts": [],
+      "id": "shiki_wound_gigai_sample",
+      "kind": "item",
+      "label": "Хирургическая рана предплечья Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s33.text.054"
+        }
+      ],
+      "sources": [
+        "s33.text.054"
       ]
     },
     "shiki_yamato_coin_s19": {
@@ -33600,7 +33627,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 118,
+      "mention_count": 119,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33608,13 +33635,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T04:56:20",
-          "excerpt": "ии, сколько в том, как организовать её в жизнеспособную структуру. Но ваша помощь действительно может пригодиться. Сой Фон вернулась от переговорного устройства. Она подтянула крепление меча на поясе и посмотрела на часы над входом. **Сой Фон:** — Четвёртый от",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.048"
         },
         {
           "at": "0023-04-01T05:10:20",
@@ -33629,13 +33649,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
+        },
+        {
+          "at": "0023-04-01T05:39:20",
+          "excerpt": "л небольшой образец искусственной ткани. Исанэ взяла его и осмотрела, после чего подготовила предплечье Шики. Сой Фон придержала край его рукава, чтобы тот не мешал работе. Йоруичи перестала улыбаться. Она отошла от кокона и встала рядом с Аратой, наблюдая за ",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.054"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "У кокона, участвовала в разговоре о роде и собственном назначении.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33649,7 +33676,8 @@
       ],
       "sources": [
         "recovery/cast/soifon.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.054"
       ]
     },
     "sota": {
@@ -34797,8 +34825,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -34838,7 +34865,7 @@
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "Сознателен в коконе, согласен попробовать человеческое воплощение; уточнил формирование внешности.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
@@ -34851,8 +34878,7 @@
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
-        "recovery/HOT.json",
-        "s33.text.053"
+        "recovery/HOT.json"
       ]
     },
     "tika_shihoin_zanpakuto": {
@@ -35320,7 +35346,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -35335,11 +35361,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.053"
+        },
+        {
+          "at": "0023-04-01T05:39:20",
+          "excerpt": "оводящую систему. Урахара снял панаму. Его прежнее легкомысленное выражение сменилось сосредоточенным вниманием. **Кисукэ Урахара:** — Вы исследуете материал непосредственно собственным организмом? Маюри молча придвинул измерительный прибор ближе. Образец гига",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "Объяснил общую природу обычных гигаев и принцип специального образца; продолжает настройку.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -35350,7 +35383,7 @@
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s33.text.053"
+        "s33.text.054"
       ]
     },
     "utsuro": {
@@ -36039,7 +36072,7 @@
       ],
       "projections": [
         {
-          "seen": "s33.text.053",
+          "seen": "s33.text.054",
           "state": "У кокона, рассказала Тике о роде, ответила о человеческой продолжительности жизни.",
           "voice": "Свободная, короткая, с иронией.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
@@ -36051,7 +36084,8 @@
       ],
       "sources": [
         "recovery/cast/yoruichi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.054"
       ]
     },
     "yumichika": {
@@ -36619,8 +36653,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_gigai_sample",
+      "source": "s33.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_wound_gigai_sample",
+      "source": "s33.text.054",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3594
+  "source_turns_indexed": 3595
 }
