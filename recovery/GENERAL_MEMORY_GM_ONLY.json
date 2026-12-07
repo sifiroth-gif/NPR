@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.063",
+  "cursor": "s33.text.064",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4024,8 +4024,7 @@
       ],
       "sources": [
         "recovery/cast/isane.json",
-        "recovery/HOT.json",
-        "s33.text.063"
+        "recovery/HOT.json"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -13978,6 +13977,25 @@
         "s02.text.117"
       ]
     },
+    "place:3dce1796a549ef09": {
+      "aliases": [
+        "place:3dce1796a549ef09",
+        "Общество душ, Сейрейтей, чайная, отдельная комната",
+        "Общество душ",
+        "Сейрейтей",
+        "отдельная комната"
+      ],
+      "facts": [],
+      "id": "place:3dce1796a549ef09",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, чайная, отдельная комната",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s33.text.064"
+      ]
+    },
     "place:3dd1265732ade7f4": {
       "aliases": [
         "place:3dd1265732ade7f4",
@@ -18113,10 +18131,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.063",
         "s33.text.060",
         "s33.text.061",
-        "s33.text.062"
+        "s33.text.062",
+        "s33.text.063"
       ]
     },
     "place:6c1951e7d2995cdd": {
@@ -35343,7 +35361,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -35351,13 +35369,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-01T14:46:20",
-          "excerpt": "например Nogo-A. Кроме того, после травмы изменяется внеклеточная среда и формируется глиальный рубец. **Кисукэ Урахара:** — Но если устранить ингибирующее воздействие, мы получим неконтролируемый рост нервных волокон. Как вы обеспечиваете специфичность соедин",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.061"
         },
         {
           "at": "0023-04-01T14:50:20",
@@ -35372,22 +35383,29 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.063"
+        },
+        {
+          "at": "0023-04-01T15:05:20",
+          "excerpt": "угами Шики:** — Намеренным. Вы там что-то говорили про чай. Пройдёмте, неохота вести разговоры тут. **Кисукэ Урахара:** — О, знаю одно замечательное местечко неподалёку. **Йоруичи Сихоин:** — Надеюсь, у тебя есть деньги. Урахара изобразил оскорблённое достоинс",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.064"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.063",
-          "state": "В аудитории, обсуждает со Шики его происхождение.",
+          "seen": "s33.text.064",
+          "state": "Пригласил Шики и Йоруичи в знакомую чайную, разлил чай.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
         {
-          "state": "В аудитории, обсуждает со Шики его происхождение."
+          "state": "Пригласил Шики и Йоруичи в знакомую чайную, разлил чай."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s33.text.063"
+        "s33.text.064"
       ]
     },
     "utsuro": {
@@ -36050,7 +36068,7 @@
       "id": "yoruichi",
       "kind": "npc",
       "label": "Йоруичи Сихоин",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-04-01T04:34:20",
@@ -36058,13 +36076,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.044"
-        },
-        {
-          "at": "0023-04-01T14:46:20",
-          "excerpt": "яла у окна, вытянув руки над головой. Заметив, что Исанэ закрывает папку, она подошла к Урахаре и заглянула в его записи. **Йоруичи Сихоин:** — Только не говори, что теперь собираешься выращивать мозги в подвале. **Кисукэ Урахара:** — Какого низкого ты обо мне",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.061"
         },
         {
           "at": "0023-04-01T14:50:20",
@@ -36079,24 +36090,31 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.063"
+        },
+        {
+          "at": "0023-04-01T15:05:20",
+          "excerpt": "неохота вести разговоры тут. **Кисукэ Урахара:** — О, знаю одно замечательное местечко неподалёку. **Йоруичи Сихоин:** — Надеюсь, у тебя есть деньги. Урахара изобразил оскорблённое достоинство и направился к выходу. На улицах Сейрейтея уже кипела жизнь. Через ",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.064"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.063",
-          "state": "Представилась Шики как бывший капитан II, протянула руку.",
+          "seen": "s33.text.064",
+          "state": "В чайной с Урахарой и Шики, спросила о цели визита.",
           "voice": "Свободная, короткая, с иронией.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
         },
         {
-          "state": "Представилась Шики как бывший капитан II, протянула руку.",
+          "state": "В чайной с Урахарой и Шики, спросила о цели визита.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
         }
       ],
       "sources": [
         "recovery/cast/yoruichi.json",
         "recovery/HOT.json",
-        "s33.text.063"
+        "s33.text.064"
       ]
     },
     "yumichika": {
@@ -36674,5 +36692,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3604
+  "source_turns_indexed": 3605
 }
