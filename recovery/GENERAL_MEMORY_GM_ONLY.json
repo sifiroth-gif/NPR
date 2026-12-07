@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.163",
+  "cursor": "s32.text.164",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -709,13 +709,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.163",
+          "seen": "s32.text.164",
           "state": "Сопровождает Такаду в IV, записала просьбу о занятиях."
         }
       ],
       "sources": [
         "recovery/cast/ayame_morita_iv.json",
-        "s32.text.163"
+        "s32.text.164"
       ]
     },
     "baki": {
@@ -885,20 +885,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.163:0": {
+    "canon:s32.text.164:0": {
       "aliases": [
-        "canon:s32.text.163:0",
-        "s32.text.163: по заявке игрока сжат 70-минутный переход с обедом и прогулкой; цена новой местной трапезы 600 иен, остаток 98500 иен из 99100, чакра 214.78/600 с учётом обычной реге"
+        "canon:s32.text.164:0",
+        "s32.text.164: по «дальше» сжат 106-минутный переход без новых решений за игрока; вернулся к гостевому дому XIII. Обычная регенерация +17.67, ожидаемая чакра 232.45. Рукия предлагае"
       ],
       "facts": [],
-      "id": "canon:s32.text.163:0",
+      "id": "canon:s32.text.164:0",
       "kind": "canon",
-      "label": "s32.text.163: по заявке игрока сжат 70-минутный переход с обедом и прогулкой; цена новой местной трапезы 600 иен, остаток 98500 иен из 99100, чакра 214.78/600 с учётом обычной реге",
+      "label": "s32.text.164: по «дальше» сжат 106-минутный переход без новых решений за игрока; вернулся к гостевому дому XIII. Обычная регенерация +17.67, ожидаемая чакра 232.45. Рукия предлагае",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.163"
+        "s32.text.164"
       ]
     },
     "captive_guard": {
@@ -5193,7 +5193,8 @@
     "kenichi_narasaki_vii": {
       "aliases": [
         "kenichi narasaki vii",
-        "Кэнъити Нарасаки"
+        "Кэнъити Нарасаки",
+        "kenichi_narasaki_vii"
       ],
       "facts": [],
       "id": "kenichi_narasaki_vii",
@@ -5225,12 +5226,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.162",
+          "seen": "s32.text.164",
           "state": "Записал свидетельство Шики и ушёл в администрацию VII, чтобы доложить капитану и предложить возвращение меча как реликвии."
         }
       ],
       "sources": [
-        "recovery/cast/kenichi_narasaki_vii.json"
+        "recovery/cast/kenichi_narasaki_vii.json",
+        "s32.text.164"
       ]
     },
     "khaguro": {
@@ -6729,12 +6731,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.152",
+          "seen": "s32.text.164",
           "state": "Принял дзанпакто Сигё, распорядился известить VII, унёс меч в административный корпус I."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json"
+        "recovery/cast/kyoraku.json",
+        "s32.text.164"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -14528,6 +14531,26 @@
       "projections": [],
       "sources": [
         "s16.text.018"
+      ]
+    },
+    "place:45632aacf0acf6e0": {
+      "aliases": [
+        "place:45632aacf0acf6e0",
+        "Общество душ, Сейрейтей, XIII отряд, сад гостевого дома Шики",
+        "Общество душ",
+        "Сейрейтей",
+        "XIII отряд",
+        "сад гостевого дома Шики"
+      ],
+      "facts": [],
+      "id": "place:45632aacf0acf6e0",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, XIII отряд, сад гостевого дома Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.164"
       ]
     },
     "place:45979f995b7a036c": {
@@ -31201,12 +31224,16 @@
       ],
       "projections": [
         {
-          "seen": "s31.text.032",
+          "seen": "s32.text.164",
+          "state": "Видела рождение Укитакэ, закрыла рот ладонью."
+        },
+        {
           "state": "Видела рождение Укитакэ, закрыла рот ладонью."
         }
       ],
       "sources": [
-        "recovery/cast/rukia.json"
+        "recovery/cast/rukia.json",
+        "recovery/HOT.json"
       ]
     },
     "rybak": {
@@ -34190,13 +34217,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.163",
+          "seen": "s32.text.164",
           "state": "Узнал голос Хасэгавы и спросил о нём, перевезён в IV для наблюдения; ориентировка и память полностью не восстановлены."
         }
       ],
       "sources": [
         "recovery/cast/takada_s32.json",
-        "s32.text.163"
+        "s32.text.164"
       ]
     },
     "takagi_ren": {
@@ -35387,8 +35414,7 @@
     "xii_specimen_keeper_s32": {
       "aliases": [
         "xii specimen keeper s32",
-        "Нагиса Окабэ",
-        "xii_specimen_keeper_s32"
+        "Нагиса Окабэ"
       ],
       "facts": [],
       "id": "xii_specimen_keeper_s32",
@@ -35418,8 +35444,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/xii_specimen_keeper_s32.json",
-        "s32.text.163"
+        "recovery/cast/xii_specimen_keeper_s32.json"
       ]
     },
     "yamamoto": {
@@ -36171,5 +36196,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3537
+  "source_turns_indexed": 3538
 }
