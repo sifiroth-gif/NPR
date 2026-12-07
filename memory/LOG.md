@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.045: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`
 - s34.text.044: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`, поправки игрока: 1
 - s34.text.043: Хаяси (`npc/hayashi_iii`), Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), поправки игрока: 1
 - s34.text.042: Хаяси (`npc/hayashi_iii`)
@@ -60,4 +61,3 @@
 - s33.text.055: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Йоруичи Сихоин (`npc/yoruichi`), вещь `shiki_gigai_sample`, вещь `shiki_wound_gigai_sample`, бой, поправки игрока: 1
 - s33.text.054: Кисукэ Урахара (`npc/urahara`), Маюри Куроцучи (`npc/mayuri`), Исанэ Котэцу (`npc/isane`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Йоруичи Сихоин (`npc/yoruichi`), вещь `shiki_gigai_sample`, вещь `shiki_wound_gigai_sample`
 - s33.text.053: Кисукэ Урахара (`npc/urahara`), Маюри Куроцучи (`npc/mayuri`), Исанэ Котэцу (`npc/isane`), Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
-- s33.text.052: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Йоруичи Сихоин (`npc/yoruichi`), Сой Фон (`npc/soifon`), поправки игрока: 1

@@ -77,8 +77,8 @@
 - reflex_and_coordination: 5
 
 ## Chakra
-- value: 131.53
-- at: 0023-04-01T22:14:08
+- value: 131.86
+- at: 0023-04-01T22:16:08
 - state: готов
 - why: 
 - last: turn: s34.text.043; spent: 8.75; what: Полевое восстановление сосудов и стабилизация духовных тканей Хаяси
