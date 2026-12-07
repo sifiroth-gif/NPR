@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.046",
+  "cursor": "s34.text.048",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s34.text.046:0": {
-      "aliases": [
-        "canon:s34.text.046:0",
-        "s34.text.046: прямая поправка игрока — Гин Ичимару сейчас проживает на территории XIII отряда. Это не отменяет иных условий его режима без источника."
-      ],
-      "facts": [],
-      "id": "canon:s34.text.046:0",
-      "kind": "canon",
-      "label": "s34.text.046: прямая поправка игрока — Гин Ичимару сейчас проживает на территории XIII отряда. Это не отменяет иных условий его режима без источника.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.046"
       ]
     },
     "captive_guard": {
@@ -2944,7 +2928,7 @@
       "id": "gin",
       "kind": "npc",
       "label": "Гин Ичимару",
-      "mention_count": 1,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-04-01T22:40:08",
@@ -2952,11 +2936,25 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.046"
+        },
+        {
+          "at": "0023-04-01T22:42:08",
+          "excerpt": "чер <caption>9 ноября 2015 года · 18:23</caption> ### Сейрейтей. Жилой корпус Тринадцатого отряда **Гин Ичимару:** — Три капитана? Ох, как не повезло Третьему отряду. Обычно ему и одного хватает. Он тихо рассмеялся и отодвинул корзину. Очищенную хурму разрезал",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.047"
+        },
+        {
+          "at": "0023-04-01T22:43:08",
+          "excerpt": "· 18:24</caption> ### Сейрейтей. Тринадцатый отряд **Мугами Шики:** — Кинроку Идзухара. Несладко. **Гин Ичимару:** — Вот как. Значит, и первым капитанам там особых привилегий не полагается. Ичимару откинулся назад, прислонившись к деревянной опоре галереи. При",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.048"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.046",
+          "seen": "s34.text.048",
           "state": "Чистит хурму у жилого корпуса, предложил плод Шики."
         },
         {
@@ -2966,7 +2964,7 @@
       "sources": [
         "recovery/cast/gin.json",
         "recovery/HOT.json",
-        "s34.text.046"
+        "s34.text.048"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -3504,7 +3502,7 @@
       "id": "hell_captain_07",
       "kind": "npc",
       "label": "Кинроку Идзухара",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0023-04-01T21:13:55",
@@ -3512,13 +3510,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.031"
-        },
-        {
-          "at": "0023-04-01T21:28:08",
-          "excerpt": "зрушенный зал **Мугами Шики:** — Хорошо. И я не представился. Мугами Шики, пришелец из иного мира. **Кинроку Идзухара:** — Иного мира? Даже не из Мира живых? Шики поднял Касанэ. Обмотка рукояти оказалась почти полностью истёрта, но сам клинок сохранился удивит",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.037"
         },
         {
           "at": "0023-04-01T21:43:08",
@@ -3533,6 +3524,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.045"
+        },
+        {
+          "at": "0023-04-01T22:43:08",
+          "excerpt": "кинроку идзухара. Не сладко #осматриваю гина# <caption>9 ноября 2015 года · 18:24</caption> ### Сейрейтей. Тринадцатый отряд **Мугами Шики:** — Кинроку Идзухара. Несладко. **Гин",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.048"
         }
       ],
       "projections": [
@@ -24786,7 +24784,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.046"
+        "s34.text.048",
+        "s34.text.046",
+        "s34.text.047"
       ]
     },
     "place:b96326b376421c51": {
@@ -37175,5 +37175,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3648
+  "source_turns_indexed": 3650
 }
