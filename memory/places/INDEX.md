@@ -191,6 +191,7 @@
 - Страна Звука, северный тракт · `places/strana-zvuka-severnyy-trakt` · 4 ход(ов), s09–s09
 - Тайная лаборатория Шики, лесистые холмы северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-lesistye-kholmy-severo-zapadnee-k` · 4 ход(ов), s04–s04
 - Западная граница Страны Огня, заброшенная переправа · `places/zapadnaya-granitsa-strany-ognya-zabroshennaya-pereprava` · 4 ход(ов), s23–s23
+- Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 3 ход(ов), s34–s34
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02

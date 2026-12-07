@@ -8,7 +8,6 @@
 
 ## Кто здесь говорил с Шики
 - Касэ · `npc/kase` — 4 ход(ов)
-- Кадзунэ · `npc/fire_road_jonin` — 2 ход(ов)
 - Хирано Дзюн · `npc/collector_controller_s19` — 1 ход(ов)
 - Тада · `npc/tada` — 1 ход(ов)
 
