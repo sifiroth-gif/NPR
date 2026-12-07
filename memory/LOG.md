@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.011: Тика Сихоин (`npc/tika_shihoin`), Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
+- s34.text.010: Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
 - s34.text.009: Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
 - s34.text.008: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), поправки игрока: 1
 - s34.text.007: поправки игрока: 1
@@ -60,5 +62,3 @@
 - s33.text.021: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`)
 - s33.text.020: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`)
 - s33.text.019: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`)
-- s33.text.018: поправки игрока: 1
-- s33.text.017: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`)
