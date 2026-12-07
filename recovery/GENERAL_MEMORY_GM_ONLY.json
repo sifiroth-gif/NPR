@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.076",
+  "cursor": "s34.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3568,13 +3568,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:20:23",
-          "excerpt": "тальные собирали немногочисленные вещи. **Мори:** — Капитан… Из кокона донёсся слабый, но узнаваемый голос. **Бацуунсай Катори:** — Выполняй приказ, Мори. Мужчина склонил голову. Вместе с Тацу он скрылся за стеной. Сангэнган позволял проследить, как группа пос",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.074"
         },
         {
           "at": "0023-04-02T09:32:23",
@@ -3589,26 +3582,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.076"
+        },
+        {
+          "at": "0023-04-02T09:35:23",
+          "excerpt": "х, капитан? Катори несколько секунд смотрела на Шики, затем перевела взгляд на лежавший в пепле меч. **Бацуунсай Катори:** — Нет. О Садзанами. Она слабо улыбнулась. Извлечённая душа сохраняла черты её прежнего тела, но исчезли болезненные сокращения, прежде во",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.077"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.076",
-          "state": "В очищенном коконе, удивлена вызовом группы, спрашивает о цели.",
+          "seen": "s34.text.077",
+          "state": "Очищенная душа в коконе. Уточнила просьбу о голосе меча; в отсутствие возможности вести группу доверила Мори самостоятельное решение.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "В очищенном коконе, удивлена вызовом группы, спрашивает о цели.",
+          "state": "Очищенная душа в коконе. Уточнила просьбу о голосе меча; в отсутствие возможности вести группу доверила Мори самостоятельное решение.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.076"
+        "s34.text.077"
       ]
     },
     "hell_contour": {
@@ -3641,7 +3641,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3649,13 +3649,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T09:20:23",
-          "excerpt": "#путь человек извлечение души и кокон# мори уходите вам незачем тут ещё раз умирать <caption>10 ноября 2015 года · 05:00–05:01</caption> ### Ад. Восьмая удерживающая связь Шики применил Путь человека для извлечения ду",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.074"
         },
         {
           "at": "0023-04-02T09:32:23",
@@ -3670,21 +3663,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.076"
+        },
+        {
+          "at": "0023-04-02T09:35:23",
+          "excerpt": "и медленно повернула ладонь, рассматривая её. **Бацуунсай Катори:** — Хотя я рада, что вы его окликнули. Мори опустился на корточки перед коконом. Белая повязка соскользнула с его плеча, и он машинально подобрал её с земли. Попытался завязать прежним узлом, но",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.076",
-          "state": "Вернулся по зову Шики, без оружия; остальные ждут с раненым."
+          "seen": "s34.text.077",
+          "state": "Выслушал Катори; снял белую повязку и убрал за пазуху, пока остаётся рядом."
         },
         {
-          "state": "Вернулся по зову Шики, без оружия; остальные ждут с раненым."
+          "state": "Выслушал Катори; снял белую повязку и убрал за пазуху, пока остаётся рядом."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
         "recovery/HOT.json",
-        "s34.text.076"
+        "s34.text.077"
       ]
     },
     "hell_inmate_nakamura": {
@@ -3740,14 +3740,13 @@
     "hell_inmate_tatsu": {
       "aliases": [
         "hell inmate tatsu",
-        "Тацу",
-        "hell_inmate_tatsu"
+        "Тацу"
       ],
       "facts": [],
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3755,13 +3754,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
-        },
-        {
-          "at": "0023-04-02T09:20:23",
-          "excerpt": "ней стены. Он переводил взгляд с неподвижного тела Катори на кокон, внутри которого ещё различалось её лицо. Тацу вышел из укрытия ровно настолько, чтобы схватить товарища за рукав. За их спинами двое узников уже подняли носилки с Накамурой. Остальные собирали",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.074"
         },
         {
           "at": "0023-04-02T09:32:23",
@@ -3776,6 +3768,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.076"
+        },
+        {
+          "at": "0023-04-02T09:35:23",
+          "excerpt": "госпожа капитан? Катори открыла рот, намереваясь ответить. За спиной Мори, далеко между каменными выступами, Тацу уже развернул носилки поперёк прохода, освобождая место для остальных. Один из узников принёс ему флягу. **Бацуунсай Катори:** — Ты знаешь долину ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.077"
         }
       ],
       "projections": [
@@ -3789,8 +3788,7 @@
       ],
       "sources": [
         "recovery/cast/hell_inmate_tatsu.json",
-        "recovery/HOT.json",
-        "s34.text.076"
+        "recovery/HOT.json"
       ]
     },
     "hell_report_s32": {
@@ -5600,7 +5598,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5608,13 +5606,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T09:19:23",
-          "excerpt": "овение остановился на пустом пространстве перед собой. Она стиснула зубы и с такой силой сжала рукоять Садзанами, что побелели костяшки пальцев. **Мугами Шики:** — Ладно. Два голоса слились под капюшоном в единый низкий, погребальный резонанс. Шики применил Шу",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.073"
         },
         {
           "at": "0023-04-02T09:20:23",
@@ -5629,6 +5620,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.075"
+        },
+        {
+          "at": "0023-04-02T09:35:23",
+          "excerpt": "секунд смотрела на Шики, затем перевела взгляд на лежавший в пепле меч. **Бацуунсай Катори:** — Нет. О Садзанами. Она слабо улыбнулась. Извлечённая душа сохраняла черты её прежнего тела, но исчезли болезненные сокращения, прежде возникавшие при каждом движении",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.077"
         }
       ],
       "projections": [
@@ -19830,7 +19828,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.076",
+        "s34.text.077",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
@@ -19845,7 +19843,8 @@
         "s34.text.072",
         "s34.text.073",
         "s34.text.074",
-        "s34.text.075"
+        "s34.text.075",
+        "s34.text.076"
       ]
     },
     "place:777c32076f85da92": {
@@ -37523,5 +37522,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3674
+  "source_turns_indexed": 3675
 }
