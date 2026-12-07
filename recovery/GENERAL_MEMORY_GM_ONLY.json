@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.043",
+  "cursor": "s34.text.044",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s34.text.043:0": {
+    "canon:s34.text.044:0": {
       "aliases": [
-        "canon:s34.text.043:0",
-        "s34.text.043: ошибочный перенос присутствия Гэнды (XI) в сцену III не подтверждён повествованием; безымянный синигами не Гэнда."
+        "canon:s34.text.044:0",
+        "s34.text.044: Касанэ передан Роузу. Прямая поправка игрока: запечатанный дзанпакто Гина также вакидзаси; Кира замечает сходство. Не раскрывать конкретные воспоминания Киры без исто"
       ],
       "facts": [],
-      "id": "canon:s34.text.043:0",
+      "id": "canon:s34.text.044:0",
       "kind": "canon",
-      "label": "s34.text.043: ошибочный перенос присутствия Гэнды (XI) в сцену III не подтверждён повествованием; безымянный синигами не Гэнда.",
+      "label": "s34.text.044: Касанэ передан Роузу. Прямая поправка игрока: запечатанный дзанпакто Гина также вакидзаси; Кира замечает сходство. Не раскрывать конкретные воспоминания Киры без исто",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.043"
+        "s34.text.044"
       ]
     },
     "captive_guard": {
@@ -1259,23 +1259,6 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
-      ]
-    },
-    "clock:third_training_medics": {
-      "aliases": [
-        "clock:third training medics",
-        "third training medics",
-        "third_training_medics"
-      ],
-      "facts": [],
-      "id": "clock:third_training_medics",
-      "kind": "clock",
-      "label": "third training medics",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.043"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -3356,8 +3339,7 @@
     "hayashi_iii": {
       "aliases": [
         "hayashi iii",
-        "Хаяси",
-        "hayashi_iii"
+        "Хаяси"
       ],
       "facts": [],
       "id": "hayashi_iii",
@@ -3402,8 +3384,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hayashi_iii.json",
-        "s34.text.043"
+        "recovery/cast/hayashi_iii.json"
       ]
     },
     "hayashi_iv": {
@@ -4551,7 +4532,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4559,13 +4540,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T21:45:08",
-          "excerpt": "старался смотреть исключительно на оборудование. Старший специалист протянул Шики нарисованный план. Заметив Касанэ, он уже собирался что-то сказать, но передумал и вернулся к своему журналу. В графе исхода операции появилась короткая запись о добровольном воз",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.039"
         },
         {
           "at": "0023-04-01T22:07:08",
@@ -4580,6 +4554,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.043"
+        },
+        {
+          "at": "0023-04-01T22:14:08",
+          "excerpt": "height={7} background=\"surface-tertiary\" radius=\"full\"> <box height={7} width=\"21.92%\" background=\"#d97706\" radius=\"full\"/> </box> <caption>Касанэ передан капитану Третьего отряда.</caption> </card> **Ход Шики.** Роуз принял Касанэ и услышал послание Идзухары;",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.044"
         }
       ],
       "projections": [
@@ -4589,7 +4570,8 @@
         }
       ],
       "sources": [
-        "s34.text.037"
+        "s34.text.037",
+        "s34.text.044"
       ]
     },
     "izumo": {
@@ -5726,7 +5708,7 @@
       "id": "kira",
       "kind": "npc",
       "label": "Идзуру Кира",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-04-01T22:13:08",
@@ -5734,23 +5716,30 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.043"
+        },
+        {
+          "at": "0023-04-01T22:14:08",
+          "excerpt": "нул по гарде собственного дзанпакто. Губы чуть приоткрылись, словно он собирался произнести чьё-то имя. **Идзуру Кира:** — Вакидзаси… Роуз посмотрел на лейтенанта. Кира немедленно опустил глаза к журналу, хотя открывать его больше не было необходимости. **Муга",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.044"
         }
       ],
       "projections": [
         {
           "role": "Лейтенант III (текущая рабочая реконструкция)",
-          "seen": "s34.text.043",
-          "state": "Докладывает капитану об инциденте."
+          "seen": "s34.text.044",
+          "state": "Заметил сходство формы Касанэ с оружием Гина; внешне сдержался."
         },
         {
           "role": "Лейтенант III (текущая рабочая реконструкция)",
-          "state": "Докладывает капитану об инциденте."
+          "state": "Заметил сходство формы Касанэ с оружием Гина; внешне сдержался."
         }
       ],
       "sources": [
         "recovery/cast/kira.json",
         "recovery/HOT.json",
-        "s34.text.043"
+        "s34.text.044"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -29051,6 +29040,25 @@
         "s03.text.094"
       ]
     },
+    "place:edc6ea41e2d2fdd6": {
+      "aliases": [
+        "place:edc6ea41e2d2fdd6",
+        "Общество душ, Сейрейтей, кабинет капитана III отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "кабинет капитана III отряда"
+      ],
+      "facts": [],
+      "id": "place:edc6ea41e2d2fdd6",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, кабинет капитана III отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.044"
+      ]
+    },
     "place:ee21d36f09c9f04c": {
       "aliases": [
         "place:ee21d36f09c9f04c",
@@ -31891,18 +31899,18 @@
       "projections": [
         {
           "role": "Капитан III (текущая рабочая реконструкция)",
-          "seen": "s34.text.043",
-          "state": "Отменил вечерние занятия, велел наблюдать Сэки, принял Шики."
+          "seen": "s34.text.044",
+          "state": "Принял Касанэ и послание, интересуется предшественником."
         },
         {
           "role": "Капитан III (текущая рабочая реконструкция)",
-          "state": "Отменил вечерние занятия, велел наблюдать Сэки, принял Шики."
+          "state": "Принял Касанэ и послание, интересуется предшественником."
         }
       ],
       "sources": [
         "recovery/cast/rose.json",
         "recovery/HOT.json",
-        "s34.text.043"
+        "s34.text.044"
       ]
     },
     "rukia": {
@@ -37119,5 +37127,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3645
+  "source_turns_indexed": 3646
 }
