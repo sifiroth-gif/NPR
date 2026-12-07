@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.027",
+  "cursor": "s34.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 190,
+      "mention_count": 191,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T05:39:20",
-          "excerpt": "зко повернулась к нему. Урахара замер с инструментом в руках. **Исанэ Котэцу:** — Внутрь живой ткани? **Кагэцу Арата:** — Нулевой Геном? Маюри немедленно отодвинул своего помощника от оборудования и самостоятельно развернул один из датчиков в сторону Шики. **М",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.054"
         },
         {
           "at": "0023-04-01T05:58:20",
@@ -505,26 +498,27 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.027"
+        },
+        {
+          "at": "0023-04-01T21:00:25",
+          "excerpt": "caption> ### Сейрейтей. Гостевой корпус Тринадцатого отряда Арата допил чай и поднялся с крыльца. **Кагэцу Арата:** — Впрочем, достаточно на сегодня. Попробую разобраться самостоятельно. Он забрал папку с программой испытаний. У калитки капитан встретил одного",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.028"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s34.text.027",
-          "state": "Передал программу через сотрудника, лично пришёл обсудить испытания на неживых моделях; ждёт ответа Шики.",
+          "seen": "s34.text.028",
+          "state": "Забрал программу испытаний, направился навестить Укитакэ и Кёраку; испытания пока не начаты.",
           "voice": "Предметная, внимательная речь.",
-          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
-        },
-        {
-          "role": "Капитан Тринадцатого отряда",
-          "state": "Передал программу через сотрудника, лично пришёл обсудить испытания на неживых моделях; ждёт ответа Шики.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s34.text.027"
+        "s34.text.028"
       ]
     },
     "archive_custodian": {
@@ -888,6 +882,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s34.text.028:0": {
+      "aliases": [
+        "canon:s34.text.028:0",
+        "s34.text.028: указание игрока перед игровым ходом — «Мастеру: вот эта линия мне не интересна отыграй ее сам и ты перестал мне показывать количество чакры». Исследовательскую линию "
+      ],
+      "facts": [],
+      "id": "canon:s34.text.028:0",
+      "kind": "canon",
+      "label": "s34.text.028: указание игрока перед игровым ходом — «Мастеру: вот эта линия мне не интересна отыграй ее сам и ты перестал мне показывать количество чакры». Исследовательскую линию ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.028"
       ]
     },
     "captive_guard": {
@@ -6808,12 +6818,13 @@
       ],
       "projections": [
         {
-          "seen": "s33.text.014",
-          "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
+          "seen": "s34.text.028",
+          "state": "Пришёл на личный визит к Укитакэ; Арата получил сообщение через офицера."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json"
+        "recovery/cast/kyoraku.json",
+        "s34.text.028"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -10311,11 +10322,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.027",
         "s31.text.037",
         "s31.text.038",
         "s32.text.022",
-        "s34.text.026"
+        "s34.text.026",
+        "s34.text.027"
       ]
     },
     "place:0b94fce5b4e376d9": {
@@ -15414,6 +15425,25 @@
       "sources": [
         "s18.text.148",
         "s18.text.149"
+      ]
+    },
+    "place:4dac0b03d9b4f5da": {
+      "aliases": [
+        "place:4dac0b03d9b4f5da",
+        "Общество душ, Сейрейтей, пограничная камера Ада",
+        "Общество душ",
+        "Сейрейтей",
+        "пограничная камера Ада"
+      ],
+      "facts": [],
+      "id": "place:4dac0b03d9b4f5da",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, пограничная камера Ада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.028"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -34367,7 +34397,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 191,
+      "mention_count": 192,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -34375,13 +34405,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-03-31T11:30:12",
-          "excerpt": "о мне духовные каналы. Недолго, прокусить не смог <caption>Сейрейтей · 07:10</caption> Шики опустил существо в футляр. **Мугами Шики:** — Видимо, ему не очень хорошо из-за того, что он не может найти во мне духовные каналы. Недолго, прокусить не смог. Паразит ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.133"
         },
         {
           "at": "0023-04-01T00:29:20",
@@ -34396,6 +34419,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.006"
+        },
+        {
+          "at": "0023-04-01T21:00:25",
+          "excerpt": "венья на короткое мгновение смещались относительно друг друга, словно где-то далеко находившееся на другом конце существо меняло положение. Дежурный специалист приблизился к управляющему контуру и открыл защитную крышку. **Дежурный специалист:** — Мугами-сан, ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.028"
         }
       ],
       "projections": [
@@ -36755,5 +36785,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3629
+  "source_turns_indexed": 3630
 }
