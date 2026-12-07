@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.026",
+  "cursor": "s33.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 178,
+      "mention_count": 179,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T01:01:20",
-          "excerpt": "до этого лениво перебиравшие край покрывала, остановились. **Сой Фон:** — Тика Сихоин? Арата кивнул. **Кагэцу Арата:** — Ямамото предупреждал нас о его скорости. Она отодвинулась от Араты и опустила ноги на доски веранды. В её лице исчезла расслабленность посл",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.023"
         },
         {
           "at": "0023-04-01T01:03:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.026"
+        },
+        {
+          "at": "0023-04-01T01:11:20",
+          "excerpt": "ся. Он наклонился вперёд, опёрся локтями о колени и несколько секунд смотрел на собственные ладони. **Кагэцу Арата:** — В прошлый раз ты говорил, что за четыре дня твоего отсутствия дома прошло два года. Он поднялся и принёс из гостиной небольшие настольные ча",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.027"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.026",
+          "seen": "s33.text.027",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s33.text.026"
+        "s33.text.027"
       ]
     },
     "archive_custodian": {
@@ -28897,7 +28897,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.026",
+        "s33.text.027",
         "s33.text.015",
         "s33.text.016",
         "s33.text.017",
@@ -28907,7 +28907,8 @@
         "s33.text.021",
         "s33.text.022",
         "s33.text.023",
-        "s33.text.025"
+        "s33.text.025",
+        "s33.text.026"
       ]
     },
     "place:f04cc18692fea801": {
@@ -33489,7 +33490,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 107,
+      "mention_count": 108,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33497,13 +33498,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T01:01:20",
-          "excerpt": "тречу… Хм… Шики сделал ещё глоток виски. **Мугами Шики:** — Сихоин будет, наверное, самым неудобным. Сой Фон повернулась к нему. Её пальцы, до этого лениво перебиравшие край покрывала, остановились. **Сой Фон:** — Тика Сихоин? Арата кивнул. **Кагэцу Арата:** —",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.023"
         },
         {
           "at": "0023-04-01T01:03:20",
@@ -33518,13 +33512,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.026"
+        },
+        {
+          "at": "0023-04-01T01:11:20",
+          "excerpt": "стороны. Если установим соответствие между показаниями двух часов, сможем проверить, сохраняется ли оно. **Сой Фон:** — Для этого кто-то должен находиться на другой стороне. **Кагэцу Арата:** — Да. Или устройство, способное самостоятельно отвечать. Сой Фон взя",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.027"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.026",
+          "seen": "s33.text.027",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33539,7 +33540,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s33.text.026"
+        "s33.text.027"
       ]
     },
     "sota": {
@@ -36331,5 +36332,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3572
+  "source_turns_indexed": 3573
 }
