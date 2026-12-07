@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.065",
+  "cursor": "s34.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3582,26 +3582,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.065"
+        },
+        {
+          "at": "0023-04-02T09:16:08",
+          "excerpt": "сом. За стёклами очков её глаза слегка сузились. Она перестала следить за движением людей под аркой. **Бацуунсай Катори:** — Всех подряд? Зачем? Она произнесла это с недоумением. Затем посмотрела на собственное капитанское хаори и провела ладонью по истёртой т",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.066"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.065",
-          "state": "Ответила о повторном восстановлении тел узников, остаётся у арки.",
+          "seen": "s34.text.066",
+          "state": "Выразила обиду на Готэй и желание возмездия предполагаемым виновникам; отказ от ухода сохраняется.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Ответила о повторном восстановлении тел узников, остаётся у арки.",
+          "state": "Выразила обиду на Готэй и желание возмездия предполагаемым виновникам; отказ от ухода сохраняется.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.065"
+        "s34.text.066"
       ]
     },
     "hell_contour": {
@@ -3627,13 +3634,14 @@
     "hell_inmate_mori": {
       "aliases": [
         "hell inmate mori",
-        "Мори"
+        "Мори",
+        "hell_inmate_mori"
       ],
       "facts": [],
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3655,20 +3663,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.065"
+        },
+        {
+          "at": "0023-04-02T09:16:08",
+          "excerpt": "ретила с удовольствием. Особенно если бы им пришлось провести хотя бы одну ночь без мечей. У входа в арку Мори переставил рогатину. Он несколько раз посмотрел на Шики, потом на уходящую в глубину долины цепь капитана. **Мори:** — Госпожа капитан, он ведь сказа",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.065",
-          "state": "В строю у стены арки."
+          "seen": "s34.text.066",
+          "state": "По приказу заменил повреждённую рогатину, держит её опущенной."
         },
         {
-          "state": "В строю у стены арки."
+          "state": "По приказу заменил повреждённую рогатину, держит её опущенной."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s34.text.066"
       ]
     },
     "hell_inmate_nakamura": {
@@ -3680,7 +3696,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -3688,13 +3704,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0001-07-07T11:15:00",
-          "excerpt": ", приёмная экзаменационной комиссии.** **Мугами Шики\\:** — Да, пожалуйста. И чем скорее, тем лучше. Накамура подняла глаза. Нетерпение плохо сочеталось с тем спокойствием, с которым беловолосый мальчик из Травы обращался к ней. Она помнила его третьего июля: т",
-          "source": "archive/session-001-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s01.text.113"
         },
         {
           "at": "0001-07-07T11:19:00",
@@ -3709,6 +3718,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.064"
+        },
+        {
+          "at": "0023-04-02T09:16:08",
+          "excerpt": "е, как они открывают ворота? Не для того, чтобы бросить сюда очередного покойника. Чтобы прийти за нами. Под аркой Накамура с трудом перевернулся на бок. Тацу помог ему, придерживая повреждённое бедро. Катори на мгновение проследила за ними, затем вернула взгл",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.066"
         }
       ],
       "projections": [
@@ -3730,7 +3746,7 @@
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3738,13 +3754,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
-        },
-        {
-          "at": "0023-04-02T09:13:08",
-          "excerpt": "одняли головы; у худого мужчины, державшего флягу, резко изменился ритм дыхания. **Бацуунсай Катори:** — Тацу, слышал? Там ещё существует Готэй. Мужчина осторожно поставил флягу на землю. **Тацу:** — Капитан… Может быть, вам действительно стоит… Катори ударила",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.063"
         },
         {
           "at": "0023-04-02T09:14:08",
@@ -3759,6 +3768,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.065"
+        },
+        {
+          "at": "0023-04-02T09:16:08",
+          "excerpt": "о, чтобы бросить сюда очередного покойника. Чтобы прийти за нами. Под аркой Накамура с трудом перевернулся на бок. Тацу помог ему, придерживая повреждённое бедро. Катори на мгновение проследила за ними, затем вернула взгляд к Шики. Мори наклонился, подобрал об",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.066"
         }
       ],
       "projections": [
@@ -19758,11 +19774,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.065",
+        "s34.text.066",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
-        "s34.text.064"
+        "s34.text.064",
+        "s34.text.065"
       ]
     },
     "place:777c32076f85da92": {
@@ -37433,5 +37450,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3663
+  "source_turns_indexed": 3664
 }
