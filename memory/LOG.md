@@ -2,6 +2,10 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s33.text.010: поправки игрока: 1
+- s33.text.009: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
+- s33.text.008: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
+- s33.text.007: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
 - s33.text.006: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
 - s33.text.005: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
 - s33.text.004: Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), Сюнсуй Кёраку (`npc/kyoraku`), поправки игрока: 1
@@ -57,7 +61,3 @@
 - s32.text.128: Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
 - s32.text.127: Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
 - s32.text.126: Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
-- s32.text.125: Аямэ Морита (`npc/ayame_morita_iv`), Такада (`npc/takada_s32`), поправки игрока: 1
-- s32.text.124: Такада (`npc/takada_s32`), поправки игрока: 1
-- s32.text.123: Такада (`npc/takada_s32`), бой, поправки игрока: 1
-- s32.text.122: Такада (`npc/takada_s32`), поправки игрока: 1
