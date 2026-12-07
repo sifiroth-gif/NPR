@@ -92,6 +92,50 @@ class WorldDeliveryTest(unittest.TestCase):
         self.assertGreaterEqual(len(pack["must_pending"]["items"]), 3)
         self.assertEqual(sum(row["kind"] == "due" for row in h["_will"]["obligations"].values()), 6)
 
+    def test_portrayal_carries_current_voice_and_motive_for_current_cast(self):
+        h = state()
+        h["scene"]["present"].append("a")
+        h["cast"] = {
+            "a": {"name": "Рэй", "voice": "О долгах говорит рублено.", "wants": "Вернуть напарника.",
+                  "since": {"voice": h["cursor"]["id"]}, "hides": "Закрытая подробность"},
+            "b": {"name": "Кэй", "voice": "Разговаривает с учениками на ходу."},
+        }
+        pack = nextpack.build(h, {"cursor": h["cursor"]}, {}, [])
+        self.assertEqual(set(pack["present"]), {"a"})
+        self.assertEqual(pack["present"]["a"]["portrayal"], {
+            "voice": {"value": "О долгах говорит рублено.", "source": h["cursor"]["id"]},
+            "wants": {"value": "Вернуть напарника."},
+        })
+        self.assertNotIn("Закрытая подробность", str(pack))
+
+    def test_literary_diagnostic_and_completed_plan_do_not_become_obligations(self):
+        h = state()
+        h["scene"]["present"].append("a")
+        h["_psyche"]["a"] = {
+            "intent_done": [{"key": "guard", "status": "fulfilled", "against_shiki": "сторожить ворота"}],
+        }
+        h["_will"]["touched"] = {"a": h["cursor"]["id"]}
+        old_id = obligations.key("favor", "Принудительный отказ")
+        h["_will"]["obligations"] = {old_id: {"kind": "favor", "text": "Принудительный отказ"}}
+        e = event()
+        ident = news.event_id(e)
+        p = nextpack.build(h, {"cursor": h["cursor"]}, {}, [],
+                           news={"id": ident, "must": "Весть с доступным каналом"},
+                           extra={"favor": "Проверить мотив уступки"})
+        self.assertEqual(p["news_id"], ident)
+        self.assertEqual(p["news_offer"], "Весть с доступным каналом")
+        self.assertNotIn("must", p)
+        self.assertEqual(p["scene_review"]["cue"], "Проверить мотив уступки")
+        self.assertNotIn("must_pending", p)
+        self.assertEqual(h["_will"]["obligations"][old_id]["inactive"], h["cursor"]["id"])
+
+    def test_scene_duration_without_news_is_advisory(self):
+        h = state()
+        p = nextpack.build(h, {"cursor": h["cursor"]}, {}, [], news={"must": "Сцена идёт 12 ходов."})
+        self.assertEqual(p["scene_review"]["cue"], "Сцена идёт 12 ходов.")
+        self.assertNotIn("must", p)
+        self.assertEqual(h["_will"]["obligations"], {})
+
     def test_rotation_preserves_old_offer_and_allows_next_event(self):
         h = state()
         e = event()

@@ -162,11 +162,9 @@ def view(hot, *, present=(), index=None, max_actors=MAX_ACTORS, include_offscree
                 {"wants": identity["wants"], "status": "motivation_not_committed_action"}
                 if identity.get("wants") and not intents and not relevant else None
             ),
-            "rule": "Character may act cruelly, irrationally or self-protectively; plans with a passed due "
-                    "were acted on offscreen. "
-                    "Pressure pairs are alternative questions, not decisions. "
-                    "NPC knows only their source-bound experience. "
-                    "Do not auto-advance or resolve any clock here.",
+            "rule": "Use pressure pairs to consider what the character might risk for two competing commitments. "
+                    "The character's knowledge comes from their own experience. "
+                    "An actual outcome needs resolution in the turn or a confirmed offscreen event.",
         })
     return {
         "schema": SCHEMA, "actors": result,

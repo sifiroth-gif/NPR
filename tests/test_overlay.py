@@ -103,12 +103,18 @@ class LagProjectionTest(unittest.TestCase):
                                 "scene_hint": {"routes": ["medical"]}}
         pack["scene_context"] = {"as_of": pack["cursor"], "situation": "old"}
         pack["state_sources"] = {"medical_kit": {"state": "old"}}
+        pack["news_id"] = "evt_" + "a" * 20
+        pack["news_offer"] = "Весть для прежней сцены."
+        pack["scene_review"] = {"cue": "Проверить темп прежней сцены."}
         t = turn(45, "0006-10-01T07:14:00", review={"predecessor": pack["cursor"]},
                  d={"scene": {"situation": "new", "present": []}})
         result = overlay.project(pack, [{"turn": t, "sha": "one"}])
         self.assertEqual(result["scene_context"]["situation"], "new")
         self.assertNotIn("scene_hint", result["capabilities"])
         self.assertNotIn("state_sources", result)
+        self.assertNotIn("news_id", result)
+        self.assertNotIn("news_offer", result)
+        self.assertNotIn("scene_review", result)
         self.assertEqual(result["capabilities"]["items"], pack["capabilities"]["items"])
         self.assertIn("scene_hint", pack["capabilities"])
 

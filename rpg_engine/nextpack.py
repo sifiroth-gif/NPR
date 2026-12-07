@@ -107,13 +107,13 @@ def _due(hot, brief, always_present=()):
 FORM = ("1) <text color=\"secondary\" size=\"xs\">дата · время</text>, ### место; "
         "2) **Полное имя:** — Текст; без голого тире. Слова Шики дословно, **Мугами Шики:**; "
         "все заявленные действия вплети, прерванное — попытка; "
-        "3) присутствие Шики: реакция из знания и мотива, не квота эмоций. Ауры нет; облик при встрече/перемене. "
-        "Мир действует сам, конфликт держится до цены/поступка/кости; похвала редка, уступка по своей причине. "
+        "3) Покажи присутствие Шики через выбор NPC по его собственной причине. В отношениях прояви сыгранное прошлое, "
+        "в сопротивлении — реальную встречную ставку. Реакция зависит от свидетеля; облик при встрече/перемене. "
         "Немера — ref/NEMERA.md, действует сама. Доступное Шики событие покажи сразу. "
-        "4) present.<id>.knows, who, past: характер на текущую дату, опыт и канал; указатель не знание. "
-        "Не повторяй первое удивление; мысли NPC только через речь, лицо, действие. Медик говорит языком мира. "
-        "5) факт, ритм, ставка, изменение; значимая деталь, не протокол или толкование. "
-        "Числа механики только в записи. 6) исход полностью; событие, давление или завершение, без искусственной угрозы и меню. "
+        "4) present.<id>.portrayal, will, past задают характер, замысел и историю. present.<id>.knows — предел знания. "
+        "Выдержи линию разговора. Выбор слов, умолчание, жест или действие показывают разницу между людьми. "
+        "5) Покажи исход, перемену или естественное завершение. Рутину сожми до результата, "
+        "при наступившей угрозе дай ей действовать. Числа механики только в записи. "
         "Последняя строка — **Ход Шики.**")
 
 
@@ -121,7 +121,7 @@ FORM = ("1) <text color=\"secondary\" size=\"xs\">дата · время</text>,
 RECENT_TURNS = 40   # план просят у тех, кто был в игре не дальше стольких ходов назад
 
 
-def must(hot, always_present=(), entries=None, *, unlimited=False):
+def must(hot, always_present=(), entries=None, *, unlimited=False, followups=True):
     """Обязательное на этот ход: короткий список вместо десятка советов.
 
     Замечания ведущий пропускал по 12 ходов подряд (s08.053–062); здесь не больше
@@ -154,6 +154,8 @@ def must(hot, always_present=(), entries=None, *, unlimited=False):
         out.append(f"{will._name(hot, key)} рядом, а срок плана «{_short(plan.get('next') or plan.get('goal'), 120)}» "
                    f"прошёл — сыграй этот ход в сцене: сделано, сорвалось по слабости или смена тактики; "
                    f"запиши d.cast.{key}.intent.{name}: status и outcome.")
+    if not followups:
+        return out if unlimited else out[:3]
     # Новый план — только тем, кто значим для Шики (встречал его, имеет характер или шёл против него)
     # и был в игре недавно: давно ушедшему пациенту план не нужен.
     from .aging import _ordinal
@@ -170,6 +172,16 @@ def must(hot, always_present=(), entries=None, *, unlimited=False):
                    "flaw, if_unopposed. Исход — видимая перемена мира, что может дойти до Шики (приезд, сделка, "
                    "исчезновение, слух, смерть), не «получит перечень, но не…».")
     return out if unlimited else out[:3]
+
+
+def _portrayal(card):
+    """Only public card cues, with provenance when the card records it."""
+    since = card.get("since") or {}
+    return {
+        key: {"value": _short(card[key], limit), **({"source": since[key]} if since.get(key) else {})}
+        for key, limit in (("voice", 260), ("wants", 210))
+        if isinstance(card.get(key), str) and card[key].strip()
+    }
 
 
 def build(hot, brief, checks, entries, always_present=(), rules=None, happened=None, echoed=None, near=None,
@@ -200,20 +212,29 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
     from . import news as world_news, obligations
     if world_news.modern(hot):
         candidates = [(kind, (extra or {}).get(kind), None)
-                      for kind in ("resync", "arc_must", "body", "favor", "unease", "drama")]
+                      for kind in ("resync", "arc_must", "body")]
         candidates = [("arc" if kind == "arc_must" else kind, text, ident) for kind, text, ident in candidates]
-        if news and news.get("must"):
-            candidates.append(("news" if news.get("id") else "rhythm", news["must"], news.get("id")))
         candidates.extend(("due" if "срок плана" in text else "scene", text, None)
-                          for text in must(hot, always_present, entries, unlimited=True))
+                          for text in must(hot, always_present, entries, unlimited=True, followups=False))
         duty, ids, queued = obligations.select(hot, candidates)
         if duty:
             pack["must"], pack["must_ids"] = duty, ids
         if queued:
             pack["must_pending"] = {"items": queued, "source": "GM_ONLY.json#will.obligations",
                                     "rule": "Очередь, не выполнено; будет пересмотрена по актуальному состоянию."}
-        if news and news.get("id"):
+        if news and news.get("id") and news.get("must"):
             pack["news_id"] = news["id"]
+            pack["news_offer"] = news["must"]
+        # Text and turn-count heuristics can suggest a revision. They cannot
+        # establish an in-world motive, a new incident or a deadline.
+        advisory = next((extra[k] for k in ("favor", "drama", "unease") if (extra or {}).get(k)), None)
+        if not advisory and news and not news.get("id"):
+            advisory = news.get("must")
+        if advisory:
+            pack["scene_review"] = {
+                "cue": _short(advisory, 410),
+                "rule": "Оцени по обстоятельствам сцены. Исход определяют причины мира и поступки персонажей.",
+            }
     else:
         duty = must(hot, always_present, entries)
         if (extra or {}).get("drama"):   # глава, почин, разговор NPC, ритм — один пункт (drama.must)
@@ -287,6 +308,9 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         if who:     # исходный канон; не актуальная одежда/принадлежность
             entry["who"] = who
         card = (hot.get("cast") or {}).get(key) or {}
+        portrayal = _portrayal(card)
+        if portrayal:
+            entry["portrayal"] = portrayal
         since = card.get("since") or {}
         state = {}
         for field in ("state", "body", "stance", "look", "facts"):
@@ -445,6 +469,8 @@ def _squeeze_present(pack):
         # source-backed negative facts or their exact source references.
         for item in (person.get("state_snapshot") or {}).values():
             item["value"] = _cut(item.get("value", ""), 160)
+        for item in (person.get("portrayal") or {}).values():
+            item["value"] = _cut(item["value"], 160)
         for key, value in list(person.items()):
             if key != "name" and isinstance(value, str):
                 person[key] = _cut(value, PRESENT_KEEP.get(key, 160))
@@ -454,6 +480,7 @@ def _squeeze_present(pack):
 
 def _squeeze_minor(pack):
     pack.pop("echo", None)
+    pack.pop("scene_review", None)
     if pack.get("fences"):
         pack["fences"] = [_cut(f, 300) if isinstance(f, str) else f for f in pack["fences"][:2]]
     if pack.get("due"):

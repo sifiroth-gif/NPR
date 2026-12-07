@@ -45,7 +45,9 @@ def project(packet, records):
     """
     result = copy.deepcopy(packet)
     if packet.get("fold_errors") or packet.get("state_errors"):
-        for field in ("dice", "chakra", "must", "must_ids", "turn_file", "scene_context", "state_sources", "medical", "must_pending", "news_id", "present", "confirmed_current_facts"):
+        for field in ("dice", "chakra", "must", "must_ids", "turn_file", "scene_context", "state_sources",
+                      "medical", "must_pending", "news_id", "news_offer", "scene_review", "present",
+                      "confirmed_current_facts"):
             result.pop(field, None)
         if result.get("capabilities"):
             result["capabilities"].pop("scene_hint", None)
@@ -169,7 +171,8 @@ def project(packet, records):
     result.pop("dice", None)
     result.pop("cognition", None)  # actor-specific draw and topic state are stale
     result.pop("chakra", None)
-    for key in ("fight", "due", "checks", "prose", "echo", "recall", "must", "must_ids", "must_pending", "news_id", "fences", "source_review"):
+    for key in ("fight", "due", "checks", "prose", "echo", "recall", "must", "must_ids", "must_pending",
+                "news_id", "news_offer", "scene_review", "fences", "source_review"):
         result.pop(key, None)
     # Keep offscreen world facts, not their presumed delivery. Actor summaries
     # are stale until the fold's knowledge and presence calculations complete.
