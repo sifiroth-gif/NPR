@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.162",
+  "cursor": "s32.text.163",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -669,7 +669,8 @@
     "ayame_morita_iv": {
       "aliases": [
         "ayame morita iv",
-        "Аямэ Морита"
+        "Аямэ Морита",
+        "ayame_morita_iv"
       ],
       "facts": [],
       "id": "ayame_morita_iv",
@@ -708,12 +709,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.144",
+          "seen": "s32.text.163",
           "state": "Сопровождает Такаду в IV, записала просьбу о занятиях."
         }
       ],
       "sources": [
-        "recovery/cast/ayame_morita_iv.json"
+        "recovery/cast/ayame_morita_iv.json",
+        "s32.text.163"
       ]
     },
     "baki": {
@@ -883,20 +885,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.162:0": {
+    "canon:s32.text.163:0": {
       "aliases": [
-        "canon:s32.text.162:0",
-        "s32.text.162: Нарасаки записал свидетельство об уходе Сигё в круговорот и личной просьбе забрать меч; хочет обратиться к капитану VII, не получил полномочий или самого меча. Меч хр"
+        "canon:s32.text.163:0",
+        "s32.text.163: по заявке игрока сжат 70-минутный переход с обедом и прогулкой; цена новой местной трапезы 600 иен, остаток 98500 иен из 99100, чакра 214.78/600 с учётом обычной реге"
       ],
       "facts": [],
-      "id": "canon:s32.text.162:0",
+      "id": "canon:s32.text.163:0",
       "kind": "canon",
-      "label": "s32.text.162: Нарасаки записал свидетельство об уходе Сигё в круговорот и личной просьбе забрать меч; хочет обратиться к капитану VII, не получил полномочий или самого меча. Меч хр",
+      "label": "s32.text.163: по заявке игрока сжат 70-минутный переход с обедом и прогулкой; цена новой местной трапезы 600 иен, остаток 98500 иен из 99100, чакра 214.78/600 с учётом обычной реге",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.162"
+        "s32.text.163"
       ]
     },
     "captive_guard": {
@@ -5191,8 +5193,7 @@
     "kenichi_narasaki_vii": {
       "aliases": [
         "kenichi narasaki vii",
-        "Кэнъити Нарасаки",
-        "kenichi_narasaki_vii"
+        "Кэнъити Нарасаки"
       ],
       "facts": [],
       "id": "kenichi_narasaki_vii",
@@ -5229,8 +5230,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kenichi_narasaki_vii.json",
-        "s32.text.162"
+        "recovery/cast/kenichi_narasaki_vii.json"
       ]
     },
     "khaguro": {
@@ -25603,10 +25603,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.162",
         "s32.text.159",
         "s32.text.160",
-        "s32.text.161"
+        "s32.text.161",
+        "s32.text.162"
       ]
     },
     "place:cbcc4c0310b5faa9": {
@@ -26179,6 +26179,25 @@
       "projections": [],
       "sources": [
         "s23.text.068"
+      ]
+    },
+    "place:d21075112f16edbf": {
+      "aliases": [
+        "place:d21075112f16edbf",
+        "Общество душ, Сейрейтей, общедоступные торговые ряды",
+        "Общество душ",
+        "Сейрейтей",
+        "общедоступные торговые ряды"
+      ],
+      "facts": [],
+      "id": "place:d21075112f16edbf",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, общедоступные торговые ряды",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.163"
       ]
     },
     "place:d2308d8cf5793c59": {
@@ -34131,7 +34150,8 @@
     "takada_s32": {
       "aliases": [
         "takada s32",
-        "Такада"
+        "Такада",
+        "takada_s32"
       ],
       "facts": [],
       "id": "takada_s32",
@@ -34170,12 +34190,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.129",
+          "seen": "s32.text.163",
           "state": "Узнал голос Хасэгавы и спросил о нём, перевезён в IV для наблюдения; ориентировка и память полностью не восстановлены."
         }
       ],
       "sources": [
-        "recovery/cast/takada_s32.json"
+        "recovery/cast/takada_s32.json",
+        "s32.text.163"
       ]
     },
     "takagi_ren": {
@@ -35392,13 +35413,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.162",
+          "seen": "s32.text.163",
           "state": "Уходит в XII с возвращённым образцом №17, доложила о пропаже второго контейнера и запросила поиск."
         }
       ],
       "sources": [
         "recovery/cast/xii_specimen_keeper_s32.json",
-        "s32.text.162"
+        "s32.text.163"
       ]
     },
     "yamamoto": {
@@ -36150,5 +36171,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3536
+  "source_turns_indexed": 3537
 }
