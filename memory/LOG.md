@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s33.text.043: Тика Сихоин (`npc/tika_shihoin`)
 - s33.text.042: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s33.text.041: Тика Сихоин (`npc/tika_shihoin`)
 - s33.text.040: Тика Сихоин (`npc/tika_shihoin`), вещь `tika_shihoin_zanpakuto`, поправки игрока: 1
@@ -60,4 +61,3 @@
 - s32.text.161: Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), поправки игрока: 1
 - s32.text.160: Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), поправки игрока: 1
 - s32.text.159: поправки игрока: 1
-- s32.text.158: Наблюдатель с белыми повязками (`npc/ii_observer_s32`), поправки игрока: 1
