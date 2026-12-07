@@ -189,7 +189,7 @@ class SensoryPriorityTest(unittest.TestCase):
         self.assertEqual(preflight.sensory_review_notes(t), [])
 
     def test_post_rebirth_resting_skin_needs_no_pattern(self):
-        t = self.scene("Шики снял перчатки. Сэйна посмотрела на его обычную кожу.")
+        t = self.scene("Шики снял перчатки. Сэйна опустила взгляд на его обычную кожу.")
         t["id"] = "s33.text.011"
         self.assertEqual(preflight.sensory_review_notes(t), [])
 
