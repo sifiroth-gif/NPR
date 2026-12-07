@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.042",
+  "cursor": "s34.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,6 +883,22 @@
         "s31.text.037"
       ]
     },
+    "canon:s34.text.043:0": {
+      "aliases": [
+        "canon:s34.text.043:0",
+        "s34.text.043: ошибочный перенос присутствия Гэнды (XI) в сцену III не подтверждён повествованием; безымянный синигами не Гэнда."
+      ],
+      "facts": [],
+      "id": "canon:s34.text.043:0",
+      "kind": "canon",
+      "label": "s34.text.043: ошибочный перенос присутствия Гэнды (XI) в сцену III не подтверждён повествованием; безымянный синигами не Гэнда.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.043"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1248,26 +1264,18 @@
     "clock:third_training_medics": {
       "aliases": [
         "clock:third training medics",
-        "Прибытие вызванной медицинской бригады к Хаяси",
-        "third_training_medics",
-        "third training medics"
+        "third training medics",
+        "third_training_medics"
       ],
       "facts": [],
       "id": "clock:third_training_medics",
       "kind": "clock",
-      "label": "Прибытие вызванной медицинской бригады к Хаяси",
+      "label": "third training medics",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-01T22:13:08",
-          "owner": "IV отряд",
-          "what": "Прибытие вызванной медицинской бригады к Хаяси"
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s34.text.042"
+        "s34.text.043"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -3348,13 +3356,14 @@
     "hayashi_iii": {
       "aliases": [
         "hayashi iii",
-        "Хаяси"
+        "Хаяси",
+        "hayashi_iii"
       ],
       "facts": [],
       "id": "hayashi_iii",
       "kind": "npc",
       "label": "Хаяси",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-03-30T14:13:20",
@@ -3362,13 +3371,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.024"
-        },
-        {
-          "at": "0023-03-30T20:33:20",
-          "excerpt": "один красный кленовый лист. У комнаты отдыха капитан остановилась. **Исанэ Котэцу:** — Я сообщу вам о состоянии Хаяси, когда сможем проверить его руку. Она немного помедлила. **Исанэ Котэцу:** — И, Мугами-сан… занятия мы можем отложить на любое удобное вам вре",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.085"
         },
         {
           "at": "0023-03-30T22:16:20",
@@ -3383,18 +3385,25 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.042"
+        },
+        {
+          "at": "0023-04-01T22:13:08",
+          "excerpt": ". Сангэнган позволял различить остаточное воздействие чужого рэйрёку. Вдоль нескольких духовных путей Хаяси возникли участки дезорганизации, из-за которых даже неповреждённые механически ткани постепенно теряли структурную целостность. Чёрная медицинская чакра",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.043"
         }
       ],
       "projections": [
         {
           "role": "Синигами III отряда",
-          "seen": "s34.text.042",
-          "state": "Ранен на тренировке, кровотечение и рассеивание духовной материи, сознание сохранено. Кивком согласился на осмотр Шики."
+          "seen": "s34.text.043",
+          "state": "Кровотечение остановлено, дыхание улучшено, рассеивание замедлено; остаточная кровопотеря и повреждение. Принят бригадой IV."
         }
       ],
       "sources": [
         "recovery/cast/hayashi_iii.json",
-        "s34.text.042"
+        "s34.text.043"
       ]
     },
     "hayashi_iv": {
@@ -3406,7 +3415,7 @@
       "id": "hayashi_iv",
       "kind": "npc",
       "label": "Хаяси",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-03-30T14:13:20",
@@ -3414,13 +3423,6 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.024"
-        },
-        {
-          "at": "0023-03-30T20:33:20",
-          "excerpt": "один красный кленовый лист. У комнаты отдыха капитан остановилась. **Исанэ Котэцу:** — Я сообщу вам о состоянии Хаяси, когда сможем проверить его руку. Она немного помедлила. **Исанэ Котэцу:** — И, Мугами-сан… занятия мы можем отложить на любое удобное вам вре",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.085"
         },
         {
           "at": "0023-03-30T22:16:20",
@@ -3435,6 +3437,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.042"
+        },
+        {
+          "at": "0023-04-01T22:13:08",
+          "excerpt": ". Сангэнган позволял различить остаточное воздействие чужого рэйрёку. Вдоль нескольких духовных путей Хаяси возникли участки дезорганизации, из-за которых даже неповреждённые механически ткани постепенно теряли структурную целостность. Чёрная медицинская чакра",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.043"
         }
       ],
       "projections": [
@@ -4542,7 +4551,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4550,13 +4559,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T21:43:08",
-          "excerpt": "Идзухара:** — Я уже забыл лицо своей матери. Он произнёс это совершенно буднично. Затем попытался рассмотреть Касанэ в руках Шики, но очертания его глаз уже начали исчезать. Последние избыточные скопления рэйрёку отделились от целостной основы души. Фигура кап",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.038"
         },
         {
           "at": "0023-04-01T21:45:08",
@@ -4571,6 +4573,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.040"
+        },
+        {
+          "at": "0023-04-01T22:13:08",
+          "excerpt": "round=\"surface-tertiary\" radius=\"full\"> <box height={7} width=\"21.89%\" background=\"#d97706\" radius=\"full\"/> </box> <caption>Хаяси стабилизирован и передан медикам. Касанэ при Шики.</caption> </card> **Ход Шики.** Шики осмотрел и стабилизировал Хаяси, передал п",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.043"
         }
       ],
       "projections": [
@@ -5706,6 +5715,42 @@
       ],
       "sources": [
         "recovery/cast/killer_b.json"
+      ]
+    },
+    "kira": {
+      "aliases": [
+        "kira",
+        "Идзуру Кира"
+      ],
+      "facts": [],
+      "id": "kira",
+      "kind": "npc",
+      "label": "Идзуру Кира",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-01T22:13:08",
+          "excerpt": "тистичной манерой поведения и выразительными чертами лица. </box> </row> <row align=start> <AsyncImage query=\"Bleach Izuru Kira lieutenant blond hair black shihakusho\" aspectRatio=\"3:4\" maxWidth=\"104px\"/> <box gap=1> **Идзуру Кира** Лейтенант Третьего отряда. ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.043"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Лейтенант III (текущая рабочая реконструкция)",
+          "seen": "s34.text.043",
+          "state": "Докладывает капитану об инциденте."
+        },
+        {
+          "role": "Лейтенант III (текущая рабочая реконструкция)",
+          "state": "Докладывает капитану об инциденте."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kira.json",
+        "recovery/HOT.json",
+        "s34.text.043"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -20475,6 +20520,25 @@
         "s09.text.007"
       ]
     },
+    "place:81ce427f2655039a": {
+      "aliases": [
+        "place:81ce427f2655039a",
+        "Общество душ, Сейрейтей, административный корпус III отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "административный корпус III отряда"
+      ],
+      "facts": [],
+      "id": "place:81ce427f2655039a",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, административный корпус III отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.043"
+      ]
+    },
     "place:822ab51113d79e5b": {
       "aliases": [
         "place:822ab51113d79e5b",
@@ -21210,8 +21274,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.042",
-        "s34.text.041"
+        "s34.text.041",
+        "s34.text.042"
       ]
     },
     "place:8daf055d1d1b2491": {
@@ -31805,6 +31869,42 @@
         "recovery/cast/root_wayhouse_liaison.json"
       ]
     },
+    "rose": {
+      "aliases": [
+        "rose",
+        "Родзюро Оторибаси (Роуз)"
+      ],
+      "facts": [],
+      "id": "rose",
+      "kind": "npc",
+      "label": "Родзюро Оторибаси (Роуз)",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-01T22:13:08",
+          "excerpt": "в госпиталь. *** ### Административный корпус <row align=start> <AsyncImage query=\"Bleach Rojuro Otoribashi Rose captain portrait long blond hair\" aspectRatio=\"3:4\" maxWidth=\"104px\"/> <box gap=1> **Родзюро Оторибаси — Роуз** Капитан Третьего отряда. Высокий муж",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.043"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Капитан III (текущая рабочая реконструкция)",
+          "seen": "s34.text.043",
+          "state": "Отменил вечерние занятия, велел наблюдать Сэки, принял Шики."
+        },
+        {
+          "role": "Капитан III (текущая рабочая реконструкция)",
+          "state": "Отменил вечерние занятия, велел наблюдать Сэки, принял Шики."
+        }
+      ],
+      "sources": [
+        "recovery/cast/rose.json",
+        "recovery/HOT.json",
+        "s34.text.043"
+      ]
+    },
     "rukia": {
       "aliases": [
         "rukia",
@@ -33642,15 +33742,10 @@
           "role": "по подписи в сцене",
           "seen": "s34.text.042",
           "state": "Остался в XI после тренировки."
-        },
-        {
-          "role": "по подписи в сцене",
-          "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json",
-        "recovery/HOT.json"
+        "recovery/cast/shirokoplechiy_sinigami.json"
       ]
     },
     "shizune": {
@@ -37024,5 +37119,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3644
+  "source_turns_indexed": 3645
 }
