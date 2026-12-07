@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s33.text.045: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
 - s33.text.044: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s33.text.043: Тика Сихоин (`npc/tika_shihoin`)
 - s33.text.042: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s32.text.163: Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
 - s32.text.162: Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
 - s32.text.161: Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), поправки игрока: 1
-- s32.text.160: Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), поправки игрока: 1
