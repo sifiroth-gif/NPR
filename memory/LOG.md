@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.002: Кагэцу Арата (`npc/arata`), вещь `sumi_sword`, вещь `shiki_new_outfit_first_s24`, вещь `shiki_civilian_outfit_s35`, вещь `shiki_carried_gear_s35`
 - s35.text.001: Кагэцу Арата (`npc/arata`)
 - s34.text.108: Кагэцу Арата (`npc/arata`)
 - s34.text.107: Кагэцу Арата (`npc/arata`)
@@ -56,4 +57,3 @@
 - s34.text.053: Гин Ичимару (`npc/gin`)
 - s34.text.052: поправки игрока: 2
 - s34.text.051: Гин Ичимару (`npc/gin`)
-- s34.text.050: Гин Ичимару (`npc/gin`)

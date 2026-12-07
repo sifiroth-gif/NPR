@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s35.text.001`
+# Карта мира NPR · на ходе `s35.text.002`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -392,7 +392,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (242)
+## Вещи (244)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -574,7 +574,9 @@
 - `shiki_blank_plate_2_s19` · `items/shiki_blank_plate_2_s19`
 - `shiki_blood_sample_s24` · `items/shiki_blood_sample_s24`
 - `shiki_blood_vial` · `items/shiki_blood_vial`
+- `shiki_carried_gear_s35` · `items/shiki_carried_gear_s35`
 - `shiki_cigarette_pack` · `items/shiki_cigarette_pack`
+- `shiki_civilian_outfit_s35` · `items/shiki_civilian_outfit_s35`
 - `shiki_communication_receiver` · `items/shiki_communication_receiver`
 - `shiki_communicator_s28` · `items/shiki_communicator_s28`
 - `shiki_educational_library` · `items/shiki_educational_library`
