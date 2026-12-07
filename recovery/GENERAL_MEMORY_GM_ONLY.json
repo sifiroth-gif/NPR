@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.002",
+  "cursor": "s35.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 196,
+      "mention_count": 197,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T15:35:23",
-          "excerpt": "а и я совершенно ничего не знаю о культуре мира живых. Арата закрыл книжку с расписанием переходов. **Кагэцу Арата:** — Тогда начнём с Каракуры. Там есть знакомые, да и сам город довольно удобен для прогулок. Посмотрим, кого застанем. Он подозвал дежурного, пе",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.108"
         },
         {
           "at": "0023-04-02T15:38:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.002"
+        },
+        {
+          "at": "0023-04-02T15:58:23",
+          "excerpt": "очки, и отложил карандаш. **Кисукэ Урахара:** — Только не говорите, что вам опять понадобится операционная. **Кагэцу Арата:** — Обычный гигай. Мы собираемся пообедать. Урахара несколько мгновений смотрел на него совершенно серьёзно. Затем хлопнул ладонями по к",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.003"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.002",
-          "state": "Завершил краткое служебное распоряжение, готов выйти с Шики.",
+          "seen": "s35.text.003",
+          "state": "В обычном гигае в магазине Урахары, готов к прогулке.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Завершил краткое служебное распоряжение, готов выйти с Шики.",
+          "state": "В обычном гигае в магазине Урахары, готов к прогулке.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.002"
+        "s35.text.003"
       ]
     },
     "archive_custodian": {
@@ -1255,24 +1255,18 @@
     "clock:gigai_reserve_check": {
       "aliases": [
         "clock:gigai reserve check",
-        "Проверка запасов и подготовка дополнительных гигаев через Тэссая.",
+        "gigai reserve check",
         "gigai_reserve_check"
       ],
       "facts": [],
       "id": "clock:gigai_reserve_check",
       "kind": "clock",
-      "label": "Проверка запасов и подготовка дополнительных гигаев через Тэссая.",
+      "label": "gigai reserve check",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-02T15:00:00",
-          "owner": "urahara",
-          "what": "Проверка запасов и подготовка дополнительных гигаев через Тэссая."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s35.text.003"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -15826,7 +15820,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.002",
         "s32.text.091",
         "s32.text.092",
         "s32.text.093",
@@ -15844,7 +15837,8 @@
         "s34.text.106",
         "s34.text.107",
         "s34.text.108",
-        "s35.text.001"
+        "s35.text.001",
+        "s35.text.002"
       ]
     },
     "place:4c3c99a9c6c19173": {
@@ -21568,6 +21562,25 @@
       "projections": [],
       "sources": [
         "s10.text.048"
+      ]
+    },
+    "place:8c413d7bcdb2b5a9": {
+      "aliases": [
+        "place:8c413d7bcdb2b5a9",
+        "Мир живых, Каракура, магазин Урахары",
+        "Мир живых",
+        "Каракура",
+        "магазин Урахары"
+      ],
+      "facts": [],
+      "id": "place:8c413d7bcdb2b5a9",
+      "kind": "place",
+      "label": "Мир живых, Каракура, магазин Урахары",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.003"
       ]
     },
     "place:8c4b2efb4e7b75d3": {
@@ -36339,7 +36352,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36347,13 +36360,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T10:23:23",
-          "excerpt": "ы, и полез в шкаф с хозяйственными принадлежностями. Урахара приподнял край полосатой панамы и усмехнулся. **Кисукэ Урахара:** — Вот уж чего нельзя сказать о вашей одежде: она явно не обладает вашими способностями. Он отключил прибор от принимающего контура и ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.086"
         },
         {
           "at": "0023-04-02T10:32:23",
@@ -36368,17 +36374,29 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.089"
+        },
+        {
+          "at": "0023-04-02T15:58:23",
+          "excerpt": "азад. Он пересчитывал содержимое, вычеркивая позиции в списке. Подняв голову, он увидел двух посетителей. **Кисукэ Урахара:** — О, капитан Кагэцу. А Мугами-сан, я смотрю, сегодня без своего устрашающего гардероба. Он прищурился, заметив очки, и отложил каранда",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.089",
-          "state": "По пути в IV, передал помощнику поручение Тэссаю проверить материалы и подготовить место для дополнительных особых гигаев.",
+          "seen": "s35.text.003",
+          "state": "В магазине Каракуры, проверяет перечень материалов для особых гигаев; часть материалов нужно заказать.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "В магазине Каракуры, проверяет перечень материалов для особых гигаев; часть материалов нужно заказать."
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json"
+        "recovery/cast/urahara.json",
+        "recovery/HOT.json",
+        "s35.text.003"
       ]
     },
     "utsuro": {
@@ -37677,15 +37695,8 @@
       "status": "projected",
       "to": "tika_shihoin",
       "type": "owned_by"
-    },
-    {
-      "from": "clock:gigai_reserve_check",
-      "source": "recovery/GM_ONLY.json",
-      "status": "projected",
-      "to": "urahara",
-      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3707
+  "source_turns_indexed": 3708
 }

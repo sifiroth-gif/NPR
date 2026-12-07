@@ -397,6 +397,7 @@
 - Медицинский читальный зал · `places/meditsinskiy-chitalnyy-zal` · 1 ход(ов), s01–s01
 - Медицинский тренировочный зал · `places/meditsinskiy-trenirovochnyy-zal` · 1 ход(ов), s01–s01
 - Медицинский учебный кабинет · `places/meditsinskiy-uchebnyy-kabinet` · 1 ход(ов), s01–s01
+- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 1 ход(ов), s35–s35
 - Неизвестное подземное сооружение, Диагностический шлюз Седьмой палаты · `places/neizvestnoe-podzemnoe-sooruzhenie-diagnosticheskiy-shlyuz-se` · 1 ход(ов), s03–s03
 - Неизвестное подземное сооружение, Внешний приёмный предел · `places/neizvestnoe-podzemnoe-sooruzhenie-vneshniy-priemnyy-predel` · 1 ход(ов), s03–s03
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08
