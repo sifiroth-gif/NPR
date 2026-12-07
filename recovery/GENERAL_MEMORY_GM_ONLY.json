@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.151",
+  "cursor": "s32.text.153",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -510,15 +510,14 @@
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.151",
+          "seen": "s32.text.152",
           "state": "Попрощался с Шики и покинул кабинет, намерен вернуться домой; план утренней проверки поста и согласования ужина сохраняется.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s32.text.151"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -882,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s32.text.151:0": {
-      "aliases": [
-        "canon:s32.text.151:0",
-        "s32.text.151: игрок заявляет отработку «заряд грязевого дракона»; интерпретировано как Дотон: Дорюдан. TECHNIQUES.md не фиксирует прежнее освоение Дорюдана, s16.049 подтверждает До"
-      ],
-      "facts": [],
-      "id": "canon:s32.text.151:0",
-      "kind": "canon",
-      "label": "s32.text.151: игрок заявляет отработку «заряд грязевого дракона»; интерпретировано как Дотон: Дорюдан. TECHNIQUES.md не фиксирует прежнее освоение Дорюдана, s16.049 подтверждает До",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s32.text.151"
       ]
     },
     "captive_guard": {
@@ -6664,13 +6647,12 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.151",
+          "seen": "s32.text.152",
           "state": "Принял дзанпакто Сигё, распорядился известить VII, унёс меч в административный корпус I."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json",
-        "s32.text.151"
+        "recovery/cast/kyoraku.json"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -22318,9 +22300,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.151",
+        "s32.text.153",
         "s32.text.149",
-        "s32.text.150"
+        "s32.text.150",
+        "s32.text.151",
+        "s32.text.152"
       ]
     },
     "place:a4ada34e0fa5356d": {
@@ -36056,5 +36040,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3526
+  "source_turns_indexed": 3527
 }
