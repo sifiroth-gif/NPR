@@ -1,4 +1,4 @@
-# Кагэцу Арата · разговоры с Шики (190 ходов)
+# Кагэцу Арата · разговоры с Шики (193 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -7,4 +7,4 @@
 - s31: 41 ходов, s31.text.001–s31.text.056 → `memory/npc/arata.talk.s31.md`
 - s32: 59 ходов, s32.text.001–s32.text.175 → `memory/npc/arata.talk.s32.md`
 - s33: 34 ходов, s33.text.001–s33.text.057 → `memory/npc/arata.talk.s33.md`
-- s34: 2 ходов, s34.text.027–s34.text.028 → `memory/npc/arata.talk.s34.md`
+- s34: 5 ходов, s34.text.027–s34.text.108 → `memory/npc/arata.talk.s34.md`

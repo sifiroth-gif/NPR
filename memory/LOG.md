@@ -2,6 +2,11 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.108: Кагэцу Арата (`npc/arata`)
+- s34.text.107: Кагэцу Арата (`npc/arata`)
+- s34.text.106: Кагэцу Арата (`npc/arata`)
+- s34.text.104: Тика Сихоин (`npc/tika_shihoin`)
+- s34.text.103: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.102: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.101: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.100: Тика Сихоин (`npc/tika_shihoin`)
@@ -52,9 +57,3 @@
 - s34.text.051: Гин Ичимару (`npc/gin`)
 - s34.text.050: Гин Ичимару (`npc/gin`)
 - s34.text.049: Гин Ичимару (`npc/gin`), поправки игрока: 2
-- s34.text.048: Гин Ичимару (`npc/gin`)
-- s34.text.047: Гин Ичимару (`npc/gin`)
-- s34.text.046: Гин Ичимару (`npc/gin`), поправки игрока: 1
-- s34.text.045: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`
-- s34.text.044: Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), вещь `izuhara_kasane`, поправки игрока: 1
-- s34.text.043: Хаяси (`npc/hayashi_iii`), Родзюро Оторибаси (Роуз) (`npc/rose`), Идзуру Кира (`npc/kira`), поправки игрока: 1
