@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.165",
+  "cursor": "s32.text.166",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.165:0": {
+    "canon:s32.text.166:0": {
       "aliases": [
-        "canon:s32.text.165:0",
-        "s32.text.165: Шики получил и прочитал пакет I с наблюдениями поста и приложением XII; пять освобождённых связей не восстановились, десять сохраняются, новых прорывов после последне"
+        "canon:s32.text.166:0",
+        "s32.text.166: письмо Исанэ, полученное .149, вскрыто впервые. Содержание соответствует её запросам .084 и .129, курьеру .147–148: завтра 9 ноября 2015, 09:00, главный вход IV. Перв"
       ],
       "facts": [],
-      "id": "canon:s32.text.165:0",
+      "id": "canon:s32.text.166:0",
       "kind": "canon",
-      "label": "s32.text.165: Шики получил и прочитал пакет I с наблюдениями поста и приложением XII; пять освобождённых связей не восстановились, десять сохраняются, новых прорывов после последне",
+      "label": "s32.text.166: письмо Исанэ, полученное .149, вскрыто впервые. Содержание соответствует её запросам .084 и .129, курьеру .147–148: завтра 9 ноября 2015, 09:00, главный вход IV. Перв",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.165"
+        "s32.text.166"
       ]
     },
     "captive_guard": {
@@ -3991,7 +3991,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -3999,13 +3999,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-30T20:58:20",
-          "excerpt": "пойду прогуляюсь, хочу посмотреть на ваш город. Попытаюсь найти Тринадцатый отряд. Не подсказывайте. **Исанэ Котэцу:** — Даже если вы случайно окажетесь за пределами Сейрейтея? Она негромко рассмеялась и приняла ключ от комнаты. **Исанэ Котэцу:** — Хорошо. При",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.086"
         },
         {
           "at": "0023-03-30T22:15:20",
@@ -4020,6 +4013,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.097"
+        },
+        {
+          "at": "0023-03-31T18:15:12",
+          "excerpt": "ны. Продолжительность и содержание последующих занятий предлагаю определить вместе с Вами.* *С уважением, Исанэ Котэцу.* В конверте находился ещё небольшой лист с указанием места встречи. Он повторял сведения, которые утром передал курьер, и не содержал дополн",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.166"
         }
       ],
       "projections": [
@@ -4034,6 +4034,28 @@
       ],
       "sources": [
         "recovery/cast/isane.json"
+      ]
+    },
+    "isane_lesson_letter_s32": {
+      "aliases": [
+        "isane lesson letter s32",
+        "Письмо Исанэ о занятиях"
+      ],
+      "facts": [],
+      "id": "isane_lesson_letter_s32",
+      "kind": "item",
+      "label": "Письмо Исанэ о занятиях",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s32.text.166",
+          "turn": "s32.text.166"
+        }
+      ],
+      "sources": [
+        "s32.text.166"
       ]
     },
     "itachi": {
@@ -5213,8 +5235,7 @@
     "kenichi_narasaki_vii": {
       "aliases": [
         "kenichi narasaki vii",
-        "Кэнъити Нарасаки",
-        "kenichi_narasaki_vii"
+        "Кэнъити Нарасаки"
       ],
       "facts": [],
       "id": "kenichi_narasaki_vii",
@@ -5251,8 +5272,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kenichi_narasaki_vii.json",
-        "s32.text.165"
+        "recovery/cast/kenichi_narasaki_vii.json"
       ]
     },
     "khaguro": {
@@ -6751,12 +6771,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.164",
+          "seen": "s32.text.166",
           "state": "Принял дзанпакто Сигё, распорядился известить VII, унёс меч в административный корпус I."
         }
       ],
       "sources": [
-        "recovery/cast/kyoraku.json"
+        "recovery/cast/kyoraku.json",
+        "s32.text.166"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -14569,8 +14590,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.165",
-        "s32.text.164"
+        "s32.text.164",
+        "s32.text.165"
       ]
     },
     "place:45979f995b7a036c": {
@@ -26850,6 +26871,26 @@
         "s06.text.043"
       ]
     },
+    "place:dac1fe29375ed5e2": {
+      "aliases": [
+        "place:dac1fe29375ed5e2",
+        "Общество душ, Сейрейтей, XIII отряд, гостевой дом Шики",
+        "Общество душ",
+        "Сейрейтей",
+        "XIII отряд",
+        "гостевой дом Шики"
+      ],
+      "facts": [],
+      "id": "place:dac1fe29375ed5e2",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, XIII отряд, гостевой дом Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.166"
+      ]
+    },
     "place:db6aa1008738b224": {
       "aliases": [
         "place:db6aa1008738b224",
@@ -31249,8 +31290,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/rukia.json",
-        "s32.text.165"
+        "recovery/cast/rukia.json"
       ]
     },
     "rybak": {
@@ -36215,8 +36255,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "isane_lesson_letter_s32",
+      "source": "s32.text.166",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3539
+  "source_turns_indexed": 3540
 }
