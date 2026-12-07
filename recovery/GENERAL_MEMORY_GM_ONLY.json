@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.004",
+  "cursor": "s33.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 158,
+      "mention_count": 159,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:10:20",
-          "excerpt": "х торфа, обожжённой древесины и спирта. Он достал три невысоких стакана, но наполнил пока только два. **Кагэцу Арата:** — Сюнсуй, предупреждаю: это последняя бутылка. **Сюнсуй Кёраку:** — Какое трагическое совпадение. А я как раз располагаю свободным вечером. ",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.001"
         },
         {
           "at": "0023-04-01T00:10:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.004"
+        },
+        {
+          "at": "0023-04-01T00:14:20",
+          "excerpt": "Сой Фон задумчиво провела большим пальцем по краю чашки. **Сой Фон:** — Тогда это стоит проверить. **Кагэцу Арата:** — Хм. Шики, а что происходит с поглощённой энергией? Ты разрушаешь её структуру или присваиваешь саму энергию? Арата поставил стакан и поднял у",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.005"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.004",
+          "seen": "s33.text.005",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s33.text.004"
+        "s33.text.005"
       ]
     },
     "archive_custodian": {
@@ -888,22 +888,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s33.text.004:0": {
-      "aliases": [
-        "canon:s33.text.004:0",
-        "s33.text.004: повторено частичное ослабление устойчивости к алкоголю по s32.092–094, не полный выход из режима. Налит виски без глотка. Доклад II установлен в этой сцене по наблюда"
-      ],
-      "facts": [],
-      "id": "canon:s33.text.004:0",
-      "kind": "canon",
-      "label": "s33.text.004: повторено частичное ослабление устойчивости к алкоголю по s32.092–094, не полный выход из режима. Налит виски без глотка. Доклад II установлен в этой сцене по наблюда",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s33.text.004"
       ]
     },
     "captive_guard": {
@@ -6778,7 +6762,7 @@
       ],
       "projections": [
         {
-          "seen": "s33.text.004",
+          "seen": "s33.text.005",
           "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
         },
         {
@@ -6788,7 +6772,7 @@
       "sources": [
         "recovery/cast/kyoraku.json",
         "recovery/HOT.json",
-        "s33.text.004"
+        "s33.text.005"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -11728,7 +11712,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.004",
+        "s33.text.005",
         "s32.text.167",
         "s32.text.168",
         "s32.text.169",
@@ -11739,7 +11723,8 @@
         "s32.text.174",
         "s32.text.175",
         "s33.text.001",
-        "s33.text.003"
+        "s33.text.003",
+        "s33.text.004"
       ]
     },
     "place:1f89f4b911373863": {
@@ -33472,7 +33457,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 87,
+      "mention_count": 88,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33480,13 +33465,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:10:20",
-          "excerpt": "Сессия XXXIII <caption>8 ноября 2015 года · 19:50–19:51</caption> ### Сейрейтей. Дом Кагэцу Араты и Сой Фон За воротами стихли шаги Рукии. Вечерний воздух постепенно охлаждал деревянные половицы в прихожей, тогда как в гостиной ещё сохранялось тепло приготовле",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.001"
         },
         {
           "at": "0023-04-01T00:10:20",
@@ -33501,13 +33479,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.004"
+        },
+        {
+          "at": "0023-04-01T00:14:20",
+          "excerpt": "Шики:** — Не знаю, сработает ли это на ваших техниках, но в целом да, могу поглощать и чужие техники. Сой Фон задумчиво провела большим пальцем по краю чашки. **Сой Фон:** — Тогда это стоит проверить. **Кагэцу Арата:** — Хм. Шики, а что происходит с поглощённо",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.005"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.004",
+          "seen": "s33.text.005",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33522,7 +33507,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s33.text.004"
+        "s33.text.005"
       ]
     },
     "sota": {
@@ -36314,5 +36299,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3552
+  "source_turns_indexed": 3553
 }
