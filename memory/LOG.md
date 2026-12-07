@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.098: Исанэ Котэцу (`npc/isane`), Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.097: Исанэ Котэцу (`npc/isane`)
 - s34.text.096: Лиза Ядомару (`npc/lisa_yadomaru`)
 - s34.text.095: Лиза Ядомару (`npc/lisa_yadomaru`)
@@ -56,4 +57,3 @@
 - s34.text.042: Хаяси (`npc/hayashi_iii`)
 - s34.text.041: поправки игрока: 1
 - s34.text.040: поправки игрока: 1
-- s34.text.038: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1
