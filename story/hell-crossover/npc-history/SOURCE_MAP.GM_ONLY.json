@@ -1,0 +1,598 @@
+{
+  "format": "BLEACH-GM-CAMPAIGN-SOURCE-MAP/1",
+  "scope": "GM reference; exact source locators establish neither a current fact nor character knowledge.",
+  "accepted_through": "III:S46",
+  "accepted_head": "v-03642c9edeb1772814aab427",
+  "canonical_release_commit": "308fb5b1ddcc647b8430ce53b7a2ae85b3ea6ad0",
+  "working_session_at_build": "III:S47",
+  "coordinates": "One-based inclusive. ACT:Lx–y uses original member lines. ACT:Snn:Lx–y for accepted journals uses that journal’s lines.",
+  "original_archive": {
+    "path": "sources/BLEACH_RPG_CANONICAL_S01-S38_3_ACTS.zip",
+    "sha256": "8503a565d8a3ab394412dadf924611decd641c24b16cbe00feba2f9dc4f1abda"
+  },
+  "original_acts": {
+    "I": {
+      "member": "BLEACH_RPG_АКТ_I_финальная_редакция_S01-S12.md",
+      "bytes": 9901055,
+      "lines": 231417,
+      "sha256": "c6ff9055a61f4aca18d7220a69444b6306df3174bb4a9939416e863b27b344dd"
+    },
+    "II": {
+      "member": "BLEACH_RPG_АКТ_II_финальная_редакция_S01-S09.md",
+      "bytes": 4332883,
+      "lines": 105896,
+      "sha256": "eea838be14eaedfa35da5ff8da59a8cb25aaf181f4e307fcb0214658f6106ea3"
+    },
+    "III": {
+      "member": "BLEACH_RPG_АКТ_III_чистый_S01-S38_исправленная_редакция_2026-11-06.md",
+      "bytes": 17054593,
+      "lines": 278692,
+      "sha256": "bb4ff9e29fd0c1eaf02cd81210eaa14b4610412737f5569ff0357ddfdc368fbc"
+    }
+  },
+  "history_index": {
+    "archive": "published/BLEACH_RPG_HISTORY_INDEX.zip",
+    "member": "HISTORY.sqlite",
+    "sqlite_sha256": "d9243d5972376da368f84809c025de5ae3256995bdd1c64df2a8079f3deed242",
+    "chunk_counts": {
+      "chunks": 9476,
+      "live_chunks": 747
+    }
+  },
+  "original_sessions": {
+    "I:S01": {
+      "act": "I",
+      "lines": [
+        3,
+        50525
+      ],
+      "lf_text_sha256": "6bd4f4ba0f25bbe585c2e2cab14eacc6302101f72b3ee86cecc879acf30a3a8e"
+    },
+    "I:S02": {
+      "act": "I",
+      "lines": [
+        50526,
+        57509
+      ],
+      "lf_text_sha256": "88b5e97849a64da22624cfa7a4ede6ee4926be2e3af10e9c60b56256236cf439"
+    },
+    "I:S03": {
+      "act": "I",
+      "lines": [
+        57510,
+        73737
+      ],
+      "lf_text_sha256": "7f7f3c5723677adda40805a276ac618a4ec35d9ecc58cd90cec6b40bdc161de2"
+    },
+    "I:S04": {
+      "act": "I",
+      "lines": [
+        73738,
+        84998
+      ],
+      "lf_text_sha256": "59a0f5c2ba9b75033ed27938b327293fb89080ac735f05b48e0b72072b427fd8"
+    },
+    "I:S05": {
+      "act": "I",
+      "lines": [
+        84999,
+        111299
+      ],
+      "lf_text_sha256": "2021cce5c87ba20036875e171147d11f1bd5eb15bdb9fc529f9a444f45ff1e70"
+    },
+    "I:S06": {
+      "act": "I",
+      "lines": [
+        111300,
+        129494
+      ],
+      "lf_text_sha256": "347182efd6fb4fad2b186510d50d79cfca72388ecf879904571f08c4abb01537"
+    },
+    "I:S07": {
+      "act": "I",
+      "lines": [
+        129495,
+        141793
+      ],
+      "lf_text_sha256": "ace4b648fe10809cffeb55774c0dc24622fd6f3cd91d9f993d43e36f3f635f73"
+    },
+    "I:S08": {
+      "act": "I",
+      "lines": [
+        141794,
+        158254
+      ],
+      "lf_text_sha256": "d3b5fa78b9c4983d521e8f54976c3b74557931779fa4867d4a3dfc1f2972b06a"
+    },
+    "I:S09": {
+      "act": "I",
+      "lines": [
+        158255,
+        183199
+      ],
+      "lf_text_sha256": "cd1a7d01fbb610022cc2946c2730acfe5ac0d831851d9ec48e7004d3fda8d23d"
+    },
+    "I:S10": {
+      "act": "I",
+      "lines": [
+        183200,
+        193135
+      ],
+      "lf_text_sha256": "564185addaf18d6dfd37da59f069da060cc45a6fd89a3cb1fd94e29367c02527"
+    },
+    "I:S11": {
+      "act": "I",
+      "lines": [
+        193136,
+        208142
+      ],
+      "lf_text_sha256": "da585f3eae66e6b0f9d82b4c6e934a922b6ff150f8b0af3c5650b9c5834bf821"
+    },
+    "I:S12": {
+      "act": "I",
+      "lines": [
+        208143,
+        231417
+      ],
+      "lf_text_sha256": "21348844cbaa888f310d07c76a8167108a880aef2dc1751b4181eaee782ead22"
+    },
+    "II:S01": {
+      "act": "II",
+      "lines": [
+        3,
+        9911
+      ],
+      "lf_text_sha256": "c3ed626ee971c767e7029d29b72d6b431889095a7a77a85bbdeae6f55a24763a"
+    },
+    "II:S02": {
+      "act": "II",
+      "lines": [
+        9912,
+        17244
+      ],
+      "lf_text_sha256": "1dbf0df0016bfc02136c695f58317115f5d2fa8965619885888b7f390d7d9934"
+    },
+    "II:S03": {
+      "act": "II",
+      "lines": [
+        17245,
+        26014
+      ],
+      "lf_text_sha256": "54e60913add1896ac3e40a896daf5804637ca4e18cd529c15fee31b382d9cf0b"
+    },
+    "II:S04": {
+      "act": "II",
+      "lines": [
+        26015,
+        44690
+      ],
+      "lf_text_sha256": "fbffaa12ee959298fb70b2721fa2b4fb2828c4a86ba41dbed2fb1b0b818b7e9a"
+    },
+    "II:S05": {
+      "act": "II",
+      "lines": [
+        44691,
+        50677
+      ],
+      "lf_text_sha256": "6a727c467ea33ca6fc0c5943d03e6e2d58e376bddcb65a641c0072d9d09062c5"
+    },
+    "II:S06": {
+      "act": "II",
+      "lines": [
+        50678,
+        61828
+      ],
+      "lf_text_sha256": "5a72587dc2de007b34efb8dbbdee9f4277d11749cf734dc2cfe68f1ebc78f315"
+    },
+    "II:S07": {
+      "act": "II",
+      "lines": [
+        61829,
+        75090
+      ],
+      "lf_text_sha256": "5b6d2847610516d92103937959f869b4c39be91913a510c4aee3b2e2ffe4bd8a"
+    },
+    "II:S08": {
+      "act": "II",
+      "lines": [
+        75091,
+        87242
+      ],
+      "lf_text_sha256": "97bd3680a86a4dd7fcf2391634517b83e3d3659224ff243e9a8db08d1c2ec4f9"
+    },
+    "II:S09": {
+      "act": "II",
+      "lines": [
+        87243,
+        105896
+      ],
+      "lf_text_sha256": "c4b39f5162cf32b33cd6bf825e9222d64266d8b845415c5cb67be9028c9dcead"
+    },
+    "III:S01": {
+      "act": "III",
+      "lines": [
+        3,
+        12051
+      ],
+      "lf_text_sha256": "9eab93b94f07bc12a4b04b7c0c444a6307c34b9d7699c04b656a71dda1b4496d"
+    },
+    "III:S02": {
+      "act": "III",
+      "lines": [
+        12052,
+        18596
+      ],
+      "lf_text_sha256": "2f4df7b02266ef1e46b273b78f4fd9b0bf039d98321a2833db20839b04f6476c"
+    },
+    "III:S03": {
+      "act": "III",
+      "lines": [
+        18597,
+        28455
+      ],
+      "lf_text_sha256": "722a008e41d594504e3d50ed6001818065ae49d540c5830a2bee95f7ead42073"
+    },
+    "III:S04": {
+      "act": "III",
+      "lines": [
+        28456,
+        33333
+      ],
+      "lf_text_sha256": "0b404aa66fe3d149fd37f3ea1c2aa17c2d5fe92adc1ecece2f90bf7eac5e5029"
+    },
+    "III:S05": {
+      "act": "III",
+      "lines": [
+        33334,
+        41685
+      ],
+      "lf_text_sha256": "ce68bcc507557c458824f5b53938ee810d7d5a4f8f879d6327ff23ab5e15270c"
+    },
+    "III:S06": {
+      "act": "III",
+      "lines": [
+        41686,
+        50263
+      ],
+      "lf_text_sha256": "970525d3b75770b3c3a735da0bb86be3ae9747f164ed4a402ccfb202aeb9a660"
+    },
+    "III:S07": {
+      "act": "III",
+      "lines": [
+        50264,
+        65735
+      ],
+      "lf_text_sha256": "06135fa492e0d9a56fbe5be32813a7707ad6fabc6296e57041cae9aacab1da7c"
+    },
+    "III:S08": {
+      "act": "III",
+      "lines": [
+        65736,
+        70456
+      ],
+      "lf_text_sha256": "357db5f7a6a129c78c7a08b81d48353dcf54613ff377d1bd970712597e4bd055"
+    },
+    "III:S09": {
+      "act": "III",
+      "lines": [
+        70457,
+        75610
+      ],
+      "lf_text_sha256": "4b182084a7d50de41609d0fbc16697a35cc686aef82bd3c4ee38a7f2d949ec4f"
+    },
+    "III:S10": {
+      "act": "III",
+      "lines": [
+        75611,
+        80336
+      ],
+      "lf_text_sha256": "23eb2d4f6b8f33305a3f89a6564fb1728158c913923912eabd913e3b358024fb"
+    },
+    "III:S11": {
+      "act": "III",
+      "lines": [
+        80337,
+        87580
+      ],
+      "lf_text_sha256": "c2443c15ea122dbe142f155d9c22d90efee4f9a6711b95a7e03e99135ff2b6f8"
+    },
+    "III:S12": {
+      "act": "III",
+      "lines": [
+        87581,
+        105876
+      ],
+      "lf_text_sha256": "f5f48ec433dc0f69e32f2402b238751ce629c82ec4080a9011289c4f578ebe0b"
+    },
+    "III:S13": {
+      "act": "III",
+      "lines": [
+        105877,
+        108104
+      ],
+      "lf_text_sha256": "df079f9fe1dc7d817a49f0890878ac94f47ebed4899206ea3938e6ec6359c423"
+    },
+    "III:S14": {
+      "act": "III",
+      "lines": [
+        108105,
+        113272
+      ],
+      "lf_text_sha256": "e0047f38d18651c149538f1499913994fd1795bb6618d23b3ca70b34e4720edf"
+    },
+    "III:S15": {
+      "act": "III",
+      "lines": [
+        113273,
+        116296
+      ],
+      "lf_text_sha256": "f5ae2b38ea136a80887438d24d83a45b62fa30e5c0a3f29612249dafc8f806cb"
+    },
+    "III:S16": {
+      "act": "III",
+      "lines": [
+        116297,
+        124668
+      ],
+      "lf_text_sha256": "67204ec97950676cda26ea13b8af117ebf38e6a510e6cf96fbd6f5fcb50c120f"
+    },
+    "III:S17": {
+      "act": "III",
+      "lines": [
+        124669,
+        134832
+      ],
+      "lf_text_sha256": "cb0a8bcc8adbd6e646cf01d5c3b8f67803a1879f5e6d4b783047b6e1ea8d872f"
+    },
+    "III:S18": {
+      "act": "III",
+      "lines": [
+        134833,
+        140502
+      ],
+      "lf_text_sha256": "7ddba1e66d0e4f358f90ffe149ea236ae88163f97a97b693e1d7e60801873644"
+    },
+    "III:S19": {
+      "act": "III",
+      "lines": [
+        140503,
+        147491
+      ],
+      "lf_text_sha256": "af65f254b5e0b6a98859319e9472ac0a82984ee1b3c8bb12b611fcf49c0b98aa"
+    },
+    "III:S20": {
+      "act": "III",
+      "lines": [
+        147492,
+        166428
+      ],
+      "lf_text_sha256": "e2ba816be0b939abf2751a34920c3ca104edbd157dd8cbbac1be15b1196a4c32"
+    },
+    "III:S21": {
+      "act": "III",
+      "lines": [
+        166429,
+        167583
+      ],
+      "lf_text_sha256": "fedb91b8bfac014d399787ebef2522bee96ef43345cd62238b1c9f971ee0f88c"
+    },
+    "III:S22": {
+      "act": "III",
+      "lines": [
+        167584,
+        174328
+      ],
+      "lf_text_sha256": "8847ccbf39aded25f6a243d53369d0393679623c62ad118db263b3d7984332b3"
+    },
+    "III:S23": {
+      "act": "III",
+      "lines": [
+        174329,
+        181060
+      ],
+      "lf_text_sha256": "41db389b719555a8bb737743d6132b0a1e10afca14f89546bea1e20f83c9c304"
+    },
+    "III:S24": {
+      "act": "III",
+      "lines": [
+        181061,
+        190761
+      ],
+      "lf_text_sha256": "ee507240cf5cb2b4437df727e7208c5384a90824dba03501a719547fec833d30"
+    },
+    "III:S25": {
+      "act": "III",
+      "lines": [
+        190762,
+        200359
+      ],
+      "lf_text_sha256": "26b06a0e29072e2f41b63dfd4ff3be30cdaacd9122aded72dfe41bd740057581"
+    },
+    "III:S26": {
+      "act": "III",
+      "lines": [
+        200360,
+        215795
+      ],
+      "lf_text_sha256": "5269851b4a9508ca89ed427a3db9754a714197b0bd2341f1af43de26d62b4549"
+    },
+    "III:S27": {
+      "act": "III",
+      "lines": [
+        215796,
+        229068
+      ],
+      "lf_text_sha256": "0f1851a0a64235c2654c683e23b6f8934a9ee72a3c75f12d3e304ee8444a268b"
+    },
+    "III:S28": {
+      "act": "III",
+      "lines": [
+        229069,
+        232917
+      ],
+      "lf_text_sha256": "ffbcf86a2e9b9733ab80fdfb143f6145234685d8eaea213529b2c572ec3f9e70"
+    },
+    "III:S29": {
+      "act": "III",
+      "lines": [
+        232918,
+        234654
+      ],
+      "lf_text_sha256": "022a09f2fce14466377670dffb27477caad08347fdd605050385fac42aeb9cc4"
+    },
+    "III:S30": {
+      "act": "III",
+      "lines": [
+        234655,
+        238022
+      ],
+      "lf_text_sha256": "5f08c4f2d8d1d65885b2a706cd522d7d1d7b6f549f80007f1e28c467c78d0692"
+    },
+    "III:S31": {
+      "act": "III",
+      "lines": [
+        238023,
+        245596
+      ],
+      "lf_text_sha256": "76074346d46579ffab87ca77f818ce2dc5869dbf855cd331b0738199eb8fb05b"
+    },
+    "III:S32": {
+      "act": "III",
+      "lines": [
+        245597,
+        252143
+      ],
+      "lf_text_sha256": "2b23973f9571464394a50faf43b58f70bd102a88a5e3f7ad97e61e7ddc20f28f"
+    },
+    "III:S33": {
+      "act": "III",
+      "lines": [
+        252144,
+        257840
+      ],
+      "lf_text_sha256": "b24c13f64fff4fe59448844f68be8b4b3c7bff6067a8cab6c191040e7553c8c6"
+    },
+    "III:S34": {
+      "act": "III",
+      "lines": [
+        257841,
+        260846
+      ],
+      "lf_text_sha256": "e528b5f5d3f6b21b264e9e9556bb0b8b525e20152a992d9b3e31ba2dd7d22bdd"
+    },
+    "III:S35": {
+      "act": "III",
+      "lines": [
+        260847,
+        266870
+      ],
+      "lf_text_sha256": "764fea28b8f69593edaac27a29a4435aae419b97706cc2b19332bd9a52468b9b"
+    },
+    "III:S36": {
+      "act": "III",
+      "lines": [
+        266871,
+        270637
+      ],
+      "lf_text_sha256": "c720e3ae6f66f3e52afc543741b51f31cd6fa7232eb7acc524b519edd5a1a5da"
+    },
+    "III:S37": {
+      "act": "III",
+      "lines": [
+        270638,
+        275841
+      ],
+      "lf_text_sha256": "a9d894121fdfb23ddac5aefba57ee11f1b4b1bc6025e11de9dff27fc7ba3340a"
+    },
+    "III:S38": {
+      "act": "III",
+      "lines": [
+        275842,
+        278692
+      ],
+      "lf_text_sha256": "09d1d7150c61749bb43b1dc0e4dc464c81743c0a178c57eb774b3be897e8bdcd"
+    }
+  },
+  "accepted_journals": {
+    "III:S39": {
+      "path": "accepted/III_S39_SOURCE_FRAGMENT.md",
+      "history_document": "BLEACH_RPG_Акт_III_S39_чистовой_фрагмент.md",
+      "lines": [
+        1,
+        2739
+      ],
+      "bytes": 181904,
+      "sha256": "05857371f4b2d8b8c4bbda734a47b5d6de80de8b0ec3b840fe41529aae38e284"
+    },
+    "III:S40": {
+      "path": "accepted/III_S40_SOURCE_FRAGMENT.md",
+      "history_document": "III_S40_CLEAN.md",
+      "lines": [
+        1,
+        6879
+      ],
+      "bytes": 461086,
+      "sha256": "b32a7e9d341435b7052c46f6e67f210d3aac684dcfff8b2b1a5344c667e2bb41"
+    },
+    "III:S41": {
+      "path": "accepted/III_S41_SOURCE_FRAGMENT.md",
+      "history_document": "III_S41_CLEAN.md",
+      "lines": [
+        1,
+        3165
+      ],
+      "bytes": 186709,
+      "sha256": "ca193f7041b42d341f4e443ba99e2743f293ef2502a7a28249c728ec853ad0a5"
+    },
+    "III:S42": {
+      "path": "accepted/III_S42_CLEAN.md",
+      "history_document": "III_S42_CLEAN.md",
+      "lines": [
+        1,
+        5178
+      ],
+      "bytes": 312541,
+      "sha256": "0c05769656db7043a48b84cb2cec1f3d2664eb95541bccc13b08254a9f1b43f8"
+    },
+    "III:S43": {
+      "path": "accepted/III_S43_CLEAN.md",
+      "history_document": "III_S43_CLEAN.md",
+      "lines": [
+        1,
+        5682
+      ],
+      "bytes": 319409,
+      "sha256": "afca63acba1e49223f0edb81a59e2e939f08345a5df3150643c74d87d9951d0b"
+    },
+    "III:S44": {
+      "path": "accepted/III_S44_CLEAN.md",
+      "history_document": "III_S44_CLEAN.md",
+      "lines": [
+        1,
+        2171
+      ],
+      "bytes": 136674,
+      "sha256": "1b8bc3308c17ac52a86e4f6145b3d540dcf4bf29dd299738e4d8b15b1e7a6aed"
+    },
+    "III:S45": {
+      "path": "accepted/III_S45_CLEAN.md",
+      "history_document": "III_S45_CLEAN.md",
+      "lines": [
+        1,
+        1442
+      ],
+      "bytes": 130823,
+      "sha256": "0c2f7f1143fa6b74a3eb3d6e6ff2a055fa59f1a287264bb45beb8f9f089d20ef"
+    },
+    "III:S46": {
+      "path": "accepted/III_S46_CLEAN.md",
+      "history_document": "III_S46_CLEAN.md",
+      "lines": [
+        1,
+        858
+      ],
+      "bytes": 70902,
+      "sha256": "bfba0f593a99c590a80ca2b78f88d1ca23425b4b9e633a8e73ca608cf5929d46"
+    }
+  }
+}
