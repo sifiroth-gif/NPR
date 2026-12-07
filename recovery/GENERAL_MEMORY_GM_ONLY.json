@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.045",
+  "cursor": "s34.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s34.text.046:0": {
+      "aliases": [
+        "canon:s34.text.046:0",
+        "s34.text.046: прямая поправка игрока — Гин Ичимару сейчас проживает на территории XIII отряда. Это не отменяет иных условий его режима без источника."
+      ],
+      "facts": [],
+      "id": "canon:s34.text.046:0",
+      "kind": "canon",
+      "label": "s34.text.046: прямая поправка игрока — Гин Ичимару сейчас проживает на территории XIII отряда. Это не отменяет иных условий его режима без источника.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.046"
       ]
     },
     "captive_guard": {
@@ -2919,6 +2935,40 @@
         "recovery/cast/genma.json"
       ]
     },
+    "gin": {
+      "aliases": [
+        "gin",
+        "Гин Ичимару"
+      ],
+      "facts": [],
+      "id": "gin",
+      "kind": "npc",
+      "label": "Гин Ичимару",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-01T22:40:08",
+          "excerpt": "ходила молодая синигами с перевязанным запястьем. **Синигами:** — Ичимару-сан, вы опять обобрали дерево? **Гин Ичимару:** — Клевета. Оно само решило проявить щедрость. Девушка фыркнула и забрала из корзины один плод. Гин проводил её взглядом, продолжая улыбать",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.046"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s34.text.046",
+          "state": "Чистит хурму у жилого корпуса, предложил плод Шики."
+        },
+        {
+          "state": "Чистит хурму у жилого корпуса, предложил плод Шики."
+        }
+      ],
+      "sources": [
+        "recovery/cast/gin.json",
+        "recovery/HOT.json",
+        "s34.text.046"
+      ]
+    },
     "grass_roads_patrol_senior": {
       "aliases": [
         "grass roads patrol senior",
@@ -4516,7 +4566,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4524,13 +4574,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T22:13:08",
-          "excerpt": "round=\"surface-tertiary\" radius=\"full\"> <box height={7} width=\"21.89%\" background=\"#d97706\" radius=\"full\"/> </box> <caption>Хаяси стабилизирован и передан медикам. Касанэ при Шики.</caption> </card> **Ход Шики.** Шики осмотрел и стабилизировал Хаяси, передал п",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.043"
         },
         {
           "at": "0023-04-01T22:14:08",
@@ -4545,6 +4588,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.045"
+        },
+        {
+          "at": "0023-04-01T22:40:08",
+          "excerpt": "\" radius=\"full\"/> </box> </card> **Ход Шики.** Шики попрощался с Роузом и вернулся в XIII. У жилого корпуса Гин Ичимару чистил хурму, предложил её Шики. Касанэ остался у Роуза.",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.046"
         }
       ],
       "projections": [
@@ -4554,8 +4604,7 @@
         }
       ],
       "sources": [
-        "s34.text.037",
-        "s34.text.045"
+        "s34.text.037"
       ]
     },
     "izumo": {
@@ -5721,16 +5770,10 @@
           "role": "Лейтенант III (текущая рабочая реконструкция)",
           "seen": "s34.text.045",
           "state": "С разрешения капитана вышел из кабинета, намерен навестить Хаяси в IV."
-        },
-        {
-          "role": "Лейтенант III (текущая рабочая реконструкция)",
-          "state": "С разрешения капитана вышел из кабинета, намерен навестить Хаяси в IV."
         }
       ],
       "sources": [
-        "recovery/cast/kira.json",
-        "recovery/HOT.json",
-        "s34.text.045"
+        "recovery/cast/kira.json"
       ]
     },
     "kiri_archive_observer_s16": {
@@ -24727,6 +24770,25 @@
         "s02.text.037"
       ]
     },
+    "place:b8e62a25227b760f": {
+      "aliases": [
+        "place:b8e62a25227b760f",
+        "Общество душ, Сейрейтей, жилой корпус XIII отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "жилой корпус XIII отряда"
+      ],
+      "facts": [],
+      "id": "place:b8e62a25227b760f",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, жилой корпус XIII отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.046"
+      ]
+    },
     "place:b96326b376421c51": {
       "aliases": [
         "place:b96326b376421c51",
@@ -29047,8 +29109,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.045",
-        "s34.text.044"
+        "s34.text.044",
+        "s34.text.045"
       ]
     },
     "place:ee21d36f09c9f04c": {
@@ -31893,16 +31955,10 @@
           "role": "Капитан III (текущая рабочая реконструкция)",
           "seen": "s34.text.045",
           "state": "Сохраняет Касанэ в кабинете, записал имя владельца."
-        },
-        {
-          "role": "Капитан III (текущая рабочая реконструкция)",
-          "state": "Сохраняет Касанэ в кабинете, записал имя владельца."
         }
       ],
       "sources": [
-        "recovery/cast/rose.json",
-        "recovery/HOT.json",
-        "s34.text.045"
+        "recovery/cast/rose.json"
       ]
     },
     "rukia": {
@@ -37119,5 +37175,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3647
+  "source_turns_indexed": 3648
 }
