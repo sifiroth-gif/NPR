@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.069",
+  "cursor": "s34.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3594,21 +3594,21 @@
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.069",
-          "state": "Шикай Садзанами высвобожден; стоит в 20 м перед Шики, готова сопротивляться.",
+          "seen": "s34.text.070",
+          "state": "Садзанами активен; приблизилась на дистанцию клинка; опалено хаори, лёгкое повреждение левого колена.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Шикай Садзанами высвобожден; стоит в 20 м перед Шики, готова сопротивляться.",
+          "state": "Садзанами активен; приблизилась на дистанцию клинка; опалено хаори, лёгкое повреждение левого колена.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.069"
+        "s34.text.070"
       ]
     },
     "hell_contour": {
@@ -3634,8 +3634,7 @@
     "hell_inmate_mori": {
       "aliases": [
         "hell inmate mori",
-        "Мори",
-        "hell_inmate_mori"
+        "Мори"
       ],
       "facts": [],
       "id": "hell_inmate_mori",
@@ -3679,15 +3678,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_mori.json",
-        "s34.text.069"
+        "recovery/cast/hell_inmate_mori.json"
       ]
     },
     "hell_inmate_nakamura": {
       "aliases": [
         "hell inmate nakamura",
-        "Накамура",
-        "hell_inmate_nakamura"
+        "Накамура"
       ],
       "facts": [],
       "id": "hell_inmate_nakamura",
@@ -3731,15 +3728,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_nakamura.json",
-        "s34.text.069"
+        "recovery/cast/hell_inmate_nakamura.json"
       ]
     },
     "hell_inmate_tatsu": {
       "aliases": [
         "hell inmate tatsu",
-        "Тацу",
-        "hell_inmate_tatsu"
+        "Тацу"
       ],
       "facts": [],
       "id": "hell_inmate_tatsu",
@@ -3783,8 +3778,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_tatsu.json",
-        "s34.text.069"
+        "recovery/cast/hell_inmate_tatsu.json"
       ]
     },
     "hell_report_s32": {
@@ -19774,7 +19768,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.069",
+        "s34.text.070",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
@@ -19782,7 +19776,8 @@
         "s34.text.065",
         "s34.text.066",
         "s34.text.067",
-        "s34.text.068"
+        "s34.text.068",
+        "s34.text.069"
       ]
     },
     "place:777c32076f85da92": {
@@ -37453,5 +37448,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3667
+  "source_turns_indexed": 3668
 }
