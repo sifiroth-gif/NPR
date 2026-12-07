@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.159",
+  "cursor": "s32.text.161",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.159:0": {
+    "canon:s32.text.161:0": {
       "aliases": [
-        "canon:s32.text.159:0",
-        "s32.text.159: по заявке «Дальше по игре» завершён рутинный выход из II с возвращением сумки и закрытого письма Шики, прогулка 21 мин. Офицер VII получил сведения через зарегистриро"
+        "canon:s32.text.161:0",
+        "s32.text.161: делегированный ответ Шики основан на s32.108–114, ограничен вопросом о личности и памяти Сигё. Раненый страж был виден .108, причину ранения связывали с Сигё по конте"
       ],
       "facts": [],
-      "id": "canon:s32.text.159:0",
+      "id": "canon:s32.text.161:0",
       "kind": "canon",
-      "label": "s32.text.159: по заявке «Дальше по игре» завершён рутинный выход из II с возвращением сумки и закрытого письма Шики, прогулка 21 мин. Офицер VII получил сведения через зарегистриро",
+      "label": "s32.text.161: делегированный ответ Шики основан на s32.108–114, ограничен вопросом о личности и памяти Сигё. Раненый страж был виден .108, причину ранения связывали с Сигё по конте",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.159"
+        "s32.text.161"
       ]
     },
     "captive_guard": {
@@ -5186,6 +5186,48 @@
       ],
       "sources": [
         "recovery/cast/keiji_mother.json"
+      ]
+    },
+    "kenichi_narasaki_vii": {
+      "aliases": [
+        "kenichi narasaki vii",
+        "Кэнъити Нарасаки",
+        "kenichi_narasaki_vii"
+      ],
+      "facts": [],
+      "id": "kenichi_narasaki_vii",
+      "kind": "npc",
+      "label": "Кэнъити Нарасаки",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0023-03-31T15:00:12",
+          "excerpt": "ашинально коснулся рукояти, затем опустил руку. **Офицер Седьмого отряда:** — Простите, я даже не представился. Кэнъити Нарасаки. Он поклонился, несколько ниже, чем при первом обращении. **Кэнъити Нарасаки:** — Каким он был, Мугами-сан? Сигё. Он ещё помнил, чт",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.160"
+        },
+        {
+          "at": "0023-03-31T15:03:12",
+          "excerpt": "тряхивала над оградой небольшое одеяло, а двое детей возились с бумажным змеем, зацепившимся за ветку. **Кэнъити Нарасаки:** — Не любил нынешних синигами… Он коротко усмехнулся. **Кэнъити Нарасаки:** — Наверное, мы показались бы ему совершенно чужими людьми. П",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.161"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s32.text.161",
+          "state": "Выслушал описание Сигё и его памяти о старом Готэе, спросил о причине возвращения меча."
+        },
+        {
+          "state": "Выслушал описание Сигё и его памяти о старом Готэе, спросил о причине возвращения меча."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kenichi_narasaki_vii.json",
+        "recovery/HOT.json",
+        "s32.text.161"
       ]
     },
     "khaguro": {
@@ -25558,7 +25600,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.159"
+        "s32.text.161",
+        "s32.text.159",
+        "s32.text.160"
       ]
     },
     "place:cbcc4c0310b5faa9": {
@@ -30719,7 +30763,7 @@
       "id": "river_herb_cart_driver_s16",
       "kind": "npc",
       "label": "Возница",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0006-10-09T15:51:00",
@@ -30727,13 +30771,6 @@
           "source": "archive/session-008-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s08.text.101"
-        },
-        {
-          "at": "0010-04-22T11:57:00",
-          "excerpt": "твердил отшельничество. Рёэн предложил записку для привратника Храма Огня. Дзюн разгружает повозку, услышал речь Коюки; возница отдыхает. Дорога свободна.",
-          "source": "archive/session-015-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s15.text.114"
         },
         {
           "at": "0010-04-29T19:10:00",
@@ -30748,6 +30785,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.009"
+        },
+        {
+          "at": "0023-03-31T15:00:12",
+          "excerpt": "произнёс это негромко, почти без вопросительной интонации. На улице проехала очередная тележка. Пожилой возница привычно поклонился человеку в форме, однако тот не заметил приветствия. Сангэнган различал участившийся пульс на его шее и мелкое напряжение мышц в",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.160"
         }
       ],
       "projections": [
@@ -36100,5 +36144,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3533
+  "source_turns_indexed": 3535
 }
