@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.088",
+  "cursor": "s34.text.089",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,22 +883,6 @@
         "s31.text.037"
       ]
     },
-    "canon:s34.text.088:0": {
-      "aliases": [
-        "canon:s34.text.088:0",
-        "s34.text.088: техническая коррекция остаточных ран Катори: травмы левого колена, кисти, наружной оболочки и правой руки относятся к оставленному в Аду телу (.074–075). В новом теле"
-      ],
-      "facts": [],
-      "id": "canon:s34.text.088:0",
-      "kind": "canon",
-      "label": "s34.text.088: техническая коррекция остаточных ран Катори: травмы левого колена, кисти, наружной оболочки и правой руки относятся к оставленному в Аду телу (.074–075). В новом теле",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.088"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1259,6 +1243,31 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
+      ]
+    },
+    "clock:gigai_reserve_check": {
+      "aliases": [
+        "clock:gigai reserve check",
+        "Проверка запасов и подготовка дополнительных гигаев через Тэссая.",
+        "gigai_reserve_check",
+        "gigai reserve check"
+      ],
+      "facts": [],
+      "id": "clock:gigai_reserve_check",
+      "kind": "clock",
+      "label": "Проверка запасов и подготовка дополнительных гигаев через Тэссая.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "due": "0023-04-02T15:00:00",
+          "owner": "urahara",
+          "what": "Проверка запасов и подготовка дополнительных гигаев через Тэссая."
+        }
+      ],
+      "sources": [
+        "recovery/GM_ONLY.json",
+        "s34.text.089"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -10249,7 +10258,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.088",
+        "s34.text.089",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -36182,7 +36191,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36190,13 +36199,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T10:21:23",
-          "excerpt": "нула голову и открыла глаза. Один из сотрудников придержал её плечо, когда женщина попыталась приподняться. **Кисукэ Урахара:** — Сердце работает. Дыхание самостоятельное. Он ещё раз проверил приборы. Остаточное духовное давление было ничтожным в сравнении с п",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.085"
         },
         {
           "at": "0023-04-02T10:23:23",
@@ -36211,18 +36213,29 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.088"
+        },
+        {
+          "at": "0023-04-02T10:33:23",
+          "excerpt": ". Он остановился у дверного проёма и повернулся, придерживая тростью край длинного зелёного одеяния. **Кисукэ Урахара:** — Семь? Пожалуй, придётся освободить ещё одну кладовую. Улыбка исчезла с его лица. Изобретатель достал из внутреннего кармана маленькую зап",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.089"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.088",
-          "state": "Вышел из пограничной камеры с помощниками, намерен посетить госпиталь IV.",
+          "seen": "s34.text.089",
+          "state": "По пути в IV, передал помощнику поручение Тэссаю проверить материалы и подготовить место для дополнительных особых гигаев.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "По пути в IV, передал помощнику поручение Тэссаю проверить материалы и подготовить место для дополнительных особых гигаев."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "s34.text.088"
+        "recovery/HOT.json",
+        "s34.text.089"
       ]
     },
     "utsuro": {
@@ -37521,8 +37534,15 @@
       "status": "projected",
       "to": "isane",
       "type": "owned_by"
+    },
+    {
+      "from": "clock:gigai_reserve_check",
+      "source": "recovery/GM_ONLY.json",
+      "status": "projected",
+      "to": "urahara",
+      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3686
+  "source_turns_indexed": 3687
 }
