@@ -106,6 +106,7 @@
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
+- Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 7 ход(ов), s34–s34
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
@@ -119,7 +120,6 @@
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
-- Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 6 ход(ов), s34–s34
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 6 ход(ов), s01–s25

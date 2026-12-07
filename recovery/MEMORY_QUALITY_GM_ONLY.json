@@ -3,16 +3,17 @@
     "hell_captain_07",
     "place:5468e9bc799dba6a"
   ],
-  "cursor": "s34.text.034",
+  "cursor": "s34.text.035",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1019,
-  "index_entities": 1418,
-  "index_source_records": 3636,
-  "indexed_cursor": "s34.text.034",
+  "focus_bytes": 1097,
+  "index_entities": 1420,
+  "index_source_records": 3637,
+  "indexed_cursor": "s34.text.035",
   "kinds": {
+    "canon": 1,
     "clock": 2,
     "entity": 2,
-    "item": 58,
+    "item": 59,
     "npc": 342,
     "place": 1014
   },
@@ -23,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s34.text.035:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -170,6 +177,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "izuhara_kasane",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "kiri_guest_house_keys",
       "kind": "item"
     },
@@ -183,12 +196,6 @@
       "at_1": true,
       "at_5": true,
       "id": "kiri_shiki_nonaggression_copy",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "meat_purchase_s21",
       "kind": "item"
     },
     {
@@ -481,9 +488,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
