@@ -1,15 +1,17 @@
 {
   "current_focus": [
+    "recipient6",
     "tika_shihoin",
     "place:aafece369fc44bdd"
   ],
-  "cursor": "s33.text.037",
+  "cursor": "s33.text.038",
   "focus_byte_limit": 6600,
-  "focus_bytes": 991,
-  "index_entities": 1405,
-  "index_source_records": 3580,
-  "indexed_cursor": "s33.text.037",
+  "focus_bytes": 2118,
+  "index_entities": 1406,
+  "index_source_records": 3581,
+  "indexed_cursor": "s33.text.038",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 57,
     "npc": 339,
@@ -22,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s33.text.038:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -468,9 +476,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
