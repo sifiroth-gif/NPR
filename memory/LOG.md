@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.038: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1
+- s34.text.037: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`
 - s34.text.036: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1
 - s34.text.035: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`, поправки игрока: 1
 - s34.text.034: Кинроку Идзухара (`npc/hell_captain_07`), бой
@@ -60,5 +62,3 @@
 - s33.text.048: Тика Сихоин (`npc/tika_shihoin`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Маюри Куроцучи (`npc/mayuri`), поправки игрока: 1
 - s33.text.047: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s33.text.046: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
-- s33.text.045: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
-- s33.text.044: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
