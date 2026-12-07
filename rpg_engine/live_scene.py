@@ -107,11 +107,14 @@ def load_alignments(state_dir):
     return characters
 
 
-def build_for_state(hot, turns, state_dir):
-    """Derive a small GM packet with ONLY present story NPC alignments."""
+def build_for_state(hot, turns, state_dir, *, entity_ledger=None, memory_index=None):
+    """Derive a small GM packet; reuse the accepted indexes when supplied by fold."""
+    if entity_ledger is None:
+        entity_ledger = entity_memory.load(state_dir)
+    if memory_index is None:
+        memory_index = general_memory.load(state_dir, hot=hot)
     result = build(hot, turns, alignments=load_alignments(state_dir),
-                   entity_ledger=entity_memory.load(state_dir),
-                   memory_index=general_memory.load(state_dir, hot=hot))
+                   entity_ledger=entity_ledger, memory_index=memory_index)
     # Облик присутствующих — со страниц вики: ведущему не нужно отдельно читать SCENE.md.
     for actor, node in (result.get("present_npcs") or {}).items():
         page = Path(state_dir) / "memory/npc" / f"{actor}.md"

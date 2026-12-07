@@ -1721,7 +1721,8 @@ def fold(state_dir):
     memory_index = general_memory.save(state_dir, hot, ledger=ledger)
     memory_quality.save(state_dir, hot, memory_index)
     mark("general_memory")
-    brief = live_scene.build_for_state(hot, accepted, state_dir)
+    brief = live_scene.build_for_state(hot, accepted, state_dir,
+                                       entity_ledger=ledger, memory_index=memory_index)
     live_scene.write(brief_path, brief)
     # Historical recall is refreshed by the *same* existing fold and committed
     # in archive/ with the verbatim journal; no detached optional sidecar job.

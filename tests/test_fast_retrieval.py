@@ -59,3 +59,15 @@ class FastRetrievalTests(unittest.TestCase):
             hit = view["answers"][0]["top"][0]
             self.assertEqual(hit["source"], "archive/session-033-turns.jsonl")
             self.assertEqual(hit["lines"], [67, 67])
+
+    def test_build_reuses_supplied_indexes(self):
+        from unittest.mock import patch
+        from rpg_engine import live_scene
+        with tempfile.TemporaryDirectory() as d:
+            ledger, index = {"entities": {}}, {"entities": {}}
+            with patch.object(live_scene.entity_memory, "load", side_effect=AssertionError("reloaded")), \
+                 patch.object(live_scene.general_memory, "load", side_effect=AssertionError("reloaded")), \
+                 patch.object(live_scene, "build", return_value={}) as build:
+                live_scene.build_for_state({}, [], d, entity_ledger=ledger, memory_index=index)
+                self.assertIs(build.call_args.kwargs["entity_ledger"], ledger)
+                self.assertIs(build.call_args.kwargs["memory_index"], index)

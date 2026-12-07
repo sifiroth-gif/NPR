@@ -507,14 +507,19 @@ def present_past(state_dir, hot, skip=()):
                 continue
             if not direct and not terms & name_stems:
                 continue
+            shared = terms & topic
+            rarity = sum(idf(s) for s in shared)
+            # A non-semantic candidate below the final threshold cannot win.
+            # Semantic candidates still enter the original actor-specific rank
+            # (even at zero lexical score), so evidence and ranking stay intact.
+            if row["id"] not in sem and rarity < PAST_MIN:
+                continue
             text = _source_text(state_dir, row, cache)
             if not text:
                 continue
             speech = history_access.own_speech(text, key, source_turn, names, rules, scope)
             if not direct and not speech:
                 continue
-            shared = terms & topic
-            rarity = sum(idf(s) for s in shared)
             evidence[row["id"]] = (direct, speech)
             own.append((rarity, row))
         ranked = sorted((r.get("id") for _, r in own if r.get("id") in sem), key=lambda rid: -sem[rid])
