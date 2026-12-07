@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.049",
+  "cursor": "s34.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2928,7 +2928,7 @@
       "id": "gin",
       "kind": "npc",
       "label": "Гин Ичимару",
-      "mention_count": 3,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-04-01T22:40:08",
@@ -2938,32 +2938,40 @@
           "turn": "s34.text.046"
         },
         {
-          "at": "0023-04-01T22:42:08",
-          "excerpt": "чер <caption>9 ноября 2015 года · 18:23</caption> ### Сейрейтей. Жилой корпус Тринадцатого отряда **Гин Ичимару:** — Три капитана? Ох, как не повезло Третьему отряду. Обычно ему и одного хватает. Он тихо рассмеялся и отодвинул корзину. Очищенную хурму разрезал",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.047"
-        },
-        {
           "at": "0023-04-01T22:43:08",
           "excerpt": "· 18:24</caption> ### Сейрейтей. Тринадцатый отряд **Мугами Шики:** — Кинроку Идзухара. Несладко. **Гин Ичимару:** — Вот как. Значит, и первым капитанам там особых привилегий не полагается. Ичимару откинулся назад, прислонившись к деревянной опоре галереи. При",
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.048"
+        },
+        {
+          "at": "0023-04-01T22:45:08",
+          "excerpt": "действительно рассмеялся. На этот раз характер мышечной активности заметно отличался от предыдущего. **Гин Ичимару:** — Вот ведь незадача. Столько лет практики насмарку. Он взял оставшуюся половину хурмы и откусил небольшой кусочек. Некоторое время жевал, гляд",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.050"
+        },
+        {
+          "at": "0023-04-01T22:47:08",
+          "excerpt": "он служил при вас? <caption>9 ноября 2015 года · 18:28</caption> ### Сейрейтей. Тринадцатый отряд **Гин Ичимару:** — Идзуру? Да. Мой бывший лейтенант. Гин произнёс его имя без привычной игривости. Он поднял корзину со скамьи, но вместо того чтобы направиться к",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.051"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.049",
-          "state": "Живёт в XIII, помогает в разрешении кризиса Ада. У жилого корпуса разговаривает с Шики; заметил сенсорный осмотр."
+          "seen": "s34.text.051",
+          "state": "Разговаривает с Шики у жилого корпуса XIII; держит чашку чая, Синсо при нём."
         },
         {
-          "state": "Живёт в XIII, помогает в разрешении кризиса Ада. У жилого корпуса разговаривает с Шики; заметил сенсорный осмотр."
+          "state": "Разговаривает с Шики у жилого корпуса XIII; держит чашку чая, Синсо при нём."
         }
       ],
       "sources": [
         "recovery/cast/gin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s34.text.051"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -4563,7 +4571,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4571,13 +4579,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T22:14:08",
-          "excerpt": "height={7} background=\"surface-tertiary\" radius=\"full\"> <box height={7} width=\"21.92%\" background=\"#d97706\" radius=\"full\"/> </box> <caption>Касанэ передан капитану Третьего отряда.</caption> </card> **Ход Шики.** Роуз принял Касанэ и услышал послание Идзухары;",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.044"
         },
         {
           "at": "0023-04-01T22:16:08",
@@ -4592,6 +4593,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.046"
+        },
+        {
+          "at": "0023-04-01T22:45:08",
+          "excerpt": "то. Это был вакидзаси с небольшим овальным цуба и светлой обмоткой рукояти. После сегодняшнего знакомства с Касанэ сходство пропорций двух клинков было особенно заметно. Внутри оружия Сангэнган различал плотную, устойчивую духовную организацию, связанную с рэй",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.050"
         }
       ],
       "projections": [
@@ -24783,10 +24791,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.049",
+        "s34.text.051",
         "s34.text.046",
         "s34.text.047",
-        "s34.text.048"
+        "s34.text.048",
+        "s34.text.050"
       ]
     },
     "place:b96326b376421c51": {
@@ -37175,5 +37184,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3650
+  "source_turns_indexed": 3652
 }

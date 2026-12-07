@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.051: Гин Ичимару (`npc/gin`)
+- s34.text.050: Гин Ичимару (`npc/gin`)
 - s34.text.049: Гин Ичимару (`npc/gin`), поправки игрока: 2
 - s34.text.048: Гин Ичимару (`npc/gin`)
 - s34.text.047: Гин Ичимару (`npc/gin`)
@@ -59,5 +61,3 @@
 - s33.text.061: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), поправки игрока: 1
 - s33.text.060: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), вещь `shiki_gigai_sample`, поправки игрока: 1
 - s33.text.059: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), вещь `tika_shihoin_zanpakuto`, вещь `shiki_gigai_sample`, вещь `shiki_wound_gigai_sample`, поправки игрока: 1
-- s33.text.058: Тика Сихоин (`npc/tika_shihoin`), Йоруичи Сихоин (`npc/yoruichi`), Маюри Куроцучи (`npc/mayuri`), Кисукэ Урахара (`npc/urahara`), Исанэ Котэцу (`npc/isane`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
-- s33.text.057: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`), Кагэцу Арата (`npc/arata`), Йоруичи Сихоин (`npc/yoruichi`), вещь `tika_shihoin_zanpakuto`, поправки игрока: 1
