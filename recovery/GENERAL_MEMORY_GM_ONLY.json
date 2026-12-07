@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.061",
+  "cursor": "s33.text.062",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s33.text.061:0": {
-      "aliases": [
-        "canon:s33.text.061:0",
-        "s33.061: постоянное требование игрока к отыгрышу — не занижать профессиональную компетентность капитана IV Исанэ и бывшего капитана XII Урахары, не изображать их незнакомыми со шко"
-      ],
-      "facts": [],
-      "id": "canon:s33.text.061:0",
-      "kind": "canon",
-      "label": "s33.061: постоянное требование игрока к отыгрышу — не занижать профессиональную компетентность капитана IV Исанэ и бывшего капитана XII Урахары, не изображать их незнакомыми со шко",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s33.text.061"
       ]
     },
     "captive_guard": {
@@ -3991,7 +3975,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 52,
+      "mention_count": 53,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -3999,13 +3983,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T13:15:20",
-          "excerpt": "вышла Исанэ. Под мышкой она держала папку с клиническими материалами. Увидев собеседников, капитан остановилась. **Исанэ Котэцу:** — Господа, у нас через четыре минуты начинается занятие. **Йоруичи Сихоин:** — Мы можем послушать? Урахара развернул веер и улыбн",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.059"
         },
         {
           "at": "0023-04-01T14:01:20",
@@ -4020,13 +3997,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.061"
+        },
+        {
+          "at": "0023-04-01T14:50:20",
+          "excerpt": "время рассматривала изображение повреждённого мозга. Затем отделила чистый лист от остальных материалов. **Исанэ Котэцу:** — В таком случае отсутствие воспоминаний при обследовании не обязательно означает их уничтожение. Возможно, мы имеем дело с нарушением до",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.062"
         }
       ],
       "projections": [
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s33.text.061",
+          "seen": "s33.text.062",
           "state": "Завершила первое занятие, договорилась с хирургами пересмотреть критерии оценки функционального восстановления.",
           "voice": "Собранная, решительная в медицинском кризисе.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
@@ -4041,7 +4025,7 @@
       "sources": [
         "recovery/cast/isane.json",
         "recovery/HOT.json",
-        "s33.text.061"
+        "s33.text.062"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -18129,8 +18113,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.061",
-        "s33.text.060"
+        "s33.text.062",
+        "s33.text.060",
+        "s33.text.061"
       ]
     },
     "place:6c1951e7d2995cdd": {
@@ -35357,7 +35342,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -35365,13 +35350,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-01T13:15:20",
-          "excerpt": "треннего обследования Тики. **Йоруичи Сихоин:** — О, наш ночной знакомый! Она спрыгнула с подоконника. **Кисукэ Урахара:** — Мугами-сан, доброе утро. Наш пациент уже требует завтрак и сведения о современных школах рукопашного боя. Урахара сложил медицинские за",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.059"
         },
         {
           "at": "0023-04-01T14:01:20",
@@ -35386,11 +35364,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.061"
+        },
+        {
+          "at": "0023-04-01T14:50:20",
+          "excerpt": "Кисукэ Урахара если только она не сохраняется на другом уровне организации души. И тут вы во многом правы. Как-то мне удалось вытащить воспоминания у уже не человека с куском души",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.062"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.061",
+          "seen": "s33.text.062",
           "state": "Выслушал лекцию, обсуждал специфику духовной физиологии и память, предложил разговор за чаем.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -35401,7 +35386,7 @@
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s33.text.061"
+        "s33.text.062"
       ]
     },
     "utsuro": {
@@ -36064,7 +36049,7 @@
       "id": "yoruichi",
       "kind": "npc",
       "label": "Йоруичи Сихоин",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0023-04-01T04:34:20",
@@ -36072,13 +36057,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.044"
-        },
-        {
-          "at": "0023-04-01T13:15:20",
-          "excerpt": "на, сидела Йоруичи. Рядом с ней стоял Урахара, рассматривавший результаты утреннего обследования Тики. **Йоруичи Сихоин:** — О, наш ночной знакомый! Она спрыгнула с подоконника. **Кисукэ Урахара:** — Мугами-сан, доброе утро. Наш пациент уже требует завтрак и с",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.059"
         },
         {
           "at": "0023-04-01T14:01:20",
@@ -36093,11 +36071,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.061"
+        },
+        {
+          "at": "0023-04-01T14:50:20",
+          "excerpt": "стемы. Она несколько секунд смотрела на короткую запись о фрагменте души, после чего перевела взгляд на Шики. **Йоруичи Сихоин:** — Подождите. «Уже не человека»? В её голосе исчезла прежняя шутливость. Она прислонилась бедром к краю стола, скрестив руки на гру",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.062"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.061",
+          "seen": "s33.text.062",
           "state": "Дождалась окончания лекции, подошла к Урахаре.",
           "voice": "Свободная, короткая, с иронией.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
@@ -36110,7 +36095,7 @@
       "sources": [
         "recovery/cast/yoruichi.json",
         "recovery/HOT.json",
-        "s33.text.061"
+        "s33.text.062"
       ]
     },
     "yumichika": {
@@ -36688,5 +36673,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3602
+  "source_turns_indexed": 3603
 }
