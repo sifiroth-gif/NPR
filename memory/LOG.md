@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s32.text.172: Кучики Рукия (`npc/rukia`), поправки игрока: 1
+- s32.text.171: поправки игрока: 1
 - s32.text.170: Кагэцу Арата (`npc/arata`), Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), поправки игрока: 1
 - s32.text.169: Кучики Рукия (`npc/rukia`), Сюнсуй Кёраку (`npc/kyoraku`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
 - s32.text.168: Сой Фон (`npc/soifon`), Кучики Рукия (`npc/rukia`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
@@ -60,5 +62,3 @@
 - s32.text.115: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
 - s32.text.114: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
 - s32.text.113: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
-- s32.text.112: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
-- s32.text.111: Нобуцуна Сигё (`npc/nobutsuna_shigyo`), hell (`npc/hell`), поправки игрока: 1
