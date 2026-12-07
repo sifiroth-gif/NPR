@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.108",
+  "cursor": "s35.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 194,
+      "mention_count": 195,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T15:25:23",
-          "excerpt": "капитана Шики направился к Арате. Из-за приоткрытой двери капитанского кабинета доносились голоса. **Кагэцу Арата:** — Нет, оставьте эту смену в прежнем составе. Остальным дайте нормально выспаться. Из кабинета вышел офицер с папкой под мышкой. Он приветствова",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.106"
         },
         {
           "at": "0023-04-02T15:27:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.108"
+        },
+        {
+          "at": "0023-04-02T15:38:23",
+          "excerpt": "раз улыбка не была той сдержанной любезностью, которую капитан сохранял при исполнении обязанностей. **Кагэцу Арата:** — Ха! Нет, до такого издевательства я ещё не додумался. Хотя выглядело бы забавно. Он отодвинул от края стола чернильницу, едва не задев её л",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.001"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s34.text.108",
-          "state": "Передал текущие распоряжения, готовится сопровождать Шики в Каракуру, предоставил одежду.",
+          "seen": "s35.text.001",
+          "state": "Готовится выйти в мир живых; намерен зайти к Урахаре за гигаем, хочет пообедать вне службы.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "Передал текущие распоряжения, готовится сопровождать Шики в Каракуру, предоставил одежду.",
+          "state": "Готовится выйти в мир живых; намерен зайти к Урахаре за гигаем, хочет пообедать вне службы.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s34.text.108"
+        "s35.text.001"
       ]
     },
     "archive_custodian": {
@@ -15847,7 +15847,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.108",
+        "s35.text.001",
         "s32.text.091",
         "s32.text.092",
         "s32.text.093",
@@ -15863,7 +15863,8 @@
         "s32.text.103",
         "s32.text.104",
         "s34.text.106",
-        "s34.text.107"
+        "s34.text.107",
+        "s34.text.108"
       ]
     },
     "place:4c3c99a9c6c19173": {
@@ -37686,5 +37687,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3705
+  "source_turns_indexed": 3706
 }
