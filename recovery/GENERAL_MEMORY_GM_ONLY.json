@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.053",
+  "cursor": "s34.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2928,7 +2928,7 @@
       "id": "gin",
       "kind": "npc",
       "label": "Гин Ичимару",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0023-04-01T22:40:08",
@@ -2936,13 +2936,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.046"
-        },
-        {
-          "at": "0023-04-01T22:45:08",
-          "excerpt": "действительно рассмеялся. На этот раз характер мышечной активности заметно отличался от предыдущего. **Гин Ичимару:** — Вот ведь незадача. Столько лет практики насмарку. Он взял оставшуюся половину хурмы и откусил небольшой кусочек. Некоторое время жевал, гляд",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.050"
         },
         {
           "at": "0023-04-01T22:47:08",
@@ -2957,21 +2950,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.053"
+        },
+        {
+          "at": "0023-04-01T23:04:08",
+          "excerpt": "ки. Гин опередил его и положил редьку в миску соседу слева. **Синигами:** — Ичимару-сан, ну вот опять! **Гин Ичимару:** — Быстрее надо быть. Сосед рассмеялся. Однако сидевший чуть дальше мужчина, услышав фамилию Гина, поднял свою миску и перебрался к другому с",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.053",
-          "state": "Ушёл в столовую на ужин, пригласил Шики присоединиться."
+          "seen": "s34.text.054",
+          "state": "Закончил ужин, пометил служебный лист и вернул его офицеру; намерен утром получить остальные материалы."
         },
         {
-          "state": "Ушёл в столовую на ужин, пригласил Шики присоединиться."
+          "state": "Закончил ужин, пометил служебный лист и вернул его офицеру; намерен утром получить остальные материалы."
         }
       ],
       "sources": [
         "recovery/cast/gin.json",
         "recovery/HOT.json",
-        "s34.text.053"
+        "s34.text.054"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -16821,6 +16821,25 @@
         "s10.text.062"
       ]
     },
+    "place:58be03cfe9b6c755": {
+      "aliases": [
+        "place:58be03cfe9b6c755",
+        "Общество душ, Сейрейтей, столовая XIII отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "столовая XIII отряда"
+      ],
+      "facts": [],
+      "id": "place:58be03cfe9b6c755",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, столовая XIII отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.054"
+      ]
+    },
     "place:58c69cbba58e026d": {
       "aliases": [
         "place:58c69cbba58e026d",
@@ -24791,12 +24810,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.053",
         "s34.text.046",
         "s34.text.047",
         "s34.text.048",
         "s34.text.050",
-        "s34.text.051"
+        "s34.text.051",
+        "s34.text.053"
       ]
     },
     "place:b96326b376421c51": {
@@ -33808,10 +33827,15 @@
           "role": "по подписи в сцене",
           "seen": "s34.text.042",
           "state": "Остался в XI после тренировки."
+        },
+        {
+          "role": "по подписи в сцене",
+          "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json"
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "recovery/HOT.json"
       ]
     },
     "shizune": {
@@ -37185,5 +37209,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3653
+  "source_turns_indexed": 3654
 }
