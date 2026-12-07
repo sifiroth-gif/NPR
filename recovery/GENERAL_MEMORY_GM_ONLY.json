@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.083",
+  "cursor": "s34.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,6 +883,22 @@
         "s31.text.037"
       ]
     },
+    "canon:s34.text.084:0": {
+      "aliases": [
+        "canon:s34.text.084:0",
+        "s34.text.084, распоряжение игрока: приобретение Катори чакры при Переселении духа — случайный исход, решаемый ведущим, не гарантированный эффект. До процедуры исход не раскрывать."
+      ],
+      "facts": [],
+      "id": "canon:s34.text.084:0",
+      "kind": "canon",
+      "label": "s34.text.084, распоряжение игрока: приобретение Катори чакры при Переселении духа — случайный исход, решаемый ведущим, не гарантированный эффект. До процедуры исход не раскрывать.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.084"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1248,24 +1264,18 @@
     "clock:katori_gigai_request": {
       "aliases": [
         "clock:katori gigai request",
-        "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить.",
+        "katori gigai request",
         "katori_gigai_request"
       ],
       "facts": [],
       "id": "clock:katori_gigai_request",
       "kind": "clock",
-      "label": "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить.",
+      "label": "katori gigai request",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-02T09:54:23",
-          "owner": "urahara",
-          "what": "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s34.text.084"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -3583,7 +3593,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3591,13 +3601,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:47:23",
-          "excerpt": "овение лицо приобрело то самое суровое выражение, с которым она отдавала приказы под каменной аркой. **Бацуунсай Катори:** — Не придётся. Она опустила глаза на Садзанами. Её пальцы непроизвольно согнулись, словно в руке всё ещё находилась знакомая рукоять. Зат",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.081"
         },
         {
           "at": "0023-04-02T09:49:23",
@@ -3612,26 +3615,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.083"
+        },
+        {
+          "at": "0023-04-02T10:11:23",
+          "excerpt": "ьно осмотрела предназначенное ей тело. Затем она повернулась к медикам, наблюдавшим за ней поверх кушетки. **Бацуунсай Катори:** — Я согласна. Начинайте. Урахара подсоединил принимающий контур. Медики заняли места по обе стороны кушетки, подготовив средства дл",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.084"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.083",
-          "state": "Сохраняет выбор человеческой жизни после предупреждения о риске; решение о переселении оставляет за собой.",
+          "seen": "s34.text.084",
+          "state": "В очищенном коконе, подтвердила согласие на переселение в особый гигай после предупреждения о риске.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Сохраняет выбор человеческой жизни после предупреждения о риске; решение о переселении оставляет за собой.",
+          "state": "В очищенном коконе, подтвердила согласие на переселение в особый гигай после предупреждения о риске.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.083"
+        "s34.text.084"
       ]
     },
     "hell_contour": {
@@ -5611,7 +5621,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5619,13 +5629,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T09:47:23",
-          "excerpt": "ым она отдавала приказы под каменной аркой. **Бацуунсай Катори:** — Не придётся. Она опустила глаза на Садзанами. Её пальцы непроизвольно согнулись, словно в руке всё ещё находилась знакомая рукоять. Затем она положила раскрытые ладони на колени. **Бацуунсай К",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.081"
         },
         {
           "at": "0023-04-02T09:49:23",
@@ -5640,6 +5643,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.083"
+        },
+        {
+          "at": "0023-04-02T10:11:23",
+          "excerpt": "х он обещал доставить лично. Катори воспользовалась ожиданием, чтобы продолжить внутренний разговор с Садзанами. Время от времени её лицо менялось: она хмурилась, улыбалась и однажды беззвучно рассмеялась. Содержание разговора оставалось недоступным Шики. Вско",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.084"
         }
       ],
       "projections": [
@@ -10264,7 +10274,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.083",
+        "s34.text.084",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -36197,7 +36207,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36205,13 +36215,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-01T15:51:25",
-          "excerpt": "нь мне зеркало. Большое. Хочу видеть, как двигаюсь. Урахара записал просьбу рядом со списком учебников. **Кисукэ Урахара:** — Собираетесь восстановить прежнюю технику боя? **Тика Сихоин:** — Собираюсь создать новую. Прежняя рассчитана на возможности, которых у",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.017"
         },
         {
           "at": "0023-04-01T16:03:25",
@@ -36226,17 +36229,29 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.025"
+        },
+        {
+          "at": "0023-04-02T10:11:23",
+          "excerpt": "организованные ткани, напоминающие человеческие, но ещё не обладавшие самостоятельным кровообращением. **Кисукэ Урахара:** — Доброе утро. На этот раз обойдёмся без ночного совещания в полном составе. Он раскрыл принесённую папку, извлёк схему сопряжения и пере",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.084"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.026",
-          "state": "Попрощался с Шики, направился за учебниками.",
+          "seen": "s34.text.084",
+          "state": "Доставил особый гигай, готовит сопряжение по прецеденту Тики, знает предупреждение Шики о непредсказуемом изменении.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "Доставил особый гигай, готовит сопряжение по прецеденту Тики, знает предупреждение Шики о непредсказуемом изменении."
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json"
+        "recovery/cast/urahara.json",
+        "recovery/HOT.json",
+        "s34.text.084"
       ]
     },
     "utsuro": {
@@ -37535,15 +37550,8 @@
       "status": "projected",
       "to": "isane",
       "type": "owned_by"
-    },
-    {
-      "from": "clock:katori_gigai_request",
-      "source": "recovery/GM_ONLY.json",
-      "status": "projected",
-      "to": "urahara",
-      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3681
+  "source_turns_indexed": 3682
 }

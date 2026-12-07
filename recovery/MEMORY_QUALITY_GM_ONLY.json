@@ -1,16 +1,18 @@
 {
   "current_focus": [
     "hell_captain_08",
+    "urahara",
     "place:04fb08535c94f557",
     "katori_sazanami"
   ],
-  "cursor": "s34.text.083",
+  "cursor": "s34.text.084",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1199,
-  "index_entities": 1436,
-  "index_source_records": 3681,
-  "indexed_cursor": "s34.text.083",
+  "focus_bytes": 1665,
+  "index_entities": 1437,
+  "index_source_records": 3682,
+  "indexed_cursor": "s34.text.084",
   "kinds": {
+    "canon": 1,
     "clock": 3,
     "entity": 2,
     "item": 60,
@@ -24,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s34.text.084:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -488,9 +496,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
