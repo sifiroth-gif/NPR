@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.038",
+  "cursor": "s34.text.039",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s34.text.038:0": {
-      "aliases": [
-        "canon:s34.text.038:0",
-        "s34.text.038: Кинроку Идзухара, седьмая выделенная душа, добровольно возвращён в местный круговорот. Основа души сохранена; прежняя личность более недоступна, новое воплощение не н"
-      ],
-      "facts": [],
-      "id": "canon:s34.text.038:0",
-      "kind": "canon",
-      "label": "s34.text.038: Кинроку Идзухара, седьмая выделенная душа, добровольно возвращён в местный круговорот. Основа души сохранена; прежняя личность более недоступна, новое воплощение не н",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.038"
       ]
     },
     "captive_guard": {
@@ -3413,8 +3397,7 @@
     "hell_captain_07": {
       "aliases": [
         "hell captain 07",
-        "Кинроку Идзухара",
-        "hell_captain_07"
+        "Кинроку Идзухара"
       ],
       "facts": [],
       "id": "hell_captain_07",
@@ -3471,8 +3454,7 @@
       ],
       "sources": [
         "recovery/cast/hell_captain_07.json",
-        "recovery/HOT.json",
-        "s34.text.038"
+        "recovery/HOT.json"
       ]
     },
     "hell_contour": {
@@ -4491,7 +4473,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4499,13 +4481,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T21:27:08",
-          "excerpt": "щным стариком. Круговорот. Некоторое время он молчал. Дождь постепенно смывал кровь с лежавшего среди камней Касанэ. Освобождённая от адских включений душа капитана теперь обладала значительно более однородной структурой. Сангэнган различал лишь остаточные деф",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.036"
         },
         {
           "at": "0023-04-01T21:28:08",
@@ -4520,6 +4495,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.038"
+        },
+        {
+          "at": "0023-04-01T21:45:08",
+          "excerpt": "старался смотреть исключительно на оборудование. Старший специалист протянул Шики нарисованный план. Заметив Касанэ, он уже собирался что-то сказать, но передумал и вернулся к своему журналу. В графе исхода операции появилась короткая запись о добровольном воз",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.039"
         }
       ],
       "projections": [
@@ -9853,7 +9835,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.038",
+        "s34.text.039",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -36929,5 +36911,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3640
+  "source_turns_indexed": 3641
 }

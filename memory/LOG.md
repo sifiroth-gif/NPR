@@ -61,4 +61,3 @@
 - s33.text.049: Тика Сихоин (`npc/tika_shihoin`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`), Йоруичи Сихоин (`npc/yoruichi`), поправки игрока: 1
 - s33.text.048: Тика Сихоин (`npc/tika_shihoin`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Маюри Куроцучи (`npc/mayuri`), поправки игрока: 1
 - s33.text.047: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
-- s33.text.046: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
