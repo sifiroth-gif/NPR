@@ -59,4 +59,3 @@
 - s34.text.033: Кинроку Идзухара (`npc/hell_captain_07`), бой
 - s34.text.032: Кинроку Идзухара (`npc/hell_captain_07`), бой
 - s34.text.031: Кинроку Идзухара (`npc/hell_captain_07`)
-- s34.text.030: Кинроку Идзухара (`npc/hell_captain_07`)

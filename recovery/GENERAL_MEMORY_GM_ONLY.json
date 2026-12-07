@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.089",
+  "cursor": "s34.text.090",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1249,8 +1249,7 @@
       "aliases": [
         "clock:gigai reserve check",
         "Проверка запасов и подготовка дополнительных гигаев через Тэссая.",
-        "gigai_reserve_check",
-        "gigai reserve check"
+        "gigai_reserve_check"
       ],
       "facts": [],
       "id": "clock:gigai_reserve_check",
@@ -1266,8 +1265,7 @@
         }
       ],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s34.text.089"
+        "recovery/GM_ONLY.json"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -5605,7 +5603,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5613,13 +5611,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T10:21:23",
-          "excerpt": "ь над сердцем. **Бацуунсай Катори:** — Как громко оно стучит… Она закрыла глаза. Медик накрыл её чистым одеялом. Садзанами оставался у Шики, а женщина на кушетке впервые за тысячу лет дышала как живой человек. **Чакра: 311,61 / 600** **Ход Шики.** Переселение ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.085"
         },
         {
           "at": "0023-04-02T10:31:23",
@@ -5634,6 +5625,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.088"
+        },
+        {
+          "at": "0023-04-02T10:43:23",
+          "excerpt": "журных отложил молоток. Его взгляд задержался на драконьей чешуе незнакомца, а затем на потёртой рукояти Садзанами. Пальцы на мгновение сжались, но он не потянулся к собственному оружию. **Дежурный Восьмого отряда:** — Доброе утро. Чем могу помочь? Его товарищ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.090"
         }
       ],
       "projections": [
@@ -10258,7 +10256,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.089",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -10281,7 +10278,8 @@
         "s31.text.055",
         "s31.text.056",
         "s32.text.025",
-        "s32.text.026"
+        "s32.text.026",
+        "s32.text.029"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -11319,6 +11317,25 @@
         "s13.text.034",
         "s13.text.035",
         "s13.text.036"
+      ]
+    },
+    "place:134d9e1dee188500": {
+      "aliases": [
+        "place:134d9e1dee188500",
+        "Общество душ, Сейрейтей, ворота Восьмого отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "ворота Восьмого отряда"
+      ],
+      "facts": [],
+      "id": "place:134d9e1dee188500",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, ворота Восьмого отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.090"
       ]
     },
     "place:13e554c78a57e9fa": {
@@ -36234,8 +36251,7 @@
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "recovery/HOT.json",
-        "s34.text.089"
+        "recovery/HOT.json"
       ]
     },
     "utsuro": {
@@ -37544,5 +37560,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3687
+  "source_turns_indexed": 3688
 }
