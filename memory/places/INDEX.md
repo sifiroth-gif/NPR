@@ -2,7 +2,7 @@
 
 Где Шики бывал в сыгранных сессиях. Описание места — на его странице.
 
-- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 327 ход(ов), s30–s34
+- Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 328 ход(ов), s30–s34
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 259 ход(ов), s20–s26
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 69 ход(ов), s15–s19
 - Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 66 ход(ов), s14–s19

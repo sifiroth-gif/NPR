@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.094",
+  "cursor": "s34.text.095",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s34.text.094:0": {
-      "aliases": [
-        "canon:s34.text.094:0",
-        "s34.text.094: Шики передал Садзанами Лизе Ядомару в исполнение просьбы Катори (.081); меч принят и находится на подставке в капитанском кабинете VIII, больше не у Шики."
-      ],
-      "facts": [],
-      "id": "canon:s34.text.094:0",
-      "kind": "canon",
-      "label": "s34.text.094: Шики передал Садзанами Лизе Ядомару в исполнение просьбы Катори (.081); меч принят и находится на подставке в капитанском кабинете VIII, больше не у Шики.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.094"
       ]
     },
     "captive_guard": {
@@ -5619,7 +5603,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5627,13 +5611,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T10:45:23",
-          "excerpt": "му этот меч. Дзанпакто первого капитана восьмого отряда. Дежурный перестал улыбаться. Он посмотрел на Садзанами уже с совершенно иным вниманием. Взгляд прошёл вдоль старых ножен, задержался на рукояти. Сангэнган различал короткий скачок пульса и непроизвольное",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.091"
         },
         {
           "at": "0023-04-02T10:48:23",
@@ -5648,6 +5625,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.094"
+        },
+        {
+          "at": "0023-04-02T10:51:23",
+          "excerpt": "одтверждение. Лиза вернулась к столу, убрала подготовленный лист под журнал и немного развернула подставку с Садзанами. Теперь меч располагался вдоль стены, отдельно от принадлежностей для письма. На дворе возобновились упражнения. Слышались команды инструктор",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.095"
         }
       ],
       "projections": [
@@ -7525,13 +7509,14 @@
     "lisa_yadomaru": {
       "aliases": [
         "lisa yadomaru",
-        "Лиза Ядомару"
+        "Лиза Ядомару",
+        "lisa_yadomaru"
       ],
       "facts": [],
       "id": "lisa_yadomaru",
       "kind": "npc",
       "label": "Лиза Ядомару",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0023-04-02T10:50:23",
@@ -7539,23 +7524,30 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.094"
+        },
+        {
+          "at": "0023-04-02T10:51:23",
+          "excerpt": "Катори на листе, приготовленном для учёта реликвии, но теперь перевернула его чистой стороной вверх. **Лиза Ядомару:** — В Четвёртом? Живая? Она посмотрела на меч, потом на Шики. Несколько секунд её взгляд задерживался на драконьей чешуе. Сангэнган позволял ра",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.095"
         }
       ],
       "projections": [
         {
           "role": "Действующий капитан VIII отряда",
-          "seen": "s34.text.094",
-          "state": "Приняла Садзанами, выясняет волю и судьбу прежней владелицы."
+          "seen": "s34.text.095",
+          "state": "Удивлена известием о Катори, намерена познакомиться с предшественницей при возможности посещения."
         },
         {
           "role": "Действующий капитан VIII отряда",
-          "state": "Приняла Садзанами, выясняет волю и судьбу прежней владелицы."
+          "state": "Удивлена известием о Катори, намерена познакомиться с предшественницей при возможности посещения."
         }
       ],
       "sources": [
         "recovery/cast/lisa_yadomaru.json",
         "recovery/HOT.json",
-        "s34.text.094"
+        "s34.text.095"
       ]
     },
     "madara": {
@@ -28582,8 +28574,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.094",
-        "s34.text.092"
+        "s34.text.095",
+        "s34.text.092",
+        "s34.text.094"
       ]
     },
     "place:e3daf7e3bb5be33f": {
@@ -37633,5 +37626,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3691
+  "source_turns_indexed": 3692
 }

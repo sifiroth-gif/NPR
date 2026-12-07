@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s34.text.094",
+ "cursor": "s34.text.095",
  "fold_errors": [],
  "checks": [
   {
@@ -10,13 +10,14 @@
   },
   {
    "turn": "s34.text.094",
-   "kind": "cognition",
-   "text": "lisa_yadomaru: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s34.text.094",
    "kind": "horror",
    "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (lisa_yadomaru). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
+  },
+  {
+   "turn": "s34.text.095",
+   "kind": "cognition",
+   "text": "lisa_yadomaru: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s34.text.094"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
