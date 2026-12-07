@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.028",
+  "cursor": "s33.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s33.text.028"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -882,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s33.text.029:0": {
+      "aliases": [
+        "canon:s33.text.029:0",
+        "s33.029: шестая душа — Тика Сихоин, первый капитан II, опора на s31.051. Шикай/банкай определены для встречи в закрытом профиле NPC; пока не показаны и не известны Шики."
+      ],
+      "facts": [],
+      "id": "canon:s33.text.029:0",
+      "kind": "canon",
+      "label": "s33.029: шестая душа — Тика Сихоин, первый капитан II, опора на s31.051. Шикай/банкай определены для встречи в закрытом профиле NPC; пока не показаны и не известны Шики.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s33.text.029"
       ]
     },
     "captive_guard": {
@@ -5554,7 +5569,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 162,
+      "mention_count": 163,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5562,13 +5577,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0023-03-24T09:01:30",
-          "excerpt": "з далёкого места. Голос. Он возник в том самом канале восприятия, через который Шики прежде чувствовал зов. **Неизвестный голос:** — Коссогта… На краткое мгновение Шики различил чужое воспоминание: беспредельная тьма и отделяющаяся от чего-то неизмеримо больше",
-          "source": "archive/session-030-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s30.text.019"
         },
         {
           "at": "0023-03-31T07:23:20",
@@ -5583,6 +5591,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.121"
+        },
+        {
+          "at": "0023-04-01T04:20:20",
+          "excerpt": "тело глубоко вросли адские образования. При каждом резком движении они натягивались, деформируя окружающие ткани. **Неизвестный капитан:** — Уходи. Сегодня хватит. Страж подобрал оружие здоровой рукой и попятился. Его товарищи поспешили за ним. Мужчина поверну",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.029"
         }
       ],
       "projections": [
@@ -20797,6 +20812,24 @@
         "s01.text.129"
       ]
     },
+    "place:8d1bfd5fd63509e2": {
+      "aliases": [
+        "place:8d1bfd5fd63509e2",
+        "Ад, внутренний периметр, ущелье Сихоина",
+        "внутренний периметр",
+        "ущелье Сихоина"
+      ],
+      "facts": [],
+      "id": "place:8d1bfd5fd63509e2",
+      "kind": "place",
+      "label": "Ад, внутренний периметр, ущелье Сихоина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s33.text.029"
+      ]
+    },
     "place:8d1d12980db9d524": {
       "aliases": [
         "place:8d1d12980db9d524",
@@ -30599,7 +30632,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -30607,13 +30640,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0013-03-22T10:46:00",
-          "excerpt": "азднование свадьбы <caption>Пятница, 22 марта 1290 года · 10:44</caption> ### Конохагакуре. Кабинет Шестого Хокагэ **Мугами Шики:** — Поддержанием мира в каком-то смысле. Поговорим об этом на собрании, но позже, пока у нас на носу празднование свадьбы. **Обито",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.056"
         },
         {
           "at": "0013-03-22T10:49:00",
@@ -30628,6 +30654,13 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
+        },
+        {
+          "at": "0023-04-01T04:20:20",
+          "excerpt": "По игре: Да #вхожу в ад и на поиски шестого# <text color=\"secondary\" size=\"xs\">8 ноября 2015 года · 23:47–23:51</text> ### Пограничная камера **Мугами Шики:** — Да. Дежурный дождался подтверждения от помощника и о",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.029"
         }
       ],
       "projections": [],
@@ -33545,8 +33578,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/soifon.json",
-        "s33.text.028"
+        "recovery/cast/soifon.json"
       ]
     },
     "sota": {
@@ -34689,6 +34721,64 @@
       ],
       "sources": [
         "recovery/cast/tetsu.json"
+      ]
+    },
+    "tika_shihoin": {
+      "aliases": [
+        "tika shihoin",
+        "Тика Сихоин"
+      ],
+      "facts": [],
+      "id": "tika_shihoin",
+      "kind": "npc",
+      "label": "Тика Сихоин",
+      "mention_count": 4,
+      "mentions": [
+        {
+          "at": "0023-03-30T00:44:20",
+          "excerpt": "да не собирался покидать Ад. Насилие для него стало самоцелью. **Кагэцу Арата:** — А другие? **Ямамото Гэнрюсай:** — Тика Сихоин. Первый капитан Второго. Не недооценивай его скорость. Он предпочитает убивать прежде, чем противник успевает понять, что началось ",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.051"
+        },
+        {
+          "at": "0023-03-30T00:45:20",
+          "excerpt": "ать окружающий воздух. Ямамото проводил его взглядом. Затем старик вновь обратился к Шики. **Ямамото Гэнрюсай:** — Тика Сихоин наверняка попытается проверить прочность твоей защиты. Нобуцуна, скорее всего, обрадуется возможности сражаться с необычным противник",
+          "source": "archive/session-031-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s31.text.052"
+        },
+        {
+          "at": "0023-04-01T01:01:20",
+          "excerpt": "овернулась к нему. Её пальцы, до этого лениво перебиравшие край покрывала, остановились. **Сой Фон:** — Тика Сихоин? Арата кивнул. **Кагэцу Арата:** — Ямамото предупреждал нас о его скорости. Она отодвинулась от Араты и опустила ноги на доски веранды. В её лиц",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.023"
+        },
+        {
+          "at": "0023-04-01T04:20:20",
+          "excerpt": "авленный клинок он держал обратным хватом. **Неизвестный капитан:** — А вот и ты. Он коротко улыбнулся, обнажив зубы. **Тика Сихоин:** — Тика Сихоин. Первый капитан Второго отряда. Его взгляд переместился на Суми. Правая стопа слегка развернулась, пятка припод",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.029"
+        }
+      ],
+      "projections": [
+        {
+          "fears": "Небытие под видом освобождения; беспомощность.",
+          "seen": "s33.text.029",
+          "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
+          "wants": "Вырваться из-под власти Ада, но сохранить собственное существование и возможность самому выбирать судьбу."
+        },
+        {
+          "fears": "Небытие под видом освобождения; беспомощность.",
+          "wants": "Вырваться из-под власти Ада, но сохранить собственное существование и возможность самому выбирать судьбу."
+        }
+      ],
+      "sources": [
+        "recovery/cast/tika_shihoin.json",
+        "recovery/HOT.json",
+        "s33.text.029"
       ]
     },
     "tikhiy_porog_seller": {
@@ -36338,5 +36428,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3574
+  "source_turns_indexed": 3575
 }
