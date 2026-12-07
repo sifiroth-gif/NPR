@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.167",
+  "cursor": "s32.text.168",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 147,
+      "mention_count": 148,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-03-30T23:24:20",
-          "excerpt": "игре# <caption>Суббота, 7 ноября 2015 года · 18:33–19:05</caption> **Мугами Шики:** — Это хорошо. **Кагэцу Арата:** — Вот! Наконец-то нашёл человека, которому не приходится объяснять, зачем я трачу на это деньги. Он рассмеялся и с удовольствием допил остаток с",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.104"
         },
         {
           "at": "0023-03-31T06:37:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.167"
+        },
+        {
+          "at": "0023-03-31T23:24:20",
+          "excerpt": "трость в тесном проходе. **Сой Фон:** — Вот сюда. Здесь никто не наступит. Арата выглянул из кухни. **Кагэцу Арата:** — Чай так чай. Сюнсуй, видишь? Не все приходят ко мне исключительно ради выпивки. Кёраку поправил край своего цветастого кимоно и с достоинств",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.168"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s32.text.167",
+          "seen": "s32.text.168",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s32.text.167"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -716,13 +715,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.167",
+          "seen": "s32.text.168",
           "state": "Сопровождает Такаду в IV, записала просьбу о занятиях."
         }
       ],
       "sources": [
         "recovery/cast/ayame_morita_iv.json",
-        "s32.text.167"
+        "s32.text.168"
       ]
     },
     "baki": {
@@ -892,20 +891,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.167:0": {
+    "canon:s32.text.168:0": {
       "aliases": [
-        "canon:s32.text.167:0",
-        "s32.text.167: прямой запрос игрока — медитация и ужин; вброс .136 о расширении компании учтён как необязательная возможность. Арата самостоятельно пригласил Рукию и Кёраку; всего 5"
+        "canon:s32.text.168:0",
+        "s32.text.168: личное имущество Шики снято и оставлено в прихожей, не передано хозяевам и не утрачено; Суми в ножнах, медицинская сумка, верхняя одежда, обувь. Чай заказан и подан, "
       ],
       "facts": [],
-      "id": "canon:s32.text.167:0",
+      "id": "canon:s32.text.168:0",
       "kind": "canon",
-      "label": "s32.text.167: прямой запрос игрока — медитация и ужин; вброс .136 о расширении компании учтён как необязательная возможность. Арата самостоятельно пригласил Рукию и Кёраку; всего 5",
+      "label": "s32.text.168: личное имущество Шики снято и оставлено в прихожей, не передано хозяевам и не утрачено; Суми в ножнах, медицинская сумка, верхняя одежда, обувь. Чай заказан и подан, ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.167"
+        "s32.text.168"
       ]
     },
     "captive_guard": {
@@ -6747,7 +6746,7 @@
       "id": "kyoraku",
       "kind": "npc",
       "label": "Сюнсуй Кёраку",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0023-03-24T11:44:00",
@@ -6755,13 +6754,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
-        },
-        {
-          "at": "0023-03-31T09:59:20",
-          "excerpt": "заметно восстановилась, хотя до привычного полного резерва было ещё далеко. Из административного корпуса вышел Сюнсуй Кёраку. На плечи главнокомандующего было наброшено знакомое цветастое кимоно, поверх капитанского одеяния. Соломенную шляпу он держал в руке. ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.120"
         },
         {
           "at": "0023-03-31T10:33:20",
@@ -6776,11 +6768,18 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.167"
+        },
+        {
+          "at": "0023-03-31T23:24:20",
+          "excerpt": "но ради выпивки. Кёраку поправил край своего цветастого кимоно и с достоинством поставил чашку на стол. **Сюнсуй Кёраку:** — Я пришёл ради рыбы. Выпивка — досадное совпадение. Сой Фон посмотрела на стоявшую перед ним бутылку сакэ. **Сой Фон:** — Уже второе. Ру",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.168"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.167",
+          "seen": "s32.text.168",
           "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
         },
         {
@@ -6789,8 +6788,7 @@
       ],
       "sources": [
         "recovery/cast/kyoraku.json",
-        "recovery/HOT.json",
-        "s32.text.167"
+        "recovery/HOT.json"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -11730,6 +11728,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s32.text.168",
         "s32.text.167"
       ]
     },
@@ -31317,7 +31316,7 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.167",
+          "seen": "s32.text.168",
           "state": "Пришла по приглашению Араты на частный ужин, помогает расставлять чашки."
         },
         {
@@ -31327,7 +31326,7 @@
       "sources": [
         "recovery/cast/rukia.json",
         "recovery/HOT.json",
-        "s32.text.167"
+        "s32.text.168"
       ]
     },
     "rybak": {
@@ -33468,7 +33467,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33476,13 +33475,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-03-31T12:52:12",
-          "excerpt": "тура. На галерее появились трое синигами. Один из них был среди учеников, наблюдавших утреннее состязание с Сой Фон. Он остановился у перил, тогда как двое других заняли место немного поодаль. Дежурный офицер поднялся с табурета. Его взгляд задержался на повре",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.151"
         },
         {
           "at": "0023-03-31T18:10:12",
@@ -33497,28 +33489,35 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.167"
+        },
+        {
+          "at": "0023-03-31T23:24:20",
+          "excerpt": "нял обувь и верхнюю одежду. Суми вместе с ножнами и медицинскую сумку аккуратно разместил в прихожей. Сой Фон освободила для них нижнюю полку. Клинок она придержала за конец ножен, пока Шики укладывал его, совершенно естественно, как придерживают чужую трость ",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.168"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s32.text.167",
-          "state": "Дома в простой тёмной одежде, встречает Шики на ужине.",
+          "seen": "s32.text.168",
+          "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
         },
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "state": "Дома в простой тёмной одежде, встречает Шики на ужине.",
+          "state": "Дома, помогает принимать гостей.",
           "wants": "Удержать кордон и защитить людей."
         }
       ],
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s32.text.167"
+        "s32.text.168"
       ]
     },
     "sota": {
@@ -35514,8 +35513,7 @@
     "xii_specimen_keeper_s32": {
       "aliases": [
         "xii specimen keeper s32",
-        "Нагиса Окабэ",
-        "xii_specimen_keeper_s32"
+        "Нагиса Окабэ"
       ],
       "facts": [],
       "id": "xii_specimen_keeper_s32",
@@ -35545,8 +35543,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/xii_specimen_keeper_s32.json",
-        "s32.text.167"
+        "recovery/cast/xii_specimen_keeper_s32.json"
       ]
     },
     "yamamoto": {
@@ -36312,5 +36309,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3541
+  "source_turns_indexed": 3542
 }
