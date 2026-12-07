@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.099: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s34.text.098: Исанэ Котэцу (`npc/isane`), Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.097: Исанэ Котэцу (`npc/isane`)
 - s34.text.096: Лиза Ядомару (`npc/lisa_yadomaru`)
