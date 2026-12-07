@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s34.text.067",
+ "cursor": "s34.text.068",
  "fold_errors": [],
  "checks": [
   {
@@ -16,19 +16,14 @@
   {
    "turn": "s34.text.067",
    "kind": "cognition",
-   "text": "hell_captain_08: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s34.text.063"
-  },
-  {
-   "turn": "s34.text.067",
-   "kind": "cognition",
    "text": "hell_inmate_mori: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s34.text.066"
   },
   {
-   "turn": "s34.text.067",
-   "kind": "will",
-   "text": "«Мори» появляется уже 4 раз, а воли у него нет: задай d.cast.hell_inmate_mori.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s34.text.068",
+   "kind": "cognition",
+   "text": "hell_captain_08: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s34.text.063"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
