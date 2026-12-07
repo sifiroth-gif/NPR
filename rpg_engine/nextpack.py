@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -414,6 +415,17 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
     _fit(pack)
+    # Optional retrieval must not displace rules, dice, clocks, or NPC cues.
+    facts = (extra or {}).get("scene_facts") or {}
+    if facts.get("items") and _size(pack) < TARGET_BYTES:
+        ceiling = min(TARGET_BYTES, _size(pack) + 4096)
+        compact = dict(facts, items=list(facts["items"]))
+        pack["scene_facts"] = compact
+        while compact["items"] and _size(pack) > ceiling:
+            compact["items"].pop()
+            compact["omitted"] = compact.get("omitted", 0) + 1
+        if not compact["items"]:
+            pack.pop("scene_facts", None)
     return pack
 
 
@@ -545,10 +557,62 @@ def _write(state_dir, pack):
     return True
 
 
+SOURCE_TURN = re.compile(r"(?<![\w.])s(\d{2,})\.text\.\d{3,4}(?![\w.])")
+
+
+def _attach_source_routes(state_dir, pack):
+    """Bounded existing primary-file routes. A path is not a verified claim."""
+    root = Path(state_dir)
+    ids = {}
+
+    def add(value):
+        if isinstance(value, str):
+            for m in SOURCE_TURN.finditer(value):
+                ids.setdefault(m.group(), int(m.group(1)))
+
+    add(pack.get("cursor"))
+    for person in (pack.get("present") or {}).values():
+        for fact in (person.get("current_facts") or {}).get("facts", []):
+            add(fact.get("source"))
+        for snapshot in (person.get("state_snapshot") or {}).values():
+            add(snapshot.get("source"))
+        for cue in (person.get("portrayal") or {}).values():
+            add(cue.get("source"))
+        for item in person.get("past") or []:
+            add(item)
+    for entity in (pack.get("scene_facts") or {}).get("items", []):
+        for fact in entity.get("facts", []):
+            add(fact.get("source"))
+    for answer in (pack.get("recall") or {}).get("answers", []):
+        for hit in answer.get("top", []):
+            add(hit.get("id"))
+
+    if not ids or _size(pack) >= TARGET_BYTES:
+        return
+    ceiling = min(TARGET_BYTES, _size(pack) + 4096)
+    routes = {}
+    pack["source_routes"] = {"as_of": pack.get("cursor"), "turns": routes,
+                            "rule": "Открой нужные источники одним пакетом; путь не подтверждает содержание. "
+                                    "Пропущенный ID ищи адресно."}
+    for turn, session in list(ids.items())[:32]:
+        direct = f"archive/turns/s{session:02}/{turn}.md"
+        journal = f"archive/session-{session:03}-turns.jsonl"
+        if (root / direct).is_file():
+            routes[turn] = direct
+        elif (root / journal).is_file():
+            routes[turn] = f"{journal}#{turn}"
+        if _size(pack) > ceiling:
+            routes.pop(turn, None)
+            break
+    if not routes:
+        pack.pop("source_routes", None)
+
+
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,
           news=None, extra=None):
     pack = build(hot, brief, checks, lore.load(state_dir), always_present, directives.view(state_dir, hot),
                  happened=happened, echoed=echoed, near=near, recall=recall, news=news, extra=extra)
+    _attach_source_routes(state_dir, pack)
     _write(state_dir, pack)
     return pack
 

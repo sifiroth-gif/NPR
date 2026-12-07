@@ -212,3 +212,30 @@ def claim_errors(ledger, turn):
     _update(candidate, turn)
     return [f"{r['entity']}.{r['field']}: missing supersession for {', '.join(r['active'])}"
             for r in candidate.get("conflicts", []) if r not in ledger.get("conflicts", [])]
+
+
+def scene_view(ledger, *, scene=None, cursor=None, action="", exclude=(), limit=4):
+    """Bounded exact scene/action matches outside the NPC roster; player-known only."""
+    scene, cursor = scene or {}, cursor or {}
+    excluded = set(exclude)
+    visible = {}
+    for key, card in ledger.get("entities", {}).items():
+        if key in excluded:
+            continue
+        facts = [fact for fact in card.get("facts", [])
+                 if fact.get("visibility") == "player_known" and active_at(fact, cursor.get("at"))]
+        if facts:
+            visible[key] = dict(card, facts=facts)
+    matched = activate({"entities": visible}, scene=scene, cursor=cursor,
+                       action=action, limit=max(1, limit))
+    result = []
+    for item in matched["activated"]:
+        facts = current_view({"entities": visible}, [item["id"]], cursor.get("at"))
+        if item["id"] in facts:
+            by_id = {fact["id"]: fact for fact in facts[item["id"]]["facts"]}
+            result.append({"id": item["id"], "label": item["label"],
+                           "activated_by": item["activated_by"],
+                           "facts": [by_id[x["id"]] for x in item["facts"]]})
+    return {"items": result, "omitted": max(0, matched["total_activated"] - len(result)),
+            "rule": "Заявка — ключ поиска, не совершённое действие. "
+                    "Знание NPC и изменяемый факт сверить по источнику."}

@@ -247,6 +247,7 @@ def view(state, hot):
         return {"error": answer["error"], "file": ANSWER}
     return {"file": ANSWER, "mode": answer.get("mode"), "rule": NEXT_RULE,
             "answers": [{"q": a["q"], "top": [{"id": h["id"], "at": h["at"], "how": h["how"],
-                                                 "what": _short(h["what"], 150)}
+                                                 "what": _short(h["what"], 150),
+                                                 "source": h.get("source"), "lines": h.get("lines")}
                                                 for h in a["hits"][:NEXT_HITS]]}
                         for a in answer.get("answers") or []]}

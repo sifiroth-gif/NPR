@@ -1748,6 +1748,14 @@ def fold(state_dir):
     extra["current_facts"] = entity_memory.current_view(
         ledger, (hot.get("scene") or {}).get("present") or [],
         (hot.get("cursor") or {}).get("at"))
+    # The last accepted action seeds retrieval, not new world facts.
+    latest = accepted[-1] if accepted else {}
+    cursor = hot.get("cursor") or {}
+    scene = hot.get("scene") or {}
+    action = (latest.get("player") or "") if latest.get("id") == cursor.get("id") else ""
+    extra["scene_facts"] = entity_memory.scene_view(
+        ledger, scene=scene, cursor=cursor, action=action,
+        exclude=scene.get("present") or [])
     if favor_item:
         extra["favor"] = favor_item
     unease_item = favor.unease_must(hot, set(_always_present(state_dir)))
