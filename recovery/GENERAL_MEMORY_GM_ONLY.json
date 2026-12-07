@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.081",
+  "cursor": "s34.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,22 +883,6 @@
         "s31.text.037"
       ]
     },
-    "canon:s34.text.081:0": {
-      "aliases": [
-        "canon:s34.text.081:0",
-        "s34.text.081: Катори добровольно выбрала человеческую жизнь в специальном гигае вместо круговорота. Просит передать Садзанами Восьмому отряду при его согласии; меч остаётся у Шики."
-      ],
-      "facts": [],
-      "id": "canon:s34.text.081:0",
-      "kind": "canon",
-      "label": "s34.text.081: Катори добровольно выбрала человеческую жизнь в специальном гигае вместо круговорота. Просит передать Садзанами Восьмому отряду при его согласии; меч остаётся у Шики.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s34.text.081"
-      ]
-    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1259,6 +1243,31 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
+      ]
+    },
+    "clock:katori_gigai_request": {
+      "aliases": [
+        "clock:katori gigai request",
+        "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить.",
+        "katori_gigai_request",
+        "katori gigai request"
+      ],
+      "facts": [],
+      "id": "clock:katori_gigai_request",
+      "kind": "clock",
+      "label": "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "due": "0023-04-02T09:54:23",
+          "owner": "urahara",
+          "what": "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить."
+        }
+      ],
+      "sources": [
+        "recovery/GM_ONLY.json",
+        "s34.text.082"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -3576,7 +3585,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3584,13 +3593,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:45:23",
-          "excerpt": "Накамура сделал первый самостоятельный шаг, она прикрыла глаза ладонью. Её плечи едва заметно вздрогнули. **Бацуунсай Катори:** — Не выбрасывайте носилки. Они ещё кому-нибудь пригодятся. Тацу тихо рассмеялся. Вместе с одним из узников он поднял освободившиеся ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.079"
         },
         {
           "at": "0023-04-02T09:46:23",
@@ -3605,26 +3607,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.081"
+        },
+        {
+          "at": "0023-04-02T09:49:23",
+          "excerpt": "из шкафа чистый лист и начал записывать параметры её духовного тела, женщина выпрямилась внутри кокона. **Бацуунсай Катори:** — Молодой человек, мне когда-то тоже приходилось заполнять подобные бумаги. Ненавидела это занятие. Дежурный невольно улыбнулся. Он по",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.082"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.081",
-          "state": "Очищенная душа в коконе. Выбрала человеческую жизнь; желает передать Садзанами Восьмому отряду, согласие отряда неизвестно.",
+          "seen": "s34.text.082",
+          "state": "В коконе, ожидает специальный гигай, спокойно наблюдает за работой дежурных.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Очищенная душа в коконе. Выбрала человеческую жизнь; желает передать Садзанами Восьмому отряду, согласие отряда неизвестно.",
+          "state": "В коконе, ожидает специальный гигай, спокойно наблюдает за работой дежурных.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.081"
+        "s34.text.082"
       ]
     },
     "hell_contour": {
@@ -5604,7 +5613,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5612,13 +5621,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T09:37:23",
-          "excerpt": "015 года · 05:18</caption> ### Ад. Долина белого пепла Шики протянул отросток, забирая меч с пепла. Садзанами поднялся над оставленным телом Катори. На ножнах сохранились многочисленные царапины, а под обмоткой рукояти виднелись потемневшие от времени участки ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.078"
         },
         {
           "at": "0023-04-02T09:46:23",
@@ -5633,6 +5635,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.081"
+        },
+        {
+          "at": "0023-04-02T09:49:23",
+          "excerpt": "ла за движениями его рук. Сангэнган различал у неё устойчивый ритм собственной духовной активности; связь с Садзанами сохранялась. Из соседнего помещения вернулся младший сотрудник. **Младший специалист:** — Сообщение передано. Просьбу о срочности тоже указал.",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.082"
         }
       ],
       "projections": [
@@ -10257,7 +10266,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.081",
+        "s34.text.082",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -37528,8 +37537,15 @@
       "status": "projected",
       "to": "isane",
       "type": "owned_by"
+    },
+    {
+      "from": "clock:katori_gigai_request",
+      "source": "recovery/GM_ONLY.json",
+      "status": "projected",
+      "to": "urahara",
+      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3679
+  "source_turns_indexed": 3680
 }
