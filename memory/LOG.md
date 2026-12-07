@@ -57,5 +57,3 @@
 - s34.text.035: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`, поправки игрока: 1
 - s34.text.034: Кинроку Идзухара (`npc/hell_captain_07`), бой
 - s34.text.033: Кинроку Идзухара (`npc/hell_captain_07`), бой
-- s34.text.032: Кинроку Идзухара (`npc/hell_captain_07`), бой
-- s34.text.031: Кинроку Идзухара (`npc/hell_captain_07`)
