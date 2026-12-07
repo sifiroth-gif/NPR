@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s33.text.051: поправки игрока: 1
+- s33.text.050: поправки игрока: 1
+- s33.text.049: Тика Сихоин (`npc/tika_shihoin`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Исанэ Котэцу (`npc/isane`), Йоруичи Сихоин (`npc/yoruichi`), поправки игрока: 1
 - s33.text.048: Тика Сихоин (`npc/tika_shihoin`), Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Маюри Куроцучи (`npc/mayuri`), поправки игрока: 1
 - s33.text.047: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s33.text.046: Тика Сихоин (`npc/tika_shihoin`), Сой Фон (`npc/soifon`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
@@ -58,6 +61,3 @@
 - s32.text.169: Кучики Рукия (`npc/rukia`), Сюнсуй Кёраку (`npc/kyoraku`), Кагэцу Арата (`npc/arata`), поправки игрока: 1
 - s32.text.168: Сой Фон (`npc/soifon`), Кучики Рукия (`npc/rukia`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
 - s32.text.167: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Кучики Рукия (`npc/rukia`), Сюнсуй Кёраку (`npc/kyoraku`), Нагиса Окабэ (`npc/xii_specimen_keeper_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
-- s32.text.166: Сюнсуй Кёраку (`npc/kyoraku`), вещь `isane_lesson_letter_s32`, поправки игрока: 1
-- s32.text.165: Кучики Рукия (`npc/rukia`), Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), вещь `hell_report_s32`, поправки игрока: 1
-- s32.text.164: Сюнсуй Кёраку (`npc/kyoraku`), Кэнъити Нарасаки (`npc/kenichi_narasaki_vii`), Такада (`npc/takada_s32`), Аямэ Морита (`npc/ayame_morita_iv`), поправки игрока: 1
