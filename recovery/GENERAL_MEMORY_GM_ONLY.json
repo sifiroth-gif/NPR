@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.054",
+  "cursor": "s34.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2928,7 +2928,7 @@
       "id": "gin",
       "kind": "npc",
       "label": "Гин Ичимару",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-04-01T22:40:08",
@@ -2936,13 +2936,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.046"
-        },
-        {
-          "at": "0023-04-01T22:47:08",
-          "excerpt": "он служил при вас? <caption>9 ноября 2015 года · 18:28</caption> ### Сейрейтей. Тринадцатый отряд **Гин Ичимару:** — Идзуру? Да. Мой бывший лейтенант. Гин произнёс его имя без привычной игривости. Он поднял корзину со скамьи, но вместо того чтобы направиться к",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.051"
         },
         {
           "at": "0023-04-01T22:49:08",
@@ -2957,21 +2950,24 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.054"
+        },
+        {
+          "at": "0023-04-01T23:09:08",
+          "excerpt": "ым мелкими иероглифами. Он указал на одну из строк и негромко попросил помочь разобраться с рапортом. **Гин Ичимару:** — Вот здесь вы написали, что посторонних не обнаружено. А вы их искали? Молодой человек замялся. Сангэнган различал ускорившийся пульс и мелк",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.054",
-          "state": "Закончил ужин, пометил служебный лист и вернул его офицеру; намерен утром получить остальные материалы."
-        },
-        {
-          "state": "Закончил ужин, пометил служебный лист и вернул его офицеру; намерен утром получить остальные материалы."
+          "seen": "s34.text.055",
+          "state": "Ушёл после ужина к служебным помещениям XIII; помог сослуживцу с точной формулировкой рапорта."
         }
       ],
       "sources": [
         "recovery/cast/gin.json",
-        "recovery/HOT.json",
-        "s34.text.054"
+        "s34.text.055"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -16837,6 +16833,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s34.text.055",
         "s34.text.054"
       ]
     },
@@ -33827,15 +33824,10 @@
           "role": "по подписи в сцене",
           "seen": "s34.text.042",
           "state": "Остался в XI после тренировки."
-        },
-        {
-          "role": "по подписи в сцене",
-          "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json",
-        "recovery/HOT.json"
+        "recovery/cast/shirokoplechiy_sinigami.json"
       ]
     },
     "shizune": {
@@ -37209,5 +37201,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3654
+  "source_turns_indexed": 3655
 }
