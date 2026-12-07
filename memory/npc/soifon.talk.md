@@ -1,4 +1,4 @@
-# Сой Фон · разговоры с Шики (82 ходов)
+# Сой Фон · разговоры с Шики (83 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -6,4 +6,4 @@
 - s30: 21 ходов, s30.text.004–s30.text.063 → `memory/npc/soifon.talk.s30.md`
 - s31: 11 ходов, s31.text.001–s31.text.032 → `memory/npc/soifon.talk.s31.md`
 - s32: 24 ходов, s32.text.135–s32.text.175 → `memory/npc/soifon.talk.s32.md`
-- s33: 26 ходов, s33.text.003–s33.text.047 → `memory/npc/soifon.talk.s33.md`
+- s33: 27 ходов, s33.text.003–s33.text.048 → `memory/npc/soifon.talk.s33.md`
