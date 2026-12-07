@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.064",
+  "cursor": "s34.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3575,26 +3575,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.064"
+        },
+        {
+          "at": "0023-04-02T09:15:08",
+          "excerpt": "носилось его тяжёлое дыхание. Тацу сидел рядом, придерживая ладонью край пропитанной кровью повязки. **Бацуунсай Катори:** — Да. По крайней мере, тех, кого удерживают цепи. Она указала на одного из стоявших в строю мужчин. Тот оттянул ворот одежды, обнажив дли",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.065"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.064",
-          "state": "Показала своё подразделение, объяснила условия защиты и подчинения.",
+          "seen": "s34.text.065",
+          "state": "Ответила о повторном восстановлении тел узников, остаётся у арки.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Показала своё подразделение, объяснила условия защиты и подчинения.",
+          "state": "Ответила о повторном восстановлении тел узников, остаётся у арки.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.064"
+        "s34.text.065"
       ]
     },
     "hell_contour": {
@@ -3626,7 +3633,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3641,11 +3648,18 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.064"
+        },
+        {
+          "at": "0023-04-02T09:15:08",
+          "excerpt": "мнил, что с ним сделали, но уже не узнавал половину из нас. Катори отпустила строй коротким движением руки. Мори подошёл к носилкам и начал проверять крепления. Остальные вернулись под свод арки. Один из них сел на камень и принялся разминать непослушную ногу.",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.064",
+          "seen": "s34.text.065",
           "state": "В строю у стены арки."
         },
         {
@@ -3654,8 +3668,7 @@
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
-        "recovery/HOT.json",
-        "s34.text.064"
+        "recovery/HOT.json"
       ]
     },
     "hell_inmate_nakamura": {
@@ -3705,8 +3718,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_nakamura.json",
-        "s34.text.064"
+        "recovery/cast/hell_inmate_nakamura.json"
       ]
     },
     "hell_inmate_tatsu": {
@@ -3718,7 +3730,7 @@
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3740,6 +3752,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.064"
+        },
+        {
+          "at": "0023-04-02T09:15:08",
+          "excerpt": "вецов, умерших тут? Катори посмотрела на Накамуру. Из глубины укрытия доносилось его тяжёлое дыхание. Тацу сидел рядом, придерживая ладонью край пропитанной кровью повязки. **Бацуунсай Катори:** — Да. По крайней мере, тех, кого удерживают цепи. Она указала на ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.065"
         }
       ],
       "projections": [
@@ -3749,8 +3768,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_tatsu.json",
-        "s34.text.064"
+        "recovery/cast/hell_inmate_tatsu.json"
       ]
     },
     "hell_report_s32": {
@@ -19740,10 +19758,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.064",
+        "s34.text.065",
         "s34.text.059",
         "s34.text.060",
-        "s34.text.063"
+        "s34.text.063",
+        "s34.text.064"
       ]
     },
     "place:777c32076f85da92": {
@@ -37414,5 +37433,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3662
+  "source_turns_indexed": 3663
 }
