@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.058",
+  "cursor": "s34.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3550,6 +3550,37 @@
         "recovery/cast/hell_captain_07.json"
       ]
     },
+    "hell_captain_08": {
+      "aliases": [
+        "hell captain 08",
+        "Неизвестная капитан"
+      ],
+      "facts": [],
+      "id": "hell_captain_08",
+      "kind": "npc",
+      "label": "Неизвестная капитан",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
+          "seen": "s34.text.059",
+          "state": "Стоит у арки с обнажённым запечатанным клинком, цепь удерживает её; замечает незнакомца.",
+          "voice": "Короткая спокойная речь, не угрожает без причины.",
+          "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
+        },
+        {
+          "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
+          "state": "Стоит у арки с обнажённым запечатанным клинком, цепь удерживает её; замечает незнакомца.",
+          "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
+        }
+      ],
+      "sources": [
+        "recovery/cast/hell_captain_08.json",
+        "recovery/HOT.json",
+        "s34.text.059"
+      ]
+    },
     "hell_contour": {
       "aliases": [
         "hell contour"
@@ -5856,7 +5887,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 172,
+      "mention_count": 173,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -5864,13 +5895,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0023-04-01T21:12:25",
-          "excerpt": "но повернул клинок, лежавший у него на коленях. Страж немедленно замолчал. Затем капитан обратился к остальным. **Неизвестный капитан:** — Продолжим. Кто из вас сегодня готов занять моё место? Никто не ответил. Удерживающая цепь тянулась непосредственно к его ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.029"
         },
         {
           "at": "0023-04-01T21:13:25",
@@ -5885,6 +5909,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.031"
+        },
+        {
+          "at": "0023-04-02T09:11:08",
+          "excerpt": "ладони длинный металлический шип. Существо издало хриплый звук. Женщина отступила, позволяя ему подняться. **Неизвестный капитан:** — Убирайся. И передай остальным, что в эту арку они не войдут. Страж подхватил повреждённую руку и поплёлся прочь. Из-под свода ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.059"
         }
       ],
       "projections": [
@@ -10561,12 +10592,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.058",
         "s31.text.037",
         "s31.text.038",
         "s32.text.022",
         "s34.text.026",
-        "s34.text.027"
+        "s34.text.027",
+        "s34.text.058"
       ]
     },
     "place:0b94fce5b4e376d9": {
@@ -19540,6 +19571,24 @@
       "sources": [
         "s12.text.008",
         "s12.text.009"
+      ]
+    },
+    "place:77694ec7bd60f610": {
+      "aliases": [
+        "place:77694ec7bd60f610",
+        "Ад, долина белого пепла, восьмая удерживающая связь",
+        "долина белого пепла",
+        "восьмая удерживающая связь"
+      ],
+      "facts": [],
+      "id": "place:77694ec7bd60f610",
+      "kind": "place",
+      "label": "Ад, долина белого пепла, восьмая удерживающая связь",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.059"
       ]
     },
     "place:777c32076f85da92": {
@@ -34815,7 +34864,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 192,
+      "mention_count": 193,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -34823,13 +34872,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-04-01T00:29:20",
-          "excerpt": "обственную ладонь. **Кагэцу Арата:** — Например, я создаю огонь посредством Кидо. Ты превращаешь этот огонь в живое существо? Или это возможно только с твоими техниками? Кёраку придвинулся ближе. В духовных структурах трёх собеседников не происходило ничего не",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.012"
         },
         {
           "at": "0023-04-01T15:16:25",
@@ -34844,6 +34886,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.028"
+        },
+        {
+          "at": "0023-04-02T09:11:08",
+          "excerpt": "нщины лежал адский страж. Она прижала его к земле коленом и вытащила из его ладони длинный металлический шип. Существо издало хриплый звук. Женщина отступила, позволяя ему подняться. **Неизвестный капитан:** — Убирайся. И передай остальным, что в эту арку они ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.059"
         }
       ],
       "projections": [
@@ -37210,5 +37259,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3658
+  "source_turns_indexed": 3659
 }
