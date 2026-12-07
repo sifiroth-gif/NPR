@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.058",
+  "cursor": "s33.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s33.text.058"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -884,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s33.text.058:0": {
+    "canon:s33.text.059:0": {
       "aliases": [
-        "canon:s33.text.058:0",
-        "s33.058: 01:39–08:39 медитация семь часов, чакра 400/600 от прямого уточнения 50; Тика передан под наблюдение IV, сопровождает Йоруичи. Шестая цепь не восстановилась, девять осталь"
+        "canon:s33.text.059:0",
+        "s33.059: OOC замечание игрока — Урахара и Йоруичи должны сохранять самостоятельное любопытство к Шики после ночной встречи; не делать их безразличными и не превращать разговор в до"
       ],
       "facts": [],
-      "id": "canon:s33.text.058:0",
+      "id": "canon:s33.text.059:0",
       "kind": "canon",
-      "label": "s33.058: 01:39–08:39 медитация семь часов, чакра 400/600 от прямого уточнения 50; Тика передан под наблюдение IV, сопровождает Йоруичи. Шестая цепь не восстановилась, девять осталь",
+      "label": "s33.059: OOC замечание игрока — Урахара и Йоруичи должны сохранять самостоятельное любопытство к Шики после ночной встречи; не делать их безразличными и не превращать разговор в до",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.058"
+        "s33.text.059"
       ]
     },
     "captive_guard": {
@@ -3992,7 +3991,7 @@
       "id": "isane",
       "kind": "npc",
       "label": "Исанэ Котэцу",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -4000,13 +3999,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T05:49:20",
-          "excerpt": "итель. В 01:28 в грудной клетке Сихоина произошло первое самостоятельное сокращение сердца. Исанэ опустилась возле него. **Исанэ Котэцу:** — Пульс есть. Дыхание пока недостаточное. Медики начали поддерживать его дыхание. Арата контролировал целостность духовно",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.055"
         },
         {
           "at": "0023-04-01T05:57:20",
@@ -4021,21 +4013,35 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.057"
+        },
+        {
+          "at": "0023-04-01T13:15:20",
+          "excerpt": "вышла Исанэ. Под мышкой она держала папку с клиническими материалами. Увидев собеседников, капитан остановилась. **Исанэ Котэцу:** — Господа, у нас через четыре минуты начинается занятие. **Йоруичи Сихоин:** — Мы можем послушать? Урахара развернул веер и улыбн",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.059"
         }
       ],
       "projections": [
         {
           "fears": "Потеря пациента при следующем натяжении.",
           "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "seen": "s33.text.058",
-          "state": "Покинула камеру, оставила медика рядом с Шики и передала через него напоминание о занятии.",
+          "seen": "s33.text.059",
+          "state": "В госпитале IV, собрала слушателей и подготовила клинические материалы, занятие начинается в 09:00.",
           "voice": "Собранная, решительная в медицинском кризисе.",
+          "wants": "Сохранить жизнь пациента, не разрушая удержание."
+        },
+        {
+          "fears": "Потеря пациента при следующем натяжении.",
+          "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
+          "state": "В госпитале IV, собрала слушателей и подготовила клинические материалы, занятие начинается в 09:00.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
         "recovery/cast/isane.json",
-        "s33.text.058"
+        "recovery/HOT.json",
+        "s33.text.059"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -7611,8 +7617,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mayuri.json",
-        "s33.text.058"
+        "recovery/cast/mayuri.json"
       ]
     },
     "meat_purchase_s21": {
@@ -9695,7 +9700,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.058",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9718,7 +9722,8 @@
         "s31.text.055",
         "s31.text.056",
         "s32.text.025",
-        "s32.text.026"
+        "s32.text.026",
+        "s32.text.029"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -17207,6 +17212,26 @@
         "s19.text.121",
         "s19.text.122",
         "s19.text.123"
+      ]
+    },
+    "place:5f5614944ac2b1be": {
+      "aliases": [
+        "place:5f5614944ac2b1be",
+        "Общество душ, Сейрейтей, госпиталь IV, у учебного помещения",
+        "Общество душ",
+        "Сейрейтей",
+        "госпиталь IV",
+        "у учебного помещения"
+      ],
+      "facts": [],
+      "id": "place:5f5614944ac2b1be",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, госпиталь IV, у учебного помещения",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s33.text.059"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -32563,11 +32588,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s33.text.054"
+          "since": "s33.text.054",
+          "turn": "s33.text.059"
         }
       ],
       "sources": [
-        "s33.text.054"
+        "s33.text.059"
       ]
     },
     "shiki_kakashi_coin_s19": {
@@ -32925,11 +32951,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s33.text.054"
+          "since": "s33.text.054",
+          "turn": "s33.text.059"
         }
       ],
       "sources": [
-        "s33.text.054"
+        "s33.text.059"
       ]
     },
     "shiki_yamato_coin_s19": {
@@ -33667,8 +33694,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/soifon.json",
-        "s33.text.058"
+        "recovery/cast/soifon.json"
       ]
     },
     "sota": {
@@ -34816,8 +34842,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -34864,8 +34889,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s33.text.058"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tika_shihoin_zanpakuto": {
@@ -34881,12 +34905,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
-          "since": "s33.text.040"
+          "holder": "soifon",
+          "since": "s33.text.040",
+          "turn": "s33.text.059"
         }
       ],
       "sources": [
-        "s33.text.040"
+        "s33.text.059"
       ]
     },
     "tikhiy_porog_seller": {
@@ -35333,7 +35358,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -35341,13 +35366,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-01T05:39:20",
-          "excerpt": "оводящую систему. Урахара снял панаму. Его прежнее легкомысленное выражение сменилось сосредоточенным вниманием. **Кисукэ Урахара:** — Вы исследуете материал непосредственно собственным организмом? Маюри молча придвинул измерительный прибор ближе. Образец гига",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.054"
         },
         {
           "at": "0023-04-01T05:49:20",
@@ -35362,18 +35380,29 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.056"
+        },
+        {
+          "at": "0023-04-01T13:15:20",
+          "excerpt": "треннего обследования Тики. **Йоруичи Сихоин:** — О, наш ночной знакомый! Она спрыгнула с подоконника. **Кисукэ Урахара:** — Мугами-сан, доброе утро. Наш пациент уже требует завтрак и сведения о современных школах рукопашного боя. Урахара сложил медицинские за",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.059"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.058",
-          "state": "Покинул пограничную камеру с инструментами.",
+          "seen": "s33.text.059",
+          "state": "В госпитале после утреннего обследования Тики; интересуется образцом и способом исследования, попросил присутствовать на занятии.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "В госпитале после утреннего обследования Тики; интересуется образцом и способом исследования, попросил присутствовать на занятии."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "s33.text.058"
+        "recovery/HOT.json",
+        "s33.text.059"
       ]
     },
     "utsuro": {
@@ -36036,7 +36065,7 @@
       "id": "yoruichi",
       "kind": "npc",
       "label": "Йоруичи Сихоин",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0023-04-01T04:34:20",
@@ -36044,13 +36073,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.044"
-        },
-        {
-          "at": "0023-04-01T05:49:20",
-          "excerpt": "лось исчезновение духовной силы. **Тика Сихоин:** — А-А-А-А! Йоруичи инстинктивно схватила его формирующуюся кисть. **Йоруичи Сихоин:** — Держись, старик! Рэйрёку, которое Сихоин накапливал столетиями, стремительно расходовалось на закрепление души в материаль",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.055"
         },
         {
           "at": "0023-04-01T05:57:20",
@@ -36065,19 +36087,31 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.058"
+        },
+        {
+          "at": "0023-04-01T13:15:20",
+          "excerpt": "на, сидела Йоруичи. Рядом с ней стоял Урахара, рассматривавший результаты утреннего обследования Тики. **Йоруичи Сихоин:** — О, наш ночной знакомый! Она спрыгнула с подоконника. **Кисукэ Урахара:** — Мугами-сан, доброе утро. Наш пациент уже требует завтрак и с",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.059"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.058",
-          "state": "Сопроводила Тику под медицинское наблюдение.",
+          "seen": "s33.text.059",
+          "state": "В госпитале с Урахарой, спросила Шики о происхождении, хочет послушать занятие.",
           "voice": "Свободная, короткая, с иронией.",
+          "wants": "Увидеть предка и помочь найти способ его сохранения."
+        },
+        {
+          "state": "В госпитале с Урахарой, спросила Шики о происхождении, хочет послушать занятие.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
         }
       ],
       "sources": [
         "recovery/cast/yoruichi.json",
-        "s33.text.058"
+        "recovery/HOT.json",
+        "s33.text.059"
       ]
     },
     "yumichika": {
@@ -36641,26 +36675,26 @@
     },
     {
       "from": "tika_shihoin_zanpakuto",
-      "source": "s33.text.040",
+      "source": "s33.text.059",
       "status": "projected",
-      "to": "shiki",
+      "to": "soifon",
       "type": "held_by"
     },
     {
       "from": "shiki_gigai_sample",
-      "source": "s33.text.054",
+      "source": "s33.text.059",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "shiki_wound_gigai_sample",
-      "source": "s33.text.054",
+      "source": "s33.text.059",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3599
+  "source_turns_indexed": 3600
 }
