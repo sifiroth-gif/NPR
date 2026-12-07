@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.161",
+  "cursor": "s32.text.162",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.161:0": {
+    "canon:s32.text.162:0": {
       "aliases": [
-        "canon:s32.text.161:0",
-        "s32.text.161: делегированный ответ Шики основан на s32.108–114, ограничен вопросом о личности и памяти Сигё. Раненый страж был виден .108, причину ранения связывали с Сигё по конте"
+        "canon:s32.text.162:0",
+        "s32.text.162: Нарасаки записал свидетельство об уходе Сигё в круговорот и личной просьбе забрать меч; хочет обратиться к капитану VII, не получил полномочий или самого меча. Меч хр"
       ],
       "facts": [],
-      "id": "canon:s32.text.161:0",
+      "id": "canon:s32.text.162:0",
       "kind": "canon",
-      "label": "s32.text.161: делегированный ответ Шики основан на s32.108–114, ограничен вопросом о личности и памяти Сигё. Раненый страж был виден .108, причину ранения связывали с Сигё по конте",
+      "label": "s32.text.162: Нарасаки записал свидетельство об уходе Сигё в круговорот и личной просьбе забрать меч; хочет обратиться к капитану VII, не получил полномочий или самого меча. Меч хр",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.161"
+        "s32.text.162"
       ]
     },
     "captive_guard": {
@@ -5198,7 +5198,7 @@
       "id": "kenichi_narasaki_vii",
       "kind": "npc",
       "label": "Кэнъити Нарасаки",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-03-31T15:00:12",
@@ -5213,21 +5213,24 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.161"
+        },
+        {
+          "at": "0023-03-31T15:06:12",
+          "excerpt": "шую поверх папки. Потом осторожно вынул извещение и разгладил помятый угол листа о твёрдую обложку. **Кэнъити Нарасаки:** — Вот как. Значит, всё-таки вернулся. По улице пробежал мальчишка с мотком бечёвки. Бумажный змей, который дети пытались освободить из вет",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.162"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.161",
-          "state": "Выслушал описание Сигё и его памяти о старом Готэе, спросил о причине возвращения меча."
-        },
-        {
-          "state": "Выслушал описание Сигё и его памяти о старом Готэе, спросил о причине возвращения меча."
+          "seen": "s32.text.162",
+          "state": "Записал свидетельство Шики и ушёл в администрацию VII, чтобы доложить капитану и предложить возвращение меча как реликвии."
         }
       ],
       "sources": [
         "recovery/cast/kenichi_narasaki_vii.json",
-        "recovery/HOT.json",
-        "s32.text.161"
+        "s32.text.162"
       ]
     },
     "khaguro": {
@@ -8665,7 +8668,7 @@
       "id": "nobutsuna_shigyo",
       "kind": "npc",
       "label": "Нобуцуна Сигё",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-03-30T00:44:20",
@@ -8673,13 +8676,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.051"
-        },
-        {
-          "at": "0023-03-31T07:40:20",
-          "excerpt": "гё коротко кивнул и отстегнул меч от пояса. Он положил его на камень, после чего повернулся к Шики. **Нобуцуна Сигё:** — Договорились. Шики приблизился и положил ладонь на плечо бывшего капитана. **Путь человека — Манушья.** Духовная структура Сигё начала отде",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.115"
         },
         {
           "at": "0023-03-31T07:55:20",
@@ -8694,6 +8690,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.120"
+        },
+        {
+          "at": "0023-03-31T15:06:12",
+          "excerpt": "лько записей на обороте своего экземпляра извещения. Шики мог прочесть написанное: «Со слов Мугами Шики, Нобуцуна Сигё возвращён в круговорот. Дзанпакто вынесен из Ада по личной просьбе владельца». Нарасаки не вписал дату смерти в оставленную для неё графу. Вм",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.162"
         }
       ],
       "projections": [
@@ -25600,9 +25603,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.161",
+        "s32.text.162",
         "s32.text.159",
-        "s32.text.160"
+        "s32.text.160",
+        "s32.text.161"
       ]
     },
     "place:cbcc4c0310b5faa9": {
@@ -35362,7 +35366,8 @@
     "xii_specimen_keeper_s32": {
       "aliases": [
         "xii specimen keeper s32",
-        "Нагиса Окабэ"
+        "Нагиса Окабэ",
+        "xii_specimen_keeper_s32"
       ],
       "facts": [],
       "id": "xii_specimen_keeper_s32",
@@ -35387,12 +35392,13 @@
       ],
       "projections": [
         {
-          "seen": "s32.text.150",
+          "seen": "s32.text.162",
           "state": "Уходит в XII с возвращённым образцом №17, доложила о пропаже второго контейнера и запросила поиск."
         }
       ],
       "sources": [
-        "recovery/cast/xii_specimen_keeper_s32.json"
+        "recovery/cast/xii_specimen_keeper_s32.json",
+        "s32.text.162"
       ]
     },
     "yamamoto": {
@@ -36144,5 +36150,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3535
+  "source_turns_indexed": 3536
 }
