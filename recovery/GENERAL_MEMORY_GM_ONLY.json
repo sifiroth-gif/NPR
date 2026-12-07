@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.062",
+  "cursor": "s34.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3553,31 +3553,41 @@
     "hell_captain_08": {
       "aliases": [
         "hell captain 08",
-        "Бацуунсай Катори"
+        "Бацуунсай Катори",
+        "hell_captain_08"
       ],
       "facts": [],
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 0,
-      "mentions": [],
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-02T09:13:08",
+          "excerpt": "еснуто от оправы до середины. Она протёрла его краем рукава, оставив на стекле белёсую полосу пепла. **Бацуунсай Катори:** — В Готэй? Ох… Она коротко рассмеялась. Смех оказался низким, почти хриплым. Несколько человек под аркой одновременно подняли головы; у х",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.063"
+        }
+      ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.062",
-          "state": "У арки, меч опущен; ожидает ответа о судьбе узников.",
+          "seen": "s34.text.063",
+          "state": "Отказалась от предложенного освобождения, защищает убежище и требует подчинения от укрывшихся.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "У арки, меч опущен; ожидает ответа о судьбе узников.",
+          "state": "Отказалась от предложенного освобождения, защищает убежище и требует подчинения от укрывшихся.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s34.text.063"
       ]
     },
     "hell_contour": {
@@ -19587,7 +19597,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.062",
+        "s34.text.063",
         "s34.text.059",
         "s34.text.060"
       ]
@@ -37260,5 +37270,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3660
+  "source_turns_indexed": 3661
 }
