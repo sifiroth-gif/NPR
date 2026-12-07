@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.082",
+  "cursor": "s34.text.083",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1249,8 +1249,7 @@
       "aliases": [
         "clock:katori gigai request",
         "Получить срочное сообщение пограничной камеры о необходимости специального женского гигая для Катори и ответить.",
-        "katori_gigai_request",
-        "katori gigai request"
+        "katori_gigai_request"
       ],
       "facts": [],
       "id": "clock:katori_gigai_request",
@@ -1266,8 +1265,7 @@
         }
       ],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s34.text.082"
+        "recovery/GM_ONLY.json"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -3585,7 +3583,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3593,13 +3591,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:46:23",
-          "excerpt": "леме Готэя. Затем она заметила служебную форму дежурного, внимательно разглядела её и вдруг тихо рассмеялась. **Бацуунсай Катори:** — Даже покрой изменился. Сангэнган различал устойчивую собственную духовную структуру женщины. Прежних адских включений и удержи",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.080"
         },
         {
           "at": "0023-04-02T09:47:23",
@@ -3614,26 +3605,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.082"
+        },
+        {
+          "at": "0023-04-02T09:51:23",
+          "excerpt": "адержав взгляд на его зрачках и драконьей чешуе. Затем опустила голову и осмотрела собственные руки. **Бацуунсай Катори:** — Значит, человеческая жизнь может оказаться не совсем человеческой. Она медленно разжала пальцы. Духовная активность внутри кокона на не",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.083"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.082",
-          "state": "В коконе, ожидает специальный гигай, спокойно наблюдает за работой дежурных.",
+          "seen": "s34.text.083",
+          "state": "Сохраняет выбор человеческой жизни после предупреждения о риске; решение о переселении оставляет за собой.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "В коконе, ожидает специальный гигай, спокойно наблюдает за работой дежурных.",
+          "state": "Сохраняет выбор человеческой жизни после предупреждения о риске; решение о переселении оставляет за собой.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.082"
+        "s34.text.083"
       ]
     },
     "hell_contour": {
@@ -5613,7 +5611,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5621,13 +5619,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T09:46:23",
-          "excerpt": "ном полу пограничного помещения вновь замкнулось пространство. Кокон Катори сохранил целостность, запечатанный Садзанами оставался у Шики. Катори выпрямилась. Её взгляд медленно прошёлся по стенам камеры и остановился на эмблеме Готэя. Затем она заметила служе",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.080"
         },
         {
           "at": "0023-04-02T09:47:23",
@@ -5642,6 +5633,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.082"
+        },
+        {
+          "at": "0023-04-02T09:51:23",
+          "excerpt": "ы хоть предупредили. За это спасибо. Женщина придвинулась к стенке кокона. Взгляд её вновь остановился на Садзанами. Она долго рассматривала истёртую обмотку рукояти, словно запоминая каждую её неровность. **Бацуунсай Катори:** — Я всё равно выбираю жизнь. Есл",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.083"
         }
       ],
       "projections": [
@@ -10266,7 +10264,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.082",
+        "s34.text.083",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -37547,5 +37545,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3680
+  "source_turns_indexed": 3681
 }
