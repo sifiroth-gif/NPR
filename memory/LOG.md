@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.076: Бацуунсай Катори (`npc/hell_captain_08`), Мори (`npc/hell_inmate_mori`), Тацу (`npc/hell_inmate_tatsu`)
+- s34.text.075: Бацуунсай Катори (`npc/hell_captain_08`), Мори (`npc/hell_inmate_mori`), поправки игрока: 1
 - s34.text.074: Бацуунсай Катори (`npc/hell_captain_08`), Мори (`npc/hell_inmate_mori`), Тацу (`npc/hell_inmate_tatsu`), Накамура (`npc/hell_inmate_nakamura`), вещь `katori_sazanami`, поправки игрока: 1
 - s34.text.073: Бацуунсай Катори (`npc/hell_captain_08`), Мори (`npc/hell_inmate_mori`), бой, поправки игрока: 1
 - s34.text.072: Бацуунсай Катори (`npc/hell_captain_08`), бой, поправки игрока: 1
@@ -58,5 +60,3 @@
 - s34.text.019: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Исанэ Котэцу (`npc/isane`)
 - s34.text.018: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`)
 - s34.text.017: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`)
-- s34.text.016: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
-- s34.text.015: Тика Сихоин (`npc/tika_shihoin`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
