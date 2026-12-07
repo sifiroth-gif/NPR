@@ -168,9 +168,10 @@ class SensoryPriorityTest(unittest.TestCase):
 
     def test_rule_is_in_generated_preflight(self):
         for phrase in ("приоритет их наблюдаемым физиологии", "микродвижениям",
-                       "предметы — по значимости", "чёрные древовидные линии"):
+                       "предметы — по значимости", "по действующему SHIKI.md"):
             self.assertIn(phrase, preflight.RULE)
         self.assertIn("≥180", preflight.RULE)
+        self.assertNotIn("чёрные древовидные линии", preflight.RULE)
 
     def test_object_inventory_flags_review(self):
         t = self.scene("На столе лежали книги, инструменты и листы бумаги.")
@@ -183,11 +184,13 @@ class SensoryPriorityTest(unittest.TestCase):
         t = self.scene("Сэйна замолчала. Её зрачки сузились, а пальцы перестали двигаться.")
         self.assertEqual(preflight.sensory_review_notes(t), [])
 
-    def test_reveal_requires_review_without_visible_pattern(self):
+    def test_reveal_does_not_require_obsolete_skin_pattern(self):
         t = self.scene("Шики снял перчатки. Сэйна замерла.")
-        self.assertTrue(any("древовидные линии" in x
-                            for x in preflight.sensory_review_notes(t)))
-        t["gm"] += "\nНа его пальцах были видны чёрные древовидные линии."
+        self.assertEqual(preflight.sensory_review_notes(t), [])
+
+    def test_post_rebirth_resting_skin_needs_no_pattern(self):
+        t = self.scene("Шики снял перчатки. Сэйна посмотрела на его обычную кожу.")
+        t["id"] = "s33.text.011"
         self.assertEqual(preflight.sensory_review_notes(t), [])
 
     def test_no_retroactive_or_solitary_or_ooc_warnings(self):
