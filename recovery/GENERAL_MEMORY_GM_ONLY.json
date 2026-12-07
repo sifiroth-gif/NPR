@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.078",
+  "cursor": "s34.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3568,13 +3568,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:34:23",
-          "excerpt": "ого на ровный участок земли. Катори подняла голову. Её ладони легли на внутреннюю поверхность кокона. **Бацуунсай Катори:** — Зачем они вам? Мори некоторое время стоял возле остальных, затем направился обратно. Он шёл быстро, почти бегом, придерживая болтавший",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.076"
         },
         {
           "at": "0023-04-02T09:35:23",
@@ -3589,26 +3582,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.078"
+        },
+        {
+          "at": "0023-04-02T09:45:23",
+          "excerpt": "Накамура сделал первый самостоятельный шаг, она прикрыла глаза ладонью. Её плечи едва заметно вздрогнули. **Бацуунсай Катори:** — Не выбрасывайте носилки. Они ещё кому-нибудь пригодятся. Тацу тихо рассмеялся. Вместе с одним из узников он поднял освободившиеся ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.079"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.078",
-          "state": "В очищенном коконе, сообщает, что слышит Садзанами.",
+          "seen": "s34.text.079",
+          "state": "В очищенном коконе, видела восстановление Накамуры; выбор ещё не сделан.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "В очищенном коконе, сообщает, что слышит Садзанами.",
+          "state": "В очищенном коконе, видела восстановление Накамуры; выбор ещё не сделан.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.078"
+        "s34.text.079"
       ]
     },
     "hell_contour": {
@@ -3641,7 +3641,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3649,13 +3649,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T09:34:23",
-          "excerpt": "прокатился между каменными выступами и несколько раз отразился от стен долины. Уходившие остановились. Мори, замыкавший группу, повернулся первым. Тацу сказал ему что-то неразличимое с такого расстояния и указал на носилки. Мужчины осторожно опустили раненого ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.076"
         },
         {
           "at": "0023-04-02T09:35:23",
@@ -3670,33 +3663,41 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.078"
+        },
+        {
+          "at": "0023-04-02T09:45:23",
+          "excerpt": "сторожно пошевелил правой стопой, затем согнул ногу в колене. **Накамура:** — Подождите… Я чувствую её. Мори подхватил его под плечи, помогая сесть. Тацу хотел убрать носилки, но один из товарищей придержал их: раненому следовало ещё немного посидеть. К заверш",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.078",
-          "state": "Подозвал Тацу, простился с капитаном и возвращается к группе."
+          "seen": "s34.text.079",
+          "state": "Помог Накамуре встать, убедился в опоре; группа может передвигаться самостоятельно."
         },
         {
-          "state": "Подозвал Тацу, простился с капитаном и возвращается к группе."
+          "state": "Помог Накамуре встать, убедился в опоре; группа может передвигаться самостоятельно."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
         "recovery/HOT.json",
-        "s34.text.078"
+        "s34.text.079"
       ]
     },
     "hell_inmate_nakamura": {
       "aliases": [
         "hell inmate nakamura",
-        "Накамура"
+        "Накамура",
+        "hell_inmate_nakamura"
       ],
       "facts": [],
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -3704,13 +3705,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0023-04-02T09:19:19",
-          "excerpt": "и приподнялся над каменным выступом. Увидев фигуру в чёрных доспехах, он замер. Тацу резко потянул его вниз. Накамура лежал на носилках между ними; остальные прижались к стене, стараясь укрыться от осыпающегося пепла. Катори услышала шорох и покосилась в сторо",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.072"
         },
         {
           "at": "0023-04-02T09:34:23",
@@ -3725,16 +3719,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.078"
+        },
+        {
+          "at": "0023-04-02T09:45:23",
+          "excerpt": "Шики подошёл к носилкам, чтобы вылечить Накамуру. Тацу отодвинулся, освобождая место возле раненого. Накамура приподнял голову, но при попытке изменить положение таза болезненно поморщился. Сангэнган позволял различить разрывы духовных тканей правого бедра и т",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.074",
-          "state": "На носилках, группа уносит его."
+          "seen": "s34.text.079",
+          "state": "Повреждения таза и правого бедра восстановлены; ходит самостоятельно, остаточная неуверенность после неподвижности."
+        },
+        {
+          "state": "Повреждения таза и правого бедра восстановлены; ходит самостоятельно, остаточная неуверенность после неподвижности."
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_nakamura.json"
+        "recovery/cast/hell_inmate_nakamura.json",
+        "recovery/HOT.json",
+        "s34.text.079"
       ]
     },
     "hell_inmate_tatsu": {
@@ -3747,7 +3753,7 @@
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3755,13 +3761,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
-        },
-        {
-          "at": "0023-04-02T09:34:23",
-          "excerpt": "лько раз отразился от стен долины. Уходившие остановились. Мори, замыкавший группу, повернулся первым. Тацу сказал ему что-то неразличимое с такого расстояния и указал на носилки. Мужчины осторожно опустили раненого на ровный участок земли. Катори подняла голо",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.076"
         },
         {
           "at": "0023-04-02T09:35:23",
@@ -3776,21 +3775,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.078"
+        },
+        {
+          "at": "0023-04-02T09:45:23",
+          "excerpt": "05:18–05:26</caption> ### Ад. Долина белого пепла Шики подошёл к носилкам, чтобы вылечить Накамуру. Тацу отодвинулся, освобождая место возле раненого. Накамура приподнял голову, но при попытке изменить положение таза болезненно поморщился. Сангэнган позволял р",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.079"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.078",
-          "state": "Поверхностные повреждения предплечья восстановлены; возвращается к Накамуре."
+          "seen": "s34.text.079",
+          "state": "Вместе с товарищем несёт освобождённые носилки."
         },
         {
-          "state": "Поверхностные повреждения предплечья восстановлены; возвращается к Накамуре."
+          "state": "Вместе с товарищем несёт освобождённые носилки."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_tatsu.json",
         "recovery/HOT.json",
-        "s34.text.078"
+        "s34.text.079"
       ]
     },
     "hell_report_s32": {
@@ -19831,7 +19837,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.078",
+        "s34.text.079",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
@@ -19848,7 +19854,8 @@
         "s34.text.074",
         "s34.text.075",
         "s34.text.076",
-        "s34.text.077"
+        "s34.text.077",
+        "s34.text.078"
       ]
     },
     "place:777c32076f85da92": {
@@ -37526,5 +37533,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3676
+  "source_turns_indexed": 3677
 }
