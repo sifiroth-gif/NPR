@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.064",
+  "cursor": "s33.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4014,17 +4014,10 @@
           "state": "Покинула аудиторию, отправилась на утренний обход.",
           "voice": "Собранная, решительная в медицинском кризисе.",
           "wants": "Сохранить жизнь пациента, не разрушая удержание."
-        },
-        {
-          "fears": "Потеря пациента при следующем натяжении.",
-          "role": "Капитан Четвёртого отряда, руководит медицинской эвакуацией.",
-          "state": "Покинула аудиторию, отправилась на утренний обход.",
-          "wants": "Сохранить жизнь пациента, не разрушая удержание."
         }
       ],
       "sources": [
-        "recovery/cast/isane.json",
-        "recovery/HOT.json"
+        "recovery/cast/isane.json"
       ]
     },
     "isane_lesson_letter_s32": {
@@ -13993,6 +13986,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s33.text.065",
         "s33.text.064"
       ]
     },
@@ -34845,7 +34839,8 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин"
+        "Тика Сихоин",
+        "tika_shihoin"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -34885,14 +34880,15 @@
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s33.text.058",
-          "state": "Живой человек, отправлен под наблюдение медиков IV около 02:00. Йоруичи сопровождает; меч у Сой Фон. Ищет способы адаптации к жизни без прежней силы.",
+          "seen": "s33.text.065",
+          "state": "Под медицинским наблюдением IV; по рассказу Йоруичи, утром по собственной просьбе провёл около получаса на солнце во дворе госпиталя с разрешения медиков.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json"
+        "recovery/cast/tika_shihoin.json",
+        "s33.text.065"
       ]
     },
     "tika_shihoin_zanpakuto": {
@@ -35361,7 +35357,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -35369,13 +35365,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-01T14:50:20",
-          "excerpt": "Кисукэ Урахара если только она не сохраняется на другом уровне организации души. И тут вы во многом правы. Как-то мне удалось вытащить воспоминания у уже не человека с куском души",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.062"
         },
         {
           "at": "0023-04-01T14:52:20",
@@ -35390,11 +35379,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.064"
+        },
+        {
+          "at": "0023-04-01T15:08:20",
+          "excerpt": "Улыбка сохранилась на его лице, однако Сангэнган уловил кратковременное напряжение мышц вокруг глаз. **Кисукэ Урахара:** — Сам Дзанму? Не Кагэцу посредством своего дзанпакто? Йоруичи перестала жевать. Она переглянулась с Урахарой, затем откинулась назад, опира",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.064",
+          "seen": "s33.text.065",
           "state": "Пригласил Шики и Йоруичи в знакомую чайную, разлил чай.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -35405,7 +35401,7 @@
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s33.text.064"
+        "s33.text.065"
       ]
     },
     "utsuro": {
@@ -36068,7 +36064,7 @@
       "id": "yoruichi",
       "kind": "npc",
       "label": "Йоруичи Сихоин",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0023-04-01T04:34:20",
@@ -36076,13 +36072,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.044"
-        },
-        {
-          "at": "0023-04-01T14:50:20",
-          "excerpt": "стемы. Она несколько секунд смотрела на короткую запись о фрагменте души, после чего перевела взгляд на Шики. **Йоруичи Сихоин:** — Подождите. «Уже не человека»? В её голосе исчезла прежняя шутливость. Она прислонилась бедром к краю стола, скрестив руки на гру",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.062"
         },
         {
           "at": "0023-04-01T14:52:20",
@@ -36097,11 +36086,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.064"
+        },
+        {
+          "at": "0023-04-01T15:08:20",
+          "excerpt": "перестала жевать. Она переглянулась с Урахарой, затем откинулась назад, опираясь ладонями на циновку. **Йоруичи Сихоин:** — Ха. Арата, видимо, и сам не до конца представляет, на что способен его меч. За перегородкой хозяйка чайной негромко отчитывала кого-то з",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.065"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.064",
+          "seen": "s33.text.065",
           "state": "В чайной с Урахарой и Шики, спросила о цели визита.",
           "voice": "Свободная, короткая, с иронией.",
           "wants": "Увидеть предка и помочь найти способ его сохранения."
@@ -36114,7 +36110,7 @@
       "sources": [
         "recovery/cast/yoruichi.json",
         "recovery/HOT.json",
-        "s33.text.064"
+        "s33.text.065"
       ]
     },
     "yumichika": {
@@ -36692,5 +36688,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3605
+  "source_turns_indexed": 3606
 }
