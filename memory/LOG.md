@@ -2,8 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s34.text.060: Рэнка Мидзусэ (`npc/hell_captain_08`)
-- s34.text.059: Рэнка Мидзусэ (`npc/hell_captain_08`)
+- s34.text.061: Бацуунсай Катори (`npc/hell_captain_08`), поправки игрока: 2
+- s34.text.060: Бацуунсай Катори (`npc/hell_captain_08`)
+- s34.text.059: Бацуунсай Катори (`npc/hell_captain_08`)
 - s34.text.057: Гин Ичимару (`npc/gin`), Идзуру Кира (`npc/kira`)
 - s34.text.056: Гин Ичимару (`npc/gin`), Идзуру Кира (`npc/kira`)
 - s34.text.055: Гин Ичимару (`npc/gin`)
@@ -59,4 +60,3 @@
 - s34.text.004: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
 - s34.text.003: поправки игрока: 1
 - s34.text.002: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
-- s34.text.001: Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
