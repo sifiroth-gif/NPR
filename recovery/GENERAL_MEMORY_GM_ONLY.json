@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.039",
+  "cursor": "s34.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s34.text.040:0": {
+      "aliases": [
+        "canon:s34.text.040:0",
+        "s34.text.040: по прямому обозначению игрока Касанэ Идзухары — вакидзаси, находится у Шики."
+      ],
+      "facts": [],
+      "id": "canon:s34.text.040:0",
+      "kind": "canon",
+      "label": "s34.text.040: по прямому обозначению игрока Касанэ Идзухары — вакидзаси, находится у Шики.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.040"
       ]
     },
     "captive_guard": {
@@ -4473,7 +4489,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4481,13 +4497,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T21:28:08",
-          "excerpt": "Шики, пришелец из иного мира. **Кинроку Идзухара:** — Иного мира? Даже не из Мира живых? Шики поднял Касанэ. Обмотка рукояти оказалась почти полностью истёрта, но сам клинок сохранился удивительно хорошо. Идзухара приподнялся внутри кокона, наблюдая за своим о",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.037"
         },
         {
           "at": "0023-04-01T21:43:08",
@@ -4502,6 +4511,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.039"
+        },
+        {
+          "at": "0023-04-01T22:07:08",
+          "excerpt": "авника. Дежурный офицер отодвинул створку ворот, освобождая проход. Он ещё раз посмотрел на потёртую рукоять Касанэ, но не стал тянуться к чужому оружию. **Дежурный офицер:** — Проходите, пожалуйста. Капитан ещё не закончил службу. <card gap={1}> <row align=\"c",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.040"
         }
       ],
       "projections": [
@@ -9835,7 +9851,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.039",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -9858,7 +9873,8 @@
         "s31.text.055",
         "s31.text.056",
         "s32.text.025",
-        "s32.text.026"
+        "s32.text.026",
+        "s32.text.029"
       ]
     },
     "place:0514a8786a949c8b": {
@@ -23168,6 +23184,25 @@
       "projections": [],
       "sources": [
         "s08.text.053"
+      ]
+    },
+    "place:a8dd5da4be4fb191": {
+      "aliases": [
+        "place:a8dd5da4be4fb191",
+        "Общество душ, Сейрейтей, ворота Третьего отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "ворота Третьего отряда"
+      ],
+      "facts": [],
+      "id": "place:a8dd5da4be4fb191",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, ворота Третьего отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.040"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -36911,5 +36946,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3641
+  "source_turns_indexed": 3642
 }
