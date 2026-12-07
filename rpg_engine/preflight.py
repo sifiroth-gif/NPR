@@ -1,8 +1,8 @@
 """Read-only draft preflight. No extra connector call, no semantic proof.
 
-The optional CLI uses an already available NEXT and draft TURN. Ordinary
-chat follows the same compact contract mentally before publishing. A passed
-mechanical check does NOT certify plot, perception, medicine or player agency.
+The CLI uses an already available NEXT and draft TURN. From s34.text.053,
+player coverage is checked by hot.validate_turn; the chat executes the JS
+counterpart before CAS/publication. Mechanical success is not semantic proof.
 """
 from __future__ import annotations
 
@@ -95,13 +95,13 @@ def sensory_review_notes(turn, present=None):
 
 
 CHECKLIST = (
-    "Заявка: слова и действия персонажа, не пользователя; все вплети, попытка ≠ исход; не решай за Шики. Явный OOC — отдельно.",
+    "Заявка: все слова и действия Шики; попытка ≠ исход; OOC отдельно. С s34.053 исполняемый PLAYER_GATE (docs/PLAYER_GATE.md): полный TURN, coverage.actions, проверка и CAS до gm.",
     "Источник: current_facts/последний переход важнее старого look/who. Не возвращай утраченное; проверяй отрицательные факты и оформляй новый переход.",
     "Перспектива: доступ Шики и канал NPC; никаких скрытых мыслей/GM_ONLY.",
     "Цена: время, ресурс, кости, техника, функция и остаточный дефицит.",
     "Мир: что происходит без Шики? Сроки и доступная весть. Что NPC уже делает по своей причине и что заявка меняет? "
     "Проверь, что реплики продолжают разговор, поступки следуют из опыта NPC, а угроза действует при своём сроке.",
-    "Дельта: только случившееся, точные ID, место/состав, цена; затем сцена и запись.",
+    "Дельта: только случившееся, точные ID, место/состав, цена; барьер → CAS → дословная сцена.",
     DESCRIPTION_RULE,
 )
 RULE = "До публикации: " + " ".join(CHECKLIST)

@@ -15,7 +15,8 @@
 ```
 NEXT (1 чтение) → адресный источник при необходимости
 → preflight (заявка, источник, перспектива, цена, мир, дельта)
-→ сцена → TURN (1 CAS-запись) → Actions → HOT, GM_ONLY,
+→ черновик TURN → PLAYER_GATE → 1 CAS → публикация gm
+→ Actions → HOT, GM_ONLY,
   архив, карточки, индексы, GM_BRIEF, новый NEXT
 ```
 
@@ -42,7 +43,7 @@ NEXT (1 чтение) → адресный источник при необхо�
 | Автономия | [WORLD_AUTONOMY](WORLD_AUTONOMY.md), will.py, news.py, obligations.py, arcs.py; с s14.text.024 проверка планов после каждого принятого игрового хода; ID вестей, отложенная очередь |
 | Художественный контур | dread.py: индивидуальная реакция, hold/down, без квоты страха; GM_CORE, HORROR.md; prose_lint — эвристика |
 | Когнитивный контур NPC | [NPC_COGNITION](NPC_COGNITION.md), cognition.py: отдельный бросок и потолок понимания, источник, независимый аффект, закрытая память тем; NEXT / TURN / preflight / fold |
-| Preflight | [PREFLIGHT](PREFLIGHT.md): шесть пунктов вручную; CLI дополнительная проверка |
+| Preflight | [PREFLIGHT](PREFLIGHT.md): проверка мира, источников, цены и дельты; [PLAYER_GATE](PLAYER_GATE.md) — обязательный исполняемый барьер заявки до CAS и публикации с s34.053 |
 | Историческая приёмка | [HISTORICAL_REGRESSIONS](HISTORICAL_REGRESSIONS.md), изолированный снимок и хеши |
 
 ## Бюджеты

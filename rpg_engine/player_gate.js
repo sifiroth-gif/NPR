@@ -1,0 +1,77 @@
+(function playerGate(turn) {
+  "use strict";
+  if(!turn||typeof turn.player!=="string")return {ok:false,errors:["Нет исходной заявки"]};
+  if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
+  if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
+  const source=turn.player,raw=turn.gm,errors=[],units=[];
+  // Exclude non-narrative UI, fenced code and hidden/checklist material.
+  // Preserve offsets so evidence must be literal visible text.
+  const mask=s=>s.replace(/[^\r\n]/g," ");
+  const gm=raw.replace(/\x60{3}[\s\S]*?\x60{3}/g,mask)
+    .replace(/<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?<\/\1>/gi,mask);
+  const words=s=>(s.toLowerCase().replace(/ё/g,"е").match(/[а-яa-z0-9]+/g)||[]);
+  const pacing=/^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай сюжет|двигай игру)[.!…\s]*$/i;
+  const meta=/^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)/i;
+  const metaTail=/(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)/i;
+  function add(raw,type){
+    let s=raw.trim();if(!s||!words(s).length||pacing.test(s)||meta.test(s))return;
+    if(type==="action"){const m=metaTail.exec(s);if(m)s=s.slice(0,m.index).trim();}
+    if(s&&words(s).length)units.push({type,source:s});
+  }
+  let at=0;
+  for(const m of source.matchAll(/#[^#]*#/g)){add(source.slice(at,m.index),"speech");add(m[0].slice(1,-1),"action");at=m.index+m[0].length;}
+  add(source.slice(at),"speech");
+  if((source.match(/#/g)||[]).length%2)errors.push("Незакрытый # в заявке");
+  const spoken=[];
+  for(const m of gm.matchAll(/^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)/gmi)){
+    const begin=m.index+m[0].length-m[1].length;
+    for(const w of m[1].matchAll(/[а-яёa-z0-9]+/gi))spoken.push({w:words(w[0])[0],start:begin+w.index,end:begin+w.index+w[0].length});
+  }
+  function eq(a,b){
+    if(a===b)return true;
+    if(a.length<5||b.length<5||Math.abs(a.length-b.length)>1)return false;
+    let i=0;while(i<Math.min(a.length,b.length)&&a[i]===b[i])i++;
+    if(a.length===b.length)return a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+    return a.length>b.length?a.slice(i+1)===b.slice(i):a.slice(i)===b.slice(i+1);
+  }
+  const stop=new Set("я мы и а но в во на с со к ко у из за от до по о об для же ли бы не что чтобы вот там тут это его ее их себя сам себе мне меня ему ей них еще уже потом далее дальше немного что-то как который которая котором кстати сейчас ну пожалуйста мастер".split(" "));
+  const variants=[["иду","пош","прош","направ","двин","отправ","шаг"],["подхож","подош","приблиз"],["отхож","отош","отступ"],["возвращ","верну"],["саж","сел","присел"],["вста","подня"],["бер","взя"],["протяг","протян","подал","передал"],["отда","отдал","передал"],["смеш","усмех","хмык","рассме"],["смотр","гля","взгляд"],["осматр","осмотр","обслед"],["рассматр","рассмотр","разгля"],["кива","кив"],["снима","сня"],["надева","надел"],["пью","выпил","глот"],["говор","сказ","произн"],["спраш","спрос"],["чита","проч"],["откры","распах"],["закры","затвор"],["лож","полож","улож"],["леч","исцел","восстанов"],["меч","клин","дзанпакто"],["тринадцат","xiii"],["трет","треть","iii"]];
+  const anchor=(a,b)=>a===b||eq(a,b)||(Math.min(a.length,b.length)>=4&&a.slice(0,4)===b.slice(0,4))||variants.some(g=>g.some(x=>a.startsWith(x))&&g.some(x=>b.startsWith(x)));
+  const rows=turn.coverage?.actions, count=units.filter(u=>u.type==="action").length;
+  if((count||rows!==undefined)&&(!Array.isArray(rows)||rows.length!==count))errors.push("coverage.actions: требуется ровно "+count+" свидетельств действий");
+  let cursor=0,ai=0,si=0;
+  for(const u of units){
+    if(u.type==="speech"){
+      const expected=words(u.source);
+      if(spoken[si]&&spoken[si].start<cursor){errors.push("Речь Шики переставлена: "+u.source);continue;}
+      if(expected.some((w,k)=>!spoken[si+k]||w!==spoken[si+k].w))errors.push("Речь Шики отсутствует, изменена или нарушен порядок: "+u.source);
+      else{si+=expected.length;cursor=spoken[si-1].end;}
+    }else{
+      const row=Array.isArray(rows)?rows[ai]:null;ai++;
+      if(!row||row.source!==u.source||typeof row.evidence!=="string"||!row.evidence.trim()){errors.push("Нет точного свидетельства действия: "+u.source);continue;}
+      const q=row.evidence,p=gm.indexOf(q,cursor);
+      if(p<0){errors.push("Действие отсутствует в видимой сцене или не в порядке: "+u.source);continue;}
+      const ls=gm.lastIndexOf("\n",p-1)+1,le=gm.indexOf("\n",p),line=gm.slice(ls,le<0?gm.length:le);
+      if(/^\s*(?:\*|#|>|<|—|–|-|\[)/.test(line)||!/^(?:Мугами\s+)?Шики(?:\s|[,.:])/.test(q.trim())||/[<>]/.test(q)){
+        errors.push("Действие должно быть явным поступком Шики в прозе: "+u.source);continue;
+      }
+      const srcWords=words(u.source),shown=words(q);
+      const wanted=srcWords.filter(w=>w.length>=3&&!stop.has(w));
+      const neg=srcWords.some(w=>w==="не"||w==="без");
+      if(neg&&!shown.some(w=>w==="не"||w==="без"))errors.push("Утрачено отрицание действия: "+u.source);
+      if(!neg&&row.outcome==="done"&&shown.some(w=>w==="не")&&wanted.some(w=>shown.some((v,i)=>anchor(w,v)&&shown[i-1]==="не")))
+        errors.push("Действие отрицается в сцене: "+u.source);
+      // The first meaningful source verb or action noun must occur near Shiki,
+      // not merely in another character's later sentence.
+      if(wanted.length&&!shown.slice(1,9).some(v=>anchor(wanted[0],v)))
+        errors.push("Не показан собственный поступок Шики: "+u.source);
+      const lost=wanted.filter(w=>!shown.some(v=>anchor(w,v)));
+      if(lost.length)errors.push("Действие не покрыто по признакам "+lost.join(", ")+": "+u.source);
+      if(!["done","attempt"].includes(row.outcome))errors.push("Действие: outcome done/attempt обязателен");
+      if(row.outcome==="attempt"&&!/(попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов)/i.test(q))errors.push("Прерванное действие не показано как попытка: "+u.source);
+      cursor=p+q.length;
+    }
+  }
+  if(si<spoken.length&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
+  return {ok:errors.length===0,errors,units,actions:count};
+})

@@ -189,6 +189,13 @@ def validate_turn(turn):
     for field in ("player",) + (() if ooc else ("gm", "place")):
         if not isinstance(turn.get(field), str) or not turn[field].strip():
             raise TurnError(f"пустое обязательное поле {field!r}")
+    # S34.053: actual input coverage is an admission condition, not a post-hoc note.
+    # The independent chat gate runs before CAS; this protects state from bypass.
+    from . import player_gate
+    if player_gate.required(turn):
+        verdict = player_gate.inspect(turn)
+        if not verdict["ok"]:
+            raise TurnError("PLAYER_GATE: " + "; ".join(verdict["errors"]))
     line = turn.get("line", "")
     if not isinstance(line, str) or len(line) > LINE_LIMIT:
         raise TurnError(f"строка хроники должна быть строкой до {LINE_LIMIT} знаков")

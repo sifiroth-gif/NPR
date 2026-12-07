@@ -1,0 +1,187 @@
+"""Independent, fail-closed player-input coverage check for new Shiki turns.
+
+The JS chat gate and this Python admission check share regression fixtures.
+Speech uses normalized verbatim tokens; actions require ordered literal
+evidence from visible prose, actor attribution, and lexical anchors. Lexical
+coverage is not a semantic oracle. No history is rewritten or rejected
+retroactively. This module never writes state.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+CUTOVER = (34, 53)
+EXEMPT = {"ooc", "technical", "void"}
+WORD = re.compile(r"[а-яёa-z0-9]+", re.I)
+PACING = re.compile(r"^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай сюжет|двигай игру)[.!…\s]*$", re.I)
+META = re.compile(r"^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
+META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
+SPEECH = re.compile(r"^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)", re.I | re.M)
+UI = re.compile(r"<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?</\1>", re.I)
+STOP = set("я мы и а но в во на с со к ко у из за от до по о об для же ли бы не что чтобы вот там тут это его ее их себя сам себе мне меня ему ей них еще уже потом далее дальше немного что-то как который которая котором кстати сейчас ну пожалуйста мастер".split())
+VARIANTS = [
+    ["иду","пош","прош","направ","двин","отправ","шаг"],["подхож","подош","приблиз"],
+    ["отхож","отош","отступ"],["возвращ","верну"],["саж","сел","присел"],["вста","подня"],
+    ["бер","взя"],["протяг","протян","подал","передал"],["отда","отдал","передал"],
+    ["смеш","усмех","хмык","рассме"],["смотр","гля","взгляд"],["осматр","осмотр","обслед"],
+    ["рассматр","рассмотр","разгля"],["кива","кив"],["снима","сня"],["надева","надел"],
+    ["пью","выпил","глот"],["говор","сказ","произн"],["спраш","спрос"],["чита","проч"],
+    ["откры","распах"],["закры","затвор"],["лож","полож","улож"],["леч","исцел","восстанов"],
+    ["меч","клин","дзанпакто"],["тринадцат","xiii"],["трет","треть","iii"],
+]
+ATTEMPT = re.compile(r"попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов", re.I)
+DELEGATE = re.compile(r"рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля", re.I)
+
+
+def required(turn):
+    """Only newly admitted play turns; archived sources remain readable."""
+    m = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
+    return (bool(m) and tuple(map(int, m.groups())) >= CUTOVER
+            and turn.get("kind") not in EXEMPT)
+
+
+def words(s):
+    return WORD.findall(s.lower().replace("ё", "е"))
+
+
+def units(source):
+    result = []
+    def add(raw, kind):
+        s = raw.strip()
+        if not s or not words(s) or PACING.fullmatch(s) or META.match(s):
+            return
+        if kind == "action":
+            m = META_TAIL.search(s)
+            if m:
+                s = s[:m.start()].strip()
+        if s and words(s):
+            result.append({"type": kind, "source": s})
+    at = 0
+    for m in re.finditer(r"#[^#]*#", source):
+        add(source[at:m.start()], "speech")
+        add(m.group()[1:-1], "action")
+        at = m.end()
+    add(source[at:], "speech")
+    return result
+
+
+def near(a, b):
+    if a == b:
+        return True
+    if min(len(a), len(b)) < 5 or abs(len(a)-len(b)) > 1:
+        return False
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    if len(a) == len(b):
+        return (a[i+1:] == b[i+1:] or
+                (a[i:i+2] == b[i:i+2][::-1] and a[i+2:] == b[i+2:]))
+    return a[i+1:] == b[i:] if len(a) > len(b) else a[i:] == b[i+1:]
+
+
+def anchor(a, b):
+    return (near(a, b) or (min(len(a), len(b)) >= 4 and a[:4] == b[:4])
+            or any(any(a.startswith(x) for x in group)
+                   and any(b.startswith(x) for x in group) for group in VARIANTS))
+
+
+def _mask(match):
+    return re.sub(r"[^\r\n]", " ", match.group())
+
+
+def inspect(turn):
+    if not isinstance(turn, dict) or not isinstance(turn.get("player"), str):
+        return {"ok": False, "errors": ["Нет исходной заявки"]}
+    if turn.get("kind") in EXEMPT:
+        return {"ok": True, "errors": [], "exempt": True}
+    raw = turn.get("gm")
+    if not isinstance(raw, str) or not raw.strip():
+        return {"ok": False, "errors": ["Пустая сцена"]}
+    source = turn["player"]
+    gm = UI.sub(_mask, re.sub(r"\x60{3}[\s\S]*?\x60{3}", _mask, raw))
+    parts = units(source)
+    errors = []
+    if source.count("#") % 2:
+        errors.append("Незакрытый # в заявке")
+    spoken = []
+    for m in SPEECH.finditer(gm):
+        for w in WORD.finditer(m.group(1)):
+            spoken.append((words(w.group())[0], m.start(1)+w.start(), m.start(1)+w.end()))
+    count = sum(u["type"] == "action" for u in parts)
+    coverage = turn.get("coverage", {})
+    rows = coverage.get("actions") if isinstance(coverage, dict) else None
+    if not isinstance(coverage, dict):
+        errors.append("coverage: ожидается объект")
+    if (count or rows is not None) and (not isinstance(rows, list) or len(rows) != count):
+        errors.append(f"coverage.actions: требуется ровно {count} свидетельств действий")
+    cursor = ai = si = 0
+    for u in parts:
+        src = u["source"]
+        if u["type"] == "speech":
+            expected = words(src)
+            if si < len(spoken) and spoken[si][1] < cursor:
+                errors.append("Речь Шики переставлена: "+src)
+                continue
+            if [x[0] for x in spoken[si:si+len(expected)]] != expected:
+                errors.append("Речь Шики отсутствует, изменена или нарушен порядок: "+src)
+            else:
+                si += len(expected)
+                cursor = spoken[si-1][2]
+            continue
+        row = rows[ai] if isinstance(rows, list) and ai < len(rows) else None
+        ai += 1
+        if (not isinstance(row, dict) or row.get("source") != src
+                or not isinstance(row.get("evidence"), str) or not row["evidence"].strip()):
+            errors.append("Нет точного свидетельства действия: "+src)
+            continue
+        q = row["evidence"]
+        p = gm.find(q, cursor)
+        if p < 0:
+            errors.append("Действие отсутствует в видимой сцене или не в порядке: "+src)
+            continue
+        ls = gm.rfind("\n", 0, p)+1
+        le = gm.find("\n", p)
+        line = gm[ls:le if le >= 0 else len(gm)]
+        if (re.match(r"^\s*(?:\*|#|>|<|—|–|-|\[)", line)
+                or not re.match(r"^(?:Мугами\s+)?Шики(?:\s|[,.:])", q.strip())
+                or re.search(r"[<>]", q)):
+            errors.append("Действие должно быть явным поступком Шики в прозе: "+src)
+            continue
+        src_words, shown = words(src), words(q)
+        wanted = [w for w in src_words if len(w) >= 3 and w not in STOP]
+        neg = any(w in ("не", "без") for w in src_words)
+        if neg and not any(w in ("не", "без") for w in shown):
+            errors.append("Утрачено отрицание действия: "+src)
+        if not neg and row.get("outcome") == "done" and any(
+                i > 0 and shown[i-1] == "не" and anchor(w, v)
+                for w in wanted for i, v in enumerate(shown)):
+            errors.append("Действие отрицается в сцене: "+src)
+        if wanted and not any(anchor(wanted[0], v) for v in shown[1:9]):
+            errors.append("Не показан собственный поступок Шики: "+src)
+        lost = [w for w in wanted if not any(anchor(w, v) for v in shown)]
+        if lost:
+            errors.append("Действие не покрыто по признакам "+", ".join(lost)+": "+src)
+        if row.get("outcome") not in ("done", "attempt"):
+            errors.append("Действие: outcome done/attempt обязателен")
+        if row.get("outcome") == "attempt" and not ATTEMPT.search(q):
+            errors.append("Прерванное действие не показано как попытка: "+src)
+        cursor = p+len(q)
+    if si < len(spoken) and not any(u["type"] == "action" and DELEGATE.search(u["source"]) for u in parts):
+        errors.append("У Шики появилась незаявленная речь")
+    return {"ok": not errors, "errors": errors, "units": parts, "actions": count}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("draft", type=Path)
+    args = parser.parse_args()
+    result = inspect(json.loads(args.draft.read_text(encoding="utf-8")))
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0 if result["ok"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

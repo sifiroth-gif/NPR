@@ -1,0 +1,62 @@
+"""Regression cases for the prepublication and state-admission gates."""
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import unittest
+
+from rpg_engine import hot, player_gate
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXTURES = ROOT / "tests" / "fixtures" / "player_gate.json"
+
+
+class PlayerGateTest(unittest.TestCase):
+    def cases(self):
+        return json.loads(FIXTURES.read_text(encoding="utf-8"))
+
+    def test_python_fixture_contract(self):
+        for case in self.cases():
+            with self.subTest(case=case["name"]):
+                result = player_gate.inspect(case["turn"])
+                self.assertEqual(result["ok"], case["ok"], result)
+
+    @unittest.skipUnless(shutil.which("node"), "optional JS runtime")
+    def test_js_and_python_have_same_verdict(self):
+        runner = ("const fs=require('fs');const gate=eval(fs.readFileSync(process.argv[1],'utf8'));"
+                  "const rows=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));"
+                  "console.log(JSON.stringify(rows.map(r=>gate(r.turn).ok)));")
+        out = subprocess.check_output(["node", "-e", runner,
+            str(ROOT/"rpg_engine"/"player_gate.js"), str(FIXTURES)], text=True)
+        self.assertEqual(json.loads(out), [r["ok"] for r in self.cases()])
+
+    def test_cutover_does_not_reject_old_sources(self):
+        t = {"schema": "npr-turn/2", "id": "s34.text.051",
+             "at": "0023-04-01T22:47:08", "place": "XIII", "player": "Да",
+             "gm": "**Гин:** — Понятно.", "d": {"scene": {}}}
+        hot.validate_turn(t)
+        t["id"] = "s34.text.053"
+        with self.assertRaises(hot.TurnError):
+            hot.validate_turn(t)
+        t["gm"] = "**Мугами Шики:** — Да."
+        hot.validate_turn(t)
+
+    def test_ooc_does_not_require_game_speech(self):
+        t = {"schema": "npr-turn/2", "kind": "ooc", "id": "s34.text.053",
+             "at": "0023-04-01T22:47:08", "player": "Мастеру: вопрос"}
+        self.assertFalse(player_gate.required(t))
+        hot.validate_turn(t)
+
+    def test_missing_action_evidence_blocks_admission(self):
+        t = {"schema": "npr-turn/2", "id": "s34.text.053",
+             "at": "0023-04-01T22:47:08", "place": "XIII", "player": "#смешок#",
+             "gm": "Шики усмехнулся.", "d": {"scene": {}}}
+        with self.assertRaises(hot.TurnError):
+            hot.validate_turn(t)
+        t["coverage"] = {"actions": [{"source": "смешок",
+                          "evidence": "Шики усмехнулся.", "outcome": "done"}]}
+        hot.validate_turn(t)
+
+
+if __name__ == "__main__":
+    unittest.main()
