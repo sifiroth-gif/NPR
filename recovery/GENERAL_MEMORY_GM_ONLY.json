@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.040",
+  "cursor": "s34.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s34.text.040:0": {
+    "canon:s34.text.041:0": {
       "aliases": [
-        "canon:s34.text.040:0",
-        "s34.text.040: по прямому обозначению игрока Касанэ Идзухары — вакидзаси, находится у Шики."
+        "canon:s34.text.041:0",
+        "s34.text.041: поправка игрока — вернуть случайные события, не сводить автономный мир к запланированным встречам. Случайные происшествия самостоятельны, их наличие не обязывает Шики"
       ],
       "facts": [],
-      "id": "canon:s34.text.040:0",
+      "id": "canon:s34.text.041:0",
       "kind": "canon",
-      "label": "s34.text.040: по прямому обозначению игрока Касанэ Идзухары — вакидзаси, находится у Шики.",
+      "label": "s34.text.041: поправка игрока — вернуть случайные события, не сводить автономный мир к запланированным встречам. Случайные происшествия самостоятельны, их наличие не обязывает Шики",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.040"
+        "s34.text.041"
       ]
     },
     "captive_guard": {
@@ -21141,6 +21141,25 @@
         "s10.text.060"
       ]
     },
+    "place:8d500f7c36b9fd44": {
+      "aliases": [
+        "place:8d500f7c36b9fd44",
+        "Общество душ, Сейрейтей, двор Третьего отряда",
+        "Общество душ",
+        "Сейрейтей",
+        "двор Третьего отряда"
+      ],
+      "facts": [],
+      "id": "place:8d500f7c36b9fd44",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, двор Третьего отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s34.text.041"
+      ]
+    },
     "place:8daf055d1d1b2491": {
       "aliases": [
         "place:8daf055d1d1b2491",
@@ -33567,12 +33586,17 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.157",
+          "seen": "s34.text.041",
+          "state": "Остался в XI после тренировки."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json"
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "recovery/HOT.json"
       ]
     },
     "shizune": {
@@ -36946,5 +36970,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3642
+  "source_turns_indexed": 3643
 }
