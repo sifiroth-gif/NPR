@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.066",
+  "cursor": "s34.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3560,7 +3560,7 @@
       "id": "hell_captain_08",
       "kind": "npc",
       "label": "Бацуунсай Катори",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-04-02T09:13:08",
@@ -3568,13 +3568,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.063"
-        },
-        {
-          "at": "0023-04-02T09:14:08",
-          "excerpt": "ября 2015 года · 04:55</caption> ### Ад. Восьмая удерживающая связь **Мугами Шики:** — Ваш отряд? **Бацуунсай Катори:** — Да. Мой. Она повернулась к арке и дважды постучала пальцами по гарде. Из укрытия вышли четверо. Они выстроились вдоль каменной стены, оста",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.064"
         },
         {
           "at": "0023-04-02T09:15:08",
@@ -3589,26 +3582,33 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.066"
+        },
+        {
+          "at": "0023-04-02T09:17:08",
+          "excerpt": "лано. Так вот, это не так. Катори подалась вперёд. Острие её меча опустилось, но хватка не ослабла. **Бацуунсай Катори:** — Не знали? Она произнесла эти слова отдельно, словно проверяя их звучание. Несколько секунд стояла неподвижно, затем сняла очки и сложила",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.067"
         }
       ],
       "projections": [
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "seen": "s34.text.066",
-          "state": "Выразила обиду на Готэй и желание возмездия предполагаемым виновникам; отказ от ухода сохраняется.",
+          "seen": "s34.text.067",
+          "state": "Выслушала возражение Шики, запросила хронологию знания Готэя; не изменила отказ от ухода.",
           "voice": "Короткая спокойная речь, не угрожает без причины.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         },
         {
           "fears": "Потерять свободу выбора и оставить тех, за кого взяла ответственность.",
-          "state": "Выразила обиду на Готэй и желание возмездия предполагаемым виновникам; отказ от ухода сохраняется.",
+          "state": "Выслушала возражение Шики, запросила хронологию знания Готэя; не изменила отказ от ухода.",
           "wants": "Не допустить новых истязаний укрывшихся под аркой узников."
         }
       ],
       "sources": [
         "recovery/cast/hell_captain_08.json",
         "recovery/HOT.json",
-        "s34.text.066"
+        "s34.text.067"
       ]
     },
     "hell_contour": {
@@ -3641,7 +3641,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3649,13 +3649,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T09:14:08",
-          "excerpt": "одна из них не несла официальных знаков Готэя. Катори указала на пустое место. **Бацуунсай Катори:** — Мори, доложи. **Мори:** — Накамура по-прежнему не может стоять, госпожа капитан. **Бацуунсай Катори:** — Знаю. Вечером понесём его вместе. Сангэнган позволял",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.064"
         },
         {
           "at": "0023-04-02T09:15:08",
@@ -3670,33 +3663,41 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.066"
+        },
+        {
+          "at": "0023-04-02T09:17:08",
+          "excerpt": "Накамура попытался самостоятельно перебраться на носилки и соскользнул с них. Тацу подхватил его за плечи. Мори оставил рогатину у стены и поспешил на помощь, не дожидаясь распоряжения. Катори резко обернулась. По её плечам прошла волна мышечного напряжения, н",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.066",
-          "state": "По приказу заменил повреждённую рогатину, держит её опущенной."
+          "seen": "s34.text.067",
+          "state": "Помог Тацу уложить Накамуру на носилки по собственной инициативе, вернулся к входу."
         },
         {
-          "state": "По приказу заменил повреждённую рогатину, держит её опущенной."
+          "state": "Помог Тацу уложить Накамуру на носилки по собственной инициативе, вернулся к входу."
         }
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
         "recovery/HOT.json",
-        "s34.text.066"
+        "s34.text.067"
       ]
     },
     "hell_inmate_nakamura": {
       "aliases": [
         "hell inmate nakamura",
-        "Накамура"
+        "Накамура",
+        "hell_inmate_nakamura"
       ],
       "facts": [],
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -3704,13 +3705,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0001-07-07T11:19:00",
-          "excerpt": "онохагакуре. Центральная башня, экзаменационная служба.** **Мугами Шики\\:** — Да, общался. Спасибо. Накамура едва заметно приподняла брови. Она не ожидала, что мальчик ответит на вопрос, который сама же объявила необязательным. Её взгляд на мгновение перемести",
-          "source": "archive/session-001-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s01.text.114"
         },
         {
           "at": "0023-04-02T09:14:08",
@@ -3725,28 +3719,37 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.066"
+        },
+        {
+          "at": "0023-04-02T09:17:08",
+          "excerpt": "елали, не зная последствий. Мне это никогда не мешало отдавать приказы. Из-под арки раздался глухой стук. Накамура попытался самостоятельно перебраться на носилки и соскользнул с них. Тацу подхватил его за плечи. Мори оставил рогатину у стены и поспешил на пом",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.064",
-          "state": "Лежит под аркой, Тацу помогает."
+          "seen": "s34.text.067",
+          "state": "На носилках под аркой, тяжёлое повреждение таза и бедра сохраняется."
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_nakamura.json"
+        "recovery/cast/hell_inmate_nakamura.json",
+        "s34.text.067"
       ]
     },
     "hell_inmate_tatsu": {
       "aliases": [
         "hell inmate tatsu",
-        "Тацу"
+        "Тацу",
+        "hell_inmate_tatsu"
       ],
       "facts": [],
       "id": "hell_inmate_tatsu",
       "kind": "npc",
       "label": "Тацу",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0023-04-02T09:12:08",
@@ -3754,13 +3757,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
-        },
-        {
-          "at": "0023-04-02T09:14:08",
-          "excerpt": "тощены, что для сохранения вертикального положения ему приходилось почти полностью переносить вес на правую. Тацу остался возле раненого. Катори заметила его отсутствие в строю, но на этот раз ничего не сказала. Она прошла вдоль своих людей, поправила повязку ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.064"
         },
         {
           "at": "0023-04-02T09:15:08",
@@ -3775,16 +3771,24 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.066"
+        },
+        {
+          "at": "0023-04-02T09:17:08",
+          "excerpt": "д арки раздался глухой стук. Накамура попытался самостоятельно перебраться на носилки и соскользнул с них. Тацу подхватил его за плечи. Мори оставил рогатину у стены и поспешил на помощь, не дожидаясь распоряжения. Катори резко обернулась. По её плечам прошла ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.067"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.064",
-          "state": "Остался возле раненого, не вышел в строй."
+          "seen": "s34.text.067",
+          "state": "Помог уложить Накамуру на носилки."
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_tatsu.json"
+        "recovery/cast/hell_inmate_tatsu.json",
+        "s34.text.067"
       ]
     },
     "hell_report_s32": {
@@ -19774,12 +19778,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.066",
+        "s34.text.067",
         "s34.text.059",
         "s34.text.060",
         "s34.text.063",
         "s34.text.064",
-        "s34.text.065"
+        "s34.text.065",
+        "s34.text.066"
       ]
     },
     "place:777c32076f85da92": {
@@ -37450,5 +37455,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3664
+  "source_turns_indexed": 3665
 }
