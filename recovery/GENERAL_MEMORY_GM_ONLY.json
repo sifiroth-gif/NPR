@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.131",
+  "cursor": "s32.text.132",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.131:0": {
+    "canon:s32.text.132:0": {
       "aliases": [
-        "canon:s32.text.131:0",
-        "s32.text.131: перехват обычным движением без техники; образец у Шики на ладони, не достиг рабочих. Наблюдаемые морфология и поведение установлены, природа, функция и намерение пока"
+        "canon:s32.text.132:0",
+        "s32.text.132: Шики отнёс образец обратно к месту утраты, передача ещё не состоялась. Сотрудница XII вернулась, беглец скрылся. Сообщённое назначение паразита — её профессиональное "
       ],
       "facts": [],
-      "id": "canon:s32.text.131:0",
+      "id": "canon:s32.text.132:0",
       "kind": "canon",
-      "label": "s32.text.131: перехват обычным движением без техники; образец у Шики на ладони, не достиг рабочих. Наблюдаемые морфология и поведение установлены, природа, функция и намерение пока",
+      "label": "s32.text.132: Шики отнёс образец обратно к месту утраты, передача ещё не состоялась. Сотрудница XII вернулась, беглец скрылся. Сообщённое назначение паразита — её профессиональное ",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.131"
+        "s32.text.132"
       ]
     },
     "captive_guard": {
@@ -22097,6 +22097,25 @@
         "s02.text.105"
       ]
     },
+    "place:a1c767308cc92196": {
+      "aliases": [
+        "place:a1c767308cc92196",
+        "Общество душ, Сейрейтей, улица у каменного моста",
+        "Общество душ",
+        "Сейрейтей",
+        "улица у каменного моста"
+      ],
+      "facts": [],
+      "id": "place:a1c767308cc92196",
+      "kind": "place",
+      "label": "Общество душ, Сейрейтей, улица у каменного моста",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s32.text.132"
+      ]
+    },
     "place:a249651f94422bd4": {
       "aliases": [
         "place:a249651f94422bd4",
@@ -33746,7 +33765,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 187,
+      "mention_count": 188,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -33754,13 +33773,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-03-30T16:07:20",
-          "excerpt": "илась. **Исанэ Котэцу:** — Вынуждены были изменить собственную наследственность, чтобы вместить другое существо… Она посмотрела на серебристые чешуйки, покрывавшие виски и скулы Шики. Теперь особенности его внешности приобретали для неё совершенно иной смысл. ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.070"
         },
         {
           "at": "0023-03-31T11:27:06",
@@ -33775,6 +33787,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.131"
+        },
+        {
+          "at": "0023-03-31T11:29:12",
+          "excerpt": "ое? #отнести обратно# <caption>Сейрейтей · 07:09</caption> **Мугами Шики:** — Ну и что же ты такое? Существо приподняло край плоского тела. Из-под него показались две тонкие конечности, которые некоторое время ощупывали воздух. Затем оно снова прижалось к ладо",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.132"
         }
       ],
       "projections": [
@@ -35158,6 +35177,32 @@
         "recovery/cast/willow_observer.json"
       ]
     },
+    "xii_specimen_keeper_s32": {
+      "aliases": [
+        "xii specimen keeper s32",
+        "Сотрудница Двенадцатого отряда"
+      ],
+      "facts": [],
+      "id": "xii_specimen_keeper_s32",
+      "kind": "npc",
+      "label": "Сотрудница Двенадцатого отряда",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s32.text.132",
+          "state": "Вернулась после неудачного преследования, пытается вернуть образец в контейнер."
+        },
+        {
+          "state": "Вернулась после неудачного преследования, пытается вернуть образец в контейнер."
+        }
+      ],
+      "sources": [
+        "recovery/cast/xii_specimen_keeper_s32.json",
+        "recovery/HOT.json",
+        "s32.text.132"
+      ]
+    },
     "yamamoto": {
       "aliases": [
         "yamamoto",
@@ -35907,5 +35952,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3506
+  "source_turns_indexed": 3507
 }
