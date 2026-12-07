@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s32.text.155",
+  "cursor": "s32.text.156",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,20 +883,20 @@
         "s31.text.037"
       ]
     },
-    "canon:s32.text.155:0": {
+    "canon:s32.text.156:0": {
       "aliases": [
-        "canon:s32.text.155:0",
-        "s32.text.155: дежурный подтвердил, что разрушение сменных блоков допустимо, предложил выяснить доступность большого полигона по просьбе Шики. Не получено отдельное разрешение на бо"
+        "canon:s32.text.156:0",
+        "s32.text.156: проведена обычная разминка, не испытана новая идея игрока. Тайдзюцу с Тихим разрезом A без поражения живых тканей, Суми с Футоном B, обычное метание и заряженные Футо"
       ],
       "facts": [],
-      "id": "canon:s32.text.155:0",
+      "id": "canon:s32.text.156:0",
       "kind": "canon",
-      "label": "s32.text.155: дежурный подтвердил, что разрушение сменных блоков допустимо, предложил выяснить доступность большого полигона по просьбе Шики. Не получено отдельное разрешение на бо",
+      "label": "s32.text.156: проведена обычная разминка, не испытана новая идея игрока. Тайдзюцу с Тихим разрезом A без поражения живых тканей, Суми с Футоном B, обычное метание и заряженные Футо",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.155"
+        "s32.text.156"
       ]
     },
     "captive_guard": {
@@ -22316,12 +22316,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s32.text.155",
+        "s32.text.156",
         "s32.text.149",
         "s32.text.150",
         "s32.text.151",
         "s32.text.152",
-        "s32.text.154"
+        "s32.text.154",
+        "s32.text.155"
       ]
     },
     "place:a4ada34e0fa5356d": {
@@ -32876,12 +32877,17 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s32.text.099",
+          "seen": "s32.text.156",
+          "state": "Остался в XI после тренировки."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "Остался в XI после тренировки."
         }
       ],
       "sources": [
-        "recovery/cast/shirokoplechiy_sinigami.json"
+        "recovery/cast/shirokoplechiy_sinigami.json",
+        "recovery/HOT.json"
       ]
     },
     "shizune": {
@@ -36057,5 +36063,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3529
+  "source_turns_indexed": 3530
 }
