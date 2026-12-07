@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.052",
+  "cursor": "s34.text.053",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2928,7 +2928,7 @@
       "id": "gin",
       "kind": "npc",
       "label": "Гин Ичимару",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0023-04-01T22:40:08",
@@ -2936,13 +2936,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.046"
-        },
-        {
-          "at": "0023-04-01T22:43:08",
-          "excerpt": "· 18:24</caption> ### Сейрейтей. Тринадцатый отряд **Мугами Шики:** — Кинроку Идзухара. Несладко. **Гин Ичимару:** — Вот как. Значит, и первым капитанам там особых привилегий не полагается. Ичимару откинулся назад, прислонившись к деревянной опоре галереи. При",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.048"
         },
         {
           "at": "0023-04-01T22:45:08",
@@ -2957,20 +2950,28 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.051"
+        },
+        {
+          "at": "0023-04-01T22:49:08",
+          "excerpt": "вдоль коротких ножен Синсо, словно проверяя расстояние между гардой и концом клинка. Затем убрал руку. **Гин Ичимару:** — А, вот оно что. Он больше не улыбался. Сангэнган позволял заметить, как постепенно ослабло напряжение мышц нижней челюсти. Пальцы, прежде ",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.053"
         }
       ],
       "projections": [
         {
-          "seen": "s34.text.052",
-          "state": "Разговаривает с Шики у жилого корпуса XIII; держит чашку чая, Синсо при нём."
+          "seen": "s34.text.053",
+          "state": "Ушёл в столовую на ужин, пригласил Шики присоединиться."
         },
         {
-          "state": "Разговаривает с Шики у жилого корпуса XIII; держит чашку чая, Синсо при нём."
+          "state": "Ушёл в столовую на ужин, пригласил Шики присоединиться."
         }
       ],
       "sources": [
         "recovery/cast/gin.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s34.text.053"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -4570,7 +4571,7 @@
       "id": "izuhara_kasane",
       "kind": "item",
       "label": "Касанэ",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0023-04-01T21:14:00",
@@ -4578,13 +4579,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.032"
-        },
-        {
-          "at": "0023-04-01T22:16:08",
-          "excerpt": "дух, шевеля края лежавших на столе документов. Кира вернулся к столу и аккуратно поправил ткань, покрывавшую Касанэ. На мгновение он задержал ладонь возле рукояти, после чего убрал её. **Идзуру Кира:** — Прошу разрешения отлучиться в госпиталь. Хочу узнать, ка",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.045"
         },
         {
           "at": "0023-04-01T22:40:08",
@@ -4599,6 +4593,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.050"
+        },
+        {
+          "at": "0023-04-01T22:49:08",
+          "excerpt": "или голоса нескольких сослуживцев. **Чакра: 137,35 / 600** **Ход Шики.** Шики пояснил, что заметил реакцию Киры на Касанэ. Гин ответил, что не знает нынешних чувств Киры, пригласил Шики на ужин и ушёл в столовую.",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.053"
         }
       ],
       "projections": [
@@ -24790,7 +24791,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.052",
+        "s34.text.053",
         "s34.text.046",
         "s34.text.047",
         "s34.text.048",
@@ -37184,5 +37185,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3652
+  "source_turns_indexed": 3653
 }

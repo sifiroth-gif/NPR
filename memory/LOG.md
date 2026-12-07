@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.053: Гин Ичимару (`npc/gin`)
 - s34.text.052: поправки игрока: 2
 - s34.text.051: Гин Ичимару (`npc/gin`)
 - s34.text.050: Гин Ичимару (`npc/gin`)
@@ -60,4 +61,3 @@
 - s33.text.063: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
 - s33.text.062: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
 - s33.text.061: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), поправки игрока: 1
-- s33.text.060: Исанэ Котэцу (`npc/isane`), Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), вещь `shiki_gigai_sample`, поправки игрока: 1
