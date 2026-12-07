@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.096: Лиза Ядомару (`npc/lisa_yadomaru`)
 - s34.text.095: Лиза Ядомару (`npc/lisa_yadomaru`)
 - s34.text.094: Лиза Ядомару (`npc/lisa_yadomaru`), вещь `katori_sazanami`, поправки игрока: 1
 - s34.text.093: поправки игрока: 1
@@ -56,4 +57,3 @@
 - s34.text.040: поправки игрока: 1
 - s34.text.038: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1
 - s34.text.037: Кинроку Идзухара (`npc/hell_captain_07`), вещь `izuhara_kasane`
-- s34.text.036: Кинроку Идзухара (`npc/hell_captain_07`), поправки игрока: 1

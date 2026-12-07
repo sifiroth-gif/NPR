@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s34.text.095",
+  "cursor": "s34.text.096",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5603,7 +5603,7 @@
       "id": "katori_sazanami",
       "kind": "item",
       "label": "Садзанами",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0023-04-02T09:19:08",
@@ -5611,13 +5611,6 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T10:48:23",
-          "excerpt": ":29</caption> ### Сейрейтей. Восьмой отряд Шики пошёл вслед за дежурным через внутренний двор, неся Садзанами. Возле тренировочной площадки несколько синигами уступили им дорогу. Один продолжал растирать ушибленное запястье, пока товарищ показывал ему, как нуж",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.092"
         },
         {
           "at": "0023-04-02T10:50:23",
@@ -5632,6 +5625,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.095"
+        },
+        {
+          "at": "0023-04-02T10:52:23",
+          "excerpt": ". На мгновение она улыбнулась, но при следующих словах Шики улыбка исчезла. Капитан перевела взгляд на Садзанами и провела большим пальцем по оправе очков. **Лиза Ядомару:** — Вот почему она с ним рассталась. Некоторое время она сидела неподвижно. Сангэнган ра",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.096"
         }
       ],
       "projections": [
@@ -7516,7 +7516,7 @@
       "id": "lisa_yadomaru",
       "kind": "npc",
       "label": "Лиза Ядомару",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-04-02T10:50:23",
@@ -7531,23 +7531,30 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.095"
+        },
+        {
+          "at": "0023-04-02T10:52:23",
+          "excerpt": "Шики улыбка исчезла. Капитан перевела взгляд на Садзанами и провела большим пальцем по оправе очков. **Лиза Ядомару:** — Вот почему она с ним рассталась. Некоторое время она сидела неподвижно. Сангэнган различал постепенное замедление её пульса; первоначальное",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.096"
         }
       ],
       "projections": [
         {
           "role": "Действующий капитан VIII отряда",
-          "seen": "s34.text.095",
-          "state": "Удивлена известием о Катори, намерена познакомиться с предшественницей при возможности посещения."
+          "seen": "s34.text.096",
+          "state": "Приняла волю Катори, оформила меч как добровольную передачу, планирует личный визит без ожиданий возвращения к службе."
         },
         {
           "role": "Действующий капитан VIII отряда",
-          "state": "Удивлена известием о Катори, намерена познакомиться с предшественницей при возможности посещения."
+          "state": "Приняла волю Катори, оформила меч как добровольную передачу, планирует личный визит без ожиданий возвращения к службе."
         }
       ],
       "sources": [
         "recovery/cast/lisa_yadomaru.json",
         "recovery/HOT.json",
-        "s34.text.095"
+        "s34.text.096"
       ]
     },
     "madara": {
@@ -28574,9 +28581,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s34.text.095",
+        "s34.text.096",
         "s34.text.092",
-        "s34.text.094"
+        "s34.text.094",
+        "s34.text.095"
       ]
     },
     "place:e3daf7e3bb5be33f": {
@@ -33977,7 +33985,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -33985,13 +33993,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-10-31T00:14:00",
-          "excerpt": "нье, 31 октября 1287 года · 00:14</text> ### Лаборатория Орочимару **Мугами Шики:** — Они во мне. С Шинигами мы договорились. Хотя, наверное, это всё же были угрозы и шантаж. Орочимару тихо рассмеялся. Смех продолжался несколько секунд, постепенно становясь вс",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.199"
         },
         {
           "at": "0010-11-07T00:45:00",
@@ -34006,6 +34007,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.038"
+        },
+        {
+          "at": "0023-04-02T10:52:23",
+          "excerpt": "Походом к причёске и цветом волос. И ещё, она больше не шинигами, просто человек. Это тоже ее выбор <caption>10 ноября 2015 года · 06:33</caption> ### Сейрейтей. Кабинет капитана Восьмого отряда **Мугами Шики:** — Походом к причёске и",
+          "source": "archive/session-034-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s34.text.096"
         }
       ],
       "projections": [
@@ -37626,5 +37634,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3692
+  "source_turns_indexed": 3693
 }
