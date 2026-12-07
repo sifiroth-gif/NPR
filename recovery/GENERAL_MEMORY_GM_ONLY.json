@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.018",
+  "cursor": "s33.text.019",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 171,
+      "mention_count": 172,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:42:20",
-          "excerpt": "— Это чтобы не мусорить. Арата посмотрел на свою сигарету, затем на стоявшую между ними пепельницу. **Кагэцу Арата:** — Не хватало ещё осваивать новое Кидо ради утилизации окурков. Из комнаты послышался смешок Сой Фон. Арата докурил обычным способом, погасив с",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.016"
         },
         {
           "at": "0023-04-01T00:44:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.018"
+        },
+        {
+          "at": "0023-04-01T00:49:20",
+          "excerpt": "ызывала столь отчётливого ощущения жжения, как первая. **Мугами Шики:** — И сколько у вас офицеров? **Кагэцу Арата:** — Двадцать нумерованных мест в каждом отряде. Первое занимает капитан, второе — лейтенант. Остальные — с третьего по двадцатое. Хотя одно мест",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.019"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.018",
+          "seen": "s33.text.019",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,7 +523,8 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.019"
       ]
     },
     "archive_custodian": {
@@ -887,22 +888,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s33.text.018:0": {
-      "aliases": [
-        "canon:s33.text.018:0",
-        "s33.018: сведения о службе Араты основаны на ARATA_GM_ONLY.md (акт I, II), Bleach-RPG- derived/CAMPAIGN_RECAP.md (I:L231279–231307, L231353–231365; II:L95491–95683 и др.). Укитакэ "
-      ],
-      "facts": [],
-      "id": "canon:s33.text.018:0",
-      "kind": "canon",
-      "label": "s33.018: сведения о службе Араты основаны на ARATA_GM_ONLY.md (акт I, II), Bleach-RPG- derived/CAMPAIGN_RECAP.md (I:L231279–231307, L231353–231365; II:L95491–95683 и др.). Укитакэ ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s33.text.018"
       ]
     },
     "captive_guard": {
@@ -28912,10 +28897,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.018",
+        "s33.text.019",
         "s33.text.015",
         "s33.text.016",
-        "s33.text.017"
+        "s33.text.017",
+        "s33.text.018"
       ]
     },
     "place:f04cc18692fea801": {
@@ -33497,7 +33483,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 100,
+      "mention_count": 101,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33505,13 +33491,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:42:20",
-          "excerpt": "эцу Арата:** — Не хватало ещё осваивать новое Кидо ради утилизации окурков. Из комнаты послышался смешок Сой Фон. Арата докурил обычным способом, погасив сигарету о керамическое дно. Несколько секунд он рассматривал оставшийся окурок, словно обдумывая сказанно",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.016"
         },
         {
           "at": "0023-04-01T00:44:20",
@@ -33526,13 +33505,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.018"
+        },
+        {
+          "at": "0023-04-01T00:49:20",
+          "excerpt": "ата наклонился вперёд и поставил бутылку подальше от края веранды. Покрывало соскользнуло с его плеча, и Сой Фон, не желая вновь поправлять его, подтянула освободившуюся часть ткани к себе. **Сой Фон:** — Только не следует воспринимать номер офицера исключител",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.019"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.018",
+          "seen": "s33.text.019",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33546,7 +33532,8 @@
       ],
       "sources": [
         "recovery/cast/soifon.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.019"
       ]
     },
     "sota": {
@@ -36338,5 +36325,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3565
+  "source_turns_indexed": 3566
 }
