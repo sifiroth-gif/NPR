@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.011",
+  "cursor": "s33.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 164,
+      "mention_count": 165,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:22:20",
-          "excerpt": "инула свою чашку. Арата, напротив, наклонился ближе, рассматривая устройство преобразованной конечности. **Кагэцу Арата:** — Охренеть… Он снял руку со стола, едва не задев собственный стакан. **Мугами Шики:** — Путь Зверя позволяет призывать животных без контр",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.008"
         },
         {
           "at": "0023-04-01T00:24:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.011"
+        },
+        {
+          "at": "0023-04-01T00:29:20",
+          "excerpt": "м. **Мугами Шики:** — Нет. Арата заметно расслабился. Он откинулся назад и провёл ладонью по лицу. **Кагэцу Арата:** — Ну и хорошо. **Мугами Шики:** — Ну и третьи: вижу в сфере вокруг себя на 359 градусов, сквозь стены, барьеры и различаю в рамках наших органи",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.012"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.011",
+          "seen": "s33.text.012",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s33.text.011"
+        "s33.text.012"
       ]
     },
     "archive_custodian": {
@@ -6729,7 +6729,7 @@
       "id": "kyoraku",
       "kind": "npc",
       "label": "Сюнсуй Кёраку",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0023-03-24T11:44:00",
@@ -6737,13 +6737,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
-        },
-        {
-          "at": "0023-04-01T00:22:20",
-          "excerpt": "человек солгал, Царь Ада забирает его душу. Ну и ещё он страшный. Сюнсуй медленно поставил стакан на стол. **Сюнсуй Кёраку:** — Последнее, полагаю, наименее существенный его недостаток. Арата коротко рассмеялся, но Сой Фон даже не улыбнулась. Её зрачки сузилис",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.008"
         },
         {
           "at": "0023-04-01T00:24:20",
@@ -6758,11 +6751,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.011"
+        },
+        {
+          "at": "0023-04-01T00:29:20",
+          "excerpt": "долила себе остывшего чая. За окном ночная бабочка расправила крылья и исчезла среди ветвей. В доме вновь стало тихо. **Сюнсуй Кёраку:** — Мне тоже любопытно. Особенно то, насколько самостоятельной оказывается эта новая жизнь. **Ход Шики.** Шики выпил ещё виск",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.012"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.011",
+          "seen": "s33.text.012",
           "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
         },
         {
@@ -6772,7 +6772,7 @@
       "sources": [
         "recovery/cast/kyoraku.json",
         "recovery/HOT.json",
-        "s33.text.011"
+        "s33.text.012"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -11712,7 +11712,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.011",
+        "s33.text.012",
         "s32.text.167",
         "s32.text.168",
         "s32.text.169",
@@ -11729,7 +11729,8 @@
         "s33.text.006",
         "s33.text.007",
         "s33.text.008",
-        "s33.text.009"
+        "s33.text.009",
+        "s33.text.011"
       ]
     },
     "place:1f89f4b911373863": {
@@ -33462,7 +33463,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 93,
+      "mention_count": 94,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33470,13 +33471,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:22:20",
-          "excerpt": "е на механические детали. Они двигались без видимых мышц, соединённые непрерывными потоками чёрной чакры. Сой Фон резко отодвинула свою чашку. Арата, напротив, наклонился ближе, рассматривая устройство преобразованной конечности. **Кагэцу Арата:** — Охренеть… ",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.008"
         },
         {
           "at": "0023-04-01T00:24:20",
@@ -33491,13 +33485,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.011"
+        },
+        {
+          "at": "0023-04-01T00:29:20",
+          "excerpt": "ушения физиологии организма и возможности использования энергии. На манер ваших центров, их я тоже вижу. Сой Фон перестала вытирать руки. Её взгляд невольно скользнул в сторону стены, отделявшей гостиную от остальных помещений дома. Арата заметил это движение.",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.012"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.011",
+          "seen": "s33.text.012",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33512,7 +33513,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s33.text.011"
+        "s33.text.012"
       ]
     },
     "sota": {
@@ -34093,7 +34094,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 189,
+      "mention_count": 190,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -34101,13 +34102,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-03-31T11:27:12",
-          "excerpt": "#к мосту перехватить существо# <caption>Сейрейтей · 07:07</caption> Шики направился к мосту, срезав путь по каменному бортику канала. Существо двигалось значительно медленнее него, но необычайно ловко",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.131"
         },
         {
           "at": "0023-03-31T11:29:12",
@@ -34122,6 +34116,13 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.133"
+        },
+        {
+          "at": "0023-04-01T00:29:20",
+          "excerpt": "обственную ладонь. **Кагэцу Арата:** — Например, я создаю огонь посредством Кидо. Ты превращаешь этот огонь в живое существо? Или это возможно только с твоими техниками? Кёраку придвинулся ближе. В духовных структурах трёх собеседников не происходило ничего не",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.012"
         }
       ],
       "projections": [
@@ -36304,5 +36305,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3558
+  "source_turns_indexed": 3559
 }
