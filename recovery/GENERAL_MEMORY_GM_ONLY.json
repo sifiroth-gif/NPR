@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.010",
+  "cursor": "s33.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 163,
+      "mention_count": 164,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:18:20",
-          "excerpt": "приоткрылись, но он не сразу нашёл слова. Несколько секунд переводил взгляд с одного глаза на другой. **Кагэцу Арата:** — Погоди. У одной из частей? Это что же, несколько разных способностей глаз, объединённых в одном органе? Сой Фон поднялась из-за стола и на",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.007"
         },
         {
           "at": "0023-04-01T00:22:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.009"
+        },
+        {
+          "at": "0023-04-01T00:26:20",
+          "excerpt": "ив стакан на столе. На несколько секунд он словно утратил интерес ко всему, что происходило вокруг. **Кагэцу Арата:** — Мерзость. Слово прозвучало негромко, без интонации шутки. **Кагэцу Арата:** — Убить противника в бою я могу. Но оставить его внутри собствен",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.011"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.010",
+          "seen": "s33.text.011",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,7 +523,8 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.011"
       ]
     },
     "archive_custodian": {
@@ -6728,7 +6729,7 @@
       "id": "kyoraku",
       "kind": "npc",
       "label": "Сюнсуй Кёраку",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0023-03-24T11:44:00",
@@ -6736,13 +6737,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.008"
-        },
-        {
-          "at": "0023-04-01T00:18:20",
-          "excerpt": "перь рассматривал несколько иначе. Под густой бровью здорового глаза обозначилась глубокая складка. **Сюнсуй Кёраку:** — Вот оно как… Арата подался вперёд и опёрся предплечьями о стол. В отличие от Кёраку, он с нескрываемым любопытством рассматривал сами глаза",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.007"
         },
         {
           "at": "0023-04-01T00:22:20",
@@ -6757,11 +6751,18 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.009"
+        },
+        {
+          "at": "0023-04-01T00:26:20",
+          "excerpt": "В его лице появилась усталость, особенно заметная теперь, когда привычное добродушное выражение исчезло. **Сюнсуй Кёраку:** — Я видел достаточно жестоких способов ведения войны. Не думал, что услышу о таком за ужином. Арата взял бутылку, налил себе ещё немного",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.011"
         }
       ],
       "projections": [
         {
-          "seen": "s33.text.010",
+          "seen": "s33.text.011",
           "state": "Пришёл по приглашению Араты на частный ужин, снял шляпу, просит не обсуждать службу."
         },
         {
@@ -6770,7 +6771,8 @@
       ],
       "sources": [
         "recovery/cast/kyoraku.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.011"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -11710,7 +11712,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.010",
+        "s33.text.011",
         "s32.text.167",
         "s32.text.168",
         "s32.text.169",
@@ -33460,7 +33462,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 92,
+      "mention_count": 93,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33468,13 +33470,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:18:20",
-          "excerpt": "Погоди. У одной из частей? Это что же, несколько разных способностей глаз, объединённых в одном органе? Сой Фон поднялась из-за стола и направилась на кухню. Сангэнган позволял проследить её движения сквозь тонкую деревянную перегородку. Она достала небольшую ",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.007"
         },
         {
           "at": "0023-04-01T00:22:20",
@@ -33489,13 +33484,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.009"
+        },
+        {
+          "at": "0023-04-01T00:26:20",
+          "excerpt": "Но оставить его внутри собственного тела, лишить воли и заставить сражаться… Нет. Мне это отвратительно. Сой Фон внимательно посмотрела на него. В уголках её глаз обозначилось напряжение, однако она не стала ничего говорить о его реакции. Вместо этого поднялас",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.011"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.010",
+          "seen": "s33.text.011",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33509,7 +33511,8 @@
       ],
       "sources": [
         "recovery/cast/soifon.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s33.text.011"
       ]
     },
     "sota": {
@@ -36301,5 +36304,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3557
+  "source_turns_indexed": 3558
 }
