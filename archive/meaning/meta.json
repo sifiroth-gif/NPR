@@ -3,8 +3,12 @@
  "dim": 384,
  "groups": {
   "canon": {
-   "ready": 1393,
-   "records": 1393
+   "ready": 1394,
+   "records": 1394
+  },
+  "live": {
+   "ready": 1,
+   "records": 1
   },
   "s001": {
    "ready": 556,
@@ -137,12 +141,16 @@
   "s033": {
    "ready": 57,
    "records": 57
+  },
+  "s034": {
+   "ready": 2,
+   "records": 2
   }
  },
  "missing": 0,
  "model": "intfloat/multilingual-e5-small@ffdcc22",
  "pieces": 3,
- "records": 6418,
+ "records": 6422,
  "rule": "Производный смысловой слой: кандидаты, не канон и не знание NPC.",
  "schema": "npr-meaning/1"
 }

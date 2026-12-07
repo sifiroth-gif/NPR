@@ -2,6 +2,10 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s34.text.004: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
+- s34.text.003: поправки игрока: 1
+- s34.text.002: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`)
+- s34.text.001: Йоруичи Сихоин (`npc/yoruichi`), Кисукэ Урахара (`npc/urahara`)
 - s33.text.067: поправки игрока: 1
 - s33.text.066: поправки игрока: 1
 - s33.text.065: Кисукэ Урахара (`npc/urahara`), Йоруичи Сихоин (`npc/yoruichi`), Тика Сихоин (`npc/tika_shihoin`)
@@ -58,7 +62,3 @@
 - s33.text.014: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
 - s33.text.013: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`), Хаяси (`npc/hayashi_iv`), поправки игрока: 3
 - s33.text.012: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
-- s33.text.011: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
-- s33.text.010: поправки игрока: 1
-- s33.text.009: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
-- s33.text.008: Кагэцу Арата (`npc/arata`), Сой Фон (`npc/soifon`), Сюнсуй Кёраку (`npc/kyoraku`)
