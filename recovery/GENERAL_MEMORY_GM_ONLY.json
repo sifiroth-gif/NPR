@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.029",
+  "cursor": "s33.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s33.text.029:0": {
-      "aliases": [
-        "canon:s33.text.029:0",
-        "s33.029: шестая душа — Тика Сихоин, первый капитан II, опора на s31.051. Шикай/банкай определены для встречи в закрытом профиле NPC; пока не показаны и не известны Шики."
-      ],
-      "facts": [],
-      "id": "canon:s33.text.029:0",
-      "kind": "canon",
-      "label": "s33.029: шестая душа — Тика Сихоин, первый капитан II, опора на s31.051. Шикай/банкай определены для встречи в закрытом профиле NPC; пока не показаны и не известны Шики.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s33.text.029"
       ]
     },
     "captive_guard": {
@@ -20827,6 +20811,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s33.text.030",
         "s33.text.029"
       ]
     },
@@ -34766,7 +34751,7 @@
       "projections": [
         {
           "fears": "Небытие под видом освобождения; беспомощность.",
-          "seen": "s33.text.029",
+          "seen": "s33.text.030",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вырваться из-под власти Ада, но сохранить собственное существование и возможность самому выбирать судьбу."
         },
@@ -34777,8 +34762,7 @@
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
-        "recovery/HOT.json",
-        "s33.text.029"
+        "recovery/HOT.json"
       ]
     },
     "tikhiy_porog_seller": {
