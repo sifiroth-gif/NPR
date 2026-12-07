@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s32.text.164`
+# Карта мира NPR · на ходе `s32.text.165`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,9 +6,9 @@
 - места · `places/INDEX` (517) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (370)
-- Кучики Рукия (Кучики, Рукия) — Невысокая черноволосая женщина в форме синигами, лейтенантс… · `npc/rukia` · в сцене
-- Аямэ Морита (Аямэ) — Женщина-синигами IV с медицинской сумкой и нашивкой отряда. · `npc/ayame_morita_iv`
+- Кучики Рукия (Кучики, Рукия) — Невысокая черноволосая женщина в форме синигами, лейтенантс… · `npc/rukia`
 - Кэнъити Нарасаки (Кэнъити, Нарасаки) — Офицер Седьмого отряда в форме с занпакто в простых коричне… · `npc/kenichi_narasaki_vii`
+- Аямэ Морита (Аямэ) — Женщина-синигами IV с медицинской сумкой и нашивкой отряда. · `npc/ayame_morita_iv`
 - Сюнсуй Кёраку (Сюнсуй, Кёраку) — Высокий мужчина в капитанском хаори и цветастом розовом ким… · `npc/kyoraku`
 - Такада — Синигами с оборванным медицинским браслетом, выраженным пот… · `npc/takada_s32`
 - Нагиса Окабэ (Сотрудница Двенадцатого отряда, Нагиса) — Женщина в форме XII, свежая ссадина на скуле, разорванный р… · `npc/xii_specimen_keeper_s32`
@@ -380,7 +380,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (235)
+## Вещи (236)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -422,6 +422,7 @@
 - `groceries_s20` · `items/groceries_s20`
 - `haku_edo_talisman_s28` · `items/haku_edo_talisman_s28`
 - `haru_travel_funds_s20` · `items/haru_travel_funds_s20`
+- `hell_report_s32` · `items/hell_report_s32`
 - `hiraishin_mark_orochimaru_lab_s17` · `items/hiraishin_mark_orochimaru_lab_s17`
 - `hiraishin_mark_suna_courtyard` · `items/hiraishin_mark_suna_courtyard`
 - `hiraishin_quarry_barracks_s21` · `items/hiraishin_quarry_barracks_s21`
