@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s33.text.020",
+  "cursor": "s33.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 173,
+      "mention_count": 174,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-01T00:47:20",
-          "excerpt": "а, что командовала вами девяносто лет. Я как-то запутался. Арата посмотрел на Сой Фон и усмехнулся. **Кагэцу Арата:** — Нет, ты правильно запомнил. Сой действительно была моим непосредственным командиром. А Дзюсиро был моим наставником. **Сой Фон:** — Причём в",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.018"
         },
         {
           "at": "0023-04-01T00:49:20",
@@ -505,12 +498,19 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.020"
+        },
+        {
+          "at": "0023-04-01T00:55:20",
+          "excerpt": "лала несколько глотков. **Сой Фон:** — Не самый удобный союзник с точки зрения командующего армией. **Кагэцу Арата:** — Зависит от командующего. **Сой Фон:** — Нет, Арата. Если от твоего решения зависят жизни нескольких тысяч человек, ты должен знать, кто и чт",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.021"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s33.text.020",
+          "seen": "s33.text.021",
           "state": "Дома, в фартуке, приготовил ужин на расширенную компанию, пригласил Рукию и Кёраку самостоятельно.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s33.text.020"
+        "s33.text.021"
       ]
     },
     "archive_custodian": {
@@ -28897,12 +28897,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s33.text.020",
+        "s33.text.021",
         "s33.text.015",
         "s33.text.016",
         "s33.text.017",
         "s33.text.018",
-        "s33.text.019"
+        "s33.text.019",
+        "s33.text.020"
       ]
     },
     "place:f04cc18692fea801": {
@@ -33484,7 +33485,7 @@
       "id": "soifon",
       "kind": "npc",
       "label": "Сой Фон",
-      "mention_count": 102,
+      "mention_count": 103,
       "mentions": [
         {
           "at": "0023-03-24T08:35:00",
@@ -33492,13 +33493,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.004"
-        },
-        {
-          "at": "0023-04-01T00:47:20",
-          "excerpt": "#присаживаюсь# вы сказали в отношении укитаке \"бывший капитан\" вы служили в 13? Просто капитан Сой фон говорила что командовала вами 90 лет. Я как-то запутался <caption>8 ноября 2015 года · 20:28</caption> Шики присел на веранде. **Мугами Шики:** — Вы сказали ",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.018"
         },
         {
           "at": "0023-04-01T00:49:20",
@@ -33513,13 +33507,20 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.020"
+        },
+        {
+          "at": "0023-04-01T00:55:20",
+          "excerpt": "ном формате. А на войне мне не приказывали, меня спрашивали. Поэтому не особенно кому-то подчинялся. Сой Фон немного нахмурилась. Она высвободила руку из-под покрывала и взяла оставленную рядом чашку. Чай давно остыл, но она всё равно сделала несколько глотков",
+          "source": "archive/session-033-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s33.text.021"
         }
       ],
       "projections": [
         {
           "fears": "Необратимые потери близких и прорыв опасного контура.",
           "role": "Капитан Второго отряда и Онмицукидо.",
-          "seen": "s33.text.020",
+          "seen": "s33.text.021",
           "state": "Дома, помогает принимать гостей.",
           "voice": "Короткая, резкая, предметная речь.",
           "wants": "Удержать кордон и защитить людей."
@@ -33534,7 +33535,7 @@
       "sources": [
         "recovery/cast/soifon.json",
         "recovery/HOT.json",
-        "s33.text.020"
+        "s33.text.021"
       ]
     },
     "sota": {
@@ -36326,5 +36327,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3567
+  "source_turns_indexed": 3568
 }
