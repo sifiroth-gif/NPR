@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.099",
+  "cursor": "s35.text.100",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -22248,13 +22248,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.099",
+        "s35.text.100",
         "s35.text.092",
         "s35.text.093",
         "s35.text.095",
         "s35.text.096",
         "s35.text.097",
-        "s35.text.098"
+        "s35.text.098",
+        "s35.text.099"
       ]
     },
     "place:8daf055d1d1b2491": {
@@ -36977,7 +36978,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -36985,13 +36986,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-04-04T19:21:23",
-          "excerpt": "tion> ### Руконгай **Мугами Шики:** — Они тоже не просили. Я же сказал реакции. Решение принял я. **Дзюсиро Укитакэ:** — Да. Помню, Арата даже не успел договорить, когда ты начал. Он провёл ладонью по шероховатому столбу калитки. **Дзюсиро Укитакэ:** — Я тогда",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.097"
         },
         {
           "at": "0023-04-04T19:26:23",
@@ -37006,21 +37000,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.099"
+        },
+        {
+          "at": "0023-04-04T19:34:23",
+          "excerpt": "ы улицы тянуло дымом: кто-то сжигал опавшие листья, и сизая полоска стелилась вдоль черепичных крыш. **Дзюсиро Укитакэ:** — Нет. Если ты спрашиваешь именно о том мгновении, когда душа впервые становится принадлежностью Ада, — нет, своими глазами не видел. Он н",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.100"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.099",
-          "state": "Не согласен выводить неприкосновенность порядка Ада из его неизвестного происхождения. Признаёт отсутствие компетенции решать участь всех заключённых и намерен сам передать Арате свидетельство."
+          "seen": "s35.text.100",
+          "state": "Сообщил об отсутствии личного свидетельства первичного отбора обычной души Адом."
         },
         {
-          "state": "Не согласен выводить неприкосновенность порядка Ада из его неизвестного происхождения. Признаёт отсутствие компетенции решать участь всех заключённых и намерен сам передать Арате свидетельство."
+          "state": "Сообщил об отсутствии личного свидетельства первичного отбора обычной души Адом."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s35.text.099"
+        "s35.text.100"
       ]
     },
     "unknown_masked_prisoner": {
@@ -38422,5 +38423,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3801
+  "source_turns_indexed": 3802
 }

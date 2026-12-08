@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.100: Дзюсиро Укитакэ (`npc/ukitake`)
 - s35.text.099: Дзюсиро Укитакэ (`npc/ukitake`)
 - s35.text.098: Дзюсиро Укитакэ (`npc/ukitake`)
 - s35.text.097: Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 2
@@ -56,4 +57,3 @@
 - s35.text.047: Тика Сихоин (`npc/tika_shihoin`), вещь `shiki_civilian_outfit_s35`, вещь `shiki_new_outfit_first_s24`, вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`
 - s35.text.045: Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`), Рыбак (`npc/rybak`)
 - s35.text.043: Кагэцу Арата (`npc/arata`), Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`)
-- s35.text.040: Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`)
