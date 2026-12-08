@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.022",
+  "cursor": "s35.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 216,
+      "mention_count": 217,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T17:15:23",
-          "excerpt": "ьцы прошли сквозь ткань. Арата отвёл взгляд. Он поставил стакан с кофе на ограду и тихо обратился к умершему. **Кагэцу Арата:** — Хотите, чтобы я ей что-нибудь передал? Хироси долго смотрел на дочь. Та прижала шарф к лицу, а потом с неожиданной резкостью убрал",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.020"
         },
         {
           "at": "0023-04-02T17:19:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.022"
+        },
+        {
+          "at": "0023-04-02T17:31:23",
+          "excerpt": ":09–13:12</caption> ### Каракура. Дом семьи Мори **Мугами Шики:** — И теперь он в сообществе душ? **Кагэцу Арата:** — Да. В Руконгае, скорее всего. В каком именно районе — не знаю. Погребение души не позволяет выбрать место прибытия. Арата посмотрел на пустое ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.023"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.022",
+          "seen": "s35.text.023",
           "state": "В обычном гигае, успешно совершил консо Хироси Мори и вернулся в оболочку.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.022"
+        "s35.text.023"
       ]
     },
     "archive_custodian": {
@@ -3633,13 +3633,14 @@
     "hell_inmate_mori": {
       "aliases": [
         "hell inmate mori",
-        "Мори"
+        "Мори",
+        "hell_inmate_mori"
       ],
       "facts": [],
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3647,13 +3648,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T17:15:23",
-          "excerpt": "однако сейчас его занимало совсем другое. **Мужчина:** — И вы меня видите... Спасибо. Меня зовут Хироси Мори. По мосту тянулся поток машин. Хироси держался возле Араты, временами машинально уступая дорогу встречным пешеходам, хотя те могли пройти сквозь него. ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.020"
         },
         {
           "at": "0023-04-02T17:19:23",
@@ -3668,11 +3662,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.022"
+        },
+        {
+          "at": "0023-04-02T17:31:23",
+          "excerpt": "ь он в сообществе душ? <caption>10 ноября 2015 года · 13:09–13:12</caption> ### Каракура. Дом семьи Мори **Мугами Шики:** — И теперь он в сообществе душ? **Кагэцу Арата:** — Да. В Руконгае, скорее всего. В каком именно районе — не знаю. Погребение души не позв",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.023"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.022",
+          "seen": "s35.text.023",
           "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
         },
         {
@@ -3681,7 +3682,8 @@
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.023"
       ]
     },
     "hell_inmate_nakamura": {
@@ -5418,6 +5420,50 @@
       ],
       "sources": [
         "recovery/cast/kankuro.json"
+      ]
+    },
+    "karakura_hiroshi_mori": {
+      "aliases": [
+        "karakura hiroshi mori",
+        "Хироси Мори"
+      ],
+      "facts": [],
+      "id": "karakura_hiroshi_mori",
+      "kind": "npc",
+      "label": "Хироси Мори",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0023-04-02T17:15:23",
+          "excerpt": "Шики, однако сейчас его занимало совсем другое. **Мужчина:** — И вы меня видите... Спасибо. Меня зовут Хироси Мори. По мосту тянулся поток машин. Хироси держался возле Араты, временами машинально уступая дорогу встречным пешеходам, хотя те могли пройти сквозь ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.020"
+        },
+        {
+          "at": "0023-04-02T17:19:23",
+          "excerpt": "акура. Дом семьи Мори Арата слегка поклонился. **Кагэцу Арата:** — Простите за беспокойство. Вы дочь Хироси Мори? Женщина поставила коробку на землю и выпрямилась. При упоминании имени отца её пальцы крепче сжали край шерстяного шарфа. **Женщина:** — Да. А вы ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.021"
+        },
+        {
+          "at": "0023-04-02T17:28:23",
+          "excerpt": "не хватало. Она сердито потёрла глаза. Из дома опять позвал ребёнок, и женщина на этот раз не ответила. **Хироси Мори:** — Скажи ей про коробку из-под печенья. В моём шкафу, за инструментами. Там все её открытки. Даже та, на которой она написала, что я самый п",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.022"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s35.text.023",
+          "state": "Отправлен консо в Общество душ s35.text.022, точное место прибытия неизвестно."
+        }
+      ],
+      "sources": [
+        "recovery/cast/karakura_hiroshi_mori.json",
+        "s35.text.023"
       ]
     },
     "karin": {
@@ -23374,9 +23420,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.022",
+        "s35.text.023",
         "s35.text.020",
-        "s35.text.021"
+        "s35.text.021",
+        "s35.text.022"
       ]
     },
     "place:a249651f94422bd4": {
@@ -36484,14 +36531,10 @@
           "seen": "s35.text.004",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
-        },
-        {
-          "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен."
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json",
-        "recovery/HOT.json"
+        "recovery/cast/urahara.json"
       ]
     },
     "utsuro": {
@@ -37793,5 +37836,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3727
+  "source_turns_indexed": 3728
 }
