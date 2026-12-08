@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.115",
+  "cursor": "s35.text.116",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -510,7 +510,7 @@
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.115",
+          "seen": "s35.text.116",
           "state": "Принял границу участия Шики, забрал рабочее распоряжение и ушёл к своей стойке; поручил не привлекать Шики к решению внутреннего кризиса.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.115"
+        "s35.text.116"
       ]
     },
     "archive_custodian": {
@@ -3843,7 +3843,7 @@
       "projections": [
         {
           "role": "Бывший первый капитан Десятого отряда; освобождённая десятая душа, смертный человек.",
-          "seen": "s35.text.115",
+          "seen": "s35.text.116",
           "state": "Попросил действующего капитана X помочь получить старые списки и сведения о погибших; записи и меч при нём. Готов к госпитальному наблюдению."
         },
         {
@@ -8422,7 +8422,7 @@
       "projections": [
         {
           "role": "Капитан Двенадцатого отряда",
-          "seen": "s35.text.115",
+          "seen": "s35.text.116",
           "state": "Оставил исследование на своих сотрудниках и прежних измерениях; не задерживает Шики ради новых экспериментов."
         },
         {
@@ -8432,8 +8432,7 @@
       ],
       "sources": [
         "recovery/cast/mayuri.json",
-        "recovery/HOT.json",
-        "s35.text.115"
+        "recovery/HOT.json"
       ]
     },
     "meat_purchase_s21": {
@@ -10572,7 +10571,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.115",
+        "s35.text.116",
         "s30.text.049",
         "s30.text.050",
         "s30.text.051",
@@ -36584,16 +36583,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s35.text.115",
-          "state": "Подготовил принимающие печати совместно с Урахарой."
+          "seen": "s35.text.116",
+          "state": "Берёт на себя подготовку принимающих печатей."
         },
         {
-          "state": "Подготовил принимающие печати совместно с Урахарой."
+          "state": "Берёт на себя подготовку принимающих печатей."
         }
       ],
       "sources": [
         "recovery/cast/tessai.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.116"
       ]
     },
     "tessay_tsukabisi": {
@@ -36605,7 +36605,7 @@
       "id": "tessay_tsukabisi",
       "kind": "npc",
       "label": "Тэссай Цукабиси",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-04-03T05:16:23",
@@ -36627,17 +36627,29 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.064"
+        },
+        {
+          "at": "0023-04-05T00:00:23",
+          "excerpt": "сёте следующую душу, мне понадобится ещё десять–пятнадцать минут для индивидуальной настройки тела. **Тэссай Цукабиси:** — Принимающие печати я подготовлю сам. Урахара защёлкнул замки футляра. Арата тем временем продолжал сверять списки у своей стойки. **Кисук",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.116"
         }
       ],
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s35.text.067",
+          "seen": "s35.text.116",
+          "state": "Покинул камеру вместе с Урахарой."
+        },
+        {
+          "role": "по подписи в сцене",
           "state": "Покинул камеру вместе с Урахарой."
         }
       ],
       "sources": [
-        "recovery/cast/tessay_tsukabisi.json"
+        "recovery/cast/tessay_tsukabisi.json",
+        "recovery/HOT.json"
       ]
     },
     "tetsu": {
@@ -37129,7 +37141,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.115",
+          "seen": "s35.text.116",
           "state": "Помогает Отогаве с сохранением листов и контактом с отрядом, не предъявляет Шики новых просьб."
         },
         {
@@ -37138,8 +37150,7 @@
       ],
       "sources": [
         "recovery/cast/ukitake.json",
-        "recovery/HOT.json",
-        "s35.text.115"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -37221,7 +37232,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -37229,13 +37240,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-03T05:51:23",
-          "excerpt": "голетней работы возле печей: местами обгоревшее покрытие и въевшаяся в поверхность металлическая пыль. **Кисукэ Урахара:** — Знаете, Мугами-сан, я бы очень хотел услышать этот меч после переселения его владельца. Он протянул руку к футляру с измерителями, но о",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.063"
         },
         {
           "at": "0023-04-04T23:29:23",
@@ -37250,22 +37254,29 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.115"
+        },
+        {
+          "at": "0023-04-05T00:00:23",
+          "excerpt": "4/600 · освобождено 10 из 15 душ</caption> **Мугами Шики:** — Урахара, сколько вам нужно времени? **Кисукэ Урахара:** — Около получаса. После того как вы принесёте следующую душу, мне понадобится ещё десять–пятнадцать минут для индивидуальной настройки тела. *",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.116"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.115",
-          "state": "Предложил самостоятельно готовить следующую заготовку и оставить Отогаву медикам.",
+          "seen": "s35.text.116",
+          "state": "Готовит следующую заготовку, ориентир готовности около 20:10; индивидуальная настройка после прибытия души.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
         {
-          "state": "Предложил самостоятельно готовить следующую заготовку и оставить Отогаву медикам."
+          "state": "Готовит следующую заготовку, ориентир готовности около 20:10; индивидуальная настройка после прибытия души."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s35.text.115"
+        "s35.text.116"
       ]
     },
     "utsuro": {
@@ -38546,5 +38557,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3817
+  "source_turns_indexed": 3818
 }
