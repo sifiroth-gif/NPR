@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.013",
+  "cursor": "s35.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 207,
+      "mention_count": 208,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:27:23",
-          "excerpt": "р губы салфеткой. От острого соуса у него выступили капельки пота на лбу, но он не притронулся к воде. **Кагэцу Арата:** — Ичиго Куросаки. И Орихимэ Иноуэ. Мы довольно давно знакомы. Не раз собирались вместе, выпивали, хотя с Ичиго у нас поначалу были совсем д",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.011"
         },
         {
           "at": "0023-04-02T16:29:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.013"
+        },
+        {
+          "at": "0023-04-02T16:36:23",
+          "excerpt": "и ест, а Арата подвигает к себе бумажную салфетку. **Мугами Шики:** — Пустые? Уничтожение? Очищение? **Кагэцу Арата:** — Хм. Мы, кажется, начали совсем не с того конца. Он достал ручку и нарисовал на салфетке человеческую фигуру. От груди фигурки вниз протянул",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.014"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.013",
+          "seen": "s35.text.014",
           "state": "В гигае, закончил карри; переписывается с Ичиго о возможной встрече.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.013"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -9961,12 +9960,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.013",
+        "s35.text.014",
         "s35.text.008",
         "s35.text.009",
         "s35.text.010",
         "s35.text.011",
-        "s35.text.012"
+        "s35.text.012",
+        "s35.text.013"
       ]
     },
     "place:00ee3514ad44633b": {
@@ -37744,5 +37744,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3718
+  "source_turns_indexed": 3719
 }
