@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.051",
+  "cursor": "s35.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.052:0": {
+      "aliases": [
+        "canon:s35.text.052:0",
+        "s35.text.052: девятая из 15 выделенных душ Энтэцу Кумои добровольно извлечена Путём человека в живой кокон, Ад снял цепь, Шики перенёс его и меч в пограничную камеру. Шесть связей "
+      ],
+      "facts": [],
+      "id": "canon:s35.text.052:0",
+      "kind": "canon",
+      "label": "s35.text.052: девятая из 15 выделенных душ Энтэцу Кумои добровольно извлечена Путём человека в живой кокон, Ад снял цепь, Шики перенёс его и меч в пограничную камеру. Шесть связей ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.052"
       ]
     },
     "captive_guard": {
@@ -6848,7 +6864,7 @@
       "id": "kumoi_entetsu",
       "kind": "npc",
       "label": "Энтэцу Кумои",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0023-04-03T04:17:23",
@@ -6863,28 +6879,57 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.051"
+        },
+        {
+          "at": "0023-04-03T04:26:23",
+          "excerpt": "ковальню. Пожилой рабочий сжимал в руке переданные ключи. Капитан посмотрел на него в последний раз. **Энтэцу Кумои:** — Не вздумайте оставить печи без присмотра. Он подошёл к Шики. Шики применил Путь человека, положив ладонь на плечо Кумои. Духовная оболочка ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.052"
         }
       ],
       "projections": [
         {
           "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
           "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "seen": "s35.text.051",
-          "state": "Согласился уйти и выбрал человеческое воплощение; цепь и прежнее тело сохраняются, дзанпакто при нём.",
+          "seen": "s35.text.052",
+          "state": "Душа извлечена целиком и удерживается в живом коконе в Сейрейтее, сознание сохранено. Адские включения не удалены, прежнее тело в Аду, цепь разомкнута.",
           "voice": "Короткие прямые фразы, профессиональная требовательность, не терпит пустых обещаний.",
           "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
         },
         {
           "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
           "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "state": "Согласился уйти и выбрал человеческое воплощение; цепь и прежнее тело сохраняются, дзанпакто при нём.",
+          "state": "Душа извлечена целиком и удерживается в живом коконе в Сейрейтее, сознание сохранено. Адские включения не удалены, прежнее тело в Аду, цепь разомкнута.",
           "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
         }
       ],
       "sources": [
         "recovery/cast/kumoi_entetsu.json",
         "recovery/HOT.json",
-        "s35.text.051"
+        "s35.text.052"
+      ]
+    },
+    "kumoi_zanpakuto": {
+      "aliases": [
+        "kumoi zanpakuto",
+        "Дзанпакто Энтэцу Кумои"
+      ],
+      "facts": [],
+      "id": "kumoi_zanpakuto",
+      "kind": "item",
+      "label": "Дзанпакто Энтэцу Кумои",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s35.text.052",
+          "turn": "s35.text.052"
+        }
+      ],
+      "sources": [
+        "s35.text.052"
       ]
     },
     "kurama": {
@@ -16313,6 +16358,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.052",
         "s34.text.028",
         "s35.text.049"
       ]
@@ -30796,8 +30842,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.051",
-        "s35.text.050"
+        "s35.text.050",
+        "s35.text.051"
       ]
     },
     "place:f53b43cb0a107208": {
@@ -34386,28 +34432,6 @@
         "s28.text.120"
       ]
     },
-    "shiki_private_line_gaara_plate": {
-      "aliases": [
-        "shiki private line gaara plate",
-        "Пластина прямой связи Гаары с Шики"
-      ],
-      "facts": [],
-      "id": "shiki_private_line_gaara_plate",
-      "kind": "item",
-      "label": "Пластина прямой связи Гаары с Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "gaara",
-          "since": "s18.text.091",
-          "turn": "s18.text.091"
-        }
-      ],
-      "sources": [
-        "s18.text.091"
-      ]
-    },
     "shiki_ryuchido_marker_s20": {
       "aliases": [
         "shiki ryuchido marker s20",
@@ -37735,13 +37759,6 @@
   },
   "links": [
     {
-      "from": "shiki_private_line_gaara_plate",
-      "source": "s18.text.091",
-      "status": "projected",
-      "to": "gaara",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_cigarette_pack",
       "source": "s22.text.070",
       "status": "projected",
@@ -38155,6 +38172,13 @@
       "type": "held_by"
     },
     {
+      "from": "kumoi_zanpakuto",
+      "source": "s35.text.052",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
       "from": "clock:tika_chakra_maturation",
       "source": "recovery/GM_ONLY.json",
       "status": "projected",
@@ -38163,5 +38187,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3756
+  "source_turns_indexed": 3757
 }
