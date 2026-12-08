@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.024",
+  "cursor": "s35.text.025",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 218,
+      "mention_count": 219,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T17:28:23",
-          "excerpt": "анавливался. Наконец он приблизился к дочери настолько, что оборванная цепь оказалась возле её руки. **Кагэцу Арата:** — Ваш отец сейчас здесь. Я могу его видеть и слышать. Женщина отступила от калитки. **Женщина:** — Господи. Только этого мне не хватало. Она ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.022"
         },
         {
           "at": "0023-04-02T17:31:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.024"
+        },
+        {
+          "at": "0023-04-02T18:05:23",
+          "excerpt": "Арата с иллюстрированной книгой о роде Nepenthes. Между её страницами торчало несколько бумажных закладок. **Кагэцу Арата:** — О, нашёл что-нибудь стоящее? **Ход Шики.** Шики осмотрел и оценил медицинские книги. Найдены обстоятельное двухтомное руководство по ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.025"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.024",
+          "seen": "s35.text.025",
           "state": "В обычном гигае, привёл Шики в книжный магазин; намерен осмотреть книги по насекомоядным растениям.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.024"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -3672,7 +3671,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.024",
+          "seen": "s35.text.025",
           "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
         },
         {
@@ -22483,6 +22482,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.025",
         "s35.text.024"
       ]
     },
@@ -37854,5 +37854,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3729
+  "source_turns_indexed": 3730
 }
