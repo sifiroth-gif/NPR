@@ -52,4 +52,3 @@
 - s34.text.095: Лиза Ядомару (`npc/lisa_yadomaru`)
 - s34.text.094: Лиза Ядомару (`npc/lisa_yadomaru`), вещь `katori_sazanami`, поправки игрока: 1
 - s34.text.093: поправки игрока: 1
-- s34.text.089: Кисукэ Урахара (`npc/urahara`)

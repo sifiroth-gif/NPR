@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.040",
+  "cursor": "s35.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 234,
+      "mention_count": 235,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T21:27:23",
-          "excerpt": "ежду ним и остальными прохожими меньше свободного пространства. **Орихимэ Иноуэ:** — А вы уже ужинали? **Кагэцу Арата:** — Обедали. Но я обещал Ичиго, что в следующий раз готовить буду сам. **Орихимэ Иноуэ:** — А я как раз придумала новый соус! С клубничным ва",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.038"
         },
         {
           "at": "0023-04-02T21:40:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.040"
+        },
+        {
+          "at": "0023-04-02T21:49:23",
+          "excerpt": "Хорошо. Я пока выйду покурить, не беспокойтесь, мусора не останется. Из кухни донёсся голос Араты. **Кагэцу Арата:** — Только не устраивай здесь свой маленький крематорий. Он появился в дверях, вытирая руки кухонным полотенцем, и достал из сумки пачку сигарет ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.041"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.040",
+          "seen": "s35.text.041",
           "state": "В обычном гигае, готовит ужин на кухне Орихимэ; услышал намерение Шики возможно извлечь девятого после отдыха.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -4295,7 +4295,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4303,13 +4303,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T21:06:23",
-          "excerpt": "чаю. Из всех прозвучавших за последние минуты объяснений именно это заставило его надолго замолчать. **Ичиго Куросаки:** — Тогда извини. Неудачно спросил. Он потёр затылок. На его лице проступило смущение, которое он попытался скрыть, потянувшись к чашке. **Ич",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.036"
         },
         {
           "at": "0023-04-02T21:22:23",
@@ -4324,11 +4317,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.039"
+        },
+        {
+          "at": "0023-04-02T21:49:23",
+          "excerpt": "тречу прошла пожилая соседка, ведя на поводке маленькую собаку. **Соседка:** — Добрый вечер, Куросаки-кун. **Ичиго Куросаки:** — Добрый вечер. Женщина заметила Шики и замедлила шаг. Её улыбка стала неподвижной. Она собиралась ещё что-то сказать Ичиго, но лишь ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.041"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.040",
+          "seen": "s35.text.041",
           "state": "Сопровождает Арату и Шики, встретил Орихимэ у магазина, подхватил её пакет."
         },
         {
@@ -4337,8 +4337,7 @@
       ],
       "sources": [
         "recovery/cast/ichigo.json",
-        "recovery/HOT.json",
-        "s35.text.040"
+        "recovery/HOT.json"
       ]
     },
     "ii_observer_s32": {
@@ -9676,7 +9675,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.040",
+          "seen": "s35.text.041",
           "state": "Встретила Арату, Ичиго и Шики возле магазина с покупками."
         },
         {
@@ -9685,8 +9684,7 @@
       ],
       "sources": [
         "recovery/cast/orihime.json",
-        "recovery/HOT.json",
-        "s35.text.040"
+        "recovery/HOT.json"
       ]
     },
     "orochimaru": {
@@ -11308,8 +11306,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.040",
-        "s35.text.039"
+        "s35.text.039",
+        "s35.text.040"
       ]
     },
     "place:10286cc0b77977a7": {
@@ -12097,6 +12095,25 @@
         "s29.text.055",
         "s29.text.056",
         "s29.text.057"
+      ]
+    },
+    "place:1a613d04435778a7": {
+      "aliases": [
+        "place:1a613d04435778a7",
+        "Мир живых, Каракура, возле дома Орихимэ",
+        "Мир живых",
+        "Каракура",
+        "возле дома Орихимэ"
+      ],
+      "facts": [],
+      "id": "place:1a613d04435778a7",
+      "kind": "place",
+      "label": "Мир живых, Каракура, возле дома Орихимэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.041"
       ]
     },
     "place:1a874ccc2bfd1856": {
@@ -38053,5 +38070,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3745
+  "source_turns_indexed": 3746
 }
