@@ -145,6 +145,7 @@
 - Южная граница Страны Дождя, сухое возвышение у реки · `places/yuzhnaya-granitsa-strany-dozhdya-sukhoe-vozvyshenie-u-reki` · 6 ход(ов), s17–s17
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
+- Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 5 ход(ов), s35–s35
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
@@ -169,7 +170,6 @@
 - Сунагакуре, северный жилой квартал · `places/sunagakure-severnyy-zhiloy-kvartal` · 5 ход(ов), s18–s18
 - За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 5 ход(ов), s24–s24
 - Ад, глубинная полость · `places/ad-glubinnaya-polost` · 4 ход(ов), s31–s31
-- Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 4 ход(ов), s35–s35
 - Ад, у открытого пограничного прохода · `places/ad-u-otkrytogo-pogranichnogo-prokhoda` · 4 ход(ов), s33–s33
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
