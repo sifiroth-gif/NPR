@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.094: поправки игрока: 1
 - s35.text.093: Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 1
 - s35.text.092: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`)
 - s35.text.091: Дзюсиро Укитакэ (`npc/ukitake`), Тика Сихоин (`npc/tika_shihoin`)
@@ -56,4 +57,3 @@
 - s35.text.037: Орихимэ Иноуэ (`npc/orihime`), Кисукэ Урахара (`npc/urahara`), Ичиго Куросаки (`npc/ichigo`)
 - s35.text.036: Ичиго Куросаки (`npc/ichigo`), Кисукэ Урахара (`npc/urahara`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s35.text.035: Дзанму-но-Гайо (`npc/dzanmu`), Кагэцу Арата (`npc/arata`), Ичиго Куросаки (`npc/ichigo`), Кисукэ Урахара (`npc/urahara`)
-- s35.text.034: Кисукэ Урахара (`npc/urahara`), Ичиго Куросаки (`npc/ichigo`)

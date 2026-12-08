@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.093",
+  "cursor": "s35.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.093:0": {
-      "aliases": [
-        "canon:s35.text.093:0",
-        "s35.text.093: обратная связь игрока: ведущий не замечает снижения интереса, проза воспринимается как средняя, упрощённая, бульварная. Не считать очередное 'дальше' автоматически ск"
-      ],
-      "facts": [],
-      "id": "canon:s35.text.093:0",
-      "kind": "canon",
-      "label": "s35.text.093: обратная связь игрока: ведущий не замечает снижения интереса, проза воспринимается как средняя, упрощённая, бульварная. Не считать очередное 'дальше' автоматически ск",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.093"
       ]
     },
     "captive_guard": {
@@ -5676,57 +5660,6 @@
       ],
       "sources": [
         "recovery/cast/kashiwagi_masato.json"
-      ]
-    },
-    "katori_sazanami": {
-      "aliases": [
-        "katori sazanami",
-        "Садзанами"
-      ],
-      "facts": [],
-      "id": "katori_sazanami",
-      "kind": "item",
-      "label": "Садзанами",
-      "mention_count": 24,
-      "mentions": [
-        {
-          "at": "0023-04-02T09:19:08",
-          "excerpt": "на пустой вход в укрытие. Уголки её губ дрогнули. Она вновь повернулась к Шики. **Бацуунсай Катори:** — Утихни, Садзанами. По клинку пробежала полоса серебристого света. Вокруг его поверхности Сангэнган различил возникновение подвижных слоёв рэйрёку. Несколько",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.069"
-        },
-        {
-          "at": "0023-04-02T10:51:23",
-          "excerpt": "одтверждение. Лиза вернулась к столу, убрала подготовленный лист под журнал и немного развернула подставку с Садзанами. Теперь меч располагался вдоль стены, отдельно от принадлежностей для письма. На дворе возобновились упражнения. Слышались команды инструктор",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.095"
-        },
-        {
-          "at": "0023-04-02T10:52:23",
-          "excerpt": ". На мгновение она улыбнулась, но при следующих словах Шики улыбка исчезла. Капитан перевела взгляд на Садзанами и провела большим пальцем по оправе очков. **Лиза Ядомару:** — Вот почему она с ним рассталась. Некоторое время она сидела неподвижно. Сангэнган ра",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.096"
-        },
-        {
-          "at": "0023-04-02T13:15:23",
-          "excerpt": "Шики:** — Я пройду. Надо привести себя в порядок. Хорошего дня. **Лиза Ядомару:** — И вам. Спасибо за Садзанами. Она проводила гостя взглядом, после чего вновь раскрыла утренние рапорты. Меч остался на подставке в её кабинете. ### Гостевой корпус Тринадцатого ",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.097"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "lisa_yadomaru",
-          "since": "s34.text.074",
-          "turn": "s34.text.094"
-        }
-      ],
-      "sources": [
-        "s34.text.094"
       ]
     },
     "keiji": {
@@ -22315,8 +22248,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.093",
-        "s35.text.092"
+        "s35.text.094",
+        "s35.text.092",
+        "s35.text.093"
       ]
     },
     "place:8daf055d1d1b2491": {
@@ -37072,7 +37006,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.093",
+          "seen": "s35.text.094",
           "state": "Сопоставил неопределённость межмирового времени с ценой собственного возрождения, признался в мотиве приглашения. Спросил о возможности возвращения Шики до завершения оставшихся шести."
         },
         {
@@ -37081,8 +37015,7 @@
       ],
       "sources": [
         "recovery/cast/ukitake.json",
-        "recovery/HOT.json",
-        "s35.text.093"
+        "recovery/HOT.json"
       ]
     },
     "unknown_masked_prisoner": {
@@ -38410,13 +38343,6 @@
       "source": "s34.text.037",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "katori_sazanami",
-      "source": "s34.text.094",
-      "status": "projected",
-      "to": "lisa_yadomaru",
       "type": "held_by"
     },
     {
