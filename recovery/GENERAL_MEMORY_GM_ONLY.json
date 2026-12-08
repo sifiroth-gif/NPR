@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.023",
+  "cursor": "s35.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 217,
+      "mention_count": 218,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T17:19:23",
-          "excerpt": "10 ноября 2015 года · 12:56–13:00</caption> ### Каракура. Дом семьи Мори Арата слегка поклонился. **Кагэцу Арата:** — Простите за беспокойство. Вы дочь Хироси Мори? Женщина поставила коробку на землю и выпрямилась. При упоминании имени отца её пальцы крепче сж",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.021"
         },
         {
           "at": "0023-04-02T17:28:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.023"
+        },
+        {
+          "at": "0023-04-02T17:47:23",
+          "excerpt": "aption> ### Каракура. Книжный магазин **Мугами Шики:** — Да, интересно что тут пишут по медицине. **Кагэцу Арата:** — Тогда нам нужен магазин побольше. Здесь неподалёку есть один. Он повёл Шики к торговому кварталу. На одной из улиц здания стали выше, а на пер",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.024"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.023",
-          "state": "В обычном гигае, успешно совершил консо Хироси Мори и вернулся в оболочку.",
+          "seen": "s35.text.024",
+          "state": "В обычном гигае, привёл Шики в книжный магазин; намерен осмотреть книги по насекомоядным растениям.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае, успешно совершил консо Хироси Мори и вернулся в оболочку.",
+          "state": "В обычном гигае, привёл Шики в книжный магазин; намерен осмотреть книги по насекомоядным растениям.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.023"
+        "s35.text.024"
       ]
     },
     "archive_custodian": {
@@ -3633,8 +3633,7 @@
     "hell_inmate_mori": {
       "aliases": [
         "hell inmate mori",
-        "Мори",
-        "hell_inmate_mori"
+        "Мори"
       ],
       "facts": [],
       "id": "hell_inmate_mori",
@@ -3673,7 +3672,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.023",
+          "seen": "s35.text.024",
           "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
         },
         {
@@ -3682,8 +3681,7 @@
       ],
       "sources": [
         "recovery/cast/hell_inmate_mori.json",
-        "recovery/HOT.json",
-        "s35.text.023"
+        "recovery/HOT.json"
       ]
     },
     "hell_inmate_nakamura": {
@@ -5462,8 +5460,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karakura_hiroshi_mori.json",
-        "s35.text.023"
+        "recovery/cast/karakura_hiroshi_mori.json"
       ]
     },
     "karin": {
@@ -22468,6 +22465,27 @@
         "s32.text.028"
       ]
     },
+    "place:94e242359bde66ec": {
+      "aliases": [
+        "place:94e242359bde66ec",
+        "Мир живых, Каракура, книжный магазин, второй этаж, медицинский раздел",
+        "Мир живых",
+        "Каракура",
+        "книжный магазин",
+        "второй этаж",
+        "медицинский раздел"
+      ],
+      "facts": [],
+      "id": "place:94e242359bde66ec",
+      "kind": "place",
+      "label": "Мир живых, Каракура, книжный магазин, второй этаж, медицинский раздел",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.024"
+      ]
+    },
     "place:9528ca2683ef92d6": {
       "aliases": [
         "place:9528ca2683ef92d6",
@@ -23420,10 +23438,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.023",
         "s35.text.020",
         "s35.text.021",
-        "s35.text.022"
+        "s35.text.022",
+        "s35.text.023"
       ]
     },
     "place:a249651f94422bd4": {
@@ -37836,5 +37854,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3728
+  "source_turns_indexed": 3729
 }
