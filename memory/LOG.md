@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.069: Тика Сихоин (`npc/tika_shihoin`), Кучики Рукия (`npc/rukia`)
+- s35.text.068: Тика Сихоин (`npc/tika_shihoin`), Исанэ Котэцу (`npc/isane`)
 - s35.text.067: Тика Сихоин (`npc/tika_shihoin`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
 - s35.text.066: Кэнсэй Мугурума (`npc/kensei`), вещь `kumoi_zanpakuto`
 - s35.text.065: вещь `kumoi_zanpakuto`, поправки игрока: 1
@@ -50,5 +52,3 @@
 - s35.text.012: Кагэцу Арата (`npc/arata`)
 - s35.text.011: Кагэцу Арата (`npc/arata`)
 - s35.text.010: Кагэцу Арата (`npc/arata`)
-- s35.text.009: Кагэцу Арата (`npc/arata`)
-- s35.text.008: Кагэцу Арата (`npc/arata`)
