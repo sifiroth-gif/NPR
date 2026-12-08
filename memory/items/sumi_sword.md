@@ -3,8 +3,8 @@
 - since: s22.text.076
 - holder: shiki
 - where: На Шики
-- state: В ножнах, горизонтально за поясом, рукоять вправо.
-- turn: s35.text.048
+- state: В ножнах.
+- turn: s36.text.012
 
 ## Изменения по ходам
 - s09.text.068: now: holder: shiki; name: Суми («Сажа»); kind: Чакропроводящий прямой однолезвийный меч; length_cm: 84; attributes: Тёмно-серый, невысокая гарда, у левого бедра, настроен под Шитон.
@@ -19,3 +19,4 @@
 - s32.text.086: was: holder: shiki; where: Шкаф запертой комнаты отдыха лекарей IV; now: holder: shiki; where: За поясницей Шики; state: В ножнах, горизонтально, рукоять справа.
 - s35.text.002: was: holder: shiki; now: where: Гостевая комната Шики, XIII отряд; state: Оставлен в ножнах, не при Шики.
 - s35.text.048: was: holder: shiki; where: Гостевая комната Шики, XIII отряд; now: holder: shiki; where: На Шики; state: В ножнах, горизонтально за поясом, рукоять вправо.
+- s36.text.012: now: holder: shiki; where: На Шики; state: В ножнах.

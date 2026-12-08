@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s36.text.012: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Кэнсэй Мугурума (`npc/kensei`), Исанэ Котэцу (`npc/isane`), Йоруичи Сихоин (`npc/yoruichi`), Сой Фон (`npc/soifon`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `shiki_civilian_outfit_s35`, вещь `sumi_sword`, вещь `tika_study_books_s36`, вещь `arata_gifts_children_s36`, вещь `bleach_guest_room_key`, поправки игрока: 2
 - s36.text.011: Тигири Сидзима (`npc/hell_captain_11`), Дандзиро Обана (`npc/hell_captain_12`), Ухин Дзэндзёдзи (`npc/hell_captain_13`), Сайдзо Сакахонэ (`npc/hell_captain_14`), Заэльаппоро Гранц (`npc/szayelaporro`), вещь `shijima_sword`, вещь `obana_sword`, вещь `zenjoji_sword`, вещь `sakahone_sword`, бой, поправки игрока: 2
 - s36.text.010: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.009: Тигири Сидзима (`npc/hell_captain_11`)
@@ -58,4 +59,3 @@
 - s35.text.074: Тика Сихоин (`npc/tika_shihoin`), Принимающий служащий (`npc/prinimayushchiy_sluzhashchiy`)
 - s35.text.073: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s35.text.072: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
-- s35.text.071: Тика Сихоин (`npc/tika_shihoin`)

@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s36.text.011`
+# Карта мира NPR · на ходе `s36.text.012`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,31 +6,33 @@
 - места · `places/INDEX` (527) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (398)
-- Заэльаппоро Гранц (Заэльаппоро, Гранц) — Пятнадцатая душа выделенной очереди. · `npc/szayelaporro` · в сцене
+- Дзанму-но-Гайо — Единый занпакто Араты; сейчас запечатан, контакт голосом по… · `npc/dzanmu` · в сцене
+- Йоруичи Сихоин (Йоруичи) — Темнокожая женщина с длинными фиолетовыми волосами в высоко… · `npc/yoruichi` · в сцене
+- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata` · в сцене
+- Сой Фон — Капитан Второго отряда и Онмицукидо. · `npc/soifon` · в сцене
+- Тика Сихоин (Тика, Сихоин) — Темнокожий мужчина, тёмное косодэ и свободные штаны, вместо… · `npc/tika_shihoin` · в сцене
+- Энтэцу Кумои (Энтэцу, Кумои) — Первый капитан IX отряда, девятая душа очереди. · `npc/kumoi_entetsu` · в сцене
+- Исанэ Котэцу (Исанэ, Котэцу) — Капитан Четвёртого отряда, руководит медицинской эвакуацией. · `npc/isane`
+- Кэнсэй Мугурума (Кэнсэй, Мугурума) — Капитан IX · `npc/kensei`
 - Дандзиро Обана (Дандзиро, Обана) — Первый капитан V отряда; двенадцатая душа очереди. · `npc/hell_captain_12`
+- Заэльаппоро Гранц (Заэльаппоро, Гранц) — Пятнадцатая душа выделенной очереди. · `npc/szayelaporro`
 - Сайдзо Сакахонэ (Сайдзо, Сакахонэ) — Первый капитан XIII отряда; четырнадцатая душа очереди. · `npc/hell_captain_14`
 - Тигири Сидзима (Неизвестный капитан, Тигири) — Первый капитан IV отряда, одиннадцатая удерживаемая душа. · `npc/hell_captain_11`
 - Ухин Дзэндзёдзи (Ухин, Дзэндзёдзи) — Первый капитан XII отряда; тринадцатая душа очереди. · `npc/hell_captain_13`
 - Кисукэ Урахара (Кисукэ, Урахара) — Мужчина в полосатой панаме и зелёном одеянии, с тростью. · `npc/urahara`
-- Энтэцу Кумои (Энтэцу, Кумои) — Первый капитан IX отряда, девятая душа очереди. · `npc/kumoi_entetsu`
 - Тосиро Хицугая (Тосиро, Хицугая) — Действующий капитан Десятого отряда. · `npc/captain_x`
 - Тэссай Цукабиси (Тэссай, Цукабиси) — по подписи в сцене · `npc/tessay_tsukabisi`
 - tessai —  · `npc/tessai`
 - Дзюсиро Укитакэ (Дзюсиро, Укитакэ) — Высокий беловолосый мужчина, два клинка, соединённые шнуром. · `npc/ukitake`
-- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata`
 - Маюри Куроцучи (Маюри, Куроцучи) — Капитан Двенадцатого отряда · `npc/mayuri`
 - Фуруоки Отогава (Носитель десятой связи, Фуруоки) — Бывший первый капитан Десятого отряда; освобождённая десятая душа, смертный чел… · `npc/hell_tenth`
-- Тика Сихоин (Тика, Сихоин) — Темнокожий мужчина, тёмное косодэ и свободные штаны, вместо… · `npc/tika_shihoin`
 - Гэн — Рабочий кузниц Кумои · `npc/gen_forge_worker`
-- Кэнсэй Мугурума (Кэнсэй, Мугурума) — Капитан IX · `npc/kensei`
 - Рабочий кузниц — по подписи в сцене · `npc/rabochiy_kuznits`
 - Принимающий служащий — по подписи в сцене · `npc/prinimayushchiy_sluzhashchiy`
 - Кучики Рукия (Кучики, Рукия) — Невысокая черноволосая женщина в форме синигами, лейтенантс… · `npc/rukia`
-- Исанэ Котэцу (Исанэ, Котэцу) — Капитан Четвёртого отряда, руководит медицинской эвакуацией. · `npc/isane`
 - Ичиго Куросаки (Ичиго, Куросаки) — Молодой взрослый мужчина с ярко-рыжими волосами, в обычной … · `npc/ichigo`
 - Орихимэ Иноуэ (Орихимэ, Иноуэ) — Молодая женщина с длинными рыжевато-каштановыми волосами. · `npc/orihime`
 - Рыбак — по подписи в сцене · `npc/rybak`
-- Дзанму-но-Гайо — Единый занпакто Араты; сейчас запечатан, контакт голосом по… · `npc/dzanmu`
 - Мори — Узник с полоской выцветшей белой ткани на плече. · `npc/hell_inmate_mori`
 - Хироси Мори (Хироси) — Недавно умерший мужчина около пятидесяти лет в сером пиджак… · `npc/karakura_hiroshi_mori`
 - Лиза Ядомару (Лиза, Ядомару) — Действующий капитан VIII отряда · `npc/lisa_yadomaru`
@@ -44,8 +46,6 @@
 - Гэнда — по подписи в сцене · `npc/shirokoplechiy_sinigami`
 - Кинроку Идзухара (Неизвестный капитан на седьмой связи, Кинроку) — Седьмая удерживаемая душа, бывший капитан · `npc/hell_captain_07`
 - Сюнсуй Кёраку (Сюнсуй, Кёраку) — Высокий мужчина в капитанском хаори и цветастом розовом ким… · `npc/kyoraku`
-- Йоруичи Сихоин (Йоруичи) — Темнокожая женщина с длинными фиолетовыми волосами в высоко… · `npc/yoruichi`
-- Сой Фон — Капитан Второго отряда и Онмицукидо. · `npc/soifon`
 - Нагиса Окабэ (Сотрудница Двенадцатого отряда, Нагиса) — Женщина в форме XII, свежая ссадина на скуле, разорванный р… · `npc/xii_specimen_keeper_s32`
 - Аямэ Морита (Аямэ) — Женщина-синигами IV с медицинской сумкой и нашивкой отряда. · `npc/ayame_morita_iv`
 - Кэнъити Нарасаки (Кэнъити, Нарасаки) — Офицер Седьмого отряда в форме с занпакто в простых коричне… · `npc/kenichi_narasaki_vii`
@@ -408,13 +408,14 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (259)
+## Вещи (261)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
 - `alliance_intel_mimics_s25` · `items/alliance_intel_mimics_s25`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
+- `arata_gifts_children_s36` · `items/arata_gifts_children_s36`
 - `black_caravan_contract` · `items/black_caravan_contract`
 - `black_caravan_manifest` · `items/black_caravan_manifest`
 - `blank_communication_plates_s15` · `items/blank_communication_plates_s15`
@@ -654,6 +655,7 @@
 - `suna_shiki_nonaggression_copy` · `items/suna_shiki_nonaggression_copy`
 - `terumi_mei_hiraishin_coin_s25` · `items/terumi_mei_hiraishin_coin_s25`
 - `tika_shihoin_zanpakuto` · `items/tika_shihoin_zanpakuto`
+- `tika_study_books_s36` · `items/tika_study_books_s36`
 - `tika_throwing_weapons_s35` · `items/tika_throwing_weapons_s35`
 - `toad_letter_case_s17` · `items/toad_letter_case_s17`
 - `traveller_cloak` · `items/traveller_cloak`
