@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.046",
+  "cursor": "s35.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -514,16 +514,10 @@
           "state": "В обычном гигае, с сумкой и порцией еды для Сой Фон, идёт с Шики по набережной.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
-        },
-        {
-          "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае, с сумкой и порцией еды для Сой Фон, идёт с Шики по набережной.",
-          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -1277,24 +1271,18 @@
     "clock:tika_discharge": {
       "aliases": [
         "clock:tika discharge",
-        "Оформить выписку после полного физического восстановления.",
+        "tika discharge",
         "tika_discharge"
       ],
       "facts": [],
       "id": "clock:tika_discharge",
       "kind": "clock",
-      "label": "Оформить выписку после полного физического восстановления.",
+      "label": "tika discharge",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-02T15:40:23",
-          "owner": "tika_shihoin",
-          "what": "Оформить выписку после полного физического восстановления."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s35.text.047"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -11021,6 +11009,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.047",
         "s31.text.037",
         "s31.text.038",
         "s32.text.022",
@@ -24608,10 +24597,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.046",
         "s35.text.043",
         "s35.text.044",
-        "s35.text.045"
+        "s35.text.045",
+        "s35.text.046"
       ]
     },
     "place:ac71f250941748ae": {
@@ -32938,15 +32927,10 @@
           "role": "по подписи в сцене",
           "seen": "s35.text.046",
           "state": "Исторический рыбак из мира шиноби не находится в Каракуре; одноимённый прохожий .044 отдельное лицо."
-        },
-        {
-          "role": "по подписи в сцене",
-          "state": "Исторический рыбак из мира шиноби не находится в Каракуре; одноимённый прохожий .044 отдельное лицо."
         }
       ],
       "sources": [
-        "recovery/cast/rybak.json",
-        "recovery/HOT.json"
+        "recovery/cast/rybak.json"
       ]
     },
     "ryuchi_west_elder": {
@@ -34017,11 +34001,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s35.text.002"
+          "since": "s35.text.002",
+          "turn": "s35.text.047"
         }
       ],
       "sources": [
-        "s35.text.002"
+        "s35.text.047"
       ]
     },
     "shiki_communicator_s28": {
@@ -34043,6 +34028,65 @@
       ],
       "sources": [
         "s28.text.053"
+      ]
+    },
+    "shiki_internal_diagnostics_s35": {
+      "aliases": [
+        "shiki internal diagnostics s35",
+        "Справочник по диагностике внутренних болезней"
+      ],
+      "facts": [],
+      "id": "shiki_internal_diagnostics_s35",
+      "kind": "item",
+      "label": "Справочник по диагностике внутренних болезней",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0023-04-02T18:05:23",
+          "excerpt": "я ординаторы. Он положил оба тома на предназначенный для просмотра столик. Рядом находился более компактный справочник по диагностике внутренних болезней стоимостью шесть тысяч восемьсот иен. Из соседнего отдела появился Арата с иллюстрированной книгой о роде ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.025"
+        },
+        {
+          "at": "0023-04-02T18:14:23",
+          "excerpt": "ибудь с книгами. Или пройтись по городу. **Приобретено:** двухтомное руководство по внутренней медицине (2015), справочник по диагностике внутренних болезней. Долг Арате — 30 800 иен. **Ход Шики.** Шики выбрал двухтомник и справочник. Арата оплатил 30800 иен о",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.027"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s35.text.047",
+          "turn": "s35.text.047"
+        }
+      ],
+      "sources": [
+        "s35.text.047"
+      ]
+    },
+    "shiki_internal_medicine_books_s35": {
+      "aliases": [
+        "shiki internal medicine books s35",
+        "Двухтомное руководство по внутренним болезням, 2015"
+      ],
+      "facts": [],
+      "id": "shiki_internal_medicine_books_s35",
+      "kind": "item",
+      "label": "Двухтомное руководство по внутренним болезням, 2015",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s35.text.047",
+          "turn": "s35.text.047"
+        }
+      ],
+      "sources": [
+        "s35.text.047"
       ]
     },
     "shiki_kakashi_coin_s19": {
@@ -34241,11 +34285,11 @@
         {
           "holder": "shiki",
           "since": "s24.text.081",
-          "turn": "s35.text.002"
+          "turn": "s35.text.047"
         }
       ],
       "sources": [
-        "s35.text.002"
+        "s35.text.047"
       ]
     },
     "shiki_old_communicator_s28": {
@@ -34332,36 +34376,6 @@
       ],
       "sources": [
         "s20.text.139"
-      ]
-    },
-    "shiki_spare_coin_s18": {
-      "aliases": [
-        "shiki spare coin s18",
-        "Небольшая металлическая монета"
-      ],
-      "facts": [],
-      "id": "shiki_spare_coin_s18",
-      "kind": "item",
-      "label": "Небольшая металлическая монета",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0010-05-14T15:17:00",
-          "excerpt": "принялся искать подходящий предмет для нанесения пространственной формулы. Среди принадлежностей нашлась небольшая металлическая монета с достаточно ровной поверхностью. Такой носитель не занимал бы много места и легко помещался в кармане. Асума наблюдал за по",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.030"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "asuma",
-          "since": "s18.text.030",
-          "turn": "s18.text.054"
-        }
-      ],
-      "sources": [
-        "s18.text.054"
       ]
     },
     "shiki_wound_gigai_sample": {
@@ -35648,28 +35662,6 @@
         "recovery/cast/suna_night_gate_guard.json"
       ]
     },
-    "suna_shiki_nonaggression_copy": {
-      "aliases": [
-        "suna shiki nonaggression copy",
-        "Экземпляр соглашения Сунагакуре и Мугами Шики"
-      ],
-      "facts": [],
-      "id": "suna_shiki_nonaggression_copy",
-      "kind": "item",
-      "label": "Экземпляр соглашения Сунагакуре и Мугами Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s18.text.086",
-          "turn": "s18.text.086"
-        }
-      ],
-      "sources": [
-        "s18.text.086"
-      ]
-    },
     "suna_wounded_scout": {
       "aliases": [
         "suna wounded scout",
@@ -36269,7 +36261,8 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин"
+        "Тика Сихоин",
+        "tika_shihoin"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -36309,15 +36302,16 @@
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s34.text.104",
+          "seen": "s35.text.047",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Собирается к выписке, намерен провести день без энергетических упражнений, увидеть город и встретить Йоруичи.",
+          "state": "Выписан из госпиталя после полного физического восстановления; формирование чакропроводящих путей продолжается.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json"
+        "recovery/cast/tika_shihoin.json",
+        "s35.text.047"
       ]
     },
     "tikhiy_porog_seller": {
@@ -37670,20 +37664,6 @@
   },
   "links": [
     {
-      "from": "shiki_spare_coin_s18",
-      "source": "s18.text.054",
-      "status": "projected",
-      "to": "asuma",
-      "type": "held_by"
-    },
-    {
-      "from": "suna_shiki_nonaggression_copy",
-      "source": "s18.text.086",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_private_line_gaara_plate",
       "source": "s18.text.091",
       "status": "projected",
@@ -37930,7 +37910,7 @@
     },
     {
       "from": "shiki_new_outfit_first_s24",
-      "source": "s35.text.002",
+      "source": "s35.text.047",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -38077,7 +38057,7 @@
     },
     {
       "from": "shiki_civilian_outfit_s35",
-      "source": "s35.text.002",
+      "source": "s35.text.047",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -38090,14 +38070,21 @@
       "type": "held_by"
     },
     {
-      "from": "clock:tika_chakra_maturation",
-      "source": "recovery/GM_ONLY.json",
+      "from": "shiki_internal_medicine_books_s35",
+      "source": "s35.text.047",
       "status": "projected",
-      "to": "tika_shihoin",
-      "type": "owned_by"
+      "to": "shiki",
+      "type": "held_by"
     },
     {
-      "from": "clock:tika_discharge",
+      "from": "shiki_internal_diagnostics_s35",
+      "source": "s35.text.047",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "clock:tika_chakra_maturation",
       "source": "recovery/GM_ONLY.json",
       "status": "projected",
       "to": "tika_shihoin",
@@ -38105,5 +38092,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3751
+  "source_turns_indexed": 3752
 }
