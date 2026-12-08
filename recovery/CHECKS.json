@@ -1,39 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s35.text.119",
+ "cursor": "s36.text.001",
  "fold_errors": [],
- "checks": [
-  {
-   "turn": "s35.text.118",
-   "kind": "cognition",
-   "text": "captain_x: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s35.text.117"
-  },
-  {
-   "turn": "s35.text.118",
-   "kind": "cognition",
-   "text": "tessay_tsukabisi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s35.text.119",
-   "kind": "cognition",
-   "text": "kumoi_entetsu: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s35.text.119",
-   "kind": "things",
-   "text": "sumi: неверная структура now"
-  },
-  {
-   "turn": "s35.text.119",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты memory/npc/kumoi_entetsu.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
-  {
-   "turn": "s35.text.119",
-   "kind": "plot",
-   "text": "У сквозного сюжета нет активной главы: открой следующую главу с концовками и пределом."
-  }
- ],
+ "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
