@@ -2,7 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s35.text.117: Фуруоки Отогава (`npc/hell_tenth`), Действующий капитан Десятого отряда (`npc/captain_x`)
+- s35.text.117: Фуруоки Отогава (`npc/hell_tenth`), Тосиро Хицугая (`npc/captain_x`), поправки игрока: 1
 - s35.text.116: Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), Кагэцу Арата (`npc/arata`)
 - s35.text.115: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Кисукэ Урахара (`npc/urahara`), Дзюсиро Укитакэ (`npc/ukitake`)
 - s35.text.114: Фуруоки Отогава (`npc/hell_tenth`), Кагэцу Арата (`npc/arata`)
