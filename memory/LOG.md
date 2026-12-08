@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.088: Гэн (`npc/gen_forge_worker`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кэнсэй Мугурума (`npc/kensei`), Кагэцу Арата (`npc/arata`), вещь `gen_rescue_cocoon_s35`, поправки игрока: 1
 - s35.text.087: Гэн (`npc/gen_forge_worker`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), Кэнсэй Мугурума (`npc/kensei`), план сюжета
 - s35.text.086: Кагэцу Арата (`npc/arata`), Энтэцу Кумои (`npc/kumoi_entetsu`), Гэн (`npc/gen_forge_worker`), поправки игрока: 1
 - s35.text.085: Гэн (`npc/gen_forge_worker`), Рабочий кузниц (`npc/rabochiy_kuznits`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), вещь `gen_rescue_cocoon_s35`
@@ -54,4 +55,3 @@
 - s35.text.033: Ичиго Куросаки (`npc/ichigo`)
 - s35.text.030: Кисукэ Урахара (`npc/urahara`)
 - s35.text.029: Ичиго Куросаки (`npc/ichigo`), вещь `shiki_civilian_outfit_s35`
-- s35.text.028: Кагэцу Арата (`npc/arata`), Ичиго Куросаки (`npc/ichigo`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`

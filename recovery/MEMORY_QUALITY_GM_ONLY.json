@@ -1,22 +1,16 @@
 {
   "current_focus": [
     "arata",
-    "gen_forge_worker",
-    "kensei",
-    "kumoi_entetsu",
-    "rabochiy_kuznits",
-    "place:4dac0b03d9b4f5da",
-    "clock:kumoi_chakra_maturation",
-    "kumoi_gigai_blank",
-    "kumoi_zanpakuto"
+    "place:4dac0b03d9b4f5da"
   ],
-  "cursor": "s35.text.087",
+  "cursor": "s35.text.088",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4021,
-  "index_entities": 1467,
-  "index_source_records": 3790,
-  "indexed_cursor": "s35.text.087",
+  "focus_bytes": 1014,
+  "index_entities": 1468,
+  "index_source_records": 3791,
+  "indexed_cursor": "s35.text.088",
   "kinds": {
+    "canon": 1,
     "clock": 1,
     "entity": 2,
     "item": 60,
@@ -30,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s35.text.088:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -482,9 +482,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
