@@ -10,7 +10,7 @@ import copy
 import hashlib
 import json
 
-from . import directives, fight, hot, fusion, entity_memory
+from . import directives, fight, hot, fusion, entity_memory, narrative
 
 
 def obligation_ids(cursor, items):
@@ -75,6 +75,7 @@ def project(packet, records):
     inventory_changes = []
     errors = []
     projected_directives = result.get("directives")
+    chapter = result.get("narrative")
     # Verified entity facts are not stale NPC guesses. Project explicit
     # supersessions from the same accepted receipts; never reconstruct from prose.
     fact_views = {actor: person["current_facts"]
@@ -113,6 +114,8 @@ def project(packet, records):
             break
         try:
             projected_directives = directives.project_view(projected_directives, turn)
+            if chapter:
+                chapter["progress"] = narrative.advance(chapter["progress"], turn, cursor, at, chapter)
         except ValueError as exc:
             errors.append(str(exc))
             break
@@ -183,6 +186,11 @@ def project(packet, records):
     result.pop("scene_context", None)
     result.pop("state_sources", None)
     result.pop("medical", None)  # no claim about unresolved clinical consequences
+    if chapter and chapter["progress"]["closed"]:
+        result.pop("narrative", None)
+        from .preflight import NARRATIVE_RULE, RULE
+        if result.get("preflight") == NARRATIVE_RULE:
+            result["preflight"] = RULE
     if result.get("capabilities"):
         result["capabilities"].pop("scene_hint", None)
     result["lag_status"] = {

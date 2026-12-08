@@ -15,7 +15,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import cognition, directives, dread, inquiry, lore, medical, will, fusion
+from . import cognition, directives, dread, inquiry, lore, medical, will, fusion, narrative
 
 PATH = "recovery/NEXT.json"
 from .limits import NEXT_HARD as HARD_BYTES, NEXT_TARGET as TARGET_BYTES  # noqa: E402
@@ -412,6 +412,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
     if (extra or {}).get("capabilities"):
         from .preflight import RULE as preflight_rule
         pack["preflight"] = preflight_rule
+    attach_narrative(pack, (extra or {}).get("narrative"))
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
     _fit(pack)
@@ -608,10 +609,19 @@ def _attach_source_routes(state_dir, pack):
         pack.pop("source_routes", None)
 
 
+def attach_narrative(pack, chapter):
+    if chapter is not None:
+        from .preflight import NARRATIVE_RULE
+        pack["narrative"] = chapter
+        pack["preflight"] = NARRATIVE_RULE
+
+
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,
           news=None, extra=None):
+    chapter = narrative.context(narrative.load(state_dir), hot.get("narrative"), hot.get("cursor", {}).get("id"))
     pack = build(hot, brief, checks, lore.load(state_dir), always_present, directives.view(state_dir, hot),
-                 happened=happened, echoed=echoed, near=near, recall=recall, news=news, extra=extra)
+                 happened=happened, echoed=echoed, near=near, recall=recall, news=news,
+                 extra={**(extra or {}), "narrative": chapter})
     _attach_source_routes(state_dir, pack)
     _write(state_dir, pack)
     return pack

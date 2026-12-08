@@ -12,7 +12,7 @@ import math
 import re
 from pathlib import Path
 
-from . import cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard
+from . import cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard, narrative, player_gate
 
 # Player's binding instruction s17.text.110; do not retroactively judge old turns.
 DESCRIPTION_FROM = (17, 111)
@@ -33,6 +33,12 @@ DESCRIPTION_RULE = (
 def description_errors(turn):
     """Structural floor only: meaningful detail still requires GM judgement."""
     if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    if turn.get("narrative") is not None:
+        try:
+            narrative.validate(turn)
+        except ValueError as exc:
+            return [str(exc)]
         return []
     if hot.turn_number(turn["id"]) < DESCRIPTION_FROM:
         return []
@@ -99,17 +105,20 @@ CHECKLIST = (
     "Источник: current_facts/последний переход важнее старого look/who. Не возвращай утраченное; проверяй отрицательные факты и оформляй новый переход.",
     "Перспектива: доступ Шики и канал NPC; никаких скрытых мыслей/GM_ONLY.",
     "Цена: время, ресурс, кости, техника, функция и остаточный дефицит.",
-    "Мир: что происходит без Шики? Сроки и доступная весть. Что NPC уже делает по своей причине и что заявка меняет? "
-    "Проверь, что реплики продолжают разговор, поступки следуют из опыта NPC, а угроза действует при своём сроке.",
-    "Драматургия (s35.text.060): сначала человеческое событие, затем исполнение заявки и учёт. "
-    "В значимой встрече — чья ставка, какое биографическое противоречие или ожидание, какой собственный выбор/последствие? "
-    "Если убрать микрожесты, физиологию и оборудование, остаётся ли индивидуальный поступок, реплика или значимая тишина? "
-    "Не закрывай живой личный вопрос служебным уходом NPC без причины; не подменяй глубину искусственным конфликтом. "
-    "Рутину сжимай. Пустую значимую сцену перепиши до CAS, не добирай объём жестами. Это смысловой допуск ведущего, не доказательство машинной проверкой.",
+    "Мир: независимое действие NPC, срок и доступная весть. У значимой встречи есть носитель ставки, "
+    "собственный выбор и последствие, видимые даже без перечня микрожестов. Разговор держи, пока он меняет поступок; рутину сжимай.",
     "Дельта: только случившееся, точные ID, место/состав, цена; барьер → CAS → дословная сцена.",
     DESCRIPTION_RULE,
 )
 RULE = "До публикации: " + " ".join(CHECKLIST)
+QUALITY_RULE = (
+    "Narrative Engine: сверить закреплённый замысел и сроки, разрешить заявку по канону, затем зафиксировать "
+    "исход и дельту. Писатель получает доступные Шики признаки. Отдельная редактура полного черновика сверяет "
+    "волю NPC и Шики, причинность, перспективу и прозу. Для этой главы количественный порог из s17.text.114 "
+    "заменён содержательной редактурой. Допуск и одна CAS-запись по docs/NARRATIVE_ENGINE.md."
+)
+NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], QUALITY_RULE)
+NARRATIVE_RULE = "До публикации: " + " ".join(NARRATIVE_CHECKLIST)
 LABEL = re.compile(r"^\*\*Мугами Шики:\*\*\s*[—–]\s*(.*)$", re.I | re.M)
 
 
@@ -252,8 +261,17 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if not isinstance(d.get("scene"), dict) or not isinstance(d["scene"].get("present"), list):
         errors.append("Запиши актуальный состав d.scene.present, не наследуй молча.")
     gm = turn["gm"]
+    chapter = packet.get("narrative")
+    if chapter or turn.get("narrative"):
+        try:
+            if not chapter:
+                raise ValueError("Narrative Engine: квитанция вне подключённой главы")
+            narrative.advance(chapter["progress"], turn, packet.get("cursor"), start, chapter)
+        except ValueError as exc:
+            errors.append(str(exc))
     errors.extend(description_errors(turn))
-    cues.extend(sensory_review_notes(turn, packet.get("present")))
+    if not chapter:
+        cues.extend(sensory_review_notes(turn, packet.get("present")))
     errors.extend(cognition.inspect(packet, turn))
     # A chat uses the same accepted facts already in NEXT; no extra connector call.
     views = {actor: person["current_facts"]
@@ -268,7 +286,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
     cues.extend(memory_guard.transition_cues(turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
-    if speech and speech not in lines:
+    if not player_gate.required(turn) and speech and speech not in lines:
         cues.append("Сверь литературно отредактированную речь Шики с заявкой: смысл, намерение, интонация и атрибуция; дословность не требуется.")
     actions = re.findall(r"#([^#]+)#", turn["player"])
     if actions:
@@ -328,7 +346,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if (packet.get("lag_status") or {}).get("status") == "projected":
         cues.append("Локальная проекция не обновляет знания NPC/мир/раны; проверь неизвестное адресно.")
     return {"mechanical_ok": not errors, "errors": errors, "review": cues,
-            "cost": cost, "checklist": list(CHECKLIST)}
+            "cost": cost, "checklist": list(NARRATIVE_CHECKLIST if chapter else CHECKLIST)}
 
 
 def postcheck(turn):
@@ -337,8 +355,10 @@ def postcheck(turn):
         return []
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))
-    errors = description_errors(turn) + sensory_review_notes(turn) + memory_guard.transition_cues(turn)
-    if speech and len(speech.split()) >= 4 and not lines:
+    errors = description_errors(turn) + memory_guard.transition_cues(turn)
+    if not turn.get("narrative"):
+        errors.extend(sensory_review_notes(turn))
+    if not player_gate.required(turn) and speech and len(speech.split()) >= 4 and not lines:
         errors.append("Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст.")
     return errors
 

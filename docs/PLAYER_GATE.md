@@ -6,7 +6,7 @@
 
 ## В игровом чате
 
-В отдельном вызове `functions.exec` создай полный объект `turn` с неизменной исходной заявкой. Для каждого игрового фрагмента внутри #…# в его исходном порядке добавь `coverage.actions`:
+При `NEXT.narrative` используй объединённый вызов из [драматургического цикла](NARRATIVE_ENGINE.md). Для обычного хода в `functions.exec` создай полный объект `turn` с неизменной исходной заявкой. Для каждого игрового фрагмента внутри #…# в его исходном порядке добавь `coverage.actions`:
 
 ```json
 {"actions":[{"source":"смешок","evidence":"Шики усмехнулся.","outcome":"done"},{"source":"рассматриваю дзанпакто","evidence":"Шики рассмотрел дзанпакто.","outcome":"done"}]}
@@ -20,7 +20,7 @@ source — точный текст внутри #…# без внешних пр
 // turn: полный черновик, sha: подтверждённый SHA TURN.json
 const repo = "sifiroth-gif/NPR";
 const code = await tools.mcp__GitHub__fetch_blob({
-  repository_full_name: repo, blob_sha: "92a57aff3c1a35ce19afeff6c7c9c5b47f9dbe8c"
+  repository_full_name: repo, blob_sha: "4df38e60b92541dea5fc9a209d3f3c130097637b"
 });
 const gate = Function("return (" + code.result.content + ")")();
 const result = gate(turn);

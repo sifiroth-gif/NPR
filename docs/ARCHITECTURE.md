@@ -21,6 +21,7 @@ NEXT (1 чтение) → адресный источник при необхо�
 ```
 
 - `recovery/NEXT.json` (npr-next/1): курсор, следующий ID, turn_file (SHA), lag, write, preflight, directives, capabilities, medical, state_sources, present/знания, кости, ресурсы, must_ids, must_pending, offscreen, arc, canon, checks, limits. Одно обычное чтение; важные изменяемые факты — последний меняющий первоисточник.
+- `NEXT.narrative` подключает [Narrative Engine](NARRATIVE_ENGINE.md). Приватная глава закреплена версией. До CAS исполняются её причины, фиксируется исход, затем отдельно проверяется проза. `TURN.narrative` сохраняет квитанцию и обезличенный прогресс уже произошедших событий.
 - `recovery/TURN.json` (npr-turn/2): дословная заявка и ответ, d.scene, дельта, review.predecessor. OOC не двигает часы. SHA — последняя успешная запись, при свежем старте NEXT.turn_file. При отставании только непрерывные подтверждённые записи; старые кости/ресурсы/must не повторять. Ошибка свёртки — тот же ID и amend; чужую запись не затирать. [FOLD_LAG](FOLD_LAG.md), [PREFLIGHT](PREFLIGHT.md).
 - `recovery/HOT.json` (npr-hot/2): текущая сцена, курсор, открытые состояния, 10 строк хроники и 6 поправок канона (hot.py). Не редактируется ведущим.
 - `recovery/GM_ONLY.json` (npr-gm-only/2) и файлы *GM_ONLY*: скрытая правда, планы, психика, обязательства. Наличие записи не означает доступность знания NPC/игроку.

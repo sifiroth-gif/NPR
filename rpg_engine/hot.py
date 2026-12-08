@@ -32,7 +32,7 @@ import traceback
 import zlib
 from pathlib import Path
 
-from . import cognition
+from . import cognition, narrative
 from . import acquaint, aging, arcs, body, canon, claims, drama, echo, expertise, favor, limits, style, continuity_guard, directives, dread, fight, identity, inquiry, keeper, lore, merge, nextpack, npc_memory, plot, presence, prose_lint, will
 
 SCHEMA = "npr-hot/2"
@@ -208,6 +208,7 @@ def validate_turn(turn):
     try:
         directives.validate_ops(turn)
         cognition.validate(turn)
+        narrative.validate(turn)
     except ValueError as exc:
         raise TurnError(str(exc)) from exc
     # Structural failures must be caught before fold mutates the cursor or
@@ -536,19 +537,19 @@ def _apply_delta(hot, delta, turn):
     offscreen["resolved"] = offscreen.get("resolved", [])[-RESOLVED_KEEP:]
 
 
-def apply_turn(hot, turn):
+def apply_turn(hot, turn, *, narrative_entry=None):
     """Apply a turn atomically; a failed validation cannot advance the cursor."""
     validate_turn(turn)
     before = copy.deepcopy(hot)
     try:
-        return _apply_turn_inplace(hot, turn)
+        return _apply_turn_inplace(hot, turn, narrative_entry=narrative_entry)
     except Exception:
         hot.clear()
         hot.update(before)
         raise
 
 
-def _apply_turn_inplace(hot, turn):
+def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
     session, number = turn_number(turn["id"])
     cursor = hot.setdefault("cursor", {})
     current = (int(hot.get("session", 0)), int(cursor.get("seq", 0)))
@@ -585,6 +586,8 @@ def _apply_turn_inplace(hot, turn):
     if (session, number) >= (14, 24) and review is not None:
         if not isinstance(review, dict) or review.get("predecessor") != before_cursor.get("id"):
             raise TurnError(f"{turn['id']}: predecessor mismatch; expected {before_cursor.get('id')}")
+    chapter_progress = narrative.advance(candidate.get("narrative"), turn, before_cursor.get("id"),
+                                         before_cursor.get("at"), narrative_entry)
 
     # Once a scene has a verified anchor, no new in-world turn may silently
     # inherit the positions and present NPCs from an unrelated old scene.
@@ -605,6 +608,8 @@ def _apply_turn_inplace(hot, turn):
         raw = json.dumps(prior, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         hot["_undo"] = {"id": turn["id"], "snapshot":
                         base64.b64encode(zlib.compress(raw, level=6)).decode("ascii")}
+    if chapter_progress is not None:
+        hot["narrative"] = chapter_progress
 
     cursor = hot.setdefault("cursor", {})
     current = (int(hot.get("session", 0)), int(cursor.get("seq", 0)))
@@ -1463,6 +1468,7 @@ def fold(state_dir):
 
     state_dir = Path(state_dir)
     hot, before = _read_state(state_dir)
+    narrative_entry = narrative.load(state_dir)
     if continuity_guard.reconcile_shiki(state_dir, hot):
         _recall_cast(state_dir, hot, {})
     ensure_npc_memory(state_dir, hot)
@@ -1559,7 +1565,7 @@ def fold(state_dir):
                 for key, card in hot.get("cast", {}).items():
                     if "hides" in card:
                         hot.setdefault("_hides", {})[key] = card["hides"]
-            if apply_turn(hot, turn):
+            if apply_turn(hot, turn, narrative_entry=narrative_entry):
                 hot.setdefault("fold", {})["turn_digest"] = fingerprint
                 applied.append(turn)
                 if amendment:
