@@ -1,6 +1,7 @@
 """Source-scoped historical access. A mention is not presence or knowledge."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -10,6 +11,25 @@ from . import identity, presence
 WITNESS = frozenset(("present", "witness", "witnessed"))
 PLAYED = re.compile(r"s\d+\.text\.\d+")
 REMOTE = re.compile(r"по рации|по связи|за кадром|в другом месте|издалека|голос в записи", re.I)
+
+
+def turn_digest(turn):
+    """Identity of a submitted turn, independent of JSON formatting."""
+    encoded = json.dumps(turn, ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def retracted_versions(state_dir):
+    path = Path(state_dir) / "recovery/RETRACTED_TURNS.json"
+    if not path.is_file():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))["versions"]
+
+
+def is_retracted(turn, versions):
+    digests = versions.get(turn.get("id")) if isinstance(turn, dict) else None
+    return bool(digests) and turn_digest(turn) in digests
 
 
 def _ordinal(value):

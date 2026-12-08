@@ -128,6 +128,7 @@ def pace(state_dir, last=20):
 
 def autonomy(state_dir):
     """Своя воля NPC по сессиям: сколько ходов меняли планы и чем планы кончались."""
+    from . import npc_memory
     by_session = {}
     for path in sorted(Path(state_dir, "archive/deltas").glob("session-*.jsonl")):
         for raw in path.read_text(encoding="utf-8").splitlines():
@@ -138,7 +139,12 @@ def autonomy(state_dir):
                                           {"turns_with_plans": 0, "fulfilled": 0, "abandoned": 0})
             touched = False
             for patch in ((row.get("d") or {}).get("cast") or {}).values():
-                for agenda in ((patch or {}).get("intent") or {}).values() if isinstance(patch, dict) else []:
+                intents = patch.get("intent") if isinstance(patch, dict) else None
+                if isinstance(intents, list):
+                    intents, _ = npc_memory.normalize_intent_list(intents)
+                if not isinstance(intents, dict):
+                    continue
+                for agenda in npc_memory._flat(intents).values():
                     touched = True
                     status = agenda.get("status") if isinstance(agenda, dict) else None
                     if status in ("fulfilled", "abandoned"):

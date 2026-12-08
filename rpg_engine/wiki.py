@@ -25,7 +25,7 @@ import subprocess
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import fight, identity, places, plot, talk
+from . import fight, history_access, identity, places, plot, talk
 
 SCHEMA = "npr-wiki/1"
 DIR = "memory"
@@ -127,6 +127,7 @@ def backfill_deltas(state_dir, ref="HEAD"):
     log = subprocess.run(["git", "-C", str(state_dir), "log", "--reverse", "--format=%H", ref,
                           "--", "recovery/TURN.json"], capture_output=True, text=True, check=True)
     latest = {}
+    retracted = history_access.retracted_versions(state_dir)
     for sha in log.stdout.split():
         shown = subprocess.run(["git", "-C", str(state_dir), "show", f"{sha}:recovery/TURN.json"],
                                capture_output=True, text=True)
@@ -134,7 +135,7 @@ def backfill_deltas(state_dir, ref="HEAD"):
             turn = json.loads(shown.stdout)
         except ValueError:
             continue
-        if isinstance(turn, dict) and turn.get("id"):
+        if isinstance(turn, dict) and turn.get("id") and not history_access.is_retracted(turn, retracted):
             latest[turn["id"]] = turn
     record_deltas(state_dir, list(latest.values()))
     return {"turns": len(latest), "first": min(latest, key=_order, default=None),

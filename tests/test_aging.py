@@ -78,6 +78,19 @@ class SessionKeepTest(unittest.TestCase):
         hot["handoff"] = {"closed": 10, "last_turn": "s10.text.129", "first_turn": "s11.text.001"}
         self.assertEqual(nextpack.next_id(hot), "s11.text.080")
 
+    def test_act_number_uses_upcoming_session_across_handoff(self):
+        from rpg_engine import nextpack
+        cursor = {"id": "s36.text.019", "seq": 19, "at": "0028-04-07T18:16:00"}
+        hot = {"session": 36, "cursor": cursor, "act": {"number": 2, "first_session": 37},
+               "handoff": {"closed": 36, "first_turn": "s37.text.001"}}
+        brief = {"cursor": cursor}
+        first = nextpack.build(hot, brief, {}, [])
+        self.assertEqual((first["next_id"], first["session_label"]), ("s37.text.001", "Акт 2, сессия 1"))
+        hot.update(session=37, handoff={"closed": 37, "first_turn": "s38.text.001"})
+        self.assertEqual(nextpack.build(hot, brief, {}, [])["session_label"], "Акт 2, сессия 2")
+        del hot["act"]
+        self.assertNotIn("session_label", nextpack.build(hot, brief, {}, []))
+
 
 class CanonJunkTest(unittest.TestCase):
     def test_single_letter_rules_are_not_corrections(self):

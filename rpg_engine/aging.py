@@ -178,7 +178,9 @@ def _pass(state_dir, hot, w, *, compact_inactive=False):
             continue
         if age is not None and age >= w["thing_age"]:
             gone.append({"key": key, "value": things.pop(key), "aged_at": turn})
-    _append(state_dir, "things.jsonl", gone)
+    if gone:
+        previous = load(state_dir, "things.jsonl")
+        _append(state_dir, "things.jsonl", [row for row in gone if previous.get(row["key"]) != row])
     report["things"] = len(gone)
     if gone or (Path(state_dir) / AGED_DIR / "things.jsonl").is_file():
         hot["things_older"] = f"{AGED_DIR}/things.jsonl"

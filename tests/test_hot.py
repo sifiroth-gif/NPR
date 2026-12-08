@@ -383,6 +383,25 @@ class HotFilesTest(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(rows[-1]["gm"], "corrected")
 
+    def test_retracted_text_is_skipped_in_live_replay_and_wiki_backfill(self):
+        from rpg_engine import wiki
+        rejected = turn(45, "0006-10-01T07:14:00", gm="withdrawn version")
+        self.put(rejected)
+        retractions = self.root / "recovery/RETRACTED_TURNS.json"
+        retractions.write_text(json.dumps({"versions": {rejected["id"]: [hot._turn_digest(rejected)]}}))
+        rows, errors = hot.collect_turns(self.root, base())
+        self.assertEqual(errors, [])
+        self.assertNotIn(rejected["id"], [row["id"] for row in rows])
+        self.assertEqual(wiki.backfill_deltas(self.root)["turns"], 0)
+        replacement = dict(rejected, gm="new declaration", d={"scene": {"situation": "new situation"}})
+        self.put(replacement)
+        rows, errors = hot.collect_turns(self.root, base())
+        self.assertEqual(errors, [])
+        self.assertEqual(rows[-1], replacement)
+        self.assertEqual(wiki.backfill_deltas(self.root)["turns"], 1)
+        archives = (self.root / "archive/deltas/session-004.jsonl").read_text()
+        self.assertIn("new situation", archives)
+
     def test_fold_recovers_every_turn_from_git_history_of_single_slot(self):
         self.put(turn(45, "0006-10-01T07:14:00"))
         self.put(turn(46, "0006-10-01T07:20:00", line="Нори осмотрела след."))

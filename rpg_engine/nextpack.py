@@ -205,6 +205,12 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                 "dice_for": next_id(hot), "chakra_at": ((hot.get("shiki") or {}).get("chakra") or {}).get("at")},
         "fold_errors": checks.get("fold_errors") or [],
     }
+    act = hot.get("act") or {}
+    if act and pack["next_id"]:
+        session = int(pack["next_id"].split(".", 1)[0][1:])
+        if session >= act["first_session"]:
+            within_act = session - act["first_session"] + 1
+            pack["session_label"] = f"Акт {act['number']}, сессия {within_act}"
     if rules:
         pack["directives"] = dict(rules, rule="standing — выше GM_CORE/навыка до отмены; standing_ids по порядку. recent — уточнение, не постоянное правило.")
     if (extra or {}).get("ages"):   # возраст на дату хода от дня рождения (canon.ages_now)

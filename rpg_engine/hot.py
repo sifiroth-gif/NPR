@@ -32,7 +32,8 @@ import traceback
 import zlib
 from pathlib import Path
 
-from . import cognition, narrative
+from . import cognition, history_access, narrative
+from .history_access import turn_digest as _turn_digest
 from . import acquaint, aging, arcs, body, canon, claims, drama, echo, expertise, favor, limits, style, continuity_guard, directives, dread, fight, identity, inquiry, keeper, lore, merge, nextpack, npc_memory, plot, presence, prose_lint, will
 
 SCHEMA = "npr-hot/2"
@@ -798,8 +799,11 @@ def collect_turns(state_dir, hot):
     since = hot.get("fold", {}).get("commit", "")
     found, errors, invalid = {}, [], {}
     modern = (14, 24)
+    retracted = history_access.retracted_versions(state_dir)
 
     def take(raw, origin, legacy=False):
+        if not legacy and history_access.is_retracted(raw, retracted):
+            return
         key = None
         try:
             turn = _normalize_recorded_turn(turn_from_legacy(raw) if legacy else raw)
@@ -836,13 +840,6 @@ def collect_turns(state_dir, hot):
         except json.JSONDecodeError as exc:
             errors.append(f"{TURN_PATH}: не JSON ({exc})")
     return [found[key] for key in sorted(found)], errors + [invalid[key] for key in sorted(invalid)]
-
-
-def _turn_digest(turn):
-    """Content identity independent of formatting and Git commit."""
-    encoded = json.dumps(turn, ensure_ascii=False, sort_keys=True,
-                         separators=(",", ":")).encode("utf-8")
-    return hashlib.sha256(encoded).hexdigest()
 
 
 def _dump(data):
