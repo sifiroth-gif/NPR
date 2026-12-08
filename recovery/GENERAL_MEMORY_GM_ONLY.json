@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.004",
+  "cursor": "s35.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 198,
+      "mention_count": 199,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T15:48:23",
-          "excerpt": "же для меня меч и все остальное это дополнительные средства. Я пойду к себе переоденусь и вернусь. **Кагэцу Арата:** — Хорошо. Я буду здесь. Шики забрал приготовленный комплект одежды. Во дворе двое синигами чинили расшатавшуюся ступеньку галереи. Один придерж",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.002"
         },
         {
           "at": "0023-04-02T15:58:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.004"
+        },
+        {
+          "at": "0023-04-02T16:02:23",
+          "excerpt": "о окна, чужие голоса, короткие сигналы светофора. И почти каждый звук имел свой движущийся источник. **Кагэцу Арата:** — В горах сейчас было бы гораздо приятнее. Но к этому привыкаешь. Он остался у края тротуара, пропустив спешивших через переход людей. Из тол",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.005"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.004",
+          "seen": "s35.text.005",
           "state": "В обычном гигае, с Шики у перекрёстка Каракуры.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.004"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -888,6 +887,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.005:0": {
+      "aliases": [
+        "canon:s35.text.005:0",
+        "s35.text.005: решение ведущего по вопросу игрока о мире живых: природная энергия в материальной среде Каракуры присутствует и доступна сендзюцу Шики; городской фон слабее природных"
+      ],
+      "facts": [],
+      "id": "canon:s35.text.005:0",
+      "kind": "canon",
+      "label": "s35.text.005: решение ведущего по вопросу игрока о мире живых: природная энергия в материальной среде Каракуры присутствует и доступна сендзюцу Шики; городской фон слабее природных",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.005"
       ]
     },
     "captive_guard": {
@@ -17289,6 +17304,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.005",
         "s35.text.004"
       ]
     },
@@ -36397,8 +36413,7 @@
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "recovery/HOT.json",
-        "s35.text.004"
+        "recovery/HOT.json"
       ]
     },
     "utsuro": {
@@ -37700,5 +37715,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3709
+  "source_turns_indexed": 3710
 }
