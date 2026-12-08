@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.090",
+  "cursor": "s35.text.091",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -517,8 +517,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/arata.json",
-        "s35.text.090"
+        "recovery/cast/arata.json"
       ]
     },
     "archive_custodian": {
@@ -882,38 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.090:0": {
-      "aliases": [
-        "canon:s35.text.090:0",
-        "s35.text.090: прямая поправка игрока — Ад должен забрать принадлежащие ему души; временная эвакуация не отменяет принадлежность, не порождает исключения из установленного порядка. "
-      ],
-      "facts": [],
-      "id": "canon:s35.text.090:0",
-      "kind": "canon",
-      "label": "s35.text.090: прямая поправка игрока — Ад должен забрать принадлежащие ему души; временная эвакуация не отменяет принадлежность, не порождает исключения из установленного порядка. ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.090"
-      ]
-    },
-    "canon:s35.text.090:1": {
-      "aliases": [
-        "canon:s35.text.090:1",
-        "s35.text.090: повторная сверка s30.text.026: Арата способен нивелировать ауры Сусаноо через родство с Дзанму; не игнорировать это при дальнейших сценах. Аура самого Шики остаётся н"
-      ],
-      "facts": [],
-      "id": "canon:s35.text.090:1",
-      "kind": "canon",
-      "label": "s35.text.090: повторная сверка s30.text.026: Арата способен нивелировать ауры Сусаноо через родство с Дзанму; не игнорировать это при дальнейших сценах. Аура самого Шики остаётся н",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.090"
       ]
     },
     "captive_guard": {
@@ -1281,24 +1248,18 @@
     "clock:kumoi_chakra_maturation": {
       "aliases": [
         "clock:kumoi chakra maturation",
-        "Естественное формирование новой чакропроводящей сети, медицинское наблюдение.",
+        "kumoi chakra maturation",
         "kumoi_chakra_maturation"
       ],
       "facts": [],
       "id": "clock:kumoi_chakra_maturation",
       "kind": "clock",
-      "label": "Естественное формирование новой чакропроводящей сети, медицинское наблюдение.",
+      "label": "kumoi chakra maturation",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-04T05:16:23",
-          "owner": "kumoi_entetsu",
-          "what": "Естественное формирование новой чакропроводящей сети, медицинское наблюдение."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s35.text.091"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -2867,8 +2828,7 @@
     "gen_forge_worker": {
       "aliases": [
         "gen forge worker",
-        "Гэн",
-        "gen_forge_worker"
+        "Гэн"
       ],
       "facts": [],
       "id": "gen_forge_worker",
@@ -2884,8 +2844,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gen_forge_worker.json",
-        "s35.text.090"
+        "recovery/cast/gen_forge_worker.json"
       ]
     },
     "gen_rescue_cocoon_s35": {
@@ -6923,8 +6882,7 @@
     "kumoi_entetsu": {
       "aliases": [
         "kumoi entetsu",
-        "Энтэцу Кумои",
-        "kumoi_entetsu"
+        "Энтэцу Кумои"
       ],
       "facts": [],
       "id": "kumoi_entetsu",
@@ -6972,8 +6930,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kumoi_entetsu.json",
-        "s35.text.090"
+        "recovery/cast/kumoi_entetsu.json"
       ]
     },
     "kumoi_forge_keys": {
@@ -14536,6 +14493,26 @@
       "projections": [],
       "sources": [
         "s12.text.034"
+      ]
+    },
+    "place:364cc062c64fdbe3": {
+      "aliases": [
+        "place:364cc062c64fdbe3",
+        "Общество душ, Руконгай, жилой квартал, у дома детства Укитакэ",
+        "Общество душ",
+        "Руконгай",
+        "жилой квартал",
+        "у дома детства Укитакэ"
+      ],
+      "facts": [],
+      "id": "place:364cc062c64fdbe3",
+      "kind": "place",
+      "label": "Общество душ, Руконгай, жилой квартал, у дома детства Укитакэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.091"
       ]
     },
     "place:368ff7970698b227": {
@@ -26914,8 +26891,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.090",
-        "s32.text.105"
+        "s32.text.105",
+        "s35.text.090"
       ]
     },
     "place:c5c9c0cde910b687": {
@@ -36646,7 +36623,8 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин"
+        "Тика Сихоин",
+        "tika_shihoin"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -36686,15 +36664,16 @@
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s35.text.080",
+          "seen": "s35.text.091",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Пообедал, попрощался с Шики, отправился искать сумку для оружия. Завтра повторить пассивное восприятие и физическую практику; бой с кунаями либо деревянным мечом пока обсуждается.",
+          "state": "12 ноября состоялось повторение пассивного восприятия чакры, физической подготовки и метания. Управление чакрой не начато; новые способности не подтверждены.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json"
+        "recovery/cast/tika_shihoin.json",
+        "s35.text.091"
       ]
     },
     "tika_throwing_weapons_s35": {
@@ -37043,7 +37022,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -37051,13 +37030,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-03-29T23:54:10",
-          "excerpt": "стеснять вас с капитаном Сой, поэтому мне бы всё же комнату. Укитакэ неожиданно повернулся к Арате. **Дзюсиро Укитакэ:** — Вы с Сой Фон живёте вместе? **Кагэцу Арата:** — Да, сэнсэй. На лице Укитакэ появилась широкая улыбка. **Дзюсиро Укитакэ:** — Вот уж чего ",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.037"
         },
         {
           "at": "0023-03-30T15:50:20",
@@ -37072,21 +37044,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.090"
+        },
+        {
+          "at": "0023-04-04T17:59:23",
+          "excerpt": "одумал что компания кагэцу или Рукии была бы уместнее. Но в прочем я не против. Укитакэ рассмеялся. **Дзюсиро Укитакэ:** — С ними я ещё успею надоесть друг другу. А ты ведь здесь не навсегда. Он поднял табличку и стряхнул с неё прилипший сухой лист. **Дзюсиро ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.090",
-          "state": "Вечером у гостевого дома XIII, отказался от предложенной Кёраку службы, намерен завтра посетить место детства в Руконгае, пригласил Шики."
+          "seen": "s35.text.091",
+          "state": "Отказался от службы, после занятий Шики привёл его к дому детства. Узнан пожилой женщиной, приглашён внутрь вместе с гостем."
         },
         {
-          "state": "Вечером у гостевого дома XIII, отказался от предложенной Кёраку службы, намерен завтра посетить место детства в Руконгае, пригласил Шики."
+          "state": "Отказался от службы, после занятий Шики привёл его к дому детства. Узнан пожилой женщиной, приглашён внутрь вместе с гостем."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s35.text.090"
+        "s35.text.091"
       ]
     },
     "unknown_masked_prisoner": {
@@ -38492,15 +38471,8 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
-    },
-    {
-      "from": "clock:kumoi_chakra_maturation",
-      "source": "recovery/GM_ONLY.json",
-      "status": "projected",
-      "to": "kumoi_entetsu",
-      "type": "owned_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3793
+  "source_turns_indexed": 3794
 }
