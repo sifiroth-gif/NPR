@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.100",
+  "cursor": "s35.text.101",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.101:0": {
+      "aliases": [
+        "canon:s35.text.101:0",
+        "s35.text.101: уточнён ответ Укитакэ s35.text.100: лично наблюдал принятие души Вратами после очищающего удара дзанпакто по Пустому. Не видел установления принадлежности до очищения"
+      ],
+      "facts": [],
+      "id": "canon:s35.text.101:0",
+      "kind": "canon",
+      "label": "s35.text.101: уточнён ответ Укитакэ s35.text.100: лично наблюдал принятие души Вратами после очищающего удара дзанпакто по Пустому. Не видел установления принадлежности до очищения",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.101"
       ]
     },
     "captive_guard": {
@@ -22248,14 +22264,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.100",
+        "s35.text.101",
         "s35.text.092",
         "s35.text.093",
         "s35.text.095",
         "s35.text.096",
         "s35.text.097",
         "s35.text.098",
-        "s35.text.099"
+        "s35.text.099",
+        "s35.text.100"
       ]
     },
     "place:8daf055d1d1b2491": {
@@ -36978,7 +36995,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -36986,13 +37003,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-04-04T19:26:23",
-          "excerpt": "от мнения тех кто с ними работает. Укитакэ сложил письмо по прежним сгибам и вернул его посыльному. **Дзюсиро Укитакэ:** — Передай Арате, что я не уверен в обозначении. Пусть сравнит его со старым реестром допусков. По памяти отвечать не возьмусь. Юноша поклон",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.098"
         },
         {
           "at": "0023-04-04T19:31:23",
@@ -37007,21 +37017,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.100"
+        },
+        {
+          "at": "0023-04-04T19:37:23",
+          "excerpt": "**Мугами Шики:** — То есть за всю вашу жизнь при очищении душ людей и пустых, никого ад не забрал? **Дзюсиро Укитакэ:** — Нет, погоди. При очищении Пустого — видел. Укитакэ вынул руки из рукавов и повернулся к Шики всем корпусом. **Дзюсиро Укитакэ:** — Я решил",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.101"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.100",
-          "state": "Сообщил об отсутствии личного свидетельства первичного отбора обычной души Адом."
+          "seen": "s35.text.101",
+          "state": "Уточнил личное свидетельство о Вратах после удара дзанпакто по Пустому; механизм определения принадлежности не знает."
         },
         {
-          "state": "Сообщил об отсутствии личного свидетельства первичного отбора обычной души Адом."
+          "state": "Уточнил личное свидетельство о Вратах после удара дзанпакто по Пустому; механизм определения принадлежности не знает."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s35.text.100"
+        "s35.text.101"
       ]
     },
     "unknown_masked_prisoner": {
@@ -38423,5 +38440,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3802
+  "source_turns_indexed": 3803
 }

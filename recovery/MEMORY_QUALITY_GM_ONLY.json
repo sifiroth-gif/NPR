@@ -3,13 +3,14 @@
     "ukitake",
     "place:8d92d753ba436679"
   ],
-  "cursor": "s35.text.100",
+  "cursor": "s35.text.101",
   "focus_byte_limit": 6600,
-  "focus_bytes": 890,
-  "index_entities": 1468,
-  "index_source_records": 3802,
-  "indexed_cursor": "s35.text.100",
+  "focus_bytes": 958,
+  "index_entities": 1469,
+  "index_source_records": 3803,
+  "indexed_cursor": "s35.text.101",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 59,
     "npc": 360,
@@ -22,6 +23,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s35.text.101:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -468,9 +475,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
