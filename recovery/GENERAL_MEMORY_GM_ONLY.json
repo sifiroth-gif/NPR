@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.018",
+  "cursor": "s35.text.019",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 212,
+      "mention_count": 213,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:43:23",
-          "excerpt": "и Шики:** — Не самые репрезентативные. Арата ухмыльнулся и собрал исписанные салфетки в одну стопку. **Кагэцу Арата:** — Зато какая экономия на количестве испытуемых. Шики продолжает есть и доедает гюдон. На дне миски остаётся немного густого бульона, в которо",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.016"
         },
         {
           "at": "0023-04-02T16:55:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.018"
+        },
+        {
+          "at": "0023-04-02T17:03:23",
+          "excerpt": "нул небольшой магазин, возле которого дочь обычно покупала продукты. Арата записал адрес в телефон. **Кагэцу Арата:** — Когда вы видели её в последний раз? **Мужчина:** — Вчера вечером. Она поставила мою фотографию на полку. Я терпеть не мог эту фотографию. Он",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.019"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.018",
-          "state": "В обычном гигае, разговаривает с умершей душой; выясняет её обстоятельства.",
+          "seen": "s35.text.019",
+          "state": "В обычном гигае, записал адрес дочери умершего, намерен помочь проститься и выполнить погребение души.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае, разговаривает с умершей душой; выясняет её обстоятельства.",
+          "state": "В обычном гигае, записал адрес дочери умершего, намерен помочь проститься и выполнить погребение души.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.018"
+        "s35.text.019"
       ]
     },
     "archive_custodian": {
@@ -19857,8 +19857,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.018",
-        "s35.text.017"
+        "s35.text.019",
+        "s35.text.017",
+        "s35.text.018"
       ]
     },
     "place:770432d7e9c938e5": {
@@ -37767,5 +37768,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3723
+  "source_turns_indexed": 3724
 }
