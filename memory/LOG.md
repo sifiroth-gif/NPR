@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.081: поправки игрока: 1
 - s35.text.080: Тика Сихоин (`npc/tika_shihoin`), Кагэцу Арата (`npc/arata`), вещь `shiki_debt_arata_s35`, вещь `tika_throwing_weapons_s35`, поправки игрока: 1
 - s35.text.079: Тика Сихоин (`npc/tika_shihoin`), вещь `tika_throwing_weapons_s35`
 - s35.text.078: Тика Сихоин (`npc/tika_shihoin`), вещь `tika_throwing_weapons_s35`, поправки игрока: 1
@@ -52,4 +53,3 @@
 - s35.text.024: Кагэцу Арата (`npc/arata`)
 - s35.text.023: Кагэцу Арата (`npc/arata`), Хироси Мори (`npc/karakura_hiroshi_mori`), Мори (`npc/hell_inmate_mori`)
 - s35.text.022: Кагэцу Арата (`npc/arata`)
-- s35.text.021: Кагэцу Арата (`npc/arata`)

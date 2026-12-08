@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.080",
+  "cursor": "s35.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -510,7 +510,7 @@
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.080",
+          "seen": "s35.text.081",
           "state": "В кабинете XIII, получил возврат долга 30800 иен. Направил запрос специалистам Дангай о возможных каналах связи, результата нет.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.080"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -888,22 +887,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.080:0": {
-      "aliases": [
-        "canon:s35.text.080:0",
-        "s35.text.080: долг Арате за книги s35.text.027 в размере 30 800 иен полностью возвращён наличными. Иены Шики 98500−30800=67700. Шики надел прежний плащ, Суми и экипировку после спа"
-      ],
-      "facts": [],
-      "id": "canon:s35.text.080:0",
-      "kind": "canon",
-      "label": "s35.text.080: долг Арате за книги s35.text.027 в размере 30 800 иен полностью возвращён наличными. Иены Шики 98500−30800=67700. Шики надел прежний плащ, Суми и экипировку после спа",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.080"
       ]
     },
     "captive_guard": {
@@ -16180,7 +16163,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.080",
+        "s35.text.081",
         "s32.text.091",
         "s32.text.092",
         "s32.text.093",
@@ -16199,7 +16182,8 @@
         "s34.text.107",
         "s34.text.108",
         "s35.text.001",
-        "s35.text.002"
+        "s35.text.002",
+        "s35.text.080"
       ]
     },
     "place:4c3c99a9c6c19173": {
@@ -36504,8 +36488,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -36560,8 +36543,7 @@
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
-        "recovery/HOT.json",
-        "s35.text.080"
+        "recovery/HOT.json"
       ]
     },
     "tika_throwing_weapons_s35": {
