@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.064",
+  "cursor": "s35.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -883,6 +883,22 @@
         "s31.text.037"
       ]
     },
+    "canon:s35.text.065:0": {
+      "aliases": [
+        "canon:s35.text.065:0",
+        "s35.text.065: Тэцумаку лично передан капитану IX по просьбе Кумои; капитан принял его на хранение, оставил Кумои право забрать меч. Капитан направился к IV для знакомства с предшес"
+      ],
+      "facts": [],
+      "id": "canon:s35.text.065:0",
+      "kind": "canon",
+      "label": "s35.text.065: Тэцумаку лично передан капитану IX по просьбе Кумои; капитан принял его на хранение, оставил Кумои право забрать меч. Капитан направился к IV для знакомства с предшес",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.065"
+      ]
+    },
     "captive_guard": {
       "aliases": [
         "captive guard",
@@ -1266,23 +1282,6 @@
       ],
       "sources": [
         "recovery/GM_ONLY.json"
-      ]
-    },
-    "clock:kumoi_sword_handover_call": {
-      "aliases": [
-        "clock:kumoi sword handover call",
-        "kumoi sword handover call",
-        "kumoi_sword_handover_call"
-      ],
-      "facts": [],
-      "id": "clock:kumoi_sword_handover_call",
-      "kind": "clock",
-      "label": "kumoi sword handover call",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.064"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -6922,21 +6921,14 @@
         {
           "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
           "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "seen": "s35.text.064",
+          "seen": "s35.text.065",
           "state": "Физически здоров, отправился в IV с медиком, затем намерен разыскать Тику; хочет посмотреть его тренировку, не приступает к собственной до зрелости сети.",
           "voice": "Короткие прямые фразы, профессиональная требовательность, не терпит пустых обещаний.",
-          "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
-        },
-        {
-          "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
-          "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "state": "Физически здоров, отправился в IV с медиком, затем намерен разыскать Тику; хочет посмотреть его тренировку, не приступает к собственной до зрелости сети.",
           "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
         }
       ],
       "sources": [
-        "recovery/cast/kumoi_entetsu.json",
-        "recovery/HOT.json"
+        "recovery/cast/kumoi_entetsu.json"
       ]
     },
     "kumoi_gigai_blank": {
@@ -6974,13 +6966,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "Капитан Девятого отряда",
           "since": "s35.text.052",
-          "turn": "s35.text.063"
+          "turn": "s35.text.065"
         }
       ],
       "sources": [
-        "s35.text.063"
+        "s35.text.065"
       ]
     },
     "kurama": {
@@ -16409,7 +16401,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.064",
+        "s35.text.065",
         "s34.text.028",
         "s35.text.049",
         "s35.text.052",
@@ -16422,7 +16414,8 @@
         "s35.text.060",
         "s35.text.061",
         "s35.text.062",
-        "s35.text.063"
+        "s35.text.063",
+        "s35.text.064"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -36354,21 +36347,16 @@
         {
           "seen": "s35.text.063",
           "state": "Подготовил пустой транспортный футляр к вывозу, ждёт Урахару."
-        },
-        {
-          "state": "Подготовил пустой транспортный футляр к вывозу, ждёт Урахару."
         }
       ],
       "sources": [
-        "recovery/cast/tessai.json",
-        "recovery/HOT.json"
+        "recovery/cast/tessai.json"
       ]
     },
     "tessay_tsukabisi": {
       "aliases": [
         "tessay tsukabisi",
-        "Тэссай Цукабиси",
-        "tessay_tsukabisi"
+        "Тэссай Цукабиси"
       ],
       "facts": [],
       "id": "tessay_tsukabisi",
@@ -36401,7 +36389,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s35.text.064",
+          "seen": "s35.text.065",
           "state": "Покинул камеру вместе с Урахарой."
         },
         {
@@ -36411,8 +36399,7 @@
       ],
       "sources": [
         "recovery/cast/tessay_tsukabisi.json",
-        "recovery/HOT.json",
-        "s35.text.064"
+        "recovery/HOT.json"
       ]
     },
     "tetsu": {
@@ -37002,7 +36989,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.064",
+          "seen": "s35.text.065",
           "state": "Покинул камеру вместе с Тэссаем, не исследовал Тэцумаку.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -37012,8 +36999,7 @@
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "recovery/HOT.json",
-        "s35.text.064"
+        "recovery/HOT.json"
       ]
     },
     "utsuro": {
@@ -38287,9 +38273,9 @@
     },
     {
       "from": "kumoi_zanpakuto",
-      "source": "s35.text.063",
+      "source": "s35.text.065",
       "status": "projected",
-      "to": "shiki",
+      "to": "Капитан Девятого отряда",
       "type": "held_by"
     },
     {
@@ -38315,5 +38301,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3768
+  "source_turns_indexed": 3769
 }
