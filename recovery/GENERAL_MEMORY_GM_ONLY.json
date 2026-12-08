@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.021",
+  "cursor": "s35.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 215,
+      "mention_count": 216,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T17:03:23",
-          "excerpt": "нул небольшой магазин, возле которого дочь обычно покупала продукты. Арата записал адрес в телефон. **Кагэцу Арата:** — Когда вы видели её в последний раз? **Мужчина:** — Вчера вечером. Она поставила мою фотографию на полку. Я терпеть не мог эту фотографию. Он",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.019"
         },
         {
           "at": "0023-04-02T17:15:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.021"
+        },
+        {
+          "at": "0023-04-02T17:28:23",
+          "excerpt": "анавливался. Наконец он приблизился к дочери настолько, что оборванная цепь оказалась возле её руки. **Кагэцу Арата:** — Ваш отец сейчас здесь. Я могу его видеть и слышать. Женщина отступила от калитки. **Женщина:** — Господи. Только этого мне не хватало. Она ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.022"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.021",
-          "state": "В обычном гигае, передал слова Хироси дочери, не раскрывая сверхъестественное напрямую; ждёт её решения.",
+          "seen": "s35.text.022",
+          "state": "В обычном гигае, успешно совершил консо Хироси Мори и вернулся в оболочку.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае, передал слова Хироси дочери, не раскрывая сверхъестественное напрямую; ждёт её решения.",
+          "state": "В обычном гигае, успешно совершил консо Хироси Мори и вернулся в оболочку.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.021"
+        "s35.text.022"
       ]
     },
     "archive_custodian": {
@@ -1700,7 +1700,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 92,
+      "mention_count": 93,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1708,13 +1708,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-03-30T22:50:20",
-          "excerpt": "атем достал из ящика небольшую чистую тарелку и положил на неё несколько рисовых крекеров из открытой пачки. **Дзанму-но-Гайо:** — Удивительно, Арата. Ты всё-таки сумел совместить намерение спасти умершего и намерение поужинать. Капитан покосился на занпакто. ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.102"
         },
         {
           "at": "0023-03-31T06:37:20",
@@ -1729,6 +1722,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.106"
+        },
+        {
+          "at": "0023-04-02T17:28:23",
+          "excerpt": "зическую оболочку сидеть на месте. Сангэнган позволял отчётливо различить обе структуры. В духовной форме Арата извлёк Дзанму-но-Гайо и осторожно коснулся торцом рукояти лба Хироси. На лбу умершего проступил светящийся знак. Цепь исчезла, тело постепенно утрат",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.022"
         }
       ],
       "projections": [
@@ -3639,7 +3639,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3647,13 +3647,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T09:46:23",
-          "excerpt": "**Тацу:** — Капитан, мы справимся. Катори подняла ладонь. Её губы дрогнули, но она ничего не сказала. Мори остался рядом с Накамурой, который уже довольно уверенно держался на ногах. Шики совершил Шаг в бездну с капитаном и её мечом. В пространстве возник тёмн",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.080"
         },
         {
           "at": "0023-04-02T17:15:23",
@@ -3668,11 +3661,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.021"
+        },
+        {
+          "at": "0023-04-02T17:28:23",
+          "excerpt": "Дальше <caption>10 ноября 2015 года · 13:00–13:09</caption> ### Каракура. Дом семьи Мори **Женщина:** — Нет. Сначала объясните. Арата помолчал. Хироси несколько раз порывался заговорить, но каждый раз останавливался. Наконец он приблизился к дочери настолько, ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.021",
+          "seen": "s35.text.022",
           "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
         },
         {
@@ -23374,8 +23374,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.021",
-        "s35.text.020"
+        "s35.text.022",
+        "s35.text.020",
+        "s35.text.021"
       ]
     },
     "place:a249651f94422bd4": {
@@ -37792,5 +37793,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3726
+  "source_turns_indexed": 3727
 }
