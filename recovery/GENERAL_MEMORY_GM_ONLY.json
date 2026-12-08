@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.014",
+  "cursor": "s35.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 208,
+      "mention_count": 209,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:29:23",
-          "excerpt": "л глаза от тарелки. Несколько секунд на его лице сохранялось недоумение, потом он понял, о чём речь. **Кагэцу Арата:** — Имя такое. Не титул. Хотя ей, думаю, понравилось бы это недоразумение. Он отодвинул пустую тарелку на несколько сантиметров и взял стакан. ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.012"
         },
         {
           "at": "0023-04-02T16:32:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.014"
+        },
+        {
+          "at": "0023-04-02T16:39:23",
+          "excerpt": "17–12:20</caption> ### Каракура. Закусочная **Мугами Шики:** — Эмм. То есть у пустых есть \"виды\"? **Кагэцу Арата:** — Скорее ступени развития. Хотя выглядеть они могут совершенно по-разному. Он перевернул салфетку, обнаружил на обратной стороне проступившие че",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.015"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.014",
+          "seen": "s35.text.015",
           "state": "В гигае, закончил карри; переписывается с Ичиго о возможной встрече.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -887,6 +887,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.015:0": {
+      "aliases": [
+        "canon:s35.text.015:0",
+        "s35.text.015: прямая поправка игрока: Арата частично является пустым; учитывать в его природе и последующем отыгрыше. Точные механизм, форма и ограничения не устанавливаются этой п"
+      ],
+      "facts": [],
+      "id": "canon:s35.text.015:0",
+      "kind": "canon",
+      "label": "s35.text.015: прямая поправка игрока: Арата частично является пустым; учитывать в его природе и последующем отыгрыше. Точные механизм, форма и ограничения не устанавливаются этой п",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.015"
       ]
     },
     "captive_guard": {
@@ -9960,13 +9976,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.014",
+        "s35.text.015",
         "s35.text.008",
         "s35.text.009",
         "s35.text.010",
         "s35.text.011",
         "s35.text.012",
-        "s35.text.013"
+        "s35.text.013",
+        "s35.text.014"
       ]
     },
     "place:00ee3514ad44633b": {
@@ -35337,7 +35354,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 193,
+      "mention_count": 194,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -35345,13 +35362,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0023-04-01T15:16:25",
-          "excerpt": "# I. Невыписанная Холод Нижнего госпиталя. Каменный саркофаг, искусственные ограничения, семь запоров. Древнее существо, чьё существование было сведено к ничтожному объёму пространства внутри человеческой темницы. А затем — пятнадцатилетний мальчик. Мугами Шик",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.006"
         },
         {
           "at": "0023-04-01T21:00:25",
@@ -35366,6 +35376,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.059"
+        },
+        {
+          "at": "0023-04-02T16:39:23",
+          "excerpt": "ть возобладает над остальными, дальнейшее развитие возможно. Адьюкас — уже гораздо более самостоятельное существо. Выше стоят васто лорде. Их мало, и они могут быть очень опасны. Арата дорисовал последней фигуре подобие человеческих рук. Получилось нечто напом",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.015"
         }
       ],
       "projections": [
@@ -37744,5 +37761,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3719
+  "source_turns_indexed": 3720
 }
