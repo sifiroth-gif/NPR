@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.051: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s35.text.050: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s35.text.048: вещь `sumi_sword`, вещь `shiki_carried_gear_s35`
 - s35.text.047: Тика Сихоин (`npc/tika_shihoin`), вещь `shiki_civilian_outfit_s35`, вещь `shiki_new_outfit_first_s24`, вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`
@@ -50,4 +51,3 @@
 - s34.text.102: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.101: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.100: Тика Сихоин (`npc/tika_shihoin`)
-- s34.text.099: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
