@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.009",
+  "cursor": "s35.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 203,
+      "mention_count": 204,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:06:23",
-          "excerpt": "Арата погасил экран телефона и убрал его в карман. На последних словах Шики он негромко рассмеялся. **Кагэцу Арата:** — А я-то думал, что ты сейчас предложишь разобрать его и посмотреть, как он устроен. Улыбка ещё держалась на его лице. Он повернулся к проезже",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.007"
         },
         {
           "at": "0023-04-02T16:15:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.009"
+        },
+        {
+          "at": "0023-04-02T16:24:23",
+          "excerpt": "ыло бы купить подержанный двигатель. Арата некоторое время прислушивался к их спору, затем усмехнулся. **Кагэцу Арата:** — Знаешь, в молодости я тоже не представлял, чем занимаются люди, которым не приходится сражаться. А оказывается, у них полно собственных б",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.010"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.009",
-          "state": "В закусочной, заказал максимально острое карри с говядиной; еда ещё не подана.",
+          "seen": "s35.text.010",
+          "state": "В гигае, обедает в закусочной с Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В закусочной, заказал максимально острое карри с говядиной; еда ещё не подана.",
+          "state": "В гигае, обедает в закусочной с Шики.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.009"
+        "s35.text.010"
       ]
     },
     "archive_custodian": {
@@ -9961,8 +9961,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.009",
-        "s35.text.008"
+        "s35.text.010",
+        "s35.text.008",
+        "s35.text.009"
       ]
     },
     "place:00ee3514ad44633b": {
@@ -37740,5 +37741,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3714
+  "source_turns_indexed": 3715
 }

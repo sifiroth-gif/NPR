@@ -101,6 +101,7 @@
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
+- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 8 ход(ов), s35–s35
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
 - Северная дорога к Стране Молнии, заброшенное придорожное святилище · `places/severnaya-doroga-k-strane-molnii-zabroshennoe-pridorozhnoe-s` · 8 ход(ов), s25–s25
 - Страна Огня, северо-восточные предгорья · `places/strana-ognya-severo-vostochnye-predgorya` · 8 ход(ов), s25–s25
@@ -115,7 +116,6 @@
 - Кусагакуре, Северный водоотвод · `places/kusagakure-severnyy-vodootvod` · 7 ход(ов), s03–s03
 - Кусагакуре, управление внутренней безопасности · `places/kusagakure-upravlenie-vnutrenney-bezopasnosti` · 7 ход(ов), s04–s04
 - Мьёбоку, сад у дома Фукасаку и Симы · `places/meboku-sad-u-doma-fukasaku-i-simy` · 7 ход(ов), s16–s16
-- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 7 ход(ов), s35–s35
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
 - Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 7 ход(ов), s28–s28
