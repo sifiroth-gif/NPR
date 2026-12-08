@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.030: Кисукэ Урахара (`npc/urahara`)
 - s35.text.029: Ичиго Куросаки (`npc/ichigo`), вещь `shiki_civilian_outfit_s35`
 - s35.text.028: Кагэцу Арата (`npc/arata`), Ичиго Куросаки (`npc/ichigo`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`
 - s35.text.027: вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `shiki_debt_arata_s35`
@@ -54,4 +55,3 @@
 - s34.text.081: Бацуунсай Катори (`npc/hell_captain_08`), поправки игрока: 1
 - s34.text.080: Бацуунсай Катори (`npc/hell_captain_08`), Тацу (`npc/hell_inmate_tatsu`), Мори (`npc/hell_inmate_mori`), поправки игрока: 1
 - s34.text.079: Накамура (`npc/hell_inmate_nakamura`), Мори (`npc/hell_inmate_mori`), Тацу (`npc/hell_inmate_tatsu`), Бацуунсай Катори (`npc/hell_captain_08`)
-- s34.text.078: Бацуунсай Катори (`npc/hell_captain_08`), Тацу (`npc/hell_inmate_tatsu`), Мори (`npc/hell_inmate_mori`), вещь `katori_sazanami`
