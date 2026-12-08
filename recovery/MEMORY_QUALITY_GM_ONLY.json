@@ -1,15 +1,17 @@
 {
   "current_focus": [
     "tika_shihoin",
-    "place:89db43f82d950164"
+    "place:89db43f82d950164",
+    "tika_throwing_weapons_s35"
   ],
-  "cursor": "s35.text.077",
+  "cursor": "s35.text.078",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1019,
-  "index_entities": 1464,
-  "index_source_records": 3781,
-  "indexed_cursor": "s35.text.077",
+  "focus_bytes": 1276,
+  "index_entities": 1465,
+  "index_source_records": 3782,
+  "indexed_cursor": "s35.text.078",
   "kinds": {
+    "canon": 1,
     "clock": 1,
     "entity": 2,
     "item": 60,
@@ -23,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s35.text.078:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -475,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

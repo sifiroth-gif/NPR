@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.077",
+  "cursor": "s35.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,6 +881,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.078:0": {
+      "aliases": [
+        "canon:s35.text.078:0",
+        "s35.text.078: Шики передал Тике в собственность половину своих наличных сюрикенов (точное исходное число неизвестно) и 7 кунаев; соответствующее количество исключено из снаряжения "
+      ],
+      "facts": [],
+      "id": "canon:s35.text.078:0",
+      "kind": "canon",
+      "label": "s35.text.078: Шики передал Тике в собственность половину своих наличных сюрикенов (точное исходное число неизвестно) и 7 кунаев; соответствующее количество исключено из снаряжения ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.078"
       ]
     },
     "captive_guard": {
@@ -21864,13 +21880,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.077",
+        "s35.text.078",
         "s35.text.071",
         "s35.text.072",
         "s35.text.073",
         "s35.text.074",
         "s35.text.075",
-        "s35.text.076"
+        "s35.text.076",
+        "s35.text.077"
       ]
     },
     "place:8a0569cc4112e23e": {
@@ -34371,27 +34388,6 @@
         "s19.text.016"
       ]
     },
-    "shiki_lighter": {
-      "aliases": [
-        "shiki lighter"
-      ],
-      "facts": [],
-      "id": "shiki_lighter",
-      "kind": "item",
-      "label": "shiki lighter",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s18.text.150",
-          "turn": "s18.text.150"
-        }
-      ],
-      "sources": [
-        "s18.text.150"
-      ]
-    },
     "shiki_living_safe_s21": {
       "aliases": [
         "shiki living safe s21",
@@ -36505,7 +36501,7 @@
       "id": "tika_shihoin",
       "kind": "npc",
       "label": "Тика Сихоин",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0023-03-30T00:44:20",
@@ -36513,13 +36509,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.051"
-        },
-        {
-          "at": "0023-04-03T17:04:23",
-          "excerpt": "отряд. Малая тренировочная площадка **Мугами Шики:** — Сегодня ещё. Выпей воды, перерыв 15 минут. **Тика Сихоин:** — Вот как. А я уже размечтался об обеде. Шики достаёт из сумки кунаи. Тика ушёл под навес, где стоял кувшин с питьевой водой. Наполнив чашку, он ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.075"
         },
         {
           "at": "0023-04-03T17:06:23",
@@ -36534,28 +36523,57 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.077"
+        },
+        {
+          "at": "0023-04-03T17:16:23",
+          "excerpt": "достал из-за пазухи сложенный кусок ткани, в котором носил свои записи, и отделил бумаги от металла. **Тика Сихоин:** — Спасибо. Надо будет обзавестись нормальной сумкой. Он посмотрел на собственные руки. На правой ладони после рукопашного занятия сохранилось ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.078"
         }
       ],
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s35.text.077",
+          "seen": "s35.text.078",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Показал ранее приобретённый навык метания, адаптируется к новому телу; точность пока нестабильна. Две учебные серии без чакры, травм нет.",
+          "state": "Принял собственные сюрикены и 7 кунаев, готов продолжить обучение метанию; хочет приобрести сумку для оружия.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         },
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Показал ранее приобретённый навык метания, адаптируется к новому телу; точность пока нестабильна. Две учебные серии без чакры, травм нет.",
+          "state": "Принял собственные сюрикены и 7 кунаев, готов продолжить обучение метанию; хочет приобрести сумку для оружия.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
         "recovery/HOT.json",
-        "s35.text.077"
+        "s35.text.078"
+      ]
+    },
+    "tika_throwing_weapons_s35": {
+      "aliases": [
+        "tika throwing weapons s35",
+        "Метательное оружие Тики"
+      ],
+      "facts": [],
+      "id": "tika_throwing_weapons_s35",
+      "kind": "item",
+      "label": "Метательное оружие Тики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "tika_shihoin",
+          "since": "s35.text.078",
+          "turn": "s35.text.078"
+        }
+      ],
+      "sources": [
+        "s35.text.078"
       ]
     },
     "tikhiy_porog_seller": {
@@ -37908,13 +37926,6 @@
   },
   "links": [
     {
-      "from": "shiki_lighter",
-      "source": "s18.text.150",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "kiri_sample_research_report",
       "source": "s18.text.158",
       "status": "projected",
@@ -38328,6 +38339,13 @@
       "type": "held_by"
     },
     {
+      "from": "tika_throwing_weapons_s35",
+      "source": "s35.text.078",
+      "status": "projected",
+      "to": "tika_shihoin",
+      "type": "held_by"
+    },
+    {
       "from": "clock:kumoi_chakra_maturation",
       "source": "recovery/GM_ONLY.json",
       "status": "projected",
@@ -38336,5 +38354,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3781
+  "source_turns_indexed": 3782
 }
