@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.065",
+  "cursor": "s35.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.065:0": {
-      "aliases": [
-        "canon:s35.text.065:0",
-        "s35.text.065: Тэцумаку лично передан капитану IX по просьбе Кумои; капитан принял его на хранение, оставил Кумои право забрать меч. Капитан направился к IV для знакомства с предшес"
-      ],
-      "facts": [],
-      "id": "canon:s35.text.065:0",
-      "kind": "canon",
-      "label": "s35.text.065: Тэцумаку лично передан капитану IX по просьбе Кумои; капитан принял его на хранение, оставил Кумои право забрать меч. Капитан направился к IV для знакомства с предшес",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.065"
       ]
     },
     "captive_guard": {
@@ -5874,6 +5858,43 @@
         "recovery/cast/kenichi_narasaki_vii.json"
       ]
     },
+    "kensei": {
+      "aliases": [
+        "kensei",
+        "Кэнсэй Мугурума"
+      ],
+      "facts": [],
+      "id": "kensei",
+      "kind": "npc",
+      "label": "Кэнсэй Мугурума",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-03T06:23:23",
+          "excerpt": "у мое имя пошло в народ. А ваше капитан мне неизветсна. Капитан остановился на галерее и обернулся. **Кэнсэй Мугурума:** — Мугурума Кэнсэй. Девятый. Он вернулся к дверному проёму. Короткие серебристые волосы, широкие плечи, грубоватые черты лица; его собственн",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.066"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Капитан IX",
+          "seen": "s35.text.066",
+          "state": "Ушёл в IV с Тэцумаку, намерен познакомиться с Кумои.",
+          "voice": "Прямой, грубоватый, короткие фразы, сухой юмор."
+        },
+        {
+          "role": "Капитан IX",
+          "state": "Ушёл в IV с Тэцумаку, намерен познакомиться с Кумои."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kensei.json",
+        "recovery/HOT.json",
+        "s35.text.066"
+      ]
+    },
     "khaguro": {
       "aliases": [
         "khaguro",
@@ -6966,13 +6987,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "Капитан Девятого отряда",
+          "holder": "kensei",
           "since": "s35.text.052",
-          "turn": "s35.text.065"
+          "turn": "s35.text.066"
         }
       ],
       "sources": [
-        "s35.text.065"
+        "s35.text.066"
       ]
     },
     "kurama": {
@@ -16401,7 +16422,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.065",
+        "s35.text.066",
         "s34.text.028",
         "s35.text.049",
         "s35.text.052",
@@ -16415,7 +16436,8 @@
         "s35.text.061",
         "s35.text.062",
         "s35.text.063",
-        "s35.text.064"
+        "s35.text.064",
+        "s35.text.065"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -36389,7 +36411,7 @@
       "projections": [
         {
           "role": "по подписи в сцене",
-          "seen": "s35.text.065",
+          "seen": "s35.text.066",
           "state": "Покинул камеру вместе с Урахарой."
         },
         {
@@ -36989,7 +37011,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.065",
+          "seen": "s35.text.066",
           "state": "Покинул камеру вместе с Тэссаем, не исследовал Тэцумаку.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -38273,9 +38295,9 @@
     },
     {
       "from": "kumoi_zanpakuto",
-      "source": "s35.text.065",
+      "source": "s35.text.066",
       "status": "projected",
-      "to": "Капитан Девятого отряда",
+      "to": "kensei",
       "type": "held_by"
     },
     {
@@ -38301,5 +38323,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3769
+  "source_turns_indexed": 3770
 }
