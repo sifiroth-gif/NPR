@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.091",
+  "cursor": "s35.text.092",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -510,14 +510,15 @@
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.090",
+          "seen": "s35.text.092",
           "state": "Закрыл проход после погашения печей и возвращения Шики; инцидент завершён.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json"
+        "recovery/cast/arata.json",
+        "s35.text.092"
       ]
     },
     "archive_custodian": {
@@ -1243,23 +1244,6 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
-      ]
-    },
-    "clock:kumoi_chakra_maturation": {
-      "aliases": [
-        "clock:kumoi chakra maturation",
-        "kumoi chakra maturation",
-        "kumoi_chakra_maturation"
-      ],
-      "facts": [],
-      "id": "clock:kumoi_chakra_maturation",
-      "kind": "clock",
-      "label": "kumoi chakra maturation",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.091"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -22300,6 +22284,25 @@
         "s34.text.042"
       ]
     },
+    "place:8d92d753ba436679": {
+      "aliases": [
+        "place:8d92d753ba436679",
+        "Общество душ, Руконгай, двор старого дома Укитакэ",
+        "Общество душ",
+        "Руконгай",
+        "двор старого дома Укитакэ"
+      ],
+      "facts": [],
+      "id": "place:8d92d753ba436679",
+      "kind": "place",
+      "label": "Общество душ, Руконгай, двор старого дома Укитакэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.092"
+      ]
+    },
     "place:8daf055d1d1b2491": {
       "aliases": [
         "place:8daf055d1d1b2491",
@@ -36623,8 +36626,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -36672,8 +36674,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s35.text.091"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tika_throwing_weapons_s35": {
@@ -37022,7 +37023,7 @@
       "id": "ukitake",
       "kind": "npc",
       "label": "Дзюсиро Укитакэ",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0023-03-24T20:53:00",
@@ -37030,13 +37031,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.014"
-        },
-        {
-          "at": "0023-03-30T15:50:20",
-          "excerpt": "ицо собеседника, пытаясь обнаружить хотя бы намёк на шутку. **Юмитика Аясэгава:** — Ты хочешь сказать, что Дзюсиро Укитакэ сейчас жив? Иккаку затянул повязку и спрыгнул с ограждения. **Иккаку Мадарамэ:** — Если это правда, какого чёрта нам никто ничего не сказ",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.064"
         },
         {
           "at": "0023-04-03T22:29:23",
@@ -37051,21 +37045,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.091"
+        },
+        {
+          "at": "0023-04-04T18:54:23",
+          "excerpt": "маги. Затем попросил принести кисть и чистый лист. Женщина попыталась возразить, но он уже начал писать. **Дзюсиро Укитакэ:** — Нет, нет. Это ваш дом. Я только хочу, чтобы у вас больше не возникало сомнений. Он подписал заявление о передаче дома семье. Пожилая",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.091",
-          "state": "Отказался от службы, после занятий Шики привёл его к дому детства. Узнан пожилой женщиной, приглашён внутрь вместе с гостем."
+          "seen": "s35.text.092",
+          "state": "Побывал в старом доме, подписал заявление о передаче его давним жильцам; намерен навещать их, не возвращая владение. Разговор с Шики во дворе."
         },
         {
-          "state": "Отказался от службы, после занятий Шики привёл его к дому детства. Узнан пожилой женщиной, приглашён внутрь вместе с гостем."
+          "state": "Побывал в старом доме, подписал заявление о передаче его давним жильцам; намерен навещать их, не возвращая владение. Разговор с Шики во дворе."
         }
       ],
       "sources": [
         "recovery/cast/ukitake.json",
         "recovery/HOT.json",
-        "s35.text.091"
+        "s35.text.092"
       ]
     },
     "unknown_masked_prisoner": {
@@ -38474,5 +38475,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3794
+  "source_turns_indexed": 3795
 }
