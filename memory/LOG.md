@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.043: Кагэцу Арата (`npc/arata`), Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`)
 - s35.text.040: Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`)
 - s35.text.039: Орихимэ Иноуэ (`npc/orihime`), Кагэцу Арата (`npc/arata`)
 - s35.text.038: Орихимэ Иноуэ (`npc/orihime`)
