@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.038",
+  "cursor": "s35.text.039",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 232,
+      "mention_count": 233,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T21:06:23",
-          "excerpt": "ыми для Карин. Он придвинул к нему свободную подставку, чтобы тяжёлые тома не оказались возле разлитого чая. **Кагэцу Арата:** — Знаешь, Шики, мне кажется, Дзанму тоже было важно услышать именно это. По знакомому каналу отозвался негромкий голос, не сопровожда",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.036"
         },
         {
           "at": "0023-04-02T21:22:23",
@@ -505,25 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.038"
+        },
+        {
+          "at": "0023-04-02T21:40:23",
+          "excerpt": "уже сказал мне интересно, поэтому пойдёмте. Как раз до восстановлюсь и може будет забрать девятого. **Кагэцу Арата:** — Девятого сегодня? Посмотрим, в каком состоянии ты будешь после возвращения. Орихимэ с удивлением посмотрела на капитана, но тот уже забрал у",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.039"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.038",
-          "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
+          "seen": "s35.text.039",
+          "state": "В обычном гигае, готовит ужин на кухне Орихимэ; услышал намерение Шики возможно извлечь девятого после отдыха.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
+          "state": "В обычном гигае, готовит ужин на кухне Орихимэ; услышал намерение Шики возможно извлечь девятого после отдыха.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.039"
       ]
     },
     "archive_custodian": {
@@ -1732,16 +1733,12 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.038",
-          "state": "Не материализован; ответил Шики и Арате по прежнему каналу."
-        },
-        {
+          "seen": "s35.text.039",
           "state": "Не материализован; ответил Шики и Арате по прежнему каналу."
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json",
-        "recovery/HOT.json"
+        "recovery/cast/dzanmu.json"
       ]
     },
     "dzyun": {
@@ -3677,14 +3674,10 @@
         {
           "seen": "s35.text.025",
           "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
-        },
-        {
-          "state": "Остался в Аду с группой, сопровождает восстановившегося Накамуру."
         }
       ],
       "sources": [
-        "recovery/cast/hell_inmate_mori.json",
-        "recovery/HOT.json"
+        "recovery/cast/hell_inmate_mori.json"
       ]
     },
     "hell_inmate_nakamura": {
@@ -4303,7 +4296,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4311,13 +4304,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T21:02:23",
-          "excerpt": ", пальцы постепенно согнулись. Когда прозвучало слово «присоединяться», он посмотрел на грудь Араты. **Ичиго Куросаки:** — Стой. Так ты сейчас говоришь о существе, которое находится в нём? **Кагэцу Арата:** — О существе, которым отчасти являюсь я сам. **Ичиго ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.035"
         },
         {
           "at": "0023-04-02T21:06:23",
@@ -4332,11 +4318,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.037"
+        },
+        {
+          "at": "0023-04-02T21:40:23",
+          "excerpt": "шага. Ичиго повернулся к Арате с таким выражением, словно тот испортил тщательно приготовленный сюрприз. **Ичиго Куросаки:** — Ты же говорил, что сегодня отдыхаешь. **Кагэцу Арата:** — Я и отдыхаю. Орихимэ больше не задавала вопросов до самого дома. В прихожей",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.039"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.038",
+          "seen": "s35.text.039",
           "state": "Сопровождает Арату и Шики, встретил Орихимэ у магазина, подхватил её пакет."
         },
         {
@@ -9650,7 +9643,7 @@
       "id": "orihime",
       "kind": "npc",
       "label": "Орихимэ Иноуэ",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -9672,11 +9665,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.038"
+        },
+        {
+          "at": "0023-04-02T21:40:23",
+          "excerpt": "несколько раз заговорить о новых магазинах в квартале, однако наконец вернулась к тому, что услышала. **Орихимэ Иноуэ:** — А кого вы собираетесь забирать? **Кагэцу Арата:** — Умершего. Из Ада. Она сбилась с шага. Ичиго повернулся к Арате с таким выражением, сл",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.039"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.038",
+          "seen": "s35.text.039",
           "state": "Встретила Арату, Ичиго и Шики возле магазина с покупками."
         },
         {
@@ -9686,7 +9686,7 @@
       "sources": [
         "recovery/cast/orihime.json",
         "recovery/HOT.json",
-        "s35.text.038"
+        "s35.text.039"
       ]
     },
     "orochimaru": {
@@ -11290,6 +11290,25 @@
         "s27.text.021",
         "s27.text.022",
         "s27.text.048"
+      ]
+    },
+    "place:0f76499361dd39f1": {
+      "aliases": [
+        "place:0f76499361dd39f1",
+        "Мир живых, Каракура, дом Орихимэ",
+        "Мир живых",
+        "Каракура",
+        "дом Орихимэ"
+      ],
+      "facts": [],
+      "id": "place:0f76499361dd39f1",
+      "kind": "place",
+      "label": "Мир живых, Каракура, дом Орихимэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.039"
       ]
     },
     "place:10286cc0b77977a7": {
@@ -29756,8 +29775,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.038",
-        "s35.text.037"
+        "s35.text.037",
+        "s35.text.038"
       ]
     },
     "place:eb68d0ee49431daa": {
@@ -32095,7 +32114,7 @@
       "id": "refuge_refrigerator_s20",
       "kind": "item",
       "label": "Холодильник",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0006-10-02T12:46:31",
@@ -32103,13 +32122,6 @@
           "source": "archive/session-006-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s06.text.033"
-        },
-        {
-          "at": "0010-05-25T18:19:00",
-          "excerpt": "и препараты для экстренной помощи. Он последовательно осмотрел маркировку упаковок, проверил лекарственный холодильник и закрытые отделения медицинского шкафа. **Авакопан среди имеющихся запасов не обнаружен.** Фармакологическое обеспечение лечения Итачи: в на",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.132"
         },
         {
           "at": "0010-12-01T20:44:00",
@@ -32124,6 +32136,13 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.142"
+        },
+        {
+          "at": "0023-04-02T21:40:23",
+          "excerpt": "ик. На кухне не было ни очага, ни углей. Под гладкой поверхностью плиты расположились нагревательные элементы, а холодильник поддерживал постоянную низкую температуру посредством непрерывно работающего контура. В соседней комнате негромко говорил телевизор: ди",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.039"
         }
       ],
       "projections": [
@@ -36721,7 +36740,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.038",
+          "seen": "s35.text.039",
           "state": "Остался в своей лавке, попросил Арату позже поговорить наедине.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -38033,5 +38052,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3743
+  "source_turns_indexed": 3744
 }
