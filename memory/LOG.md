@@ -61,4 +61,3 @@
 - s35.text.066: Кэнсэй Мугурума (`npc/kensei`), вещь `kumoi_zanpakuto`
 - s35.text.065: вещь `kumoi_zanpakuto`, поправки игрока: 1
 - s35.text.064: Тэссай Цукабиси (`npc/tessay_tsukabisi`), Кисукэ Урахара (`npc/urahara`)
-- s35.text.063: Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `kumoi_zanpakuto`
