@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.054: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `kumoi_zanpakuto`, вещь `kumoi_gigai_blank`
+- s35.text.053: Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `kumoi_zanpakuto`
 - s35.text.052: Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `kumoi_zanpakuto`, поправки игрока: 1
 - s35.text.051: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s35.text.050: Энтэцу Кумои (`npc/kumoi_entetsu`)
@@ -49,5 +51,3 @@
 - s34.text.106: Кагэцу Арата (`npc/arata`)
 - s34.text.104: Тика Сихоин (`npc/tika_shihoin`)
 - s34.text.103: Тика Сихоин (`npc/tika_shihoin`)
-- s34.text.102: Тика Сихоин (`npc/tika_shihoin`)
-- s34.text.101: Тика Сихоин (`npc/tika_shihoin`)

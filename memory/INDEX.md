@@ -1,18 +1,19 @@
-# Карта мира NPR · на ходе `s35.text.052`
+# Карта мира NPR · на ходе `s35.text.054`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (522) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (386)
+## Персонажи (387)
+- Кисукэ Урахара (Кисукэ, Урахара) — Мужчина в полосатой панаме и зелёном одеянии, с тростью. · `npc/urahara` · в сцене
 - Энтэцу Кумои (Энтэцу, Кумои) — Первый капитан IX отряда, девятая душа очереди. · `npc/kumoi_entetsu` · в сцене
+- tessai —  · `npc/tessai`
 - Тика Сихоин (Тика, Сихоин) — Темнокожий мужчина, индивидуальные черты лица восстановилис… · `npc/tika_shihoin`
 - Ичиго Куросаки (Ичиго, Куросаки) — Молодой взрослый мужчина с ярко-рыжими волосами, в обычной … · `npc/ichigo`
 - Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata`
 - Орихимэ Иноуэ (Орихимэ, Иноуэ) — Молодая женщина с длинными рыжевато-каштановыми волосами. · `npc/orihime`
 - Рыбак — по подписи в сцене · `npc/rybak`
-- Кисукэ Урахара (Кисукэ, Урахара) — Мужчина в полосатой панаме и зелёном одеянии, с тростью. · `npc/urahara`
 - Дзанму-но-Гайо — Единый занпакто Араты; сейчас запечатан, контакт голосом по… · `npc/dzanmu`
 - Мори — Узник с полоской выцветшей белой ткани на плече. · `npc/hell_inmate_mori`
 - Хироси Мори (Хироси) — Недавно умерший мужчина около пятидесяти лет в сером пиджак… · `npc/karakura_hiroshi_mori`
@@ -396,7 +397,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (248)
+## Вещи (249)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -508,6 +509,7 @@
 - `kisame_letter_itachi_s22` · `items/kisame_letter_itachi_s22`
 - `konan_hiraishin_coin_s27` · `items/konan_hiraishin_coin_s27`
 - `konoha_blank_contact_plate_s16` · `items/konoha_blank_contact_plate_s16`
+- `kumoi_gigai_blank` · `items/kumoi_gigai_blank`
 - `kumoi_zanpakuto` · `items/kumoi_zanpakuto`
 - `kuroishi_ledger` · `items/kuroishi_ledger`
 - `kusa_collector_fragment_s19` · `items/kusa_collector_fragment_s19`

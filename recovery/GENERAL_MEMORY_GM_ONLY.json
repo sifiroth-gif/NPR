@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.052",
+  "cursor": "s35.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -881,22 +881,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.052:0": {
-      "aliases": [
-        "canon:s35.text.052:0",
-        "s35.text.052: девятая из 15 выделенных душ Энтэцу Кумои добровольно извлечена Путём человека в живой кокон, Ад снял цепь, Шики перенёс его и меч в пограничную камеру. Шесть связей "
-      ],
-      "facts": [],
-      "id": "canon:s35.text.052:0",
-      "kind": "canon",
-      "label": "s35.text.052: девятая из 15 выделенных душ Энтэцу Кумои добровольно извлечена Путём человека в живой кокон, Ад снял цепь, Шики перенёс его и меч в пограничную камеру. Шесть связей ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.052"
       ]
     },
     "captive_guard": {
@@ -6864,7 +6848,7 @@
       "id": "kumoi_entetsu",
       "kind": "npc",
       "label": "Энтэцу Кумои",
-      "mention_count": 3,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-04-03T04:17:23",
@@ -6874,62 +6858,91 @@
           "turn": "s35.text.050"
         },
         {
-          "at": "0023-04-03T04:22:23",
-          "excerpt": "льные мышцы. Он перевёл взгляд на собственную цепь, затем на Шики. Пальцы разжались на рукояти меча. **Энтэцу Кумои:** — Человеческая жизнь… С руками, которые стареют. Смерть от какой-нибудь глупой лихорадки. Занятно. Он взял с наковальни остывающую заготовку ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.051"
-        },
-        {
           "at": "0023-04-03T04:26:23",
           "excerpt": "ковальню. Пожилой рабочий сжимал в руке переданные ключи. Капитан посмотрел на него в последний раз. **Энтэцу Кумои:** — Не вздумайте оставить печи без присмотра. Он подошёл к Шики. Шики применил Путь человека, положив ладонь на плечо Кумои. Духовная оболочка ",
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.052"
+        },
+        {
+          "at": "0023-04-03T04:38:23",
+          "excerpt": "* — Пожелание по судьбе меча? Кумои посмотрел на ножны. Несколько секунд он молчал, затем прикрыл глаза. **Энтэцу Кумои:** — Тэцумаку. Его зовут Тэцумаку. Оставь его пока возле меня. Прежде чем расставаться, я должен сам с ним поговорить. Мы слишком долго были",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.053"
+        },
+        {
+          "at": "0023-04-03T04:51:23",
+          "excerpt": "идел несколько минут. В какой-то момент его пальцы сжались, а голова резко повернулась в сторону меча. **Энтэцу Кумои:** — Знаю. Ты говорил мне это ещё тогда. Он замолчал. Ответа, доступного слуху Шики, не последовало. Однако духовная связь между мечом и его в",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.054"
         }
       ],
       "projections": [
         {
           "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
           "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "seen": "s35.text.052",
-          "state": "Душа извлечена целиком и удерживается в живом коконе в Сейрейтее, сознание сохранено. Адские включения не удалены, прежнее тело в Аду, цепь разомкнута.",
+          "seen": "s35.text.054",
+          "state": "Очищенная душа в коконе, завершил внутренний разговор с мечом; попросил передать Тэцумаку капитану IX на хранение.",
           "voice": "Короткие прямые фразы, профессиональная требовательность, не терпит пустых обещаний.",
           "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
         },
         {
           "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
           "role": "Первый капитан IX отряда, девятая душа очереди.",
-          "state": "Душа извлечена целиком и удерживается в живом коконе в Сейрейтее, сознание сохранено. Адские включения не удалены, прежнее тело в Аду, цепь разомкнута.",
+          "state": "Очищенная душа в коконе, завершил внутренний разговор с мечом; попросил передать Тэцумаку капитану IX на хранение.",
           "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
         }
       ],
       "sources": [
         "recovery/cast/kumoi_entetsu.json",
         "recovery/HOT.json",
-        "s35.text.052"
+        "s35.text.054"
+      ]
+    },
+    "kumoi_gigai_blank": {
+      "aliases": [
+        "kumoi gigai blank",
+        "Специальный гигай для Кумои"
+      ],
+      "facts": [],
+      "id": "kumoi_gigai_blank",
+      "kind": "item",
+      "label": "Специальный гигай для Кумои",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "urahara",
+          "since": "s35.text.054",
+          "turn": "s35.text.054"
+        }
+      ],
+      "sources": [
+        "s35.text.054"
       ]
     },
     "kumoi_zanpakuto": {
       "aliases": [
         "kumoi zanpakuto",
-        "Дзанпакто Энтэцу Кумои"
+        "Тэцумаку — дзанпакто Энтэцу Кумои"
       ],
       "facts": [],
       "id": "kumoi_zanpakuto",
       "kind": "item",
-      "label": "Дзанпакто Энтэцу Кумои",
+      "label": "Тэцумаку — дзанпакто Энтэцу Кумои",
       "mention_count": 0,
       "mentions": [],
       "projections": [
         {
           "holder": "shiki",
           "since": "s35.text.052",
-          "turn": "s35.text.052"
+          "turn": "s35.text.054"
         }
       ],
       "sources": [
-        "s35.text.052"
+        "s35.text.054"
       ]
     },
     "kurama": {
@@ -16358,9 +16371,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.052",
+        "s35.text.054",
         "s34.text.028",
-        "s35.text.049"
+        "s35.text.049",
+        "s35.text.052",
+        "s35.text.053"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -34085,27 +34100,6 @@
         "s35.text.048"
       ]
     },
-    "shiki_cigarette_pack": {
-      "aliases": [
-        "shiki cigarette pack"
-      ],
-      "facts": [],
-      "id": "shiki_cigarette_pack",
-      "kind": "item",
-      "label": "shiki cigarette pack",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s18.text.150",
-          "turn": "s22.text.070"
-        }
-      ],
-      "sources": [
-        "s22.text.070"
-      ]
-    },
     "shiki_civilian_outfit_s35": {
       "aliases": [
         "shiki civilian outfit s35",
@@ -36299,6 +36293,31 @@
         "recovery/cast/terumi_mei.json"
       ]
     },
+    "tessai": {
+      "aliases": [
+        "tessai"
+      ],
+      "facts": [],
+      "id": "tessai",
+      "kind": "npc",
+      "label": "tessai",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s35.text.054",
+          "state": "Доставил транспортную платформу со специальным гигаем."
+        },
+        {
+          "state": "Доставил транспортную платформу со специальным гигаем."
+        }
+      ],
+      "sources": [
+        "recovery/cast/tessai.json",
+        "recovery/HOT.json",
+        "s35.text.054"
+      ]
+    },
     "tetsu": {
       "aliases": [
         "tetsu",
@@ -36853,7 +36872,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36861,13 +36880,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T21:02:23",
-          "excerpt": "зял рисунок и повернул к себе. Он аккуратно отделил чистый край листа, на котором не было никаких пометок. **Кисукэ Урахара:** — Согласен, гипотеза объясняет многое. Однако сходство болезней, смерти и некромантии — не обязательно три независимых свидетельства.",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.035"
         },
         {
           "at": "0023-04-02T21:06:23",
@@ -36882,17 +36894,29 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.037"
+        },
+        {
+          "at": "0023-04-03T04:51:23",
+          "excerpt": ". Не хочу, чтобы из него делали оружие для первого встречного. Урахара снял покрывало с гигая и открыл футляр. **Кисукэ Урахара:** — Доброй ночи. Позволите мне познакомиться с будущим хозяином этого тела? Кумои повернулся к нему. На его лице ещё оставались сле",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.054"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.040",
-          "state": "Остался в своей лавке, попросил Арату позже поговорить наедине.",
+          "seen": "s35.text.054",
+          "state": "Прибыл с Тэссаем и одной заготовкой специального гигая, готовится познакомиться с Кумои и настроить тело.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "Прибыл с Тэссаем и одной заготовкой специального гигая, готовится познакомиться с Кумои и настроить тело."
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json"
+        "recovery/cast/urahara.json",
+        "recovery/HOT.json",
+        "s35.text.054"
       ]
     },
     "utsuro": {
@@ -37759,13 +37783,6 @@
   },
   "links": [
     {
-      "from": "shiki_cigarette_pack",
-      "source": "s22.text.070",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_lighter",
       "source": "s18.text.150",
       "status": "projected",
@@ -38173,9 +38190,16 @@
     },
     {
       "from": "kumoi_zanpakuto",
-      "source": "s35.text.052",
+      "source": "s35.text.054",
       "status": "projected",
       "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "kumoi_gigai_blank",
+      "source": "s35.text.054",
+      "status": "projected",
+      "to": "urahara",
       "type": "held_by"
     },
     {
@@ -38187,5 +38211,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3757
+  "source_turns_indexed": 3759
 }
