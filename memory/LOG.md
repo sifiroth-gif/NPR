@@ -60,4 +60,3 @@
 - s35.text.067: Тика Сихоин (`npc/tika_shihoin`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
 - s35.text.066: Кэнсэй Мугурума (`npc/kensei`), вещь `kumoi_zanpakuto`
 - s35.text.065: вещь `kumoi_zanpakuto`, поправки игрока: 1
-- s35.text.064: Тэссай Цукабиси (`npc/tessay_tsukabisi`), Кисукэ Урахара (`npc/urahara`)

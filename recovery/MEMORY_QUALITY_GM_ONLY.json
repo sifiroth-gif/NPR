@@ -2,13 +2,14 @@
   "current_focus": [
     "place:5b232deb1258e7f0"
   ],
-  "cursor": "s36.text.004",
+  "cursor": "s36.text.005",
   "focus_byte_limit": 6600,
   "focus_bytes": 475,
-  "index_entities": 1474,
-  "index_source_records": 3824,
-  "indexed_cursor": "s36.text.004",
+  "index_entities": 1475,
+  "index_source_records": 3825,
+  "indexed_cursor": "s36.text.005",
   "kinds": {
+    "clock": 1,
     "entity": 2,
     "item": 59,
     "npc": 362,
@@ -21,6 +22,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "clock:s36_shiki_hell_notice",
+      "kind": "clock"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -467,9 +474,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

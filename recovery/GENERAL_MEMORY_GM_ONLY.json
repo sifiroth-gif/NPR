@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s36.text.004",
+  "cursor": "s36.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1280,6 +1280,31 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
+      ]
+    },
+    "clock:s36_shiki_hell_notice": {
+      "aliases": [
+        "clock:s36 shiki hell notice",
+        "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся.",
+        "s36_shiki_hell_notice",
+        "s36 shiki hell notice"
+      ],
+      "facts": [],
+      "id": "clock:s36_shiki_hell_notice",
+      "kind": "clock",
+      "label": "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "due": "0023-04-05T01:31:23",
+          "owner": "Дежурный XIII и посыльный пограничного комплекса",
+          "what": "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся."
+        }
+      ],
+      "sources": [
+        "recovery/GM_ONLY.json",
+        "s36.text.005"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -18012,6 +18037,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s36.text.005",
         "s36.text.004"
       ]
     },
@@ -38600,5 +38626,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3824
+  "source_turns_indexed": 3825
 }
