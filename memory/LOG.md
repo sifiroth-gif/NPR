@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s36.text.008: Тигири Сидзима (`npc/hell_captain_11`)
+- s36.text.007: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.003: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s36.text.002: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s36.text.001: план сюжета
@@ -57,5 +59,3 @@
 - s35.text.070: Кучики Рукия (`npc/rukia`), Тика Сихоин (`npc/tika_shihoin`)
 - s35.text.069: Тика Сихоин (`npc/tika_shihoin`), Кучики Рукия (`npc/rukia`)
 - s35.text.068: Тика Сихоин (`npc/tika_shihoin`), Исанэ Котэцу (`npc/isane`)
-- s35.text.067: Тика Сихоин (`npc/tika_shihoin`), Исанэ Котэцу (`npc/isane`), поправки игрока: 1
-- s35.text.066: Кэнсэй Мугурума (`npc/kensei`), вещь `kumoi_zanpakuto`

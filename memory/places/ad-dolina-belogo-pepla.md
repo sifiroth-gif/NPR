@@ -5,7 +5,6 @@
 ## Кто здесь говорил с Шики
 - Бацуунсай Катори · `npc/hell_captain_08` — 17 ход(ов)
 - Мори · `npc/hell_inmate_mori` — 6 ход(ов)
-- Кинроку Идзухара · `npc/hell_captain_07` — 2 ход(ов)
 - Тацу · `npc/hell_inmate_tatsu` — 2 ход(ов)
 - Накамура · `npc/hell_inmate_nakamura` — 1 ход(ов)
 
