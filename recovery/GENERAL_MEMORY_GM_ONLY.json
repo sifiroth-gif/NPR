@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.079",
+  "cursor": "s35.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 240,
+      "mention_count": 241,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T23:39:23",
-          "excerpt": "ересом посмотрел на его снасти и спросил, как сегодня клевало. **Рыбак:** — Две мелочи. Обе отпустил. **Кагэцу Арата:** — Значит, день удался. Мужчина усмехнулся и уже собирался ответить, когда увидел стоявшего рядом Шики. Его взгляд задержался на лице незнако",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.044"
         },
         {
           "at": "0023-04-02T23:42:23",
@@ -505,19 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.046"
+        },
+        {
+          "at": "0023-04-03T18:34:23",
+          "excerpt": "ом с ней лежала копия письма, адресованного специалистам по Дангай. Арата отложил кисть, когда увидел Шики. **Кагэцу Арата:** — О, живой. Мне сказали, ты сегодня взялся за подготовку первого капитана Второго. Шики отдаёт долг Арате — тридцать тысяч восемьсот и",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.080"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.060",
-          "state": "Получил доклад о возвращении Шики с девятой душой, через дежурного сообщил о намерении посетить госпиталь утром; в камеру не прибыл.",
+          "seen": "s35.text.080",
+          "state": "В кабинете XIII, получил возврат долга 30800 иен. Направил запрос специалистам Дангай о возможных каналах связи, результата нет.",
           "voice": "Предметная, внимательная речь.",
+          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
+        },
+        {
+          "role": "Капитан Тринадцатого отряда",
+          "state": "В кабинете XIII, получил возврат долга 30800 иен. Направил запрос специалистам Дангай о возможных каналах связи, результата нет.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
-        "recovery/cast/arata.json"
+        "recovery/cast/arata.json",
+        "recovery/HOT.json",
+        "s35.text.080"
       ]
     },
     "archive_custodian": {
@@ -881,6 +888,22 @@
       ],
       "sources": [
         "s31.text.037"
+      ]
+    },
+    "canon:s35.text.080:0": {
+      "aliases": [
+        "canon:s35.text.080:0",
+        "s35.text.080: долг Арате за книги s35.text.027 в размере 30 800 иен полностью возвращён наличными. Иены Шики 98500−30800=67700. Шики надел прежний плащ, Суми и экипировку после спа"
+      ],
+      "facts": [],
+      "id": "canon:s35.text.080:0",
+      "kind": "canon",
+      "label": "s35.text.080: долг Арате за книги s35.text.027 в размере 30 800 иен полностью возвращён наличными. Иены Шики 98500−30800=67700. Шики надел прежний плащ, Суми и экипировку после спа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.080"
       ]
     },
     "captive_guard": {
@@ -6522,27 +6545,6 @@
       ],
       "sources": [
         "recovery/cast/kiri_research_chief.json"
-      ]
-    },
-    "kiri_sample_research_report": {
-      "aliases": [
-        "kiri sample research report"
-      ],
-      "facts": [],
-      "id": "kiri_sample_research_report",
-      "kind": "item",
-      "label": "kiri sample research report",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s18.text.156",
-          "turn": "s18.text.158"
-        }
-      ],
-      "sources": [
-        "s18.text.158"
       ]
     },
     "kiri_shiki_nonaggression_copy": {
@@ -16178,6 +16180,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.080",
         "s32.text.091",
         "s32.text.092",
         "s32.text.093",
@@ -21864,7 +21867,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.079",
         "s35.text.071",
         "s35.text.072",
         "s35.text.073",
@@ -21872,7 +21874,8 @@
         "s35.text.075",
         "s35.text.076",
         "s35.text.077",
-        "s35.text.078"
+        "s35.text.078",
+        "s35.text.079"
       ]
     },
     "place:8a0569cc4112e23e": {
@@ -34227,6 +34230,28 @@
         "s28.text.053"
       ]
     },
+    "shiki_debt_arata_s35": {
+      "aliases": [
+        "shiki debt arata s35",
+        "Долг Арате за медицинские книги"
+      ],
+      "facts": [],
+      "id": "shiki_debt_arata_s35",
+      "kind": "item",
+      "label": "Долг Арате за медицинские книги",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s35.text.080",
+          "turn": "s35.text.080"
+        }
+      ],
+      "sources": [
+        "s35.text.080"
+      ]
+    },
     "shiki_internal_diagnostics_s35": {
       "aliases": [
         "shiki internal diagnostics s35",
@@ -36486,7 +36511,7 @@
       "id": "tika_shihoin",
       "kind": "npc",
       "label": "Тика Сихоин",
-      "mention_count": 55,
+      "mention_count": 56,
       "mentions": [
         {
           "at": "0023-03-30T00:44:20",
@@ -36494,13 +36519,6 @@
           "source": "archive/session-031-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s31.text.051"
-        },
-        {
-          "at": "0023-04-03T17:13:23",
-          "excerpt": "Мугами Шики:** — Сначала как умеешь, но кунаи все равно будем осваивать. А иглы, можно оставить в покое. **Тика Сихоин:** — Договорились. Тика взял несколько сюрикенов и вышел к мишеням. Первый с металлическим звоном ударился о деревянный край щита и упал на з",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.077"
         },
         {
           "at": "0023-04-03T17:16:23",
@@ -36515,28 +36533,35 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.079"
+        },
+        {
+          "at": "0023-04-03T18:34:23",
+          "excerpt": "Шики:** — Тоже самое будем отрабатывать, может добавим бой на кунаях или все же меч. Тут посмотрим. **Тика Сихоин:** — Меч… Хм. Пока возьму деревянный. Другой покупать не хочу. Он собрал подаренное оружие и записи. Шики надел одежду и вернул на место экипировк",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.080"
         }
       ],
       "projections": [
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
-          "seen": "s35.text.079",
+          "seen": "s35.text.080",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Завершил 40 минут тренировки метания кунаев и сюрикенов. Сохранённый навык постепенно адаптируется к новой физике, попадания стали устойчивее; полный прежний уровень не восстановлен. Сеть целостна, активное управление чакрой не практиковалось. Собрал всё оружи",
+          "state": "Пообедал, попрощался с Шики, отправился искать сумку для оружия. Завтра повторить пассивное восприятие и физическую практику; бой с кунаями либо деревянным мечом пока обсуждается.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         },
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Завершил 40 минут тренировки метания кунаев и сюрикенов. Сохранённый навык постепенно адаптируется к новой физике, попадания стали устойчивее; полный прежний уровень не восстановлен. Сеть целостна, активное управление чакрой не практиковалось. Собрал всё оружи",
+          "state": "Пообедал, попрощался с Шики, отправился искать сумку для оружия. Завтра повторить пассивное восприятие и физическую практику; бой с кунаями либо деревянным мечом пока обсуждается.",
           "wants": "Вернуть свободу перемещения и собственную власть над обстоятельствами; найти доступ к нижним проходам независимо от Шики."
         }
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
         "recovery/HOT.json",
-        "s35.text.079"
+        "s35.text.080"
       ]
     },
     "tika_throwing_weapons_s35": {
@@ -36554,11 +36579,11 @@
         {
           "holder": "tika_shihoin",
           "since": "s35.text.078",
-          "turn": "s35.text.079"
+          "turn": "s35.text.080"
         }
       ],
       "sources": [
-        "s35.text.079"
+        "s35.text.080"
       ]
     },
     "tikhiy_porog_seller": {
@@ -37911,13 +37936,6 @@
   },
   "links": [
     {
-      "from": "kiri_sample_research_report",
-      "source": "s18.text.158",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "kiri_guest_house_keys",
       "source": "s18.text.158",
       "status": "projected",
@@ -38325,9 +38343,16 @@
     },
     {
       "from": "tika_throwing_weapons_s35",
-      "source": "s35.text.079",
+      "source": "s35.text.080",
       "status": "projected",
       "to": "tika_shihoin",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_debt_arata_s35",
+      "source": "s35.text.080",
+      "status": "projected",
+      "to": "shiki",
       "type": "held_by"
     },
     {
@@ -38339,5 +38364,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3783
+  "source_turns_indexed": 3784
 }
