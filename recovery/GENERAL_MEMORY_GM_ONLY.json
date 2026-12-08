@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.088",
+  "cursor": "s35.text.089",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 247,
+      "mention_count": 248,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-03T19:02:23",
-          "excerpt": "к невольно обернулся, отыскивая второго говорящего. Кэнсэй поморщился, но не выпустил ножны Тэцумаку. **Кагэцу Арата:** — Кумои, это можно сделать без твоего меча? **Энтэцу Кумои:** — Можно. Стражи знают как. Только нижние печи нельзя гасить одновременно, инач",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.086"
         },
         {
           "at": "0023-04-03T19:05:23",
@@ -505,26 +498,27 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.088"
+        },
+        {
+          "at": "0023-04-03T19:21:23",
+          "excerpt": "ще будете способны что-то делать. Двойной голос разнёсся по камере. Арата на мгновение прикрыл глаза. **Кагэцу Арата:** — Чёрт. Верно. Он вышел в соседнее помещение и вскоре вернулся со связкой ключей, которую передал Шики. **Кагэцу Арата:** — Кумои сказал, чт",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.089"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.088",
-          "state": "Вернулся от рамы, доброволец-страж в кузницах; просит держать Сусаноо вдали от раненых, сопоставил эффект со своим банкаем.",
+          "seen": "s35.text.089",
+          "state": "Получил ключи у Кумои, передал Шики; удерживает обратный проход вместе с XII, зовёт Шики после выполнения.",
           "voice": "Предметная, внимательная речь.",
-          "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
-        },
-        {
-          "role": "Капитан Тринадцатого отряда",
-          "state": "Вернулся от рамы, доброволец-страж в кузницах; просит держать Сусаноо вдали от раненых, сопоставил эффект со своим банкаем.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.088"
+        "s35.text.089"
       ]
     },
     "archive_custodian": {
@@ -888,22 +882,6 @@
       ],
       "sources": [
         "s31.text.037"
-      ]
-    },
-    "canon:s35.text.088:0": {
-      "aliases": [
-        "canon:s35.text.088:0",
-        "s35.text.088: подтверждение прямой поправки игрока: аура тоски, уныния и безысходности активного Сусаноо не поддаётся полному контролю, не отключается и не может быть направлена то"
-      ],
-      "facts": [],
-      "id": "canon:s35.text.088:0",
-      "kind": "canon",
-      "label": "s35.text.088: подтверждение прямой поправки игрока: аура тоски, уныния и безысходности активного Сусаноо не поддаётся полному контролю, не отключается и не может быть направлена то",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.088"
       ]
     },
     "captive_guard": {
@@ -2857,8 +2835,7 @@
     "gen_forge_worker": {
       "aliases": [
         "gen forge worker",
-        "Гэн",
-        "gen_forge_worker"
+        "Гэн"
       ],
       "facts": [],
       "id": "gen_forge_worker",
@@ -2874,8 +2851,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gen_forge_worker.json",
-        "s35.text.088"
+        "recovery/cast/gen_forge_worker.json"
       ]
     },
     "gen_rescue_cocoon_s35": {
@@ -5946,8 +5922,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kensei.json",
-        "s35.text.088"
+        "recovery/cast/kensei.json"
       ]
     },
     "khaguro": {
@@ -6914,8 +6889,7 @@
     "kumoi_entetsu": {
       "aliases": [
         "kumoi entetsu",
-        "Энтэцу Кумои",
-        "kumoi_entetsu"
+        "Энтэцу Кумои"
       ],
       "facts": [],
       "id": "kumoi_entetsu",
@@ -6963,8 +6937,29 @@
         }
       ],
       "sources": [
-        "recovery/cast/kumoi_entetsu.json",
-        "s35.text.088"
+        "recovery/cast/kumoi_entetsu.json"
+      ]
+    },
+    "kumoi_forge_keys": {
+      "aliases": [
+        "kumoi forge keys",
+        "Связка ключей кузниц"
+      ],
+      "facts": [],
+      "id": "kumoi_forge_keys",
+      "kind": "item",
+      "label": "Связка ключей кузниц",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s35.text.089",
+          "turn": "s35.text.089"
+        }
+      ],
+      "sources": [
+        "s35.text.089"
       ]
     },
     "kumoi_gigai_blank": {
@@ -16456,7 +16451,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.088",
         "s34.text.028",
         "s35.text.049",
         "s35.text.052",
@@ -16476,7 +16470,8 @@
         "s35.text.083",
         "s35.text.085",
         "s35.text.086",
-        "s35.text.087"
+        "s35.text.087",
+        "s35.text.088"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -26939,6 +26934,23 @@
         "s11.text.002"
       ]
     },
+    "place:c6d5dad423fa0a41": {
+      "aliases": [
+        "place:c6d5dad423fa0a41",
+        "Ад, кузницы, у погашенных повреждённых печей",
+        "у погашенных повреждённых печей"
+      ],
+      "facts": [],
+      "id": "place:c6d5dad423fa0a41",
+      "kind": "place",
+      "label": "Ад, кузницы, у погашенных повреждённых печей",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.089"
+      ]
+    },
     "place:c74373ba333acf13": {
       "aliases": [
         "place:c74373ba333acf13",
@@ -34469,28 +34481,6 @@
         "s27.text.015"
       ]
     },
-    "shiki_kiri_coin_s19": {
-      "aliases": [
-        "shiki kiri coin s19",
-        "Монета с физической меткой Хирайшина"
-      ],
-      "facts": [],
-      "id": "shiki_kiri_coin_s19",
-      "kind": "item",
-      "label": "Монета с физической меткой Хирайшина",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "chojuro",
-          "since": "s19.text.010",
-          "turn": "s19.text.016"
-        }
-      ],
-      "sources": [
-        "s19.text.016"
-      ]
-    },
     "shiki_kiri_emergency_coin": {
       "aliases": [
         "shiki kiri emergency coin",
@@ -38042,13 +38032,6 @@
   },
   "links": [
     {
-      "from": "shiki_kiri_coin_s19",
-      "source": "s19.text.016",
-      "status": "projected",
-      "to": "chojuro",
-      "type": "held_by"
-    },
-    {
       "from": "kiri_shiki_nonaggression_copy",
       "source": "s19.text.015",
       "status": "projected",
@@ -38462,6 +38445,13 @@
       "type": "held_by"
     },
     {
+      "from": "kumoi_forge_keys",
+      "source": "s35.text.089",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
       "from": "clock:kumoi_chakra_maturation",
       "source": "recovery/GM_ONLY.json",
       "status": "projected",
@@ -38470,5 +38460,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3791
+  "source_turns_indexed": 3792
 }

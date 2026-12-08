@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s35.text.088`
+# Карта мира NPR · на ходе `s35.text.089`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,7 +6,7 @@
 - места · `places/INDEX` (523) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (391)
-- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata` · в сцене
+- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata`
 - Гэн — Рабочий кузниц Кумои · `npc/gen_forge_worker`
 - Кэнсэй Мугурума (Кэнсэй, Мугурума) — Капитан IX · `npc/kensei`
 - Энтэцу Кумои (Энтэцу, Кумои) — Первый капитан IX отряда, девятая душа очереди. · `npc/kumoi_entetsu`
@@ -401,7 +401,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (251)
+## Вещи (252)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -514,6 +514,7 @@
 - `kisame_letter_itachi_s22` · `items/kisame_letter_itachi_s22`
 - `konan_hiraishin_coin_s27` · `items/konan_hiraishin_coin_s27`
 - `konoha_blank_contact_plate_s16` · `items/konoha_blank_contact_plate_s16`
+- `kumoi_forge_keys` · `items/kumoi_forge_keys`
 - `kumoi_gigai_blank` · `items/kumoi_gigai_blank`
 - `kumoi_zanpakuto` · `items/kumoi_zanpakuto`
 - `kuroishi_ledger` · `items/kuroishi_ledger`
