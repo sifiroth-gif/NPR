@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.033",
+  "cursor": "s35.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 227,
+      "mention_count": 228,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T20:38:23",
-          "excerpt": "ол. Правая рука привычно опустилась к поясу, хотя на гражданской одежде не было ни перевязи, ни ножен. **Кагэцу Арата:** — Начну с того, что дзанпакто — не просто оружие, способное проводить духовную энергию. Большинство синигами получают асаути. Это клинок, е",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.031"
         },
         {
           "at": "0023-04-02T20:43:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.033"
+        },
+        {
+          "at": "0023-04-02T20:55:23",
+          "excerpt": "ту, а на Шики. Вопрос прозвучал гораздо резче, чем можно было ожидать от его прежней манеры разговора. **Кагэцу Арата:** — Кисукэ. Давай не будем сейчас препарировать моих родственников. **Кисукэ Урахара:** — Твоих? Арата улыбнулся, но отвечать не стал. Урахар",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.034"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.033",
+          "seen": "s35.text.034",
           "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -4299,7 +4299,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4307,13 +4307,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T20:31:23",
-          "excerpt": "6:08–16:12</caption> ### Каракура. Лавка Урахары **Мугами Шики:** — Не совсем, но да, от природы. **Ичиго Куросаки:** — А. Понятно. У меня с этим тоже всё довольно запутанно. Он коротко усмехнулся и больше не стал расспрашивать о глазах. За его спиной Тэссай п",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.030"
         },
         {
           "at": "0023-04-02T20:38:23",
@@ -4328,11 +4321,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.032"
+        },
+        {
+          "at": "0023-04-02T20:55:23",
+          "excerpt": "Урахара разглядывал его так, словно в нём обнаружилась серьёзная ошибка. Ичиго поставил чашку на блюдце. **Ичиго Куросаки:** — Подождите. Родственник меча? Не Араты? **Кагэцу Арата:** — Да. И я пока не знаю, что из этого следует. Капитан немного помолчал. Его ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.034"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.033",
+          "seen": "s35.text.034",
           "state": "В собственном живом теле в лавке Урахары; пришёл по договорённости с Аратой."
         },
         {
@@ -4342,7 +4342,7 @@
       "sources": [
         "recovery/cast/ichigo.json",
         "recovery/HOT.json",
-        "s35.text.033"
+        "s35.text.034"
       ]
     },
     "ii_observer_s32": {
@@ -14505,12 +14505,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.033",
+        "s35.text.034",
         "s35.text.028",
         "s35.text.029",
         "s35.text.030",
         "s35.text.031",
-        "s35.text.032"
+        "s35.text.032",
+        "s35.text.033"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -36613,7 +36614,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36621,13 +36622,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T20:27:23",
-          "excerpt": "му. **Ичиго Куросаки:** — Только не говорите, что это опять результат какого-нибудь вашего эксперимента. **Кисукэ Урахара:** — На этот раз совершенно непричастен. Тэссай внёс последний ящик и поставил его возле стены. Из-под деревянной крышки выглядывал край п",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.029"
         },
         {
           "at": "0023-04-02T20:31:23",
@@ -36642,11 +36636,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.031"
+        },
+        {
+          "at": "0023-04-02T20:55:23",
+          "excerpt": "крытие банкая простимулировало связь. Что делает твой банкай? Урахара перестал обмахиваться веером. **Кисукэ Урахара:** — Простите, родичи? Он посмотрел не на Арату, а на Шики. Вопрос прозвучал гораздо резче, чем можно было ожидать от его прежней манеры разгов",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.034"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.033",
+          "seen": "s35.text.034",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -36656,7 +36657,8 @@
       ],
       "sources": [
         "recovery/cast/urahara.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.034"
       ]
     },
     "utsuro": {
@@ -37958,5 +37960,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3738
+  "source_turns_indexed": 3739
 }
