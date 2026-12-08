@@ -1,11 +1,12 @@
-# Карта мира NPR · на ходе `s35.text.084`
+# Карта мира NPR · на ходе `s35.text.085`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (523) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (390)
+## Персонажи (391)
+- Гэн — Рабочий кузниц Кумои · `npc/gen_forge_worker` · в сцене
 - Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata` · в сцене
 - Кэнсэй Мугурума (Кэнсэй, Мугурума) — Капитан IX · `npc/kensei` · в сцене
 - Рабочий кузниц — по подписи в сцене · `npc/rabochiy_kuznits` · в сцене
@@ -400,7 +401,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (250)
+## Вещи (251)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -437,6 +438,7 @@
 - `gaara_hiraishin_coin_s25` · `items/gaara_hiraishin_coin_s25`
 - `gaara_private_letter` · `items/gaara_private_letter`
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
+- `gen_rescue_cocoon_s35` · `items/gen_rescue_cocoon_s35`
 - `gengo_body_s21` · `items/gengo_body_s21`
 - `gengo_contract_s20` · `items/gengo_contract_s20`
 - `groceries_s20` · `items/groceries_s20`

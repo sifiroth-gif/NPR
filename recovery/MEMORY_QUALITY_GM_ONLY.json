@@ -1,26 +1,26 @@
 {
   "current_focus": [
     "arata",
+    "gen_forge_worker",
     "kensei",
     "kumoi_entetsu",
     "rabochiy_kuznits",
-    "place:47ed7cb178543dfc",
+    "place:4dac0b03d9b4f5da",
     "clock:kumoi_chakra_maturation",
     "kumoi_gigai_blank",
     "kumoi_zanpakuto"
   ],
-  "cursor": "s35.text.084",
+  "cursor": "s35.text.085",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3369,
+  "focus_bytes": 3807,
   "index_entities": 1467,
-  "index_source_records": 3787,
-  "indexed_cursor": "s35.text.084",
+  "index_source_records": 3788,
+  "indexed_cursor": "s35.text.085",
   "kinds": {
-    "canon": 1,
     "clock": 1,
     "entity": 2,
     "item": 60,
-    "npc": 359,
+    "npc": 360,
     "place": 1044
   },
   "missing_critical": [],
@@ -30,12 +30,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s35.text.084:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -100,6 +94,12 @@
       "at_1": true,
       "at_5": true,
       "id": "cloud_guest_return_mark_s26",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "gen_rescue_cocoon_s35",
       "kind": "item"
     },
     {
@@ -184,12 +184,6 @@
       "at_1": true,
       "at_5": true,
       "id": "katori_sazanami",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "kiri_guest_house_keys",
       "kind": "item"
     },
     {
@@ -488,9 +482,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
