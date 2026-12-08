@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s36.text.002: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s36.text.001: план сюжета
 - s35.text.119: Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `sumi`, поправки игрока: 1
 - s35.text.118: Тосиро Хицугая (`npc/captain_x`), Тэссай Цукабиси (`npc/tessay_tsukabisi`), Энтэцу Кумои (`npc/kumoi_entetsu`), план сюжета
@@ -61,4 +62,3 @@
 - s35.text.064: Тэссай Цукабиси (`npc/tessay_tsukabisi`), Кисукэ Урахара (`npc/urahara`)
 - s35.text.063: Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `kumoi_zanpakuto`
 - s35.text.062: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`)
-- s35.text.061: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`)
