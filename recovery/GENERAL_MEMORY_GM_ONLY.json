@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.031",
+  "cursor": "s35.text.032",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 225,
+      "mention_count": 226,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T20:27:23",
-          "excerpt": "о, он заметно развеселился. Урахара, напротив, прикрыл лицо раскрытым веером, оставив видимыми только глаза. **Кагэцу Арата:** — Ха! Кисукэ, у тебя прекрасная репутация. **Ичиго Куросаки:** — Я просто помню, чем обычно заканчиваются его объяснения. Он снял кур",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.029"
         },
         {
           "at": "0023-04-02T20:31:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.031"
+        },
+        {
+          "at": "0023-04-02T20:43:23",
+          "excerpt": "— То есть его создал ещё один шинигами? Тогда все страннее и менее понятно. Я думал это части души. **Кагэцу Арата:** — Ты правильно думал. Нимайя создал основу моего клинка, но не Дзанму. Ичиго поднял голову. Он явно узнал предмет разговора и придвинул к себе",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.032"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.031",
+          "seen": "s35.text.032",
           "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -1699,7 +1699,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 94,
+      "mention_count": 95,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1707,13 +1707,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-04-02T15:25:23",
-          "excerpt": "ском хаори. Перед ним лежала раскрытая карта района патрулирования с несколькими карандашными отметками. Дзанму-но-Гайо покоился в ножнах рядом с креслом. **Кагэцу Арата:** — О, Шики. Заходи. Он отложил карандаш и потёр переносицу. Сангэнган позволял различить",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.106"
         },
         {
           "at": "0023-04-02T17:28:23",
@@ -1728,6 +1721,13 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.031"
+        },
+        {
+          "at": "0023-04-02T20:43:23",
+          "excerpt": "я капитана. **Кагэцу Арата:** — Кагэно не помнил этого прошлого. Позднее я узнал имя Сёкон, а совсем недавно — Дзанму-но-Гайо. Но это не три сменивших друг друга существа. Всё, что мы пережили вместе, осталось частью нас. Арата перевернул лист чистой стороной ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.032"
         }
       ],
       "projections": [
@@ -4299,7 +4299,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4307,13 +4307,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T20:27:23",
-          "excerpt": "кольца лунно-бирюзовых радужек и узкие вертикальные зрачки теперь были хорошо видны при дневном свете. **Ичиго Куросаки:** — Ого. У тебя от природы такие глаза? Он отпустил руку. За его спиной Урахара негромко хмыкнул, закрывая книгу учёта. Ичиго обернулся к н",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.029"
         },
         {
           "at": "0023-04-02T20:31:23",
@@ -4328,11 +4321,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.031"
+        },
+        {
+          "at": "0023-04-02T20:43:23",
+          "excerpt": "но не Дзанму. Ичиго поднял голову. Он явно узнал предмет разговора и придвинул к себе рисунок Араты. **Ичиго Куросаки:** — Это ведь та история, которую ты рассказывал тогда за ужином? Про меч, существовавший ещё до асаути? **Кагэцу Арата:** — Именно. Урахара п",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.032"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.031",
+          "seen": "s35.text.032",
           "state": "В собственном живом теле в лавке Урахары; пришёл по договорённости с Аратой."
         },
         {
@@ -14504,10 +14504,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.031",
+        "s35.text.032",
         "s35.text.028",
         "s35.text.029",
-        "s35.text.030"
+        "s35.text.030",
+        "s35.text.031"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -34312,7 +34313,7 @@
       "id": "shinigami_s23",
       "kind": "npc",
       "label": "Шинигами",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0010-10-30T19:43:00",
@@ -34320,13 +34321,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.181"
-        },
-        {
-          "at": "0010-11-07T00:45:00",
-          "excerpt": "вился на Орочимару. **Хирузен Сарутоби:** — Ты… Саннин медленно склонил голову. **Орочимару:** — Давно не виделись, сэнсэй. Хирузен перевёл взгляд на Шики. Его лицо изменилось — он узнал того, кого уже видел при освобождении из владений Шинигами. Хаширама осто",
-          "source": "archive/session-024-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s24.text.005"
         },
         {
           "at": "0023-03-30T15:20:21",
@@ -34341,6 +34335,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.096"
+        },
+        {
+          "at": "0023-04-02T20:43:23",
+          "excerpt": "то есть его создал ещё один шинигами? Тогда все страннее и менее понятно. Я думал это части души <caption>10 ноября 2015 года · 16:19–16:24</caption> ### Каракура. Лавка Урахары **Мугами Шики:** — То есть е",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.032"
         }
       ],
       "projections": [
@@ -36643,7 +36644,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.031",
+          "seen": "s35.text.032",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -37955,5 +37956,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3736
+  "source_turns_indexed": 3737
 }

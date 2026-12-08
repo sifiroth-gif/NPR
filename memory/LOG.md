@@ -53,4 +53,3 @@
 - s34.text.083: Бацуунсай Катори (`npc/hell_captain_08`)
 - s34.text.082: Бацуунсай Катори (`npc/hell_captain_08`)
 - s34.text.081: Бацуунсай Катори (`npc/hell_captain_08`), поправки игрока: 1
-- s34.text.080: Бацуунсай Катори (`npc/hell_captain_08`), Тацу (`npc/hell_inmate_tatsu`), Мори (`npc/hell_inmate_mori`), поправки игрока: 1
