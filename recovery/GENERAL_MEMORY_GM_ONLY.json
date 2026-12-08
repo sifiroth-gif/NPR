@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.034",
+  "cursor": "s35.text.035",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 228,
+      "mention_count": 229,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T20:43:23",
-          "excerpt": "— То есть его создал ещё один шинигами? Тогда все страннее и менее понятно. Я думал это части души. **Кагэцу Арата:** — Ты правильно думал. Нимайя создал основу моего клинка, но не Дзанму. Ичиго поднял голову. Он явно узнал предмет разговора и придвинул к себе",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.032"
         },
         {
           "at": "0023-04-02T20:49:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.034"
+        },
+        {
+          "at": "0023-04-02T21:02:23",
+          "excerpt": "грудь Араты. **Ичиго Куросаки:** — Стой. Так ты сейчас говоришь о существе, которое находится в нём? **Кагэцу Арата:** — О существе, которым отчасти являюсь я сам. **Ичиго Куросаки:** — Это не одно и то же. **Кагэцу Арата:** — Вот именно. Арата ответил несколь",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.035"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.034",
+          "seen": "s35.text.035",
           "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,7 +523,8 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.035"
       ]
     },
     "archive_custodian": {
@@ -1699,7 +1700,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 96,
+      "mention_count": 97,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1707,13 +1708,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-04-02T20:38:23",
-          "excerpt": "ополам и задумчиво съел половину. У Араты на лице мелькнула усмешка, но почти сразу исчезла. **Кагэцу Арата:** — С Дзанму-но-Гайо всё несколько сложнее. Я долго считал, что понимаю его природу. А потом появился ты. И оказалось, что некоторые вещи о собственном",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.031"
         },
         {
           "at": "0023-04-02T20:43:23",
@@ -1728,16 +1722,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.033"
+        },
+        {
+          "at": "0023-04-02T21:02:23",
+          "excerpt": "питан перевёл взгляд на Шики, затем на пустое место рядом с собой. И по знакомому каналу зова прозвучал голос. **Дзанму-но-Гайо:** — Забавно. Когда я обрёл собственное имя, я не знал твоего. А теперь мы сидим над моей родословной. Голос был доступен Шики и Ара",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s32.text.105",
-          "state": "Запечатан, ушёл с Аратой."
+          "seen": "s35.text.035",
+          "state": "В единой духовной системе Араты, без внешней материализации; заговорил через знакомый канал Шики и Араты."
+        },
+        {
+          "state": "В единой духовной системе Араты, без внешней материализации; заговорил через знакомый канал Шики и Араты."
         }
       ],
       "sources": [
-        "recovery/cast/dzanmu.json"
+        "recovery/cast/dzanmu.json",
+        "recovery/HOT.json",
+        "s35.text.035"
       ]
     },
     "dzyun": {
@@ -4299,7 +4305,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4307,13 +4313,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T20:38:23",
-          "excerpt": "Ичиго чуть нахмурился и провёл большим пальцем по краю чашки. Он слушал объяснение уже без прежней улыбки. **Ичиго Куросаки:** — Иногда даже очень долго не понимаешь, с кем на самом деле разговариваешь. Арата кивнул. **Кагэцу Арата:** — Узнав имя меча и научив",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.031"
         },
         {
           "at": "0023-04-02T20:43:23",
@@ -4328,11 +4327,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.034"
+        },
+        {
+          "at": "0023-04-02T21:02:23",
+          "excerpt": ", пальцы постепенно согнулись. Когда прозвучало слово «присоединяться», он посмотрел на грудь Араты. **Ичиго Куросаки:** — Стой. Так ты сейчас говоришь о существе, которое находится в нём? **Кагэцу Арата:** — О существе, которым отчасти являюсь я сам. **Ичиго ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.034",
+          "seen": "s35.text.035",
           "state": "В собственном живом теле в лавке Урахары; пришёл по договорённости с Аратой."
         },
         {
@@ -4342,7 +4348,7 @@
       "sources": [
         "recovery/cast/ichigo.json",
         "recovery/HOT.json",
-        "s35.text.034"
+        "s35.text.035"
       ]
     },
     "ii_observer_s32": {
@@ -14505,13 +14511,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.034",
+        "s35.text.035",
         "s35.text.028",
         "s35.text.029",
         "s35.text.030",
         "s35.text.031",
         "s35.text.032",
-        "s35.text.033"
+        "s35.text.033",
+        "s35.text.034"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -36614,7 +36621,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36622,13 +36629,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T20:31:23",
-          "excerpt": "несколько сложенных листов с рабочими пометками. Щёлкнул замок. Он снял панаму и положил её на колени. **Кисукэ Урахара:** — Господа, предупреждаю: сегодня я закрываю лавку пораньше. Тэссай и я собираемся поработать вечером. **Ичиго Куросаки:** — Да мы и не со",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.030"
         },
         {
           "at": "0023-04-02T20:38:23",
@@ -36643,11 +36643,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.034"
+        },
+        {
+          "at": "0023-04-02T21:02:23",
+          "excerpt": "зял рисунок и повернул к себе. Он аккуратно отделил чистый край листа, на котором не было никаких пометок. **Кисукэ Урахара:** — Согласен, гипотеза объясняет многое. Однако сходство болезней, смерти и некромантии — не обязательно три независимых свидетельства.",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.035"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.034",
+          "seen": "s35.text.035",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -36658,7 +36665,7 @@
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s35.text.034"
+        "s35.text.035"
       ]
     },
     "utsuro": {
@@ -37960,5 +37967,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3739
+  "source_turns_indexed": 3740
 }
