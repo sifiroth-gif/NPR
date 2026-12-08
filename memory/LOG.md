@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.040: Орихимэ Иноуэ (`npc/orihime`), Ичиго Куросаки (`npc/ichigo`)
 - s35.text.039: Орихимэ Иноуэ (`npc/orihime`), Кагэцу Арата (`npc/arata`)
 - s35.text.038: Орихимэ Иноуэ (`npc/orihime`)
 - s35.text.037: Орихимэ Иноуэ (`npc/orihime`), Кисукэ Урахара (`npc/urahara`), Ичиго Куросаки (`npc/ichigo`)
@@ -52,4 +53,3 @@
 - s34.text.094: Лиза Ядомару (`npc/lisa_yadomaru`), вещь `katori_sazanami`, поправки игрока: 1
 - s34.text.093: поправки игрока: 1
 - s34.text.089: Кисукэ Урахара (`npc/urahara`)
-- s34.text.088: Кисукэ Урахара (`npc/urahara`), поправки игрока: 1

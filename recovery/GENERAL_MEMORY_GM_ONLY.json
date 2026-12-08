@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.039",
+  "cursor": "s35.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 233,
+      "mention_count": 234,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T21:22:23",
-          "excerpt": "ут все такое странное. **Ичиго Куросаки:** — Странное? Да у нас здесь самое скучное место на свете. **Кагэцу Арата:** — И слава всем богам, которые к этому причастны. Ичиго достал телефон и позвонил Орихимэ. Та оказалась в магазине неподалёку и попросила встре",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.037"
         },
         {
           "at": "0023-04-02T21:27:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.039"
+        },
+        {
+          "at": "0023-04-02T21:45:23",
+          "excerpt": "оса распадался на тонкие светлые кружки, пронизанные правильными отверстиями. Он бросил их в миску с водой. **Кагэцу Арата:** — Орихимэ, где у тебя соевый соус? **Орихимэ Иноуэ:** — В верхнем шкафчике! Справа! Она вытерла уголок глаза тыльной стороной ладони и",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.040"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.039",
+          "seen": "s35.text.040",
           "state": "В обычном гигае, готовит ужин на кухне Орихимэ; услышал намерение Шики возможно извлечь девятого после отдыха.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.039"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -4329,7 +4328,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.039",
+          "seen": "s35.text.040",
           "state": "Сопровождает Арату и Шики, встретил Орихимэ у магазина, подхватил её пакет."
         },
         {
@@ -4338,7 +4337,8 @@
       ],
       "sources": [
         "recovery/cast/ichigo.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.040"
       ]
     },
     "ii_observer_s32": {
@@ -9643,7 +9643,7 @@
       "id": "orihime",
       "kind": "npc",
       "label": "Орихимэ Иноуэ",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -9651,13 +9651,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T21:22:23",
-          "excerpt": "ми. В руках она несла два пакета, из одного торчали зелёные листья лука. Увидев Арату, женщина широко улыбнулась. **Орихимэ Иноуэ:** — Арата-сан! Как давно мы не виделись! Она подбежала ближе. Один из пакетов опасно накренился, и Ичиго успел подхватить его сни",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.037"
         },
         {
           "at": "0023-04-02T21:27:23",
@@ -9672,11 +9665,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.039"
+        },
+        {
+          "at": "0023-04-02T21:45:23",
+          "excerpt": "и, разжались. Она поставила их на пол и поправила один из них, хотя оба уже стояли совершенно ровно. **Орихимэ Иноуэ:** — Простите. Я не знала, что это требует вашей жизни. Ичиго появился в дверном проёме кухни. Он посмотрел на Орихимэ и негромко произнёс её и",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.040"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.039",
+          "seen": "s35.text.040",
           "state": "Встретила Арату, Ичиго и Шики возле магазина с покупками."
         },
         {
@@ -9686,7 +9686,7 @@
       "sources": [
         "recovery/cast/orihime.json",
         "recovery/HOT.json",
-        "s35.text.039"
+        "s35.text.040"
       ]
     },
     "orochimaru": {
@@ -11308,6 +11308,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s35.text.040",
         "s35.text.039"
       ]
     },
@@ -36740,7 +36741,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.039",
+          "seen": "s35.text.040",
           "state": "Остался в своей лавке, попросил Арату позже поговорить наедине.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -38052,5 +38053,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3744
+  "source_turns_indexed": 3745
 }
