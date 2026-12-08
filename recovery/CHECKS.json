@@ -1,24 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s35.text.118",
+ "cursor": "s35.text.119",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s35.text.116",
-   "kind": "cognition",
-   "text": "arata: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s35.text.115"
-  },
-  {
-   "turn": "s35.text.116",
-   "kind": "cognition",
-   "text": "tessai: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s35.text.116",
-   "kind": "read",
-   "text": "«Тэссай Цукабиси» вернулся в сцену, а его страница `npc/tessay_tsukabisi` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/tessay_tsukabisi.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
-  },
   {
    "turn": "s35.text.118",
    "kind": "cognition",
@@ -31,7 +15,22 @@
    "text": "tessay_tsukabisi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
-   "turn": "s35.text.118",
+   "turn": "s35.text.119",
+   "kind": "cognition",
+   "text": "kumoi_entetsu: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s35.text.119",
+   "kind": "things",
+   "text": "sumi: неверная структура now"
+  },
+  {
+   "turn": "s35.text.119",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты memory/npc/kumoi_entetsu.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s35.text.119",
    "kind": "plot",
    "text": "У сквозного сюжета нет активной главы: открой следующую главу с концовками и пределом."
   }
