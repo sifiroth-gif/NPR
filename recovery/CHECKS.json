@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s35.text.111",
+ "cursor": "s35.text.112",
  "fold_errors": [],
  "checks": [
   {
@@ -15,12 +15,6 @@
   },
   {
    "turn": "s35.text.111",
-   "kind": "cognition",
-   "text": "hell_tenth: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s35.text.106"
-  },
-  {
-   "turn": "s35.text.111",
    "kind": "horror",
    "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (hell_tenth). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
   },
@@ -30,9 +24,20 @@
    "text": "Переход состояния (передача/утрата предмета): проверь, что изменённый факт, его источник и отсутствие прежнего состояния внесены в структурную дельту."
   },
   {
-   "turn": "s35.text.111",
+   "turn": "s35.text.112",
+   "kind": "cognition",
+   "text": "hell_tenth: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s35.text.106"
+  },
+  {
+   "turn": "s35.text.112",
+   "kind": "horror",
+   "text": "4 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (hell_tenth). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
+  },
+  {
+   "turn": "s35.text.112",
    "kind": "will",
-   "text": "«Фуруоки Отогава» появляется уже 6 раз, а воли у него нет: задай d.cast.hell_tenth.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«Фуруоки Отогава» появляется уже 7 раз, а воли у него нет: задай d.cast.hell_tenth.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
