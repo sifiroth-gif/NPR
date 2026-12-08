@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.035",
+  "cursor": "s35.text.036",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 229,
+      "mention_count": 230,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T20:49:23",
-          "excerpt": "анкай. А что было в темном месте и вообще оно было? Арата перестал вращать карандаш между пальцами. **Кагэцу Арата:** — Было. Мукэн. Ичиго поднял глаза от чашки. Урахара тоже повернулся к капитану. По выражению их лиц было видно, что обоим это название знакомо",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.033"
         },
         {
           "at": "0023-04-02T20:55:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.035"
+        },
+        {
+          "at": "0023-04-02T21:06:23",
+          "excerpt": "ыми для Карин. Он придвинул к нему свободную подставку, чтобы тяжёлые тома не оказались возле разлитого чая. **Кагэцу Арата:** — Знаешь, Шики, мне кажется, Дзанму тоже было важно услышать именно это. По знакомому каналу отозвался негромкий голос, не сопровожда",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.036"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.035",
+          "seen": "s35.text.036",
           "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -523,8 +523,7 @@
       ],
       "sources": [
         "recovery/cast/arata.json",
-        "recovery/HOT.json",
-        "s35.text.035"
+        "recovery/HOT.json"
       ]
     },
     "archive_custodian": {
@@ -1700,7 +1699,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 97,
+      "mention_count": 98,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1708,13 +1707,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-04-02T20:43:23",
-          "excerpt": "я капитана. **Кагэцу Арата:** — Кагэно не помнил этого прошлого. Позднее я узнал имя Сёкон, а совсем недавно — Дзанму-но-Гайо. Но это не три сменивших друг друга существа. Всё, что мы пережили вместе, осталось частью нас. Арата перевернул лист чистой стороной ",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.032"
         },
         {
           "at": "0023-04-02T20:49:23",
@@ -1729,21 +1721,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.035"
+        },
+        {
+          "at": "0023-04-02T21:06:23",
+          "excerpt": "нно это. По знакомому каналу отозвался негромкий голос, не сопровождавшийся никаким внешним проявлением силы. **Дзанму-но-Гайо:** — Разумеется. Иначе мне пришлось бы признать, что родство — весьма скучная форма наследственной несвободы. Урахара разорвал исписа",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.036"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.035",
-          "state": "В единой духовной системе Араты, без внешней материализации; заговорил через знакомый канал Шики и Араты."
+          "seen": "s35.text.036",
+          "state": "Не материализован; ответил Шики и Арате по прежнему каналу."
         },
         {
-          "state": "В единой духовной системе Араты, без внешней материализации; заговорил через знакомый канал Шики и Араты."
+          "state": "Не материализован; ответил Шики и Арате по прежнему каналу."
         }
       ],
       "sources": [
         "recovery/cast/dzanmu.json",
         "recovery/HOT.json",
-        "s35.text.035"
+        "s35.text.036"
       ]
     },
     "dzyun": {
@@ -4305,7 +4304,7 @@
       "id": "ichigo",
       "kind": "npc",
       "label": "Ичиго Куросаки",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0023-04-02T16:27:23",
@@ -4313,13 +4312,6 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
-        },
-        {
-          "at": "0023-04-02T20:43:23",
-          "excerpt": "но не Дзанму. Ичиго поднял голову. Он явно узнал предмет разговора и придвинул к себе рисунок Араты. **Ичиго Куросаки:** — Это ведь та история, которую ты рассказывал тогда за ужином? Про меч, существовавший ещё до асаути? **Кагэцу Арата:** — Именно. Урахара п",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.032"
         },
         {
           "at": "0023-04-02T20:55:23",
@@ -4334,11 +4326,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.035"
+        },
+        {
+          "at": "0023-04-02T21:06:23",
+          "excerpt": "чаю. Из всех прозвучавших за последние минуты объяснений именно это заставило его надолго замолчать. **Ичиго Куросаки:** — Тогда извини. Неудачно спросил. Он потёр затылок. На его лице проступило смущение, которое он попытался скрыть, потянувшись к чашке. **Ич",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.036"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.035",
+          "seen": "s35.text.036",
           "state": "В собственном живом теле в лавке Урахары; пришёл по договорённости с Аратой."
         },
         {
@@ -4348,7 +4347,7 @@
       "sources": [
         "recovery/cast/ichigo.json",
         "recovery/HOT.json",
-        "s35.text.035"
+        "s35.text.036"
       ]
     },
     "ii_observer_s32": {
@@ -14511,14 +14510,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.035",
+        "s35.text.036",
         "s35.text.028",
         "s35.text.029",
         "s35.text.030",
         "s35.text.031",
         "s35.text.032",
         "s35.text.033",
-        "s35.text.034"
+        "s35.text.034",
+        "s35.text.035"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -36621,7 +36621,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36629,13 +36629,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T20:38:23",
-          "excerpt": "Урахары исчезла рассеянная улыбка. Он внимательно следил за тем, как Арата объясняет связь клинка с хозяином. **Кисукэ Урахара:** — Асаути изначально создаются из множества душ синигами. Поэтому они способны принимать индивидуальный отпечаток. Не стоит предста",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.031"
         },
         {
           "at": "0023-04-02T20:55:23",
@@ -36650,11 +36643,18 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.035"
+        },
+        {
+          "at": "0023-04-02T21:06:23",
+          "excerpt": "того я должен был стать другим человеком. Урахара опустил глаза. Бумага под его ладонью тихо хрустнула. **Кисукэ Урахара:** — Некоторые из этих разговоров следовало начать значительно раньше. **Ичиго Куросаки:** — Уж от вас-то я это особенно рад слышать. Тэсса",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.036"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.035",
+          "seen": "s35.text.036",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -36665,7 +36665,7 @@
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s35.text.035"
+        "s35.text.036"
       ]
     },
     "utsuro": {
@@ -37967,5 +37967,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3740
+  "source_turns_indexed": 3741
 }

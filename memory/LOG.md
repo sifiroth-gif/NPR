@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.036: Ичиго Куросаки (`npc/ichigo`), Кисукэ Урахара (`npc/urahara`), Дзанму-но-Гайо (`npc/dzanmu`)
 - s35.text.035: Дзанму-но-Гайо (`npc/dzanmu`), Кагэцу Арата (`npc/arata`), Ичиго Куросаки (`npc/ichigo`), Кисукэ Урахара (`npc/urahara`)
 - s35.text.034: Кисукэ Урахара (`npc/urahara`), Ичиго Куросаки (`npc/ichigo`)
 - s35.text.033: Ичиго Куросаки (`npc/ichigo`)
@@ -52,4 +53,3 @@
 - s34.text.087: Бацуунсай Катори (`npc/hell_captain_08`), Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
 - s34.text.086: Бацуунсай Катори (`npc/hell_captain_08`), Кисукэ Урахара (`npc/urahara`)
 - s34.text.085: Бацуунсай Катори (`npc/hell_captain_08`), Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
-- s34.text.084: Бацуунсай Катори (`npc/hell_captain_08`), Кисукэ Урахара (`npc/urahara`), поправки игрока: 1
