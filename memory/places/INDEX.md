@@ -260,6 +260,7 @@
 - Кусагакуре, западное медицинское отделение · `places/kusagakure-zapadnoe-meditsinskoe-otdelenie` · 2 ход(ов), s11–s11
 - Мьёбоку, дом Фукасаку и Симы · `places/meboku-dom-fukasaku-i-simy` · 2 ход(ов), s16–s16
 - Мьёбокудзан, тренировочная площадка · `places/mebokudzan-trenirovochnaya-ploshchadka` · 2 ход(ов), s22–s22
+- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 2 ход(ов), s35–s35
 - Рьючидо, Галерея переменчивого камня · `places/ryuchido-galereya-peremenchivogo-kamnya` · 2 ход(ов), s10–s10
 - Рьючидо, логово Манды · `places/ryuchido-logovo-mandy` · 2 ход(ов), s29–s29
 - Рьючидо, внешние врата · `places/ryuchido-vneshnie-vrata` · 2 ход(ов), s10–s10
@@ -397,7 +398,6 @@
 - Медицинский читальный зал · `places/meditsinskiy-chitalnyy-zal` · 1 ход(ов), s01–s01
 - Медицинский тренировочный зал · `places/meditsinskiy-trenirovochnyy-zal` · 1 ход(ов), s01–s01
 - Медицинский учебный кабинет · `places/meditsinskiy-uchebnyy-kabinet` · 1 ход(ов), s01–s01
-- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 1 ход(ов), s35–s35
 - Неизвестное подземное сооружение, Диагностический шлюз Седьмой палаты · `places/neizvestnoe-podzemnoe-sooruzhenie-diagnosticheskiy-shlyuz-se` · 1 ход(ов), s03–s03
 - Неизвестное подземное сооружение, Внешний приёмный предел · `places/neizvestnoe-podzemnoe-sooruzhenie-vneshniy-priemnyy-predel` · 1 ход(ов), s03–s03
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08

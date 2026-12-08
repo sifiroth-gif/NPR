@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.003",
+  "cursor": "s35.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 197,
+      "mention_count": 198,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T15:38:23",
-          "excerpt": "раз улыбка не была той сдержанной любезностью, которую капитан сохранял при исполнении обязанностей. **Кагэцу Арата:** — Ха! Нет, до такого издевательства я ещё не додумался. Хотя выглядело бы забавно. Он отодвинул от края стола чернильницу, едва не задев её л",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.001"
         },
         {
           "at": "0023-04-02T15:48:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.003"
+        },
+        {
+          "at": "0023-04-02T16:01:23",
+          "excerpt": "ion> ### Каракура. Магазин Урахары **Мугами Шики:** — Хорошо. У меня видимо будет много влпросов. **Кагэцу Арата:** — Задавай. Правда, я и сам иногда не понимаю, зачем они изобретают некоторые вещи. Урахара снял с верхнего ящика лист с перечнем материалов, вло",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.004"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.003",
-          "state": "В обычном гигае в магазине Урахары, готов к прогулке.",
+          "seen": "s35.text.004",
+          "state": "В обычном гигае, с Шики у перекрёстка Каракуры.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В обычном гигае в магазине Урахары, готов к прогулке.",
+          "state": "В обычном гигае, с Шики у перекрёстка Каракуры.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.003"
+        "s35.text.004"
       ]
     },
     "archive_custodian": {
@@ -1250,23 +1250,6 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
-      ]
-    },
-    "clock:gigai_reserve_check": {
-      "aliases": [
-        "clock:gigai reserve check",
-        "gigai reserve check",
-        "gigai_reserve_check"
-      ],
-      "facts": [],
-      "id": "clock:gigai_reserve_check",
-      "kind": "clock",
-      "label": "gigai reserve check",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s35.text.003"
       ]
     },
     "clock:tika_chakra_maturation": {
@@ -17288,6 +17271,25 @@
       "projections": [],
       "sources": [
         "s06.text.001"
+      ]
+    },
+    "place:59adf292c73691c2": {
+      "aliases": [
+        "place:59adf292c73691c2",
+        "Мир живых, Каракура, улица у магазина Урахары",
+        "Мир живых",
+        "Каракура",
+        "улица у магазина Урахары"
+      ],
+      "facts": [],
+      "id": "place:59adf292c73691c2",
+      "kind": "place",
+      "label": "Мир живых, Каракура, улица у магазина Урахары",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.004"
       ]
     },
     "place:5a2dd10807031b34": {
@@ -36352,7 +36354,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -36360,13 +36362,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-02T10:32:23",
-          "excerpt": "ереселении Тики, после чего убрал обе страницы. Его помощник уже стоял возле ящика, ожидая распоряжений. **Кисукэ Урахара:** — А я загляну в Четвёртый. Хочу сравнить состояние обоих пациентов после воплощения. Он забрал трость и поправил полосатую панаму. Сотр",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.088"
         },
         {
           "at": "0023-04-02T10:33:23",
@@ -36381,22 +36376,29 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.003"
+        },
+        {
+          "at": "0023-04-02T16:01:23",
+          "excerpt": "верхнего ящика лист с перечнем материалов, вложил его в конверт и написал на обороте несколько слов. **Кисукэ Урахара:** — Две пригодные заготовки у меня уже есть. Остальные изготовим. Заказ на недостающие материалы подготовлен. Он отделил от общей стопки папк",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.003",
-          "state": "В магазине Каракуры, проверяет перечень материалов для особых гигаев; часть материалов нужно заказать.",
+          "seen": "s35.text.004",
+          "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
         {
-          "state": "В магазине Каракуры, проверяет перечень материалов для особых гигаев; часть материалов нужно заказать."
+          "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен."
         }
       ],
       "sources": [
         "recovery/cast/urahara.json",
         "recovery/HOT.json",
-        "s35.text.003"
+        "s35.text.004"
       ]
     },
     "utsuro": {
@@ -37698,5 +37700,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3708
+  "source_turns_indexed": 3709
 }
