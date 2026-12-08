@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.011",
+  "cursor": "s35.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 205,
+      "mention_count": 206,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:16:23",
-          "excerpt": "подзывает хозяйку. Та достаёт из кармана фартука маленький блокнот и привычным движением щёлкает ручкой. **Кагэцу Арата:** — Карри с говядиной. Самое острое, пожалуйста. **Хозяйка:** — Самое? У нас сегодня перец особенно злой. **Кагэцу Арата:** — Прекрасно. Он",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.009"
         },
         {
           "at": "0023-04-02T16:24:23",
@@ -505,26 +498,33 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.011"
+        },
+        {
+          "at": "0023-04-02T16:29:23",
+          "excerpt": "л глаза от тарелки. Несколько секунд на его лице сохранялось недоумение, потом он понял, о чём речь. **Кагэцу Арата:** — Имя такое. Не титул. Хотя ей, думаю, понравилось бы это недоразумение. Он отодвинул пустую тарелку на несколько сантиметров и взял стакан. ",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.012"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.011",
-          "state": "В гигае, обедает с Шики; отправил Ичиго сообщение о встрече.",
+          "seen": "s35.text.012",
+          "state": "В гигае, закончил карри; переписывается с Ичиго о возможной встрече.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         },
         {
           "role": "Капитан Тринадцатого отряда",
-          "state": "В гигае, обедает с Шики; отправил Ичиго сообщение о встрече.",
+          "state": "В гигае, закончил карри; переписывается с Ичиго о возможной встрече.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
         }
       ],
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.011"
+        "s35.text.012"
       ]
     },
     "archive_custodian": {
@@ -9961,10 +9961,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.011",
+        "s35.text.012",
         "s35.text.008",
         "s35.text.009",
-        "s35.text.010"
+        "s35.text.010",
+        "s35.text.011"
       ]
     },
     "place:00ee3514ad44633b": {
@@ -37742,5 +37743,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3716
+  "source_turns_indexed": 3717
 }
