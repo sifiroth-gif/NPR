@@ -1,86 +1,83 @@
 {
   "schema": "npr-shiki-next-session-events/1",
-  "access": "GM_ONLY. Preparation only, no compulsory outcome.",
-  "prepared_real_at": "2026-12-06",
-  "closed_session": 31,
-  "next_session": 32,
-  "cursor": "s31.text.056",
-  "at": "0023-03-30T01:03:20",
+  "access": "GM_ONLY. Preparation only; no played outcome or advancement.",
+  "prepared_real_at": "2026-12-08",
+  "closed_session": 35,
+  "next_session": 36,
+  "cursor": "s35.text.119",
+  "at": "0023-04-05T00:35:23",
   "sources": [
+    "archive/session-035-chronicle.md#s35.text.082–090",
+    "archive/session-035-chronicle.md#s35.text.105–119",
+    "recovery/TURN.json",
     "recovery/NEXT.json",
-    "archive/session-031-chronicle.md",
-    "story/hell-crossover/ENTRY.md",
     "story/hell-crossover/CAST_GM_ONLY.md",
-    "Bleach-RPG-:game-state/accepted/III_S42_CLEAN.md#L317-L484",
-    "Bleach-RPG-:game-state/accepted/III_S44_CLEAN.md#L1886-L1968",
-    "Bleach-RPG-:game-state/accepted/III_S46_CLEAN.md#L461-L519"
+    "player OOC 2026-12-08"
   ],
   "binding": [
-    "No game action on handoff. Shiki remains in boundary chamber, dinner invitation unanswered; sword transfer not played. Preserve time, resources, pending news and clocks; read NEXT after close.",
-    "Existing Hell chapter continues; do not reopen old investigations or force the next encounter. Twelve marked souls remain after S31.055; no new result in this preparation.",
-    "Use expanded ENTRY S32+ source-grounded lore. Player owns Shiki only; Arata and all other NPCs act independently. Do not copy secret past into Shiki knowledge."
+    "Состояние на s35.text.119 неизменно. 10 из 15 душ освобождены, пять остались; прежняя аварийная глава закончена, рабочий адрес отсечён. Не открывать её повторно и не отменять результат.",
+    "Кумои и Отогава договороспособны; не менять уже сыгранные решения. Шики управляется только игроком. Занятия и лекции фоном. Не назначать Шики чужие обязанности; наблюдаемое доступно по реальному каналу.",
+    "Эти события — причинная подготовка, не произошедшие факты. До первого игрового хода сверить новый NEXT, актуальный реестр душ, способности и источник соответствующей личности. Задать конкретные действия и сроки в d.plot/d.clocks до прозы; не вводить повторную преграду после успеха."
   ],
   "events": [
     {
-      "id": "s32.bleach_lived_world",
-      "kind": "side",
-      "parent": "ch30_hell_crossover",
+      "id": "s36_hell_remaining",
+      "kind": "chapter",
       "status": "candidate",
-      "trigger": "Shiki accepts dinner or otherwise enters an ordinary social/service setting with a genuine link to Bleach history.",
-      "question": "What relationship or consequence of earlier Bleach events becomes concrete in Shiki's current visit?",
+      "trigger": "Первая игровая сцена S36; параллельно существующим независимым делам. Пять ещё не освобождённых душ остаются в своих условиях; активировать лишь по конкретному источнику/маршруту.",
+      "question": "Что произойдёт с оставшимися связями, когда интересы их носителей, стражей и внешнего мира перестанут совпадать?",
       "endings": [
-        "A meaningful encounter, choice or exchange changes a relationship or supplies a genuine piece of local history.",
-        "Independent duty or conflict interrupts the encounter with a concrete consequence.",
-        "Shiki declines or leaves; the local life proceeds without him."
+        "Оставшиеся связи освобождены или нейтрализованы доступными способами; конкретные последствия показаны.",
+        "Часть носителей выбирает иной путь или отказывается; достигнутая стабилизация сохраняется, судьбы определены отдельно.",
+        "Шики прекращает участие; доступные сторонам действия завершают либо ограничивают текущий этап без возврата к уже решённой аварии."
       ],
       "limit": {
-        "scenes": 3
+        "scenes": 8
       },
       "notes": [
-        "Choose a source-grounded connection, not a parade of cameos. Avoid exposition dumps. Do not name a second restaurant without source."
+        "Не воспроизводить серию интервью с капитанами. До встречи с каждым выбрать конкретное независимое занятие, реальную ставку и его способ действия; договор может состояться быстро, в том числе по его инициативе. Если мотивирует конфликт — действовать, а не проговаривать угрозу.",
+        "Содержательный поворот меняет существующую возможность или отношение, а не добавляет справку; минимум одна самостоятельная причинная коллизия в развиваемой линии, без квоты на кровь или случайную катастрофу. Не скрывать видимое Сангэнганом."
       ]
     },
     {
-      "id": "s32.ukitake_return",
+      "id": "s36_kumoi_choice",
       "kind": "side",
-      "parent": "ch30_hell_crossover",
       "status": "candidate",
-      "trigger": "Ukitake's already recorded intention to seek a role after recovery reaches a relevant decision or accessible consequence.",
-      "question": "How do XIII and Ukitake reconcile the return of a former captain with current command and obligations?",
+      "trigger": "Кумои завершает собственную встречу с Кэнсэем перед отъездом, по его решению s35.text.119; он не ждёт приглашения Шики.",
+      "question": "Как бывший хозяин кузниц распорядится тем, что оставляет здесь, когда уже выбрал другую жизнь?",
       "endings": [
-        "A defined role accepted by relevant actors, with boundaries and consequences.",
-        "A proposal is refused or deferred for a concrete reason, with a real independent decision.",
-        "Shiki does not participate; the competent actors settle or continue it independently."
+        "Кумои сам выполняет прощальное действие в отношении Тэцумаку/Кэнсэя, сохраняя решение об отъезде.",
+        "Кэнсэй принимает самостоятельное решение о хранении, не присваивая меч; Кумои выбирает собственный ответ.",
+        "Шики не присутствует; встреча происходит сама, исход доставляется при доступном контакте."
       ],
       "limit": {
-        "scenes": 3
+        "scenes": 2
       },
       "notes": [
-        "No automatic restoration of captaincy. Rukia and Arata have agency; check existing NPC plans and later played facts before resolving."
+        "Действие через ремесло, отношение к мечу или конкретную личную ответственность, не повтор объяснения Страны Железа. Не вынуждать Кумои отказаться от согласия ради поворота."
       ]
     },
     {
-      "id": "s32.hell_next_resolution",
+      "id": "s36_otogawa_memory",
       "kind": "side",
-      "parent": "ch30_hell_crossover",
       "status": "candidate",
-      "trigger": "Existing Hell clock or an independent actor produces a real opening after the completed Yamamoto cycle; Shiki may also choose to pursue it.",
-      "question": "Can the existing arrangement reduce the crisis further without sacrificing the freedom of choice of those involved or repeating resolved procedures?",
+      "trigger": "Хицугая приступает к уже обещанной проверке документов X отряда (s35.text.117), Отогава располагает своими сохранёнными оттисками и мечом.",
+      "question": "Что Отогава делает со своим прошлым, когда возможность проверить память наконец реальна?",
       "endings": [
-        "Another material reduction or stable result with demonstrable price and impact.",
-        "A refusal or failed attempt produces a definite changed situation and an alternative for the responsible actors.",
-        "Shiki chooses another course; existing parties act within their own capabilities."
+        "Отогава получает доступное свидетельство и сам совершает поступок, меняющий его отношение к сохранённым именам.",
+        "Свидетельства ограничены или расходятся; Отогава выбирает, как жить с этим, без новой бесконечной архивной цепочки.",
+        "Шики не участвует; Отогава и Хицугая самостоятельно доводят дело до определённого результата."
       ],
       "limit": {
-        "scenes": 4
+        "scenes": 2
       },
       "notes": [
-        "Do not manufacture a new mystery or repeat a full extraction procedure beat for beat. Do not advance Shiki's clock or spend resources in preparation."
+        "Не выдумывать содержание документов, если первоисточник уже устанавливает его. При отсутствии установленного факта определить до сцены причинно правдоподобный результат, зафиксировать закрыто; после доступа показать сразу. Возможна позитивная неожиданность, не обязательна трагедия."
       ]
     }
   ],
   "carry_next": [
-    "Prior S30 plan is historical; existing active plot and played closures remain authoritative in state.",
-    "No new Naruto NPC in Bleach without a played return. Original Bleach save remains unchanged."
+    "Не раскрывать подготовку игроку. Не проводить новое игровое действие при закрытии сессии.",
+    "После закрытия сверить NEXT.next_id; запустить главу OOC согласно KEEPER, если закрытый Narrative Engine ещё не заменён новым закреплённым замыслом."
   ]
 }
