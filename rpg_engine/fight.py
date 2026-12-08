@@ -493,6 +493,34 @@ def _new(roll, turn_id):
     return here is None or cut is None or here >= cut
 
 
+def world_outcome(roll, value):
+    """Non-combat uncertainty: explicit disjoint d20 intervals, independent of combat power."""
+    choices = roll.get("choices")
+    if set(roll) - {"kind", "what", "basis", "choices", "value", "result"}:
+        raise ValueError("world: не смешивать с боевой проверкой")
+    if not all(isinstance(roll.get(k), str) and roll[k].strip() for k in ("what", "basis")):
+        raise ValueError("world: what и basis обязательны")
+    if not isinstance(choices, list) or not 2 <= len(choices) <= 5:
+        raise ValueError("world: от двух до пяти допустимых исходов")
+    previous, seen, selected = 0, set(), None
+    if type(value) is not int or not 1 <= value <= 20:
+        raise ValueError("world: требуется d20")
+    for choice in choices:
+        if not isinstance(choice, dict) or set(choice) != {"id", "to"}:
+            raise ValueError("world: исход задаётся id и верхней границей to")
+        key, upper = choice["id"], choice["to"]
+        if (not isinstance(key, str) or not key.strip() or key in seen
+                or type(upper) is not int or not previous < upper <= 20):
+            raise ValueError("world: уникальные id и возрастающие границы 1..20")
+        if previous < value <= upper:
+            selected = key
+        previous = upper
+        seen.add(key)
+    if previous != 20:
+        raise ValueError("world: последний интервал должен заканчиваться на 20")
+    return selected
+
+
 def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
     rolls = list(delta.get("rolls") or []) + list(((delta.get("fight") or {}) if isinstance(delta.get("fight"), dict) else {}).get("rolls") or [])
     active = (hot.get("_fight") or {}).get("active")
@@ -501,6 +529,22 @@ def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
         if not isinstance(roll, dict):
             continue
         label = f"Бросок «{roll.get('what', index + 1)}»"
+        if roll.get("kind") == "world":
+            if index >= len(pool):
+                _note(notes, turn_id, f"{label}: world — нет следующей кости.")
+                continue
+            value = pool[index]
+            try:
+                expected = world_outcome(roll, value)
+            except ValueError as exc:
+                _note(notes, turn_id, f"{label}: {exc}")
+                continue
+            if type(roll.get("value")) is not int or roll["value"] != value:
+                _note(notes, turn_id, f"{label}: world — ожидалась кость {value} (dice[{index}]).")
+            if roll.get("result") != expected:
+                _note(notes, turn_id, f"{label}: world — исход {expected}, не {roll.get('result')}.")
+            # Не засчитывается как атака или успешное боевое вмешательство.
+            continue
         if not _new(roll, turn_id):
             if _legacy_roll(hot, roll, index, label, turn_id, pool, legacy, notes, active):
                 done.append(roll)
