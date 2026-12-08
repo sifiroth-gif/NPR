@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.049",
+  "cursor": "s35.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6180,7 +6180,7 @@
       "id": "kiri_guest_visitor",
       "kind": "npc",
       "label": "Неизвестный",
-      "mention_count": 174,
+      "mention_count": 175,
       "mentions": [
         {
           "at": "0001-07-01T14:13:00",
@@ -6188,13 +6188,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.005"
-        },
-        {
-          "at": "0023-04-01T21:13:55",
-          "excerpt": "Шики напомнил ему о чём-то давно утратившем значение. Затем провёл большим пальцем по истёртой гарде. **Неизвестный капитан:** — Кинроку Идзухара. Третий отряд. Он произнёс название отряда с неожиданной торжественностью. Выпрямился, поправил остатки капитанско",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.031"
         },
         {
           "at": "0023-04-02T09:11:08",
@@ -6209,6 +6202,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.060"
+        },
+        {
+          "at": "0023-04-03T04:17:23",
+          "excerpt": "мательно осматривал только что выкованный клинок. Один из узников уронил щипцы. Мужчина резко обернулся. **Неизвестный капитан:** — Отойди. Руки покажи. Он осмотрел повреждённые пальцы узника, отобрал у него заготовку и указал на скамью. Страж рядом с печью не",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.050"
         }
       ],
       "projections": [
@@ -6836,6 +6836,47 @@
       ],
       "sources": [
         "recovery/cast/koyuki.json"
+      ]
+    },
+    "kumoi_entetsu": {
+      "aliases": [
+        "kumoi entetsu",
+        "Энтэцу Кумои"
+      ],
+      "facts": [],
+      "id": "kumoi_entetsu",
+      "kind": "npc",
+      "label": "Энтэцу Кумои",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0023-04-03T04:17:23",
+          "excerpt": "проход, который мне так и не удалось открыть. В кузнице прекратились удары молотов. **Неизвестный капитан:** — Энтэцу Кумои. Девятый отряд. Кто тебя прислал? За его спиной один из стражей осторожно положил щипцы на каменный пол. Остальные замерли возле горнов.",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.050"
+        }
+      ],
+      "projections": [
+        {
+          "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
+          "role": "Первый капитан IX отряда, девятая душа очереди.",
+          "seen": "s35.text.050",
+          "state": "У наковальни, меч в ножнах, насторожен.",
+          "voice": "Короткие прямые фразы, профессиональная требовательность, не терпит пустых обещаний.",
+          "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
+        },
+        {
+          "fears": "Утрата созданного порядка и повторная беспомощность в заключении.",
+          "role": "Первый капитан IX отряда, девятая душа очереди.",
+          "state": "У наковальни, меч в ножнах, насторожен.",
+          "wants": "Сохранить работоспособность кузниц и людей, добиться настоящего выхода из Ада, не отдать контроль незнакомцу."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kumoi_entetsu.json",
+        "recovery/HOT.json",
+        "s35.text.050"
       ]
     },
     "kurama": {
@@ -16264,8 +16305,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.049",
-        "s34.text.028"
+        "s34.text.028",
+        "s35.text.049"
       ]
     },
     "place:4dbb4e4fd981de2c": {
@@ -30732,6 +30773,24 @@
         "s01.text.120"
       ]
     },
+    "place:f5074b637c349c9d": {
+      "aliases": [
+        "place:f5074b637c349c9d",
+        "Ад, каменная впадина кузниц, девятая удерживающая связь",
+        "каменная впадина кузниц",
+        "девятая удерживающая связь"
+      ],
+      "facts": [],
+      "id": "place:f5074b637c349c9d",
+      "kind": "place",
+      "label": "Ад, каменная впадина кузниц, девятая удерживающая связь",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s35.text.050"
+      ]
+    },
     "place:f53b43cb0a107208": {
       "aliases": [
         "place:f53b43cb0a107208",
@@ -38095,5 +38154,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3754
+  "source_turns_indexed": 3755
 }
