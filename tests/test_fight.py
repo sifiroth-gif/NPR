@@ -25,6 +25,29 @@ def play(h, number, d, at="0006-10-01T07:12:00"):
 
 
 class FightTest(unittest.TestCase):
+    def test_world_roll_uses_next_die_and_exact_outcome(self):
+        h = state()
+        pool = fight.dice(h)
+        row = {"kind": "world", "what": "решение NPC", "basis": "два несовместимых обязательства",
+               "choices": [{"id": "a", "to": 7}, {"id": "b", "to": 20}],
+               "value": pool[0], "result": "a" if pool[0] <= 7 else "b"}
+        self.assertEqual(fight.world_outcome(row, 7), "a")
+        self.assertEqual(fight.world_outcome(row, 8), "b")
+        t = {"id": "s36.text.001", "at": "0006-10-01T07:12:00", "place": "двор"}
+        self.assertFalse([n for n in fight.apply(h, {"rolls": [row]}, t, pool)
+                          if "«решение NPC»" in n["text"]])
+        wrong = dict(row, result="b" if row["result"] == "a" else "a")
+        self.assertTrue(any("world — исход" in n["text"]
+                            for n in fight.apply(h, {"rolls": [wrong]}, t, pool)))
+        wrong = dict(row, value=pool[0] % 20 + 1)
+        self.assertTrue(any("world — ожидалась кость" in n["text"]
+                            for n in fight.apply(h, {"rolls": [wrong]}, t, pool)))
+        for bad in ([{"id": "a", "to": 10}, {"id": "b", "to": 19}],
+                    [{"id": "a", "to": 10}, {"id": "a", "to": 20}],
+                    [{"id": "a", "to": 20}, {"id": "b", "to": 20}]):
+            with self.assertRaises(ValueError):
+                fight.world_outcome(dict(row, choices=bad), 10)
+
     def test_dice_depend_only_on_folded_state(self):
         h = state()
         self.assertEqual(fight.dice(h), fight.dice(json.loads(json.dumps(h))))
