@@ -1,22 +1,23 @@
 {
   "current_focus": [
     "kumoi_entetsu",
+    "tessay_tsukabisi",
     "urahara",
     "place:4dac0b03d9b4f5da",
     "clock:kumoi_chakra_maturation",
     "kumoi_gigai_blank"
   ],
-  "cursor": "s35.text.061",
+  "cursor": "s35.text.063",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2350,
-  "index_entities": 1461,
-  "index_source_records": 3765,
-  "indexed_cursor": "s35.text.061",
+  "focus_bytes": 2688,
+  "index_entities": 1463,
+  "index_source_records": 3767,
+  "indexed_cursor": "s35.text.063",
   "kinds": {
-    "clock": 2,
+    "clock": 3,
     "entity": 2,
     "item": 60,
-    "npc": 356,
+    "npc": 357,
     "place": 1041
   },
   "missing_critical": [],
@@ -30,6 +31,12 @@
       "at_1": true,
       "at_5": true,
       "id": "clock:kumoi_chakra_maturation",
+      "kind": "clock"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "clock:kumoi_sword_handover_call",
       "kind": "clock"
     },
     {
@@ -484,9 +491,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
