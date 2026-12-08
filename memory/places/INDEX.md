@@ -25,9 +25,9 @@
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 30 ход(ов), s16–s17
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
 - Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 29 ход(ов), s25–s25
+- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 27 ход(ов), s35–s35
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
-- Мир живых, Каракура · `places/mir-zhivykh-karakura` · 25 ход(ов), s35–s35
 - Страна Молнии, Черепаший остров · `places/strana-molnii-cherepashiy-ostrov` · 25 ход(ов), s25–s26
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
 - Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 24 ход(ов), s27–s28
