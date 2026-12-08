@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s36.text.011: Тигири Сидзима (`npc/hell_captain_11`), Дандзиро Обана (`npc/hell_captain_12`), Ухин Дзэндзёдзи (`npc/hell_captain_13`), Сайдзо Сакахонэ (`npc/hell_captain_14`), Заэльаппоро Гранц (`npc/szayelaporro`), вещь `shijima_sword`, вещь `obana_sword`, вещь `zenjoji_sword`, вещь `sakahone_sword`, бой, поправки игрока: 2
 - s36.text.010: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.009: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.008: Тигири Сидзима (`npc/hell_captain_11`)
@@ -58,4 +59,3 @@
 - s35.text.073: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s35.text.072: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s35.text.071: Тика Сихоин (`npc/tika_shihoin`)
-- s35.text.070: Кучики Рукия (`npc/rukia`), Тика Сихоин (`npc/tika_shihoin`)
