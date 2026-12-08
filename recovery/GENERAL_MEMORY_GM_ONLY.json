@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.032",
+  "cursor": "s35.text.033",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 226,
+      "mention_count": 227,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T20:31:23",
-          "excerpt": "аглянешь. Я ей сказал, что ты в последнее время занят. Арата перестал помешивать чай и посмотрел на Ичиго. **Кагэцу Арата:** — Передай, что с удовольствием. Только в следующий раз готовлю я. **Ичиго Куросаки:** — Чего это? **Кагэцу Арата:** — Потому что я до с",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.030"
         },
         {
           "at": "0023-04-02T20:38:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.032"
+        },
+        {
+          "at": "0023-04-02T20:49:23",
+          "excerpt": "анкай. А что было в темном месте и вообще оно было? Арата перестал вращать карандаш между пальцами. **Кагэцу Арата:** — Было. Мукэн. Ичиго поднял глаза от чашки. Урахара тоже повернулся к капитану. По выражению их лиц было видно, что обоим это название знакомо",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.033"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.032",
+          "seen": "s35.text.033",
           "state": "В обычном гигае, вернулся с прогулки в лавку Урахары, встретил Ичиго, представил Шики.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -1699,7 +1699,7 @@
       "id": "dzanmu",
       "kind": "npc",
       "label": "Дзанму-но-Гайо",
-      "mention_count": 95,
+      "mention_count": 96,
       "mentions": [
         {
           "at": "0011-01-28T15:25:00",
@@ -1707,13 +1707,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.012"
-        },
-        {
-          "at": "0023-04-02T17:28:23",
-          "excerpt": "зическую оболочку сидеть на месте. Сангэнган позволял отчётливо различить обе структуры. В духовной форме Арата извлёк Дзанму-но-Гайо и осторожно коснулся торцом рукояти лба Хироси. На лбу умершего проступил светящийся знак. Цепь исчезла, тело постепенно утрат",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.022"
         },
         {
           "at": "0023-04-02T20:38:23",
@@ -1728,6 +1721,13 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.032"
+        },
+        {
+          "at": "0023-04-02T20:49:23",
+          "excerpt": "му: «Ты мой сон обо мне, смотрящий на меня. А я — твой, смотрящий на тебя». Именно там мы узнали истинное имя Дзанму-но-Гайо и обрели настоящий шикай. Урахара медленно развернул веер, однако на этот раз не стал скрывать за ним лицо. Ичиго отодвинул чашку, чтоб",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.033"
         }
       ],
       "projections": [
@@ -4332,7 +4332,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.032",
+          "seen": "s35.text.033",
           "state": "В собственном живом теле в лавке Урахары; пришёл по договорённости с Аратой."
         },
         {
@@ -4341,7 +4341,8 @@
       ],
       "sources": [
         "recovery/cast/ichigo.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s35.text.033"
       ]
     },
     "ii_observer_s32": {
@@ -14504,11 +14505,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.032",
+        "s35.text.033",
         "s35.text.028",
         "s35.text.029",
         "s35.text.030",
-        "s35.text.031"
+        "s35.text.031",
+        "s35.text.032"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -31950,7 +31952,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -31958,13 +31960,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0013-03-22T10:49:00",
-          "excerpt": "не смотрите почту? <caption>Пятница, 22 марта 1290 года · 10:47</caption> ### Конохагакуре. Кабинет Шестого Хокагэ **Мугами Шики:** — Хокагэ, вы не смотрите почту? Какаши замер. Затем медленно повернулся к своему столу, где между служебными бумагами лежала неб",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.057"
         },
         {
           "at": "0023-03-24T20:53:00",
@@ -31979,6 +31974,13 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.029"
+        },
+        {
+          "at": "0023-04-02T20:49:23",
+          "excerpt": "нашей подземной тюрьмы. Пространство, где почти невозможно определить расстояние. Темнота там настоящая. Шестого июля этого года я находился в Мукэне и пытался понять природу своего дзанпакто. Он подтянул к себе лист с двумя точками внутри круга. Карандашом об",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.033"
         }
       ],
       "projections": [],
@@ -36644,7 +36646,7 @@
       ],
       "projections": [
         {
-          "seen": "s35.text.032",
+          "seen": "s35.text.033",
           "state": "Остался в магазине; две пригодные особые заготовки, заказ недостающих материалов подготовлен.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
         },
@@ -37956,5 +37958,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3737
+  "source_turns_indexed": 3738
 }
