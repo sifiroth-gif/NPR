@@ -18,8 +18,8 @@
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 46 ход(ов), s09–s22
 - Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 44 ход(ов), s26–s27
 - Мир живых, Каракура · `places/mir-zhivykh-karakura` · 44 ход(ов), s35–s35
+- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 42 ход(ов), s28–s36
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
-- Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 41 ход(ов), s28–s36
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 40 ход(ов), s08–s26
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
