@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s35.text.012",
+  "cursor": "s35.text.013",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -476,7 +476,7 @@
       "id": "arata",
       "kind": "npc",
       "label": "Кагэцу Арата",
-      "mention_count": 206,
+      "mention_count": 207,
       "mentions": [
         {
           "at": "0023-03-24T08:36:00",
@@ -484,13 +484,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.005"
-        },
-        {
-          "at": "0023-04-02T16:24:23",
-          "excerpt": "ыло бы купить подержанный двигатель. Арата некоторое время прислушивался к их спору, затем усмехнулся. **Кагэцу Арата:** — Знаешь, в молодости я тоже не представлял, чем занимаются люди, которым не приходится сражаться. А оказывается, у них полно собственных б",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.010"
         },
         {
           "at": "0023-04-02T16:27:23",
@@ -505,12 +498,19 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.012"
+        },
+        {
+          "at": "0023-04-02T16:32:23",
+          "excerpt": "зяйка собирала посуду; тонкий звон фарфора несколько раз нарушил возникшую между собеседниками тишину. **Кагэцу Арата:** — Была. Двенадцать лет назад. И не первая. Он посмотрел в окно. По улице шёл мужчина с маленьким ребёнком на плечах. Мальчик держался за во",
+          "source": "archive/session-035-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s35.text.013"
         }
       ],
       "projections": [
         {
           "role": "Капитан Тринадцатого отряда",
-          "seen": "s35.text.012",
+          "seen": "s35.text.013",
           "state": "В гигае, закончил карри; переписывается с Ичиго о возможной встрече.",
           "voice": "Предметная, внимательная речь.",
           "wants": "Защитить внешние миры, сохранить людей и понять связь Дзанму с пришельцем."
@@ -524,7 +524,7 @@
       "sources": [
         "recovery/cast/arata.json",
         "recovery/HOT.json",
-        "s35.text.012"
+        "s35.text.013"
       ]
     },
     "archive_custodian": {
@@ -9961,11 +9961,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s35.text.012",
+        "s35.text.013",
         "s35.text.008",
         "s35.text.009",
         "s35.text.010",
-        "s35.text.011"
+        "s35.text.011",
+        "s35.text.012"
       ]
     },
     "place:00ee3514ad44633b": {
@@ -37743,5 +37744,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3717
+  "source_turns_indexed": 3718
 }
