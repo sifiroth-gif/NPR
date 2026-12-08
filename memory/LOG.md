@@ -2,7 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s35.text.106: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзюсиро Укитакэ (`npc/ukitake`), Носитель десятой связи (`npc/hell_tenth`)
+- s35.text.107: Фуруоки Отогава (`npc/hell_tenth`)
+- s35.text.106: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзюсиро Укитакэ (`npc/ukitake`), Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.105: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
 - s35.text.104: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 1
 - s35.text.103: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
@@ -60,4 +61,3 @@
 - s35.text.051: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s35.text.050: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s35.text.048: вещь `sumi_sword`, вещь `shiki_carried_gear_s35`
-- s35.text.047: Тика Сихоин (`npc/tika_shihoin`), вещь `shiki_civilian_outfit_s35`, вещь `shiki_new_outfit_first_s24`, вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`
