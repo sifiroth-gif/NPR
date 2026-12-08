@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s36.text.015: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Рин Нохара (`npc/rin_nohara`), план сюжета, поправки игрока: 3
 - s36.text.014: поправки игрока: 1
 - s36.text.013: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Дзанму-но-Гайо (`npc/dzanmu`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `arata_gifts_children_s36`, вещь `tika_study_books_s36`, поправки игрока: 1
 - s36.text.012: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), Дзанму-но-Гайо (`npc/dzanmu`), Кэнсэй Мугурума (`npc/kensei`), Исанэ Котэцу (`npc/isane`), Йоруичи Сихоин (`npc/yoruichi`), Сой Фон (`npc/soifon`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `shiki_civilian_outfit_s35`, вещь `sumi_sword`, вещь `tika_study_books_s36`, вещь `arata_gifts_children_s36`, вещь `bleach_guest_room_key`, поправки игрока: 2
@@ -58,4 +59,3 @@
 - s35.text.077: Тика Сихоин (`npc/tika_shihoin`)
 - s35.text.076: Тика Сихоин (`npc/tika_shihoin`)
 - s35.text.075: Тика Сихоин (`npc/tika_shihoin`)
-- s35.text.074: Тика Сихоин (`npc/tika_shihoin`), Принимающий служащий (`npc/prinimayushchiy_sluzhashchiy`)

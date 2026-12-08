@@ -10,13 +10,14 @@
     "tika_study_books_s36",
     "tika_throwing_weapons_s35"
   ],
-  "cursor": "s36.text.014",
+  "cursor": "s36.text.015",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3781,
-  "index_entities": 1484,
-  "index_source_records": 3833,
-  "indexed_cursor": "s36.text.014",
+  "focus_bytes": 4099,
+  "index_entities": 1487,
+  "index_source_records": 3834,
+  "indexed_cursor": "s36.text.015",
   "kinds": {
+    "canon": 3,
     "entity": 2,
     "item": 60,
     "npc": 367,
@@ -29,6 +30,24 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s36.text.015:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s36.text.015:1",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s36.text.015:2",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -475,9 +494,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
