@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.074: Тика Сихоин (`npc/tika_shihoin`), Принимающий служащий (`npc/prinimayushchiy_sluzhashchiy`)
 - s35.text.073: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s35.text.072: Тика Сихоин (`npc/tika_shihoin`), поправки игрока: 1
 - s35.text.071: Тика Сихоин (`npc/tika_shihoin`)
