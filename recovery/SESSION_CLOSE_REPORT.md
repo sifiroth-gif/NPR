@@ -1,14 +1,14 @@
-# Сессия 35 закрыта
+# Сессия 36 закрыта
 
-- Сыграно ходов: 116, внеигровых: 3; последний — s35.text.119.
-- Дословный архив: `archive/session-035.md`; передача: `campaigns/shiki/continuity/SESSION_035_TO_036_HANDOFF.json`.
+- Сыграно ходов: 17, внеигровых: 2; последний — s36.text.019.
+- Дословный архив: `archive/session-036.md`; передача: `campaigns/shiki/continuity/SESSION_036_TO_037_HANDOFF.json`.
 - Выгрузки чата: нет.
-- Разгружено из оперативной памяти: {'npc_plan_details': 1, 'npc_plans': 8, 'npc_dread': 36, 'obligations_done': 37, 'obligations_inactive': 7, 'plot_closed': 4}; HOT 126848 байт.
-- Следующий ход: s36.text.001.
+- Разгружено из оперативной памяти: {'npc_plans': 1, 'npc_dread': 2, 'obligations_inactive': 6}; HOT 162904 байт.
+- Следующий ход: s37.text.001.
 
 ## Память до → после (байт)
 
-- HOT.json: 126593 → 126848.
-- GM_ONLY.json: 1900802 → 1856820.
-- GM_BRIEF.json: 41205 → 41407.
-- NEXT.json: 46604 → 45965.
+- HOT.json: 162681 → 162904.
+- GM_ONLY.json: 1872436 → 1867590.
+- GM_BRIEF.json: 79493 → 79695.
+- NEXT.json: 73139 → 73165.
