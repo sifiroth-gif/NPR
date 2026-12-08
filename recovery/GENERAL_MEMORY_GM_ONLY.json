@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s36.text.005",
+  "cursor": "s36.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1285,26 +1285,18 @@
     "clock:s36_shiki_hell_notice": {
       "aliases": [
         "clock:s36 shiki hell notice",
-        "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся.",
-        "s36_shiki_hell_notice",
-        "s36 shiki hell notice"
+        "s36 shiki hell notice",
+        "s36_shiki_hell_notice"
       ],
       "facts": [],
       "id": "clock:s36_shiki_hell_notice",
       "kind": "clock",
-      "label": "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся.",
+      "label": "s36 shiki hell notice",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0023-04-05T01:31:23",
-          "owner": "Дежурный XIII и посыльный пограничного комплекса",
-          "what": "Доставляют официальное сообщение Шики Урахаре и капитану XIII: вероятны более частые посещения Ада, из-за дестабилизации собственной энергии он не может согласовывать каждый шаг; персонал пусть остаётся."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json",
-        "s36.text.005"
+        "s36.text.006"
       ]
     },
     "cloud_guest_return_mark_s26": {
@@ -11218,6 +11210,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s36.text.006",
         "s31.text.037",
         "s31.text.038",
         "s32.text.022",
@@ -18037,8 +18030,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s36.text.005",
-        "s36.text.004"
+        "s36.text.004",
+        "s36.text.005"
       ]
     },
     "place:5b280dc782dd5bc6": {
@@ -37306,7 +37299,7 @@
       "id": "urahara",
       "kind": "npc",
       "label": "Кисукэ Урахара",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0023-04-01T05:35:20",
@@ -37314,13 +37307,6 @@
           "source": "archive/session-033-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s33.text.052"
-        },
-        {
-          "at": "0023-04-04T23:29:23",
-          "excerpt": "ловека Сангэнганом и медицинской чакрой устранил остаточные нарушения дыхания, кровообращения и мышечного тонуса. **Кисукэ Урахара:** — Обычная человеческая физиология. Новая энергетическая сеть не сформировалась. Отогава сел. Ему вернули меч и свёрток листов.",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.113"
         },
         {
           "at": "0023-04-04T23:59:23",
@@ -37335,17 +37321,28 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.116"
+        },
+        {
+          "at": "0023-04-05T05:47:23",
+          "excerpt": "жал сложенный лист. Сквозь тонкую бумагу Сангэнган позволял различить написанное на нём сообщение Урахары. **Кисукэ Урахара (письменно):** — Сообщение получил. Оставлю ночную смену у камеры и сменный персонал на утро. Предварительного согласования каждого посе",
+          "source": "archive/session-036-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s36.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s35.text.117",
+          "seen": "s36.text.006",
           "state": "Готовит следующую заготовку, ориентир готовности около 20:10; индивидуальная настройка после прибытия души.",
           "voice": "Непринуждённая ирония, при объяснении цены говорит прямо."
+        },
+        {
+          "state": "Готовит следующую заготовку, ориентир готовности около 20:10; индивидуальная настройка после прибытия души."
         }
       ],
       "sources": [
-        "recovery/cast/urahara.json"
+        "recovery/cast/urahara.json",
+        "recovery/HOT.json"
       ]
     },
     "utsuro": {
@@ -38626,5 +38623,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3825
+  "source_turns_indexed": 3826
 }
