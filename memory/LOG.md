@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.086: Кагэцу Арата (`npc/arata`), Энтэцу Кумои (`npc/kumoi_entetsu`), Гэн (`npc/gen_forge_worker`), поправки игрока: 1
 - s35.text.085: Гэн (`npc/gen_forge_worker`), Рабочий кузниц (`npc/rabochiy_kuznits`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), вещь `gen_rescue_cocoon_s35`
 - s35.text.084: Кэнсэй Мугурума (`npc/kensei`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), план сюжета, поправки игрока: 1
 - s35.text.083: Кагэцу Арата (`npc/arata`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кэнсэй Мугурума (`npc/kensei`), план сюжета
