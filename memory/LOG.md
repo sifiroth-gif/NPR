@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s35.text.114: Фуруоки Отогава (`npc/hell_tenth`), Кагэцу Арата (`npc/arata`)
 - s35.text.113: Фуруоки Отогава (`npc/hell_tenth`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `otogawa_sword`, вещь `otogawa_rubbings`, бой, поправки игрока: 1
 - s35.text.112: Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.111: Фуруоки Отогава (`npc/hell_tenth`)
@@ -61,4 +62,3 @@
 - s35.text.057: поправки игрока: 1
 - s35.text.056: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`), вещь `kumoi_gigai_blank`, бой, поправки игрока: 1
 - s35.text.055: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `kumoi_gigai_blank`
-- s35.text.054: Энтэцу Кумои (`npc/kumoi_entetsu`), Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `kumoi_zanpakuto`, вещь `kumoi_gigai_blank`
