@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s35.text.112`
+# Карта мира NPR · на ходе `s35.text.113`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,10 +6,12 @@
 - места · `places/INDEX` (525) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (392)
-- Фуруоки Отогава (Носитель десятой связи, Фуруоки) — Первый капитан Десятого отряда, носитель десятой выделенной удерживающей связи. · `npc/hell_tenth` · в сцене
-- Дзюсиро Укитакэ (Дзюсиро, Укитакэ) — Высокий беловолосый мужчина, два клинка, соединённые шнуром. · `npc/ukitake`
-- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata`
-- Маюри Куроцучи (Маюри, Куроцучи) — Капитан Двенадцатого отряда · `npc/mayuri`
+- tessai —  · `npc/tessai` · в сцене
+- Дзюсиро Укитакэ (Дзюсиро, Укитакэ) — Высокий беловолосый мужчина, два клинка, соединённые шнуром. · `npc/ukitake` · в сцене
+- Кагэцу Арата (Кагэцу, Арата) — Капитан Тринадцатого отряда · `npc/arata` · в сцене
+- Кисукэ Урахара (Кисукэ, Урахара) — Мужчина в полосатой панаме и зелёном одеянии, с тростью. · `npc/urahara` · в сцене
+- Маюри Куроцучи (Маюри, Куроцучи) — Капитан Двенадцатого отряда · `npc/mayuri` · в сцене
+- Фуруоки Отогава (Носитель десятой связи, Фуруоки) — Бывший первый капитан Десятого отряда; освобождённая десятая душа, смертный чел… · `npc/hell_tenth` · в сцене
 - Тика Сихоин (Тика, Сихоин) — Темнокожий мужчина, тёмное косодэ и свободные штаны, вместо… · `npc/tika_shihoin`
 - Гэн — Рабочий кузниц Кумои · `npc/gen_forge_worker`
 - Энтэцу Кумои (Энтэцу, Кумои) — Первый капитан IX отряда, девятая душа очереди. · `npc/kumoi_entetsu`
@@ -19,8 +21,6 @@
 - Кучики Рукия (Кучики, Рукия) — Невысокая черноволосая женщина в форме синигами, лейтенантс… · `npc/rukia`
 - Исанэ Котэцу (Исанэ, Котэцу) — Капитан Четвёртого отряда, руководит медицинской эвакуацией. · `npc/isane`
 - Тэссай Цукабиси (Тэссай, Цукабиси) — по подписи в сцене · `npc/tessay_tsukabisi`
-- Кисукэ Урахара (Кисукэ, Урахара) — Мужчина в полосатой панаме и зелёном одеянии, с тростью. · `npc/urahara`
-- tessai —  · `npc/tessai`
 - Ичиго Куросаки (Ичиго, Куросаки) — Молодой взрослый мужчина с ярко-рыжими волосами, в обычной … · `npc/ichigo`
 - Орихимэ Иноуэ (Орихимэ, Иноуэ) — Молодая женщина с длинными рыжевато-каштановыми волосами. · `npc/orihime`
 - Рыбак — по подписи в сцене · `npc/rybak`
@@ -402,7 +402,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (252)
+## Вещи (254)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -557,6 +557,8 @@
 - `orochimaru_reply_letter_s17` · `items/orochimaru_reply_letter_s17`
 - `orochimaru_senjutsu_early_notes_s17` · `items/orochimaru_senjutsu_early_notes_s17`
 - `orochimaru_senjutsu_later_records_s17` · `items/orochimaru_senjutsu_later_records_s17`
+- `otogawa_rubbings` · `items/otogawa_rubbings`
+- `otogawa_sword` · `items/otogawa_sword`
 - `personal_paper_reports` · `items/personal_paper_reports`
 - `possible_sasuke_hair` · `items/possible_sasuke_hair`
 - `private_bounties` · `items/private_bounties`
