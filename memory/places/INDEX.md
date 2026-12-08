@@ -195,6 +195,7 @@
 - Страна Звука, северный тракт · `places/strana-zvuka-severnyy-trakt` · 4 ход(ов), s09–s09
 - Тайная лаборатория Шики, лесистые холмы северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-lesistye-kholmy-severo-zapadnee-k` · 4 ход(ов), s04–s04
 - Западная граница Страны Огня, заброшенная переправа · `places/zapadnaya-granitsa-strany-ognya-zabroshennaya-pereprava` · 4 ход(ов), s23–s23
+- Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 3 ход(ов), s35–s35
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
@@ -226,7 +227,6 @@
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
 - Ад, каменная впадина кузниц · `places/ad-kamennaya-vpadina-kuznits` · 2 ход(ов), s35–s35
-- Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 2 ход(ов), s35–s35
 - Ад, кузницы · `places/ad-kuznitsy` · 2 ход(ов), s35–s35
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
