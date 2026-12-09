@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.022: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.020: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.019: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), Аяно Сибата (`npc/ayano_shibata`)
 - s38.text.018: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), Аяно Сибата (`npc/ayano_shibata`)
@@ -58,4 +59,3 @@
 - s37.text.037: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.036: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.035: Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`)
-- s37.text.034: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
