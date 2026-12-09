@@ -185,6 +185,7 @@
 - Мьёбоку, источник жабьего масла · `places/meboku-istochnik-zhabego-masla` · 4 ход(ов), s16–s16
 - Мьёбокудзан, долина у входа · `places/mebokudzan-dolina-u-vkhoda` · 4 ход(ов), s22–s22
 - Рьючидо, глубинные пещеры · `places/ryuchido-glubinnye-peshchery` · 4 ход(ов), s29–s29
+- Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 4 ход(ов), s37–s38
 - Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
@@ -222,7 +223,6 @@
 - Страна Рек, берег реки возле дома семьи Мугами · `places/strana-rek-bereg-reki-vozle-doma-semi-mugami` · 3 ход(ов), s29–s29
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
-- Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 3 ход(ов), s37–s38
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
