@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.016: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_device_agreement`
 - s38.text.015: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.014: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.012: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_assist_device`
@@ -59,4 +60,3 @@
 - s37.text.031: Рин Нохара (`npc/rin_nohara`), Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `chakra_test_paper_shiki_s37`
 - s37.text.030: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), бой
 - s37.text.029: Мугами Рику (`npc/mugami_riku`), бой
-- s37.text.028: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
