@@ -121,6 +121,7 @@
 - Мьёбоку, сад у дома Фукасаку и Симы · `places/meboku-sad-u-doma-fukasaku-i-simy` · 7 ход(ов), s16–s16
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
+- Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 7 ход(ов), s37–s37
 - Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 7 ход(ов), s28–s28
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
@@ -141,7 +142,6 @@
 - Кусагакуре, западный шлюз · `places/kusagakure-zapadnyy-shlyuz` · 6 ход(ов), s11–s11
 - Рьючидо, галерея последней линьки · `places/ryuchido-galereya-posledney-linki` · 6 ход(ов), s14–s14
 - Страна Огня, старая лесная дорога к центральным провинциям · `places/strana-ognya-staraya-lesnaya-doroga-k-tsentralnym-provintsiy` · 6 ход(ов), s15–s15
-- Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 6 ход(ов), s37–s37
 - Страна Рек, каменный уступ над рекой · `places/strana-rek-kamennyy-ustup-nad-rekoy` · 6 ход(ов), s11–s12
 - Страна Травы, восточный торговый тракт к Стране Огня · `places/strana-travy-vostochnyy-torgovyy-trakt-k-strane-ognya` · 6 ход(ов), s15–s15
 - Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 6 ход(ов), s25–s25
