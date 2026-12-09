@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.005: Мугами Рику (`npc/mugami_riku`)
 - s38.text.004: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.003: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s38.text.002: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
@@ -61,4 +62,3 @@
 - s37.text.020: Мугами Нао (`npc/nao`)
 - s37.text.019: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`)
 - s37.text.018: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
-- s37.text.017: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
