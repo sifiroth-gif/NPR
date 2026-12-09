@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.033",
+ "cursor": "s38.text.034",
  "fold_errors": [],
  "checks": [
   {
@@ -16,9 +16,29 @@
    "since": "s38.text.030"
   },
   {
-   "turn": "s38.text.033",
+   "turn": "s38.text.034",
+   "kind": "cognition",
+   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.034",
+   "kind": "cognition",
+   "text": "rin_nohara: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.034",
+   "kind": "horror",
+   "text": "karin: ступень 4→необратимость прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s38.text.034",
+   "kind": "horror",
+   "text": "rin_nohara: ступень 2→пересмотр прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s38.text.034",
    "kind": "will",
-   "text": "«Рин Нохара» появляется уже 25 раз, а воли у него нет: задай d.cast.rin_nohara.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«Рин Нохара» появляется уже 26 раз, а воли у него нет: задай d.cast.rin_nohara.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
