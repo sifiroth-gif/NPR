@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.044: Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.043: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.042: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
 - s37.text.041: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), бой
@@ -58,4 +59,3 @@
 - s36.text.009: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.008: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.007: Тигири Сидзима (`npc/hell_captain_11`)
-- s36.text.003: Энтэцу Кумои (`npc/kumoi_entetsu`)
