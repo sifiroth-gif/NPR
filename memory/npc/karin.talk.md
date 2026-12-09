@@ -1,4 +1,4 @@
-# Мугами Карин · разговоры с Шики (418 ходов)
+# Мугами Карин · разговоры с Шики (420 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -14,4 +14,4 @@
 - s29: 28 ходов, s29.text.017–s29.text.068 → `memory/npc/karin.talk.s29.md`
 - s30: 4 ходов, s30.text.001–s30.text.004 → `memory/npc/karin.talk.s30.md`
 - s36: 6 ходов, s36.text.013–s36.text.019 → `memory/npc/karin.talk.s36.md`
-- s37: 16 ходов, s37.text.001–s37.text.059 → `memory/npc/karin.talk.s37.md`
+- s37: 18 ходов, s37.text.001–s37.text.061 → `memory/npc/karin.talk.s37.md`

@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.061: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)
+- s37.text.060: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.059: Коюки (`npc/western_nest_young_courier`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), поправки игрока: 1
 - s37.text.058: Коюки (`npc/western_nest_young_courier`)
 - s37.text.057: Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
@@ -60,5 +62,3 @@
 - s37.text.004: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.003: Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Рин Нохара (`npc/rin_nohara`)
 - s37.text.002: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Рин Нохара (`npc/rin_nohara`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
-- s37.text.001: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
-- s36.text.019: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Рин Нохара (`npc/rin_nohara`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `arata_gifts_children_s36`

@@ -1,44 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.059",
+ "cursor": "s37.text.061",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.057",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, design не пиши; вся запись сверх сцены 4646 знаков (норма до 4000); крупнее всего: scene 778, cast 771, rolls 758."
-  },
-  {
-   "turn": "s37.text.058",
-   "kind": "cognition",
-   "text": "western_nest_young_courier: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s37.text.054"
-  },
-  {
-   "turn": "s37.text.058",
-   "kind": "horror",
-   "text": "western_nest_young_courier: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
-  {
-   "turn": "s37.text.059",
-   "kind": "cognition",
-   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.059",
-   "kind": "cognition",
-   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.059",
-   "kind": "horror",
-   "text": "tika_shihoin: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
-  {
-   "turn": "s37.text.059",
-   "kind": "horror",
-   "text": "kumoi_entetsu: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
   {
    "turn": "s37.text.059",
    "kind": "write",
@@ -48,6 +12,51 @@
    "turn": "s37.text.059",
    "kind": "read",
    "text": "«Энтэцу Кумои» вернулся в сцену, а его страница `npc/kumoi_entetsu` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/kumoi_entetsu.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
+  },
+  {
+   "turn": "s37.text.060",
+   "kind": "horror",
+   "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, mugami_riku, tika_shihoin, kumoi_entetsu). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
+  },
+  {
+   "turn": "s37.text.060",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты npc/karin: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "cognition",
+   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s37.text.060"
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "horror",
+   "text": "karin: dread без saw. Страх растёт только из увиденного или полученного по каналу",
+   "since": "s37.text.060"
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "horror",
+   "text": "mugami_riku: dread без saw. Страх растёт только из увиденного или полученного по каналу",
+   "since": "s37.text.060"
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "horror",
+   "text": "kumoi_entetsu: dread без saw. Страх растёт только из увиденного или полученного по каналу",
+   "since": "s37.text.059"
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "horror",
+   "text": "tika_shihoin: dread без saw. Страх растёт только из увиденного или полученного по каналу",
+   "since": "s37.text.060"
+  },
+  {
+   "turn": "s37.text.061",
+   "kind": "horror",
+   "text": "4 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, mugami_riku, tika_shihoin, kumoi_entetsu). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
