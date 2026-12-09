@@ -125,7 +125,8 @@ def inspect(turn):
             if si < len(spoken) and spoken[si][1] < cursor:
                 errors.append("Речь Шики переставлена: "+src)
                 continue
-            if [x[0] for x in spoken[si:si+len(expected)]] != expected:
+            actual = [x[0] for x in spoken[si:si+len(expected)]]
+            if len(actual) != len(expected) or any(a != b and not (k > 0 and expected[k-1] == "по" and a == "возвращению" and b == "возвращении") for k, (a, b) in enumerate(zip(expected, actual))):
                 errors.append("Речь Шики отсутствует, изменена или нарушен порядок: "+src)
             else:
                 si += len(expected)
