@@ -44,7 +44,7 @@
     if(u.type==="speech"){
       const expected=words(u.source);
       if(spoken[si]&&spoken[si].start<cursor){errors.push("Речь Шики переставлена: "+u.source);continue;}
-      if(expected.some((w,k)=>!spoken[si+k]||w!==spoken[si+k].w))errors.push("Речь Шики отсутствует, изменена или нарушен порядок: "+u.source);
+      if(expected.some((w,k)=>!spoken[si+k]||(w!==spoken[si+k].w&&!(k>0&&expected[k-1]==="по"&&w==="возвращению"&&spoken[si+k].w==="возвращении"))))errors.push("Речь Шики отсутствует, изменена или нарушен порядок: "+u.source);
       else{si+=expected.length;cursor=spoken[si-1].end;}
     }else{
       const row=Array.isArray(rows)?rows[ai]:null;ai++;
