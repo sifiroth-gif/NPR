@@ -1,14 +1,16 @@
-# Карта мира NPR · на ходе `s38.text.023`
+# Карта мира NPR · на ходе `s38.text.024`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (532) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (402)
-- Аяно Сибата (Аяно) — Жена рабочего Кэйго, занимается собственным хозяйством. · `npc/ayano_shibata` · в сцене
-- Кэйго Сибата (Кэйго, Сибата) — Рабочий, пользующийся экспериментальным устройством для восстановления функции … · `npc/keigo_shibata` · в сцене
+## Персонажи (403)
+- Мори Садао (Садао) — Представитель регионального совета · `npc/council_delegate` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
+- Рин Нохара (Нохара) — Куноичи-медик, давняя знакомая Шики. Юи позвала её на террасу; открывать медици… · `npc/rin_nohara` · в сцене
+- Аяно Сибата (Аяно) — Жена рабочего Кэйго, занимается собственным хозяйством. · `npc/ayano_shibata`
+- Кэйго Сибата (Кэйго, Сибата) — Рабочий, пользующийся экспериментальным устройством для восстановления функции … · `npc/keigo_shibata`
 - Итачи Учиха (Итачи, Учиха Итачи) — внешность: Длинные чёрные волосы. · `npc/itachi`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Минато Намикадзе (Минато, Намикадзе) — Светлые волосы, человеческое тело, восстановленное по исход… · `npc/minato`
@@ -21,7 +23,6 @@
 - Энтэцу Кумои (Энтэцу, Кумои) — Бывший первый капитан IX отряда, кузнец. Перешёл с Шики в Страну Рек в человече… · `npc/kumoi_entetsu`
 - Коюки (Молодая змея, Молодая посланница) — Белая жемчужная чешуя, около 4,5 м длиной, туловище в наибо… · `npc/western_nest_young_courier`
 - Сирамэ — Взрослая белая змея с очень светлыми глазами, длина около 2… · `npc/shirame`
-- Рин Нохара (Нохара) — Куноичи-медик, давняя знакомая Шики. Юи позвала её на террасу; открывать медици… · `npc/rin_nohara`
 - Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao`
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
@@ -412,7 +413,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (276)
+## Вещи (277)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -541,6 +542,7 @@
 - `kusa_shiki_warrant_revocation` · `items/kusa_shiki_warrant_revocation`
 - `leaf_shiki_agreement_copy` · `items/leaf_shiki_agreement_copy`
 - `leaf_shiki_agreement_original` · `items/leaf_shiki_agreement_original`
+- `local_medical_school_offer` · `items/local_medical_school_offer`
 - `market_chakra_paper_s37_062` · `items/market_chakra_paper_s37_062`
 - `market_consumables_25mar` · `items/market_consumables_25mar`
 - `market_kunai_s37_062` · `items/market_kunai_s37_062`
