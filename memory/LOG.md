@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.027: Мугами Нао (`npc/nao`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.026: Мугами Нао (`npc/nao`)
 - s37.text.025: Мугами Нао (`npc/nao`)
 - s37.text.024: Мугами Нао (`npc/nao`)
@@ -58,4 +59,3 @@
 - s35.text.108: Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.107: Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.106: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Дзюсиро Укитакэ (`npc/ukitake`), Фуруоки Отогава (`npc/hell_tenth`)
-- s35.text.105: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`)
