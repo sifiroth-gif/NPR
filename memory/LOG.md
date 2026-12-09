@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.054: Обито Учиха (`npc/obito_uchikha`), Какаши Хатакэ (`npc/kakashi`)
 - s38.text.053: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.052: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.051: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
@@ -57,4 +58,3 @@
 - s37.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.068: Мугами Юи (`npc/mugami_yui`)
 - s37.text.067: Мугами Юи (`npc/mugami_yui`), поправки игрока: 1
-- s37.text.066: Мугами Юи (`npc/mugami_yui`), поправки игрока: 1
