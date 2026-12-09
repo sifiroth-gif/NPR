@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s38.text.006",
+  "cursor": "s38.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3408,22 +3408,43 @@
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
+        "Хаяма Кэйдзо",
         "hayama_keizo"
       ],
       "facts": [],
       "id": "hayama_keizo",
       "kind": "npc",
-      "label": "hayama_keizo",
-      "mention_count": 0,
-      "mentions": [],
+      "label": "Хаяма Кэйдзо",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0028-04-08T08:24:00",
+          "excerpt": "олосами, уже тронутыми сединой у висков. На среднем пальце правой руки въелись чернила. **Минаги Дзэн:** — Хаяма Кэйдзо. Последние семь лет ведёт большую часть моих дел. Хаяма поклонился. Его взгляд задержался на глазах Шики, затем скользнул к раскрытой книге.",
+          "source": "archive/session-037-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s37.text.014"
+        },
+        {
+          "at": "0028-04-09T09:32:00",
+          "excerpt": "л Шики у стола. Минаги сидел рядом, но на этот раз счётная книга лежала перед его младшим партнёром. **Хаяма Кэйдзо:** — Доброе утро, Мугами-сан. Сверку закончили. С тридцать первого марта новых проведённых операций по вашему счёту нет. Он показал итоговую стр",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.007"
+        }
+      ],
       "projections": [
         {
-          "seen": "s37.text.015",
-          "state": "Сверяет книги МД-091 с Минаги, намерен закончить к вечеру."
+          "seen": "s38.text.007",
+          "state": "После сверки принял обязательства МД-091 на прежних условиях; выдал две новые расписки."
+        },
+        {
+          "state": "После сверки принял обязательства МД-091 на прежних условиях; выдал две новые расписки."
         }
       ],
       "sources": [
-        "recovery/cast/hayama_keizo.json"
+        "recovery/cast/hayama_keizo.json",
+        "recovery/HOT.json",
+        "s38.text.007"
       ]
     },
     "hayashi_iii": {
@@ -5809,8 +5830,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s38.text.006"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -9108,6 +9128,28 @@
         "recovery/cast/mifune.json"
       ]
     },
+    "minagi_account_receipts_s38": {
+      "aliases": [
+        "minagi account receipts s38",
+        "Две новые расписки по МД-091"
+      ],
+      "facts": [],
+      "id": "minagi_account_receipts_s38",
+      "kind": "item",
+      "label": "Две новые расписки по МД-091",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s38.text.007",
+          "turn": "s38.text.007"
+        }
+      ],
+      "sources": [
+        "s38.text.007"
+      ]
+    },
     "minagi_account_statement_s37": {
       "aliases": [
         "minagi account statement s37",
@@ -9122,23 +9164,25 @@
       "projections": [
         {
           "holder": "minagi_zen",
-          "since": "s37.text.013"
+          "since": "s37.text.013",
+          "turn": "s38.text.007"
         }
       ],
       "sources": [
-        "s37.text.013"
+        "s38.text.007"
       ]
     },
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -9146,13 +9190,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0028-04-08T08:13:00",
-          "excerpt": "ла всю его голову. Рука со знакомым перстнем медленно двигала костяшки счётов. Увидев Шики, он остановился. **Минаги Дзэн:** — Мугами-сан. Старик снял очки. Несколько секунд рассматривал лицо посетителя, затем поднялся. **Минаги Дзэн:** — Знаете, ваша супруга ",
-          "source": "archive/session-037-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s37.text.013"
         },
         {
           "at": "0028-04-08T08:24:00",
@@ -9167,19 +9204,33 @@
           "source": "archive/session-037-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s37.text.015"
+        },
+        {
+          "at": "0028-04-09T09:32:00",
+          "excerpt": "марта новых проведённых операций по вашему счёту нет. Он показал итоговую строку: **90 712 000 рё**. **Минаги Дзэн:** — Мы приготовили два варианта. Передача обязательств Кэйдзо либо сохранение моего договора до отдельного расчёта. Учтите, это стоимость капита",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.007"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s37.text.015",
-          "state": "Услышал намерение Шики зайти завтра. Продолжает сверку с Хаямой; оформление не завершено.",
+          "seen": "s38.text.007",
+          "state": "Передал личное обязательство по МД-091 Хаяме с согласия Шики, подписал акт сверки и передачи; прощается со старым клиентом.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
+          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
+        },
+        {
+          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
+          "state": "Передал личное обязательство по МД-091 Хаяме с согласия Шики, подписал акт сверки и передачи; прощается со старым клиентом.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json"
+        "recovery/cast/minagi_zen.json",
+        "recovery/HOT.json",
+        "s38.text.007"
       ]
     },
     "minase": {
@@ -9668,28 +9719,22 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s38.text.006",
+          "seen": "s38.text.007",
           "state": "Получил подтверждение, что слабому Ветру можно научиться; утром сам занимается моделью.",
           "voice": "Молчаливее сестры, наблюдательный.",
-          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Младший сын",
-          "state": "Получил подтверждение, что слабому Ветру можно научиться; утром сам занимается моделью.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
         "recovery/cast/mugami_riku.json",
-        "recovery/HOT.json",
-        "s38.text.006"
+        "s38.text.007"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи"
+        "Мугами Юи",
+        "mugami_yui"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -9730,14 +9775,15 @@
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s38.text.005",
+          "seen": "s38.text.007",
           "state": "Заинтересовалась субъективным опытом Тики после переселения; решила спросить его позднее, если тот захочет говорить.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json"
+        "recovery/cast/mugami_yui.json",
+        "s38.text.007"
       ]
     },
     "naemnik_u_shakhty": {
@@ -28157,7 +28203,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s38.text.006",
         "s28.text.100",
         "s28.text.101",
         "s28.text.102",
@@ -28172,7 +28217,8 @@
         "s29.text.069",
         "s30.text.001",
         "s30.text.002",
-        "s30.text.003"
+        "s30.text.003",
+        "s38.text.006"
       ]
     },
     "place:ca571d2570238ac9": {
@@ -30393,6 +30439,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s38.text.007",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
@@ -38561,7 +38608,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 76,
+      "mention_count": 77,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -38569,13 +38616,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0010-10-31T00:19:00",
-          "excerpt": "правился в смежное помещение, отделённое от лаборатории тяжёлой металлической дверью. За ней находилось хранилище биологических материалов. Здесь поддерживалась низкая температура. Вдоль стен располагались многочисленные ячейки с индивидуальными печатями сохра",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.200"
         },
         {
           "at": "0010-11-10T02:31:00",
@@ -38590,6 +38630,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.039"
+        },
+        {
+          "at": "0028-04-09T09:32:00",
+          "excerpt": "бо сохранение моего договора до отдельного расчёта. Учтите, это стоимость капитала, а не сумма наличных в хранилище. На столе лежали два комплекта бумаг. В соответствии с просьбой Шики, высказанной накануне, Хаяма подготовил договор передачи на своё имя. Поряд",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.007"
         }
       ],
       "projections": [
@@ -39202,7 +39249,7 @@
     },
     {
       "from": "minagi_account_statement_s37",
-      "source": "s37.text.013",
+      "source": "s38.text.007",
       "status": "projected",
       "to": "minagi_zen",
       "type": "held_by"
@@ -39269,8 +39316,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "minagi_account_receipts_s38",
+      "source": "s38.text.007",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3916
+  "source_turns_indexed": 3917
 }

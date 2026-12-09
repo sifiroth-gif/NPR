@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s38.text.006`
+# Карта мира NPR · на ходе `s38.text.007`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,9 +6,11 @@
 - места · `places/INDEX` (531) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (400)
-- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku` · в сцене
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
+- Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen` · в сцене
+- Хаяма Кэйдзо (Хаяма, Кэйдзо) — Младший партнёр Минаги; обсуждаемый преемник, договор ещё не передан. · `npc/hayama_keizo` · в сцене
+- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
 - Мугами Юи — Старшая дочь · `npc/mugami_yui`
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Тика Сихоин (Тика, Сихоин) — Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в чел… · `npc/tika_shihoin`
 - Энтэцу Кумои (Энтэцу, Кумои) — Бывший первый капитан IX отряда, кузнец. Перешёл с Шики в Страну Рек в человече… · `npc/kumoi_entetsu`
 - Коюки (Молодая змея, Молодая посланница) — Белая жемчужная чешуя, около 4,5 м длиной, туловище в наибо… · `npc/western_nest_young_courier`
@@ -19,8 +21,6 @@
 - Глава Кусагакуре (Кусагакуре) — Глава деревни, высшая военная и административная власть Кусы · `npc/kusa_head`
 - Старший караульный Кусагакуре — Дежурный старший караула 8 апреля 1305. Личное знакомство с Шики не установлено… · `npc/kusa_gate_guard_s37`
 - Такаги Рэн (Такаги) — Старший личной охраны главы Кусагакуре, командует шестью прибывшими шиноби из р… · `npc/takagi_ren`
-- Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
-- Хаяма Кэйдзо (Хаяма, Кэйдзо) — Младший партнёр Минаги; обсуждаемый преемник, договор ещё не передан. · `npc/hayama_keizo`
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
 - Мугами Акихиро (Акихиро) — Отец Шики. При жизни фармацевт и снабженец, работал у Сэйны. Умер в январе 1305… · `npc/akihiro`
 - Дзанму-но-Гайо — Единый занпакто Араты; сейчас запечатан, контакт голосом по… · `npc/dzanmu`
@@ -410,7 +410,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (273)
+## Вещи (274)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -551,6 +551,7 @@
 - `medical_case_m12` · `items/medical_case_m12`
 - `mifune_communicator_s25` · `items/mifune_communicator_s25`
 - `mifune_hiraishin_coin_s25` · `items/mifune_hiraishin_coin_s25`
+- `minagi_account_receipts_s38` · `items/minagi_account_receipts_s38`
 - `minagi_account_statement_s37` · `items/minagi_account_statement_s37`
 - `minagi_receipts` · `items/minagi_receipts`
 - `minato_hiraishin_kunai_s25` · `items/minato_hiraishin_kunai_s25`
