@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.008",
+ "cursor": "s38.text.009",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s38.text.006",
-   "kind": "cognition",
-   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
   {
    "turn": "s38.text.007",
    "kind": "canon",
@@ -32,6 +27,26 @@
    "turn": "s38.text.007",
    "kind": "horror",
    "text": "mugami_riku: dread без saw. Страх растёт только из увиденного или полученного по каналу"
+  },
+  {
+   "turn": "s38.text.009",
+   "kind": "cognition",
+   "text": "minato: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.009",
+   "kind": "horror",
+   "text": "minagi_zen: dread без saw. Страх растёт только из увиденного или полученного по каналу"
+  },
+  {
+   "turn": "s38.text.009",
+   "kind": "horror",
+   "text": "hayama_keizo: dread без saw. Страх растёт только из увиденного или полученного по каналу"
+  },
+  {
+   "turn": "s38.text.009",
+   "kind": "review",
+   "text": "minato: offscreen knows+ requires knowledge_events with source/channel"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

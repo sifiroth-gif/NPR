@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s38.text.008",
+  "cursor": "s38.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3408,7 +3408,8 @@
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
-        "Хаяма Кэйдзо"
+        "Хаяма Кэйдзо",
+        "hayama_keizo"
       ],
       "facts": [],
       "id": "hayama_keizo",
@@ -3433,16 +3434,13 @@
       ],
       "projections": [
         {
-          "seen": "s38.text.008",
-          "state": "После сверки принял обязательства МД-091 на прежних условиях; выдал две новые расписки."
-        },
-        {
+          "seen": "s38.text.009",
           "state": "После сверки принял обязательства МД-091 на прежних условиях; выдал две новые расписки."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
-        "recovery/HOT.json"
+        "s38.text.009"
       ]
     },
     "hayashi_iii": {
@@ -9173,7 +9171,8 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн"
+        "Минаги Дзэн",
+        "minagi_zen"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -9213,20 +9212,15 @@
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s38.text.008",
+          "seen": "s38.text.009",
           "state": "Передал личное обязательство по МД-091 Хаяме с согласия Шики, подписал акт сверки и передачи; прощается со старым клиентом.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
-          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
-        },
-        {
-          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Передал личное обязательство по МД-091 Хаяме с согласия Шики, подписал акт сверки и передачи; прощается со старым клиентом.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json"
+        "s38.text.009"
       ]
     },
     "minase": {
@@ -9293,7 +9287,7 @@
       "id": "minato",
       "kind": "npc",
       "label": "Минато Намикадзе",
-      "mention_count": 162,
+      "mention_count": 163,
       "mentions": [
         {
           "at": "0010-10-30T20:25:00",
@@ -9301,13 +9295,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.193"
-        },
-        {
-          "at": "0013-03-22T10:40:00",
-          "excerpt": "ни. Четвёртый хотел что-то сказать, но Кушина положила ладонь ему на плечо. Он накрыл её руку своей. **Минато Намикадзе:** — Хорошо. Не сегодня. Он поднялся и глубоко поклонился Шики. **Минато Намикадзе:** — Спасибо. Рин, заметив освободившегося Минато, подошл",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.054"
         },
         {
           "at": "0013-03-22T10:43:00",
@@ -9322,19 +9309,27 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.056"
+        },
+        {
+          "at": "0028-04-09T09:41:00",
+          "excerpt": "то ещё использует этот канал? Ответа не было несколько секунд. В коммуникаторе что-то коротко щёлкнуло. **Минато Намикадзе:** — Шики? Голос был знакомым до последней интонации. Только прозвучавшее вслед за именем дыхание оказалось неровным. **Минато Намикадзе:",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.009"
         }
       ],
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s29.text.065",
-          "state": "Посмотрел приглашение Кушины, предложил показать ей дом.",
+          "seen": "s38.text.009",
+          "state": "Ответил на вызов Шики, предложил заехать вечером, точное время не назначено.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json"
+        "recovery/cast/minato.json",
+        "s38.text.009"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -21416,6 +21411,24 @@
         "s12.text.091"
       ]
     },
+    "place:78f70bf2dcf858f0": {
+      "aliases": [
+        "place:78f70bf2dcf858f0",
+        "Страна Рек, дорога из Нижнего Сирана к дому Мугами",
+        "Страна Рек",
+        "дорога из Нижнего Сирана к дому Мугами"
+      ],
+      "facts": [],
+      "id": "place:78f70bf2dcf858f0",
+      "kind": "place",
+      "label": "Страна Рек, дорога из Нижнего Сирана к дому Мугами",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s38.text.009"
+      ]
+    },
     "place:7919824955b48ec5": {
       "aliases": [
         "place:7919824955b48ec5",
@@ -30431,7 +30444,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s38.text.008",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
@@ -39319,5 +39331,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3917
+  "source_turns_indexed": 3918
 }
