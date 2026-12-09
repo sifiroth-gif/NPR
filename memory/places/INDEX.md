@@ -460,6 +460,7 @@
 - Страна Рек, нижний каменный уступ у реки · `places/strana-rek-nizhniy-kamennyy-ustup-u-reki` · 1 ход(ов), s11–s11
 - Страна Рек, пещера убежища Акацуки · `places/strana-rek-peshchera-ubezhishcha-akatsuki` · 1 ход(ов), s11–s11
 - Страна Рек, подземное убежище Шики в южных известняковых горах · `places/strana-rek-podzemnoe-ubezhishche-shiki-v-yuzhnykh-izvestnyak` · 1 ход(ов), s20–s20
+- Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 1 ход(ов), s38–s38
 - Страна Рек, северные предгорья · `places/strana-rek-severnye-predgorya` · 1 ход(ов), s25–s25
 - Страна Рек, убежище Акацуки у озера · `places/strana-rek-ubezhishche-akatsuki-u-ozera` · 1 ход(ов), s11–s11
 - Страна Рек, убежище «Чёрный створ» · `places/strana-rek-ubezhishche-chernyy-stvor` · 1 ход(ов), s09–s09
