@@ -1,4 +1,4 @@
-# Минато Намикадзе · разговоры с Шики (165 ходов)
+# Минато Намикадзе · разговоры с Шики (166 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -9,4 +9,4 @@
 - s27: 14 ходов, s27.text.003–s27.text.041 → `memory/npc/minato.talk.s27.md`
 - s28: 22 ходов, s28.text.005–s28.text.122 → `memory/npc/minato.talk.s28.md`
 - s29: 5 ходов, s29.text.052–s29.text.056 → `memory/npc/minato.talk.s29.md`
-- s38: 5 ходов, s38.text.009–s38.text.039 → `memory/npc/minato.talk.s38.md`
+- s38: 6 ходов, s38.text.009–s38.text.040 → `memory/npc/minato.talk.s38.md`
