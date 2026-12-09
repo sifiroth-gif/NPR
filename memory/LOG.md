@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.012: Мугами Карин (`npc/karin`), Минаги Дзэн (`npc/minagi_zen`), вещь `sumi_sword`, вещь `shiki_carried_gear_s35`, вещь `minagi_receipts`, вещь `mugami_minagi_account_folder_s37`
 - s37.text.011: Мугами Карин (`npc/karin`)
 - s37.text.010: Мугами Карин (`npc/karin`)
 - s37.text.009: Мугами Карин (`npc/karin`)
@@ -58,4 +59,3 @@
 - s35.text.093: Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 1
 - s35.text.092: Дзюсиро Укитакэ (`npc/ukitake`), Кагэцу Арата (`npc/arata`)
 - s35.text.091: Дзюсиро Укитакэ (`npc/ukitake`), Тика Сихоин (`npc/tika_shihoin`)
-- s35.text.090: Гэн (`npc/gen_forge_worker`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), Дзюсиро Укитакэ (`npc/ukitake`), план сюжета, поправки игрока: 2

@@ -1,19 +1,28 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.011",
+ "cursor": "s37.text.012",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.009",
-   "kind": "cognition",
-   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s37.text.008"
-  },
   {
    "turn": "s37.text.011",
    "kind": "horror",
    "text": "karin: dread без saw. Страх растёт только из увиденного или полученного по каналу",
    "since": "s37.text.010"
+  },
+  {
+   "turn": "s37.text.012",
+   "kind": "things",
+   "text": "minagi_receipts: изменён предмет вне учёта; введён без проверки прежнего состояния"
+  },
+  {
+   "turn": "s37.text.012",
+   "kind": "things",
+   "text": "mugami_minagi_account_folder_s37: новый предмет без why — откуда он взялся"
+  },
+  {
+   "turn": "s37.text.012",
+   "kind": "horror",
+   "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, mugami_riku). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
