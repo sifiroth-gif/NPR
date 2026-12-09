@@ -16,7 +16,7 @@
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
 - Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 50 ход(ов), s20–s23
 - Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 49 ход(ов), s23–s24
-- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 46 ход(ов), s09–s22
+- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 47 ход(ов), s09–s37
 - Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 44 ход(ов), s26–s27
 - Мир живых, Каракура · `places/mir-zhivykh-karakura` · 44 ход(ов), s35–s35
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
@@ -460,7 +460,6 @@
 - Страна Рек, убежище «Чёрный створ» · `places/strana-rek-ubezhishche-chernyy-stvor` · 1 ход(ов), s09–s09
 - Страна Рек, южные предгорья · `places/strana-rek-yuzhnye-predgorya` · 1 ход(ов), s16–s16
 - Страна Рисовых Полей, северная окраина · `places/strana-risovykh-poley-severnaya-okraina` · 1 ход(ов), s08–s08
-- Страна Травы, главные ворота Кусагакуре · `places/strana-travy-glavnye-vorota-kusagakure` · 1 ход(ов), s37–s37
 - Страна Травы, лес у северных болот · `places/strana-travy-les-u-severnykh-bolot` · 1 ход(ов), s12–s12
 - Страна Травы, лесистый склон над сухим оврагом · `places/strana-travy-lesistyy-sklon-nad-sukhim-ovragom` · 1 ход(ов), s13–s13
 - Страна Травы, лесистый склон над сухим оврагом за лесопилкой · `places/strana-travy-lesistyy-sklon-nad-sukhim-ovragom-za-lesopilkoy` · 1 ход(ов), s13–s13
