@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s38.text.025",
+  "cursor": "s38.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1531,7 +1531,7 @@
       "id": "council_delegate",
       "kind": "npc",
       "label": "Мори Садао",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0028-04-09T13:08:00",
@@ -1546,28 +1546,35 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.025"
+        },
+        {
+          "at": "0028-04-09T13:26:00",
+          "excerpt": "ерестал покачивать ногой. Открыл папку, нашёл карандаш и на обороте листа провёл вертикальную черту. **Мори Садао:** — Два отделения. Это уже можно обсуждать с председателями. Три года, говорите… Он записал цифру, обвёл её и ненадолго задумался. **Мори Садао:*",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.026"
         }
       ],
       "projections": [
         {
           "fears": "Потратить средства деревень, не получив помощи для них.",
           "role": "Представитель регионального совета",
-          "seen": "s38.text.025",
-          "state": "Разъяснил происхождение предложения и пределы полномочий, ещё не уполномочен подписывать изменённые условия.",
+          "seen": "s38.text.026",
+          "state": "Заинтересован в двух направлениях набора, записал предложение как вариант для врачей и совета, не согласовал его за них. Не знает медицинской биографии Шики и его кризисных обязательств, требует практической определённости.",
           "voice": "Предметно говорит о нуждах посёлков и финансировании.",
           "wants": "Обеспечить посёлки медиками и обосновать расходы совета."
         },
         {
           "fears": "Потратить средства деревень, не получив помощи для них.",
           "role": "Представитель регионального совета",
-          "state": "Разъяснил происхождение предложения и пределы полномочий, ещё не уполномочен подписывать изменённые условия.",
+          "state": "Заинтересован в двух направлениях набора, записал предложение как вариант для врачей и совета, не согласовал его за них. Не знает медицинской биографии Шики и его кризисных обязательств, требует практической определённости.",
           "wants": "Обеспечить посёлки медиками и обосновать расходы совета."
         }
       ],
       "sources": [
         "recovery/cast/council_delegate.json",
         "recovery/HOT.json",
-        "s38.text.025"
+        "s38.text.026"
       ]
     },
     "courier_unknown": {
@@ -3931,7 +3938,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -3939,13 +3946,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0023-04-02T17:31:23",
-          "excerpt": "ь он в сообществе душ? <caption>10 ноября 2015 года · 13:09–13:12</caption> ### Каракура. Дом семьи Мори **Мугами Шики:** — И теперь он в сообществе душ? **Кагэцу Арата:** — Да. В Руконгае, скорее всего. В каком именно районе — не знаю. Погребение души не позв",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.023"
         },
         {
           "at": "0028-04-09T13:08:00",
@@ -3960,6 +3960,13 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.025"
+        },
+        {
+          "at": "0028-04-09T13:26:00",
+          "excerpt": "х учеников обязательство по отработке. Но я так полагаю моя жена в целом против отработок. Правильно? Мори перестал покачивать ногой. Открыл папку, нашёл карандаш и на обороте листа провёл вертикальную черту. **Мори Садао:** — Два отделения. Это уже можно обсу",
+          "source": "archive/session-038-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s38.text.026"
         }
       ],
       "projections": [
@@ -5883,8 +5890,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s38.text.025"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -14859,6 +14865,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s38.text.026",
         "s38.text.025"
       ]
     },
@@ -33984,8 +33991,7 @@
     "rin_nohara": {
       "aliases": [
         "rin nohara",
-        "Рин Нохара",
-        "rin_nohara"
+        "Рин Нохара"
       ],
       "facts": [],
       "id": "rin_nohara",
@@ -34033,8 +34039,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/rin_nohara.json",
-        "s38.text.025"
+        "recovery/cast/rin_nohara.json"
       ]
     },
     "rin_nokhara": {
@@ -39601,5 +39606,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3932
+  "source_turns_indexed": 3933
 }
