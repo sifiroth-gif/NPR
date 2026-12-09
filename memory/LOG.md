@@ -57,4 +57,3 @@
 - s38.text.004: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.003: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s38.text.002: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
-- s38.text.001: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
