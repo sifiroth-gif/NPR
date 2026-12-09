@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.029: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.028: Мори Садао (`npc/council_delegate`)
 - s38.text.027: Мори Садао (`npc/council_delegate`)
 - s38.text.026: Мори Садао (`npc/council_delegate`)
@@ -58,4 +59,3 @@
 - s37.text.044: Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.043: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.042: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`)
-- s37.text.041: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), бой
