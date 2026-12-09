@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.046: Минато Намикадзе (`npc/minato`)
+- s38.text.045: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s38.text.044: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
 - s38.text.042: Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`)
 - s38.text.041: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`)
@@ -56,5 +58,3 @@
 - s37.text.061: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)
 - s37.text.060: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.059: Коюки (`npc/western_nest_young_courier`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), поправки игрока: 1
-- s37.text.058: Коюки (`npc/western_nest_young_courier`)
-- s37.text.057: Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
