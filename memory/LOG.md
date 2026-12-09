@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.040: Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Мугами Рику (`npc/mugami_riku`), Сирамэ (`npc/shirame`), бой
 - s37.text.039: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.038: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.037: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`)
@@ -58,4 +59,3 @@
 - s36.text.002: Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s36.text.001: план сюжета
 - s35.text.119: Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `sumi`, поправки игрока: 1
-- s35.text.118: Тосиро Хицугая (`npc/captain_x`), Тэссай Цукабиси (`npc/tessay_tsukabisi`), Энтэцу Кумои (`npc/kumoi_entetsu`), план сюжета
