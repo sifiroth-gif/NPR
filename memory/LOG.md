@@ -58,4 +58,3 @@
 - s37.text.058: Коюки (`npc/western_nest_young_courier`)
 - s37.text.057: Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
 - s37.text.056: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 2
-- s37.text.055: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`)
