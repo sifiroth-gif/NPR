@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.067: Какаши Хатакэ (`npc/kakashi`)
 - s38.text.066: Какаши Хатакэ (`npc/kakashi`)
 - s38.text.065: Какаши Хатакэ (`npc/kakashi`)
 - s38.text.064: Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)
@@ -57,4 +58,3 @@
 - s38.text.011: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.010: Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Мугами Карин (`npc/karin`), Кэйго Сибата (`npc/keigo_shibata`), бой
 - s38.text.009: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), Минато Намикадзе (`npc/minato`)
-- s38.text.007: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), вещь `minagi_account_statement_s37`, вещь `minagi_account_receipts_s38`
