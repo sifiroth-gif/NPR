@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.037: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.036: Коюки (`npc/western_nest_young_courier`), Сирамэ (`npc/shirame`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.035: Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.034: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
@@ -58,4 +59,3 @@
 - s35.text.118: Тосиро Хицугая (`npc/captain_x`), Тэссай Цукабиси (`npc/tessay_tsukabisi`), Энтэцу Кумои (`npc/kumoi_entetsu`), план сюжета
 - s35.text.117: Фуруоки Отогава (`npc/hell_tenth`), Тосиро Хицугая (`npc/captain_x`), поправки игрока: 1
 - s35.text.116: Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), Кагэцу Арата (`npc/arata`)
-- s35.text.115: Кагэцу Арата (`npc/arata`), Маюри Куроцучи (`npc/mayuri`), Кисукэ Урахара (`npc/urahara`), Дзюсиро Укитакэ (`npc/ukitake`)
