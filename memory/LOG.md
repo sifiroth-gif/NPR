@@ -2,7 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s37.text.053: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
+- s37.text.053: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 2
 - s37.text.052: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.051: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
 - s37.text.050: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`)

@@ -9,7 +9,7 @@
 ## Кто здесь говорил с Шики
 - Мугами Рику · `npc/mugami_riku` — 9 ход(ов)
 - Тика Сихоин · `npc/tika_shihoin` — 9 ход(ов)
-- Коюки · `npc/western_nest_young_courier` — 8 ход(ов)
+- Коюки · `npc/western_nest_young_courier` — 7 ход(ов)
 - Мугами Карин · `npc/karin` — 1 ход(ов)
 - Энтэцу Кумои · `npc/kumoi_entetsu` — 1 ход(ов)
 
