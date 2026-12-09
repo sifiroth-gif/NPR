@@ -58,7 +58,7 @@
 - s37.text.019: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`)
 - s37.text.018: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
 - s37.text.017: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
-- s37.text.016: kusa_gate_guard_s37 (`npc/kusa_gate_guard_s37`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`)
-- s37.text.015: Минаги Дзэн (`npc/minagi_zen`), hayama_keizo (`npc/hayama_keizo`), kusa_gate_guard_s37 (`npc/kusa_gate_guard_s37`), бой
-- s37.text.014: Минаги Дзэн (`npc/minagi_zen`), hayama_keizo (`npc/hayama_keizo`), бой
+- s37.text.016: Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`)
+- s37.text.015: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`), бой
+- s37.text.014: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), бой
 - s37.text.013: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Минаги Дзэн (`npc/minagi_zen`), вещь `minagi_account_statement_s37`, бой
