@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.015: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
+- s38.text.014: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.012: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_assist_device`
 - s38.text.011: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.010: Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Мугами Карин (`npc/karin`), Кэйго Сибата (`npc/keigo_shibata`), бой
@@ -58,5 +60,3 @@
 - s37.text.030: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), бой
 - s37.text.029: Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.028: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
-- s37.text.027: Мугами Нао (`npc/nao`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
-- s37.text.026: Мугами Нао (`npc/nao`)
