@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.068",
+ "cursor": "s37.text.069",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.066",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, feedback_on, interpretation, raw_player, repair не пиши; вся запись сверх сцены 4560 знаков (норма до 4000); крупнее всего: cast 1037, scene 583, canon+ 546."
-  },
   {
    "turn": "s37.text.067",
    "kind": "write",
@@ -20,17 +15,27 @@
   },
   {
    "turn": "s37.text.068",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, interpretation, raw_player не пиши."
+  },
+  {
+   "turn": "s37.text.069",
    "kind": "cognition",
    "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s37.text.063"
   },
   {
-   "turn": "s37.text.068",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, interpretation, raw_player не пиши."
+   "turn": "s37.text.069",
+   "kind": "review",
+   "text": "Описания: только 5 содержательных абзацев, 168 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
   },
   {
-   "turn": "s37.text.068",
+   "turn": "s37.text.069",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, feedback_on, interpretation, raw_player не пиши."
+  },
+  {
+   "turn": "s37.text.069",
    "kind": "plot",
    "text": "У сквозного сюжета нет активной главы: открой следующую главу с концовками и пределом."
   }
