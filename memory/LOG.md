@@ -58,4 +58,3 @@
 - s38.text.012: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_assist_device`
 - s38.text.011: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.010: Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`), Мугами Карин (`npc/karin`), Кэйго Сибата (`npc/keigo_shibata`), бой
-- s38.text.009: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), Минато Намикадзе (`npc/minato`)
