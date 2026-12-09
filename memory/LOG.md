@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.047: Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`)
 - s38.text.046: Минато Намикадзе (`npc/minato`)
 - s38.text.045: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s38.text.044: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
@@ -57,4 +58,3 @@
 - s37.text.062: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `market_kunai_s37_062`, вещь `market_shuriken_s37_062`, вещь `market_senbon_s37_062`, вещь `market_wire_s37_062`, вещь `market_smoke_s37_062`, вещь `market_tags_s37_062`, вещь `market_seal_paper_s37_062`, вещь `market_chakra_paper_s37_062`, вещь `market_pouches_s37_062`, бой
 - s37.text.061: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)
 - s37.text.060: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
-- s37.text.059: Коюки (`npc/western_nest_young_courier`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), поправки игрока: 1
