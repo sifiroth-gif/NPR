@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.033: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`), вещь `chakra_test_paper_shiki_s37`, бой
 - s37.text.032: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `chakra_test_paper_shiki_s37`, бой
 - s37.text.031: Рин Нохара (`npc/rin_nohara`), Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), вещь `chakra_test_paper_shiki_s37`
 - s37.text.030: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), бой
@@ -58,4 +59,3 @@
 - s35.text.114: Фуруоки Отогава (`npc/hell_tenth`), Кагэцу Арата (`npc/arata`)
 - s35.text.113: Фуруоки Отогава (`npc/hell_tenth`), Маюри Куроцучи (`npc/mayuri`), Кагэцу Арата (`npc/arata`), Кисукэ Урахара (`npc/urahara`), tessai (`npc/tessai`), вещь `otogawa_sword`, вещь `otogawa_rubbings`, бой, поправки игрока: 1
 - s35.text.112: Фуруоки Отогава (`npc/hell_tenth`)
-- s35.text.111: Фуруоки Отогава (`npc/hell_tenth`)
