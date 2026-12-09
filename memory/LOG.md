@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.070: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.069: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.068: Мугами Юи (`npc/mugami_yui`)
 - s37.text.067: Мугами Юи (`npc/mugami_yui`), поправки игрока: 1
@@ -61,4 +62,3 @@
 - s37.text.013: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Минаги Дзэн (`npc/minagi_zen`), вещь `minagi_account_statement_s37`, бой
 - s37.text.012: Мугами Карин (`npc/karin`), Минаги Дзэн (`npc/minagi_zen`), вещь `sumi_sword`, вещь `shiki_carried_gear_s35`, вещь `minagi_receipts`, вещь `mugami_minagi_account_folder_s37`
 - s37.text.011: Мугами Карин (`npc/karin`)
-- s37.text.010: Мугами Карин (`npc/karin`)
