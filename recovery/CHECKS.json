@@ -1,18 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.011",
+ "cursor": "s38.text.012",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s38.text.009",
-   "kind": "horror",
-   "text": "minagi_zen: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
-  {
-   "turn": "s38.text.009",
-   "kind": "horror",
-   "text": "hayama_keizo: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
   {
    "turn": "s38.text.010",
    "kind": "cognition",
@@ -52,13 +42,24 @@
   },
   {
    "turn": "s38.text.011",
-   "kind": "cognition",
-   "text": "keigo_shibata: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s38.text.011",
    "kind": "horror",
    "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, keigo_shibata). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
+  },
+  {
+   "turn": "s38.text.012",
+   "kind": "cognition",
+   "text": "keigo_shibata: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s38.text.011"
+  },
+  {
+   "turn": "s38.text.012",
+   "kind": "things",
+   "text": "keigo_assist_device: изменён предмет вне учёта; введён без проверки прежнего состояния"
+  },
+  {
+   "turn": "s38.text.012",
+   "kind": "horror",
+   "text": "karin: dread без saw. Страх растёт только из увиденного или полученного по каналу"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
