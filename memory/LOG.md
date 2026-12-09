@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.068: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
 - s38.text.067: Какаши Хатакэ (`npc/kakashi`)
 - s38.text.066: Какаши Хатакэ (`npc/kakashi`)
 - s38.text.065: Какаши Хатакэ (`npc/kakashi`)
