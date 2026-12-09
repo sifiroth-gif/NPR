@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.003: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s38.text.002: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s38.text.001: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s37.text.072: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
@@ -61,4 +62,3 @@
 - s37.text.018: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
 - s37.text.017: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
 - s37.text.016: Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`)
-- s37.text.015: Минаги Дзэн (`npc/minagi_zen`), Хаяма Кэйдзо (`npc/hayama_keizo`), Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`), бой
