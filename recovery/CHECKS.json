@@ -1,23 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.015",
+ "cursor": "s37.text.016",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.013",
-   "kind": "cognition",
-   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.013",
-   "kind": "things",
-   "text": "minagi_account_statement_s37: новый предмет без why — откуда он взялся"
-  },
-  {
-   "turn": "s37.text.013",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, amend_reason не пиши; вся запись сверх сцены 4537 знаков (норма до 4000); крупнее всего: cast 966, rolls 893, scene 576; повторно открыты npc/minagi_zen, items/minagi_receipts: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
   {
    "turn": "s37.text.014",
    "kind": "cognition",
@@ -36,13 +21,19 @@
   },
   {
    "turn": "s37.text.015",
-   "kind": "cognition",
-   "text": "kusa_gate_guard_s37: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.015",
    "kind": "write",
    "text": "Запись хода: review: нужен только predecessor, feedback не пиши."
+  },
+  {
+   "turn": "s37.text.016",
+   "kind": "cognition",
+   "text": "kusa_gate_guard_s37: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s37.text.015"
+  },
+  {
+   "turn": "s37.text.016",
+   "kind": "horror",
+   "text": "kusa_gate_guard_s37: ступень 1→проверка личности прыжком; лестница идёт по одной ступени за ход"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
