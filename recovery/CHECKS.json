@@ -1,29 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.016",
+ "cursor": "s37.text.017",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.014",
-   "kind": "cognition",
-   "text": "hayama_keizo: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.014",
-   "kind": "cognition",
-   "text": "minagi_zen: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s37.text.013"
-  },
-  {
-   "turn": "s37.text.014",
-   "kind": "new_character",
-   "text": "В сцене говорит «хаяма кэйдзо» с именем, а страницы нет. Если это не разовый фон, добавь в следующий ход d.cast.<id> с name, look и facts."
-  },
-  {
-   "turn": "s37.text.015",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, feedback не пиши."
-  },
   {
    "turn": "s37.text.016",
    "kind": "cognition",
@@ -34,6 +13,22 @@
    "turn": "s37.text.016",
    "kind": "horror",
    "text": "kusa_gate_guard_s37: ступень 1→проверка личности прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s37.text.017",
+   "kind": "cognition",
+   "text": "nao: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s37.text.017",
+   "kind": "horror",
+   "text": "nao: ступень 4→пересмотр прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s37.text.017",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, feedback не пиши.",
+   "since": "s37.text.015"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

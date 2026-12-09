@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.017: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), бой
 - s37.text.016: kusa_gate_guard_s37 (`npc/kusa_gate_guard_s37`), Глава Кусагакуре (`npc/kusa_head`), Такаги Рэн (`npc/takagi_ren`)
 - s37.text.015: Минаги Дзэн (`npc/minagi_zen`), hayama_keizo (`npc/hayama_keizo`), kusa_gate_guard_s37 (`npc/kusa_gate_guard_s37`), бой
 - s37.text.014: Минаги Дзэн (`npc/minagi_zen`), hayama_keizo (`npc/hayama_keizo`), бой
@@ -58,4 +59,3 @@
 - s35.text.098: Дзюсиро Укитакэ (`npc/ukitake`)
 - s35.text.097: Дзюсиро Укитакэ (`npc/ukitake`), поправки игрока: 2
 - s35.text.096: Дзюсиро Укитакэ (`npc/ukitake`)
-- s35.text.095: Дзюсиро Укитакэ (`npc/ukitake`)
