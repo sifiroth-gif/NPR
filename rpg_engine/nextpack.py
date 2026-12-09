@@ -15,7 +15,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import cognition, directives, dread, inquiry, lore, medical, will, fusion, narrative
+from . import authorial, cognition, directives, dread, inquiry, lore, medical, will, fusion, narrative
 
 PATH = "recovery/NEXT.json"
 from .limits import NEXT_HARD as HARD_BYTES, NEXT_TARGET as TARGET_BYTES  # noqa: E402
@@ -130,6 +130,10 @@ def must(hot, always_present=(), entries=None, *, unlimited=False, followups=Tru
     """
     out = inquiry.must(hot)
     for entry, names, turn in (lore.first_sight(hot, entries or []) if unlimited else lore.first_sight(hot, entries or [])[:1]):
+        if authorial.active_cursor(hot):
+            out.append(f"След увиденного: {', '.join(names[:5])} впервые столкнулись с «{entry.get('title') or entry['id']}» "
+                       f"({turn}). Учитывай событие в их знании и действиях; dread фиксируй при реальном изменении или осмысленной реакции.")
+            continue
         out.append(f"След увиденного: {', '.join(names[:5])} впервые столкнулись с «{entry.get('title') or entry['id']}» "
                    f"({turn}). Это не проходит за ход: {entry.get('first_sight') or 'вопросы, отрицание, страх, слух'} "
                    "— в этой сцене и за кадром; запиши в их dread.")
@@ -234,7 +238,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
             pack["news_offer"] = news["must"]
         # Text and turn-count heuristics can suggest a revision. They cannot
         # establish an in-world motive, a new incident or a deadline.
-        advisory = next((extra[k] for k in ("favor", "drama", "unease") if (extra or {}).get(k)), None)
+        advisory_keys = ("favor", "drama") if authorial.active_cursor(hot) else ("favor", "drama", "unease")
+        advisory = next((extra[k] for k in advisory_keys if (extra or {}).get(k)), None)
         if not advisory and news and not news.get("id"):
             advisory = news.get("must")
         if advisory:
@@ -246,7 +251,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         duty = must(hot, always_present, entries)
         if (extra or {}).get("drama"):   # глава, почин, разговор NPC, ритм — один пункт (drama.must)
             duty = [extra["drama"]] + duty[:2]
-        if (extra or {}).get("unease"):  # тревога рядом с Шики пропала (favor.unease_must)
+        if not authorial.active_cursor(hot) and (extra or {}).get("unease"):  # тревога рядом с Шики пропала (favor.unease_must)
             duty = [extra["unease"]] + duty[:2]
         if (extra or {}).get("favor"):   # мир не подыгрывает: окно похвал и уступок перекошено (favor.must)
             duty = [extra["favor"]] + duty[:2]
@@ -269,9 +274,9 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                                      "встречаются там, куда дойдёт канал — слух, документ, человек, перемена; "
                                      "исход, требующий встречи с Шики, случается в ближайшей возможной сцене.",
                              "events": happened}
-    pack["form"] = FORM
+    pack["form"] = FORM if not authorial.active_cursor(hot) else FORM.replace("Последняя строка", authorial.RULE + " Последняя строка")
     for key in ("arc", "canon_review", "canon", "style"):   # события арки, канон к сцене, образец манеры
-        if (extra or {}).get(key):
+        if (extra or {}).get(key) and (key != "style" or not authorial.active_cursor(hot)):
             pack[key] = extra[key]
     if echoed:
         pack["echo"] = echoed
@@ -416,8 +421,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                            if isinstance(kit, dict) else {"status": "unknown"},
         }
     if (extra or {}).get("capabilities"):
-        from .preflight import RULE as preflight_rule
-        pack["preflight"] = preflight_rule
+        from .preflight import RULE, ADAPTIVE_RULE
+        pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else RULE
     attach_narrative(pack, (extra or {}).get("narrative"))
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
@@ -617,9 +622,9 @@ def _attach_source_routes(state_dir, pack):
 
 def attach_narrative(pack, chapter):
     if chapter is not None:
-        from .preflight import NARRATIVE_RULE
+        from .preflight import NARRATIVE_RULE, ADAPTIVE_NARRATIVE_RULE
         pack["narrative"] = chapter
-        pack["preflight"] = NARRATIVE_RULE
+        pack["preflight"] = ADAPTIVE_NARRATIVE_RULE if authorial.enabled(pack.get("next_id")) else NARRATIVE_RULE
 
 
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,

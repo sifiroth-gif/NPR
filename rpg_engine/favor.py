@@ -252,7 +252,10 @@ def must(hot):
 
 
 def unease_must(hot, always=()):
-    """Пункт must: CALM_MAX ходов подряд с людьми рядом и без тревоги — три приёма по кругу."""
+    """Historical calm quota; retired by the authorial v2 transition."""
+    from . import authorial
+    if authorial.active_cursor(hot):
+        return None
     people = [k for k in (hot.get("scene") or {}).get("present") or [] if k not in ("shiki", "player") and k not in always]
     if not people:   # рядом никого (25.11.2026: змеи ушли, а пункт о тревоге людей остался)
         return None

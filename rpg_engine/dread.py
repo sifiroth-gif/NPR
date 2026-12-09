@@ -26,7 +26,7 @@ NPC в сцене и без ступени или ``d.horror`` в пакет с�
 """
 from __future__ import annotations
 
-from . import prose_lint
+from . import authorial, prose_lint
 
 LADDER = (
     ("впечатление", "Человек видит Шики и объясняет его по своему опыту: болезнь, рана, слух, запретное искусство — или не придаёт значения. Ауры нет; телом — не больше одного штриха за сцену."),
@@ -135,27 +135,33 @@ def after_turn(hot, turn, inner, delta):
     skip = set(turn.get("_always") or ())
     present = [k for k in ((hot.get("scene") or {}).get("present") or [])
                if k != "shiki" and k in cast and k not in skip]
+    adaptive = authorial.enabled(turn_id)
     fed = any(valid((inner.get(k) or {}).get("dread")) for k in present)
-    # Реакция каждого присутствующего на Шики: первая — в ту же встречу, дальше —
-    # при новом увиденном. Общая заметка d.horror её не заменяет: с s08.058 ведущий
-    # закрывал счётчик фразой «реакций обычных людей нет», пока рядом были люди.
-    react = state.setdefault("react", {})
-    for key in list(react):
-        if key not in present:
-            react.pop(key)
-    for key in present:
-        row = react.setdefault(key, {"since": turn_id, "need": True, "quiet": 0})
-        if valid((inner.get(key) or {}).get("dread")):
-            row.update(need=False, quiet=0, last=turn_id)
-        else:
-            row["quiet"] = int(row.get("quiet", 0)) + 1
+    if adaptive:
+        # Keep actual dread profiles and event log; retire artificial pressure.
+        for key in ("react", "quiet", "due"):
+            state.pop(key, None)
+    else:
+        # Реакция каждого присутствующего на Шики: первая — в ту же встречу, дальше —
+        # при новом увиденном. Общая заметка d.horror её не заменяет: с s08.058 ведущий
+        # закрывал счётчик фразой «реакций обычных людей нет», пока рядом были люди.
+        react = state.setdefault("react", {})
+        for key in list(react):
+            if key not in present:
+                react.pop(key)
+        for key in present:
+            row = react.setdefault(key, {"since": turn_id, "need": True, "quiet": 0})
+            if valid((inner.get(key) or {}).get("dread")):
+                row.update(need=False, quiet=0, last=turn_id)
+            else:
+                row["quiet"] = int(row.get("quiet", 0)) + 1
     if delta.get("horror"):
         fed = fed or not present
         log = state.setdefault("log", [])
         log[:] = [x for x in log if x.get("turn") != turn_id]
         log.append({"turn": turn_id, "what": _short(delta["horror"], 300)})
         del log[:-LOG_KEEP]
-    if present:
+    if present and not adaptive:
         if fed:
             state["quiet"] = 0
             state.pop("due", None)
@@ -178,11 +184,11 @@ def after_turn(hot, turn, inner, delta):
         for name in names | set(item.get("soma", [])):
             counts[name] = counts.get(name, 0) + 1
     state["worn"] = sorted(name for name, n in counts.items() if n >= 2)
-    if len(motifs["look"]) > 1:
+    if not adaptive and len(motifs["look"]) > 1:
         _check(hot, turn_id, "look",
                f"внешность Шики описана {len(motifs['look'])} раза ({', '.join(motifs['look'])}). "
                "Ужас — в чужом поступке и последствии, а не в облике")
-    if len(motifs["soma"]) > 2:
+    if not adaptive and len(motifs["soma"]) > 2:
         _check(hot, turn_id, "soma",
                f"типовые реакции тела: {', '.join(motifs['soma'])}. Замени одним поступком")
 
@@ -205,6 +211,8 @@ def seed_motifs(hot, rows):
 
 def pending(hot, present, always_present=()):
     """Присутствующие без реакции на Шики: [(ключ, строка состояния)] — новые первыми."""
+    if authorial.active_cursor(hot):
+        return []
     react = (hot.get("_horror") or {}).get("react") or {}
     rows = []
     for key in present:
@@ -232,7 +240,7 @@ def summary(hot, key):
         if dread.get("does"):
             bits.append(f"делает: {dread['does']}")
     else:
-        bits.append("реакции на Шики ещё нет")
+        bits.append("нет зафиксированной перемены отношения" if authorial.active_cursor(hot) else "реакции на Шики ещё нет")
     if lever:
         bits.append(f"рычаг: {_short(lever, 120)}")
     return _short("; ".join(bits), 330)
@@ -242,6 +250,7 @@ def brief(hot, present):
     """Блок ``horror`` пакета сцены: что делать с хоррором в этой сцене."""
     cast = hot.get("cast") or {}
     state = hot.get("_horror") or {}
+    adaptive = authorial.active_cursor(hot)
     npcs = {}
     for key in present:
         if key == "shiki" or key not in cast:
@@ -250,6 +259,8 @@ def brief(hot, present):
         dread = profile.get("dread")
         lever = ((profile.get("psyche") or {}).get("deep_fear") or cast[key].get("fears") or "")
         if dread is None:
+            if adaptive:
+                continue
             npcs[key] = {"stage": None, "lever": _short(lever, 200),
                          "next": "Откалибруй: первая запись dread со stage по сыгранному "
                                  "(0–4) и saw из конкретного прежнего хода."}
@@ -261,12 +272,12 @@ def brief(hot, present):
                      "next": ("Новый факт — возможный сдвиг; иначе hold/down. " + LADDER[min(TOP, stage + 1)][1])
                      if stage < TOP else "Решение принято; последствия, hold/down, не повторяй страх."}
     return {
-        "rule": "Ужас создают чужие решения и необратимые последствия, а не облик Шики. "
+        "rule": authorial.RULE if adaptive else "Ужас создают чужие решения и необратимые последствия, а не облик Шики. "
                 "Внешность — одна деталь при первой встрече или при перемене; телом — не больше одного штриха. "
                 "Реакция из знания и мотива; страх не обязателен. Смотри lever.",
         "npcs": npcs,
-        "quiet": state.get("quiet", 0),
-        "due": state.get("due"),
+        "quiet": 0 if adaptive else state.get("quiet", 0),
+        "due": None if adaptive else state.get("due"),
         "worn": state.get("worn", []),
         "recent": (state.get("log") or [])[-3:],
     }

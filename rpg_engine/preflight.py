@@ -12,7 +12,7 @@ import math
 import re
 from pathlib import Path
 
-from . import cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard, narrative, player_gate
+from . import authorial, cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard, narrative, player_gate
 
 # Player's binding instruction s17.text.110; do not retroactively judge old turns.
 DESCRIPTION_FROM = (17, 111)
@@ -40,7 +40,7 @@ def description_errors(turn):
         except ValueError as exc:
             return [str(exc)]
         return []
-    if hot.turn_number(turn["id"]) < DESCRIPTION_FROM:
+    if authorial.enabled(turn["id"]) or hot.turn_number(turn["id"]) < DESCRIPTION_FROM:
         return []
     text = turn.get("gm", "")
     text = re.sub(r"<(?:box|svg|caption|text)\b[^>]*>.*?</(?:box|svg|caption|text)>", "", text, flags=re.S)
@@ -80,7 +80,7 @@ def sensory_review_notes(turn, present=None):
     """Diagnostic prompts, not automatic claims about intent, quality or anatomy."""
     if turn.get("kind") in ("ooc", "technical", "void"):
         return []
-    if hot.turn_number(turn["id"]) < SENSORY_PRIORITY_FROM:
+    if authorial.enabled(turn["id"]) or hot.turn_number(turn["id"]) < SENSORY_PRIORITY_FROM:
         return []
     scene = (turn.get("d") or {}).get("scene") or {}
     actors = scene.get("present")
@@ -119,6 +119,10 @@ QUALITY_RULE = (
 )
 NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], QUALITY_RULE)
 NARRATIVE_RULE = "До публикации: " + " ".join(NARRATIVE_CHECKLIST)
+ADAPTIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE)
+ADAPTIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_CHECKLIST)
+ADAPTIVE_NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE, QUALITY_RULE.replace("Для этой главы", "Для новых сцен"))
+ADAPTIVE_NARRATIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_NARRATIVE_CHECKLIST)
 LABEL = re.compile(r"^\*\*Мугами Шики:\*\*\s*[—–]\s*(.*)$", re.I | re.M)
 
 
@@ -346,7 +350,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if (packet.get("lag_status") or {}).get("status") == "projected":
         cues.append("Локальная проекция не обновляет знания NPC/мир/раны; проверь неизвестное адресно.")
     return {"mechanical_ok": not errors, "errors": errors, "review": cues,
-            "cost": cost, "checklist": list(NARRATIVE_CHECKLIST if chapter else CHECKLIST)}
+            "cost": cost, "checklist": list((ADAPTIVE_NARRATIVE_CHECKLIST if chapter else ADAPTIVE_CHECKLIST) if authorial.enabled(turn.get("id")) else (NARRATIVE_CHECKLIST if chapter else CHECKLIST))}
 
 
 def postcheck(turn):

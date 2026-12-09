@@ -16,6 +16,8 @@ import json
 import re
 from pathlib import Path
 
+from . import authorial
+
 SEED = "memory/_curated/directives.json"
 KEEP = 16
 RECENT_TURNS = 15
@@ -172,11 +174,29 @@ def _migration(state_dir):
     return result
 
 
+def _authorial_rows(rows):
+    """Project the explicitly approved revision; preserve old sources in history."""
+    for ident, text in authorial.REVISIONS.items():
+        old = rows.pop(ident, None)
+        if old is not None and text:
+            new_id = stable_id(text)
+            sources = old.get("from") or []
+            if isinstance(sources, str):
+                sources = [sources]
+            rows.setdefault(new_id, dict(old, id=new_id, text=text,
+                                        since="09.12.2026", **{"from": [*sources, authorial.SOURCE]}))
+    return rows
+
+
 def active(state_dir, hot):
     """Replay durable ops over the legacy curated list; no seed rewrite."""
     base = standing(state_dir) + _migration(state_dir) if state_dir is not None else []
     rows = {row["id"]: dict(row) for row in base}
+    migrated = False
     for event in hot.get("directive_events") or []:
+        if not migrated and authorial.enabled(event.get("turn")):
+            _authorial_rows(rows)
+            migrated = True
         kind = event["op"]
         if kind in ("revoke", "replace"):
             rows.pop(event["id"], None)
@@ -184,6 +204,8 @@ def active(state_dir, hot):
             rows[event["new_id"]] = {"id": event["new_id"], "text": event["text"],
                                       "scope": event.get("scope", "shiki"), "since": event["turn"],
                                       "from": [event["turn"], event["quote"]]}
+    if not migrated and authorial.active_cursor(hot):
+        _authorial_rows(rows)
     return list(rows.values())
 
 
@@ -270,10 +292,18 @@ def project_view(view, turn):
     ids = view.get("standing_ids") or []
     standing_text = view.get("standing") or []
     texts = dict(zip(ids, standing_text))
+    migrated = False
+    if authorial.enabled(turn.get("id")):
+        for ident, replacement in authorial.REVISIONS.items():
+            if ident in texts:
+                texts.pop(ident)
+                migrated = True
+                if replacement:
+                    texts.setdefault(stable_id(replacement), f"{replacement} (09.12.2026)")
     for item in _items(turn):
         if classify(item) == "standing" and not any(_norm(op["quote"]) in item for op in ops):
             ops = [*ops, {"op": "add", "text": item}]
-    if not ops:
+    if not ops and not migrated:
         return view
     if len(ids) != len(standing_text):
         raise ValueError("directive_ops: stale directive index; refresh NEXT")
