@@ -421,8 +421,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                            if isinstance(kit, dict) else {"status": "unknown"},
         }
     if (extra or {}).get("capabilities"):
-        from .preflight import RULE, ADAPTIVE_RULE
-        pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else RULE
+        from .preflight import RULE as preflight_rule, ADAPTIVE_RULE
+        pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else preflight_rule
     attach_narrative(pack, (extra or {}).get("narrative"))
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE

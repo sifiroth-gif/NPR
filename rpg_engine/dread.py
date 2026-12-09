@@ -269,8 +269,9 @@ def brief(hot, present):
         npcs[key] = {"stage": stage, "step": LADDER[stage][0],
                      "reads": dread.get("reads", ""), "does": dread.get("does", ""),
                      "lever": _short(lever, 200),
-                     "next": ("Новый факт — возможный сдвиг; иначе hold/down. " + LADDER[min(TOP, stage + 1)][1])
-                     if stage < TOP else "Решение принято; последствия, hold/down, не повторяй страх."}
+                     "next": ("Память об отношении; запись только при значимом изменении, без обязанности hold/down."
+                              if adaptive else ("Новый факт — возможный сдвиг; иначе hold/down. " + LADDER[min(TOP, stage + 1)][1])
+                              if stage < TOP else "Решение принято; последствия, hold/down, не повторяй страх.")}
     return {
         "rule": authorial.RULE if adaptive else "Ужас создают чужие решения и необратимые последствия, а не облик Шики. "
                 "Внешность — одна деталь при первой встрече или при перемене; телом — не больше одного штриха. "
