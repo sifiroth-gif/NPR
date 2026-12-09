@@ -1,21 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.028",
- "fold_errors": [
-  "recovery/TURN.json: PLAYER_GATE: Действие не покрыто по признакам ищу: иду в дом ищу чакра проводящую бумагу"
- ],
+ "cursor": "s37.text.029",
+ "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.026",
-   "kind": "horror",
-   "text": "nao: dread без saw. Страх растёт только из увиденного или полученного по каналу",
-   "since": "s37.text.022"
-  },
-  {
-   "turn": "s37.text.026",
-   "kind": "horror",
-   "text": "5 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (nao). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
-  },
   {
    "turn": "s37.text.027",
    "kind": "cognition",

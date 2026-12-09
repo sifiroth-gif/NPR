@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.029: Мугами Рику (`npc/mugami_riku`), бой
 - s37.text.028: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.027: Мугами Нао (`npc/nao`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.026: Мугами Нао (`npc/nao`)
@@ -58,4 +59,3 @@
 - s35.text.110: Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.109: Фуруоки Отогава (`npc/hell_tenth`)
 - s35.text.108: Фуруоки Отогава (`npc/hell_tenth`)
-- s35.text.107: Фуруоки Отогава (`npc/hell_tenth`)
