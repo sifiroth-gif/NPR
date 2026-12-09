@@ -1,38 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.009",
+ "cursor": "s38.text.010",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s38.text.007",
-   "kind": "canon",
-   "text": "Возраст: «**Минаги Дзэн:** — Восемнадцать лет, Мугами-сан.» — Мугами Шики: 41 на дату хода (род. 1263-04-28, прямая поправка игрока 24.11.2026: день рождения 28 апреля; 15 на экзамене 07.1278, 23 на 04.03 и 25.03.1287 (s10.text.051, s12.text.059)), не 18. Возраст считается от дня рождения по календарю игры (NEXT.ages); исправь следующим ходом."
-  },
-  {
-   "turn": "s38.text.007",
-   "kind": "cognition",
-   "text": "hayama_keizo: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s38.text.007",
-   "kind": "things",
-   "text": "minagi_account_receipts_s38: изменён предмет вне учёта; введён без проверки прежнего состояния"
-  },
-  {
-   "turn": "s38.text.007",
-   "kind": "horror",
-   "text": "mugami_yui: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
-  {
-   "turn": "s38.text.007",
-   "kind": "horror",
-   "text": "mugami_riku: dread без saw. Страх растёт только из увиденного или полученного по каналу"
-  },
-  {
-   "turn": "s38.text.009",
-   "kind": "cognition",
-   "text": "minato: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
   {
    "turn": "s38.text.009",
    "kind": "horror",
@@ -44,9 +14,41 @@
    "text": "hayama_keizo: dread без saw. Страх растёт только из увиденного или полученного по каналу"
   },
   {
-   "turn": "s38.text.009",
+   "turn": "s38.text.010",
+   "kind": "cognition",
+   "text": "itachi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.010",
+   "kind": "cognition",
+   "text": "kisame: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.010",
+   "kind": "cognition",
+   "text": "minato: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s38.text.009"
+  },
+  {
+   "turn": "s38.text.010",
    "kind": "review",
-   "text": "minato: offscreen knows+ requires knowledge_events with source/channel"
+   "text": "minato: offscreen knows+ requires knowledge_events with source/channel",
+   "since": "s38.text.009"
+  },
+  {
+   "turn": "s38.text.010",
+   "kind": "review",
+   "text": "itachi: offscreen knows+ requires knowledge_events with source/channel"
+  },
+  {
+   "turn": "s38.text.010",
+   "kind": "review",
+   "text": "kisame: offscreen knows+ requires knowledge_events with source/channel"
+  },
+  {
+   "turn": "s38.text.010",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4744 знаков (норма до 4000); крупнее всего: cast 1548, scene 528, world_reviewed 303."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
