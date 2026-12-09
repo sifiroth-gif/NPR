@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s37.text.064",
+  "cursor": "s37.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5809,8 +5809,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s37.text.064"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -7049,8 +7048,7 @@
     "kumoi_entetsu": {
       "aliases": [
         "kumoi entetsu",
-        "Энтэцу Кумои",
-        "kumoi_entetsu"
+        "Энтэцу Кумои"
       ],
       "facts": [],
       "id": "kumoi_entetsu",
@@ -7098,8 +7096,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kumoi_entetsu.json",
-        "s37.text.064"
+        "recovery/cast/kumoi_entetsu.json"
       ]
     },
     "kumoi_forge_keys": {
@@ -9649,8 +9646,7 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику",
-        "mugami_riku"
+        "Мугами Рику"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -9698,8 +9694,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "s37.text.064"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
@@ -9712,7 +9707,7 @@
       "id": "mugami_yui",
       "kind": "npc",
       "label": "Мугами Юи",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0023-03-24T08:15:00",
@@ -9720,13 +9715,6 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.066"
-        },
-        {
-          "at": "0028-04-08T12:31:00",
-          "excerpt": "а мы в посёлок ходили. Теперь просит, чтобы я там с ней не здоровалась при подружках. С улицы донеслось: **Мугами Юи:** — Мам, я всё слышу! Карин засмеялась. Рику уже стоял возле выхода с лодкой. Большой парус он аккуратно обернул вокруг мачты, а в карман суну",
-          "source": "archive/session-037-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s37.text.034"
         },
         {
           "at": "0028-04-08T18:17:00",
@@ -9741,28 +9729,35 @@
           "source": "archive/session-037-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s37.text.064"
+        },
+        {
+          "at": "0028-04-08T18:19:00",
+          "excerpt": "ираясь что-то сказать, но только кивнула. Сложила афишу пополам, ещё раз, и положила рядом с собой. **Мугами Юи:** — Знаешь, я в прошлом году перестала тебя искать. Она произнесла это почти шёпотом. **Мугами Юи:** — Рику ещё спрашивал, где ты, а я уже злилась ",
+          "source": "archive/session-037-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s37.text.065"
         }
       ],
       "projections": [
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s37.text.064",
-          "state": "Услышала согласие отца поговорить. Рассказала о своих попытках найти его чакру, спросила, ожидал ли он, что больше не увидит семью.",
+          "seen": "s37.text.065",
+          "state": "После честного ответа отца призналась, что год назад перестала искать его, однажды сказала Рику о его смерти и теперь испытывает стыд за то, что привыкла к отсутствию. Спрашивает, где он был.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         },
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "state": "Услышала согласие отца поговорить. Рассказала о своих попытках найти его чакру, спросила, ожидал ли он, что больше не увидит семью.",
+          "state": "После честного ответа отца призналась, что год назад перестала искать его, однажды сказала Рику о его смерти и теперь испытывает стыд за то, что привыкла к отсутствию. Спрашивает, где он был.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         }
       ],
       "sources": [
         "recovery/cast/mugami_yui.json",
         "recovery/HOT.json",
-        "s37.text.064"
+        "s37.text.065"
       ]
     },
     "naemnik_u_shakhty": {
@@ -21994,7 +21989,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s37.text.064",
+        "s37.text.065",
         "s29.text.023",
         "s29.text.024",
         "s29.text.025",
@@ -22004,7 +21999,8 @@
         "s37.text.001",
         "s37.text.002",
         "s37.text.003",
-        "s37.text.063"
+        "s37.text.063",
+        "s37.text.064"
       ]
     },
     "place:7f5d3f661f573b5c": {
@@ -37474,8 +37470,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -37524,8 +37519,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s37.text.064"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tikhiy_porog_seller": {
@@ -39285,5 +39279,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3902
+  "source_turns_indexed": 3903
 }
