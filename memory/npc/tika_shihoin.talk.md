@@ -1,4 +1,4 @@
-# Тика Сихоин · разговоры с Шики (78 ходов)
+# Тика Сихоин · разговоры с Шики (79 ходов)
 
 Дословно, по ходам: что персонаж говорил и что в том же ходе слышал от Шики. Это память о сказанном, а не о мыслях. Ход целиком — `archive/turns/sNN/<id>.md`.
 
@@ -7,4 +7,4 @@
 - s34: 21 ходов, s34.text.011–s34.text.104 → `memory/npc/tika_shihoin.talk.s34.md`
 - s35: 14 ходов, s35.text.067–s35.text.080 → `memory/npc/tika_shihoin.talk.s35.md`
 - s36: 1 ходов, s36.text.012–s36.text.012 → `memory/npc/tika_shihoin.talk.s36.md`
-- s37: 25 ходов, s37.text.002–s37.text.053 → `memory/npc/tika_shihoin.talk.s37.md`
+- s37: 26 ходов, s37.text.002–s37.text.054 → `memory/npc/tika_shihoin.talk.s37.md`

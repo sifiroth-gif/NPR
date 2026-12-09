@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.054: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
 - s37.text.053: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 2
 - s37.text.052: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), бой
 - s37.text.051: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
@@ -61,4 +62,3 @@
 - s36.text.016: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), поправки игрока: 1
 - s36.text.015: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Рин Нохара (`npc/rin_nohara`), план сюжета, поправки игрока: 3
 - s36.text.014: поправки игрока: 1
-- s36.text.013: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Дзанму-но-Гайо (`npc/dzanmu`), вещь `shiki_internal_medicine_books_s35`, вещь `shiki_internal_diagnostics_s35`, вещь `arata_gifts_children_s36`, вещь `tika_study_books_s36`, поправки игрока: 1
