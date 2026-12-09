@@ -1,19 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.024",
+ "cursor": "s38.text.025",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s38.text.022",
-   "kind": "horror",
-   "text": "ayano_shibata: dread без saw. Страх растёт только из увиденного или полученного по каналу",
-   "since": "s38.text.020"
-  },
-  {
-   "turn": "s38.text.022",
-   "kind": "horror",
-   "text": "5 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, keigo_shibata, ayano_shibata). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
-  },
   {
    "turn": "s38.text.023",
    "kind": "cognition",
@@ -66,13 +55,18 @@
   },
   {
    "turn": "s38.text.024",
-   "kind": "will",
-   "text": "«Рин Нохара» появляется уже 24 раз, а воли у него нет: задай d.cast.rin_nohara.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
-  },
-  {
-   "turn": "s38.text.024",
    "kind": "read",
    "text": "«Рин Нохара» вернулся в сцену, а его страница `npc/rin_nohara` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/rin_nohara.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
+  },
+  {
+   "turn": "s38.text.025",
+   "kind": "cognition",
+   "text": "council_delegate: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s38.text.025",
+   "kind": "horror",
+   "text": "rin_nohara: dread без saw. Страх растёт только из увиденного или полученного по каналу"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
