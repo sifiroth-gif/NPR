@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.039: Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.038: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
 - s38.text.037: Рин Нохара (`npc/rin_nohara`), Минато Намикадзе (`npc/minato`)
 - s38.text.036: Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
@@ -58,4 +59,3 @@
 - s37.text.054: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
 - s37.text.053: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 2
 - s37.text.052: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), бой
-- s37.text.051: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
