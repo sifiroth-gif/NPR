@@ -1,23 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.014",
+ "cursor": "s37.text.015",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.012",
-   "kind": "things",
-   "text": "minagi_receipts: изменён предмет вне учёта; введён без проверки прежнего состояния"
-  },
-  {
-   "turn": "s37.text.012",
-   "kind": "things",
-   "text": "mugami_minagi_account_folder_s37: новый предмет без why — откуда он взялся"
-  },
-  {
-   "turn": "s37.text.012",
-   "kind": "horror",
-   "text": "3 ход(а) подряд рядом с Шики ни у кого не записана реакция на него (karin, mugami_riku). Что каждый увидел и решил — d.cast.<id>.dread; d.horror её не заменяет. Нового не было — dread.hold с тем, что подтвердилось."
-  },
   {
    "turn": "s37.text.013",
    "kind": "cognition",
@@ -48,6 +33,16 @@
    "turn": "s37.text.014",
    "kind": "new_character",
    "text": "В сцене говорит «хаяма кэйдзо» с именем, а страницы нет. Если это не разовый фон, добавь в следующий ход d.cast.<id> с name, look и facts."
+  },
+  {
+   "turn": "s37.text.015",
+   "kind": "cognition",
+   "text": "kusa_gate_guard_s37: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s37.text.015",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, feedback не пиши."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

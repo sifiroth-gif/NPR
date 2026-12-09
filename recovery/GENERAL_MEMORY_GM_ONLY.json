@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s37.text.014",
+  "cursor": "s37.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3418,13 +3418,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s37.text.014"
+          "seen": "s37.text.015",
+          "state": "Сверяет книги МД-091 с Минаги, намерен закончить к вечеру."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
-        "recovery/HOT.json",
-        "s37.text.014"
+        "s37.text.015"
       ]
     },
     "hayashi_iii": {
@@ -7477,11 +7477,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s37.text.013"
+          "seen": "s37.text.015"
         }
       ],
       "sources": [
-        "recovery/cast/kusa_gate_guard_s37.json"
+        "recovery/cast/kusa_gate_guard_s37.json",
+        "recovery/HOT.json",
+        "s37.text.015"
       ]
     },
     "kusa_head": {
@@ -8814,7 +8816,7 @@
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -8822,13 +8824,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0013-03-24T12:23:00",
-          "excerpt": "ья… **Эй:** — Би. Даже не начинай. У дальнего стола собрались Асума, Асумага Тосэ, Мидзухара Аки и Хаясэ Рэн. Минаги Дзэн беседовал с Акихиро, а Джуго и Суйгецу устроились поближе к берегу. Сота держался немного в стороне от шумной компании, наблюдая за пригот",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.064"
         },
         {
           "at": "0028-04-08T08:13:00",
@@ -8843,26 +8838,27 @@
           "source": "archive/session-037-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s37.text.014"
+        },
+        {
+          "at": "0028-04-08T08:27:00",
+          "excerpt": "и Дзэна Минаги уже потянулся к календарю, когда Шики заговорил. **Мугами Шики:** — Загляну завтра. **Минаги Дзэн:** — Буду ждать. Старик проводил его взглядом. Лишь когда Шики оказался у выхода, он окликнул своего партнёра. **Минаги Дзэн:** — Кэйдзо, достань к",
+          "source": "archive/session-037-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s37.text.015"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s37.text.014",
-          "state": "Получил согласие Шики на подготовку документов с преемником, представил Хаяму Кэйдзо. Передача обязательств ещё не оформлена.",
+          "seen": "s37.text.015",
+          "state": "Услышал намерение Шики зайти завтра. Продолжает сверку с Хаямой; оформление не завершено.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
-          "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
-        },
-        {
-          "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Получил согласие Шики на подготовку документов с преемником, представил Хаяму Кэйдзо. Передача обязательств ещё не оформлена.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
-        "recovery/HOT.json",
-        "s37.text.014"
+        "s37.text.015"
       ]
     },
     "minase": {
@@ -15006,6 +15002,24 @@
       "projections": [],
       "sources": [
         "s17.text.017"
+      ]
+    },
+    "place:38381e881327de96": {
+      "aliases": [
+        "place:38381e881327de96",
+        "Страна Травы, главные ворота Кусагакуре",
+        "Страна Травы",
+        "главные ворота Кусагакуре"
+      ],
+      "facts": [],
+      "id": "place:38381e881327de96",
+      "kind": "place",
+      "label": "Страна Травы, главные ворота Кусагакуре",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s37.text.015"
       ]
     },
     "place:3857377ced966622": {
@@ -29887,7 +29901,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s37.text.014",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
@@ -29895,7 +29908,8 @@
         "s20.text.124",
         "s20.text.125",
         "s22.text.093",
-        "s37.text.013"
+        "s37.text.013",
+        "s37.text.014"
       ]
     },
     "place:e5c5a9f41fa4fc95": {
@@ -38888,5 +38902,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3852
+  "source_turns_indexed": 3853
 }
