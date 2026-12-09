@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.066: Мугами Юи (`npc/mugami_yui`), поправки игрока: 1
 - s37.text.065: Мугами Юи (`npc/mugami_yui`)
 - s37.text.064: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.063: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), план сюжета
@@ -61,4 +62,3 @@
 - s37.text.009: Мугами Карин (`npc/karin`)
 - s37.text.008: Мугами Карин (`npc/karin`)
 - s37.text.007: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`), Рин Нохара (`npc/rin_nohara`)
-- s37.text.006: Мугами Карин (`npc/karin`), Мифунэ (`npc/mifune`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)

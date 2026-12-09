@@ -1,15 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.065",
- "fold_errors": [
-  "recovery/TURN.json@a65f2cc: directive_ops: quote is not in player GM address"
- ],
+ "cursor": "s37.text.066",
+ "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.063",
-   "kind": "write",
-   "text": "Запись хода: review: нужен только predecessor, feedback_on, raw_player не пиши; повторно открыты npc/karin: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
   {
    "turn": "s37.text.064",
    "kind": "review",
@@ -17,17 +10,22 @@
   },
   {
    "turn": "s37.text.065",
+   "kind": "review",
+   "text": "Описания: только 3 содержательных абзацев, 61 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
+  },
+  {
+   "turn": "s37.text.066",
    "kind": "cognition",
    "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s37.text.063"
   },
   {
-   "turn": "s37.text.065",
-   "kind": "review",
-   "text": "Описания: только 3 содержательных абзацев, 61 слов; нужно ≥3 абзацев по ≥8 слов и ≥180 слов повествования. Допиши сцену до публикации."
+   "turn": "s37.text.066",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, feedback_on, interpretation, raw_player, repair не пиши; вся запись сверх сцены 4560 знаков (норма до 4000); крупнее всего: cast 1037, scene 583, canon+ 546."
   },
   {
-   "turn": "s37.text.065",
+   "turn": "s37.text.066",
    "kind": "plot",
    "text": "У сквозного сюжета нет активной главы: открой следующую главу с концовками и пределом."
   }
