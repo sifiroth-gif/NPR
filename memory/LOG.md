@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.056: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 2
 - s37.text.055: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`)
 - s37.text.054: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`)
 - s37.text.053: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 2
@@ -61,4 +62,3 @@
 - s36.text.018: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), поправки игрока: 1
 - s36.text.017: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Рин Нохара (`npc/rin_nohara`), поправки игрока: 1
 - s36.text.016: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), поправки игрока: 1
-- s36.text.015: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Акихиро (`npc/akihiro`), Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Рин Нохара (`npc/rin_nohara`), план сюжета, поправки игрока: 3

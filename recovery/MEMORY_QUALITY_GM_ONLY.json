@@ -1,17 +1,16 @@
 {
   "current_focus": [
-    "mugami_riku",
-    "tika_shihoin",
     "western_nest_young_courier",
     "place:cdb920ccbfa3eec5"
   ],
-  "cursor": "s37.text.055",
+  "cursor": "s37.text.056",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2369,
-  "index_entities": 1492,
-  "index_source_records": 3893,
-  "indexed_cursor": "s37.text.055",
+  "focus_bytes": 1064,
+  "index_entities": 1494,
+  "index_source_records": 3894,
+  "indexed_cursor": "s37.text.056",
   "kinds": {
+    "canon": 2,
     "entity": 2,
     "item": 58,
     "npc": 369,
@@ -24,6 +23,18 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s37.text.056:0",
+      "kind": "canon"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s37.text.056:1",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -470,9 +481,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
