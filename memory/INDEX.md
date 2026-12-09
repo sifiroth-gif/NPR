@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s37.text.030`
+# Карта мира NPR · на ходе `s37.text.031`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,11 +6,12 @@
 - места · `places/INDEX` (529) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (400)
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
-- Рин Нохара (Нохара) — Куноичи-медик, давняя знакомая Шики. Юи позвала её на террасу; открывать медици… · `npc/rin_nohara` · в сцене
+- Тика Сихоин (Тика, Сихоин) — Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в чел… · `npc/tika_shihoin` · в сцене
+- Энтэцу Кумои (Энтэцу, Кумои) — Бывший первый капитан IX отряда, кузнец. Перешёл с Шики в Страну Рек в человече… · `npc/kumoi_entetsu` · в сцене
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
+- Рин Нохара (Нохара) — Куноичи-медик, давняя знакомая Шики. Юи позвала её на террасу; открывать медици… · `npc/rin_nohara`
 - Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
 - Мугами Юи — Старшая дочь · `npc/mugami_yui`
-- Тика Сихоин (Тика, Сихоин) — Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в чел… · `npc/tika_shihoin`
 - Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao`
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
 - kusa_gate_guard_s37 —  · `npc/kusa_gate_guard_s37`
@@ -18,7 +19,6 @@
 - Такаги Рэн (Такаги) — Старший личной охраны главы Кусагакуре, командует шестью прибывшими шиноби из р… · `npc/takagi_ren`
 - hayama_keizo —  · `npc/hayama_keizo`
 - Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
-- Энтэцу Кумои (Энтэцу, Кумои) — Бывший первый капитан IX отряда, кузнец. Перешёл с Шики в Страну Рек в человече… · `npc/kumoi_entetsu`
 - Мифунэ — Главнокомандующий самураями Страны Железа, организатор Совета · `npc/mifune`
 - Мугами Акихиро (Акихиро) — Отец Шики. При жизни фармацевт и снабженец, работал у Сэйны. Умер в январе 1305… · `npc/akihiro`
 - Дзанму-но-Гайо — Единый занпакто Араты; сейчас запечатан, контакт голосом по… · `npc/dzanmu`
@@ -410,7 +410,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (263)
+## Вещи (264)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -428,6 +428,7 @@
 - `bleach_legal_folder` · `items/bleach_legal_folder`
 - `bounty_notices` · `items/bounty_notices`
 - `cash_1184` · `items/cash_1184`
+- `chakra_test_paper_shiki_s37` · `items/chakra_test_paper_shiki_s37`
 - `cloud_borax_s26` · `items/cloud_borax_s26`
 - `cloud_double_corpse_s26` · `items/cloud_double_corpse_s26`
 - `cloud_floor_cleaner_s26` · `items/cloud_floor_cleaner_s26`
