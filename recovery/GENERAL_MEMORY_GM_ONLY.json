@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s37.text.013",
+  "cursor": "s37.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3405,6 +3405,28 @@
         "recovery/cast/hashirama.json"
       ]
     },
+    "hayama_keizo": {
+      "aliases": [
+        "hayama keizo",
+        "hayama_keizo"
+      ],
+      "facts": [],
+      "id": "hayama_keizo",
+      "kind": "npc",
+      "label": "hayama_keizo",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s37.text.014"
+        }
+      ],
+      "sources": [
+        "recovery/cast/hayama_keizo.json",
+        "recovery/HOT.json",
+        "s37.text.014"
+      ]
+    },
     "hayashi_iii": {
       "aliases": [
         "hayashi iii",
@@ -5788,8 +5810,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s37.text.013"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -8793,7 +8814,7 @@
       "id": "minagi_zen",
       "kind": "npc",
       "label": "Минаги Дзэн",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0010-02-12T16:29:00",
@@ -8801,13 +8822,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.072"
-        },
-        {
-          "at": "0013-03-11T20:08:00",
-          "excerpt": "аз уж приглашаем Аки и Рэна, его тоже стоит позвать. Карин добавила ещё одну строку. **Мугами Карин:** — Минаги Дзэн. Именно через него я получила деньги на строительство нашего дома. Хотелось бы пригласить его лично, а не только поблагодарить за помощь. Она н",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.022"
         },
         {
           "at": "0013-03-24T12:23:00",
@@ -8822,26 +8836,33 @@
           "source": "archive/session-037-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s37.text.013"
+        },
+        {
+          "at": "0028-04-08T08:24:00",
+          "excerpt": ", нуууу, в общем они больше мне не доступны. Можете сразу на имя приемника. Минаги приподнял брови. **Минаги Дзэн:** — Две расписки. Я ведь просил вас хранить их порознь, Мугами-сан. Он постучал по перегородке костяшками пальцев. **Минаги Дзэн:** — Кэйдзо, под",
+          "source": "archive/session-037-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s37.text.014"
         }
       ],
       "projections": [
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "seen": "s37.text.013",
-          "state": "Жив, занимается делами, планирует передать текущую работу младшему партнёру. Показал Шики мартовскую ведомость по МД-091, хочет согласовать судьбу договора. Не согласована передача обязательств, выдача денег или новый договор.",
+          "seen": "s37.text.014",
+          "state": "Получил согласие Шики на подготовку документов с преемником, представил Хаяму Кэйдзо. Передача обязательств ещё не оформлена.",
           "voice": "Спокойный сухой деловой тон, без ложного дружелюбия.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         },
         {
           "fears": "Нарушение нейтралитета, убийство клиента в конторе, разоблачение покупателей.",
-          "state": "Жив, занимается делами, планирует передать текущую работу младшему партнёру. Показал Шики мартовскую ведомость по МД-091, хочет согласовать судьбу договора. Не согласована передача обязательств, выдача денег или новый договор.",
+          "state": "Получил согласие Шики на подготовку документов с преемником, представил Хаяму Кэйдзо. Передача обязательств ещё не оформлена.",
           "wants": "Удерживать надежных исполнителей и безопасный доход от комиссий."
         }
       ],
       "sources": [
         "recovery/cast/minagi_zen.json",
         "recovery/HOT.json",
-        "s37.text.013"
+        "s37.text.014"
       ]
     },
     "minase": {
@@ -9288,8 +9309,7 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику",
-        "mugami_riku"
+        "Мугами Рику"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -9337,8 +9357,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "s37.text.013"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
@@ -29868,14 +29887,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s37.text.013",
+        "s37.text.014",
         "s09.text.095",
         "s20.text.121",
         "s20.text.122",
         "s20.text.123",
         "s20.text.124",
         "s20.text.125",
-        "s22.text.093"
+        "s22.text.093",
+        "s37.text.013"
       ]
     },
     "place:e5c5a9f41fa4fc95": {
@@ -38868,5 +38888,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3851
+  "source_turns_indexed": 3852
 }
