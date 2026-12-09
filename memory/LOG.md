@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.031: Тика Сихоин (`npc/tika_shihoin`)
 - s38.text.030: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.029: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.028: Мори Садао (`npc/council_delegate`)
@@ -58,4 +59,3 @@
 - s37.text.046: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
 - s37.text.045: Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), Энтэцу Кумои (`npc/kumoi_entetsu`)
 - s37.text.044: Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой
-- s37.text.043: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой

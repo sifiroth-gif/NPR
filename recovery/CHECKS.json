@@ -1,14 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s38.text.030",
+ "cursor": "s38.text.031",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s38.text.028",
-   "kind": "cognition",
-   "text": "council_delegate: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s38.text.025"
-  },
   {
    "turn": "s38.text.029",
    "kind": "horror",
@@ -41,16 +35,6 @@
   },
   {
    "turn": "s38.text.030",
-   "kind": "cognition",
-   "text": "tika_shihoin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s38.text.030",
-   "kind": "horror",
-   "text": "tika_shihoin: ступень 4→необратимость прыжком; лестница идёт по одной ступени за ход"
-  },
-  {
-   "turn": "s38.text.030",
    "kind": "horror",
    "text": "kumoi_entetsu: ступень 4→необратимость прыжком; лестница идёт по одной ступени за ход"
   },
@@ -58,6 +42,18 @@
    "turn": "s38.text.030",
    "kind": "horror",
    "text": "mugami_riku: ступень 4→необратимость прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s38.text.031",
+   "kind": "cognition",
+   "text": "tika_shihoin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s38.text.030"
+  },
+  {
+   "turn": "s38.text.031",
+   "kind": "horror",
+   "text": "tika_shihoin: ступень 4→необратимость прыжком; лестница идёт по одной ступени за ход",
+   "since": "s38.text.030"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
