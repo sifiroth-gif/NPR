@@ -20,7 +20,7 @@ source — точный текст внутри #…# без внешних пр
 // turn: полный черновик, sha: подтверждённый SHA TURN.json
 const repo = "sifiroth-gif/NPR";
 const code = await tools.mcp__GitHub__fetch_blob({
-  repository_full_name: repo, blob_sha: "5ea4f55e8a0920175abab0c0479846528d4e5f97"
+  repository_full_name: repo, blob_sha: "97a2ff15cc7322dbbde31c6a75b093beafd85a5f"
 });
 const gate = Function("return (" + code.result.content + ")")();
 const result = gate(turn);
