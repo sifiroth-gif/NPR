@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.049: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), поправки игрока: 1
 - s37.text.048: Тика Сихоин (`npc/tika_shihoin`), Коюки (`npc/western_nest_young_courier`), Мугами Рику (`npc/mugami_riku`)
 - s37.text.047: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
 - s37.text.046: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Коюки (`npc/western_nest_young_courier`), бой, поправки игрока: 1
@@ -61,4 +62,3 @@
 - s36.text.011: Тигири Сидзима (`npc/hell_captain_11`), Дандзиро Обана (`npc/hell_captain_12`), Ухин Дзэндзёдзи (`npc/hell_captain_13`), Сайдзо Сакахонэ (`npc/hell_captain_14`), Заэльаппоро Гранц (`npc/szayelaporro`), вещь `shijima_sword`, вещь `obana_sword`, вещь `zenjoji_sword`, вещь `sakahone_sword`, бой, поправки игрока: 2
 - s36.text.010: Тигири Сидзима (`npc/hell_captain_11`)
 - s36.text.009: Тигири Сидзима (`npc/hell_captain_11`)
-- s36.text.008: Тигири Сидзима (`npc/hell_captain_11`)
