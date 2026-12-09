@@ -60,4 +60,3 @@
 - s37.text.028: Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.027: Мугами Нао (`npc/nao`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.026: Мугами Нао (`npc/nao`)
-- s37.text.025: Мугами Нао (`npc/nao`)
