@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s37.text.007: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`), Рин Нохара (`npc/rin_nohara`)
 - s37.text.006: Мугами Карин (`npc/karin`), Мифунэ (`npc/mifune`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Тика Сихоин (`npc/tika_shihoin`)
 - s37.text.005: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Юи (`npc/mugami_yui`)
 - s37.text.004: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`)
@@ -58,4 +59,3 @@
 - s35.text.088: Гэн (`npc/gen_forge_worker`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кэнсэй Мугурума (`npc/kensei`), Кагэцу Арата (`npc/arata`), вещь `gen_rescue_cocoon_s35`, поправки игрока: 1
 - s35.text.087: Гэн (`npc/gen_forge_worker`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), Кэнсэй Мугурума (`npc/kensei`), план сюжета
 - s35.text.086: Кагэцу Арата (`npc/arata`), Энтэцу Кумои (`npc/kumoi_entetsu`), Гэн (`npc/gen_forge_worker`), поправки игрока: 1
-- s35.text.085: Гэн (`npc/gen_forge_worker`), Рабочий кузниц (`npc/rabochiy_kuznits`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кагэцу Арата (`npc/arata`), вещь `gen_rescue_cocoon_s35`
