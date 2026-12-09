@@ -1,34 +1,50 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s37.text.017",
+ "cursor": "s37.text.019",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s37.text.016",
-   "kind": "cognition",
-   "text": "kusa_gate_guard_s37: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s37.text.015"
-  },
-  {
-   "turn": "s37.text.016",
-   "kind": "horror",
-   "text": "kusa_gate_guard_s37: ступень 1→проверка личности прыжком; лестница идёт по одной ступени за ход"
-  },
-  {
-   "turn": "s37.text.017",
-   "kind": "cognition",
-   "text": "nao: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s37.text.017",
-   "kind": "horror",
-   "text": "nao: ступень 4→пересмотр прыжком; лестница идёт по одной ступени за ход"
-  },
   {
    "turn": "s37.text.017",
    "kind": "write",
    "text": "Запись хода: review: нужен только predecessor, feedback не пиши.",
    "since": "s37.text.015"
+  },
+  {
+   "turn": "s37.text.018",
+   "kind": "cognition",
+   "text": "nao: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s37.text.017"
+  },
+  {
+   "turn": "s37.text.018",
+   "kind": "cognition",
+   "text": "seina: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s37.text.018",
+   "kind": "horror",
+   "text": "nao: ступень 4→пересмотр прыжком; лестница идёт по одной ступени за ход",
+   "since": "s37.text.017"
+  },
+  {
+   "turn": "s37.text.018",
+   "kind": "horror",
+   "text": "seina: ступень 4→пересмотр прыжком; лестница идёт по одной ступени за ход"
+  },
+  {
+   "turn": "s37.text.018",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, feedback, feedback_on не пиши."
+  },
+  {
+   "turn": "s37.text.019",
+   "kind": "horror",
+   "text": "nao: dread без saw. Страх растёт только из увиденного или полученного по каналу"
+  },
+  {
+   "turn": "s37.text.019",
+   "kind": "horror",
+   "text": "seina: dread без saw. Страх растёт только из увиденного или полученного по каналу"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
