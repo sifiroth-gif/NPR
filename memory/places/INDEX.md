@@ -222,6 +222,7 @@
 - Страна Рек, берег реки возле дома семьи Мугами · `places/strana-rek-bereg-reki-vozle-doma-semi-mugami` · 3 ход(ов), s29–s29
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
+- Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 3 ход(ов), s37–s38
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
@@ -291,7 +292,6 @@
 - Страна Рек, берег реки у дома семьи Мугами · `places/strana-rek-bereg-reki-u-doma-semi-mugami` · 2 ход(ов), s29–s29
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
 - Страна Рек, каменный уступ у реки · `places/strana-rek-kamennyy-ustup-u-reki` · 2 ход(ов), s11–s11
-- Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 2 ход(ов), s37–s38
 - Страна Рек, северное ущелье у убежища Акацуки · `places/strana-rek-severnoe-ushchele-u-ubezhishcha-akatsuki` · 2 ход(ов), s11–s11
 - Страна Рек, старая почтовая станция · `places/strana-rek-staraya-pochtovaya-stantsiya` · 2 ход(ов), s12–s12
 - Страна Рек, торговый квартал · `places/strana-rek-torgovyy-kvartal` · 2 ход(ов), s20–s20
