@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s39.text.043",
+  "cursor": "s39.text.044",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -9434,14 +9434,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s39.text.025",
-          "state": "Согласился отложить вопрос переноса до вечера; намерен попросить Кушину уточнить предпочтения детей у Карин, завершил вызов.",
+          "seen": "s39.text.044",
+          "state": "По звонку караула прибыл к главным воротам, встретил Шики, подтвердил визит и предложил пойти к нему домой, где находится Кушина.",
           "voice": "Сдержанная, ясная, внимательная речь.",
+          "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
+        },
+        {
+          "fears": "Угроза сыну и деревне.",
+          "state": "По звонку караула прибыл к главным воротам, встретил Шики, подтвердил визит и предложил пойти к нему домой, где находится Кушина.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
-        "recovery/cast/minato.json"
+        "recovery/cast/minato.json",
+        "recovery/HOT.json",
+        "s39.text.044"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -27498,9 +27505,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s39.text.043",
+        "s39.text.044",
         "s23.text.077",
-        "s23.text.078"
+        "s23.text.078",
+        "s39.text.043"
       ]
     },
     "place:bb89e3edf8204443": {
@@ -39919,5 +39927,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4029
+  "source_turns_indexed": 4030
 }
