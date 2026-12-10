@@ -34,14 +34,14 @@
     if(!Array.isArray(rows)||rows.length!==parts.length){errs.push("semantic-v1: требуется ровно "+parts.length+" свидетельств смысловых единиц");return result();}
     const actor=/^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)/;
     const named=/(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
-    const verb=/(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
+    const verb=/(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|попросил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
     const dialogue=line=>/^\s*\*\*Мугами Шики:\*\*\s*[—–-]/i.test(line)||(/^\s*[—–-]/.test(line)&&[...line.matchAll(/\*([^*\r\n]+)\*/g)].some(m=>named.test(m[1])&&(actor.test(m[1].trim())||verb.test(m[1]))))||[...line.matchAll(/^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+((?:[^*\r\n]*?)(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики(?:[, .!?]|$))/gi)].length>0;
     const lines=[...gm.matchAll(/[^\r\n]+/g)].filter(m=>m[0].trim()).map(m=>({start:m.index,end:m.index+m[0].length,text:m[0],speech:dialogue(m[0])}));
-    const claimed=new Set();let last=-1,lastQuote="";
+    const claimed=new Set();let last=-1;
     for(let i=0;i<parts.length;i++){
       const u=parts[i],row=rows[i];
       if(!row||row.source!==u.source||typeof row.evidence!=="string"||!row.evidence.trim()||typeof row.meaning!=="string"||!row.meaning.trim()){errs.push("semantic-v1: нет точного источника, свидетельства или смысловой сверки: "+u.source);continue;}
-      const q=row.evidence,p=gm.indexOf(q,Math.max(0,last+(q===lastQuote?0:1)));
+      const q=row.evidence,p=gm.indexOf(q,Math.max(0,last));
       if(p<0||/[<>]/.test(q)){errs.push("semantic-v1: свидетельство отсутствует в видимой сцене или нарушен порядок: "+u.source);continue;}
       const touched=lines.filter(l=>l.start<p+q.length&&l.end>p);
       const fullSpeech=touched.filter(l=>l.speech&&q.includes(l.text.trim()));
@@ -54,7 +54,7 @@
         if(row.outcome==="attempt"&&!/попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов|не удалось|не вышло|преград|не дал|сорвал/i.test(q))errs.push("semantic-v1: попытка должна быть показана явно: "+u.source);
         if(/рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля/i.test(u.source))for(const l of fullSpeech)claimed.add(l.start);
       }
-      last=p;lastQuote=q;
+      last=p;
     }
     if(!sceneDelegation&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
     return result();
