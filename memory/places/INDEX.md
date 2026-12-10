@@ -138,6 +138,7 @@
 - Кусагакуре, кабинет Кирисавы Сэйны · `places/kusagakure-kabinet-kirisavy-seyny` · 6 ход(ов), s04–s05
 - Кусагакуре, хранилище В-7 · `places/kusagakure-khranilishche-v-7` · 6 ход(ов), s06–s08
 - Кусагакуре, Крыльцо дома Мугами Шики · `places/kusagakure-kryltso-doma-mugami-shiki` · 6 ход(ов), s02–s02
+- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 6 ход(ов), s39–s39
 - Кусагакуре, Медицинский архив госпиталя · `places/kusagakure-meditsinskiy-arkhiv-gospitalya` · 6 ход(ов), s03–s03
 - Кусагакуре, УВБ · `places/kusagakure-uvb` · 6 ход(ов), s06–s06
 - Кусагакуре, западный шлюз · `places/kusagakure-zapadnyy-shlyuz` · 6 ход(ов), s11–s11
@@ -154,7 +155,6 @@
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
 - Конохагакуре, торговая улица · `places/konokhagakure-torgovaya-ulitsa` · 5 ход(ов), s01–s19
 - Конохагакуре, закрытый тренировочный полигон · `places/konokhagakure-zakrytyy-trenirovochnyy-poligon` · 5 ход(ов), s15–s15
-- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 5 ход(ов), s39–s39
 - Кусагакуре, личный кабинет Кирисавы Сэйны · `places/kusagakure-lichnyy-kabinet-kirisavy-seyny` · 5 ход(ов), s05–s05
 - Кусагакуре, подземное хранилище УВБ · `places/kusagakure-podzemnoe-khranilishche-uvb` · 5 ход(ов), s08–s08
 - Кусагакуре, восточный коллектор · `places/kusagakure-vostochnyy-kollektor` · 5 ход(ов), s19–s19
