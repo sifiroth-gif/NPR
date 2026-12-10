@@ -36,8 +36,8 @@
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 22 ход(ов), s20–s29
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
+- Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 21 ход(ов), s05–s39
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
-- Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 20 ход(ов), s05–s39
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 20 ход(ов), s32–s32
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 20 ход(ов), s10–s29
