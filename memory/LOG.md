@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.061: Мугами Карин (`npc/karin`)
 - s39.text.060: Мугами Карин (`npc/karin`)
 - s39.text.059: Мугами Карин (`npc/karin`)
 - s39.text.058: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s39.text.005: Морияма Дзюн (`npc/service_agent`)
 - s39.text.003: поправки игрока: 1
 - s39.text.002: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`), поправки игрока: 1
-- s39.text.001: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
