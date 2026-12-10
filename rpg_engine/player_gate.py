@@ -20,6 +20,7 @@ PACING = re.compile(r"^(?:ну\s+)?(?:дальше(?: по игре)?|далее
 META = re.compile(r"^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
 META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
 SPEECH = re.compile(r"^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)", re.I | re.M)
+LITERARY_SPEECH = re.compile(r"^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики[.!?](?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$", re.I | re.M)
 UI = re.compile(r"<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?</\1>", re.I)
 STOP = set("я мы и а но в во на с со к ко у из за от до по о об для же ли бы не что чтобы вот там тут это его ее их себя сам себе мне меня ему ей них еще уже потом далее дальше немного что-то как который которая котором кстати сейчас ну пожалуйста мастер если".split())
 VARIANTS = [
@@ -107,9 +108,14 @@ def inspect(turn):
     if source.count("#") % 2:
         errors.append("Незакрытый # в заявке")
     spoken = []
-    for m in SPEECH.finditer(gm):
-        for w in WORD.finditer(m.group(1)):
-            spoken.append((words(w.group())[0], m.start(1)+w.start(), m.start(1)+w.end()))
+    for pattern, groups in ((SPEECH, (1,)), (LITERARY_SPEECH, (1, 2))):
+        for m in pattern.finditer(gm):
+            for i in groups:
+                if m.group(i) is None:
+                    continue
+                for w in WORD.finditer(m.group(i)):
+                    spoken.append((words(w.group())[0], m.start(i)+w.start(), m.start(i)+w.end()))
+    spoken.sort(key=lambda x: x[1])
     count = sum(u["type"] == "action" for u in parts)
     coverage = turn.get("coverage", {})
     rows = coverage.get("actions") if isinstance(coverage, dict) else None
