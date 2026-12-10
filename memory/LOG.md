@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.015: Такаги Рэн (`npc/takagi_ren`), поправки игрока: 1
 - s39.text.014: Такаги Рэн (`npc/takagi_ren`), поправки игрока: 1
 - s39.text.013: Такаги Рэн (`npc/takagi_ren`), поправки игрока: 1
 - s39.text.012: Такаги Рэн (`npc/takagi_ren`)
@@ -58,4 +59,3 @@
 - s38.text.037: Рин Нохара (`npc/rin_nohara`), Минато Намикадзе (`npc/minato`)
 - s38.text.036: Рин Нохара (`npc/rin_nohara`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
 - s38.text.035: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`)
-- s38.text.034: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`)
