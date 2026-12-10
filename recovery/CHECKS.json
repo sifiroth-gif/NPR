@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s39.text.009",
+ "cursor": "s39.text.010",
  "fold_errors": [],
  "checks": [
   {
@@ -23,11 +23,6 @@
    "turn": "s39.text.009",
    "kind": "cognition",
    "text": "kusa_gate_guard_s37: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s39.text.009",
-   "kind": "will",
-   "text": "«Старший караульный Кусагакуре» появляется уже 4 раз, а воли у него нет: задай d.cast.kusa_gate_guard_s37.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

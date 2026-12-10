@@ -164,6 +164,7 @@
 - Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 5 ход(ов), s23–s23
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24
+- Страна Травы, главные ворота Кусагакуре · `places/strana-travy-glavnye-vorota-kusagakure` · 5 ход(ов), s37–s39
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
 - Страна Травы, Пограничная застава «Ивовый брод» · `places/strana-travy-pogranichnaya-zastava-ivovyy-brod` · 5 ход(ов), s02–s02
 - Страна Травы, восточный склон ложбины · `places/strana-travy-vostochnyy-sklon-lozhbiny` · 5 ход(ов), s12–s12
@@ -191,7 +192,6 @@
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
 - Страна Рек, западные предгорья · `places/strana-rek-zapadnye-predgorya` · 4 ход(ов), s17–s17
-- Страна Травы, главные ворота Кусагакуре · `places/strana-travy-glavnye-vorota-kusagakure` · 4 ход(ов), s37–s39
 - Страна Травы, лес западнее моста Тэнти · `places/strana-travy-les-zapadnee-mosta-tenti` · 4 ход(ов), s12–s12
 - Страна Травы, лесистый склон к юго-западу от заставного моста · `places/strana-travy-lesistyy-sklon-k-yugo-zapadu-ot-zastavnogo-most` · 4 ход(ов), s13–s13
 - Страна Травы, северная дорога · `places/strana-travy-severnaya-doroga` · 4 ход(ов), s13–s13

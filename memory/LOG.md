@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.010: Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`)
 - s39.text.009: Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`)
 - s39.text.008: Морияма Дзюн (`npc/service_agent`), Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`)
 - s39.text.007: Морияма Дзюн (`npc/service_agent`)
@@ -58,4 +59,3 @@
 - s38.text.032: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.031: Тика Сихоин (`npc/tika_shihoin`)
 - s38.text.030: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
-- s38.text.029: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
