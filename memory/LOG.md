@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.057: Мугами Карин (`npc/karin`)
 - s39.text.056: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.055: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.054: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
@@ -60,4 +61,3 @@
 - s38.text.079: Наруто Узумаки (`npc/naruto`), Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.078: Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`)
 - s38.text.077: Наруто Узумаки (`npc/naruto`)
-- s38.text.076: Наруто Узумаки (`npc/naruto`)
