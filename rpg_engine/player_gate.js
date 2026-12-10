@@ -23,10 +23,10 @@
   add(source.slice(at),"speech");
   if((source.match(/#/g)||[]).length%2)errors.push("Незакрытый # в заявке");
   const spoken=[];
-  for(const m of gm.matchAll(/^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)/gmi)){
-    const begin=m.index+m[0].length-m[1].length;
-    for(const w of m[1].matchAll(/[а-яёa-z0-9]+/gi))spoken.push({w:words(w[0])[0],start:begin+w.index,end:begin+w.index+w[0].length});
-  }
+  const collect=(m,i)=>{if(!m[i])return;const begin=m.indices[i][0];for(const w of m[i].matchAll(/[а-яёa-z0-9]+/gi))spoken.push({w:words(w[0])[0],start:begin+w.index,end:begin+w.index+w[0].length});};
+  for(const m of gm.matchAll(/^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)/dgmi))collect(m,1);
+  for(const m of gm.matchAll(/^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики[.!?](?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$/dgmi)){collect(m,1);collect(m,2);}
+  spoken.sort((a,b)=>a.start-b.start);
   function eq(a,b){
     if(a===b)return true;
     if(a.length<5||b.length<5||Math.abs(a.length-b.length)>1)return false;
