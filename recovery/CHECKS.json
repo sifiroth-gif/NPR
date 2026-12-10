@@ -1,17 +1,22 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s39.text.001",
+ "cursor": "s39.text.002",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s39.text.001",
-   "kind": "will",
-   "text": "«Кэйго Сибата» появляется уже 16 раз, а воли у него нет: задай d.cast.keigo_shibata.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s39.text.002",
+   "kind": "style",
+   "text": "Манера ушла от образцов (чистые ходы s10.text.060–092 до сбоя подписей): абзацы-строчки 0.12 (доля; у образцов 0.31–0.76); абзацы 27.5 (слов; у образцов 8.3–17.5). Верни голос утверждённых сцен."
   },
   {
-   "turn": "s39.text.001",
-   "kind": "will",
-   "text": "«Морияма Дзюн» появляется уже 4 раз, а воли у него нет: задай d.cast.service_agent.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s39.text.002",
+   "kind": "intent",
+   "text": "план записан без ключа (due, flaw, goal, next) — принят как intent.own_plan; форма: d.cast.<id>.intent.<ключ>.{goal, next, due, …}"
+  },
+  {
+   "turn": "s39.text.002",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты npc/service_agent: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

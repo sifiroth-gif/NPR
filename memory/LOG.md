@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.002: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`), поправки игрока: 1
 - s39.text.001: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.079: Наруто Узумаки (`npc/naruto`), Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.078: Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`)
