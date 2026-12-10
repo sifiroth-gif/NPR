@@ -7,7 +7,7 @@
 - источник: s38.text.071
 
 ## Кто здесь говорил с Шики
-- Кэйго Сибата · `npc/keigo_shibata` — 2 ход(ов)
+- Кэйго Сибата · `npc/keigo_shibata` — 3 ход(ов)
 - Принимающий служащий · `npc/prinimayushchiy_sluzhashchiy` — 2 ход(ов)
 - Морияма Дзюн · `npc/service_agent` — 2 ход(ов)
 - Мугами Карин · `npc/karin` — 1 ход(ов)

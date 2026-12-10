@@ -2,7 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s38.text.073: Морияма Дзюн (`npc/service_agent`), port_dispatch_natsumi (`npc/port_dispatch_natsumi`), Сотрудница приёмной Седьмого Хокагэ (`npc/hokage_reception_voice`)
+- s38.text.073: Морияма Дзюн (`npc/service_agent`), port_dispatch_natsumi (`npc/port_dispatch_natsumi`), Сотрудница приёмной Седьмого Хокагэ (`npc/hokage_reception_voice`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.072: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.071: Кэйго Сибата (`npc/keigo_shibata`), Морияма Дзюн (`npc/service_agent`)
 - s38.text.070: Мугами Нао (`npc/nao`), Энтэцу Кумои (`npc/kumoi_entetsu`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
