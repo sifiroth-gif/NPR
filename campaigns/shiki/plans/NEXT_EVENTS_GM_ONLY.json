@@ -1,22 +1,22 @@
 {
   "schema": "npr-shiki-next-session-events/1",
   "access": "GM_ONLY",
-  "prepared_real_at": "2026-12-09",
-  "closed_session": 37,
-  "next_session": 38,
+  "prepared_real_at": "2026-12-10",
+  "closed_session": 38,
+  "next_session": 39,
   "display": {
     "act": 2,
-    "session": 2,
-    "title": "Акт 2, сессия 2"
+    "session": 3,
+    "title": "Акт 2, сессия 3"
   },
-  "cursor": "s37.text.072",
-  "at": "0028-04-08T18:38:00",
-  "source": "campaigns/shiki/continuity/ACT_02_SESSION_02.md",
+  "cursor": "s38.text.079",
+  "at": "0028-04-11T09:37:00",
+  "source": "campaigns/shiki/continuity/ACT_02_SESSION_03.md",
   "narrative": "recovery/NARRATIVE.json",
   "mode": "sealed",
   "binding": [
-    "Архив сессии 37 подтверждён, NEXT.next_id = s38.text.001, без изменения времени.",
-    "Действующая глава — recovery/NARRATIVE.json; полный сквозной сюжет — campaigns/shiki/plans/ACT2_MASTER_REF.json. После её развязки переходить к следующему разрешимому узлу общего сюжета."
+    "Следующая сессия продолжает уже активную главу с её принятыми отметками и доступными свидетельствами. Не перепривязывать и не сбрасывать её; после развязки использовать ACT2_MASTER_REF.json.",
+    "Первый ход после подтверждения NEXT.next_id = s39.text.001. События прошлого не повторять; канон выше старого замысла. Художественное качество — максимальный приоритет."
   ],
   "events": []
 }
