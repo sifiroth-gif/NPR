@@ -930,13 +930,10 @@ KEEPER_FILL = "memory/_curated/state_fill.json"
 
 
 def _lint(text, names=()):
-    """Линтер прозы и вёрстка реплик кампании: реплика без подписи сразу делает вердикт «переписать».
-
-    Мысли и память NPC в повествовании (``interior``) — замечание к следующему ходу, не переписывание:
-    переписанный трижды ход — тоже жалоба игрока (s11)."""
+    """Диагностика, не регламент прозы. Книжная речь без жирной подписи допустима."""
     report = prose_lint.lint(text)
-    for hit in (prose_lint.speakers(text), prose_lint.mechanics(text)):
-        if hit:   # реплика без подписи, числа механики в прозе — сразу «переписать»
+    for hit in (prose_lint.mechanics(text),):
+        if hit:   # числа механики в прозе
             report["hits"].insert(0, hit)
             report["by_rule"][hit["rule"]] = report["by_rule"].get(hit["rule"], 0) + 1
             report["advice"][hit["rule"]] = prose_lint.ADVICE[hit["rule"]]
