@@ -1,9 +1,9 @@
 """Independent, fail-closed player-input coverage check for new Shiki turns.
 
 The JS chat gate and this Python admission check share regression fixtures.
-Speech uses normalized verbatim tokens; actions require ordered literal
-evidence from visible prose, actor attribution, and lexical anchors. Lexical
-coverage is not a semantic oracle. No history is rewritten or rejected
+Legacy mode uses normalized verbatim tokens and lexical anchors. Semantic
+mode checks ordered visible evidence and attribution, with an explicit editor
+review of meaning and agency. Neither is a semantic oracle. No history is rewritten or rejected
 retroactively. This module never writes state.
 """
 from __future__ import annotations
@@ -94,6 +94,72 @@ def _mask(match):
     return re.sub(r"[^\r\n]", " ", match.group())
 
 
+def _semantic(turn, gm, parts, errors, scene_delegation):
+    """Check evidence and attribution; semantic fidelity is an editorial judgment."""
+    cov = turn["coverage"]
+    rows = cov.get("units")
+    errors = list(errors)
+    count = sum(u["type"] == "action" for u in parts)
+    def result():
+        return {"ok": not errors, "errors": errors, "units": parts,
+                "actions": count, "mode": "semantic-v1"}
+    review = cov.get("review")
+    if (not isinstance(review, dict) or review.get("faithful") is not True
+            or review.get("no_new_choices") is not True
+            or not isinstance(review.get("reason"), str) or not review["reason"].strip()):
+        errors.append("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности")
+    if not isinstance(rows, list) or len(rows) != len(parts):
+        errors.append(f"semantic-v1: требуется ровно {len(parts)} свидетельств смысловых единиц")
+        return result()
+    actor = re.compile(r"^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)")
+    named = re.compile(r"(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
+    verb = re.compile(r"(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
+    def dialogue(line):
+        return bool(re.match(r"^\s*\*\*Мугами Шики:\*\*\s*[—–-]", line, re.I)
+                    or (re.match(r"^\s*[—–-]", line) and any(
+                        named.search(m.group(1)) and (actor.match(m.group(1).strip()) or verb.search(m.group(1)))
+                        for m in re.finditer(r"\*([^*\r\n]+)\*", line)))
+                    or re.match(r"^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+((?:[^*\r\n]*?)(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики(?:[, .!?]|$))", line, re.I))
+    lines = [(m.start(), m.end(), m.group(), dialogue(m.group()))
+             for m in re.finditer(r"[^\r\n]+", gm) if m.group().strip()]
+    claimed = set()
+    last, last_quote = -1, ""
+    for u, row in zip(parts, rows):
+        src = u["source"]
+        if (not isinstance(row, dict) or row.get("source") != src
+                or not isinstance(row.get("evidence"), str) or not row["evidence"].strip()
+                or not isinstance(row.get("meaning"), str) or not row["meaning"].strip()):
+            errors.append("semantic-v1: нет точного источника, свидетельства или смысловой сверки: "+src)
+            continue
+        q = row["evidence"]
+        p = gm.find(q, max(0, last + (0 if q == last_quote else 1)))
+        if p < 0 or re.search(r"[<>]", q):
+            errors.append("semantic-v1: свидетельство отсутствует в видимой сцене или нарушен порядок: "+src)
+            continue
+        touched = [l for l in lines if l[0] < p+len(q) and l[1] > p]
+        full_speech = [l for l in touched if l[3] and l[2].strip() in q]
+        if u["type"] == "speech":
+            if not full_speech or any(not l[3] for l in touched):
+                errors.append("semantic-v1: речь должна быть полной явно атрибутированной репликой Шики: "+src)
+                continue
+            claimed.update(l[0] for l in full_speech)
+        else:
+            if not touched or (not actor.match(q.strip()) and not full_speech):
+                errors.append("semantic-v1: действие должно принадлежать Шики в видимой прозе или его ремарке: "+src)
+                continue
+            if row.get("outcome") not in ("done", "attempt"):
+                errors.append("semantic-v1: действие требует done/attempt: "+src)
+            if row.get("outcome") == "attempt" and not re.search(
+                    r"попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов|не удалось|не вышло|преград|не дал|сорвал", q, re.I):
+                errors.append("semantic-v1: попытка должна быть показана явно: "+src)
+            if DELEGATE.search(src):
+                claimed.update(l[0] for l in full_speech)
+        last, last_quote = p, q
+    if not scene_delegation and any(l[3] and l[0] not in claimed for l in lines):
+        errors.append("semantic-v1: есть неохваченная реплика Шики")
+    return result()
+
+
 def inspect(turn):
     if not isinstance(turn, dict) or not isinstance(turn.get("player"), str):
         return {"ok": False, "errors": ["Нет исходной заявки"]}
@@ -109,6 +175,11 @@ def inspect(turn):
     errors = []
     if source.count("#") % 2:
         errors.append("Незакрытый # в заявке")
+    cov = turn.get("coverage")
+    if isinstance(cov, dict) and cov.get("mode") == "semantic-v1":
+        return _semantic(turn, gm, parts, errors, scene_delegation)
+    if isinstance(cov, dict) and "mode" in cov and cov["mode"] not in ("semantic-v1", "verbatim-v1"):
+        return {"ok": False, "errors": ["Неизвестный режим PLAYER_GATE"]}
     spoken = []
     tags = []
     for pattern, groups in ((SPEECH, (1,)), (LITERARY_SPEECH, (1, 3))):
