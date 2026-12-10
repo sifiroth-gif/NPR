@@ -481,5 +481,29 @@
       "player": "Да.",
       "gm": "— Да, — сказал Шики. — Нет."
     }
+  },
+  {
+    "name": "italic literary attribution",
+    "ok": true,
+    "turn": {
+      "player": "Да. Я подумаю.",
+      "gm": "— Да, — *тихо сказал Шики*. — Я подумаю."
+    }
+  },
+  {
+    "name": "explicit limited scene delegation",
+    "ok": true,
+    "turn": {
+      "player": "дальше по игре пропиши эту сцену можешь говорить за шики",
+      "gm": "— Давай начнём, — *сказал Шики*."
+    }
+  },
+  {
+    "name": "italic attribution is not permission",
+    "ok": false,
+    "turn": {
+      "player": "Дальше по игре",
+      "gm": "— Давай начнём, — *сказал Шики*."
+    }
   }
 ]
