@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.050: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.049: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.048: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.047: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
