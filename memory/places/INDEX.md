@@ -69,10 +69,10 @@
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 14 ход(ов), s37–s37
+- Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 14 ход(ов), s38–s39
 - Ад, внутренний пограничный периметр · `places/ad-vnutrenniy-pogranichnyy-perimetr` · 13 ход(ов), s30–s31
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
-- Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 13 ход(ов), s38–s39
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
