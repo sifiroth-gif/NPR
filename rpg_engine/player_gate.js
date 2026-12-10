@@ -23,6 +23,44 @@
   for(const m of source.matchAll(/#[^#]*#/g)){add(source.slice(at,m.index),"speech");add(m[0].slice(1,-1),"action");at=m.index+m[0].length;}
   if(!sceneDelegation)add(source.slice(at),"speech");
   if((source.match(/#/g)||[]).length%2)errors.push("Незакрытый # в заявке");
+  // Semantic mode deliberately verifies provenance and completeness, not synonym equivalence.
+  // The literary editor checks meaning, facts, intent, negation, modality and agency.
+  function semantic(){
+    const parts=sceneDelegation?[]:units, cov=turn.coverage, rows=cov.units;
+    const errs=errors.slice(), count=parts.filter(u=>u.type==="action").length;
+    const result=()=>({ok:errs.length===0,errors:errs,units:parts,actions:count,mode:"semantic-v1"});
+    const review=cov.review;
+    if(!review||review.faithful!==true||review.no_new_choices!==true||typeof review.reason!=="string"||!review.reason.trim())errs.push("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности");
+    if(!Array.isArray(rows)||rows.length!==parts.length){errs.push("semantic-v1: требуется ровно "+parts.length+" свидетельств смысловых единиц");return result();}
+    const actor=/^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)/;
+    const named=/(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
+    const verb=/(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
+    const dialogue=line=>/^\s*\*\*Мугами Шики:\*\*\s*[—–-]/i.test(line)||(/^\s*[—–-]/.test(line)&&[...line.matchAll(/\*([^*\r\n]+)\*/g)].some(m=>named.test(m[1])&&(actor.test(m[1].trim())||verb.test(m[1]))))||[...line.matchAll(/^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+((?:[^*\r\n]*?)(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики(?:[, .!?]|$))/gi)].length>0;
+    const lines=[...gm.matchAll(/[^\r\n]+/g)].filter(m=>m[0].trim()).map(m=>({start:m.index,end:m.index+m[0].length,text:m[0],speech:dialogue(m[0])}));
+    const claimed=new Set();let last=-1,lastQuote="";
+    for(let i=0;i<parts.length;i++){
+      const u=parts[i],row=rows[i];
+      if(!row||row.source!==u.source||typeof row.evidence!=="string"||!row.evidence.trim()||typeof row.meaning!=="string"||!row.meaning.trim()){errs.push("semantic-v1: нет точного источника, свидетельства или смысловой сверки: "+u.source);continue;}
+      const q=row.evidence,p=gm.indexOf(q,Math.max(0,last+(q===lastQuote?0:1)));
+      if(p<0||/[<>]/.test(q)){errs.push("semantic-v1: свидетельство отсутствует в видимой сцене или нарушен порядок: "+u.source);continue;}
+      const touched=lines.filter(l=>l.start<p+q.length&&l.end>p);
+      const fullSpeech=touched.filter(l=>l.speech&&q.includes(l.text.trim()));
+      if(u.type==="speech"){
+        if(!fullSpeech.length||touched.some(l=>!l.speech)){errs.push("semantic-v1: речь должна быть полной явно атрибутированной репликой Шики: "+u.source);continue;}
+        for(const l of fullSpeech)claimed.add(l.start);
+      }else{
+        if(!touched.length||(!actor.test(q.trim())&&!fullSpeech.length)){errs.push("semantic-v1: действие должно принадлежать Шики в видимой прозе или его ремарке: "+u.source);continue;}
+        if(!["done","attempt"].includes(row.outcome))errs.push("semantic-v1: действие требует done/attempt: "+u.source);
+        if(row.outcome==="attempt"&&!/попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов|не удалось|не вышло|преград|не дал|сорвал/i.test(q))errs.push("semantic-v1: попытка должна быть показана явно: "+u.source);
+        if(/рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля/i.test(u.source))for(const l of fullSpeech)claimed.add(l.start);
+      }
+      last=p;lastQuote=q;
+    }
+    if(!sceneDelegation&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
+    return result();
+  }
+  if(turn.coverage?.mode==="semantic-v1")return semantic();
+  if(turn.coverage?.mode!==undefined&&turn.coverage.mode!=="verbatim-v1")return {ok:false,errors:["Неизвестный режим PLAYER_GATE"]};
   const spoken=[],tags=[];
   const collect=(m,i)=>{if(!m[i])return;const begin=m.indices[i][0];for(const w of m[i].matchAll(/[а-яёa-z0-9]+/gi))spoken.push({w:words(w[0])[0],start:begin+w.index,end:begin+w.index+w[0].length});};
   for(const m of gm.matchAll(/^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)/dgmi))collect(m,1);
