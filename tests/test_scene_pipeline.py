@@ -102,7 +102,13 @@ class ScenePipelineTest(unittest.TestCase):
                 "actors": {"npc": {"beliefs": {}}}, "signals": {},
                 "events": [{"id": "e01", "at": end, "actor": "npc",
                             "change": "NPC отвечает", "needs": [], "blocks": [],
-                            "terminal": False, "clues": []}]}
+                            "terminal": False, "clues": []},
+                           {"id": "e02", "at": "0028-04-12T10:00:00", "actor": "npc",
+                            "change": "Первый исход", "needs": ["e01"], "blocks": ["e03"],
+                            "terminal": True, "clues": []},
+                           {"id": "e03", "at": "0028-04-12T10:00:00", "actor": "npc",
+                            "change": "Второй исход", "needs": ["e01"], "blocks": ["e02"],
+                            "terminal": True, "clues": []}]}
         content = json.dumps(plan, ensure_ascii=False)
         source = {"repo": "owner/private", "ref": "b" * 40, "path": "test.GM_ONLY.json",
                   "blob": blob, "digest": hashlib.sha256(content.encode()).hexdigest()}
