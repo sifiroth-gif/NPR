@@ -45,10 +45,10 @@
 - Страна Травы, заброшенный сторожевой домик у юго-западного ответвления старой дороги · `places/strana-travy-zabroshennyy-storozhevoy-domik-u-yugo-zapadnogo` · 20 ход(ов), s13–s13
 - Ад, долина белого пепла · `places/ad-dolina-belogo-pepla` · 19 ход(ов), s34–s34
 - Конохагакуре, Академия шиноби · `places/konokhagakure-akademiya-shinobi` · 19 ход(ов), s01–s01
+- Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 19 ход(ов), s05–s39
 - Страна Огня, Долина Завершения · `places/strana-ognya-dolina-zaversheniya` · 19 ход(ов), s09–s10
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
-- Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 18 ход(ов), s05–s39
 - Ад, внутренний периметр · `places/ad-vnutrenniy-perimetr` · 17 ход(ов), s32–s33
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
