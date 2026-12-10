@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.002: Морияма Дзюн (`npc/service_agent`), Работница прачечной (`npc/laundry_orthosis_owner_s39`)
 - s40.text.001: Морияма Дзюн (`npc/service_agent`), Работница прачечной (`npc/laundry_orthosis_owner_s39`)
 - s39.text.062: Морияма Дзюн (`npc/service_agent`), Работница прачечной (`npc/laundry_orthosis_owner_s39`), бой
 - s39.text.061: Мугами Карин (`npc/karin`)
