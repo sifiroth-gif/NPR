@@ -4,6 +4,7 @@
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
   const source=turn.player,raw=turn.gm,errors=[],units=[];
+  const sceneDelegation=/^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$/i.test(source.trim());
   // Exclude non-narrative UI, fenced code and hidden/checklist material.
   // Preserve offsets so evidence must be literal visible text.
   const mask=s=>s.replace(/[^\r\n]/g," ");
@@ -20,12 +21,12 @@
   }
   let at=0;
   for(const m of source.matchAll(/#[^#]*#/g)){add(source.slice(at,m.index),"speech");add(m[0].slice(1,-1),"action");at=m.index+m[0].length;}
-  add(source.slice(at),"speech");
+  if(!sceneDelegation)add(source.slice(at),"speech");
   if((source.match(/#/g)||[]).length%2)errors.push("Незакрытый # в заявке");
   const spoken=[];
   const collect=(m,i)=>{if(!m[i])return;const begin=m.indices[i][0];for(const w of m[i].matchAll(/[а-яёa-z0-9]+/gi))spoken.push({w:words(w[0])[0],start:begin+w.index,end:begin+w.index+w[0].length});};
   for(const m of gm.matchAll(/^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)/dgmi))collect(m,1);
-  for(const m of gm.matchAll(/^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики[.!?](?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$/dgmi)){collect(m,1);collect(m,2);}
+  for(const m of gm.matchAll(/^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+\*?(?:(?:тихо|спокойно|негромко|сдержанно|задумчиво|мягко)[ \t]+)?(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики\*?[.!?]\*?(?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$/dgmi)){collect(m,1);collect(m,2);}
   spoken.sort((a,b)=>a.start-b.start);
   function eq(a,b){
     if(a===b)return true;
@@ -72,6 +73,6 @@
       cursor=p+q.length;
     }
   }
-  if(si<spoken.length&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
+  if(si<spoken.length&&!sceneDelegation&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
   return {ok:errors.length===0,errors,units,actions:count};
 })
