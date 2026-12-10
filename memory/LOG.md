@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.004: Работница прачечной (`npc/laundry_orthosis_owner_s39`), бой
 - s40.text.003: Работница прачечной (`npc/laundry_orthosis_owner_s39`)
 - s40.text.002: Морияма Дзюн (`npc/service_agent`), Работница прачечной (`npc/laundry_orthosis_owner_s39`)
 - s40.text.001: Морияма Дзюн (`npc/service_agent`), Работница прачечной (`npc/laundry_orthosis_owner_s39`)
@@ -61,4 +62,3 @@
 - s39.text.009: Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`)
 - s39.text.008: Морияма Дзюн (`npc/service_agent`), Старший караульный Кусагакуре (`npc/kusa_gate_guard_s37`)
 - s39.text.007: Морияма Дзюн (`npc/service_agent`)
-- s39.text.006: Морияма Дзюн (`npc/service_agent`)

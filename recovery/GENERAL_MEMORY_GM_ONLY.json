@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.003",
+  "cursor": "s40.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7863,18 +7863,18 @@
       "projections": [
         {
           "role": "Владелица ортеза, работает в прачечной",
-          "seen": "s40.text.003",
-          "state": "Испугалась отростков, отступила к ограде, удерживает больную руку, продолжает объяснять свою просьбу; готова уйти при отказе."
+          "seen": "s40.text.004",
+          "state": "Испуг сохраняется, попросила о лечении, предварительно хочет знать, что врач будет делать; рассказала, что сначала боялась снимать ортез даже на ночь."
         },
         {
           "role": "Владелица ортеза, работает в прачечной",
-          "state": "Испугалась отростков, отступила к ограде, удерживает больную руку, продолжает объяснять свою просьбу; готова уйти при отказе."
+          "state": "Испуг сохраняется, попросила о лечении, предварительно хочет знать, что врач будет делать; рассказала, что сначала боялась снимать ортез даже на ночь."
         }
       ],
       "sources": [
         "recovery/cast/laundry_orthosis_owner_s39.json",
         "recovery/HOT.json",
-        "s40.text.003"
+        "s40.text.004"
       ]
     },
     "leaf_detachment_leader_s23": {
@@ -15028,13 +15028,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.003",
+        "s40.text.004",
         "s39.text.057",
         "s39.text.060",
         "s39.text.061",
         "s39.text.062",
         "s40.text.001",
-        "s40.text.002"
+        "s40.text.002",
+        "s40.text.003"
       ]
     },
     "place:2ead531fb417ae77": {
@@ -40098,5 +40099,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4051
+  "source_turns_indexed": 4052
 }
