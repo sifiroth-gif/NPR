@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s39.text.008",
+  "cursor": "s39.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7605,7 +7605,7 @@
       "id": "kusa_gate_guard_s37",
       "kind": "npc",
       "label": "Старший караульный Кусагакуре",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-04-11T10:11:00",
@@ -7613,21 +7613,28 @@
           "source": "archive/session-039-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s39.text.008"
+        },
+        {
+          "at": "0028-04-11T10:12:00",
+          "excerpt": "бы переместиться непосредственно туда, куда нужно? Старший караульный посмотрел на него исподлобья. **Старший караульный Кусагакуре:** — Думаю, смогли бы. У стены молодой шиноби убирал кунай в подсумок. Лезвие никак не попадало в прорезь между кожаными накладк",
+          "source": "archive/session-039-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s39.text.009"
         }
       ],
       "projections": [
         {
-          "seen": "s39.text.008",
-          "state": "Узнал Шики по визиту в субботу, велел подчинённому убрать кунай, подтвердил записанный допуск и потребовал уведомлять караул о прибытии."
+          "seen": "s39.text.009",
+          "state": "Признал соблюдение порядка допуска, отчитал младшего за оружие, объяснил свою ответственность за дежурных; спрашивает о цели визита."
         },
         {
-          "state": "Узнал Шики по визиту в субботу, велел подчинённому убрать кунай, подтвердил записанный допуск и потребовал уведомлять караул о прибытии."
+          "state": "Признал соблюдение порядка допуска, отчитал младшего за оружие, объяснил свою ответственность за дежурных; спрашивает о цели визита."
         }
       ],
       "sources": [
         "recovery/cast/kusa_gate_guard_s37.json",
         "recovery/HOT.json",
-        "s39.text.008"
+        "s39.text.009"
       ]
     },
     "kusa_head": {
@@ -15627,9 +15634,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s39.text.008",
+        "s39.text.009",
         "s37.text.015",
-        "s37.text.016"
+        "s37.text.016",
+        "s39.text.008"
       ]
     },
     "place:3857377ced966622": {
@@ -34231,7 +34239,7 @@
       "id": "river_herb_cart_driver_s16",
       "kind": "npc",
       "label": "Возница",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0006-10-09T15:51:00",
@@ -34239,13 +34247,6 @@
           "source": "archive/session-008-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s08.text.101"
-        },
-        {
-          "at": "0023-04-01T15:21:25",
-          "excerpt": "веранду и подставила лицо солнцу. По ту сторону садовой ограды проехала небольшая повозка, гружённая корзинами. Возница придержал поводья, пропуская двух служащих Готэя. Обыденность происходящего составляла странный контраст с тем миром, который она только что",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.010"
         },
         {
           "at": "0023-04-02T15:22:23",
@@ -34260,6 +34261,13 @@
           "source": "archive/session-039-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s39.text.008"
+        },
+        {
+          "at": "0028-04-11T10:12:00",
+          "excerpt": "ь за него мне. Он помолчал. Из-за ворот донёсся скрип колёс: телега с луком остановилась возле торговых рядов, и возница громко звал кого-то помочь с разгрузкой. **Старший караульный Кусагакуре:** — Ладно. Пришли к воротам, как положено. Тут вы правы. Он повер",
+          "source": "archive/session-039-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s39.text.009"
         }
       ],
       "projections": [
@@ -35511,8 +35519,7 @@
     "service_agent": {
       "aliases": [
         "service agent",
-        "Морияма Дзюн",
-        "service_agent"
+        "Морияма Дзюн"
       ],
       "facts": [],
       "id": "service_agent",
@@ -35556,8 +35563,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/service_agent.json",
-        "s39.text.008"
+        "recovery/cast/service_agent.json"
       ]
     },
     "seventh_well_duty_physician": {
@@ -39802,5 +39808,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 3994
+  "source_turns_indexed": 3995
 }
