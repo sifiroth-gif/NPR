@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.055: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.054: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.053: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.052: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
@@ -60,4 +61,3 @@
 - s38.text.077: Наруто Узумаки (`npc/naruto`)
 - s38.text.076: Наруто Узумаки (`npc/naruto`)
 - s38.text.075: Наруто Узумаки (`npc/naruto`)
-- s38.text.074: Наруто Узумаки (`npc/naruto`), Сотрудница приёмной Седьмого Хокагэ (`npc/hokage_reception_voice`), port_dispatch_natsumi (`npc/port_dispatch_natsumi`), Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
