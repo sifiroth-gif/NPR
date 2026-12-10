@@ -1,5 +1,7 @@
 import copy
+import hashlib
 import json
+import shutil
 import unittest
 
 from rpg_engine import scene_pipeline as pipeline
@@ -86,6 +88,44 @@ class ScenePipelineTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             pipeline.FreshChat("https://example.com/v1/chat/completions", "writer", "keeper")
         pipeline.FreshChat("http://127.0.0.1:8080/v1/chat/completions", "writer", "keeper")
+
+
+    @unittest.skipUnless(shutil.which("node"), "Node for existing JS gate")
+    def test_real_bridge_and_python_preflight(self):
+        from rpg_engine import narrative
+        start = "0028-04-11T09:21:00"
+        end = "0028-04-11T09:25:00"
+        predecessor, ident = "s38.text.072", "s38.text.073"
+        blob = "a" * 40
+        plan = {"schema": "npr-narrative-plan/1", "id": "test", "after": predecessor,
+                "start": start, "truth": "HIDDEN_CAUSE_987", "sources": {"anchor": "test"},
+                "actors": {"npc": {"beliefs": {}}}, "signals": {},
+                "events": [{"id": "e01", "at": end, "actor": "npc",
+                            "change": "NPC отвечает", "needs": [], "blocks": [],
+                            "terminal": False, "clues": []}]}
+        content = json.dumps(plan, ensure_ascii=False)
+        source = {"repo": "owner/private", "ref": "b" * 40, "path": "test.GM_ONLY.json",
+                  "blob": blob, "digest": hashlib.sha256(content.encode()).hexdigest()}
+        attachment = {"schema": narrative.SCHEMA, "id": "test", "after": predecessor,
+                      "source": source}
+        bundle = {"next": {"cursor": predecessor, "next_id": ident, "lag": {"at": start},
+                           "narrative": narrative.context(attachment, None, predecessor)},
+                  "plan_file": {"sha": blob, "content": content},
+                  "turn": {"schema": "npr-turn/2", "id": ident, "at": end,
+                           "place": "Контора", "player": "Добрый день.",
+                           "review": {"predecessor": predecessor},
+                           "d": {"scene": {"present": ["npc"]}}},
+                  "decision": {"result": "Нацуми ответила.", "cause": "Она свободна.",
+                               "change": "Приветствие.", "acts": ["Нацуми ответила."],
+                               "disclosures": []},
+                  "visible": fixture()["visible"], "allowed_states": ["npc"]}
+        def ask(role, system, data):
+            self.assertNotIn("HIDDEN_CAUSE_987", json.dumps(data, ensure_ascii=False))
+            return GM if role == "writer" else json.dumps(report(), ensure_ascii=False)
+        final = pipeline.run_pipeline(bundle, ask)
+        self.assertEqual(final["gm"], GM)
+        self.assertEqual(final["narrative"]["marks"], [{"id": "e01", "at": end}])
+        narrative.validate(final)
 
 
 if __name__ == "__main__":
