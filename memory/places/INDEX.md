@@ -256,6 +256,7 @@
 - Кусагакуре, частный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-kabinet-kirisavy-seyny` · 2 ход(ов), s04–s04
 - Кусагакуре, частный медицинский кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-meditsinskiy-kabinet-kirisavy-seyny` · 2 ход(ов), s04–s05
 - Кусагакуре, Дом семьи Суга · `places/kusagakure-dom-semi-suga` · 2 ход(ов), s03–s03
+- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 2 ход(ов), s39–s39
 - Кусагакуре, северный хозяйственный квартал · `places/kusagakure-severnyy-khozyaystvennyy-kvartal` · 2 ход(ов), s05–s11
 - Кусагакуре, северный проезд УВБ возле повозки · `places/kusagakure-severnyy-proezd-uvb-vozle-povozki` · 2 ход(ов), s05–s05
 - Кусагакуре, Северный вход в старый водоотвод · `places/kusagakure-severnyy-vkhod-v-staryy-vodootvod` · 2 ход(ов), s02–s02
@@ -364,7 +365,6 @@
 - Кусагакуре, кабинет Сэйны · `places/kusagakure-kabinet-seyny` · 1 ход(ов), s05–s05
 - Кусагакуре, Крыльцо дома Шики · `places/kusagakure-kryltso-doma-shiki` · 1 ход(ов), s02–s02
 - Кусагакуре, Крыша складского строения у восточной школы · `places/kusagakure-krysha-skladskogo-stroeniya-u-vostochnoy-shkoly` · 1 ход(ов), s03–s03
-- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 1 ход(ов), s39–s39
 - Кусагакуре, личный кабинет главы деревни · `places/kusagakure-lichnyy-kabinet-glavy-derevni` · 1 ход(ов), s05–s05
 - Кусагакуре, Нижний ярус западного санитарного коллектора · `places/kusagakure-nizhniy-yarus-zapadnogo-sanitarnogo-kollektora` · 1 ход(ов), s03–s03
 - Кусагакуре, От дома Шики — к медицинскому архиву при госпитале · `places/kusagakure-ot-doma-shiki-k-meditsinskomu-arkhivu-pri-gospita` · 1 ход(ов), s03–s03
