@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.043: вещь `shiki_carried_gear_s35`
 - s39.text.042: Мугами Нао (`npc/nao`)
 - s39.text.041: Мугами Нао (`npc/nao`)
 - s39.text.040: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
