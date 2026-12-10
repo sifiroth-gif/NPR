@@ -1,18 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s39.text.048",
+ "cursor": "s39.text.049",
  "fold_errors": [],
- "checks": [
-  {
-   "turn": "s39.text.046",
-   "kind": "things",
-   "text": "shiki_minato_coin_s39: изменён предмет вне учёта; введён без проверки прежнего состояния"
-  },
-  {
-   "turn": "s39.text.046",
-   "kind": "things",
-   "text": "minato_hiraishin_kunai_s39: изменён предмет вне учёта; введён без проверки прежнего состояния"
-  }
- ],
+ "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }

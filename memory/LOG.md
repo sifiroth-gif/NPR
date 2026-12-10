@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.049: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.048: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.047: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.046: Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), вещь `shiki_minato_coin_s39`, вещь `minato_hiraishin_kunai_s39`
@@ -59,4 +60,3 @@
 - s38.text.072: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.071: Кэйго Сибата (`npc/keigo_shibata`), Морияма Дзюн (`npc/service_agent`)
 - s38.text.070: Мугами Нао (`npc/nao`), Энтэцу Кумои (`npc/kumoi_entetsu`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
-- s38.text.068: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
