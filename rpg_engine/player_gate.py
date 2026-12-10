@@ -16,11 +16,12 @@ from pathlib import Path
 CUTOVER = (34, 53)
 EXEMPT = {"ooc", "technical", "void"}
 WORD = re.compile(r"[а-яёa-z0-9]+", re.I)
+SCENE_DELEGATION = re.compile(r"^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$", re.I)
 PACING = re.compile(r"^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$", re.I)
 META = re.compile(r"^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
 META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
 SPEECH = re.compile(r"^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)", re.I | re.M)
-LITERARY_SPEECH = re.compile(r"^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики[.!?](?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$", re.I | re.M)
+LITERARY_SPEECH = re.compile(r"^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+\*?(?:(?:тихо|спокойно|негромко|сдержанно|задумчиво|мягко)[ \t]+)?(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики\*?[.!?]\*?(?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$", re.I | re.M)
 UI = re.compile(r"<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?</\1>", re.I)
 STOP = set("я мы и а но в во на с со к ко у из за от до по о об для же ли бы не что чтобы вот там тут это его ее их себя сам себе мне меня ему ей них еще уже потом далее дальше немного что-то как который которая котором кстати сейчас ну пожалуйста мастер если".split())
 VARIANTS = [
@@ -103,7 +104,8 @@ def inspect(turn):
         return {"ok": False, "errors": ["Пустая сцена"]}
     source = turn["player"]
     gm = UI.sub(_mask, re.sub(r"\x60{3}[\s\S]*?\x60{3}", _mask, raw))
-    parts = units(source)
+    scene_delegation = bool(SCENE_DELEGATION.fullmatch(source.strip()))
+    parts = [] if scene_delegation else units(source)
     errors = []
     if source.count("#") % 2:
         errors.append("Незакрытый # в заявке")
@@ -176,7 +178,7 @@ def inspect(turn):
         if row.get("outcome") == "attempt" and not ATTEMPT.search(q):
             errors.append("Прерванное действие не показано как попытка: "+src)
         cursor = p+len(q)
-    if si < len(spoken) and not any(u["type"] == "action" and DELEGATE.search(u["source"]) for u in parts):
+    if si < len(spoken) and not scene_delegation and not any(u["type"] == "action" and DELEGATE.search(u["source"]) for u in parts):
         errors.append("У Шики появилась незаявленная речь")
     return {"ok": not errors, "errors": errors, "units": parts, "actions": count}
 
