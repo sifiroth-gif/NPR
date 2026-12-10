@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.023: Минато Намикадзе (`npc/minato`), Мугами Нао (`npc/nao`)
+- s39.text.022: Мугами Нао (`npc/nao`), Минато Намикадзе (`npc/minato`)
 - s39.text.021: Мугами Нао (`npc/nao`), поправки игрока: 1
 - s39.text.020: Мугами Нао (`npc/nao`)
 - s39.text.019: Мугами Нао (`npc/nao`)
@@ -57,5 +59,3 @@
 - s38.text.046: Минато Намикадзе (`npc/minato`)
 - s38.text.045: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Минато Намикадзе (`npc/minato`)
 - s38.text.044: Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`)
-- s38.text.042: Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`)
-- s38.text.041: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`)
