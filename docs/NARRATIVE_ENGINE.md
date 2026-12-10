@@ -46,7 +46,7 @@
 ```js
 const pins = {
   narrative: "04482fd8f070f25ca5a1945be72da3c028206f76",
-  playerGate: "1d7140b77e7506ec89647f47ba71033903162aaa"
+  playerGate: "e0fb01da6e9068989f4ba16c82138217303f8c9f"
 };
 const engine = Function("return (" + narrativeCode + ")")()();
 const playerGate = Function("return (" + playerGateCode + ")")();
