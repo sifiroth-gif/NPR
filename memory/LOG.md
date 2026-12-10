@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s38.text.077: Наруто Узумаки (`npc/naruto`)
 - s38.text.076: Наруто Узумаки (`npc/naruto`)
 - s38.text.075: Наруто Узумаки (`npc/naruto`)
 - s38.text.074: Наруто Узумаки (`npc/naruto`), Сотрудница приёмной Седьмого Хокагэ (`npc/hokage_reception_voice`), port_dispatch_natsumi (`npc/port_dispatch_natsumi`), Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
@@ -58,4 +59,3 @@
 - s38.text.020: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.019: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), Аяно Сибата (`npc/ayano_shibata`)
 - s38.text.018: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), Аяно Сибата (`npc/ayano_shibata`)
-- s38.text.017: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
