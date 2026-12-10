@@ -54,13 +54,13 @@
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
+- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 16 ход(ов), s39–s39
 - Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 15 ход(ов), s15–s19
-- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 15 ход(ов), s39–s39
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
 - Страна Молнии, каменистое плато северного направления фронта · `places/strana-molnii-kamenistoe-plato-severnogo-napravleniya-fronta` · 15 ход(ов), s28–s28
@@ -221,6 +221,7 @@
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
+- Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 3 ход(ов), s23–s39
 - Страна Огня, лес у пункта выплаты наград · `places/strana-ognya-les-u-punkta-vyplaty-nagrad` · 3 ход(ов), s15–s15
 - Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 3 ход(ов), s25–s25
 - Страна Рек, берег реки возле дома семьи Мугами · `places/strana-rek-bereg-reki-vozle-doma-semi-mugami` · 3 ход(ов), s29–s29
@@ -286,7 +287,6 @@
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
 - Страна Молнии, закрытая прибрежная гавань · `places/strana-molnii-zakrytaya-pribrezhnaya-gavan` · 2 ход(ов), s25–s25
-- Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 2 ход(ов), s23–s23
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
 - Страна Огня, лес перед старым убежищем Учиха · `places/strana-ognya-les-pered-starym-ubezhishchem-uchikha` · 2 ход(ов), s19–s20
 - Страна Огня, лесная окраина Конохагакуре · `places/strana-ognya-lesnaya-okraina-konokhagakure` · 2 ход(ов), s24–s24
