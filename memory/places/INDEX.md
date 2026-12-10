@@ -90,13 +90,13 @@
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
+- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 10 ход(ов), s39–s39
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
 - Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 10 ход(ов), s22–s22
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19
-- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 9 ход(ов), s39–s39
 - Кусагакуре, Восточный канал · `places/kusagakure-vostochnyy-kanal` · 9 ход(ов), s03–s03
 - Кусагакуре, задний двор кабинета Кирисавы Сэйны · `places/kusagakure-zadniy-dvor-kabineta-kirisavy-seyny` · 9 ход(ов), s05–s05
 - Мьёбоку, храм Великого Жабьего Мудреца · `places/meboku-khram-velikogo-zhabego-mudretsa` · 9 ход(ов), s15–s16

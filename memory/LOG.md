@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.036: Кирисава Сэйна (`npc/seina`)
 - s39.text.035: Кирисава Сэйна (`npc/seina`)
 - s39.text.034: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
 - s39.text.033: Кирисава Сэйна (`npc/seina`)
@@ -59,4 +60,3 @@
 - s38.text.058: Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`), Обито Учиха (`npc/obito_uchikha`)
 - s38.text.057: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Тика Сихоин (`npc/tika_shihoin`)
 - s38.text.056: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`), Тика Сихоин (`npc/tika_shihoin`), Мугами Рику (`npc/mugami_riku`)
-- s38.text.055: Какаши Хатакэ (`npc/kakashi`)
