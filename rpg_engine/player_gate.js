@@ -26,7 +26,9 @@
   // Semantic mode deliberately verifies provenance and completeness, not synonym equivalence.
   // The literary editor checks meaning, facts, intent, negation, modality and agency.
   function semantic(){
-    const parts=sceneDelegation?[]:units, cov=turn.coverage, rows=cov.units;
+    const cov=turn.coverage, rows=cov.units;
+    // Unmarked natural-language action: explicit editorial classification, never rewrite player.
+    const parts=(sceneDelegation?[]:units).map((u,i)=>u.type==="speech"&&rows?.[i]?.kind==="action"&&rows[i].source===u.source&&!/^[—–"«]/.test(u.source)?{...u,type:"action"}:u);
     const errs=errors.slice(), count=parts.filter(u=>u.type==="action").length;
     const result=()=>({ok:errs.length===0,errors:errs,units:parts,actions:count,mode:"semantic-v1"});
     const review=cov.review;
