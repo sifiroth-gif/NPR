@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.030: Кирисава Сэйна (`npc/seina`), вещь `shiki_carried_gear_s35`
 - s39.text.029: Кирисава Сэйна (`npc/seina`)
 - s39.text.028: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
 - s39.text.027: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`)
@@ -59,4 +60,3 @@
 - s38.text.052: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Кэйго Сибата (`npc/keigo_shibata`)
 - s38.text.051: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s38.text.050: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
-- s38.text.049: Мугами Карин (`npc/karin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Юи (`npc/mugami_yui`)
