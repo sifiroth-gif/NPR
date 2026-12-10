@@ -119,7 +119,9 @@ class FormTest(unittest.TestCase):
         self.assertIn("реплик без подписи: 2", report["hits"][0]["quote"])
         self.assertEqual(hot_module._lint("**Мугами Шики:** — Иди.\n\n**Ход Шики.**")["hits"], [])
         pack = nextpack.build(_hot(), {"cursor": {"id": "s10.text.010"}}, {}, [])
-        self.assertIn("**Полное имя:** — Текст", pack["form"])
+        self.assertIn("Книжная прямая речь", pack["form"])
+        self.assertIn("ясные говорящие", pack["form"])
+        self.assertIn("semantic-v1", pack["form"])
         self.assertIn("присутствие Шики", pack["form"])
 
 
