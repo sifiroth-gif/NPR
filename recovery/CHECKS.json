@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s39.text.045",
+ "cursor": "s39.text.046",
  "fold_errors": [],
  "checks": [
   {
@@ -14,9 +14,14 @@
    "text": "Запись хода: повторно открыты memory/npc/minato.md, s39.text.024, s39.text.025: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   },
   {
-   "turn": "s39.text.045",
-   "kind": "will",
-   "text": "«Кушина Узумаки» появляется уже 19 раз, а воли у него нет: задай d.cast.kushina_uzumaki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s39.text.046",
+   "kind": "things",
+   "text": "shiki_minato_coin_s39: изменён предмет вне учёта; введён без проверки прежнего состояния"
+  },
+  {
+   "turn": "s39.text.046",
+   "kind": "things",
+   "text": "minato_hiraishin_kunai_s39: изменён предмет вне учёта; введён без проверки прежнего состояния"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

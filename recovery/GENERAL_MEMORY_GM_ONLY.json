@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s39.text.045",
+  "cursor": "s39.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7789,22 +7789,22 @@
         {
           "fears": "Потерять близких, причинить вред спасителю.",
           "role": "Воскрешённая куноичи Конохи",
-          "seen": "s39.text.045",
-          "state": "Рада встрече с Шики, хочет согласовать с Карин число гостей и организовать общий ужин без разновременного сбора.",
+          "seen": "s39.text.046",
+          "state": "Согласована встреча завтра в 18:00; спросила о Нао после смерти Акихиро и передала приглашение.",
           "voice": "Прямая, эмоциональная, решительная.",
           "wants": "Вновь увидеть Наруто и Минато, жить с семьёй."
         },
         {
           "fears": "Потерять близких, причинить вред спасителю.",
           "role": "Воскрешённая куноичи Конохи",
-          "state": "Рада встрече с Шики, хочет согласовать с Карин число гостей и организовать общий ужин без разновременного сбора.",
+          "state": "Согласована встреча завтра в 18:00; спросила о Нао после смерти Акихиро и передала приглашение.",
           "wants": "Вновь увидеть Наруто и Минато, жить с семьёй."
         }
       ],
       "sources": [
         "recovery/cast/kushina_uzumaki.json",
         "recovery/HOT.json",
-        "s39.text.045"
+        "s39.text.046"
       ]
     },
     "kyoraku": {
@@ -9443,21 +9443,21 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s39.text.045",
-          "state": "Показал Шики изменившиеся улицы Конохи и свой дом; вспомнил старый кунай, предложил взаимное размещение физических меток и 18:00 завтра. Ждёт решения.",
+          "seen": "s39.text.046",
+          "state": "Принял монету Шики, положил на подставку в гостиной, передал собственный кунай; согласовал 18:00 завтра и намерен предупредить службу охраны.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         },
         {
           "fears": "Угроза сыну и деревне.",
-          "state": "Показал Шики изменившиеся улицы Конохи и свой дом; вспомнил старый кунай, предложил взаимное размещение физических меток и 18:00 завтра. Ждёт решения.",
+          "state": "Принял монету Шики, положил на подставку в гостиной, передал собственный кунай; согласовал 18:00 завтра и намерен предупредить службу охраны.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
         "recovery/HOT.json",
-        "s39.text.045"
+        "s39.text.046"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -9479,6 +9479,28 @@
       ],
       "sources": [
         "s25.text.065"
+      ]
+    },
+    "minato_hiraishin_kunai_s39": {
+      "aliases": [
+        "minato hiraishin kunai s39",
+        "Новый трёхлезвийный кунай Минато"
+      ],
+      "facts": [],
+      "id": "minato_hiraishin_kunai_s39",
+      "kind": "item",
+      "label": "Новый трёхлезвийный кунай Минато",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s39.text.046",
+          "turn": "s39.text.046"
+        }
+      ],
+      "sources": [
+        "s39.text.046"
       ]
     },
     "missing_guard": {
@@ -19219,6 +19241,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s39.text.046",
         "s39.text.045"
       ]
     },
@@ -36133,6 +36156,28 @@
         "s21.text.075"
       ]
     },
+    "shiki_minato_coin_s39": {
+      "aliases": [
+        "shiki minato coin s39",
+        "Монета Хирайшина Шики в доме Намикадзе"
+      ],
+      "facts": [],
+      "id": "shiki_minato_coin_s39",
+      "kind": "item",
+      "label": "Монета Хирайшина Шики в доме Намикадзе",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "minato",
+          "since": "s39.text.046",
+          "turn": "s39.text.046"
+        }
+      ],
+      "sources": [
+        "s39.text.046"
+      ]
+    },
     "shiki_new_outfit_first_s24": {
       "aliases": [
         "shiki new outfit first s24",
@@ -39952,8 +39997,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_minato_coin_s39",
+      "source": "s39.text.046",
+      "status": "projected",
+      "to": "minato",
+      "type": "held_by"
+    },
+    {
+      "from": "minato_hiraishin_kunai_s39",
+      "source": "s39.text.046",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4031
+  "source_turns_indexed": 4032
 }
