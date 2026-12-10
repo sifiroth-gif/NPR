@@ -7,7 +7,7 @@
 Репозиторий `sifiroth-gif/NPR`. Ветка `main`: правила и код. Ветка `game-state/shiki`: живое сохранение. Инструкция проекта внешнего чата: `campaigns/shiki/BOOT.md`.
 
 **Старт нового чата — L0, один пакет:**
-Если установлен Literary GM (`literary-gm`), применяй его SKILL.md один раз за чат как литературный навык; `dark-literary-gm` — адаптер NPR и полноценный резерв. Приоритет границ: GM_CORE, затем художественные приёмы; без дополнительных вызовов на ход.
+`dark-literary-gm` и дословные литературные отрывки `references/horror-masters.md` обязательны для каждой сцены. Загрузи оба на старте, используй выбранный отрывок при письме и редактуре. Literary GM (`literary-gm`) при доступности — дополнение. Границы GM_CORE неизменны; без дополнительных вызовов на ход.
 1. `campaigns/shiki/GM_CORE.md`, `campaigns/shiki/SHIKI.md`, `skills/dark-literary-gm/SKILL.md`, `skills/dark-literary-gm/references/horror-masters.md` (main).
 2. `recovery/GM_BRIEF.json`, `recovery/NEXT.json` (game-state/shiki): курсор, сцена, канон к сцене, планы, директивы. При `fusion_profile` — `ref/FUSION.md`, иначе `ref/NEMERA.md`.
 3. L1 по заявке: `NEXT.capabilities.routes`/реестр, `ref/TECHNIQUES.md` для техник, `memory/npc/<id>.md`, `memory/items/<id>.md`; `memory/INDEX.md` для поиска неизвестного ID. Не загружай весь арсенал, CANON и хроники автоматически.
