@@ -98,6 +98,8 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
     """Check evidence and attribution; semantic fidelity is an editorial judgment."""
     cov = turn["coverage"]
     rows = cov.get("units")
+    # Unmarked natural-language action: explicit editorial classification.
+    parts = [dict(u, type="action") if (u["type"] == "speech" and isinstance(rows, list) and i < len(rows) and isinstance(rows[i], dict) and rows[i].get("kind") == "action" and rows[i].get("source") == u["source"] and not re.match(r'^[—–"«]', u["source"])) else u for i, u in enumerate(parts)]
     errors = list(errors)
     count = sum(u["type"] == "action" for u in parts)
     def result():
