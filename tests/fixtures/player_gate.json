@@ -1170,5 +1170,83 @@
       }
     },
     "ok": false
+  },
+  {
+    "name": "semantic unmarked natural action",
+    "turn": {
+      "id": "s39.text.058",
+      "player": "Сажусь чуть поодаль и закуриваю",
+      "gm": "Шики отошёл немного в сторону от входа, сел и закурил.",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Немаркированная заявка от первого лица описывает физические действия, не речь."
+        },
+        "units": [
+          {
+            "source": "Сажусь чуть поодаль и закуриваю",
+            "kind": "action",
+            "evidence": "Шики отошёл немного в сторону от входа, сел и закурил.",
+            "meaning": "Посадка поодаль и курение.",
+            "outcome": "done"
+          }
+        ]
+      }
+    },
+    "ok": true
+  },
+  {
+    "name": "semantic unmarked action must be Shiki",
+    "turn": {
+      "id": "s39.text.058",
+      "player": "Сажусь чуть поодаль и закуриваю",
+      "gm": "Карин села и закурила.",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Немаркированная заявка от первого лица описывает физические действия, не речь."
+        },
+        "units": [
+          {
+            "source": "Сажусь чуть поодаль и закуриваю",
+            "kind": "action",
+            "evidence": "Карин села и закурила.",
+            "meaning": "Посадка поодаль и курение.",
+            "outcome": "done"
+          }
+        ]
+      }
+    },
+    "ok": false
+  },
+  {
+    "name": "semantic explicit dialogue cannot become action",
+    "turn": {
+      "id": "s39.text.058",
+      "player": "— Сажусь чуть поодаль и закуриваю",
+      "gm": "Шики отошёл немного в сторону от входа, сел и закурил.",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Немаркированная заявка от первого лица описывает физические действия, не речь."
+        },
+        "units": [
+          {
+            "source": "— Сажусь чуть поодаль и закуриваю",
+            "kind": "action",
+            "evidence": "Шики отошёл немного в сторону от входа, сел и закурил.",
+            "meaning": "Посадка поодаль и курение.",
+            "outcome": "done"
+          }
+        ]
+      }
+    },
+    "ok": false
   }
 ]
