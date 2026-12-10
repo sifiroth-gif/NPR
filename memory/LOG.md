@@ -2,7 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s38.text.071: Кэйго Сибата (`npc/keigo_shibata`), service_agent (`npc/service_agent`)
+- s38.text.072: Морияма Дзюн (`npc/service_agent`), Кэйго Сибата (`npc/keigo_shibata`)
+- s38.text.071: Кэйго Сибата (`npc/keigo_shibata`), Морияма Дзюн (`npc/service_agent`)
 - s38.text.070: Мугами Нао (`npc/nao`), Энтэцу Кумои (`npc/kumoi_entetsu`), Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
 - s38.text.068: Какаши Хатакэ (`npc/kakashi`), Обито Учиха (`npc/obito_uchikha`)
 - s38.text.067: Какаши Хатакэ (`npc/kakashi`)
@@ -57,4 +58,3 @@
 - s38.text.016: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_device_agreement`
 - s38.text.015: Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Мугами Карин (`npc/karin`)
 - s38.text.014: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`)
-- s38.text.012: Кэйго Сибата (`npc/keigo_shibata`), Мугами Карин (`npc/karin`), вещь `keigo_assist_device`
