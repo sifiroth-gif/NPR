@@ -364,6 +364,7 @@
 - Кусагакуре, кабинет Сэйны · `places/kusagakure-kabinet-seyny` · 1 ход(ов), s05–s05
 - Кусагакуре, Крыльцо дома Шики · `places/kusagakure-kryltso-doma-shiki` · 1 ход(ов), s02–s02
 - Кусагакуре, Крыша складского строения у восточной школы · `places/kusagakure-krysha-skladskogo-stroeniya-u-vostochnoy-shkoly` · 1 ход(ов), s03–s03
+- Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 1 ход(ов), s39–s39
 - Кусагакуре, личный кабинет главы деревни · `places/kusagakure-lichnyy-kabinet-glavy-derevni` · 1 ход(ов), s05–s05
 - Кусагакуре, Нижний ярус западного санитарного коллектора · `places/kusagakure-nizhniy-yarus-zapadnogo-sanitarnogo-kollektora` · 1 ход(ов), s03–s03
 - Кусагакуре, От дома Шики — к медицинскому архиву при госпитале · `places/kusagakure-ot-doma-shiki-k-meditsinskomu-arkhivu-pri-gospita` · 1 ход(ов), s03–s03
