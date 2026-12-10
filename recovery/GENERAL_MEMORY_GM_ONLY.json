@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s39.text.023",
+  "cursor": "s39.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -8062,28 +8062,6 @@
         "recovery/cast/lisa_yadomaru.json"
       ]
     },
-    "local_medical_school_offer": {
-      "aliases": [
-        "local medical school offer",
-        "Предложение регионального совета о подготовке местных медиков"
-      ],
-      "facts": [],
-      "id": "local_medical_school_offer",
-      "kind": "item",
-      "label": "Предложение регионального совета о подготовке местных медиков",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "karin",
-          "since": "s38.text.024",
-          "turn": "s38.text.024"
-        }
-      ],
-      "sources": [
-        "s38.text.024"
-      ]
-    },
     "madara": {
       "aliases": [
         "madara",
@@ -9456,15 +9434,15 @@
       "projections": [
         {
           "fears": "Угроза сыну и деревне.",
-          "seen": "s39.text.023",
-          "state": "Согласовал с Шики место завтрашней встречи, предлагает 18:00; намерен связаться с Наруто, Саске, Обито и Хаширамой, уточнить состав гостей.",
+          "seen": "s39.text.024",
+          "state": "Не имеет при себе метки Шики. Предложил выяснить судьбу монеты Какаши, помочь с переносом семьи или принять Шики для нанесения новой метки дома.",
           "voice": "Сдержанная, ясная, внимательная речь.",
           "wants": "Узнать судьбу Наруто и обстоятельства собственного возвращения."
         }
       ],
       "sources": [
         "recovery/cast/minato.json",
-        "s39.text.023"
+        "s39.text.024"
       ]
     },
     "minato_hiraishin_kunai_s25": {
@@ -10018,7 +9996,7 @@
           "body": "Увидев сына, слишком аккуратно отложила перевязочный пакет, приблизилась, но не обняла автоматически; одновременно злость на собственное неведение и желание вернуть сыну личную самостоятельность.",
           "fears": "Непонятная перемена состояния Шики",
           "role": "Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы",
-          "seen": "s39.text.023",
+          "seen": "s39.text.024",
           "stance": "Сдержанная клиническая настороженность",
           "state": "Пока сын говорит, занялась клумбой возле старого дома.",
           "voice": "Тихая прямая речь",
@@ -10034,8 +10012,7 @@
       ],
       "sources": [
         "recovery/cast/nao.json",
-        "recovery/HOT.json",
-        "s39.text.023"
+        "recovery/HOT.json"
       ]
     },
     "naruto": {
@@ -24778,10 +24755,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s39.text.023",
+        "s39.text.024",
         "s08.text.070",
         "s39.text.021",
-        "s39.text.022"
+        "s39.text.022",
+        "s39.text.023"
       ]
     },
     "place:9cd64dc7cfc5d6b5": {
@@ -39857,15 +39835,8 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
-    },
-    {
-      "from": "local_medical_school_offer",
-      "source": "s38.text.024",
-      "status": "projected",
-      "to": "karin",
-      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4009
+  "source_turns_indexed": 4010
 }
