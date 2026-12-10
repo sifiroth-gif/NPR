@@ -5996,50 +5996,6 @@
         "recovery/cast/kashiwagi_masato.json"
       ]
     },
-    "keigo_assist_device": {
-      "aliases": [
-        "keigo assist device",
-        "Чакровый восстановительный аппарат кисти Кэйго"
-      ],
-      "facts": [],
-      "id": "keigo_assist_device",
-      "kind": "item",
-      "label": "Чакровый восстановительный аппарат кисти Кэйго",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "keigo_shibata",
-          "since": "s38.text.012",
-          "turn": "s38.text.012"
-        }
-      ],
-      "sources": [
-        "s38.text.012"
-      ]
-    },
-    "keigo_device_agreement": {
-      "aliases": [
-        "keigo device agreement",
-        "Соглашение о добровольной пробной эксплуатации аппарата Кэйго Сибаты"
-      ],
-      "facts": [],
-      "id": "keigo_device_agreement",
-      "kind": "item",
-      "label": "Соглашение о добровольной пробной эксплуатации аппарата Кэйго Сибаты",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "keigo_shibata",
-          "since": "s38.text.016",
-          "turn": "s38.text.016"
-        }
-      ],
-      "sources": [
-        "s38.text.016"
-      ]
-    },
     "keigo_shibata": {
       "aliases": [
         "keigo shibata",
@@ -9322,28 +9278,6 @@
         {
           "holder": "shiki",
           "since": "s38.text.007",
-          "turn": "s38.text.007"
-        }
-      ],
-      "sources": [
-        "s38.text.007"
-      ]
-    },
-    "minagi_account_statement_s37": {
-      "aliases": [
-        "minagi account statement s37",
-        "Сводная ведомость МД-091 на 31 марта 1305"
-      ],
-      "facts": [],
-      "id": "minagi_account_statement_s37",
-      "kind": "item",
-      "label": "Сводная ведомость МД-091 на 31 марта 1305",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "minagi_zen",
-          "since": "s37.text.013",
           "turn": "s38.text.007"
         }
       ],
@@ -39757,13 +39691,6 @@
       "type": "held_by"
     },
     {
-      "from": "minagi_account_statement_s37",
-      "source": "s38.text.007",
-      "status": "projected",
-      "to": "minagi_zen",
-      "type": "held_by"
-    },
-    {
       "from": "market_kunai_s37_062",
       "source": "s37.text.062",
       "status": "projected",
@@ -39831,20 +39758,6 @@
       "source": "s38.text.007",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "keigo_assist_device",
-      "source": "s38.text.012",
-      "status": "projected",
-      "to": "keigo_shibata",
-      "type": "held_by"
-    },
-    {
-      "from": "keigo_device_agreement",
-      "source": "s38.text.016",
-      "status": "projected",
-      "to": "keigo_shibata",
       "type": "held_by"
     },
     {
