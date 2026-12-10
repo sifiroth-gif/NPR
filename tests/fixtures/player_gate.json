@@ -505,5 +505,124 @@
       "player": "Дальше по игре",
       "gm": "— Давай начнём, — *сказал Шики*."
     }
+  },
+  {
+    "name": "inline joking after speech",
+    "ok": true,
+    "turn": {
+      "player": "Чаю попьём? #с шуткой#",
+      "gm": "— Чаю попьём? — *шутливо спросил Шики*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "с шуткой",
+            "evidence": "шутливо спросил Шики",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline joking before speech",
+    "ok": true,
+    "turn": {
+      "player": "#с шуткой# Чаю попьём?",
+      "gm": "— Чаю попьём? — *шутливо спросил Шики*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "с шуткой",
+            "evidence": "шутливо спросил Шики",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline embarrassment between speeches",
+    "ok": true,
+    "turn": {
+      "player": "А дети? #смущенно# Лучше спросить Карин.",
+      "gm": "— А дети? — *смущённо спросил Шики*. — Лучше спросить Карин.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "смущенно",
+            "evidence": "смущённо спросил Шики",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline omitted emotional manner",
+    "ok": false,
+    "turn": {
+      "player": "Чаю попьём? #с шуткой#",
+      "gm": "— Чаю попьём? — *спросил Шики*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "с шуткой",
+            "evidence": "спросил Шики",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline action suffix",
+    "ok": true,
+    "turn": {
+      "player": "Да. #киваю#",
+      "gm": "— Да, — *сказал Шики, кивнув*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "киваю",
+            "evidence": "сказал Шики, кивнув",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline other speaker",
+    "ok": false,
+    "turn": {
+      "player": "Да. #с шуткой#",
+      "gm": "— Да, — *сказал Шики*.\n— Ну да, — *шутливо спросил Минато*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "с шуткой",
+            "evidence": "шутливо спросил Минато",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "inline no arbitrary action before speech",
+    "ok": false,
+    "turn": {
+      "player": "#киваю# Да.",
+      "gm": "— Да, — *сказал Шики, кивнув*.",
+      "coverage": {
+        "actions": [
+          {
+            "source": "киваю",
+            "evidence": "сказал Шики, кивнув",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
   }
 ]
