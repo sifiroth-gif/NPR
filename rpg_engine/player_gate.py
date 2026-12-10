@@ -113,7 +113,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
         return result()
     actor = re.compile(r"^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)")
     named = re.compile(r"(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
-    verb = re.compile(r"(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
+    verb = re.compile(r"(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|попросил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
     def dialogue(line):
         return bool(re.match(r"^\s*\*\*Мугами Шики:\*\*\s*[—–-]", line, re.I)
                     or (re.match(r"^\s*[—–-]", line) and any(
@@ -123,7 +123,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
     lines = [(m.start(), m.end(), m.group(), dialogue(m.group()))
              for m in re.finditer(r"[^\r\n]+", gm) if m.group().strip()]
     claimed = set()
-    last, last_quote = -1, ""
+    last = -1
     for u, row in zip(parts, rows):
         src = u["source"]
         if (not isinstance(row, dict) or row.get("source") != src
@@ -132,7 +132,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
             errors.append("semantic-v1: нет точного источника, свидетельства или смысловой сверки: "+src)
             continue
         q = row["evidence"]
-        p = gm.find(q, max(0, last + (0 if q == last_quote else 1)))
+        p = gm.find(q, max(0, last))
         if p < 0 or re.search(r"[<>]", q):
             errors.append("semantic-v1: свидетельство отсутствует в видимой сцене или нарушен порядок: "+src)
             continue
@@ -154,7 +154,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
                 errors.append("semantic-v1: попытка должна быть показана явно: "+src)
             if DELEGATE.search(src):
                 claimed.update(l[0] for l in full_speech)
-        last, last_quote = p, q
+        last = p
     if not scene_delegation and any(l[3] and l[0] not in claimed for l in lines):
         errors.append("semantic-v1: есть неохваченная реплика Шики")
     return result()
