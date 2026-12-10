@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s39.text.007: Морияма Дзюн (`npc/service_agent`)
 - s39.text.006: Морияма Дзюн (`npc/service_agent`)
 - s39.text.005: Морияма Дзюн (`npc/service_agent`)
 - s39.text.003: поправки игрока: 1
@@ -58,4 +59,3 @@
 - s38.text.029: Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Мугами Рику (`npc/mugami_riku`)
 - s38.text.028: Мори Садао (`npc/council_delegate`)
 - s38.text.027: Мори Садао (`npc/council_delegate`)
-- s38.text.026: Мори Садао (`npc/council_delegate`)
