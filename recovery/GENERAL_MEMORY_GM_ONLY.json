@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.042",
+  "cursor": "s40.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11438,8 +11438,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.042",
-        "s40.text.041"
+        "s40.text.043",
+        "s40.text.041",
+        "s40.text.042"
       ]
     },
     "place:04fb08535c94f557": {
@@ -35686,17 +35687,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.042",
-          "state": "Подтвердила наличие связи с Саске, ожидает его возвращения со дня на день, предложила оставить ему сообщение о Шики."
+          "seen": "s40.text.043",
+          "state": "Отправила Саске сообщение о возвращении и текущем местонахождении Шики, ответа нет. Выразила желание познакомить Шики с Сарадой."
         },
         {
-          "state": "Подтвердила наличие связи с Саске, ожидает его возвращения со дня на день, предложила оставить ему сообщение о Шики."
+          "state": "Отправила Саске сообщение о возвращении и текущем местонахождении Шики, ответа нет. Выразила желание познакомить Шики с Сарадой."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s40.text.042"
+        "s40.text.043"
       ]
     },
     "saske_uchikha": {
@@ -38939,7 +38940,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 293,
+      "mention_count": 294,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38947,13 +38948,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T13:53:00",
-          "excerpt": "и от того, буду ли я праздновать или нет, — *ответил Шики*. — Договорились. Двадцать восьмого приеду. Цунадэ поставила чайник на стол и достала из кармана коммуникатор. Некоторое время сосредоточенно нажимала кнопки, затем нахмурилась. — Какого чёрта они сдела",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.040"
         },
         {
           "at": "0028-04-12T14:08:00",
@@ -38968,11 +38962,18 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.042"
+        },
+        {
+          "at": "0028-04-12T14:12:00",
+          "excerpt": "связь, прочтёт. Сакура набрала несколько строк: «Шики вернулся. Сейчас он у нас в госпитале, в саду с Цунадэ-сама. Свяжись с ним, как сможешь». Она отправила сообщение и убрала коммуникатор в карман. Ответа не последовало. — Вы ведь давно с ним не виделись, — ",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.043"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.042",
+          "seen": "s40.text.043",
           "state": "Проводила Шики в сад госпиталя, договорилась с Сакурой о встрече, сидит рядом."
         },
         {
@@ -40484,5 +40485,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4089
+  "source_turns_indexed": 4090
 }
