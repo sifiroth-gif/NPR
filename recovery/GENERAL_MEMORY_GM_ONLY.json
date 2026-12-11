@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.051",
+  "cursor": "s40.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,17 +5552,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.051",
-          "state": "Показал Шики кабинет, рисунок воспитанницы, сохранённую деревянную фигурку из s28.136 и восстановленную фотографию Ноно. Спросил, чему Шики хочет научить детей."
+          "seen": "s40.text.052",
+          "state": "Выслушал Шики о детях, вспомнил прежнюю беседу (s28.137), пожелал познакомиться с Юи, спросил о реакции детей на возвращение."
         },
         {
-          "state": "Показал Шики кабинет, рисунок воспитанницы, сохранённую деревянную фигурку из s28.136 и восстановленную фотографию Ноно. Спросил, чему Шики хочет научить детей."
+          "state": "Выслушал Шики о детях, вспомнил прежнюю беседу (s28.137), пожелал познакомиться с Юи, спросил о реакции детей на возвращение."
         }
       ],
       "sources": [
         "recovery/cast/kabuto.json",
         "recovery/HOT.json",
-        "s40.text.051"
+        "s40.text.052"
       ]
     },
     "kadziura_satoru": {
@@ -10673,7 +10673,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 393,
+      "mention_count": 394,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10681,13 +10681,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0023-03-24T08:15:00",
-          "excerpt": "колько партий в сёги, а Тобирама, не выдержав происходящего, занял место брата. Поздно вечером прибыл Орочимару. Без объяснений своего опоздания он вручил супругам несколько старинных медицинских трактатов, среди которых находились работы по сравнительной анат",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.066"
         },
         {
           "at": "0023-03-30T15:20:21",
@@ -10702,6 +10695,13 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.047"
+        },
+        {
+          "at": "0028-04-12T14:57:00",
+          "excerpt": "щё до вашей свадьбы. Я тогда подумал: господи, ведь этот мальчик, за которым я когда-то следил по поручению Орочимару-сама, собирается стать отцом. И пожелал тебе, чтобы твоим детям никогда не пришлось становиться такими сильными, каким пришлось стать тебе. Он",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.052"
         }
       ],
       "projections": [
@@ -28711,6 +28711,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s40.text.052",
         "s40.text.051"
       ]
     },
@@ -39001,7 +39002,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 300,
+      "mention_count": 301,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -39009,13 +39010,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T14:21:00",
-          "excerpt": "десят с небольшим, представляешь? Когда мы втроём учились у него, он был гораздо моложе, чем я сейчас. Цунадэ села на край скамьи. — Он много времени проводит с Конохамару. В государственные дела не вмешивается. После суда какое-то время пытался даже советы да",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.047"
         },
         {
           "at": "0028-04-12T14:24:00",
@@ -39030,6 +39024,13 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.049"
+        },
+        {
+          "at": "0028-04-12T14:57:00",
+          "excerpt": "у нравятся корабли. А Юи, учит медицину и хочет перебраться в коноху. #пауза# забыл совсем спросить Цунадэ не хочет ли она всять ее в ученицы. Я предпочитаю не мешать им выбирать. <caption>Среда, 12 апреля 1305 года · 14:57</caption> *Конохагакуре. Приют Ноно.",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.052"
         }
       ],
       "projections": [
@@ -40542,5 +40543,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4098
+  "source_turns_indexed": 4099
 }
