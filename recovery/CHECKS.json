@@ -1,27 +1,19 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.031",
+ "cursor": "s40.text.032",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s40.text.029",
-   "kind": "review",
-   "text": "hashirama: offscreen knows+ requires knowledge_events with source/channel"
-  },
-  {
-   "turn": "s40.text.029",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 4082 знаков (норма до 4000); крупнее всего: rolls 1022, cast 952, scene 610."
-  },
-  {
-   "turn": "s40.text.030",
+   "turn": "s40.text.032",
    "kind": "cognition",
-   "text": "shizune: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+   "text": "shizune: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s40.text.030"
   },
   {
-   "turn": "s40.text.031",
+   "turn": "s40.text.032",
    "kind": "cognition",
-   "text": "tsunade: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+   "text": "tsunade: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s40.text.031"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
