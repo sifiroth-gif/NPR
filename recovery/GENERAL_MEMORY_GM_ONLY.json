@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.054",
+  "cursor": "s40.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5557,8 +5557,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json",
-        "s40.text.054"
+        "recovery/cast/kabuto.json"
       ]
     },
     "kadziura_satoru": {
@@ -10669,7 +10668,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 396,
+      "mention_count": 397,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10677,13 +10676,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-04-12T14:57:00",
-          "excerpt": "щё до вашей свадьбы. Я тогда подумал: господи, ведь этот мальчик, за которым я когда-то следил по поручению Орочимару-сама, собирается стать отцом. И пожелал тебе, чтобы твоим детям никогда не пришлось становиться такими сильными, каким пришлось стать тебе. Он",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.052"
         },
         {
           "at": "0028-04-12T14:59:00",
@@ -10698,16 +10690,28 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.054"
+        },
+        {
+          "at": "0028-04-12T15:02:00",
+          "excerpt": "ывает <caption>Среда, 12 апреля 1305 года · 15:02</caption> *Конохагакуре. Приют Ноно.* Шики вызвал Орочимару по коммуникатору. — Приём, приём, старый змей, прошлое вызывает, — *сказал Шики*. В аппарате что-то щёлкнуло. Несколько секунд был слышен чужой разгов",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.053",
-          "state": "По свидетельству Кабуто, в конце марта 1305 писал ему о лечении наследственной патологии. Кабуто располагает актуальным на тот момент адресом связи; местонахождение не установлено."
+          "seen": "s40.text.055",
+          "state": "Ответил на голосовой вызов Шики по личному каналу, узнал его, удивился, спросил о местонахождении. Связь открыта."
+        },
+        {
+          "state": "Ответил на голосовой вызов Шики по личному каналу, узнал его, удивился, спросил о местонахождении. Связь открыта."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s40.text.055"
       ]
     },
     "orochimaru_scout_snake": {
@@ -28707,10 +28711,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.054",
+        "s40.text.055",
         "s40.text.051",
         "s40.text.052",
-        "s40.text.053"
+        "s40.text.053",
+        "s40.text.054"
       ]
     },
     "place:c5c9c0cde910b687": {
@@ -36440,8 +36445,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json",
-        "s40.text.054"
+        "recovery/cast/shiki.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40542,5 +40546,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4101
+  "source_turns_indexed": 4102
 }
