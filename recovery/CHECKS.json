@@ -1,18 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.055",
+ "cursor": "s40.text.056",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s40.text.053",
-   "kind": "cognition",
-   "text": "kabuto: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s40.text.052"
+   "turn": "s40.text.056",
+   "kind": "player",
+   "text": "реплика игрока вошла в сцену на 25%: слова Шики переносятся в прозу полностью и в заданном порядке"
   },
   {
-   "turn": "s40.text.055",
+   "turn": "s40.text.056",
    "kind": "review",
-   "text": "orochimaru: offscreen knows+ requires knowledge_events with source/channel"
+   "text": "orochimaru: offscreen knows+ requires knowledge_events with source/channel",
+   "since": "s40.text.055"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

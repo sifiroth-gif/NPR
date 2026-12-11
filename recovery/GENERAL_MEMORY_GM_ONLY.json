@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.055",
+  "cursor": "s40.text.056",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -10668,7 +10668,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 397,
+      "mention_count": 398,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10676,13 +10676,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-04-12T14:59:00",
-          "excerpt": "Рады. Даже Рику, хотя сначала немного отстранялся. У вас как дела? С Орочимару связывались или предпочли оставить в прошлом? <caption>Среда, 12 апреля 1305 года · 14:59</caption> *Конохагакуре. Приют Ноно.* — Рады. Даже Рику, хотя сначала немного",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.053"
         },
         {
           "at": "0028-04-12T15:00:00",
@@ -10697,21 +10690,24 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.055"
+        },
+        {
+          "at": "0028-04-12T15:04:00",
+          "excerpt": "я 1305 года · 15:04</caption> *Конохагакуре. Приют Ноно.* — У Кабуто, — *ответил Шики*. — В приюте? Орочимару даже не дослушал до конца собственный вопрос. Вдалеке кто-то обратился к нему, и саннин, прикрыв микрофон, негромко попросил отложить бумаги до завтра",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.056"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.055",
-          "state": "Ответил на голосовой вызов Шики по личному каналу, узнал его, удивился, спросил о местонахождении. Связь открыта."
-        },
-        {
-          "state": "Ответил на голосовой вызов Шики по личному каналу, узнал его, удивился, спросил о местонахождении. Связь открыта."
+          "seen": "s40.text.056",
+          "state": "По собственному свидетельству сейчас находится в Стране Рисовых Полей, сохраняет восстановленное Шики тело; предложил встречу у себя или у Шики."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "recovery/HOT.json",
-        "s40.text.055"
+        "s40.text.056"
       ]
     },
     "orochimaru_scout_snake": {
@@ -28711,11 +28707,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.055",
+        "s40.text.056",
         "s40.text.051",
         "s40.text.052",
         "s40.text.053",
-        "s40.text.054"
+        "s40.text.054",
+        "s40.text.055"
       ]
     },
     "place:c5c9c0cde910b687": {
@@ -36441,11 +36438,12 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.054"
+          "seen": "s40.text.056"
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json"
+        "recovery/cast/shiki.json",
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40546,5 +40544,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4102
+  "source_turns_indexed": 4103
 }

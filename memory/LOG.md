@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.056: Орочимару (`npc/orochimaru`)
 - s40.text.055: Орочимару (`npc/orochimaru`), бой
 - s40.text.054: Кабуто Якуши (`npc/kabuto`)
 - s40.text.053: Кабуто Якуши (`npc/kabuto`), Орочимару (`npc/orochimaru`)
@@ -61,4 +62,3 @@
 - s39.text.061: Мугами Карин (`npc/karin`)
 - s39.text.060: Мугами Карин (`npc/karin`)
 - s39.text.059: Мугами Карин (`npc/karin`)
-- s39.text.058: Мугами Карин (`npc/karin`)
