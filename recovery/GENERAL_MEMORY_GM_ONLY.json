@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.050",
+  "cursor": "s40.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,17 +5552,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.050",
-          "state": "Ответил на объятие Шики, рассказал о своей педагогической работе, пригласил зайти и посмотреть его рабочее место и фотографию Ноно."
+          "seen": "s40.text.051",
+          "state": "Показал Шики кабинет, рисунок воспитанницы, сохранённую деревянную фигурку из s28.136 и восстановленную фотографию Ноно. Спросил, чему Шики хочет научить детей."
         },
         {
-          "state": "Ответил на объятие Шики, рассказал о своей педагогической работе, пригласил зайти и посмотреть его рабочее место и фотографию Ноно."
+          "state": "Показал Шики кабинет, рисунок воспитанницы, сохранённую деревянную фигурку из s28.136 и восстановленную фотографию Ноно. Спросил, чему Шики хочет научить детей."
         }
       ],
       "sources": [
         "recovery/cast/kabuto.json",
         "recovery/HOT.json",
-        "s40.text.050"
+        "s40.text.051"
       ]
     },
     "kadziura_satoru": {
@@ -28695,6 +28695,25 @@
         "s35.text.090"
       ]
     },
+    "place:c59884e204688d11": {
+      "aliases": [
+        "place:c59884e204688d11",
+        "Конохагакуре, рабочая комната Кабуто, приют Ноно",
+        "Конохагакуре",
+        "рабочая комната Кабуто",
+        "приют Ноно"
+      ],
+      "facts": [],
+      "id": "place:c59884e204688d11",
+      "kind": "place",
+      "label": "Конохагакуре, рабочая комната Кабуто, приют Ноно",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s40.text.051"
+      ]
+    },
     "place:c5c9c0cde910b687": {
       "aliases": [
         "place:c5c9c0cde910b687",
@@ -32751,8 +32770,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.050",
-        "s40.text.049"
+        "s40.text.049",
+        "s40.text.050"
       ]
     },
     "place:f1cd1c7452641811": {
@@ -40523,5 +40542,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4097
+  "source_turns_indexed": 4098
 }
