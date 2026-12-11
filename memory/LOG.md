@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.065: Мугами Карин (`npc/karin`)
 - s40.text.064: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.063: Мугами Рику (`npc/mugami_riku`)
 - s40.text.062: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
@@ -61,4 +62,3 @@
 - s40.text.008: Мугами Карин (`npc/karin`)
 - s40.text.007: Мугами Карин (`npc/karin`), Работница прачечной (`npc/laundry_orthosis_owner_s39`)
 - s40.text.006: Работница прачечной (`npc/laundry_orthosis_owner_s39`), Мугами Карин (`npc/karin`)
-- s40.text.005: Работница прачечной (`npc/laundry_orthosis_owner_s39`), Мугами Карин (`npc/karin`), бой
