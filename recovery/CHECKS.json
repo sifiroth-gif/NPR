@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.058",
+ "cursor": "s40.text.059",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s40.text.056",
-   "kind": "player",
-   "text": "реплика игрока вошла в сцену на 25%: слова Шики переносятся в прозу полностью и в заданном порядке"
-  },
   {
    "turn": "s40.text.057",
    "kind": "review",
@@ -20,9 +15,10 @@
    "text": "shiki: offscreen knows+ requires knowledge_events with source/channel"
   },
   {
-   "turn": "s40.text.058",
+   "turn": "s40.text.059",
    "kind": "review",
-   "text": "sasuke: offscreen knows+ requires knowledge_events with source/channel"
+   "text": "sasuke: offscreen knows+ requires knowledge_events with source/channel",
+   "since": "s40.text.058"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

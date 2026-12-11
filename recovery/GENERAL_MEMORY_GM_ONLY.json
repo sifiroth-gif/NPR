@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.058",
+  "cursor": "s40.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,7 +5552,7 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.058",
+          "seen": "s40.text.059",
           "state": "По собственному свидетельству разрешительный режим поездок снят несколько лет назад, ограничения некоторых исследований остаются. Принял приглашение Шики, дата визита не назначена; читает воспитанникам."
         },
         {
@@ -5561,8 +5561,7 @@
       ],
       "sources": [
         "recovery/cast/kabuto.json",
-        "recovery/HOT.json",
-        "s40.text.058"
+        "recovery/HOT.json"
       ]
     },
     "kadziura_satoru": {
@@ -6085,8 +6084,7 @@
     "katasuke_tono": {
       "aliases": [
         "katasuke tono",
-        "Катасукэ Тоно",
-        "katasuke_tono"
+        "Катасукэ Тоно"
       ],
       "facts": [],
       "id": "katasuke_tono",
@@ -6117,8 +6115,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/katasuke_tono.json",
-        "s40.text.058"
+        "recovery/cast/katasuke_tono.json"
       ]
     },
     "keigo_shibata": {
@@ -32977,8 +32974,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.058",
-        "s40.text.057"
+        "s40.text.059",
+        "s40.text.057",
+        "s40.text.058"
       ]
     },
     "place:f41b8cafff135484": {
@@ -35384,7 +35382,7 @@
       "id": "rybak",
       "kind": "npc",
       "label": "Рыбак",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -35392,13 +35390,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
-        },
-        {
-          "at": "0023-04-02T20:24:23",
-          "excerpt": "ел на скамье с новой книгой. Ветер постепенно стих, по воде расплылись длинные отражения домов. На берегу рыбак терпеливо менял насадку, уже в третий раз забрасывая удочку под одну и ту же опору моста. Арата с интересом наблюдал за ним. Ближе к четырём часам о",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.028"
         },
         {
           "at": "0023-04-02T23:39:23",
@@ -35413,6 +35404,13 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.045"
+        },
+        {
+          "at": "0028-04-12T15:25:00",
+          "excerpt": "— ответил Саске. За стеной Кабуто дочитал страницу и принялся объяснять своим маленьким слушателям, как рыбак мог определить направление по шуму прибоя. Дети наперебой предлагали собственные способы спасти его. До ужина у Минато оставалось ещё два с половиной ",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.059"
         }
       ],
       "projections": [
@@ -35930,13 +35928,13 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.058",
-          "state": "Отправил Шики сообщение, что вернётся домой к вечеру и хочет прийти к Намикадзэ, познакомить Шики с Сарадой."
+          "seen": "s40.text.059",
+          "state": "Получил согласие Шики на вечернюю встречу и знакомство с Сарадой, ответил «Тогда до вечера». Точное время прибытия не установлено."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "s40.text.058"
+        "s40.text.059"
       ]
     },
     "sayu": {
@@ -40569,5 +40567,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4105
+  "source_turns_indexed": 4106
 }
