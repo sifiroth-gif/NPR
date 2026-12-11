@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.049",
+  "cursor": "s40.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,17 +5552,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.049",
-          "state": "Встретил Шики во дворе приюта Ноно; до встречи не знал о его возвращении. Рад, предложил объятие, вспомнил прежнее обещание показать приют. Работает с детьми."
+          "seen": "s40.text.050",
+          "state": "Ответил на объятие Шики, рассказал о своей педагогической работе, пригласил зайти и посмотреть его рабочее место и фотографию Ноно."
         },
         {
-          "state": "Встретил Шики во дворе приюта Ноно; до встречи не знал о его возвращении. Рад, предложил объятие, вспомнил прежнее обещание показать приют. Работает с детьми."
+          "state": "Ответил на объятие Шики, рассказал о своей педагогической работе, пригласил зайти и посмотреть его рабочее место и фотографию Ноно."
         }
       ],
       "sources": [
         "recovery/cast/kabuto.json",
         "recovery/HOT.json",
-        "s40.text.049"
+        "s40.text.050"
       ]
     },
     "kadziura_satoru": {
@@ -32751,6 +32751,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s40.text.050",
         "s40.text.049"
       ]
     },
@@ -39019,8 +39020,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json",
-        "s40.text.049"
+        "recovery/cast/tsunade.json"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40523,5 +40523,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4096
+  "source_turns_indexed": 4097
 }
