@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.022: Мугами Карин (`npc/karin`), Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), вещь `minato_hiraishin_kunai_s39`
 - s40.text.021: Такаги Рэн (`npc/takagi_ren`), Морияма Дзюн (`npc/service_agent`), Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`), Рин Нохара (`npc/rin_nohara`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`), бой
 - s40.text.020: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`)
 - s40.text.019: Наруто Узумаки (`npc/naruto`), Мугами Юи (`npc/mugami_yui`)
@@ -61,4 +62,3 @@
 - s39.text.027: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`)
 - s39.text.026: Мугами Нао (`npc/nao`)
 - s39.text.025: Минато Намикадзе (`npc/minato`), Мугами Нао (`npc/nao`)
-- s39.text.024: Минато Намикадзе (`npc/minato`)
