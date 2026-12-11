@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.039: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.038: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.037: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.036: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
@@ -61,4 +62,3 @@
 - s39.text.044: Минато Намикадзе (`npc/minato`)
 - s39.text.043: вещь `shiki_carried_gear_s35`
 - s39.text.042: Мугами Нао (`npc/nao`)
-- s39.text.041: Мугами Нао (`npc/nao`)
