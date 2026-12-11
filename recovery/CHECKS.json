@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.024",
+ "cursor": "s40.text.025",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s40.text.022",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты ref/MEMORY.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
   {
    "turn": "s40.text.024",
    "kind": "cognition",
@@ -16,14 +11,19 @@
   },
   {
    "turn": "s40.text.024",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты archive/turns/s39/s39.text.006.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s40.text.025",
    "kind": "cognition",
    "text": "katasuke_tono: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s40.text.022"
   },
   {
-   "turn": "s40.text.024",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты archive/turns/s39/s39.text.006.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+   "turn": "s40.text.025",
+   "kind": "will",
+   "text": "«Катасукэ Тоно» появляется уже 4 раз, а воли у него нет: задай d.cast.katasuke_tono.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.025: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), бой
 - s40.text.024: Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), Катасукэ Тоно (`npc/katasuke_tono`)
 - s40.text.023: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
 - s40.text.022: Мугами Карин (`npc/karin`), Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), вещь `minato_hiraishin_kunai_s39`
@@ -61,4 +62,3 @@
 - s39.text.030: Кирисава Сэйна (`npc/seina`), вещь `shiki_carried_gear_s35`
 - s39.text.029: Кирисава Сэйна (`npc/seina`)
 - s39.text.028: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
-- s39.text.027: Мугами Нао (`npc/nao`), Кирисава Сэйна (`npc/seina`)
