@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.047",
+  "cursor": "s40.text.048",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4445,8 +4445,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json",
-        "s40.text.047"
+        "recovery/cast/hiruzen.json"
       ]
     },
     "hisato_shrine_s20": {
@@ -5365,8 +5364,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json",
-        "s40.text.047"
+        "recovery/cast/jiraiya.json"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -5554,12 +5552,13 @@
       ],
       "projections": [
         {
-          "seen": "s29.text.066",
-          "state": "Получил разрешение лечить детей приюта, занимается врождёнными заболеваниями."
+          "seen": "s40.text.048",
+          "state": "Продолжает медицинскую работу с воспитанниками приюта Ноно, преимущественно врождённые заболевания; по свидетельству Цунадэ направлял детей на обследование в госпиталь. Текущий правовой режим надзора отдельно не уточнялся."
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json"
+        "recovery/cast/kabuto.json",
+        "s40.text.048"
       ]
     },
     "kadziura_satoru": {
@@ -10708,8 +10707,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json",
-        "s40.text.047"
+        "recovery/cast/orochimaru.json"
       ]
     },
     "orochimaru_scout_snake": {
@@ -11441,12 +11439,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.047",
+        "s40.text.048",
         "s40.text.041",
         "s40.text.042",
         "s40.text.043",
         "s40.text.045",
-        "s40.text.046"
+        "s40.text.046",
+        "s40.text.047"
       ]
     },
     "place:04fb08535c94f557": {
@@ -38899,8 +38898,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "s40.text.047"
+        "recovery/cast/tobirama.json"
       ]
     },
     "torgovka": {
@@ -38961,7 +38959,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 298,
+      "mention_count": 299,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38969,13 +38967,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T14:16:00",
-          "excerpt": "Хорошо #возвращаюсь# Цунадэ, Сакура к шести у Минато, мы будем всей семьёй, можете и Сараду приглашать <caption>Среда, 12 апреля 1305 года · 14:16</caption> *Конохагакуре. Сад госпиталя.* — Хорошо, —",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.045"
         },
         {
           "at": "0028-04-12T14:17:00",
@@ -38990,20 +38981,28 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.047"
+        },
+        {
+          "at": "0028-04-12T14:24:00",
+          "excerpt": "ала. А Кабуто? Дали ему возможность работать в приюте? — *спросил Шики*. — Да. Давно уже, — *ответила Цунадэ*. — Несколько лет ему пришлось проработать в реабилитационном отделении, прежде чем комиссия согласилась. Сейчас он лечит воспитанников приюта Ноно. В ",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.048"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.047",
-          "state": "Вспомнила последствия суда и отношения с Хирузэном, предложила Шики посетить мемориал Учиха."
+          "seen": "s40.text.048",
+          "state": "Подтвердила разрешение Кабуто работать с детьми приюта, рассказала о собственных прежних сомнениях и медицинских заключениях; предложила проводить Шики туда."
         },
         {
-          "state": "Вспомнила последствия суда и отношения с Хирузэном, предложила Шики посетить мемориал Учиха."
+          "state": "Подтвердила разрешение Кабуто работать с детьми приюта, рассказала о собственных прежних сомнениях и медицинских заключениях; предложила проводить Шики туда."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s40.text.048"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40506,5 +40505,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4094
+  "source_turns_indexed": 4095
 }
