@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.088: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Мугами Карин (`npc/karin`), boruto (`npc/boruto`), himawari (`npc/himawari`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`)
 - s40.text.087: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
 - s40.text.086: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Хината Хьюга (`npc/hinata`)
 - s40.text.085: Хината Хьюга (`npc/hinata`), Минато Намикадзе (`npc/minato`), boruto (`npc/boruto`)
@@ -60,4 +61,3 @@
 - s40.text.031: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.030: Дежурная медсестра госпиталя Конохи (`npc/leaf_hospital_reception_s40`), Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`)
 - s40.text.029: Хаширама Сенджу (`npc/hashirama`), Саске Учиха (`npc/sasuke`), Цунадэ (`npc/tsunade`), Дежурная медсестра госпиталя Конохи (`npc/leaf_hospital_reception_s40`), Кирисава Сэйна (`npc/seina`), бой
-- s40.text.028: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
