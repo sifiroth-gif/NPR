@@ -448,6 +448,7 @@
 - Страна Молнии, западные предгорья · `places/strana-molnii-zapadnye-predgorya` · 1 ход(ов), s25–s25
 - Страна Огня, гавань восточного побережья · `places/strana-ognya-gavan-vostochnogo-poberezhya` · 1 ход(ов), s13–s13
 - Страна Огня, лес за границей со Страной Рек · `places/strana-ognya-les-za-granitsey-so-stranoy-rek` · 1 ход(ов), s25–s25
+- Страна Огня, мастерская «Хокурё» · `places/strana-ognya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, производственная мастерская «Хокурё» · `places/strana-ognya-proizvodstvennaya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
