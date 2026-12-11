@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.056",
+  "cursor": "s40.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,12 +5552,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.054",
-          "state": "Передал Шики действовавший в конце марта личный адрес связи Орочимару, пригласил прийти с детьми, вернулся к Мио."
+          "seen": "s40.text.057",
+          "state": "Осмотрел повязку Мио, обещал повторный осмотр завтра; спросил Шики об исходе вызова."
+        },
+        {
+          "state": "Осмотрел повязку Мио, обещал повторный осмотр завтра; спросил Шики об исходе вызова."
         }
       ],
       "sources": [
-        "recovery/cast/kabuto.json"
+        "recovery/cast/kabuto.json",
+        "recovery/HOT.json",
+        "s40.text.057"
       ]
     },
     "kadziura_satoru": {
@@ -10668,7 +10673,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 398,
+      "mention_count": 399,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10676,13 +10681,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-04-12T15:00:00",
-          "excerpt": "о его личный канал. По крайней мере, в марте ещё действовал. Он передал контакт на коммуникатор Шики. — Орочимару-сама теперь гораздо охотнее отвечает на письма, чем на вызовы. Видимо, с возрастом стал ещё больше дорожить возможностью самому решать, когда ему ",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.054"
         },
         {
           "at": "0028-04-12T15:02:00",
@@ -10697,17 +10695,24 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.056"
+        },
+        {
+          "at": "0028-04-12T15:06:00",
+          "excerpt": "дался подарить вам книги, которые могли бы заинтересовать обоих супругов, — *с удовольствием отозвался Орочимару*. — Хотя Карин, подозреваю, была бы гораздо более благодарна, если бы я явился вовремя. Коммуникатор коротко завибрировал. Пришло сообщение с адрес",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.056",
-          "state": "По собственному свидетельству сейчас находится в Стране Рисовых Полей, сохраняет восстановленное Шики тело; предложил встречу у себя или у Шики."
+          "seen": "s40.text.057",
+          "state": "Прислал Шики адрес своего исследовательского дома в Отагакуре, северная окраина у старого канала, с отметкой на карте. Согласился предупреждать о визите, дата не определена."
         }
       ],
       "sources": [
         "recovery/cast/orochimaru.json",
-        "s40.text.056"
+        "s40.text.057"
       ]
     },
     "orochimaru_scout_snake": {
@@ -28707,12 +28712,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.056",
         "s40.text.051",
         "s40.text.052",
         "s40.text.053",
         "s40.text.054",
-        "s40.text.055"
+        "s40.text.055",
+        "s40.text.056"
       ]
     },
     "place:c5c9c0cde910b687": {
@@ -32956,6 +32961,24 @@
         "s14.text.033"
       ]
     },
+    "place:f3dd32ace7f6d211": {
+      "aliases": [
+        "place:f3dd32ace7f6d211",
+        "Конохагакуре, приют Ноно",
+        "Конохагакуре",
+        "приют Ноно"
+      ],
+      "facts": [],
+      "id": "place:f3dd32ace7f6d211",
+      "kind": "place",
+      "label": "Конохагакуре, приют Ноно",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s40.text.057"
+      ]
+    },
     "place:f41b8cafff135484": {
       "aliases": [
         "place:f41b8cafff135484",
@@ -36438,12 +36461,12 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.056"
+          "seen": "s40.text.057"
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "s40.text.057"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40544,5 +40567,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4103
+  "source_turns_indexed": 4104
 }
