@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.028",
+  "cursor": "s40.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3459,14 +3459,15 @@
       ],
       "projections": [
         {
-          "seen": "s38.text.010",
-          "state": "По сообщению Минато, сейчас занимается переговорами в Стране Железа; лично не ответил.",
+          "seen": "s40.text.029",
+          "state": "Ответил Шики по коммуникатору. Ещё в Стране Железа, ожидает встречу с самураями, хочет приехать на ужин, возможность зависит от окончания дел.",
           "voice": "Открытая, внимательная речь.",
           "wants": "Понять произошедшее и судьбу Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json"
+        "recovery/cast/hashirama.json",
+        "s40.text.029"
       ]
     },
     "hayama_keizo": {
@@ -4522,8 +4523,7 @@
     "hokuryo_manager_nagase": {
       "aliases": [
         "hokuryo manager nagase",
-        "Нагасэ Тэцуо",
-        "hokuryo_manager_nagase"
+        "Нагасэ Тэцуо"
       ],
       "facts": [],
       "id": "hokuryo_manager_nagase",
@@ -4547,8 +4547,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hokuryo_manager_nagase.json",
-        "s40.text.028"
+        "recovery/cast/hokuryo_manager_nagase.json"
       ]
     },
     "hokuryo_worker_matsuda": {
@@ -6082,8 +6081,7 @@
     "katasuke_tono": {
       "aliases": [
         "katasuke tono",
-        "Катасукэ Тоно",
-        "katasuke_tono"
+        "Катасукэ Тоно"
       ],
       "facts": [],
       "id": "katasuke_tono",
@@ -6114,8 +6112,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/katasuke_tono.json",
-        "s40.text.028"
+        "recovery/cast/katasuke_tono.json"
       ]
     },
     "keigo_shibata": {
@@ -8103,6 +8100,34 @@
       ],
       "sources": [
         "recovery/cast/leaf_gate_special_inspector_s16.json"
+      ]
+    },
+    "leaf_hospital_reception_s40": {
+      "aliases": [
+        "leaf hospital reception s40",
+        "Дежурная медсестра госпиталя Конохи"
+      ],
+      "facts": [],
+      "id": "leaf_hospital_reception_s40",
+      "kind": "npc",
+      "label": "Дежурная медсестра госпиталя Конохи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "Сотрудница приёмной.",
+          "seen": "s40.text.029",
+          "state": "Сообщила общедоступные сведения о Цунадэ, предложила позвать Шизунэ, спросила имя посетителя."
+        },
+        {
+          "role": "Сотрудница приёмной.",
+          "state": "Сообщила общедоступные сведения о Цунадэ, предложила позвать Шизунэ, спросила имя посетителя."
+        }
+      ],
+      "sources": [
+        "recovery/cast/leaf_hospital_reception_s40.json",
+        "recovery/HOT.json",
+        "s40.text.029"
       ]
     },
     "lee": {
@@ -16267,6 +16292,25 @@
       "sources": [
         "s01.text.140",
         "s01.text.141"
+      ]
+    },
+    "place:3d051b9ce05e321d": {
+      "aliases": [
+        "place:3d051b9ce05e321d",
+        "Конохагакуре, госпиталь, приёмная",
+        "Конохагакуре",
+        "госпиталь",
+        "приёмная"
+      ],
+      "facts": [],
+      "id": "place:3d051b9ce05e321d",
+      "kind": "place",
+      "label": "Конохагакуре, госпиталь, приёмная",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s40.text.029"
       ]
     },
     "place:3d6433287c7102d3": {
@@ -35753,12 +35797,13 @@
       ],
       "projections": [
         {
-          "seen": "s38.text.078",
-          "state": "По свидетельству Наруто, жив, здоров, несколько дней назад был у Сакуры с Сарадой, сохраняет участие в Кагэро и добровольно помогает Листу. Сейчас уехал; по словам Наруто, Сакура ждёт возвращения через несколько дней. Точное место и цель поездки не установлены"
+          "seen": "s40.text.029",
+          "state": "На вызов Шики не ответил; местонахождение и получение вызова неизвестны."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s40.text.029"
       ]
     },
     "sayu": {
@@ -35942,12 +35987,13 @@
       ],
       "projections": [
         {
-          "seen": "s39.text.040",
+          "seen": "s40.text.029",
           "state": "Пообедала, обсудила с Нао покупку перевязочного материала, договорилась с Хаяси о плате и контрольном осмотре утром, возобновила приём."
         }
       ],
       "sources": [
-        "recovery/cast/seina.json"
+        "recovery/cast/seina.json",
+        "s40.text.029"
       ]
     },
     "sekido_tadao": {
@@ -36920,7 +36966,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 121,
+      "mention_count": 122,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -36928,13 +36974,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0013-03-11T20:08:00",
-          "excerpt": "описывать имена. - Асумага Тосэ. - Минаги Дзэн. - Сирамэ. - Коюки. - Джуго. - Суйгецу. - Сота. - Киллер Би. - Шизунэ. **Мугами Карин:** — Особенно Сота. Думаю, ему было бы приятно получить приглашение на обычный семейный праздник. Она перечитала список. Тридца",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.022"
         },
         {
           "at": "0013-03-13T18:10:00",
@@ -36949,6 +36988,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.064"
+        },
+        {
+          "at": "0028-04-12T13:04:00",
+          "excerpt": "дэ-сама? Она жива, конечно. Но постоянного приёма уже не ведёт. Иногда приезжает консультировать сложные случаи. Шизунэ-сан обычно знает, где её можно найти. Медсестра взглянула на часы. — Шизунэ-сан сейчас в госпитале. Могу попросить её подойти. Как вас предс",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.029"
         }
       ],
       "projections": [
@@ -38802,7 +38848,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 280,
+      "mention_count": 281,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38810,13 +38856,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-08T18:33:00",
-          "excerpt": "Да, и Цунадэ я неплохо знал. Надо бы и самому наведаться в коноху, посмотреть как Наруто справляется. <caption>Суббота, 8 апреля 1305 года · 18:33</caption> ### Дом семьи Мугами. Террас",
-          "source": "archive/session-037-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s37.text.070"
         },
         {
           "at": "0028-04-08T18:40:00",
@@ -38831,16 +38870,24 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.049"
+        },
+        {
+          "at": "0028-04-12T13:04:00",
+          "excerpt": "#иду в госпиталь пораспрашивать о Цунадэ а по пути пытаюсь связаться с хаширамой, потом с Саске# <caption>Среда, 12 апреля 1305 года · 12:46–13:04</caption> *Конохагакуре.* Шики направился к госпиталю и по дороге",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.029"
         }
       ],
       "projections": [
         {
-          "seen": "s29.text.065",
-          "state": "Прибыла на праздник, увидела живых Кушину и взрослую Рин, связала их возвращение с образцами, не стала расспрашивать при гостях."
+          "seen": "s40.text.029",
+          "state": "По словам дежурной медсестры госпиталя Конохи, жива, постоянный приём не ведёт, иногда приезжает для консультаций. Точное место не установлено."
         }
       ],
       "sources": [
-        "recovery/cast/tsunade.json"
+        "recovery/cast/tsunade.json",
+        "s40.text.029"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40343,5 +40390,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4076
+  "source_turns_indexed": 4077
 }
