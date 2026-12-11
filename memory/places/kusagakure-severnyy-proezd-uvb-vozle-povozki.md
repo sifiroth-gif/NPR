@@ -7,7 +7,7 @@
 - Араи Митико · `npc/arai_mitiko` — 1 ход(ов)
 - Фудзита · `npc/fujita` — 1 ход(ов)
 - Неустановленный старший конвоя в сером плаще · `npc/grey_escort_leader` — 1 ход(ов)
-- Мацуда · `npc/matsuda` — 1 ход(ов)
+- Мацуда · `npc/hokuryo_worker_matsuda` — 1 ход(ов)
 - Такаги Рэн · `npc/takagi_ren` — 1 ход(ов)
 
 ## Ходы
