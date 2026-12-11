@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.019: Наруто Узумаки (`npc/naruto`), Мугами Юи (`npc/mugami_yui`)
 - s40.text.018: Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`)
 - s40.text.017: Тика Сихоин (`npc/tika_shihoin`), бой
 - s40.text.016: Тика Сихоин (`npc/tika_shihoin`), бой
@@ -61,4 +62,3 @@
 - s39.text.024: Минато Намикадзе (`npc/minato`)
 - s39.text.023: Минато Намикадзе (`npc/minato`), Мугами Нао (`npc/nao`)
 - s39.text.022: Мугами Нао (`npc/nao`), Минато Намикадзе (`npc/minato`)
-- s39.text.021: Мугами Нао (`npc/nao`), поправки игрока: 1
