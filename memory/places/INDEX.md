@@ -340,6 +340,7 @@
 - Коноха, Западный тренировочный полигон · `places/konokha-zapadnyy-trenirovochnyy-poligon` · 1 ход(ов), s02–s02
 - Конохагакуре, дом Наруто · `places/konokhagakure-dom-naruto` · 1 ход(ов), s15–s15
 - Конохагакуре, Двор пострадавшей гостиницы · `places/konokhagakure-dvor-postradavshey-gostinitsy` · 1 ход(ов), s01–s01
+- Конохагакуре, двор приюта Ноно · `places/konokhagakure-dvor-priyuta-nono` · 1 ход(ов), s40–s40
 - Конохагакуре, Горящая гостиница · `places/konokhagakure-goryashchaya-gostinitsa` · 1 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный полигон · `places/konokhagakure-meditsinskiy-uchebnyy-poligon` · 1 ход(ов), s01–s01
 - Конохагакурэ, резиденция Шестого Хокагэ · `places/konokhagakure-rezidentsiya-shestogo-khokage` · 1 ход(ов), s28–s28
