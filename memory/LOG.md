@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.084: Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`), boruto (`npc/boruto`), himawari (`npc/himawari`)
 - s40.text.083: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.082: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
 - s40.text.081: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
@@ -60,4 +61,3 @@
 - s40.text.027: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), Мацуда (`npc/hokuryo_worker_matsuda`)
 - s40.text.026: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), Мацуда (`npc/hokuryo_worker_matsuda`)
 - s40.text.025: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), бой
-- s40.text.024: Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`), Катасукэ Тоно (`npc/katasuke_tono`)

@@ -73,13 +73,13 @@
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 14 ход(ов), s37–s37
 - Ад, внутренний пограничный периметр · `places/ad-vnutrenniy-pogranichnyy-perimetr` · 13 ход(ов), s30–s31
+- Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 13 ход(ов), s39–s40
 - Конохагакуре, тихий двор за тренировочными площадками · `places/konokhagakure-tikhiy-dvor-za-trenirovochnymi-ploshchadkami` · 13 ход(ов), s15–s15
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
-- Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 12 ход(ов), s39–s40
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Конохагакурэ, центральный госпиталь · `places/konokhagakure-tsentralnyy-gospital` · 12 ход(ов), s28–s29
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
