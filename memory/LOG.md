@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.031: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.030: Дежурная медсестра госпиталя Конохи (`npc/leaf_hospital_reception_s40`), Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`)
 - s40.text.029: Хаширама Сенджу (`npc/hashirama`), Саске Учиха (`npc/sasuke`), Цунадэ (`npc/tsunade`), Дежурная медсестра госпиталя Конохи (`npc/leaf_hospital_reception_s40`), Кирисава Сэйна (`npc/seina`), бой
 - s40.text.028: Катасукэ Тоно (`npc/katasuke_tono`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
@@ -61,4 +62,3 @@
 - s39.text.036: Кирисава Сэйна (`npc/seina`)
 - s39.text.035: Кирисава Сэйна (`npc/seina`)
 - s39.text.034: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
-- s39.text.033: Кирисава Сэйна (`npc/seina`)

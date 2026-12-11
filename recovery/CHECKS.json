@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.030",
+ "cursor": "s40.text.031",
  "fold_errors": [],
  "checks": [
   {
@@ -19,9 +19,9 @@
    "text": "shizune: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
-   "turn": "s40.text.030",
-   "kind": "review",
-   "text": "tsunade: offscreen knows+ requires knowledge_events with source/channel"
+   "turn": "s40.text.031",
+   "kind": "cognition",
+   "text": "tsunade: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
