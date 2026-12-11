@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.033",
+  "cursor": "s40.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1679,8 +1679,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json",
-        "s40.text.033"
+        "recovery/cast/danzo.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -9944,13 +9943,14 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику"
+        "Мугами Рику",
+        "mugami_riku"
       ],
       "facts": [],
       "id": "mugami_riku",
       "kind": "npc",
       "label": "Мугами Рику",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0023-03-24T08:15:00",
@@ -9958,13 +9958,6 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.066"
-        },
-        {
-          "at": "0028-04-10T18:15:00",
-          "excerpt": "ный корпус был весь в мелких царапинах от прежних переделок, зато новая мачта уже уверенно держалась в палубе. **Мугами Рику:** — Кумои, смотри, Обито помог мне сделать крепление. Кузнец взял лодку, повертел её в руках, рассматривая работу, и с одобрением верн",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.064"
         },
         {
           "at": "0028-04-10T18:43:00",
@@ -9979,32 +9972,41 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.069"
+        },
+        {
+          "at": "0028-04-12T13:37:00",
+          "excerpt": "ественное стремление познакомиться с ним уже как взрослеющая дочь. Пять лет разлуки она помнит хорошо. ## Мугами Рику — 9 лет Рику внешне сильнее напоминает Шики. Серебристо-белые прямые волосы с пепельным оттенком, мягкие, немного непослушные, длиной до серед",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.034"
         }
       ],
       "projections": [
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s40.text.021",
+          "seen": "s40.text.034",
           "state": "Подтвердил желание участвовать в семейном ужине 12 апреля.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json"
+        "recovery/cast/mugami_riku.json",
+        "s40.text.034"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи"
+        "Мугами Юи",
+        "mugami_yui"
       ],
       "facts": [],
       "id": "mugami_yui",
       "kind": "npc",
       "label": "Мугами Юи",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0023-03-24T08:15:00",
@@ -10012,13 +10014,6 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.066"
-        },
-        {
-          "at": "0028-04-09T19:18:00",
-          "excerpt": "Думаю да Юи. <caption>9 апреля 1305 года · 19:18</caption> **Мугами Шики:** — Думаю, да, Юи. **Мугами Юи:** — Спасибо. Надо будет подумать, о чём его спросить. **Мугами Карин:** — Заодно узнай, как сейчас устроено обучение медиков в Конохе. Может быть, там ест",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.045"
         },
         {
           "at": "0028-04-10T11:42:00",
@@ -10033,20 +10028,28 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.050"
+        },
+        {
+          "at": "0028-04-12T13:37:00",
+          "excerpt": "глаз, но почти не дал тебе возможности увидеть, какими выросли дети за пять лет отсутствия Шики. ## Мугами Юи — 14 лет Юи — стройная девушка с насыщенно-красными волосами до лопаток. Именно красными, как у Карин, без медного или рыжего оттенка. Обычно на занят",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.034"
         }
       ],
       "projections": [
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s40.text.020",
+          "seen": "s40.text.034",
           "state": "Подтвердила желание прийти на ужин к Минато и Кушине; поздоровалась с Наруто по коммуникатору, хочет поговорить с Боруто.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json"
+        "recovery/cast/mugami_yui.json",
+        "s40.text.034"
       ]
     },
     "naemnik_u_shakhty": {
@@ -28501,9 +28504,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.033",
+        "s40.text.034",
         "s40.text.031",
-        "s40.text.032"
+        "s40.text.032",
+        "s40.text.033"
       ]
     },
     "place:c4348d07a4dd6188": {
@@ -37013,7 +37017,7 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.033",
+          "seen": "s40.text.034",
           "state": "Сообщила о сведениях прошлогоднего обследования Данзо; присутствует за чаем."
         },
         {
@@ -37022,8 +37026,7 @@
       ],
       "sources": [
         "recovery/cast/shizune.json",
-        "recovery/HOT.json",
-        "s40.text.033"
+        "recovery/HOT.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -38867,7 +38870,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 285,
+      "mention_count": 286,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38875,13 +38878,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T13:31:00",
-          "excerpt": "#ухмыляюсь# пойдёмте дождемся Цунадэ <caption>Среда, 12 апреля 1305 года · 13:12–13:31</caption> *Конохагакуре. Госпиталь.* Шики ухмыльнулся. — Пойдёмте, дождёмся Цунадэ, — *сказал Шики*. Шизунэ провела ег",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.031"
         },
         {
           "at": "0028-04-12T13:34:00",
@@ -38896,11 +38892,18 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.033"
+        },
+        {
+          "at": "0028-04-12T13:37:00",
+          "excerpt": "сведения из старых сцен. Наследственные способности этим описанием не раскрываются. Игровое время остаётся 13:37; Цунадэ ждёт ответа Шики о детях. OOC: детализированы внешность и возрастные портреты Юи и Рику. Ранее установленные признаки сохранены; приблизите",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.034"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.033",
+          "seen": "s40.text.034",
           "state": "Сообщила Шики о выполнении передачи Данзо Огню и отсутствии помилования; вспомнила расследование, перевела разговор на детей Шики."
         },
         {
@@ -38909,8 +38912,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s40.text.033"
+        "recovery/HOT.json"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40413,5 +40415,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4081
+  "source_turns_indexed": 4082
 }

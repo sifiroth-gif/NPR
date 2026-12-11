@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.034: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s40.text.033: Данзо Шимура (`npc/danzo`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.032: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.031: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
@@ -61,4 +62,3 @@
 - s39.text.039: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
 - s39.text.038: Кирисава Сэйна (`npc/seina`)
 - s39.text.037: Кирисава Сэйна (`npc/seina`), Мугами Нао (`npc/nao`)
-- s39.text.036: Кирисава Сэйна (`npc/seina`)
