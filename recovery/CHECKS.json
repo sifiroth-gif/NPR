@@ -1,23 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.012",
+ "cursor": "s40.text.013",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s40.text.010",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 4238 знаков (норма до 4000); крупнее всего: scene 443, cast 437."
-  },
-  {
-   "turn": "s40.text.012",
+   "turn": "s40.text.013",
    "kind": "cognition",
    "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s40.text.005"
   },
   {
-   "turn": "s40.text.012",
-   "kind": "review",
-   "text": "rin_nohara: offscreen knows+ requires knowledge_events with source/channel"
+   "turn": "s40.text.013",
+   "kind": "will",
+   "text": "«Рин Нохара» появляется уже 29 раз, а воли у него нет: задай d.cast.rin_nohara.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
