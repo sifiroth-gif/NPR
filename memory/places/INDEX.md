@@ -154,6 +154,7 @@
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
+- Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 5 ход(ов), s40–s40
 - Конохагакуре, торговая улица · `places/konokhagakure-torgovaya-ulitsa` · 5 ход(ов), s01–s19
 - Конохагакуре, закрытый тренировочный полигон · `places/konokhagakure-zakrytyy-trenirovochnyy-poligon` · 5 ход(ов), s15–s15
 - Кусагакуре, личный кабинет Кирисавы Сэйны · `places/kusagakure-lichnyy-kabinet-kirisavy-seyny` · 5 ход(ов), s05–s05
@@ -212,7 +213,6 @@
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакурэ, реабилитационное отделение госпиталя · `places/konokhagakure-reabilitatsionnoe-otdelenie-gospitalya` · 3 ход(ов), s28–s28
-- Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 3 ход(ов), s40–s40
 - Конохагакуре, Центральный госпитальный блок · `places/konokhagakure-tsentralnyy-gospitalnyy-blok` · 3 ход(ов), s02–s02
 - Конохагакуре, Восточный госпиталь · `places/konokhagakure-vostochnyy-gospital` · 3 ход(ов), s01–s01
 - Кумогакуре, кабинет Эя · `places/kumogakure-kabinet-eya` · 3 ход(ов), s27–s27

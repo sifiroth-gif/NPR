@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.045: Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`)
+- s40.text.044: Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.043: Сакура Харуно (`npc/sakura`)
 - s40.text.042: Сакура Харуно (`npc/sakura`)
 - s40.text.041: Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`)
@@ -60,5 +62,3 @@
 - s39.text.050: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.049: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
 - s39.text.048: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
-- s39.text.047: Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`)
-- s39.text.046: Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), вещь `shiki_minato_coin_s39`, вещь `minato_hiraishin_kunai_s39`
