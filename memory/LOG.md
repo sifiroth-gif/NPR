@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.077: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s40.text.076: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.075: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s40.text.074: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s40.text.020: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`)
 - s40.text.019: Наруто Узумаки (`npc/naruto`), Мугами Юи (`npc/mugami_yui`)
 - s40.text.018: Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`)
-- s40.text.017: Тика Сихоин (`npc/tika_shihoin`), бой
