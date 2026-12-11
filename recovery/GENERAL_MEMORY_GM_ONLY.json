@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.046",
+  "cursor": "s40.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4440,12 +4440,13 @@
       ],
       "projections": [
         {
-          "seen": "s29.text.065",
-          "state": "Дал показания, признал ответственность за бездействие и сокрытие. Лишён права на государственные и командные должности. Непосредственная организация убийств не установлена судом. Жив."
+          "seen": "s40.text.047",
+          "state": "Живёт в Конохе, общается с Конохамару; государственных и командных должностей не занимает. Цунадэ лично обедала с ним в начале апреля 1305."
         }
       ],
       "sources": [
-        "recovery/cast/hiruzen.json"
+        "recovery/cast/hiruzen.json",
+        "s40.text.047"
       ]
     },
     "hisato_shrine_s20": {
@@ -5326,7 +5327,7 @@
       "id": "jiraiya",
       "kind": "npc",
       "label": "Джирайя",
-      "mention_count": 242,
+      "mention_count": 243,
       "mentions": [
         {
           "at": "0010-03-16T12:24:00",
@@ -5334,13 +5335,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.015"
-        },
-        {
-          "at": "0013-03-05T14:21:00",
-          "excerpt": "сованно наклонила голову. **Мугами Карин:** — А предложение сделал? **Наруто Узумаки:** — Ну… Пока нет. Джирайя тяжело вздохнул и положил ладонь на плечо ученика. **Джирайя:** — Победить в войне, договориться с девятью биджу… А купить кольцо — задача непреодол",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.127"
         },
         {
           "at": "0013-03-24T12:23:00",
@@ -5355,16 +5349,24 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.065"
+        },
+        {
+          "at": "0028-04-12T14:21:00",
+          "excerpt": "тличать то, о чём он мне рассказывает, от того, чем он действительно занимается. Она достала коммуникатор. — А Джирайя… На экране обнаружилась длинная переписка. Цунадэ пролистала её до недавнего сообщения и поднесла аппарат ближе к Шики. — Вот. Вчера прислал.",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.047"
         }
       ],
       "projections": [
         {
-          "seen": "s29.text.065",
-          "state": "Поддразнил ученика о предложении, узнал о купленном кольце и жестом обещал молчание."
+          "seen": "s40.text.047",
+          "state": "По сообщению Цунадэ от 11 апреля 1305 путешествует и пишет новую книгу, общается с ней через коммуникатор; точное место не сообщено."
         }
       ],
       "sources": [
-        "recovery/cast/jiraiya.json"
+        "recovery/cast/jiraiya.json",
+        "s40.text.047"
       ]
     },
     "jiraiya_rain_contact_s17": {
@@ -10668,7 +10670,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 392,
+      "mention_count": 393,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10676,13 +10678,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0013-03-24T12:23:00",
-          "excerpt": "блюдая за приготовлениями. Увидев его, Карин сама подошла поздороваться и пригласила присоединиться к остальным. Орочимару пока не появился. *** Нао негромко постучала ложечкой по бокалу. Разговоры постепенно стихли. Карин встала рядом с Шики. Окинув взглядом ",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.064"
         },
         {
           "at": "0023-03-24T08:15:00",
@@ -10697,16 +10692,24 @@
           "source": "archive/session-032-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s32.text.038"
+        },
+        {
+          "at": "0028-04-12T14:21:00",
+          "excerpt": "Не сегодня. Кстати а что с хирузеном, тобирамой, Орочимару и джирайей? <caption>Среда, 12 апреля 1305 года · 14:21</caption> *Конохагакуре. Сад госпиталя.* — Не сегодня. Кстати, а что с Хирузэном, Тобирамой, Орочимару и Джирайе",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.047"
         }
       ],
       "projections": [
         {
-          "seen": "s29.text.066",
-          "state": "Прибыл поздно на свадьбу 24.03.1290, подарил медицинские трактаты, правовой статус не раскрыт."
+          "seen": "s40.text.047",
+          "state": "По словам Цунадэ, продолжал самостоятельные исследования на момент их переписки о регенерации несколько месяцев назад; нынешнее местоположение и содержание работ неизвестны."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "s40.text.047"
       ]
     },
     "orochimaru_scout_snake": {
@@ -11438,11 +11441,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.046",
+        "s40.text.047",
         "s40.text.041",
         "s40.text.042",
         "s40.text.043",
-        "s40.text.045"
+        "s40.text.045",
+        "s40.text.046"
       ]
     },
     "place:04fb08535c94f557": {
@@ -38888,14 +38892,15 @@
       ],
       "projections": [
         {
-          "seen": "s29.text.065",
-          "state": "Дал показания о сопротивлении Данзо при медпомощи. Сообщил о препятствиях доступа к документации Корня, намерен действовать через Цунадэ.",
+          "seen": "s40.text.047",
+          "state": "По личному свидетельству Цунадэ недавно находился в Конохе, занимается исследованиями техник и общается с преподавателями академии; недавно встречен в библиотеке.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "s40.text.047"
       ]
     },
     "torgovka": {
@@ -38956,7 +38961,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 297,
+      "mention_count": 298,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38964,13 +38969,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T14:14:00",
-          "excerpt": "Одну минуту #отхожу##по коммуникатору Минато# Минато а Цунадэ сакура и Сарада? Может их позовём? <caption>Среда, 12 апреля 1305 года · 14:14</caption> *Конохагакуре. Сад госпиталя.* — Одну минуту, — *сказал Шики*. Шики отошёл от ска",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.044"
         },
         {
           "at": "0028-04-12T14:16:00",
@@ -38985,11 +38983,18 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.046"
+        },
+        {
+          "at": "0028-04-12T14:21:00",
+          "excerpt": "десят с небольшим, представляешь? Когда мы втроём учились у него, он был гораздо моложе, чем я сейчас. Цунадэ села на край скамьи. — Он много времени проводит с Конохамару. В государственные дела не вмешивается. После суда какое-то время пытался даже советы да",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.047"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.046",
+          "seen": "s40.text.047",
           "state": "Вспомнила последствия суда и отношения с Хирузэном, предложила Шики посетить мемориал Учиха."
         },
         {
@@ -38998,8 +39003,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s40.text.046"
+        "recovery/HOT.json"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40502,5 +40506,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4093
+  "source_turns_indexed": 4094
 }
