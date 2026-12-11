@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.057",
+  "cursor": "s40.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5552,17 +5552,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.057",
-          "state": "Осмотрел повязку Мио, обещал повторный осмотр завтра; спросил Шики об исходе вызова."
+          "seen": "s40.text.058",
+          "state": "По собственному свидетельству разрешительный режим поездок снят несколько лет назад, ограничения некоторых исследований остаются. Принял приглашение Шики, дата визита не назначена; читает воспитанникам."
         },
         {
-          "state": "Осмотрел повязку Мио, обещал повторный осмотр завтра; спросил Шики об исходе вызова."
+          "state": "По собственному свидетельству разрешительный режим поездок снят несколько лет назад, ограничения некоторых исследований остаются. Принял приглашение Шики, дата визита не назначена; читает воспитанникам."
         }
       ],
       "sources": [
         "recovery/cast/kabuto.json",
         "recovery/HOT.json",
-        "s40.text.057"
+        "s40.text.058"
       ]
     },
     "kadziura_satoru": {
@@ -6085,7 +6085,8 @@
     "katasuke_tono": {
       "aliases": [
         "katasuke tono",
-        "Катасукэ Тоно"
+        "Катасукэ Тоно",
+        "katasuke_tono"
       ],
       "facts": [],
       "id": "katasuke_tono",
@@ -6111,12 +6112,13 @@
       "projections": [
         {
           "role": "Специалист Конохи по научным инструментам.",
-          "seen": "s40.text.028",
+          "seen": "s40.text.058",
           "state": "Вернулся в Коноху, забрал копии заводских документов, ушёл к Седьмому с намерением доложить результаты. Предложил Шики в будущем посетить лабораторию."
         }
       ],
       "sources": [
-        "recovery/cast/katasuke_tono.json"
+        "recovery/cast/katasuke_tono.json",
+        "s40.text.058"
       ]
     },
     "keigo_shibata": {
@@ -10711,8 +10713,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json",
-        "s40.text.057"
+        "recovery/cast/orochimaru.json"
       ]
     },
     "orochimaru_scout_snake": {
@@ -32976,6 +32977,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s40.text.058",
         "s40.text.057"
       ]
     },
@@ -35928,12 +35930,13 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.029",
-          "state": "На вызов Шики не ответил; местонахождение и получение вызова неизвестны."
+          "seen": "s40.text.058",
+          "state": "Отправил Шики сообщение, что вернётся домой к вечеру и хочет прийти к Намикадзэ, познакомить Шики с Сарадой."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s40.text.058"
       ]
     },
     "sayu": {
@@ -36465,8 +36468,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json",
-        "s40.text.057"
+        "recovery/cast/shiki.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40567,5 +40569,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4104
+  "source_turns_indexed": 4105
 }
