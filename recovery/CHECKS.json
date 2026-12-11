@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.040",
+ "cursor": "s40.text.041",
  "fold_errors": [],
  "checks": [
   {
@@ -14,6 +14,11 @@
    "kind": "cognition",
    "text": "tsunade: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
    "since": "s40.text.036"
+  },
+  {
+   "turn": "s40.text.041",
+   "kind": "cognition",
+   "text": "sakura: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
