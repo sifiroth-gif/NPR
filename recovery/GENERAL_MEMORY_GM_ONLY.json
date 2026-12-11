@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.037",
+  "cursor": "s40.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -28500,12 +28500,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.037",
+        "s40.text.038",
         "s40.text.031",
         "s40.text.032",
         "s40.text.033",
         "s40.text.034",
-        "s40.text.036"
+        "s40.text.036",
+        "s40.text.037"
       ]
     },
     "place:c4348d07a4dd6188": {
@@ -37030,7 +37031,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 128,
+      "mention_count": 129,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -37038,13 +37039,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-04-12T13:37:00",
-          "excerpt": "х пор он отбывает пожизненный. Она подвинула пустую чашку к краю стола. — Жив ещё? Цунадэ обратилась к Шизунэ. — Насколько мне известно, да. В прошлом году его обследовали по просьбе тюремного врача. Серьёзные возрастные изменения, но ничего такого, что требов",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.033"
         },
         {
           "at": "0028-04-12T13:39:00",
@@ -37059,11 +37053,18 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.037"
+        },
+        {
+          "at": "0028-04-12T13:44:00",
+          "excerpt": "преимущественно ему в глаза. Теперь её внимание привлекли едва заметные изменения лица. — За пару минут? Шизунэ уже поставила свою чашку на стол и подошла ближе. — Вам было больно? Цунадэ не сразу отозвалась на этот вопрос. Она вытянула руку над столом, но ост",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.038"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.037",
+          "seen": "s40.text.038",
           "state": "Сообщила о сведениях прошлогоднего обследования Данзо; присутствует за чаем."
         },
         {
@@ -37073,7 +37074,7 @@
       "sources": [
         "recovery/cast/shizune.json",
         "recovery/HOT.json",
-        "s40.text.037"
+        "s40.text.038"
       ]
     },
     "shrine_dweller_s20": {
@@ -38917,7 +38918,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 288,
+      "mention_count": 289,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38925,13 +38926,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T13:37:00",
-          "excerpt": "сведения из старых сцен. Наследственные способности этим описанием не раскрываются. Игровое время остаётся 13:37; Цунадэ ждёт ответа Шики о детях. OOC: детализированы внешность и возрастные портреты Юи и Рику. Ранее установленные признаки сохранены; приблизите",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.034"
         },
         {
           "at": "0028-04-12T13:39:00",
@@ -38946,21 +38940,28 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.037"
+        },
+        {
+          "at": "0028-04-12T13:44:00",
+          "excerpt": "Преступно мало. Но, как видите, я всё же постарел. За пару минут после возвращения, — *продолжил Шики*. Цунадэ чуть подалась назад. Она так давно привыкла к мысли, что возраст Шики плохо согласуется с его внешностью, что при встрече смотрела преимущественно ем",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.038"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.037",
-          "state": "Узнала о шестнадцати субъективных днях разлуки; сопоставила с опытом возвращения деда и спросила, помнил ли Рику Шики."
+          "seen": "s40.text.038",
+          "state": "Узнала о быстром старении Шики при возвращении, воздержалась от обследования и попросила описать пережитое."
         },
         {
-          "state": "Узнала о шестнадцати субъективных днях разлуки; сопоставила с опытом возвращения деда и спросила, помнил ли Рику Шики."
+          "state": "Узнала о быстром старении Шики при возвращении, воздержалась от обследования и попросила описать пережитое."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s40.text.037"
+        "s40.text.038"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40463,5 +40464,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4084
+  "source_turns_indexed": 4085
 }
