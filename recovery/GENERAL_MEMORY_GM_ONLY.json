@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.027",
+  "cursor": "s40.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4542,25 +4542,19 @@
       "projections": [
         {
           "role": "Управляющий производством «Хокурё».",
-          "seen": "s40.text.027",
-          "state": "Остановил отгрузку изделий с данными пластинами; запросил полные чертежи и контакт Амадо через «Сэйхо»."
-        },
-        {
-          "role": "Управляющий производством «Хокурё».",
-          "state": "Остановил отгрузку изделий с данными пластинами; запросил полные чертежи и контакт Амадо через «Сэйхо»."
+          "seen": "s40.text.028",
+          "state": "Проводил посетителей. Отгрузка остановлена, ящики возвращают на склад."
         }
       ],
       "sources": [
         "recovery/cast/hokuryo_manager_nagase.json",
-        "recovery/HOT.json",
-        "s40.text.027"
+        "s40.text.028"
       ]
     },
     "hokuryo_worker_matsuda": {
       "aliases": [
         "hokuryo worker matsuda",
-        "Мацуда",
-        "hokuryo_worker_matsuda"
+        "Мацуда"
       ],
       "facts": [],
       "id": "hokuryo_worker_matsuda",
@@ -4605,8 +4599,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hokuryo_worker_matsuda.json",
-        "s40.text.027"
+        "recovery/cast/hokuryo_worker_matsuda.json"
       ]
     },
     "hoshina_ken": {
@@ -6116,18 +6109,13 @@
       "projections": [
         {
           "role": "Специалист Конохи по научным инструментам.",
-          "seen": "s40.text.027",
-          "state": "Согласился с необходимостью полной документации и участия разработчика. Предложил объединить специалистов по фуиндзюцу после получения чертежей; намерен запросить их через Седьмого."
-        },
-        {
-          "role": "Специалист Конохи по научным инструментам.",
-          "state": "Согласился с необходимостью полной документации и участия разработчика. Предложил объединить специалистов по фуиндзюцу после получения чертежей; намерен запросить их через Седьмого."
+          "seen": "s40.text.028",
+          "state": "Вернулся в Коноху, забрал копии заводских документов, ушёл к Седьмому с намерением доложить результаты. Предложил Шики в будущем посетить лабораторию."
         }
       ],
       "sources": [
         "recovery/cast/katasuke_tono.json",
-        "recovery/HOT.json",
-        "s40.text.027"
+        "s40.text.028"
       ]
     },
     "keigo_shibata": {
@@ -13721,9 +13709,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.027",
         "s40.text.025",
-        "s40.text.026"
+        "s40.text.026",
+        "s40.text.027"
       ]
     },
     "place:1eef0f3bd9991662": {
@@ -19819,6 +19807,24 @@
       "projections": [],
       "sources": [
         "s11.text.074"
+      ]
+    },
+    "place:6004c994752cbeab": {
+      "aliases": [
+        "place:6004c994752cbeab",
+        "Конохагакуре, у резиденции Хокагэ",
+        "Конохагакуре",
+        "у резиденции Хокагэ"
+      ],
+      "facts": [],
+      "id": "place:6004c994752cbeab",
+      "kind": "place",
+      "label": "Конохагакуре, у резиденции Хокагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s40.text.028"
       ]
     },
     "place:600bc613f63ee900": {
@@ -40337,5 +40343,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4075
+  "source_turns_indexed": 4076
 }
