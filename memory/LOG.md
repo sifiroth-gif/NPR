@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.090: boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`), sarada (`npc/sarada`), Мугами Нао (`npc/nao`)
 - s40.text.089: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.088: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Мугами Карин (`npc/karin`), boruto (`npc/boruto`), himawari (`npc/himawari`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`)
 - s40.text.087: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
@@ -60,4 +61,3 @@
 - s40.text.033: Данзо Шимура (`npc/danzo`), Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.032: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.031: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
-- s40.text.030: Дежурная медсестра госпиталя Конохи (`npc/leaf_hospital_reception_s40`), Шизунэ (`npc/shizune`), Цунадэ (`npc/tsunade`)
