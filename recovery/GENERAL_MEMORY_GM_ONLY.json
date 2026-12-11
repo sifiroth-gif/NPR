@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.041",
+  "cursor": "s40.text.042",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11438,6 +11438,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s40.text.042",
         "s40.text.041"
       ]
     },
@@ -35685,17 +35686,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.041",
-          "state": "Встретила Шики в саду госпиталя после звонка Цунадэ, предложила рукопожатие, выразила желание позднее показать медицинские работы."
+          "seen": "s40.text.042",
+          "state": "Подтвердила наличие связи с Саске, ожидает его возвращения со дня на день, предложила оставить ему сообщение о Шики."
         },
         {
-          "state": "Встретила Шики в саду госпиталя после звонка Цунадэ, предложила рукопожатие, выразила желание позднее показать медицинские работы."
+          "state": "Подтвердила наличие связи с Саске, ожидает его возвращения со дня на день, предложила оставить ему сообщение о Шики."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s40.text.041"
+        "s40.text.042"
       ]
     },
     "saske_uchikha": {
@@ -38938,7 +38939,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 292,
+      "mention_count": 293,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38946,13 +38947,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T13:51:00",
-          "excerpt": "сорок один. И вот скоро сорок два. И да, больно было, — *ответил Шики*. — Хочу, — *серьёзно ответила Цунадэ*. Она придвинула стул и взяла Шики за запястье. От её пальцев по его предплечью распространилось мягкое тепло медицинской чакры. Цунадэ давно знала, нас",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.039"
         },
         {
           "at": "0028-04-12T13:53:00",
@@ -38967,11 +38961,18 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.041"
+        },
+        {
+          "at": "0028-04-12T14:10:00",
+          "excerpt": "был дома, потом снова уехал. Я жду его со дня на день. — И как Сарада переносит его отъезды? — *спросила Цунадэ*. — В последнее время лучше. Хотя теперь, когда он возвращается, у них с ней столько собственных дел, что иногда мне приходится буквально отвоёвыват",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.042"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.041",
+          "seen": "s40.text.042",
           "state": "Проводила Шики в сад госпиталя, договорилась с Сакурой о встрече, сидит рядом."
         },
         {
@@ -38980,8 +38981,7 @@
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "recovery/HOT.json",
-        "s40.text.041"
+        "recovery/HOT.json"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40484,5 +40484,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4088
+  "source_turns_indexed": 4089
 }
