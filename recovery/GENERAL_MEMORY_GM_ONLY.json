@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.039",
+  "cursor": "s40.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -28500,14 +28500,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s40.text.039",
+        "s40.text.040",
         "s40.text.031",
         "s40.text.032",
         "s40.text.033",
         "s40.text.034",
         "s40.text.036",
         "s40.text.037",
-        "s40.text.038"
+        "s40.text.038",
+        "s40.text.039"
       ]
     },
     "place:c4348d07a4dd6188": {
@@ -37032,7 +37033,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 130,
+      "mention_count": 131,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -37040,13 +37041,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-04-12T13:41:00",
-          "excerpt": "апреля 1305 года · 13:41</caption> *Конохагакуре. Госпиталь.* — Шестнадцать дней, — *ответил Шики*. Шизунэ медленно опустила чашку на подоконник. — Шестнадцать… Она посмотрела на Цунадэ. Та сидела неподвижно, положив руки на стол. — Значит, тебе даже не успело",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.037"
         },
         {
           "at": "0028-04-12T13:44:00",
@@ -37061,6 +37055,13 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.039"
+        },
+        {
+          "at": "0028-04-12T13:53:00",
+          "excerpt": "на отвела аппарат подальше от глаз, наконец нашла нужную дату и внесла запись. За дверью послышался голос Шизунэ, объяснявшей кому-то назначение лекарства. Цунадэ прислушалась, улыбнулась и убрала коммуникатор. — А сегодня я совершенно свободна. Пойдём, прогул",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.040"
         }
       ],
       "projections": [
@@ -37070,8 +37071,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "s40.text.039"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -38915,7 +38915,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 290,
+      "mention_count": 291,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38923,13 +38923,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-12T13:41:00",
-          "excerpt": "ней, — *ответил Шики*. Шизунэ медленно опустила чашку на подоконник. — Шестнадцать… Она посмотрела на Цунадэ. Та сидела неподвижно, положив руки на стол. — Значит, тебе даже не успело надоесть там жить. Цунадэ произнесла это почти буднично. Потом её взгляд ост",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.037"
         },
         {
           "at": "0028-04-12T13:44:00",
@@ -38944,21 +38937,28 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.039"
+        },
+        {
+          "at": "0028-04-12T13:53:00",
+          "excerpt": "и от того, буду ли я праздновать или нет, — *ответил Шики*. — Договорились. Двадцать восьмого приеду. Цунадэ поставила чайник на стол и достала из кармана коммуникатор. Некоторое время сосредоточенно нажимала кнопки, затем нахмурилась. — Какого чёрта они сдела",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.040"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.039",
-          "state": "Кратко осмотрела Шики с согласия, не выявила острых нарушений в исследованных тканях; точный возраст и механизм старения не установила. Предложила приехать на день рождения 28 апреля, если будет праздник."
+          "seen": "s40.text.040",
+          "state": "Приняла приглашение Шики приехать 28 апреля 1305 независимо от праздника, записала дату в календарь. Предложила сейчас прогуляться за госпиталем."
         },
         {
-          "state": "Кратко осмотрела Шики с согласия, не выявила острых нарушений в исследованных тканях; точный возраст и механизм старения не установила. Предложила приехать на день рождения 28 апреля, если будет праздник."
+          "state": "Приняла приглашение Шики приехать 28 апреля 1305 независимо от праздника, записала дату в календарь. Предложила сейчас прогуляться за госпиталем."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
         "recovery/HOT.json",
-        "s40.text.039"
+        "s40.text.040"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40461,5 +40461,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4086
+  "source_turns_indexed": 4087
 }
