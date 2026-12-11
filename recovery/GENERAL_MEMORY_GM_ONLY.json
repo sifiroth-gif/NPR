@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s40.text.029",
+  "cursor": "s40.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3466,8 +3466,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/hashirama.json",
-        "s40.text.029"
+        "recovery/cast/hashirama.json"
       ]
     },
     "hayama_keizo": {
@@ -8105,7 +8104,8 @@
     "leaf_hospital_reception_s40": {
       "aliases": [
         "leaf hospital reception s40",
-        "Дежурная медсестра госпиталя Конохи"
+        "Дежурная медсестра госпиталя Конохи",
+        "leaf_hospital_reception_s40"
       ],
       "facts": [],
       "id": "leaf_hospital_reception_s40",
@@ -8116,18 +8116,18 @@
       "projections": [
         {
           "role": "Сотрудница приёмной.",
-          "seen": "s40.text.029",
-          "state": "Сообщила общедоступные сведения о Цунадэ, предложила позвать Шизунэ, спросила имя посетителя."
+          "seen": "s40.text.030",
+          "state": "Узнала имя посетителя, вызвала Шизунэ."
         },
         {
           "role": "Сотрудница приёмной.",
-          "state": "Сообщила общедоступные сведения о Цунадэ, предложила позвать Шизунэ, спросила имя посетителя."
+          "state": "Узнала имя посетителя, вызвала Шизунэ."
         }
       ],
       "sources": [
         "recovery/cast/leaf_hospital_reception_s40.json",
         "recovery/HOT.json",
-        "s40.text.029"
+        "s40.text.030"
       ]
     },
     "lee": {
@@ -16310,6 +16310,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s40.text.030",
         "s40.text.029"
       ]
     },
@@ -35802,8 +35803,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s40.text.029"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -35992,8 +35992,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s40.text.029"
+        "recovery/cast/seina.json"
       ]
     },
     "sekido_tadao": {
@@ -36966,7 +36965,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 122,
+      "mention_count": 123,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -36974,13 +36973,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0013-03-13T18:10:00",
-          "excerpt": "дэ закрыла архивный журнал и некоторое время молча смотрела на контейнеры. **Цунадэ:** — Никому не скажу. Даже Шизунэ. *** <caption>18:10 · Страна Рек</caption> ### Дом семьи Мугами. Медицинский кабинет Шики вернулся домой. На рабочей поверхности медицинского ",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.044"
         },
         {
           "at": "0013-03-24T12:23:00",
@@ -36995,16 +36987,28 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.029"
+        },
+        {
+          "at": "0028-04-12T13:12:00",
+          "excerpt": "on> *Конохагакуре. Госпиталь.* — Мугами Шики, — *сказал Шики*. Медсестра набрала внутренний номер. — Шизунэ-сан, к вам посетитель. Мугами Шики… Да. Здесь, в приёмной. Она ещё не успела положить трубку, когда собеседница прервала связь. Через несколько минут из",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.030"
         }
       ],
       "projections": [
         {
-          "seen": "s29.text.065",
-          "state": "Намерена сегодня добиться распоряжения о сохранении материалов и сборе показаний; срок суда не решён."
+          "seen": "s40.text.030",
+          "state": "Встретила вернувшегося Шики, позвонила Цунадэ и сообщила о нём. Отложила консультацию на четверть часа."
+        },
+        {
+          "state": "Встретила вернувшегося Шики, позвонила Цунадэ и сообщила о нём. Отложила консультацию на четверть часа."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json"
+        "recovery/cast/shizune.json",
+        "recovery/HOT.json",
+        "s40.text.030"
       ]
     },
     "shrine_dweller_s20": {
@@ -38848,7 +38852,7 @@
       "id": "tsunade",
       "kind": "npc",
       "label": "Цунадэ",
-      "mention_count": 281,
+      "mention_count": 282,
       "mentions": [
         {
           "at": "0010-03-15T08:29:00",
@@ -38856,13 +38860,6 @@
           "source": "archive/session-011-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s11.text.043"
-        },
-        {
-          "at": "0028-04-08T18:40:00",
-          "excerpt": "— годы собственной жизни. **Мугами Юи:** — Знаешь, я вообще-то обрадовалась, когда ты сказал, что знаешь Цунадэ. Подумала: вот здорово, другие будут сдавать экзамены, искать кого-нибудь, кто им объяснит, куда идти, а я просто попрошу папу. Она неловко засмеяла",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.001"
         },
         {
           "at": "0028-04-10T11:42:00",
@@ -38877,17 +38874,24 @@
           "source": "archive/session-040-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s40.text.029"
+        },
+        {
+          "at": "0028-04-12T13:12:00",
+          "excerpt": "рая смотровая освободилась. Шизунэ передала ей папку и попросила перенести консультацию на четверть часа. — Вы к Цунадэ-сама? Она сегодня дома. Подождите, я ей позвоню. Набрав номер, Шизунэ некоторое время слушала гудки. — Цунадэ-сама? Это я. У нас в госпитале",
+          "source": "archive/session-040-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s40.text.030"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.029",
-          "state": "По словам дежурной медсестры госпиталя Конохи, жива, постоянный приём не ведёт, иногда приезжает для консультаций. Точное место не установлено."
+          "seen": "s40.text.030",
+          "state": "Дома получила звонок Шизунэ о Шики; намерена сама прийти в госпиталь."
         }
       ],
       "sources": [
         "recovery/cast/tsunade.json",
-        "s40.text.029"
+        "s40.text.030"
       ]
     },
     "turtle_island_return_mark_s25": {
@@ -40390,5 +40394,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4077
+  "source_turns_indexed": 4078
 }
