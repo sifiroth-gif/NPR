@@ -1,24 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.059",
+ "cursor": "s40.text.060",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s40.text.057",
-   "kind": "review",
-   "text": "orochimaru: offscreen knows+ requires knowledge_events with source/channel",
-   "since": "s40.text.055"
-  },
-  {
-   "turn": "s40.text.057",
-   "kind": "review",
-   "text": "shiki: offscreen knows+ requires knowledge_events with source/channel"
-  },
   {
    "turn": "s40.text.059",
    "kind": "review",
    "text": "sasuke: offscreen knows+ requires knowledge_events with source/channel",
    "since": "s40.text.058"
+  },
+  {
+   "turn": "s40.text.060",
+   "kind": "cognition",
+   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
