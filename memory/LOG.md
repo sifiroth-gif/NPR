@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.016: Тика Сихоин (`npc/tika_shihoin`), бой
 - s40.text.015: Тика Сихоин (`npc/tika_shihoin`)
 - s40.text.014: Тика Сихоин (`npc/tika_shihoin`), Мугами Карин (`npc/karin`), бой
 - s40.text.013: Мугами Карин (`npc/karin`), Рин Нохара (`npc/rin_nohara`), Сакура Харуно (`npc/sakura`)
@@ -61,4 +62,3 @@
 - s39.text.021: Мугами Нао (`npc/nao`), поправки игрока: 1
 - s39.text.020: Мугами Нао (`npc/nao`)
 - s39.text.019: Мугами Нао (`npc/nao`)
-- s39.text.018: Мугами Нао (`npc/nao`)

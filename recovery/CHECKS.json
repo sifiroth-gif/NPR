@@ -1,18 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s40.text.015",
+ "cursor": "s40.text.016",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s40.text.013",
+   "turn": "s40.text.016",
    "kind": "cognition",
-   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s40.text.005"
+   "text": "tika_shihoin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s40.text.015"
   },
   {
-   "turn": "s40.text.015",
-   "kind": "cognition",
-   "text": "tika_shihoin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+   "turn": "s40.text.016",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты ref/TECHNIQUES.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
