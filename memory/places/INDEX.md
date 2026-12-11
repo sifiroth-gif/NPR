@@ -292,6 +292,7 @@
 - Страна Огня, лес неподалёку от старого убежища Учиха · `places/strana-ognya-les-nepodaleku-ot-starogo-ubezhishcha-uchikha` · 2 ход(ов), s20–s20
 - Страна Огня, лес перед старым убежищем Учиха · `places/strana-ognya-les-pered-starym-ubezhishchem-uchikha` · 2 ход(ов), s19–s20
 - Страна Огня, лесная окраина Конохагакуре · `places/strana-ognya-lesnaya-okraina-konokhagakure` · 2 ход(ов), s24–s24
+- Страна Огня, мастерская «Хокурё» · `places/strana-ognya-masterskaya-khokure` · 2 ход(ов), s40–s40
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
 - Страна Огня, западный пограничный пост на дороге из Страны Травы · `places/strana-ognya-zapadnyy-pogranichnyy-post-na-doroge-iz-strany-` · 2 ход(ов), s15–s15
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
@@ -448,7 +449,6 @@
 - Страна Молнии, западные предгорья · `places/strana-molnii-zapadnye-predgorya` · 1 ход(ов), s25–s25
 - Страна Огня, гавань восточного побережья · `places/strana-ognya-gavan-vostochnogo-poberezhya` · 1 ход(ов), s13–s13
 - Страна Огня, лес за границей со Страной Рек · `places/strana-ognya-les-za-granitsey-so-stranoy-rek` · 1 ход(ов), s25–s25
-- Страна Огня, мастерская «Хокурё» · `places/strana-ognya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, производственная мастерская «Хокурё» · `places/strana-ognya-proizvodstvennaya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
