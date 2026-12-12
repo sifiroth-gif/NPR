@@ -104,7 +104,8 @@ def _due(hot, brief, always_present=()):
 
 # Только формат и неизменные границы, без сценарного шаблона.
 FORM = ("Дата · время, место; Книжная прямая речь, ясные говорящие, авторские ремарки при репликах курсивом, абзацы. "
-        "Цельная авторская сцена; присутствие Шики, его намерение и смысл заявки сохранены (PLAYER_GATE semantic-v1). "
+        "Цельная авторская сцена: все заявленные действия и смысл речи Шики сохранены (PLAYER_GATE semantic-v1). "
+        "Реакция зависит от свидетеля, его истории и знания (present.<id>.knows). Выдержи линию разговора до естественного завершения. "
         "NPC живут самостоятельно; доступное Шики событие покажи. Немера — ref/NEMERA.md, действует сама. "
         "Числа механики только в записи. Последняя строка — **Ход Шики.**")
 
@@ -266,6 +267,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                                      "исход, требующий встречи с Шики, случается в ближайшей возможной сцене.",
                              "events": happened}
     pack["form"] = FORM if not authorial.active_cursor(hot) else FORM.replace("Последняя строка", authorial.RULE + " Последняя строка")
+    if authorial._pair(cursor.get("id")) >= (40, 66):
+        pack["form"] = pack["form"].replace("Последняя строка", "Шики: игрок задаёт вектор, автор раскрывает эмоции, мимику, интонации и память без новых существенных решений. Многоголосая сцена: фактический состав и ясная атрибуция; оба навыка при письме и редактуре. Последняя строка")
     for key in ("arc", "canon_review", "canon", "style"):   # события арки, канон к сцене, образец манеры
         if (extra or {}).get(key) and (key != "style" or not authorial.active_cursor(hot)):
             pack[key] = extra[key]
@@ -349,7 +352,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack["chakra"] = fight["chakra"]
     if fusion.active(hot):
         # A standing NPC instruction was valid only before the irreversible fusion.
-        pack["form"] = FORM.replace("Немера — ref/NEMERA.md, действует сама.", "Немера объединена с Шики; ref/FUSION.md.")
+        pack["form"] = pack["form"].replace("Немера — ref/NEMERA.md, действует сама.", "Немера объединена с Шики; ref/FUSION.md.")
         if pack.get("directives"):
             pack["directives"]["rule"] += " После s14.text.045 указания об отдельной Немере исторические; иные директивы действуют."
         pack["fusion_profile"] = {"id": fusion.PROFILE, "source": fusion.SOURCE, "ref": "campaigns/shiki/ref/FUSION.md", "nemera_independent": False, "pact": "terminated"}

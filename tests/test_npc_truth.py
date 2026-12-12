@@ -230,6 +230,21 @@ class PresenceAndCacheTest(unittest.TestCase):
 
 
 class NextPackTest(unittest.TestCase):
+    def test_explicit_ensemble_survives_silence(self):
+        state = {"scene": {"present": ["shiki", "sakura", "baki"]},
+                 "fold": {"present_seen": {"sakura": 1, "baki": 1}}}
+        event = dict(turn("s40.text.100", "— Да, — *ответила Сакура*."),
+                     d={"scene": {"present": ["shiki", "sakura", "baki"]}})
+        self.assertEqual(presence.prune_silent(state, event, 100, NAMES), [])
+        self.assertEqual(state["scene"]["present"], ["shiki", "sakura", "baki"])
+        self.assertEqual(state["fold"]["present_seen"]["baki"], 100)
+
+    def test_emotional_delegation_reaches_live_form(self):
+        state = {"cursor": {"id": "s40.text.100"}, "scene": {"present": ["shiki"]}}
+        pack = nextpack.build(state, {"cursor": {"id": "s40.text.100"}}, {"checks": []}, [])
+        self.assertIn("автор раскрывает эмоции", pack["form"])
+        self.assertIn("ясная атрибуция", pack["form"])
+
     def test_knows_and_favor_reach_next(self):
         state = {"cursor": {"id": "s11.text.040"}, "scene": {"present": ["shiki", "baki"]},
                  "cast": {"baki": {"name": "Баки"}}}
