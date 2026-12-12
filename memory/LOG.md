@@ -2,22 +2,22 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s40.text.100: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), boruto (`npc/boruto`), sarada (`npc/sarada`), Хаширама Сенджу (`npc/hashirama`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`)
+- s40.text.100: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Хаширама Сенджу (`npc/hashirama`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`)
 - s40.text.098: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
-- s40.text.097: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), sarada (`npc/sarada`), himawari (`npc/himawari`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.096: Саске Учиха (`npc/sasuke`), sarada (`npc/sarada`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
-- s40.text.095: Саске Учиха (`npc/sasuke`), sarada (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
-- s40.text.094: Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), sarada (`npc/sarada`), Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.093: Мугами Рику (`npc/mugami_riku`), boruto (`npc/boruto`), sarada (`npc/sarada`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
-- s40.text.092: sarada (`npc/sarada`), boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
-- s40.text.091: boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), sarada (`npc/sarada`)
-- s40.text.090: boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`), sarada (`npc/sarada`), Мугами Нао (`npc/nao`)
-- s40.text.089: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.088: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Мугами Карин (`npc/karin`), boruto (`npc/boruto`), himawari (`npc/himawari`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`)
+- s40.text.097: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`), Химавари Узумаки (`npc/himawari`), Кушина Узумаки (`npc/kushina_uzumaki`)
+- s40.text.096: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
+- s40.text.095: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
+- s40.text.094: Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`), Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Кушина Узумаки (`npc/kushina_uzumaki`)
+- s40.text.093: Мугами Рику (`npc/mugami_riku`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
+- s40.text.092: Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
+- s40.text.091: Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`)
+- s40.text.090: Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`), Сарада Учиха (`npc/sarada`), Мугами Нао (`npc/nao`)
+- s40.text.089: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
+- s40.text.088: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Мугами Карин (`npc/karin`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`)
 - s40.text.087: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
 - s40.text.086: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Хината Хьюга (`npc/hinata`)
-- s40.text.085: Хината Хьюга (`npc/hinata`), Минато Намикадзе (`npc/minato`), boruto (`npc/boruto`)
-- s40.text.084: Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`), boruto (`npc/boruto`), himawari (`npc/himawari`)
+- s40.text.085: Хината Хьюга (`npc/hinata`), Минато Намикадзе (`npc/minato`), Боруто Узумаки (`npc/boruto`)
+- s40.text.084: Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`)
 - s40.text.083: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.082: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
 - s40.text.081: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)

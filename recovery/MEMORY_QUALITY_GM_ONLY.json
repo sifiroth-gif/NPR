@@ -1,16 +1,19 @@
 {
   "current_focus": [
     "itachi",
+    "boruto",
+    "himawari",
+    "hinata",
     "karin",
+    "kisame",
+    "kushina_uzumaki",
+    "minato",
     "mugami_riku",
-    "place:5daaaf7a24ff0160",
-    "tsunade",
-    "shiki_internal_diagnostics_s35",
-    "shiki_internal_medicine_books_s35"
+    "mugami_yui"
   ],
   "cursor": "s40.text.100",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4908,
+  "focus_bytes": 6419,
   "index_entities": 1547,
   "index_source_records": 4145,
   "indexed_cursor": "s40.text.100",
@@ -20,7 +23,13 @@
     "npc": 385,
     "place": 1104
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "naruto",
+    "sakura",
+    "sarada",
+    "sasuke",
+    "tsunade"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -476,7 +485,7 @@
   "self_query_at_1": 74,
   "self_query_at_5": 74,
   "self_query_count": 74,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
