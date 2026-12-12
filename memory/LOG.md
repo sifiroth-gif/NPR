@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.019: Мугами Карин (`npc/karin`)
 - s41.text.018: Мугами Карин (`npc/karin`)
 - s41.text.017: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s41.text.016: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Сарада Учиха (`npc/sarada`), Обито Учиха (`npc/obito_uchikha`), Цунадэ (`npc/tsunade`)
@@ -59,4 +60,3 @@
 - s40.text.062: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.061: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.060: Кабуто Якуши (`npc/kabuto`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
-- s40.text.059: Саске Учиха (`npc/sasuke`)
