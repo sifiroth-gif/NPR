@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.009: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Кушина Узумаки (`npc/kushina_uzumaki`), Кисамэ Хошигаки (`npc/kisame`)
 - s41.text.008: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Сарада Учиха (`npc/sarada`), Саске Учиха (`npc/sasuke`), Минато Намикадзе (`npc/minato`), Обито Учиха (`npc/obito_uchikha`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s41.text.007: Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Хината Хьюга (`npc/hinata`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`), Наруто Узумаки (`npc/naruto`), Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`), Сарада Учиха (`npc/sarada`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Хаширама Сенджу (`npc/hashirama`)
 - s41.text.006: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Мугами Карин (`npc/karin`), Хаширама Сенджу (`npc/hashirama`)
@@ -59,4 +60,3 @@
 - s40.text.052: Кабуто Якуши (`npc/kabuto`)
 - s40.text.051: Кабуто Якуши (`npc/kabuto`)
 - s40.text.050: Кабуто Якуши (`npc/kabuto`)
-- s40.text.049: Кабуто Якуши (`npc/kabuto`), Цунадэ (`npc/tsunade`)
