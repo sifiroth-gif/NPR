@@ -60,4 +60,3 @@
 - s40.text.042: Сакура Харуно (`npc/sakura`)
 - s40.text.041: Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`)
 - s40.text.040: Цунадэ (`npc/tsunade`)
-- s40.text.039: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
