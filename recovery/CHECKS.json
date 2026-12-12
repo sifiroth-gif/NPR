@@ -1,33 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.005",
+ "cursor": "s41.text.006",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "hashirama: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "himawari: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "hinata: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "itachi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
   {
    "turn": "s41.text.005",
    "kind": "cognition",
@@ -46,27 +21,12 @@
   {
    "turn": "s41.text.005",
    "kind": "cognition",
-   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
    "text": "naruto: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
    "turn": "s41.text.005",
    "kind": "cognition",
    "text": "sakura: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.005",
-   "kind": "cognition",
-   "text": "sarada: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   },
   {
    "turn": "s41.text.005",
@@ -82,6 +42,49 @@
    "turn": "s41.text.005",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 7550 знаков (норма до 4000); крупнее всего: cast 4726, scene 708."
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "cognition",
+   "text": "boruto: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "cognition",
+   "text": "mugami_riku: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s41.text.005"
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "cognition",
+   "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s41.text.005"
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "cognition",
+   "text": "sarada: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
+   "since": "s41.text.005"
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4150 знаков (норма до 4000); крупнее всего: cast 1285, scene 734."
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "will",
+   "text": "«Боруто Узумаки» появляется уже 4 раз, а воли у него нет: задай d.cast.boruto.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "will",
+   "text": "«Химавари Узумаки» появляется уже 4 раз, а воли у него нет: задай d.cast.himawari.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+  },
+  {
+   "turn": "s41.text.006",
+   "kind": "will",
+   "text": "«Сарада Учиха» появляется уже 4 раз, а воли у него нет: задай d.cast.sarada.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
