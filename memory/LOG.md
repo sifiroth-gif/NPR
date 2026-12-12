@@ -58,5 +58,3 @@
 - s40.text.082: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
 - s40.text.081: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s40.text.080: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), поправки игрока: 1
-- s40.text.079: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
-- s40.text.078: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), поправки игрока: 1
