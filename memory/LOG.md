@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.012: Обито Учиха (`npc/obito_uchikha`), Мугами Рику (`npc/mugami_riku`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Сакура Харуно (`npc/sakura`), Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`)
 - s41.text.011: Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`), Обито Учиха (`npc/obito_uchikha`), Мугами Рику (`npc/mugami_riku`)
 - s41.text.010: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Обито Учиха (`npc/obito_uchikha`), Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s41.text.009: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Кушина Узумаки (`npc/kushina_uzumaki`), Кисамэ Хошигаки (`npc/kisame`)
@@ -59,4 +60,3 @@
 - s40.text.055: Орочимару (`npc/orochimaru`), бой
 - s40.text.054: Кабуто Якуши (`npc/kabuto`)
 - s40.text.053: Кабуто Якуши (`npc/kabuto`), Орочимару (`npc/orochimaru`)
-- s40.text.052: Кабуто Якуши (`npc/kabuto`)

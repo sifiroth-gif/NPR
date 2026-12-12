@@ -21,7 +21,7 @@
 - Мир живых, Каракура · `places/mir-zhivykh-karakura` · 44 ход(ов), s35–s35
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 42 ход(ов), s08–s39
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
-- Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 35 ход(ов), s39–s41
+- Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 36 ход(ов), s39–s41
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 33 ход(ов), s19–s37
