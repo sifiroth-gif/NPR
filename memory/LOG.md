@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.003: Хаширама Сенджу (`npc/hashirama`)
 - s41.text.002: Хаширама Сенджу (`npc/hashirama`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Химавари Узумаки (`npc/himawari`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s41.text.001: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.100: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Хаширама Сенджу (`npc/hashirama`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`)
@@ -59,4 +60,3 @@
 - s40.text.046: Цунадэ (`npc/tsunade`)
 - s40.text.045: Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`)
 - s40.text.044: Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.043: Сакура Харуно (`npc/sakura`)

@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.002",
+ "cursor": "s41.text.003",
  "fold_errors": [],
  "checks": [
   {
@@ -37,6 +37,11 @@
    "turn": "s41.text.002",
    "kind": "write",
    "text": "Запись хода: review: нужен только predecessor, ooc не пиши."
+  },
+  {
+   "turn": "s41.text.003",
+   "kind": "write",
+   "text": "Запись хода: review: нужен только predecessor, ooc, raw не пиши."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
