@@ -213,6 +213,7 @@
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
+- Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 3 ход(ов), s41–s41
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакуре, приют Ноно · `places/konokhagakure-priyut-nono` · 3 ход(ов), s40–s40
 - Конохагакурэ, реабилитационное отделение госпиталя · `places/konokhagakure-reabilitatsionnoe-otdelenie-gospitalya` · 3 ход(ов), s28–s28
@@ -252,7 +253,6 @@
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский читальный зал восточного госпиталя · `places/konokhagakure-meditsinskiy-chitalnyy-zal-vostochnogo-gospita` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный кабинет восточного госпиталя · `places/konokhagakure-meditsinskiy-uchebnyy-kabinet-vostochnogo-gosp` · 2 ход(ов), s01–s01
-- Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 2 ход(ов), s41–s41
 - Конохагакуре, Полигон №44 · `places/konokhagakure-poligon-n44` · 2 ход(ов), s01–s01
 - Конохагакуре, северо-западный резервный полигон · `places/konokhagakure-severo-zapadnyy-rezervnyy-poligon` · 2 ход(ов), s17–s17
 - Конохагакуре, торговый квартал у гостиницы и чайной · `places/konokhagakure-torgovyy-kvartal-u-gostinitsy-i-chaynoy` · 2 ход(ов), s15–s15
