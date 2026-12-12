@@ -57,4 +57,3 @@
 - s40.text.083: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.082: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
 - s40.text.081: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
-- s40.text.080: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), поправки игрока: 1
