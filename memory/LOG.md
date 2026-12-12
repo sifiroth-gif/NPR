@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.098: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.097: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), sarada (`npc/sarada`), himawari (`npc/himawari`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.096: Саске Учиха (`npc/sasuke`), sarada (`npc/sarada`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
 - s40.text.095: Саске Учиха (`npc/sasuke`), sarada (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
@@ -60,4 +61,3 @@
 - s40.text.041: Цунадэ (`npc/tsunade`), Сакура Харуно (`npc/sakura`)
 - s40.text.040: Цунадэ (`npc/tsunade`)
 - s40.text.039: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
-- s40.text.038: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
