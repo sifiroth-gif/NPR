@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.041",
+  "cursor": "s41.text.042",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11580,6 +11580,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s41.text.042",
         "s41.text.041"
       ]
     },
@@ -39788,7 +39789,7 @@
       "id": "vozchik",
       "kind": "npc",
       "label": "Возчик",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0007-12-18T18:20:00",
@@ -39796,13 +39797,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.037"
-        },
-        {
-          "at": "0010-06-03T13:15:00",
-          "excerpt": "меноломни, горные деревни и южные перевалы. Возле придорожного склада двое возчиков спорили с вооружённым охранником. **Возчик:** — Через старую каменоломню больше не поеду. Пятый раз за месяц требуют деньги за проезд! **Охранник:** — Тогда придётся делать крю",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.056"
         },
         {
           "at": "0010-06-03T13:17:00",
@@ -39817,6 +39811,13 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.058"
+        },
+        {
+          "at": "0028-04-16T11:47:00",
+          "excerpt": "в, рывком поднял его с земли и прижал к себе. В руке блеснул короткий нож. — Отпусти их! — *крикнул он*. — Иначе зарежу! Шики перевёл на него взгляд. Возчик, седой мужчина с глубоко прорезавшими лицо морщинами, старался стоять неподвижно. Связанные руки были з",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.042"
         }
       ],
       "projections": [
@@ -40912,5 +40913,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4184
+  "source_turns_indexed": 4185
 }

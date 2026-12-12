@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.042: бой
 - s41.text.036: Катасукэ Тоно (`npc/katasuke_tono`), Сай (`npc/sai`)
 - s41.text.035: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета, бой
 - s41.text.034: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
@@ -55,4 +56,3 @@
 - s40.text.085: Хината Хьюга (`npc/hinata`), Минато Намикадзе (`npc/minato`), Боруто Узумаки (`npc/boruto`)
 - s40.text.084: Минато Намикадзе (`npc/minato`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`)
 - s40.text.083: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.082: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нагасэ Тэцуо (`npc/hokuryo_manager_nagase`)
