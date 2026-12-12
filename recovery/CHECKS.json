@@ -1,12 +1,17 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.019",
+ "cursor": "s41.text.020",
  "fold_errors": [],
  "checks": [
   {
    "turn": "s41.text.019",
    "kind": "write",
    "text": "Запись хода: повторно открыты archive/turns/s40/s40.text.067.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s41.text.020",
+   "kind": "cognition",
+   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
