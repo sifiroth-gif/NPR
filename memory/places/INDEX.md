@@ -460,6 +460,7 @@
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
+- Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 1 ход(ов), s41–s41
 - Страна Рек, дорога из Нижнего Сирана к дому Мугами · `places/strana-rek-doroga-iz-nizhnego-sirana-k-domu-mugami` · 1 ход(ов), s38–s38
 - Страна Рек, дорога к Мьёбокудзану · `places/strana-rek-doroga-k-mebokudzanu` · 1 ход(ов), s22–s22
 - Страна Рек, дорога к южному перевалу · `places/strana-rek-doroga-k-yuzhnomu-perevalu` · 1 ход(ов), s12–s12
