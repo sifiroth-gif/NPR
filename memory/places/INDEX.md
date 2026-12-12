@@ -299,6 +299,7 @@
 - Страна Огня, лесная окраина Конохагакуре · `places/strana-ognya-lesnaya-okraina-konokhagakure` · 2 ход(ов), s24–s24
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
 - Страна Огня, западный пограничный пост на дороге из Страны Травы · `places/strana-ognya-zapadnyy-pogranichnyy-post-na-doroge-iz-strany-` · 2 ход(ов), s15–s15
+- Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 2 ход(ов), s41–s41
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
 - Страна Рек, каменный уступ у реки · `places/strana-rek-kamennyy-ustup-u-reki` · 2 ход(ов), s11–s11
 - Страна Рек, северное ущелье у убежища Акацуки · `places/strana-rek-severnoe-ushchele-u-ubezhishcha-akatsuki` · 2 ход(ов), s11–s11
@@ -460,7 +461,6 @@
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
-- Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 1 ход(ов), s41–s41
 - Страна Рек, дорога из Нижнего Сирана к дому Мугами · `places/strana-rek-doroga-iz-nizhnego-sirana-k-domu-mugami` · 1 ход(ов), s38–s38
 - Страна Рек, дорога к Мьёбокудзану · `places/strana-rek-doroga-k-mebokudzanu` · 1 ход(ов), s22–s22
 - Страна Рек, дорога к южному перевалу · `places/strana-rek-doroga-k-yuzhnomu-perevalu` · 1 ход(ов), s12–s12

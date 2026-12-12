@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.026: Мугами Юи (`npc/mugami_yui`)
 - s41.text.025: Мугами Юи (`npc/mugami_yui`)
 - s41.text.024: Мугами Юи (`npc/mugami_yui`), Мугами Нао (`npc/nao`), план сюжета
 - s41.text.023: Катасукэ Тоно (`npc/katasuke_tono`), Мугами Нао (`npc/nao`)
