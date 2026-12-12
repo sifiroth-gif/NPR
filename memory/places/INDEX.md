@@ -355,6 +355,7 @@
 - Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 1 ход(ов), s16–s16
 - Конохагакуре, Тренировочная площадка за восточной оградой госпиталя · `places/konokhagakure-trenirovochnaya-ploshchadka-za-vostochnoy-ogra` · 1 ход(ов), s01–s01
 - Конохагакуре, Трибуна участников · `places/konokhagakure-tribuna-uchastnikov` · 1 ход(ов), s02–s02
+- Конохагакуре, у научно-технического центра · `places/konokhagakure-u-nauchno-tekhnicheskogo-tsentra` · 1 ход(ов), s41–s41
 - Конохагакуре, у резиденции Хокагэ · `places/konokhagakure-u-rezidentsii-khokage` · 1 ход(ов), s40–s40
 - Конохагакуре, улица у дома Минато и Кушины · `places/konokhagakure-ulitsa-u-doma-minato-i-kushiny` · 1 ход(ов), s39–s39
 - Конохагакуре, улица у небольшого речного моста · `places/konokhagakure-ulitsa-u-nebolshogo-rechnogo-mosta` · 1 ход(ов), s19–s19

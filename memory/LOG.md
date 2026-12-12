@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.036: Катасукэ Тоно (`npc/katasuke_tono`), Сай (`npc/sai`)
 - s41.text.035: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета, бой
 - s41.text.034: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
 - s41.text.033: Катасукэ Тоно (`npc/katasuke_tono`)
@@ -60,4 +61,3 @@
 - s40.text.079: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s40.text.078: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s40.text.077: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
-- s40.text.076: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
