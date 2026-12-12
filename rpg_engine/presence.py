@@ -233,6 +233,12 @@ def prune_silent(hot, turn, seq, names, always_present=()):
     scene = hot.setdefault("scene", {})
     present = list(scene.get("present") or [])
     seen = hot.setdefault("fold", {}).setdefault("present_seen", {})
+    # Явный состав — свидетельство ведущего, не эвристика по репликам.
+    # Книжный диалог и молчание не означают, что человек покинул сцену.
+    if "present" in ((turn.get("d") or {}).get("scene") or {}):
+        seen.clear()
+        seen.update({key: seq for key in present if key != SHIKI and key not in always_present})
+        return []
     spoke = set(turn.get("_spoke") or [])
     gm = turn.get("gm")
     for key in present:
