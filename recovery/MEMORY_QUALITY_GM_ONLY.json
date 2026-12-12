@@ -1,35 +1,21 @@
 {
   "current_focus": [
-    "itachi",
-    "boruto",
-    "himawari",
-    "hinata",
-    "karin",
-    "kisame",
-    "kushina_uzumaki",
-    "minato",
-    "mugami_riku",
-    "mugami_yui"
+    "hashirama",
+    "place:b13db6df22bb44a0"
   ],
-  "cursor": "s41.text.001",
+  "cursor": "s41.text.002",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6527,
-  "index_entities": 1547,
-  "index_source_records": 4146,
-  "indexed_cursor": "s41.text.001",
+  "focus_bytes": 930,
+  "index_entities": 1548,
+  "index_source_records": 4147,
+  "indexed_cursor": "s41.text.002",
   "kinds": {
     "entity": 2,
     "item": 56,
     "npc": 385,
-    "place": 1104
+    "place": 1105
   },
-  "missing_critical": [
-    "naruto",
-    "sakura",
-    "sarada",
-    "sasuke",
-    "tsunade"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -485,7 +471,7 @@
   "self_query_at_1": 74,
   "self_query_at_5": 74,
   "self_query_count": 74,
-  "status": "review_required",
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
