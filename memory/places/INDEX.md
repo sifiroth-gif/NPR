@@ -462,6 +462,7 @@
 - Страна Огня, лес за границей со Страной Рек · `places/strana-ognya-les-za-granitsey-so-stranoy-rek` · 1 ход(ов), s25–s25
 - Страна Огня, производственная мастерская «Хокурё» · `places/strana-ognya-proizvodstvennaya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
+- Страна Огня, северная дорога у старой лесопилки · `places/strana-ognya-severnaya-doroga-u-staroy-lesopilki` · 1 ход(ов), s41–s41
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
