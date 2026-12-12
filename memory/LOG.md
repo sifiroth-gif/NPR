@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s40.text.095: Саске Учиха (`npc/sasuke`), sarada (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
 - s40.text.094: Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), sarada (`npc/sarada`), Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.093: Мугами Рику (`npc/mugami_riku`), boruto (`npc/boruto`), sarada (`npc/sarada`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
 - s40.text.092: sarada (`npc/sarada`), boruto (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s40.text.038: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.037: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
 - s40.text.036: Цунадэ (`npc/tsunade`), Шизунэ (`npc/shizune`)
-- s40.text.035: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
