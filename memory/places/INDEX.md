@@ -252,6 +252,7 @@
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский читальный зал восточного госпиталя · `places/konokhagakure-meditsinskiy-chitalnyy-zal-vostochnogo-gospita` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный кабинет восточного госпиталя · `places/konokhagakure-meditsinskiy-uchebnyy-kabinet-vostochnogo-gosp` · 2 ход(ов), s01–s01
+- Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 2 ход(ов), s41–s41
 - Конохагакуре, Полигон №44 · `places/konokhagakure-poligon-n44` · 2 ход(ов), s01–s01
 - Конохагакуре, северо-западный резервный полигон · `places/konokhagakure-severo-zapadnyy-rezervnyy-poligon` · 2 ход(ов), s17–s17
 - Конохагакуре, торговый квартал у гостиницы и чайной · `places/konokhagakure-torgovyy-kvartal-u-gostinitsy-i-chaynoy` · 2 ход(ов), s15–s15
@@ -347,7 +348,6 @@
 - Конохагакуре, Двор пострадавшей гостиницы · `places/konokhagakure-dvor-postradavshey-gostinitsy` · 1 ход(ов), s01–s01
 - Конохагакуре, Горящая гостиница · `places/konokhagakure-goryashchaya-gostinitsa` · 1 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный полигон · `places/konokhagakure-meditsinskiy-uchebnyy-poligon` · 1 ход(ов), s01–s01
-- Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 1 ход(ов), s41–s41
 - Конохагакурэ, резиденция Шестого Хокагэ · `places/konokhagakure-rezidentsiya-shestogo-khokage` · 1 ход(ов), s28–s28
 - Конохагакуре, Служебный двор горящей гостиницы · `places/konokhagakure-sluzhebnyy-dvor-goryashchey-gostinitsy` · 1 ход(ов), s01–s01
 - Конохагакуре, Старый квартал у северной стены · `places/konokhagakure-staryy-kvartal-u-severnoy-steny` · 1 ход(ов), s01–s01

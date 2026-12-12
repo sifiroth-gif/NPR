@@ -1,18 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.032",
+ "cursor": "s41.text.033",
  "fold_errors": [],
- "checks": [
-  {
-   "turn": "s41.text.030",
-   "kind": "cognition",
-   "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s41.text.032",
-   "kind": "will",
-   "text": "«Катасукэ Тоно» появляется уже 7 раз, а воли у него нет: задай d.cast.katasuke_tono.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
-  }
- ],
+ "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
