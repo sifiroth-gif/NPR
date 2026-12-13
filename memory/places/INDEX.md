@@ -484,6 +484,7 @@
 - Страна Рек, дорога на северо-восток от убежища · `places/strana-rek-doroga-na-severo-vostok-ot-ubezhishcha` · 1 ход(ов), s25–s25
 - Страна Рек, дорога у внешних ворот Седьмого колодца · `places/strana-rek-doroga-u-vneshnikh-vorot-sedmogo-kolodtsa` · 1 ход(ов), s09–s09
 - Страна Рек, горная тропа от убежища в направлении Страны Железа · `places/strana-rek-gornaya-tropa-ot-ubezhishcha-v-napravlenii-strany` · 1 ход(ов), s24–s24
+- Страна Рек, грузовое помещение склада · `places/strana-rek-gruzovoe-pomeshchenie-sklada` · 1 ход(ов), s42–s42
 - Страна Рек, кабинет лекаря предгорной деревни · `places/strana-rek-kabinet-lekarya-predgornoy-derevni` · 1 ход(ов), s20–s20
 - Страна Рек, лес перед пограничным постом Страны Огня · `places/strana-rek-les-pered-pogranichnym-postom-strany-ognya` · 1 ход(ов), s25–s25
 - Страна Рек, лесная дорога от северного святилища · `places/strana-rek-lesnaya-doroga-ot-severnogo-svyatilishcha` · 1 ход(ов), s15–s15

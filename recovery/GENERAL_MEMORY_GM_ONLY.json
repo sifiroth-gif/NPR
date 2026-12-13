@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.006",
+  "cursor": "s42.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -27516,9 +27516,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.006",
         "s42.text.004",
-        "s42.text.005"
+        "s42.text.005",
+        "s42.text.006"
       ]
     },
     "place:b24b801b43bef6ae": {
@@ -34022,6 +34022,24 @@
         "s32.text.088"
       ]
     },
+    "place:f9e41d04ed6359e6": {
+      "aliases": [
+        "place:f9e41d04ed6359e6",
+        "Страна Рек, грузовое помещение склада",
+        "Страна Рек",
+        "грузовое помещение склада"
+      ],
+      "facts": [],
+      "id": "place:f9e41d04ed6359e6",
+      "kind": "place",
+      "label": "Страна Рек, грузовое помещение склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.007"
+      ]
+    },
     "place:fa01db8a6e77b0e0": {
       "aliases": [
         "place:fa01db8a6e77b0e0",
@@ -36358,8 +36376,7 @@
     "s42_captive_mother": {
       "aliases": [
         "s42 captive mother",
-        "Женщина из подвала",
-        "s42_captive_mother"
+        "Женщина из подвала"
       ],
       "facts": [],
       "id": "s42_captive_mother",
@@ -36374,15 +36391,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_captive_mother.json",
-        "s42.text.006"
+        "recovery/cast/s42_captive_mother.json"
       ]
     },
     "s42_captive_youth": {
       "aliases": [
         "s42 captive youth",
-        "Юноша из подвала",
-        "s42_captive_youth"
+        "Юноша из подвала"
       ],
       "facts": [],
       "id": "s42_captive_youth",
@@ -36397,15 +36412,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_captive_youth.json",
-        "s42.text.006"
+        "recovery/cast/s42_captive_youth.json"
       ]
     },
     "s42_cell_guard": {
       "aliases": [
         "s42 cell guard",
-        "Охранник двери подвала",
-        "s42_cell_guard"
+        "Охранник двери подвала"
       ],
       "facts": [],
       "id": "s42_cell_guard",
@@ -36415,7 +36428,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.006",
+          "seen": "s42.text.007",
           "state": "Завершил снятие браслетов у шести пленников, остаётся в складе."
         },
         {
@@ -36424,8 +36437,7 @@
       ],
       "sources": [
         "recovery/cast/s42_cell_guard.json",
-        "recovery/HOT.json",
-        "s42.text.006"
+        "recovery/HOT.json"
       ]
     },
     "s42_foreman": {
@@ -36442,41 +36454,32 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.006",
-          "state": "Показал футляр с клинком, который назвал Нуибари; отступил от стола. Подлинность не проверена."
+          "seen": "s42.text.007",
+          "state": "Вызвал по телефону патруль пограничного поста, сообщил об удержании людей, сел ждать; спросил имя Шики."
         },
         {
-          "state": "Показал футляр с клинком, который назвал Нуибари; отступил от стола. Подлинность не проверена."
+          "state": "Вызвал по телефону патруль пограничного поста, сообщил об удержании людей, сел ждать; спросил имя Шики."
         }
       ],
       "sources": [
         "recovery/cast/s42_foreman.json",
         "recovery/HOT.json",
-        "s42.text.006"
+        "s42.text.007"
       ]
     },
     "s42_nuibari_candidate": {
       "aliases": [
-        "s42 nuibari candidate",
-        "Клинок, названный Нуибари"
+        "s42 nuibari candidate"
       ],
       "facts": [],
       "id": "s42_nuibari_candidate",
       "kind": "item",
-      "label": "Клинок, названный Нуибари",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0028-04-16T20:13:00",
-          "excerpt": "рытым. **Ход Шики.** Шики призвал освобождённых уйти и спросил о мече. Шестеро покинули склад. Распорядитель показал клинок, названный Нуибари, в открытом футляре; подлинность ещё не проверена.",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.006"
-        }
-      ],
+      "label": "s42 nuibari candidate",
+      "mention_count": 0,
+      "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.006"
+        "s42.text.007"
       ]
     },
     "s42_prisoner": {
@@ -36503,8 +36506,7 @@
     "s42_warehouse_guard_1": {
       "aliases": [
         "s42 warehouse guard 1",
-        "Человек с лампой у ворот склада",
-        "s42_warehouse_guard_1"
+        "Человек с лампой у ворот склада"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_1",
@@ -36514,7 +36516,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.006",
+          "seen": "s42.text.007",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -36523,15 +36525,13 @@
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_1.json",
-        "recovery/HOT.json",
-        "s42.text.006"
+        "recovery/HOT.json"
       ]
     },
     "s42_warehouse_guard_2": {
       "aliases": [
         "s42 warehouse guard 2",
-        "Второй человек у стены склада",
-        "s42_warehouse_guard_2"
+        "Второй человек у стены склада"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_2",
@@ -36541,7 +36541,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.006",
+          "seen": "s42.text.007",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -36550,8 +36550,7 @@
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_2.json",
-        "recovery/HOT.json",
-        "s42.text.006"
+        "recovery/HOT.json"
       ]
     },
     "sai": {
@@ -41560,5 +41559,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4244
+  "source_turns_indexed": 4245
 }
