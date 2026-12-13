@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.007",
+  "cursor": "s43.text.008",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Идёт с семьёй, оборачивается к отцу."
         },
         {
@@ -1324,7 +1324,7 @@
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Прикрывает проход и оставшихся людей.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -1335,8 +1335,7 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s43.text.007"
+        "recovery/HOT.json"
       ]
     },
     "clinic_assistant": {
@@ -1801,7 +1800,7 @@
       "projections": [
         {
           "role": "Пятый Райкагэ, глава Кумогакуре",
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Держит линию выхода.",
           "voice": "Спокойный, немногословный, прагматичный."
         },
@@ -1812,8 +1811,7 @@
       ],
       "sources": [
         "recovery/cast/darui.json",
-        "recovery/HOT.json",
-        "s43.text.007"
+        "recovery/HOT.json"
       ]
     },
     "deidara": {
@@ -2891,7 +2889,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 126,
+      "mention_count": 127,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2899,13 +2897,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0028-04-21T16:30:10",
-          "excerpt": "ние. Наруто оказался на пути второго незнакомца, который двигался к нему с раскрытой ладонью. **Наруто:** — Гаара! Прикрой выходы! За песчаной преградой ещё слышались детские голоса. Гаара продолжал удерживать стену. Киншики был уже в четырёх метрах от Шики. К",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.002"
         },
         {
           "at": "0028-04-21T16:30:22",
@@ -2920,21 +2911,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.007"
+        },
+        {
+          "at": "0028-04-21T16:30:28",
+          "excerpt": "енёсся к Момошики и тяжело ранил протянутую руку Суми, прервав касание Киншики. Момошики оттеснил Шики и отступил. Гаара стеснил Киншики песком.",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.008"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.007",
-          "state": "После эвакуации передних рядов направил часть песка на площадку."
+          "seen": "s43.text.008",
+          "state": "Направил песок к ногам Киншики."
         },
         {
-          "state": "После эвакуации передних рядов направил часть песка на площадку."
+          "state": "Направил песок к ногам Киншики."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
         "recovery/HOT.json",
-        "s43.text.007"
+        "s43.text.008"
       ]
     },
     "gai": {
@@ -4330,7 +4328,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Спросила мать, почему Шики живёт здесь."
         },
         {
@@ -4384,7 +4382,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Уводит Химавари и Боруто к выходу."
         },
         {
@@ -6686,17 +6684,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.007",
-          "state": "Поражён одним сенбоном с Бётоном, на колене, жив, обратился к спутнику."
+          "seen": "s43.text.008",
+          "state": "Пытался подняться при появлении Шики; поражённая нога не выдержала, голени окружены песком."
         },
         {
-          "state": "Поражён одним сенбоном с Бётоном, на колене, жив, обратился к спутнику."
+          "state": "Пытался подняться при появлении Шики; поражённая нога не выдержала, голени окружены песком."
         }
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
         "recovery/HOT.json",
-        "s43.text.007"
+        "s43.text.008"
       ]
     },
     "kira": {
@@ -7816,7 +7814,7 @@
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         },
@@ -7827,8 +7825,7 @@
       ],
       "sources": [
         "recovery/cast/kurotsuchi.json",
-        "recovery/HOT.json",
-        "s43.text.007"
+        "recovery/HOT.json"
       ]
     },
     "kusa_border_officer": {
@@ -10054,17 +10051,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.007",
-          "state": "Подошёл к Киншики, протянул к нему руку."
+          "seen": "s43.text.008",
+          "state": "Не успел коснуться Киншики; рука ранена Суми, отступил, сохранил подвижность."
         },
         {
-          "state": "Подошёл к Киншики, протянул к нему руку."
+          "state": "Не успел коснуться Киншики; рука ранена Суми, отступил, сохранил подвижность."
         }
       ],
       "sources": [
         "recovery/cast/momoshiki.json",
         "recovery/HOT.json",
-        "s43.text.007"
+        "s43.text.008"
       ]
     },
     "morioka_escort_leader": {
@@ -10490,16 +10487,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.007",
-          "state": "Принял на золотой покров часть выброса, защищая выход."
+          "seen": "s43.text.008",
+          "state": "Сблизился с пришельцами после вмешательства Шики."
         },
         {
-          "state": "Принял на золотой покров часть выброса, защищая выход."
+          "state": "Сблизился с пришельцами после вмешательства Шики."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.008"
       ]
     },
     "neji": {
@@ -34253,14 +34251,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.007",
+        "s43.text.008",
         "s42.text.060",
         "s43.text.001",
         "s43.text.002",
         "s43.text.003",
         "s43.text.004",
         "s43.text.005",
-        "s43.text.006"
+        "s43.text.006",
+        "s43.text.007"
       ]
     },
     "place:f6eff379ab665ff1": {
@@ -38051,7 +38050,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.007",
+          "seen": "s43.text.008",
           "state": "Направляет охрану к выходам."
         },
         {
@@ -42268,5 +42267,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4305
+  "source_turns_indexed": 4306
 }

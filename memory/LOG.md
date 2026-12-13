@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.008: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), бой
 - s43.text.007: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Гаара (`npc/gaara`), Куроцучи (`npc/kurotsuchi`), Тёдзюро (`npc/chojuro`), Даруи (`npc/darui`), вещь `sumi_sword`, бой
 - s43.text.006: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), бой
 - s43.text.005: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
@@ -59,4 +60,3 @@
 - s42.text.011: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Освобождённый мужчина средних лет (`npc/s42_captive_injured`), Сопровождающий пограничный шиноби (`npc/s42_patrol_escort`), вещь `s42_nuibari_candidate`
 - s42.text.010: Сопровождающий пограничный шиноби (`npc/s42_patrol_escort`), Начальник пограничного патруля (`npc/s42_patrol_chief`), Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Освобождённый мужчина средних лет (`npc/s42_captive_injured`)
 - s42.text.009: Начальник пограничного патруля (`npc/s42_patrol_chief`), Распорядитель склада (`npc/s42_foreman`), Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), бой, поправки игрока: 1
-- s42.text.008: Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), вещь `s42_nuibari_candidate`, бой
