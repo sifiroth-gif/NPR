@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.002: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Наруто Узумаки (`npc/naruto`), вещь `sumi`
+- s43.text.001: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Хината Хьюга (`npc/hinata`), Боруто Узумаки (`npc/boruto`)
 - s42.text.060: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Боруто Узумаки (`npc/boruto`), Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), поправки игрока: 2
 - s42.text.059: Гаара (`npc/gaara`), Тёдзюро (`npc/chojuro`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`), поправки игрока: 1
 - s42.text.057: Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`)
@@ -58,5 +60,3 @@
 - s42.text.005: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), бой, поправки игрока: 1
 - s42.text.004: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), бой
 - s42.text.003: Распорядитель склада (`npc/s42_foreman`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Охранник двери подвала (`npc/s42_cell_guard`), поправки игрока: 1
-- s42.text.002: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`)
-- s42.text.001: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`)
