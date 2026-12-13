@@ -288,6 +288,7 @@
 - Мьёбокудзан, тренировочная площадка · `places/mebokudzan-trenirovochnaya-ploshchadka` · 2 ход(ов), s22–s22
 - Рьючидо, Галерея переменчивого камня · `places/ryuchido-galereya-peremenchivogo-kamnya` · 2 ход(ов), s10–s10
 - Рьючидо, логово Манды · `places/ryuchido-logovo-mandy` · 2 ход(ов), s29–s29
+- Рьючидо, вход во внутренние галереи · `places/ryuchido-vkhod-vo-vnutrennie-galerei` · 2 ход(ов), s41–s41
 - Рьючидо, внешние врата · `places/ryuchido-vneshnie-vrata` · 2 ход(ов), s10–s10
 - Рьючидо, внешние врата Пещеры Драконьей Земли · `places/ryuchido-vneshnie-vrata-peshchery-drakoney-zemli` · 2 ход(ов), s10–s10
 - Рьючидо, внутреннее святилище Белой Змеи · `places/ryuchido-vnutrennee-svyatilishche-beloy-zmei` · 2 ход(ов), s10–s10
@@ -442,7 +443,6 @@
 - Рьючидо, обитель Хакудзя-сэннин · `places/ryuchido-obitel-khakudzya-sennin` · 1 ход(ов), s20–s20
 - Рьючидо, площадка за западной галереей · `places/ryuchido-ploshchadka-za-zapadnoy-galereey` · 1 ход(ов), s20–s20
 - Рьючидо, подвижная каменная галерея · `places/ryuchido-podvizhnaya-kamennaya-galereya` · 1 ход(ов), s10–s10
-- Рьючидо, вход во внутренние галереи · `places/ryuchido-vkhod-vo-vnutrennie-galerei` · 1 ход(ов), s41–s41
 - Рьючидо, внешние врата и порог зала первого испытания · `places/ryuchido-vneshnie-vrata-i-porog-zala-pervogo-ispytaniya` · 1 ход(ов), s10–s10
 - Рьючидо, внешний зал у ворот Пещеры Драконьей Земли · `places/ryuchido-vneshniy-zal-u-vorot-peshchery-drakoney-zemli` · 1 ход(ов), s10–s10
 - Рьючидо, внешняя пещера перед воротами обители · `places/ryuchido-vneshnyaya-peshchera-pered-vorotami-obiteli` · 1 ход(ов), s15–s15

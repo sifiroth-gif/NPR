@@ -4,13 +4,14 @@
     "place:cfd2a8ac0f8ecde5",
     "shirame"
   ],
-  "cursor": "s41.text.086",
+  "cursor": "s41.text.087",
   "focus_byte_limit": 6600,
   "focus_bytes": 1422,
-  "index_entities": 1570,
-  "index_source_records": 4226,
-  "indexed_cursor": "s41.text.086",
+  "index_entities": 1571,
+  "index_source_records": 4227,
+  "indexed_cursor": "s41.text.087",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 56,
     "npc": 388,
@@ -23,6 +24,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s41.text.087:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -469,9 +476,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
