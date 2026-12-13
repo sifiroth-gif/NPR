@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`), вещь `s42_nuibari_candidate`, поправки игрока: 1
 - s42.text.013: Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s42.text.012: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_nuibari_candidate`, поправки игрока: 1
 - s42.text.011: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Освобождённый мужчина средних лет (`npc/s42_captive_injured`), Сопровождающий пограничный шиноби (`npc/s42_patrol_escort`), вещь `s42_nuibari_candidate`
@@ -61,4 +62,3 @@
 - s41.text.055: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.054: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.053: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
-- s41.text.052: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
