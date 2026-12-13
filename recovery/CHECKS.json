@@ -1,22 +1,32 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s42.text.003",
+ "cursor": "s42.text.005",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s42.text.001",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты memory/npc/suigetsu.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
-  {
-   "turn": "s42.text.002",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 4173 знаков (норма до 4000); крупнее всего: cast 675, scene 671, shiki 142."
-  },
   {
    "turn": "s42.text.003",
    "kind": "write",
    "text": "Запись хода: повторно открыты campaigns/shiki/ref/COMBAT.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s42.text.004",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты campaigns/shiki/ref/TECHNIQUES.md, campaigns/shiki/ref/COMBAT.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s42.text.005",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты campaigns/shiki/ref/COMBAT.md, campaigns/shiki/ref/TECHNIQUES.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  },
+  {
+   "turn": "s42.text.005",
+   "kind": "will",
+   "text": "«Человек с лампой у ворот склада» появляется уже 4 раз, а воли у него нет: задай d.cast.s42_warehouse_guard_1.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+  },
+  {
+   "turn": "s42.text.005",
+   "kind": "will",
+   "text": "«Второй человек у стены склада» появляется уже 4 раз, а воли у него нет: задай d.cast.s42_warehouse_guard_2.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
