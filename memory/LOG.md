@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.003: Распорядитель склада (`npc/s42_foreman`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Охранник двери подвала (`npc/s42_cell_guard`), поправки игрока: 1
 - s42.text.002: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`)
 - s42.text.001: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`)
 - s41.text.098: Суйгецу Ходзуки (`npc/suigetsu`)

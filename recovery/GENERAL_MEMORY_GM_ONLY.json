@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.002",
+  "cursor": "s42.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -934,6 +934,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s42.text.003:0": {
+      "aliases": [
+        "canon:s42.text.003:0",
+        "Согласовано игроком 16.04.1305: Кубикирибочо сохраняет Суйгецу, Самэхаду — Кисамэ; Хирамэкарэй у Тёдзюро, Киба, Шибуки и Кабутовари возвращены Кири, Нуибари утрачен. Кири сохраняет"
+      ],
+      "facts": [],
+      "id": "canon:s42.text.003:0",
+      "kind": "canon",
+      "label": "Согласовано игроком 16.04.1305: Кубикирибочо сохраняет Суйгецу, Самэхаду — Кисамэ; Хирамэкарэй у Тёдзюро, Киба, Шибуки и Кабутовари возвращены Кири, Нуибари утрачен. Кири сохраняет",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.003"
       ]
     },
     "captain_x": {
@@ -31317,6 +31333,24 @@
         "s14.text.039"
       ]
     },
+    "place:dcf740bb8198c28d": {
+      "aliases": [
+        "place:dcf740bb8198c28d",
+        "Страна Рек, у фундамента склада",
+        "Страна Рек",
+        "у фундамента склада"
+      ],
+      "facts": [],
+      "id": "place:dcf740bb8198c28d",
+      "kind": "place",
+      "label": "Страна Рек, у фундамента склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.003"
+      ]
+    },
     "place:dd42199cdce4dae6": {
       "aliases": [
         "place:dd42199cdce4dae6",
@@ -36317,11 +36351,114 @@
         "recovery/cast/s17_recipient_6.json"
       ]
     },
+    "s42_captive_mother": {
+      "aliases": [
+        "s42 captive mother",
+        "Женщина из подвала"
+      ],
+      "facts": [],
+      "id": "s42_captive_mother",
+      "kind": "npc",
+      "label": "Женщина из подвала",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.003",
+          "state": "На коленях возле лежащего юноши, просит его назвать её матерью при разлучении."
+        },
+        {
+          "state": "На коленях возле лежащего юноши, просит его назвать её матерью при разлучении."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_captive_mother.json",
+        "recovery/HOT.json",
+        "s42.text.003"
+      ]
+    },
+    "s42_captive_youth": {
+      "aliases": [
+        "s42 captive youth",
+        "Юноша из подвала"
+      ],
+      "facts": [],
+      "id": "s42_captive_youth",
+      "kind": "npc",
+      "label": "Юноша из подвала",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.003",
+          "state": "Лежит, слабо кивает женщине; в браслетах с печатями."
+        },
+        {
+          "state": "Лежит, слабо кивает женщине; в браслетах с печатями."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_captive_youth.json",
+        "recovery/HOT.json",
+        "s42.text.003"
+      ]
+    },
+    "s42_cell_guard": {
+      "aliases": [
+        "s42 cell guard",
+        "Охранник двери подвала"
+      ],
+      "facts": [],
+      "id": "s42_cell_guard",
+      "kind": "npc",
+      "label": "Охранник двери подвала",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.003",
+          "state": "Достал ключ."
+        },
+        {
+          "state": "Достал ключ."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_cell_guard.json",
+        "recovery/HOT.json",
+        "s42.text.003"
+      ]
+    },
+    "s42_foreman": {
+      "aliases": [
+        "s42 foreman",
+        "Распорядитель склада"
+      ],
+      "facts": [],
+      "id": "s42_foreman",
+      "kind": "npc",
+      "label": "Распорядитель склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.003",
+          "state": "На лестнице, распорядился поднять пленников к прибытию второй повозки."
+        },
+        {
+          "state": "На лестнице, распорядился поднять пленников к прибытию второй повозки."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_foreman.json",
+        "recovery/HOT.json",
+        "s42.text.003"
+      ]
+    },
     "s42_prisoner": {
       "aliases": [
         "s42 prisoner",
-        "Спасённый пленник",
-        "s42_prisoner"
+        "Спасённый пленник"
       ],
       "facts": [],
       "id": "s42_prisoner",
@@ -36336,8 +36473,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_prisoner.json",
-        "s42.text.002"
+        "recovery/cast/s42_prisoner.json"
       ]
     },
     "s42_warehouse_guard_1": {
@@ -36353,7 +36489,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.002",
+          "seen": "s42.text.003",
           "state": "Поднял лампу, освещая дорогу выезжающей повозке; личность и принадлежность не установлены."
         },
         {
@@ -36362,8 +36498,7 @@
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_1.json",
-        "recovery/HOT.json",
-        "s42.text.002"
+        "recovery/HOT.json"
       ]
     },
     "s42_warehouse_guard_2": {
@@ -36379,7 +36514,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.002",
+          "seen": "s42.text.003",
           "state": "Обнаружен по чакровой сигнатуре у стены; личность и принадлежность не установлены."
         },
         {
@@ -36388,8 +36523,7 @@
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_2.json",
-        "recovery/HOT.json",
-        "s42.text.002"
+        "recovery/HOT.json"
       ]
     },
     "sai": {
@@ -38729,8 +38863,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json",
-        "s42.text.002"
+        "recovery/cast/suigetsu.json"
       ]
     },
     "sumi": {
@@ -41399,5 +41532,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4240
+  "source_turns_indexed": 4241
 }

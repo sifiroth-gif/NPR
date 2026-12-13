@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s42.text.002",
+ "cursor": "s42.text.003",
  "fold_errors": [],
  "checks": [
   {
@@ -12,6 +12,11 @@
    "turn": "s42.text.002",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 4173 знаков (норма до 4000); крупнее всего: cast 675, scene 671, shiki 142."
+  },
+  {
+   "turn": "s42.text.003",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты campaigns/shiki/ref/COMBAT.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
