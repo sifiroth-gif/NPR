@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.045: Даймё Страны Рек (`npc/rivers_daimyo_s42`), бой, поправки игрока: 1
 - s42.text.044: Даймё Страны Рек (`npc/rivers_daimyo_s42`), Мугами Юи (`npc/mugami_yui`)
 - s42.text.043: Мугами Карин (`npc/karin`)
 - s42.text.042: Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`)
@@ -60,4 +61,3 @@
 - s41.text.086: sirame (`npc/sirame`), Тёмная змея (`npc/refuge_dark_snake_1287`)
 - s41.text.085: sirame (`npc/sirame`), Тёмная змея (`npc/refuge_dark_snake_1287`), поправки игрока: 1
 - s41.text.084: Тёмная змея (`npc/refuge_dark_snake_1287`), Молодая бурая змея (`npc/refuge_young_snake_1305`), поправки игрока: 1
-- s41.text.083: Тёмная змея (`npc/refuge_dark_snake_1287`), Молодая бурая змея (`npc/refuge_young_snake_1305`), поправки игрока: 1
