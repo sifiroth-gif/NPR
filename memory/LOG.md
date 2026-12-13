@@ -52,4 +52,3 @@
 - s40.text.089: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.088: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Мугами Карин (`npc/karin`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`), Минато Намикадзе (`npc/minato`), Кушина Узумаки (`npc/kushina_uzumaki`), Хината Хьюга (`npc/hinata`)
 - s40.text.087: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
-- s40.text.086: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Хината Хьюга (`npc/hinata`)
