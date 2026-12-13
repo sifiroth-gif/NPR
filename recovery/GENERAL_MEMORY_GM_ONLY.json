@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.005",
+  "cursor": "s43.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,16 +943,12 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Идёт с семьёй, оборачивается к отцу."
-        },
-        {
+          "seen": "s43.text.006",
           "state": "Идёт с семьёй, оборачивается к отцу."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -1324,18 +1320,13 @@
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s43.text.005",
+          "seen": "s43.text.006",
           "state": "Готов обратиться к врачам Кири насчёт обмена и обсуждать платное направление пациентов.",
           "voice": "Вежливый, слегка смущённый."
-        },
-        {
-          "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Готов обратиться к врачам Кири насчёт обмена и обсуждать платное направление пациентов."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "recovery/HOT.json"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -1800,7 +1791,7 @@
       "projections": [
         {
           "role": "Пятый Райкагэ, глава Кумогакуре",
-          "seen": "s43.text.005",
+          "seen": "s43.text.006",
           "state": "Готов запросить кандидатуры инженеров и инструкторов для временной работы; поддерживает заявление.",
           "voice": "Спокойный, немногословный, прагматичный."
         },
@@ -2889,7 +2880,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 124,
+      "mention_count": 125,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2897,13 +2888,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0028-04-20T14:18:00",
-          "excerpt": "· 13:43–14:18</caption> *Конохагакуре. Комната делегаций.* Шики придвинул чашку, которую ему подал Гаара. — Деревня будет называться Футигакурэ — Деревня, скрытая в Омутах, — *начал Шики*. — Позавчера я осмотрел выделенную нам территорию, а вчера мы подписали ",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.059"
         },
         {
           "at": "0028-04-21T16:30:00",
@@ -2918,20 +2902,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.002"
+        },
+        {
+          "at": "0028-04-21T16:30:22",
+          "excerpt": "о Расенгана, но теперь концентрация энергии была гораздо выше. От выброса содрогнулась вся арена. **Наруто:** — Гаара! Золотистый покров Наруто развернулся перед выходом, встретив удар. Песчаная стена изогнулась над ним. С верхних рядов посыпались пустые пласт",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.006"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Поставил песчаную преграду между ареной и зрителями."
+          "seen": "s43.text.006",
+          "state": "Перенаправил песчаную преграду для прикрытия выхода."
         },
         {
-          "state": "Поставил песчаную преграду между ареной и зрителями."
+          "state": "Перенаправил песчаную преграду для прикрытия выхода."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.006"
       ]
     },
     "gai": {
@@ -4327,16 +4319,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Спросила мать, почему Шики живёт здесь."
-        },
-        {
+          "seen": "s43.text.006",
           "state": "Спросила мать, почему Шики живёт здесь."
         }
       ],
       "sources": [
-        "recovery/cast/himawari.json",
-        "recovery/HOT.json"
+        "recovery/cast/himawari.json"
       ]
     },
     "hinata": {
@@ -4381,16 +4369,12 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Уводит Химавари и Боруто к выходу."
-        },
-        {
+          "seen": "s43.text.006",
           "state": "Уводит Химавари и Боруто к выходу."
         }
       ],
       "sources": [
-        "recovery/cast/hinata.json",
-        "recovery/HOT.json"
+        "recovery/cast/hinata.json"
       ]
     },
     "hiraishin_quarry_barracks_s21": {
@@ -6683,17 +6667,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Частично вдохнул Шитон, оттеснил Шики плечом, кашляет; держит оружие."
-        },
-        {
-          "state": "Частично вдохнул Шитон, оттеснил Шики плечом, кашляет; держит оружие."
+          "seen": "s43.text.006",
+          "state": "Потерял возможность держать тяжёлое оружие правой кистью, кашляет, отступил к спутнику; не сдался."
         }
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
-        "recovery/HOT.json",
-        "s43.text.005"
+        "s43.text.006"
       ]
     },
     "kira": {
@@ -7813,18 +7793,13 @@
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s43.text.005",
+          "seen": "s43.text.006",
           "state": "Поддерживает мирное заявление без военного союза; готова обсудить инженерную помощь и законный обмен.",
           "voice": "Прямая, деловая, резкая при несогласии."
-        },
-        {
-          "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "state": "Поддерживает мирное заявление без военного союза; готова обсудить инженерную помощь и законный обмен."
         }
       ],
       "sources": [
-        "recovery/cast/kurotsuchi.json",
-        "recovery/HOT.json"
+        "recovery/cast/kurotsuchi.json"
       ]
     },
     "kusa_border_officer": {
@@ -10050,17 +10025,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Сдерживает золотые фигуры Наруто, использует глаз на ладони."
-        },
-        {
-          "state": "Сдерживает золотые фигуры Наруто, использует глаз на ладони."
+          "seen": "s43.text.006",
+          "state": "Ответил усиленным выбросом поглощённой чакры, заметил тяжёлое положение Киншики."
         }
       ],
       "sources": [
         "recovery/cast/momoshiki.json",
-        "recovery/HOT.json",
-        "s43.text.005"
+        "s43.text.006"
       ]
     },
     "morioka_escort_leader": {
@@ -10486,12 +10457,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.005",
-          "state": "Создал теневых клонов, сдерживает второго пришельца."
+          "seen": "s43.text.006",
+          "state": "Принял на золотой покров часть выброса, защищая выход."
+        },
+        {
+          "state": "Принял на золотой покров часть выброса, защищая выход."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s43.text.006"
       ]
     },
     "neji": {
@@ -34245,12 +34221,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.005",
+        "s43.text.006",
         "s42.text.060",
         "s43.text.001",
         "s43.text.002",
         "s43.text.003",
-        "s43.text.004"
+        "s43.text.004",
+        "s43.text.005"
       ]
     },
     "place:f6eff379ab665ff1": {
@@ -38041,7 +38018,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.005",
+          "seen": "s43.text.006",
           "state": "Направляет охрану к выходам."
         },
         {
@@ -42258,5 +42235,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4303
+  "source_turns_indexed": 4304
 }
