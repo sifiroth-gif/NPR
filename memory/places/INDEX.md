@@ -92,6 +92,7 @@
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
+- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 10 ход(ов), s41–s41
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
@@ -107,7 +108,6 @@
 - Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 8 ход(ов), s34–s34
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
-- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 8 ход(ов), s41–s41
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
 - Кусагакуре, Нижний читальный зал архива · `places/kusagakure-nizhniy-chitalnyy-zal-arkhiva` · 8 ход(ов), s03–s03
 - Нижний госпиталь, Нулевая операционная · `places/nizhniy-gospital-nulevaya-operatsionnaya` · 8 ход(ов), s04–s04
