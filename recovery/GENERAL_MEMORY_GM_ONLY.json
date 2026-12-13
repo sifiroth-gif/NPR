@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.010",
+  "cursor": "s42.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5966,7 +5966,7 @@
       "id": "karin",
       "kind": "npc",
       "label": "Мугами Карин",
-      "mention_count": 227,
+      "mention_count": 228,
       "mentions": [
         {
           "at": "0011-01-28T19:21:00",
@@ -5974,13 +5974,6 @@
           "source": "archive/session-026-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s26.text.034"
-        },
-        {
-          "at": "0028-04-10T18:43:00",
-          "excerpt": "ку:** — Пап, а я раньше делал корабли из коры. Помнишь, мам? Большой такой, с двумя палками. Карин рассмеялась. **Мугами Карин:** — Как же. Ты был маленький, тебе лет пять было. Пустил его по воде, а он застрял в камышах. Мы тогда весь берег обошли. **Мугами Р",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.068"
         },
         {
           "at": "0028-04-11T08:42:00",
@@ -5995,6 +5988,13 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.071"
+        },
+        {
+          "at": "0028-04-16T20:39:00",
+          "excerpt": "Да, но об этом мы будем говорить дома #лечу пострадавших и передаю патрульному# Мугами Шики, муж Мугами Карин, будут вопросы сначала позвоните, не заявляцтесь группой вооруженных людей на порог. Хорошо? <caption>Воскресенье, 16 апреля 1305 года · 20:25–20:39</",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.011"
         }
       ],
       "projections": [
@@ -33436,6 +33436,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s42.text.011",
         "s42.text.010"
       ]
     },
@@ -36396,7 +36397,8 @@
     "s42_captive_injured": {
       "aliases": [
         "s42 captive injured",
-        "Освобождённый мужчина средних лет"
+        "Освобождённый мужчина средних лет",
+        "s42_captive_injured"
       ],
       "facts": [],
       "id": "s42_captive_injured",
@@ -36406,17 +36408,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "Лежит у устоя моста, дыхание частое и неглубокое; причина не установлена."
-        },
-        {
-          "state": "Лежит у устоя моста, дыхание частое и неглубокое; причина не установлена."
+          "seen": "s42.text.011",
+          "state": "Трещина ребра и повреждения мягких тканей восстановлены, дыхание свободнее; передан патрулю."
         }
       ],
       "sources": [
         "recovery/cast/s42_captive_injured.json",
-        "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "s42_captive_mother": {
@@ -36433,17 +36431,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "У моста помогает юноше, опасается возвращения на склад."
-        },
-        {
-          "state": "У моста помогает юноше, опасается возвращения на склад."
+          "seen": "s42.text.011",
+          "state": "Вместе с юношей передана патрулю, уехала на пост."
         }
       ],
       "sources": [
         "recovery/cast/s42_captive_mother.json",
-        "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "s42_captive_youth": {
@@ -36460,17 +36454,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "У моста; дрожат руки, получает воду с помощью женщины."
-        },
-        {
-          "state": "У моста; дрожат руки, получает воду с помощью женщины."
+          "seen": "s42.text.011",
+          "state": "Повреждения запястий восстановлены, слабость сохраняется; пьёт самостоятельно, передан патрулю."
         }
       ],
       "sources": [
         "recovery/cast/s42_captive_youth.json",
-        "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "s42_cell_guard": {
@@ -36537,18 +36527,18 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s42.text.008"
+          "since": "s42.text.008",
+          "turn": "s42.text.011"
         }
       ],
       "sources": [
-        "s42.text.008"
+        "s42.text.011"
       ]
     },
     "s42_patrol_chief": {
       "aliases": [
         "s42 patrol chief",
-        "Начальник пограничного патруля",
-        "s42_patrol_chief"
+        "Начальник пограничного патруля"
       ],
       "facts": [],
       "id": "s42_patrol_chief",
@@ -36563,14 +36553,14 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_patrol_chief.json",
-        "s42.text.010"
+        "recovery/cast/s42_patrol_chief.json"
       ]
     },
     "s42_patrol_escort": {
       "aliases": [
         "s42 patrol escort",
-        "Сопровождающий пограничный шиноби"
+        "Сопровождающий пограничный шиноби",
+        "s42_patrol_escort"
       ],
       "facts": [],
       "id": "s42_patrol_escort",
@@ -36580,17 +36570,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "Сопроводил Шики к мосту; представился освобождённым и начал опрос."
-        },
-        {
-          "state": "Сопроводил Шики к мосту; представился освобождённым и начал опрос."
+          "seen": "s42.text.011",
+          "state": "Принял семь пострадавших и сведения об их состоянии; записал имя Шики, обещал передать просьбу сначала звонить начальнику."
         }
       ],
       "sources": [
         "recovery/cast/s42_patrol_escort.json",
-        "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "s42_prisoner": {
@@ -36607,24 +36593,19 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "В сознании под мостом."
-        },
-        {
-          "state": "В сознании под мостом."
+          "seen": "s42.text.011",
+          "state": "Дыхание проверено, передан патрулю, уехал на пост."
         }
       ],
       "sources": [
         "recovery/cast/s42_prisoner.json",
-        "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "s42_warehouse_guard_1": {
       "aliases": [
         "s42 warehouse guard 1",
-        "Человек с лампой у ворот склада",
-        "s42_warehouse_guard_1"
+        "Человек с лампой у ворот склада"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_1",
@@ -36639,15 +36620,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_warehouse_guard_1.json",
-        "s42.text.010"
+        "recovery/cast/s42_warehouse_guard_1.json"
       ]
     },
     "s42_warehouse_guard_2": {
       "aliases": [
         "s42 warehouse guard 2",
-        "Второй человек у стены склада",
-        "s42_warehouse_guard_2"
+        "Второй человек у стены склада"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_2",
@@ -36662,8 +36641,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/s42_warehouse_guard_2.json",
-        "s42.text.010"
+        "recovery/cast/s42_warehouse_guard_2.json"
       ]
     },
     "sai": {
@@ -38998,17 +38976,17 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.010",
-          "state": "Встретил Шики под мостом; семь спасённых рядом, обратил внимание на футляр."
+          "seen": "s42.text.011",
+          "state": "Дождался отправки семерых спасённых; признал, что хорошо было обратиться к Шики. Разговор о мече отложен до дома."
         },
         {
-          "state": "Встретил Шики под мостом; семь спасённых рядом, обратил внимание на футляр."
+          "state": "Дождался отправки семерых спасённых; признал, что хорошо было обратиться к Шики. Разговор о мече отложен до дома."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
         "recovery/HOT.json",
-        "s42.text.010"
+        "s42.text.011"
       ]
     },
     "sumi": {
@@ -41677,12 +41655,12 @@
     },
     {
       "from": "s42_nuibari_candidate",
-      "source": "s42.text.008",
+      "source": "s42.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4248
+  "source_turns_indexed": 4249
 }

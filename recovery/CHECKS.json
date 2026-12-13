@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s42.text.010",
+ "cursor": "s42.text.011",
  "fold_errors": [],
  "checks": [
   {
@@ -9,14 +9,9 @@
    "text": "Запись хода: вся запись сверх сцены 4091 знаков (норма до 4000); крупнее всего: cast 917, scene 521, rolls 309."
   },
   {
-   "turn": "s42.text.010",
-   "kind": "will",
-   "text": "«Женщина из подвала» появляется уже 4 раз, а воли у него нет: задай d.cast.s42_captive_mother.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
-  },
-  {
-   "turn": "s42.text.010",
-   "kind": "will",
-   "text": "«Юноша из подвала» появляется уже 4 раз, а воли у него нет: задай d.cast.s42_captive_youth.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s42.text.011",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 5368 знаков (норма до 4000); крупнее всего: cast 1137, scene 502, things 174."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
