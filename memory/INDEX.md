@@ -6,11 +6,11 @@
 - места · `places/INDEX` (571) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (433)
+- tika —  · `npc/tika` · в сцене
 - Боруто Узумаки (Боруто) — Сын Наруто и Хинаты, внук Минато и Кушины; генин. · `npc/boruto` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi` · в сцене
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
-- tika —  · `npc/tika`
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Неизвестный тонкий пришелец — Бледный, светлые волосы, роговые образования, белая одежда,… · `npc/momoshiki`
 - Неизвестный крупный пришелец — Высокий, широкоплечий, бледный, белая одежда, рог, признаки… · `npc/kinshiki`
@@ -443,7 +443,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (283)
+## Вещи (284)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -479,6 +479,7 @@
 - `foreign_observation_case` · `items/foreign_observation_case`
 - `forest_signal_seal` · `items/forest_signal_seal`
 - `front_wagon_frame` · `items/front_wagon_frame`
+- `fuchigakure` · `items/fuchigakure`
 - `gaara_hiraishin_coin_s25` · `items/gaara_hiraishin_coin_s25`
 - `gaara_private_letter` · `items/gaara_private_letter`
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
