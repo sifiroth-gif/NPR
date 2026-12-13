@@ -678,6 +678,8 @@ def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
     body.check(hot, turn, delta)      # кровь идёт — кость состояния решает тело (body.py)
     if not ooc and isinstance(delta.get("scene"), dict):
         hot.setdefault("scene", {})["as_of"] = turn["id"]
+        # The played turn place is authoritative; scene patches need not repeat it.
+        hot["scene"]["place"] = cursor.get("place", turn["place"])
     if cursor.get("time"):
         hot.setdefault("scene", {})["time"] = cursor["time"]
     continuity_guard.apply_things(hot, delta, turn["id"], turn["at"])
