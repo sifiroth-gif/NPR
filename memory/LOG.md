@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.011: Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Гаара (`npc/gaara`)
 - s43.text.010: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Гаара (`npc/gaara`), Даруи (`npc/darui`)
 - s43.text.009: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), вещь `sumi_sword`, бой
 - s43.text.008: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), бой
@@ -59,4 +60,3 @@
 - s42.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`), вещь `s42_nuibari_candidate`, поправки игрока: 1
 - s42.text.013: Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s42.text.012: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_nuibari_candidate`, поправки игрока: 1
-- s42.text.011: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Освобождённый мужчина средних лет (`npc/s42_captive_injured`), Сопровождающий пограничный шиноби (`npc/s42_patrol_escort`), вещь `s42_nuibari_candidate`
