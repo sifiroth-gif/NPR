@@ -8,6 +8,11 @@ from rpg_engine import authorial, directives, dread, favor, preflight
 
 
 class AuthorialTest(unittest.TestCase):
+    def test_interactive_novel_starts_after_player_approval(self):
+        self.assertEqual(authorial.RULE, authorial.rule_for("s41.text.045"))
+        self.assertEqual(authorial.NOVEL_RULE, authorial.rule_for("s41.text.046"))
+        self.assertIn("сцена первична", authorial.rule_for("s42.text.001"))
+
     def test_revision_boundary_and_historical_seed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
