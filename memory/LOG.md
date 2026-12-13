@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.061: Мицуки (`npc/mitsuki`)
 - s41.text.060: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мицуки (`npc/mitsuki`)
 - s41.text.059: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.058: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
@@ -47,4 +48,3 @@
 - s41.text.004: Хаширама Сенджу (`npc/hashirama`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`), Минато Намикадзе (`npc/minato`), Боруто Узумаки (`npc/boruto`), Химавари Узумаки (`npc/himawari`), Сарада Учиха (`npc/sarada`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s41.text.003: Хаширама Сенджу (`npc/hashirama`)
 - s41.text.002: Хаширама Сенджу (`npc/hashirama`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Химавари Узумаки (`npc/himawari`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
-- s41.text.001: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)

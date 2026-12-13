@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.060",
+  "cursor": "s41.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -928,7 +928,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.060",
+          "seen": "s41.text.061",
           "state": "Тренировался с Мицуки; два теневых клона рассеяны, подошёл к знакомым."
         },
         {
@@ -937,8 +937,7 @@
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s41.text.060"
+        "recovery/HOT.json"
       ]
     },
     "captain_x": {
@@ -9782,7 +9781,7 @@
       "id": "mitsuki",
       "kind": "npc",
       "label": "Мицуки",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0028-04-12T19:32:00",
@@ -9790,13 +9789,6 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.013"
-        },
-        {
-          "at": "0028-04-12T19:35:00",
-          "excerpt": "дешь, а он сделает такое лицо, будто совершенно забыл тебе сообщить. — Вы сегодня разговаривали с отцом Мицуки? — *удивился Боруто*. — А можно у вас кое-что спросить? Он всегда был таким? — Каким? — *переспросила Сакура*. Боруто замялся. — Ну... Мицуки иногда ",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.014"
         },
         {
           "at": "0028-04-16T14:12:00",
@@ -9811,23 +9803,30 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.060"
+        },
+        {
+          "at": "0028-04-16T14:37:00",
+          "excerpt": "Ох, да. Хм… — *ответил Шики*. — Лет двадцать, — *задумчиво добавил Шики*. — Двадцать? — *переспросил Мицуки*. Боруто тем временем стянул с запястья повязку, испачканную землёй, и принялся отряхивать её. — У наших отцов, оказывается, все знакомые ещё с тех врем",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.061"
         }
       ],
       "projections": [
         {
           "role": "Сын Орочимару, генин Седьмой команды",
-          "seen": "s41.text.060",
-          "state": "Тренировался с Боруто, познакомился с Шики, спросил о знакомстве с Орочимару."
+          "seen": "s41.text.061",
+          "state": "Узнал от Шики примерную давность знакомства с Орочимару, заинтересовался его прошлым."
         },
         {
           "role": "Сын Орочимару, генин Седьмой команды",
-          "state": "Тренировался с Боруто, познакомился с Шики, спросил о знакомстве с Орочимару."
+          "state": "Узнал от Шики примерную давность знакомства с Орочимару, заинтересовался его прошлым."
         }
       ],
       "sources": [
         "recovery/cast/mitsuki.json",
         "recovery/HOT.json",
-        "s41.text.060"
+        "s41.text.061"
       ]
     },
     "miura_tomo": {
@@ -10101,8 +10100,7 @@
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -10143,7 +10141,7 @@
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s41.text.060",
+          "seen": "s41.text.061",
           "state": "Оставила пирожные в холодильнике Учиха с именной запиской, пришла с отцом и Сарадой на тренировку.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
@@ -10157,8 +10155,7 @@
       ],
       "sources": [
         "recovery/cast/mugami_yui.json",
-        "recovery/HOT.json",
-        "s41.text.060"
+        "recovery/HOT.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -10781,7 +10778,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 404,
+      "mention_count": 405,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -10789,13 +10786,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-04-12T19:32:00",
-          "excerpt": "ню почти ничего не рассказывает. Саске поднял глаза на Шики. Сакура заметила этот взгляд. — Мицуки — сын Орочимару, — *пояснила Сакура*. В соседнем конце стола Кисамэ негромко хмыкнул. — Вот уж действительно тесный мир, — *заметил Кисамэ*. — Ты ведь совсем нед",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.013"
         },
         {
           "at": "0028-04-12T19:35:00",
@@ -10810,6 +10800,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.060"
+        },
+        {
+          "at": "0028-04-16T14:37:00",
+          "excerpt": "Ну да, Боруто. Обычно так и бывает, — *заметила Сарада*. Мицуки улыбнулся, но к товарищам не повернулся. — Орочимару иногда показывает мне старые записи своих исследований. А фотографий у него почти нет. Мне даже трудно представить, как он жил раньше. Он произ",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.061"
         }
       ],
       "projections": [
@@ -27259,6 +27256,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s41.text.061",
         "s41.text.060"
       ]
     },
@@ -36296,7 +36294,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.060",
+          "seen": "s41.text.061",
           "state": "Привела Юи и Шики на площадку к своей команде."
         },
         {
@@ -36305,8 +36303,7 @@
       ],
       "sources": [
         "recovery/cast/sarada.json",
-        "recovery/HOT.json",
-        "s41.text.060"
+        "recovery/HOT.json"
       ]
     },
     "saske_uchikha": {
@@ -41090,5 +41087,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4200
+  "source_turns_indexed": 4201
 }
