@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.031: Боруто Узумаки (`npc/boruto`)
 - s43.text.030: Боруто Узумаки (`npc/boruto`), поправки игрока: 1
 - s43.text.029: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.028: Джуго (`npc/jugo`), Боруто Узумаки (`npc/boruto`), поправки игрока: 1
@@ -59,4 +60,3 @@
 - s42.text.034: Ами (`npc/s42_sword_student`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s42.text.033: Ами (`npc/s42_sword_student`)
 - s42.text.032: Ами (`npc/s42_sword_student`)
-- s42.text.031: Ами (`npc/s42_sword_student`), Инструктор школы мечников (`npc/s42_sword_instructor`), Суйгецу Ходзуки (`npc/suigetsu`), Тёдзюро (`npc/chojuro`)
