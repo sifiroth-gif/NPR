@@ -245,6 +245,7 @@
 - Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 3 ход(ов), s25–s25
 - Страна Рек, берег реки возле дома семьи Мугами · `places/strana-rek-bereg-reki-vozle-doma-semi-mugami` · 3 ход(ов), s29–s29
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
+- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 3 ход(ов), s43–s43
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
@@ -313,7 +314,6 @@
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
 - Страна Огня, западный пограничный пост на дороге из Страны Травы · `places/strana-ognya-zapadnyy-pogranichnyy-post-na-doroge-iz-strany-` · 2 ход(ов), s15–s15
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
-- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 2 ход(ов), s43–s43
 - Страна Рек, грузовое помещение склада · `places/strana-rek-gruzovoe-pomeshchenie-sklada` · 2 ход(ов), s42–s42
 - Страна Рек, каменный уступ у реки · `places/strana-rek-kamennyy-ustup-u-reki` · 2 ход(ов), s11–s11
 - Страна Рек, северное ущелье у убежища Акацуки · `places/strana-rek-severnoe-ushchele-u-ubezhishcha-akatsuki` · 2 ход(ов), s11–s11

@@ -1,40 +1,27 @@
 {
   "current_focus": [
-    "itachi",
-    "boruto",
-    "chojuro",
-    "darui",
-    "gaara",
-    "jugo",
     "karin",
-    "kisame",
-    "konan",
-    "kurotsuchi"
+    "mugami_riku",
+    "mugami_yui",
+    "place:1bdffd1e49ff95f0",
+    "fuchigakure",
+    "shiki_internal_diagnostics_s35",
+    "shiki_internal_medicine_books_s35"
   ],
-  "cursor": "s43.text.023",
+  "cursor": "s43.text.024",
   "focus_byte_limit": 6600,
-  "focus_bytes": 6433,
-  "index_entities": 1619,
-  "index_source_records": 4320,
-  "indexed_cursor": "s43.text.023",
+  "focus_bytes": 2808,
+  "index_entities": 1610,
+  "index_source_records": 4321,
+  "indexed_cursor": "s43.text.024",
   "kinds": {
     "canon": 1,
     "entity": 2,
-    "item": 66,
+    "item": 56,
     "npc": 406,
-    "place": 1144
+    "place": 1145
   },
-  "missing_critical": [
-    "naruto",
-    "orochimaru",
-    "ren",
-    "seina",
-    "suigetsu",
-    "takagi_ren",
-    "tika_shihoin",
-    "aki",
-    "nao"
-  ],
+  "missing_critical": [],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -44,7 +31,7 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "canon:s43.text.023:0",
+      "id": "canon:s43.text.024:0",
       "kind": "canon"
     },
     {
@@ -116,13 +103,13 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "gen_rescue_cocoon_s35",
+      "id": "fuchikage_hat",
       "kind": "item"
     },
     {
       "at_1": true,
       "at_5": true,
-      "id": "gengo_contract_s20",
+      "id": "gen_rescue_cocoon_s35",
       "kind": "item"
     },
     {
@@ -146,30 +133,6 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "hokage_genetic_sample_hashirama_s23",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "hokage_genetic_sample_hiruzen_s23",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "hokage_genetic_sample_minato_s23",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "hokage_genetic_sample_tobirama_s23",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "isane_lesson_letter_s32",
       "kind": "item"
     },
@@ -188,19 +151,43 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "itachi_old_medicine_case_s20",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
       "id": "itachi_rituximab_s20",
       "kind": "item"
     },
     {
       "at_1": true,
       "at_5": true,
-      "id": "itachi_treatment_protocol_s20",
+      "id": "izuhara_kasane",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "kumoi_forge_keys",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "market_chakra_paper_s37_062",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "market_kunai_s37_062",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "market_pouches_s37_062",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "market_seal_paper_s37_062",
       "kind": "item"
     },
     {
@@ -496,7 +483,7 @@
   "self_query_at_1": 75,
   "self_query_at_5": 75,
   "self_query_count": 75,
-  "status": "review_required",
+  "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }

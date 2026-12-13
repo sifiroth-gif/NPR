@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s43.text.023`
+# Карта мира NPR · на ходе `s43.text.024`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,35 +6,36 @@
 - места · `places/INDEX` (571) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (433)
-- Боруто Узумаки (Боруто) — Сын Наруто и Хинаты, внук Минато и Кушины; генин. · `npc/boruto` · в сцене
-- Гаара — Пятый Кадзекагэ, глава Суны; не генин. · `npc/gaara` · в сцене
-- Даруи — Пятый Райкагэ, глава Кумогакуре · `npc/darui` · в сцене
-- Джуго —  · `npc/jugo` · в сцене
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi` · в сцене
-- Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina` · в сцене
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
-- Конан — Волосы немного длиннее, тёмно-синяя одежда с высоким воротн… · `npc/konan` · в сцене
-- Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi` · в сцене
-- Мидзухара Аки (Мидзухара) — генин, напарница (на 1283, экзамен) · `npc/aki` · в сцене
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
-- Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao` · в сцене
-- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto` · в сцене
-- Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru` · в сцене
-- Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu` · в сцене
-- Такаги Рэн (Такаги) — Действующий глава Кусагакуре; ранее старший личной охраны главы. · `npc/takagi_ren` · в сцене
-- Тика Сихоин (Тика, Сихоин) — Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в чел… · `npc/tika_shihoin` · в сцене
-- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro` · в сцене
-- Хаясэ Рэн — генин, напарник (на 1283, экзамен) · `npc/ren` · в сцене
-- tika —  · `npc/tika`
-- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
+- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku` · в сцене
+- Мугами Юи — Старшая дочь · `npc/mugami_yui` · в сцене
+- Боруто Узумаки (Боруто) — Сын Наруто и Хинаты, внук Минато и Кушины; генин. · `npc/boruto`
 - Неизвестный тонкий пришелец — Бледный, светлые волосы, роговые образования, белая одежда,… · `npc/momoshiki`
+- tika —  · `npc/tika`
+- Гаара — Пятый Кадзекагэ, глава Суны; не генин. · `npc/gaara`
+- Даруи — Пятый Райкагэ, глава Кумогакуре · `npc/darui`
+- Джуго —  · `npc/jugo`
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
+- Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
+- Конан — Волосы немного длиннее, тёмно-синяя одежда с высоким воротн… · `npc/konan`
+- Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
+- Мидзухара Аки (Мидзухара) — генин, напарница (на 1283, экзамен) · `npc/aki`
+- Мугами Нао — Мать Шики, специалист по лечебным растениям и уходу; работает у Кирисавы · `npc/nao`
+- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
+- Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru`
+- Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu`
+- Такаги Рэн (Такаги) — Действующий глава Кусагакуре; ранее старший личной охраны главы. · `npc/takagi_ren`
+- Тика Сихоин (Тика, Сихоин) — Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в чел… · `npc/tika_shihoin`
+- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro`
+- Хаясэ Рэн — генин, напарник (на 1283, экзамен) · `npc/ren`
+- Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Неизвестный крупный пришелец — Высокий, широкоплечий, бледный, белая одежда, рог, признаки… · `npc/kinshiki`
 - Шикамару Нара (Шикамару, Нара) — генин, участник (на 1283, экзамен) · `npc/shikamaru`
 - Химавари Узумаки (Химавари) — Дочь Наруто и Хинаты, внучка Минато и Кушины. · `npc/himawari`
 - Хината Хьюга (Хината, Хьюга) — генин, участница (на 1283, экзамен) · `npc/hinata`
 - Сарада Учиха (Сарада) — Дочь Саске и Сакуры, племянница Итачи; расспрашивает родителей об их знакомстве… · `npc/sarada`
 - Шикадай Нара (Шикадай) — Генин Конохи, сын Шикамару и Темари · `npc/shikadai_s42`
-- Мугами Юи — Старшая дочь · `npc/mugami_yui`
 - Даймё Страны Рек — Даймё Страны Рек · `npc/rivers_daimyo_s42`
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
 - Ами (Темноволосая ученица школы мечников) —  · `npc/s42_sword_student`
@@ -49,7 +50,6 @@
 - Человек с лампой у ворот склада —  · `npc/s42_warehouse_guard_1`
 - Распорядитель склада —  · `npc/s42_foreman`
 - Охранник двери подвала —  · `npc/s42_cell_guard`
-- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
 - mugami_karin —  · `npc/mugami_karin`
 - Белая Змея / Хакудзя-сэннин (Белая Змея, Белая) — Огромная белая змея с древней потрескавшейся местами почти … · `npc/white_snake_sage`
 - Коюки (Молодая змея, Молодая посланница) — Белая жемчужная чешуя, около 4,5 м длиной, туловище в наибо… · `npc/western_nest_young_courier`
@@ -443,7 +443,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (285)
+## Вещи (286)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -481,6 +481,7 @@
 - `front_wagon_frame` · `items/front_wagon_frame`
 - `fuchigakure` · `items/fuchigakure`
 - `fuchikage_haori` · `items/fuchikage_haori`
+- `fuchikage_hat` · `items/fuchikage_hat`
 - `gaara_hiraishin_coin_s25` · `items/gaara_hiraishin_coin_s25`
 - `gaara_private_letter` · `items/gaara_private_letter`
 - `gamamaru_nemera_dream_scroll` · `items/gamamaru_nemera_dream_scroll`
