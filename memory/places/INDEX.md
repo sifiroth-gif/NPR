@@ -350,6 +350,7 @@
 - Конохагакуре, дом Наруто · `places/konokhagakure-dom-naruto` · 1 ход(ов), s15–s15
 - Конохагакуре, Двор пострадавшей гостиницы · `places/konokhagakure-dvor-postradavshey-gostinitsy` · 1 ход(ов), s01–s01
 - Конохагакуре, Горящая гостиница · `places/konokhagakure-goryashchaya-gostinitsa` · 1 ход(ов), s01–s01
+- Конохагакуре, крыльцо дома Учиха · `places/konokhagakure-kryltso-doma-uchikha` · 1 ход(ов), s41–s41
 - Конохагакуре, Медицинский учебный полигон · `places/konokhagakure-meditsinskiy-uchebnyy-poligon` · 1 ход(ов), s01–s01
 - Конохагакуре, площадь близ главных ворот · `places/konokhagakure-ploshchad-bliz-glavnykh-vorot` · 1 ход(ов), s41–s41
 - Конохагакурэ, резиденция Шестого Хокагэ · `places/konokhagakure-rezidentsiya-shestogo-khokage` · 1 ход(ов), s28–s28
