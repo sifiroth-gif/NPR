@@ -441,6 +441,7 @@
 - Рьючидо, Галерея переменчивого камня (второе испытание) · `places/ryuchido-galereya-peremenchivogo-kamnya-vtoroe-ispytanie` · 1 ход(ов), s10–s10
 - Рьючидо, каменная галерея · `places/ryuchido-kamennaya-galereya` · 1 ход(ов), s10–s10
 - Рьючидо, обитель Хакудзя-сэннин · `places/ryuchido-obitel-khakudzya-sennin` · 1 ход(ов), s20–s20
+- Рьючидо, общая галерея у новой метки Хирайшина · `places/ryuchido-obshchaya-galereya-u-novoy-metki-khirayshina` · 1 ход(ов), s41–s41
 - Рьючидо, площадка за западной галереей · `places/ryuchido-ploshchadka-za-zapadnoy-galereey` · 1 ход(ов), s20–s20
 - Рьючидо, подвижная каменная галерея · `places/ryuchido-podvizhnaya-kamennaya-galereya` · 1 ход(ов), s10–s10
 - Рьючидо, внешние врата и порог зала первого испытания · `places/ryuchido-vneshnie-vrata-i-porog-zala-pervogo-ispytaniya` · 1 ход(ов), s10–s10

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.093",
+  "cursor": "s41.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7329,13 +7329,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.093",
-          "state": "Осталась у Манды практиковать отдельные древние сопряжения."
+          "seen": "s41.text.094",
+          "state": "Решила посетить колонию у старого убежища, идёт с Сирамэ; в дальнейшем хочет навестить семью Шики."
+        },
+        {
+          "state": "Решила посетить колонию у старого убежища, идёт с Сирамэ; в дальнейшем хочет навестить семью Шики."
         }
       ],
       "sources": [
         "recovery/cast/koyuki.json",
-        "s41.text.093"
+        "recovery/HOT.json",
+        "s41.text.094"
       ]
     },
     "kumoi_entetsu": {
@@ -10032,6 +10036,28 @@
       ],
       "sources": [
         "s28.text.032"
+      ]
+    },
+    "mugami_karin": {
+      "aliases": [
+        "mugami karin",
+        "mugami_karin"
+      ],
+      "facts": [],
+      "id": "mugami_karin",
+      "kind": "npc",
+      "label": "mugami_karin",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s41.text.094",
+          "state": "Дома готовится к семейному ужину, написала Шики, спрашивает о времени возвращения."
+        }
+      ],
+      "sources": [
+        "recovery/cast/mugami_karin.json",
+        "s41.text.094"
       ]
     },
     "mugami_riku": {
@@ -17232,6 +17258,23 @@
       "projections": [],
       "sources": [
         "s05.text.013"
+      ]
+    },
+    "place:454e655fadbd18e8": {
+      "aliases": [
+        "place:454e655fadbd18e8",
+        "Рьючидо, общая галерея у новой метки Хирайшина",
+        "общая галерея у новой метки Хирайшина"
+      ],
+      "facts": [],
+      "id": "place:454e655fadbd18e8",
+      "kind": "place",
+      "label": "Рьючидо, общая галерея у новой метки Хирайшина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s41.text.094"
       ]
     },
     "place:455132e0c8853caa": {
@@ -31944,7 +31987,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s41.text.093",
         "s10.text.055",
         "s10.text.061",
         "s10.text.066",
@@ -31963,7 +32005,8 @@
         "s29.text.037",
         "s29.text.038",
         "s29.text.039",
-        "s29.text.040"
+        "s29.text.040",
+        "s41.text.093"
       ]
     },
     "place:e5275c9b76ec42da": {
@@ -37707,7 +37750,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 395,
+      "mention_count": 396,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -37715,13 +37758,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0028-04-16T17:57:00",
-          "excerpt": "овался тут. Я думал, он будет с жабами, — *сказал Шики*. — В нашем старом убежище, Шики, — *поправила Сирамэ*. — Я говорю о тех временах, когда мы ещё жили вместе с Итачи. Наставником Джуго был Фукасаку. Помнишь, он приходил к нам, а потом принёс свиток догово",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.091"
         },
         {
           "at": "0028-04-16T18:02:00",
@@ -37736,6 +37772,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.093"
+        },
+        {
+          "at": "0028-04-16T18:34:00",
+          "excerpt": "к нему*. — Теперь тебе для этого даже не нужно никого призывать. Из галереи донёсся шум осыпавшихся камней. Сирамэ повернула голову. Коюки появилась в проходе с таким трудом, что пришлось остановиться на пороге святилища и переместить несколько колец своего те",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.094"
         }
       ],
       "projections": [
@@ -38162,7 +38205,7 @@
       "id": "sirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 395,
+      "mention_count": 396,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -38170,13 +38213,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0028-04-16T17:57:00",
-          "excerpt": "овался тут. Я думал, он будет с жабами, — *сказал Шики*. — В нашем старом убежище, Шики, — *поправила Сирамэ*. — Я говорю о тех временах, когда мы ещё жили вместе с Итачи. Наставником Джуго был Фукасаку. Помнишь, он приходил к нам, а потом принёс свиток догово",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.091"
         },
         {
           "at": "0028-04-16T18:02:00",
@@ -38191,21 +38227,28 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.093"
+        },
+        {
+          "at": "0028-04-16T18:34:00",
+          "excerpt": "к нему*. — Теперь тебе для этого даже не нужно никого призывать. Из галереи донёсся шум осыпавшихся камней. Сирамэ повернула голову. Коюки появилась в проходе с таким трудом, что пришлось остановиться на пороге святилища и переместить несколько колец своего те",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.094"
         }
       ],
       "projections": [
         {
-          "seen": "s41.text.093",
-          "state": "Сопроводила Шики обратно к Хакудзя; услышала её рассказ о личном визите на Мьёбоку."
+          "seen": "s41.text.094",
+          "state": "Ведёт Коюки к наружному подходу старого убежища."
         },
         {
-          "state": "Сопроводила Шики обратно к Хакудзя; услышала её рассказ о личном визите на Мьёбоку."
+          "state": "Ведёт Коюки к наружному подходу старого убежища."
         }
       ],
       "sources": [
         "recovery/cast/sirame.json",
         "recovery/HOT.json",
-        "s41.text.093"
+        "s41.text.094"
       ]
     },
     "sluice_hidden_watcher": {
@@ -40367,7 +40410,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 427,
+      "mention_count": 428,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -40375,13 +40418,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0028-04-16T17:57:00",
-          "excerpt": "е с Итачи. Наставником Джуго был Фукасаку. Помнишь, он приходил к нам, а потом принёс свиток договора? Коюки вытянула шею, устраивая голову на гладком выступе скалы. — Я иногда лежала возле Джуго, пока он занимался, — *пояснила Коюки*. — Но учить его я бы тогд",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.091"
         },
         {
           "at": "0028-04-16T18:02:00",
@@ -40396,6 +40432,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.093"
+        },
+        {
+          "at": "0028-04-16T18:34:00",
+          "excerpt": "я этого даже не нужно никого призывать. Из галереи донёсся шум осыпавшихся камней. Сирамэ повернула голову. Коюки появилась в проходе с таким трудом, что пришлось остановиться на пороге святилища и переместить несколько колец своего тела, прежде чем удалось ос",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.094"
         }
       ],
       "projections": [
@@ -40423,17 +40466,13 @@
       "projections": [
         {
           "body": "s14.text.047: кратковременное локальное поражение слизистой у основания клыков кровью Шики после укуса; направленное лечение прекратило поражение, цвет ткани восстановлен, боль исчезла по её словам. Некроза или системного поражения не установлено.",
-          "seen": "s41.text.093",
-          "state": "Рассказала Шики о состоявшемся личном визите к Фукасаку и Шиме на Мьёбоку, благодарна за возобновление знакомства."
-        },
-        {
-          "state": "Рассказала Шики о состоявшемся личном визите к Фукасаку и Шиме на Мьёбоку, благодарна за возобновление знакомства."
+          "seen": "s41.text.094",
+          "state": "Попрощалась с Шики, занята молодыми змеями; хочет в будущем лично пригласить Фукасаку и Шиму."
         }
       ],
       "sources": [
         "recovery/cast/white_snake_sage.json",
-        "recovery/HOT.json",
-        "s41.text.093"
+        "s41.text.094"
       ]
     },
     "willow_observer": {
@@ -41327,5 +41366,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4233
+  "source_turns_indexed": 4234
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.094: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), koyuki (`npc/koyuki`), sirame (`npc/sirame`), mugami_karin (`npc/mugami_karin`)
 - s41.text.093: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), sirame (`npc/sirame`), koyuki (`npc/koyuki`)
 - s41.text.092: Манда (`npc/manda`), koyuki (`npc/koyuki`)
 - s41.text.091: sirame (`npc/sirame`), Манда (`npc/manda`), koyuki (`npc/koyuki`)
@@ -47,4 +48,3 @@
 - s41.text.042: бой
 - s41.text.036: Катасукэ Тоно (`npc/katasuke_tono`), Сай (`npc/sai`)
 - s41.text.035: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета, бой
-- s41.text.034: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
