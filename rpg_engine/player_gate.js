@@ -3,7 +3,7 @@
   if(!turn||typeof turn.player!=="string")return {ok:false,errors:["Нет исходной заявки"]};
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
-  const source=turn.player,raw=turn.gm,errors=[],units=[];
+  const source=turn.player.replace(/^[ \t\r\n]*(?:(?:мастеру|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*/i,""),raw=turn.gm,errors=[],units=[];
   const sceneDelegation=/^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$/i.test(source.trim());
   // Exclude non-narrative UI, fenced code and hidden/checklist material.
   // Preserve offsets so evidence must be literal visible text.

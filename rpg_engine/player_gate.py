@@ -49,7 +49,13 @@ def words(s):
     return WORD.findall(s.lower().replace("ё", "е"))
 
 
+def _game_source(source):
+    # Strip an explicit leading OOC-to-game boundary; retain original turn.player.
+    return re.sub(r"^[ \t\r\n]*(?:(?:мастеру|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*", "", source, count=1, flags=re.I)
+
+
 def units(source):
+    source = _game_source(source)
     result = []
     def add(raw, kind):
         s = raw.strip()
@@ -170,7 +176,7 @@ def inspect(turn):
     raw = turn.get("gm")
     if not isinstance(raw, str) or not raw.strip():
         return {"ok": False, "errors": ["Пустая сцена"]}
-    source = turn["player"]
+    source = _game_source(turn["player"])
     gm = UI.sub(_mask, re.sub(r"\x60{3}[\s\S]*?\x60{3}", _mask, raw))
     scene_delegation = bool(SCENE_DELEGATION.fullmatch(source.strip()))
     parts = [] if scene_delegation else units(source)

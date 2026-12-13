@@ -1248,5 +1248,47 @@
       }
     },
     "ok": false
+  },
+  {
+    "name": "semantic mixed OOC and explicit game speech",
+    "turn": {
+      "id": "s42.text.013",
+      "player": "Мастеру: Ремарки внутри реплик.\nПо игре: Ты понимаешь последствия?",
+      "gm": "— Ты понимаешь, — *Шики задержал ладонь на футляре*. — Какие будут последствия?",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Смысл сохранён."
+        },
+        "units": [
+          {
+            "source": "Ты понимаешь последствия?",
+            "evidence": "— Ты понимаешь, — *Шики задержал ладонь на футляре*. — Какие будут последствия?",
+            "meaning": "Вопрос о последствиях."
+          }
+        ]
+      }
+    },
+    "ok": true
+  },
+  {
+    "name": "semantic mixed OOC missing game speech",
+    "turn": {
+      "id": "s42.text.013",
+      "player": "Мастеру: Ремарки внутри реплик.\nПо игре: Ты понимаешь последствия?",
+      "gm": "Суйгецу молчал.",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Смысл сохранён."
+        },
+        "units": []
+      }
+    },
+    "ok": false
   }
 ]
