@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.079: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
 - s41.text.078: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s41.text.077: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Нао (`npc/nao`), Сарада Учиха (`npc/sarada`)
 - s41.text.076: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`)
@@ -47,4 +48,3 @@
 - s41.text.022: Катасукэ Тоно (`npc/katasuke_tono`), Мугами Нао (`npc/nao`)
 - s41.text.021: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Обито Учиха (`npc/obito_uchikha`), Тика Сихоин (`npc/tika_shihoin`), Энтэцу Кумои (`npc/kumoi_entetsu`), Кэйго Сибата (`npc/keigo_shibata`), Аяно Сибата (`npc/ayano_shibata`), Катасукэ Тоно (`npc/katasuke_tono`), план сюжета, бой
 - s41.text.020: Мугами Карин (`npc/karin`), поправки игрока: 1
-- s41.text.019: Мугами Карин (`npc/karin`)
