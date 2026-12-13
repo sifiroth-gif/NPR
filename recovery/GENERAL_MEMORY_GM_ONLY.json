@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.053",
+  "cursor": "s42.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,17 +943,17 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.053",
-          "state": "Признал, что хотел выиграть и следил за реакцией отца; болезненно воспринимает внимание, полученное только при нарушении."
+          "seen": "s42.text.054",
+          "state": "Назвал личное желание побыть с отцом после экзамена; осознал, что победа не была обязательна. Сарада ждёт его на своём поединке; спросил Шики о его отце."
         },
         {
-          "state": "Признал, что хотел выиграть и следил за реакцией отца; болезненно воспринимает внимание, полученное только при нарушении."
+          "state": "Назвал личное желание побыть с отцом после экзамена; осознал, что победа не была обязательна. Сарада ждёт его на своём поединке; спросил Шики о его отце."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s42.text.053"
+        "s42.text.054"
       ]
     },
     "captain_x": {
@@ -9735,7 +9735,7 @@
       "id": "mitsuki",
       "kind": "npc",
       "label": "Мицуки",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0028-04-12T19:32:00",
@@ -9743,13 +9743,6 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.013"
-        },
-        {
-          "at": "0028-04-16T17:50:00",
-          "excerpt": "· 17:47–17:50</caption> *Рьючидо. Логово Манды.* — И я рад. У вас, смотрю, больше людей становится. Мицуки заключил контракт, — *сказал Шики*. — Сын Орочимару? — *отозвалась Сирамэ*. — Да, о нём я слышала. Манда повернул голову к ней. — Ещё один Орочимару, — *",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.089"
         },
         {
           "at": "0028-04-16T17:54:00",
@@ -9764,6 +9757,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.091"
+        },
+        {
+          "at": "0028-04-20T11:17:00",
+          "excerpt": "Она увидела Боруто и направилась к нему так решительно, что мальчик поспешно выпрямился. — Ты почему не отвечаешь? Мицуки тебя ищет. Мы вообще-то собирались вместе смотреть остальные бои. — Не хочу я смотреть. Сарада остановилась. — А я хотела, чтобы ты увидел",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.054"
         }
       ],
       "projections": [
@@ -12760,9 +12760,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.053",
+        "s42.text.054",
         "s42.text.051",
-        "s42.text.052"
+        "s42.text.052",
+        "s42.text.053"
       ]
     },
     "place:12f1e761b58d3e35": {
@@ -37128,12 +37129,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.077",
-          "state": "Попрощалась с Шики и Юи у своего дома."
+          "seen": "s42.text.054",
+          "state": "Нашла Боруто в проходе, сообщила, что Мицуки его ищет; ждёт Боруто на своём поединке около 11:37, ушла готовиться."
         }
       ],
       "sources": [
-        "recovery/cast/sarada.json"
+        "recovery/cast/sarada.json",
+        "s42.text.054"
       ]
     },
     "saske_uchikha": {
@@ -37724,8 +37726,7 @@
     "shikadai_s42": {
       "aliases": [
         "shikadai s42",
-        "Шикадай Нара",
-        "shikadai_s42"
+        "Шикадай Нара"
       ],
       "facts": [],
       "id": "shikadai_s42",
@@ -37750,8 +37751,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shikadai_s42.json",
-        "s42.text.053"
+        "recovery/cast/shikadai_s42.json"
       ]
     },
     "shikamaru": {
@@ -42009,5 +42009,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4291
+  "source_turns_indexed": 4292
 }
