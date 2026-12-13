@@ -82,10 +82,10 @@
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
+- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 12 ход(ов), s41–s41
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
-- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 11 ход(ов), s41–s41
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
 - Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 11 ход(ов), s22–s22

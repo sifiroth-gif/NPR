@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.070",
+  "cursor": "s41.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -928,7 +928,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.070",
+          "seen": "s41.text.071",
           "state": "Отрабатывает направление потока Ветра с Мицуки."
         },
         {
@@ -937,8 +937,7 @@
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s41.text.070"
+        "recovery/HOT.json"
       ]
     },
     "captain_x": {
@@ -9782,7 +9781,7 @@
       "id": "mitsuki",
       "kind": "npc",
       "label": "Мицуки",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0028-04-12T19:32:00",
@@ -9790,13 +9789,6 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.013"
-        },
-        {
-          "at": "0028-04-16T14:48:00",
-          "excerpt": "> *Конохагакуре. Тренировочная площадка за академией.* — Да, встречал, — *ответил Шики*. — Вот как… Мицуки сел на нижнюю перекладину ограждения. Он положил ладони на колени и некоторое время смотрел на них. — Орочимару говорит, что мне ещё рано пользоваться эт",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.068"
         },
         {
           "at": "0028-04-16T14:53:00",
@@ -9811,12 +9803,19 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.070"
+        },
+        {
+          "at": "0028-04-16T15:27:00",
+          "excerpt": "нёсся смех Боруто. Сарада пыталась объяснить ему, почему нельзя всякий раз рассчитывать на один и тот же приём, а Мицуки с интересом следил за их спором. Юи посмотрела в их сторону. — А ещё я хотела бы когда-нибудь потренироваться с ними по-настоящему. Чтобы С",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.071"
         }
       ],
       "projections": [
         {
           "role": "Сын Орочимару, генин Седьмой команды",
-          "seen": "s41.text.070",
+          "seen": "s41.text.071",
           "state": "Помогает Боруто отрабатывать направление потока Ветра."
         },
         {
@@ -9826,8 +9825,7 @@
       ],
       "sources": [
         "recovery/cast/mitsuki.json",
-        "recovery/HOT.json",
-        "s41.text.070"
+        "recovery/HOT.json"
       ]
     },
     "miura_tomo": {
@@ -10143,22 +10141,22 @@
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s41.text.070",
-          "state": "После учебных упражнений умеренно устала, без травм; попросила отца иногда заниматься с ней дома. Не удовлетворена только оценками академии.",
+          "seen": "s41.text.071",
+          "state": "Хочет изучать основы тайдзюцу с отцом и в перспективе его медицинский стиль; осознаёт недостаток знаний и контроля чакры.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         },
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "state": "После учебных упражнений умеренно устала, без травм; попросила отца иногда заниматься с ней дома. Не удовлетворена только оценками академии.",
+          "state": "Хочет изучать основы тайдзюцу с отцом и в перспективе его медицинский стиль; осознаёт недостаток знаний и контроля чакры.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         }
       ],
       "sources": [
         "recovery/cast/mugami_yui.json",
         "recovery/HOT.json",
-        "s41.text.070"
+        "s41.text.071"
       ]
     },
     "naemnik_u_shakhty": {
@@ -27259,7 +27257,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s41.text.070",
+        "s41.text.071",
         "s41.text.060",
         "s41.text.061",
         "s41.text.062",
@@ -27269,7 +27267,8 @@
         "s41.text.066",
         "s41.text.067",
         "s41.text.068",
-        "s41.text.069"
+        "s41.text.069",
+        "s41.text.070"
       ]
     },
     "place:af332a14e005d159": {
@@ -36306,7 +36305,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.070",
+          "seen": "s41.text.071",
           "state": "Позанималась с Юи в согласованном темпе, завершила упражнение при усталости подруги; возвращается к команде."
         },
         {
@@ -36315,8 +36314,7 @@
       ],
       "sources": [
         "recovery/cast/sarada.json",
-        "recovery/HOT.json",
-        "s41.text.070"
+        "recovery/HOT.json"
       ]
     },
     "saske_uchikha": {
@@ -41100,5 +41098,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4210
+  "source_turns_indexed": 4211
 }
