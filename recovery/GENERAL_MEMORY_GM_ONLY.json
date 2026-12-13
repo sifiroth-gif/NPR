@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.008",
+  "cursor": "s42.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -934,6 +934,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s42.text.009:0": {
+      "aliases": [
+        "canon:s42.text.009:0",
+        "OOC поправка s42.text.009: повтор имени Рэн в s42.text.008 — ошибка ведущего. Реплика женщины подразумевает ранее спасённого мужчину без имени, не персонажа Рэна из прежней истории"
+      ],
+      "facts": [],
+      "id": "canon:s42.text.009:0",
+      "kind": "canon",
+      "label": "OOC поправка s42.text.009: повтор имени Рэн в s42.text.008 — ошибка ведущего. Реплика женщины подразумевает ранее спасённого мужчину без имени, не персонажа Рэна из прежней истории",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.009"
       ]
     },
     "captain_x": {
@@ -27516,6 +27532,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s42.text.009",
         "s42.text.004",
         "s42.text.005",
         "s42.text.006"
@@ -34037,8 +34054,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.008",
-        "s42.text.007"
+        "s42.text.007",
+        "s42.text.008"
       ]
     },
     "place:fa01db8a6e77b0e0": {
@@ -36419,8 +36436,7 @@
     "s42_cell_guard": {
       "aliases": [
         "s42 cell guard",
-        "Охранник двери подвала",
-        "s42_cell_guard"
+        "Охранник двери подвала"
       ],
       "facts": [],
       "id": "s42_cell_guard",
@@ -36432,15 +36448,10 @@
         {
           "seen": "s42.text.008",
           "state": "Положил ключи на стол и отошёл от Шики."
-        },
-        {
-          "state": "Положил ключи на стол и отошёл от Шики."
         }
       ],
       "sources": [
-        "recovery/cast/s42_cell_guard.json",
-        "recovery/HOT.json",
-        "s42.text.008"
+        "recovery/cast/s42_cell_guard.json"
       ]
     },
     "s42_foreman": {
@@ -36457,17 +36468,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.008",
-          "state": "Опустился на пол, подавлен аурой, патруль вызван."
+          "seen": "s42.text.009",
+          "state": "Подтвердил вызов патруля, незаконное удержание и уход пленников."
         },
         {
-          "state": "Опустился на пол, подавлен аурой, патруль вызван."
+          "state": "Подтвердил вызов патруля, незаконное удержание и уход пленников."
         }
       ],
       "sources": [
         "recovery/cast/s42_foreman.json",
         "recovery/HOT.json",
-        "s42.text.008"
+        "s42.text.009"
       ]
     },
     "s42_nuibari_candidate": {
@@ -36499,10 +36510,37 @@
         "s42.text.008"
       ]
     },
+    "s42_patrol_chief": {
+      "aliases": [
+        "s42 patrol chief",
+        "Начальник пограничного патруля"
+      ],
+      "facts": [],
+      "id": "s42_patrol_chief",
+      "kind": "npc",
+      "label": "Начальник пограничного патруля",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.009",
+          "state": "Прибыл с тремя шиноби, направил медика к лежащим охранникам и одного шиноби внутрь; спрашивает о местонахождении освобождённых."
+        },
+        {
+          "state": "Прибыл с тремя шиноби, направил медика к лежащим охранникам и одного шиноби внутрь; спрашивает о местонахождении освобождённых."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_patrol_chief.json",
+        "recovery/HOT.json",
+        "s42.text.009"
+      ]
+    },
     "s42_prisoner": {
       "aliases": [
         "s42 prisoner",
-        "Спасённый пленник"
+        "Спасённый пленник",
+        "s42_prisoner"
       ],
       "facts": [],
       "id": "s42_prisoner",
@@ -36512,18 +36550,20 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.002",
-          "state": "Сознание восстановилось, дыхание регулярное, сохраняются слабость и осиплость. Сообщил о запертой снаружи двери и словах о вечернем вывозе."
+          "seen": "s42.text.009",
+          "state": "Под мостом с Суйгецу; имя не установлено."
         }
       ],
       "sources": [
-        "recovery/cast/s42_prisoner.json"
+        "recovery/cast/s42_prisoner.json",
+        "s42.text.009"
       ]
     },
     "s42_warehouse_guard_1": {
       "aliases": [
         "s42 warehouse guard 1",
-        "Человек с лампой у ворот склада"
+        "Человек с лампой у ворот склада",
+        "s42_warehouse_guard_1"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_1",
@@ -36533,22 +36573,24 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.008",
-          "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
+          "seen": "s42.text.009",
+          "state": "Лежит у ворот, патрульный медик приступает к осмотру."
         },
         {
-          "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
+          "state": "Лежит у ворот, патрульный медик приступает к осмотру."
         }
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_1.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s42.text.009"
       ]
     },
     "s42_warehouse_guard_2": {
       "aliases": [
         "s42 warehouse guard 2",
-        "Второй человек у стены склада"
+        "Второй человек у стены склада",
+        "s42_warehouse_guard_2"
       ],
       "facts": [],
       "id": "s42_warehouse_guard_2",
@@ -36558,16 +36600,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.008",
-          "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
+          "seen": "s42.text.009",
+          "state": "Лежит у ворот, патрульный медик приступает к осмотру."
         },
         {
-          "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
+          "state": "Лежит у ворот, патрульный медик приступает к осмотру."
         }
       ],
       "sources": [
         "recovery/cast/s42_warehouse_guard_2.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s42.text.009"
       ]
     },
     "sai": {
@@ -38902,12 +38945,13 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.002",
-          "state": "Остался под мостом с пострадавшим, намерен предупредить Шики при обнаружении вывоза. Сообщил о личной цели собрать мечи, не по поручению Кири."
+          "seen": "s42.text.009",
+          "state": "Под мостом встретил шестерых освобождённых; с ним ранее спасённый пострадавший."
         }
       ],
       "sources": [
-        "recovery/cast/suigetsu.json"
+        "recovery/cast/suigetsu.json",
+        "s42.text.009"
       ]
     },
     "sumi": {
@@ -41583,5 +41627,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4246
+  "source_turns_indexed": 4247
 }
