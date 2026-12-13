@@ -150,6 +150,7 @@
 - Рьючидо, галерея последней линьки · `places/ryuchido-galereya-posledney-linki` · 6 ход(ов), s14–s14
 - Страна Огня, старая лесная дорога к центральным провинциям · `places/strana-ognya-staraya-lesnaya-doroga-k-tsentralnym-provintsiy` · 6 ход(ов), s15–s15
 - Страна Рек, каменный уступ над рекой · `places/strana-rek-kamennyy-ustup-nad-rekoy` · 6 ход(ов), s11–s12
+- Страна Рек, старое подземное убежище · `places/strana-rek-staroe-podzemnoe-ubezhishche` · 6 ход(ов), s41–s41
 - Страна Травы, восточный торговый тракт к Стране Огня · `places/strana-travy-vostochnyy-torgovyy-trakt-k-strane-ognya` · 6 ход(ов), s15–s15
 - Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 6 ход(ов), s25–s25
 - Южная граница Страны Дождя, сухое возвышение у реки · `places/yuzhnaya-granitsa-strany-dozhdya-sukhoe-vozvyshenie-u-reki` · 6 ход(ов), s17–s17
@@ -172,7 +173,6 @@
 - Страна Огня, северная дорога у старой лесопилки · `places/strana-ognya-severnaya-doroga-u-staroy-lesopilki` · 5 ход(ов), s41–s41
 - Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 5 ход(ов), s41–s41
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
-- Страна Рек, старое подземное убежище · `places/strana-rek-staroe-podzemnoe-ubezhishche` · 5 ход(ов), s41–s41
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24
 - Страна Травы, главные ворота Кусагакуре · `places/strana-travy-glavnye-vorota-kusagakure` · 5 ход(ов), s37–s39
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
