@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.053: Боруто Узумаки (`npc/boruto`), Шикадай Нара (`npc/shikadai_s42`)
+- s42.text.052: Боруто Узумаки (`npc/boruto`)
 - s42.text.051: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикадай Нара (`npc/shikadai_s42`), бой
 - s42.text.050: Боруто Узумаки (`npc/boruto`), Шикамару Нара (`npc/shikamaru`), Мугами Юи (`npc/mugami_yui`)
 - s42.text.049: Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`)
@@ -59,5 +61,3 @@
 - s41.text.094: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), koyuki (`npc/koyuki`), sirame (`npc/sirame`), mugami_karin (`npc/mugami_karin`)
 - s41.text.093: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), sirame (`npc/sirame`), koyuki (`npc/koyuki`)
 - s41.text.092: Манда (`npc/manda`), koyuki (`npc/koyuki`)
-- s41.text.091: sirame (`npc/sirame`), Манда (`npc/manda`), koyuki (`npc/koyuki`)
-- s41.text.090: Манда (`npc/manda`), sirame (`npc/sirame`), koyuki (`npc/koyuki`)
