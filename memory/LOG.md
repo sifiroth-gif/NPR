@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.083: Тёмная змея (`npc/refuge_dark_snake_1287`), Молодая бурая змея (`npc/refuge_young_snake_1305`), поправки игрока: 1
 - s41.text.082: Молодая бурая змея (`npc/refuge_young_snake_1305`), Тёмная змея (`npc/refuge_dark_snake_1287`)
 - s41.text.081: Молодая бурая змея (`npc/refuge_young_snake_1305`)
 - s41.text.080: Мугами Карин (`npc/karin`), Молодая бурая змея (`npc/refuge_young_snake_1305`)
@@ -47,4 +48,3 @@
 - s41.text.026: Мугами Юи (`npc/mugami_yui`)
 - s41.text.025: Мугами Юи (`npc/mugami_yui`)
 - s41.text.024: Мугами Юи (`npc/mugami_yui`), Мугами Нао (`npc/nao`), план сюжета
-- s41.text.023: Катасукэ Тоно (`npc/katasuke_tono`), Мугами Нао (`npc/nao`)
