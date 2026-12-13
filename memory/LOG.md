@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.098: Суйгецу Ходзуки (`npc/suigetsu`)
 - s41.text.097: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s41.text.096: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), поправки игрока: 1
 - s41.text.095: mugami_karin (`npc/mugami_karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Нао (`npc/nao`)
