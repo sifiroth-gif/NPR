@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.032: Ами (`npc/s42_sword_student`)
 - s42.text.031: Ами (`npc/s42_sword_student`), Инструктор школы мечников (`npc/s42_sword_instructor`), Суйгецу Ходзуки (`npc/suigetsu`), Тёдзюро (`npc/chojuro`)
 - s42.text.030: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), Инструктор школы мечников (`npc/s42_sword_instructor`), Ами (`npc/s42_sword_student`)
 - s42.text.029: Тёдзюро (`npc/chojuro`)
@@ -61,4 +62,3 @@
 - s41.text.073: Мугами Юи (`npc/mugami_yui`)
 - s41.text.072: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.071: Мугами Юи (`npc/mugami_yui`)
-- s41.text.070: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мицуки (`npc/mitsuki`)

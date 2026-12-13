@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.031",
+  "cursor": "s42.text.032",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1271,7 +1271,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1279,13 +1279,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-17T10:43:00",
-          "excerpt": "т, Шики? — *она с удивлением всмотрелась в удостоверение*. — Господи, ведь вы ещё ребёнком ушли из Травы. Тёдзюро открыл лежавшую перед ним папку. — Суйгецу, представляешь, — *Мэй с тихим смешком повернулась к Ходзуки*. — Человек, с которым пять великих дереве",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.029"
         },
         {
           "at": "0028-04-17T11:02:00",
@@ -1300,12 +1293,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.031"
+        },
+        {
+          "at": "0028-04-17T11:20:00",
+          "excerpt": "11:19–11:20</caption> *Киригакуре. Тренировочный комплекс мечников.* — Одну минуту, — *сказал Шики Тёдзюро*. Шики повысил голос, обращаясь к инструкторам. — Господа инструкторы, разрешите я украду Ами на пару минут? — *спросил Шики*. Суйгецу обернулся первым. ",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.032"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s42.text.031",
+          "seen": "s42.text.032",
           "state": "Поручил собрать замечания по программе от инструктора и Ходзуки; предлагает организовать фото и приглашение Хошигаки.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -1316,8 +1316,7 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s42.text.031"
+        "recovery/HOT.json"
       ]
     },
     "clinic_assistant": {
@@ -13447,8 +13446,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.031",
-        "s42.text.030"
+        "s42.text.032",
+        "s42.text.030",
+        "s42.text.031"
       ]
     },
     "place:1a874ccc2bfd1856": {
@@ -36646,8 +36646,7 @@
     "s42_sword_instructor": {
       "aliases": [
         "s42 sword instructor",
-        "Инструктор школы мечников",
-        "s42_sword_instructor"
+        "Инструктор школы мечников"
       ],
       "facts": [],
       "id": "s42_sword_instructor",
@@ -36657,7 +36656,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.031",
+          "seen": "s42.text.032",
           "state": "Обсуждает с Суйгецу технику и учебные мечи; Тёдзюро поручил совместно продолжить занятие при согласии Ходзуки."
         },
         {
@@ -36666,14 +36665,14 @@
       ],
       "sources": [
         "recovery/cast/s42_sword_instructor.json",
-        "recovery/HOT.json",
-        "s42.text.031"
+        "recovery/HOT.json"
       ]
     },
     "s42_sword_student": {
       "aliases": [
         "s42 sword student",
-        "Ами"
+        "Ами",
+        "s42_sword_student"
       ],
       "facts": [],
       "id": "s42_sword_student",
@@ -36683,17 +36682,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.031",
-          "state": "Ученица школы; сообщила о боли в плече с прошлой недели, получила рекомендацию Суйгецу прекратить тяжёлые упражнения сегодня и обратиться к медику."
+          "seen": "s42.text.032",
+          "state": "Получила разрешение отойти, подошла к Шики, сообщила о боли преимущественно после тренировок. Бережёт правую руку."
         },
         {
-          "state": "Ученица школы; сообщила о боли в плече с прошлой недели, получила рекомендацию Суйгецу прекратить тяжёлые упражнения сегодня и обратиться к медику."
+          "state": "Получила разрешение отойти, подошла к Шики, сообщила о боли преимущественно после тренировок. Бережёт правую руку."
         }
       ],
       "sources": [
         "recovery/cast/s42_sword_student.json",
         "recovery/HOT.json",
-        "s42.text.031"
+        "s42.text.032"
       ]
     },
     "s42_warehouse_guard_1": {
@@ -39070,7 +39069,7 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.031",
+          "seen": "s42.text.032",
           "state": "Показал ученикам работу с тяжёлым мечом, вовлёк инструктора в обсуждение; Кубикирибочо показал без разрешения трогать."
         },
         {
@@ -39079,8 +39078,7 @@
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json",
-        "s42.text.031"
+        "recovery/HOT.json"
       ]
     },
     "sumi": {
@@ -39837,7 +39835,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s42.text.031",
+          "seen": "s42.text.032",
           "state": "Поддержала преемство без принудительного срока передачи Самэхады.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
@@ -41761,5 +41759,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4269
+  "source_turns_indexed": 4270
 }
