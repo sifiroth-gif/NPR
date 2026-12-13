@@ -241,6 +241,7 @@
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
+- Страна Рек, ворота склада · `places/strana-rek-vorota-sklada` · 3 ход(ов), s42–s42
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
 - Внутреннее пространство Наруто, внутри клетки Курамы · `places/vnutrennee-prostranstvo-naruto-vnutri-kletki-kuramy` · 3 ход(ов), s23–s23
@@ -313,7 +314,6 @@
 - Страна Рек, торговый квартал · `places/strana-rek-torgovyy-kvartal` · 2 ход(ов), s20–s20
 - Страна Рек, у ручья в речной долине · `places/strana-rek-u-ruchya-v-rechnoy-doline` · 2 ход(ов), s25–s25
 - Страна Рек, удалённое каменистое плато · `places/strana-rek-udalennoe-kamenistoe-plato` · 2 ход(ов), s14–s15
-- Страна Рек, ворота склада · `places/strana-rek-vorota-sklada` · 2 ход(ов), s42–s42
 - Страна Рек, закрытое речное ущелье у озера и запечатанной пещеры · `places/strana-rek-zakrytoe-rechnoe-ushchele-u-ozera-i-zapechatannoy` · 2 ход(ов), s11–s11
 - Страна Травы, каменистая ложбина к востоку от моста Тэнти · `places/strana-travy-kamenistaya-lozhbina-k-vostoku-ot-mosta-tenti` · 2 ход(ов), s12–s12
 - Страна Травы, лесопильная дорога к торговым рядам · `places/strana-travy-lesopilnaya-doroga-k-torgovym-ryadam` · 2 ход(ов), s13–s13

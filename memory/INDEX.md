@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s42.text.005`
+# Карта мира NPR · на ходе `s42.text.006`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,11 +7,11 @@
 
 ## Персонажи (421)
 - Второй человек у стены склада —  · `npc/s42_warehouse_guard_2` · в сцене
-- Женщина из подвала —  · `npc/s42_captive_mother` · в сцене
 - Охранник двери подвала —  · `npc/s42_cell_guard` · в сцене
 - Распорядитель склада —  · `npc/s42_foreman` · в сцене
 - Человек с лампой у ворот склада —  · `npc/s42_warehouse_guard_1` · в сцене
-- Юноша из подвала —  · `npc/s42_captive_youth` · в сцене
+- Женщина из подвала —  · `npc/s42_captive_mother`
+- Юноша из подвала —  · `npc/s42_captive_youth`
 - Спасённый пленник —  · `npc/s42_prisoner`
 - Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
@@ -431,7 +431,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (279)
+## Вещи (280)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -624,6 +624,7 @@
 - `root_seal_needle` · `items/root_seal_needle`
 - `ryuchido_summoning_scroll` · `items/ryuchido_summoning_scroll`
 - `s17_early_shiki_aliquot` · `items/s17_early_shiki_aliquot`
+- `s42_nuibari_candidate` · `items/s42_nuibari_candidate`
 - `sai_note` · `items/sai_note`
 - `sakahone_sword` · `items/sakahone_sword`
 - `sasori_puppet_body` · `items/sasori_puppet_body`

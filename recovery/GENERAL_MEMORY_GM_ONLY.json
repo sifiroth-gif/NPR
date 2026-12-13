@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.005",
+  "cursor": "s42.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -934,22 +934,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s42.text.005:0": {
-      "aliases": [
-        "canon:s42.text.005:0",
-        "Игрок в s42.text.005 разрешил броски сопротивления НПС психологическому и сверхъестественному влиянию. Не трактовать ауру как безусловное подчинение; учитывать индивидуальные мотив"
-      ],
-      "facts": [],
-      "id": "canon:s42.text.005:0",
-      "kind": "canon",
-      "label": "Игрок в s42.text.005 разрешил броски сопротивления НПС психологическому и сверхъестественному влиянию. Не трактовать ауру как безусловное подчинение; учитывать индивидуальные мотив",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s42.text.005"
       ]
     },
     "captain_x": {
@@ -27532,8 +27516,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.005",
-        "s42.text.004"
+        "s42.text.006",
+        "s42.text.004",
+        "s42.text.005"
       ]
     },
     "place:b24b801b43bef6ae": {
@@ -36384,17 +36369,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
-          "state": "Один подавляющий браслет снят; просит освободить юношу."
-        },
-        {
-          "state": "Один подавляющий браслет снят; просит освободить юношу."
+          "seen": "s42.text.006",
+          "state": "Покинула склад, поддерживая юношу вместе с освобождённым мужчиной."
         }
       ],
       "sources": [
         "recovery/cast/s42_captive_mother.json",
-        "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
       ]
     },
     "s42_captive_youth": {
@@ -36411,17 +36392,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
-          "state": "Охранник начал снимать подавляющие браслеты; лежит."
-        },
-        {
-          "state": "Охранник начал снимать подавляющие браслеты; лежит."
+          "seen": "s42.text.006",
+          "state": "Покинул склад с помощью женщины и мужчины."
         }
       ],
       "sources": [
         "recovery/cast/s42_captive_youth.json",
-        "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
       ]
     },
     "s42_cell_guard": {
@@ -36438,17 +36415,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
-          "state": "Открыл подвал, снимает печати с помощью металлических пластин."
+          "seen": "s42.text.006",
+          "state": "Завершил снятие браслетов у шести пленников, остаётся в складе."
         },
         {
-          "state": "Открыл подвал, снимает печати с помощью металлических пластин."
+          "state": "Завершил снятие браслетов у шести пленников, остаётся в складе."
         }
       ],
       "sources": [
         "recovery/cast/s42_cell_guard.json",
         "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
       ]
     },
     "s42_foreman": {
@@ -36465,17 +36442,41 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
-          "state": "Под давлением приказал освободить пленников, остаётся перед Шики."
+          "seen": "s42.text.006",
+          "state": "Показал футляр с клинком, который назвал Нуибари; отступил от стола. Подлинность не проверена."
         },
         {
-          "state": "Под давлением приказал освободить пленников, остаётся перед Шики."
+          "state": "Показал футляр с клинком, который назвал Нуибари; отступил от стола. Подлинность не проверена."
         }
       ],
       "sources": [
         "recovery/cast/s42_foreman.json",
         "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
+      ]
+    },
+    "s42_nuibari_candidate": {
+      "aliases": [
+        "s42 nuibari candidate",
+        "Клинок, названный Нуибари"
+      ],
+      "facts": [],
+      "id": "s42_nuibari_candidate",
+      "kind": "item",
+      "label": "Клинок, названный Нуибари",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-04-16T20:13:00",
+          "excerpt": "рытым. **Ход Шики.** Шики призвал освобождённых уйти и спросил о мече. Шестеро покинули склад. Распорядитель показал клинок, названный Нуибари, в открытом футляре; подлинность ещё не проверена.",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.006"
+        }
+      ],
+      "projections": [],
+      "sources": [
+        "s42.text.006"
       ]
     },
     "s42_prisoner": {
@@ -36513,7 +36514,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
+          "seen": "s42.text.006",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -36523,7 +36524,7 @@
       "sources": [
         "recovery/cast/s42_warehouse_guard_1.json",
         "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
       ]
     },
     "s42_warehouse_guard_2": {
@@ -36540,7 +36541,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.005",
+          "seen": "s42.text.006",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -36550,7 +36551,7 @@
       "sources": [
         "recovery/cast/s42_warehouse_guard_2.json",
         "recovery/HOT.json",
-        "s42.text.005"
+        "s42.text.006"
       ]
     },
     "sai": {
@@ -41559,5 +41560,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4243
+  "source_turns_indexed": 4244
 }

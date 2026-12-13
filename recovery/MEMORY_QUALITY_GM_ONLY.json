@@ -1,23 +1,21 @@
 {
   "current_focus": [
-    "s42_captive_mother",
-    "s42_captive_youth",
     "s42_cell_guard",
     "s42_foreman",
     "s42_warehouse_guard_1",
     "s42_warehouse_guard_2",
-    "place:b17aecfd95998afd"
+    "place:b17aecfd95998afd",
+    "s42_nuibari_candidate"
   ],
-  "cursor": "s42.text.005",
+  "cursor": "s42.text.006",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2865,
+  "focus_bytes": 2315,
   "index_entities": 1582,
-  "index_source_records": 4243,
-  "indexed_cursor": "s42.text.005",
+  "index_source_records": 4244,
+  "indexed_cursor": "s42.text.006",
   "kinds": {
-    "canon": 1,
     "entity": 2,
-    "item": 56,
+    "item": 57,
     "npc": 394,
     "place": 1129
   },
@@ -28,12 +26,6 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "canon:s42.text.005:0",
-      "kind": "canon"
-    },
     {
       "at_1": true,
       "at_5": true,
@@ -480,9 +472,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 74,
+  "self_query_at_5": 74,
+  "self_query_count": 74,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
