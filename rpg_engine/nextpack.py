@@ -266,7 +266,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                                      "встречаются там, куда дойдёт канал — слух, документ, человек, перемена; "
                                      "исход, требующий встречи с Шики, случается в ближайшей возможной сцене.",
                              "events": happened}
-    pack["form"] = FORM if not authorial.active_cursor(hot) else FORM.replace("Последняя строка", authorial.RULE + " Последняя строка")
+    pack["form"] = FORM if not authorial.active_cursor(hot) else FORM.replace("Последняя строка", authorial.rule_for(pack.get("next_id")) + " Последняя строка")
     if authorial._pair(cursor.get("id")) >= (40, 66):
         pack["form"] = pack["form"].replace("Последняя строка", "Шики: игрок задаёт вектор, автор раскрывает эмоции, мимику, интонации и память без новых существенных решений. Многоголосая сцена: фактический состав и ясная атрибуция; оба навыка при письме и редактуре. Последняя строка")
     for key in ("arc", "canon_review", "canon", "style"):   # события арки, канон к сцене, образец манеры
@@ -415,6 +415,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         from .preflight import RULE as preflight_rule, ADAPTIVE_RULE
         pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else preflight_rule
     attach_narrative(pack, (extra or {}).get("narrative"))
+    if authorial._pair(pack.get("next_id")) >= authorial.NOVEL_START and isinstance(pack.get("preflight"), str):
+        pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.NOVEL_RULE)
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
     _fit(pack)
