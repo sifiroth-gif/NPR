@@ -1,9 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.095",
- "fold_errors": [
-  "s41.text.096: сбой свёртки TypeError: 'bool' object is not iterable (live_scene.py:425); ход в истории, свернётся после исправления кода"
- ],
+ "cursor": "s41.text.096",
+ "fold_errors": [],
  "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }

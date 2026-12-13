@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.096: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), поправки игрока: 1
 - s41.text.095: mugami_karin (`npc/mugami_karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Нао (`npc/nao`)
 - s41.text.094: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), koyuki (`npc/koyuki`), sirame (`npc/sirame`), mugami_karin (`npc/mugami_karin`)
 - s41.text.093: Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), sirame (`npc/sirame`), koyuki (`npc/koyuki`)
@@ -47,4 +48,3 @@
 - s41.text.053: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.052: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.042: бой
-- s41.text.036: Катасукэ Тоно (`npc/katasuke_tono`), Сай (`npc/sai`)
