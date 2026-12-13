@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.059: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.058: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.057: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.056: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
