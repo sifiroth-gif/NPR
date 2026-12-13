@@ -49,4 +49,3 @@
 - s40.text.092: Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Минато Намикадзе (`npc/minato`), поправки игрока: 1
 - s40.text.091: Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`)
 - s40.text.090: Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`), Сарада Учиха (`npc/sarada`), Мугами Нао (`npc/nao`)
-- s40.text.089: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)

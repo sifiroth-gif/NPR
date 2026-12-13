@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.048",
+  "cursor": "s41.text.049",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11580,11 +11580,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s41.text.048",
         "s41.text.041",
         "s41.text.042",
         "s41.text.043",
-        "s41.text.044"
+        "s41.text.044",
+        "s41.text.048"
       ]
     },
     "place:054f8cc69d3dedfc": {
@@ -19356,6 +19356,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s41.text.049",
         "s15.text.123",
         "s15.text.124",
         "s15.text.189",
@@ -36811,11 +36812,12 @@
       ],
       "projections": [
         {
-          "seen": "s41.text.001"
+          "seen": "s41.text.049"
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json"
+        "recovery/cast/shiki.json",
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40916,5 +40918,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4188
+  "source_turns_indexed": 4189
 }
