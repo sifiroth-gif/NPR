@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.025",
+ "cursor": "s43.text.026",
  "fold_errors": [],
  "checks": [
   {
@@ -19,24 +19,14 @@
    "text": "Бой «arena-1305-04-21» идёт 6 обменов: следующей сценой сведи к исходу — смерть, увечье, плен, бегство, сдача или разрыв дистанции. Новых волн не вводи."
   },
   {
-   "turn": "s43.text.023",
-   "kind": "things",
-   "text": "fuchigakure: неверная структура new"
-  },
-  {
-   "turn": "s43.text.023",
-   "kind": "things",
-   "text": "fuchikage_haori: неверная структура new"
-  },
-  {
-   "turn": "s43.text.023",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 5162 знаков (норма до 4000); крупнее всего: cast 861, scene 751, things 722."
-  },
-  {
    "turn": "s43.text.024",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 5244 знаков (норма до 4000); крупнее всего: things 1005, canon+ 666, scene 553."
+  },
+  {
+   "turn": "s43.text.026",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты memory/npc/obito_uchikha.md, memory/npc/rin_nohara.md, memory/npc/jugo.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
