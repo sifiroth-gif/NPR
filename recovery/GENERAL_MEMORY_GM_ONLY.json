@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.029",
+  "cursor": "s42.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1271,7 +1271,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 30,
+      "mention_count": 31,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1279,13 +1279,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-17T10:31:00",
-          "excerpt": "лёгкой грустью посмотрел на тонкое лезвие*. — Интересный меч, подходит под мой стиль. Но да, он ваш. Тёдзюро не сразу закрыл футляр. — Мне знакомо это чувство, господин Мугами. Хороший клинок иногда берёшь в руки и уже представляешь, чему мог бы с ним научитьс",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.027"
         },
         {
           "at": "0028-04-17T10:36:00",
@@ -1300,24 +1293,31 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.029"
+        },
+        {
+          "at": "0028-04-17T11:02:00",
+          "excerpt": "рое удостоверение Травы*. — Но общепризнанное было бы очень удобно. — Тогда понадобится фотография, — *Тёдзюро поднялся из-за стола*. — Не будем переносить старую из вашего удостоверения. Боюсь, человек, который будет проверять документы, нас не поймёт. Мэй ул",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.030"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s42.text.029",
-          "state": "Предложил Шики документ независимого шиноби для признания учреждениями Кири; намерен вынести взаимное признание таких документов на Совет.",
+          "seen": "s42.text.030",
+          "state": "Поручил подготовить удостоверение Шики и записать инициативу взаимного признания к Совету; сопровождает в школу.",
           "voice": "Вежливый, слегка смущённый."
         },
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Предложил Шики документ независимого шиноби для признания учреждениями Кири; намерен вынести взаимное признание таких документов на Совет."
+          "state": "Поручил подготовить удостоверение Шики и записать инициативу взаимного признания к Совету; сопровождает в школу."
         }
       ],
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s42.text.029"
+        "s42.text.030"
       ]
     },
     "clinic_assistant": {
@@ -6900,7 +6900,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -6908,13 +6908,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-10-30T19:32:00",
-          "excerpt": "е Самэхаду. Меч отозвался движением чешуек под бинтами. Несколько острых выступов прорвали ткань, и бывший шиноби Тумана привычным движением пригладил их ладонью. **Кисамэ:** — Моя красавица тоже питается чакрой. Причём предпочитает выбирать себе пищу самостоя",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.177"
         },
         {
           "at": "0010-10-30T19:38:00",
@@ -6929,6 +6922,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.084"
+        },
+        {
+          "at": "0028-04-17T11:02:00",
+          "excerpt": "зле двери. — Хорошо устроились, — *он с усмешкой посмотрел на Тёдзюро*. — Мне, значит, предстоит снова стать шиноби Тумана, а ему вы даже отдельное удостоверение придумали. — Ходзуки-сан, — *Тёдзюро совершенно серьёзно поправил очки*, — если вы предпочитаете н",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.030"
         }
       ],
       "projections": [
@@ -13432,6 +13432,24 @@
         "s35.text.041"
       ]
     },
+    "place:1a6cb725bdf2b4f5": {
+      "aliases": [
+        "place:1a6cb725bdf2b4f5",
+        "Киригакуре, тренировочный комплекс мечников",
+        "Киригакуре",
+        "тренировочный комплекс мечников"
+      ],
+      "facts": [],
+      "id": "place:1a6cb725bdf2b4f5",
+      "kind": "place",
+      "label": "Киригакуре, тренировочный комплекс мечников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.030"
+      ]
+    },
     "place:1a874ccc2bfd1856": {
       "aliases": [
         "place:1a874ccc2bfd1856",
@@ -13504,12 +13522,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.029",
         "s42.text.024",
         "s42.text.025",
         "s42.text.026",
         "s42.text.027",
-        "s42.text.028"
+        "s42.text.028",
+        "s42.text.029"
       ]
     },
     "place:1b2c8591fcfd31c7": {
@@ -36624,6 +36642,58 @@
         "recovery/cast/s42_prisoner.json"
       ]
     },
+    "s42_sword_instructor": {
+      "aliases": [
+        "s42 sword instructor",
+        "Инструктор школы мечников"
+      ],
+      "facts": [],
+      "id": "s42_sword_instructor",
+      "kind": "npc",
+      "label": "Инструктор школы мечников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.030",
+          "state": "На площадке, познакомился с Ходзуки, услышал замечание о технике ученицы."
+        },
+        {
+          "state": "На площадке, познакомился с Ходзуки, услышал замечание о технике ученицы."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_sword_instructor.json",
+        "recovery/HOT.json",
+        "s42.text.030"
+      ]
+    },
+    "s42_sword_student": {
+      "aliases": [
+        "s42 sword student",
+        "Темноволосая ученица школы мечников"
+      ],
+      "facts": [],
+      "id": "s42_sword_student",
+      "kind": "npc",
+      "label": "Темноволосая ученица школы мечников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.030",
+          "state": "Тренируется с тяжёлым учебным мечом, Суйгецу попросил показать хват."
+        },
+        {
+          "state": "Тренируется с тяжёлым учебным мечом, Суйгецу попросил показать хват."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_sword_student.json",
+        "recovery/HOT.json",
+        "s42.text.030"
+      ]
+    },
     "s42_warehouse_guard_1": {
       "aliases": [
         "s42 warehouse guard 1",
@@ -38998,16 +39068,17 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.029",
-          "state": "Готов посетить школу и познакомиться с кандидатами; пригласил Шики."
+          "seen": "s42.text.030",
+          "state": "Подтвердил согласие на возвращение, заинтересовался ученицей с неверной техникой тяжёлого меча."
         },
         {
-          "state": "Готов посетить школу и познакомиться с кандидатами; пригласил Шики."
+          "state": "Подтвердил согласие на возвращение, заинтересовался ученицей с неверной техникой тяжёлого меча."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s42.text.030"
       ]
     },
     "sumi": {
@@ -39764,7 +39835,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s42.text.029",
+          "seen": "s42.text.030",
           "state": "Поддержала преемство без принудительного срока передачи Самэхады.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
@@ -41688,5 +41759,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4267
+  "source_turns_indexed": 4268
 }
