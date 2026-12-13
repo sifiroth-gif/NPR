@@ -442,6 +442,7 @@
 - Рьючидо, обитель Хакудзя-сэннин · `places/ryuchido-obitel-khakudzya-sennin` · 1 ход(ов), s20–s20
 - Рьючидо, площадка за западной галереей · `places/ryuchido-ploshchadka-za-zapadnoy-galereey` · 1 ход(ов), s20–s20
 - Рьючидо, подвижная каменная галерея · `places/ryuchido-podvizhnaya-kamennaya-galereya` · 1 ход(ов), s10–s10
+- Рьючидо, вход во внутренние галереи · `places/ryuchido-vkhod-vo-vnutrennie-galerei` · 1 ход(ов), s41–s41
 - Рьючидо, внешние врата и порог зала первого испытания · `places/ryuchido-vneshnie-vrata-i-porog-zala-pervogo-ispytaniya` · 1 ход(ов), s10–s10
 - Рьючидо, внешний зал у ворот Пещеры Драконьей Земли · `places/ryuchido-vneshniy-zal-u-vorot-peshchery-drakoney-zemli` · 1 ход(ов), s10–s10
 - Рьючидо, внешняя пещера перед воротами обители · `places/ryuchido-vneshnyaya-peshchera-pered-vorotami-obiteli` · 1 ход(ов), s15–s15
