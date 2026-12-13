@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.002: Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`), Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`)
 - s42.text.001: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Спасённый пленник (`npc/s42_prisoner`)
 - s41.text.098: Суйгецу Ходзуки (`npc/suigetsu`)
 - s41.text.097: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Суйгецу Ходзуки (`npc/suigetsu`)

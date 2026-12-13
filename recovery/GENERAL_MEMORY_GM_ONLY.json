@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.001",
+  "cursor": "s42.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6010,8 +6010,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s42.text.001"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -23433,6 +23432,24 @@
         "s10.text.114"
       ]
     },
+    "place:82430bce3fb69363": {
+      "aliases": [
+        "place:82430bce3fb69363",
+        "Страна Рек, берег у склада возле старой переправы",
+        "Страна Рек",
+        "берег у склада возле старой переправы"
+      ],
+      "facts": [],
+      "id": "place:82430bce3fb69363",
+      "kind": "place",
+      "label": "Страна Рек, берег у склада возле старой переправы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.002"
+      ]
+    },
     "place:825a2db8ad5718d7": {
       "aliases": [
         "place:825a2db8ad5718d7",
@@ -36303,7 +36320,8 @@
     "s42_prisoner": {
       "aliases": [
         "s42 prisoner",
-        "Спасённый пленник"
+        "Спасённый пленник",
+        "s42_prisoner"
       ],
       "facts": [],
       "id": "s42_prisoner",
@@ -36313,17 +36331,65 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.001",
-          "state": "Нарушенное сознание, неровные вдохи с паузами; лежит на боку. Личность не установлена."
-        },
-        {
-          "state": "Нарушенное сознание, неровные вдохи с паузами; лежит на боку. Личность не установлена."
+          "seen": "s42.text.002",
+          "state": "Сознание восстановилось, дыхание регулярное, сохраняются слабость и осиплость. Сообщил о запертой снаружи двери и словах о вечернем вывозе."
         }
       ],
       "sources": [
         "recovery/cast/s42_prisoner.json",
+        "s42.text.002"
+      ]
+    },
+    "s42_warehouse_guard_1": {
+      "aliases": [
+        "s42 warehouse guard 1",
+        "Человек с лампой у ворот склада"
+      ],
+      "facts": [],
+      "id": "s42_warehouse_guard_1",
+      "kind": "npc",
+      "label": "Человек с лампой у ворот склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.002",
+          "state": "Поднял лампу, освещая дорогу выезжающей повозке; личность и принадлежность не установлены."
+        },
+        {
+          "state": "Поднял лампу, освещая дорогу выезжающей повозке; личность и принадлежность не установлены."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_warehouse_guard_1.json",
         "recovery/HOT.json",
-        "s42.text.001"
+        "s42.text.002"
+      ]
+    },
+    "s42_warehouse_guard_2": {
+      "aliases": [
+        "s42 warehouse guard 2",
+        "Второй человек у стены склада"
+      ],
+      "facts": [],
+      "id": "s42_warehouse_guard_2",
+      "kind": "npc",
+      "label": "Второй человек у стены склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s42.text.002",
+          "state": "Обнаружен по чакровой сигнатуре у стены; личность и принадлежность не установлены."
+        },
+        {
+          "state": "Обнаружен по чакровой сигнатуре у стены; личность и принадлежность не установлены."
+        }
+      ],
+      "sources": [
+        "recovery/cast/s42_warehouse_guard_2.json",
+        "recovery/HOT.json",
+        "s42.text.002"
       ]
     },
     "sai": {
@@ -38658,17 +38724,13 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.001",
-          "state": "Встретил Шики под мостом; сообщил о словах спасённого пленника, готов вернуться на склад, опасается перемещать пострадавшего."
-        },
-        {
-          "state": "Встретил Шики под мостом; сообщил о словах спасённого пленника, готов вернуться на склад, опасается перемещать пострадавшего."
+          "seen": "s42.text.002",
+          "state": "Остался под мостом с пострадавшим, намерен предупредить Шики при обнаружении вывоза. Сообщил о личной цели собрать мечи, не по поручению Кири."
         }
       ],
       "sources": [
         "recovery/cast/suigetsu.json",
-        "recovery/HOT.json",
-        "s42.text.001"
+        "s42.text.002"
       ]
     },
     "sumi": {
@@ -41337,5 +41399,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4239
+  "source_turns_indexed": 4240
 }
