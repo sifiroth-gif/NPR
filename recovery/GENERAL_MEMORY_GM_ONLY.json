@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.080",
+  "cursor": "s41.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6010,8 +6010,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s41.text.080"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -9882,7 +9881,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -9890,13 +9889,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0013-03-12T11:46:00",
-          "excerpt": "яжёлым. Коюки недовольно опустила голову. **Коюки:** — Тогда пусть покажет мне то, что можно. Йиг убрал ладонь. Молодая змея тут же перебралась к Шики. В святилище постепенно стихло шипение. Природная энергия продолжала циркулировать между древними известняков",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.038"
         },
         {
           "at": "0013-03-23T17:43:00",
@@ -9911,6 +9903,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.080"
+        },
+        {
+          "at": "0028-04-16T16:32:00",
+          "excerpt": "ого рождения было единственным знакомым домом. **Ход Шики.** Шики сказал на змеином, что убежище было и его домом. Молодая змея удивилась языку, получила пояснение матери о прежних жильцах, освободила проход и предложила познакомить его со старшими.",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.081"
         }
       ],
       "projections": [
@@ -22292,6 +22291,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s41.text.081",
         "s41.text.080"
       ]
     },
@@ -35241,7 +35241,8 @@
     "refuge_young_snake_1305": {
       "aliases": [
         "refuge young snake 1305",
-        "Молодая бурая змея"
+        "Молодая бурая змея",
+        "refuge_young_snake_1305"
       ],
       "facts": [],
       "id": "refuge_young_snake_1305",
@@ -35252,18 +35253,18 @@
       "projections": [
         {
           "role": "Обитательница колонии старого убежища",
-          "seen": "s41.text.080",
-          "state": "Встретила незнакомца у прохода к кладкам, спросила на змеином языке о его цели."
+          "seen": "s41.text.081",
+          "state": "Услышала змеиную речь Шики и его слова о прежнем доме, удивилась; после обмена с матерью освободила проход, предлагает познакомить со старшими."
         },
         {
           "role": "Обитательница колонии старого убежища",
-          "state": "Встретила незнакомца у прохода к кладкам, спросила на змеином языке о его цели."
+          "state": "Услышала змеиную речь Шики и его слова о прежнем доме, удивилась; после обмена с матерью освободила проход, предлагает познакомить со старшими."
         }
       ],
       "sources": [
         "recovery/cast/refuge_young_snake_1305.json",
         "recovery/HOT.json",
-        "s41.text.080"
+        "s41.text.081"
       ]
     },
     "registration_officer": {
@@ -41167,5 +41168,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4220
+  "source_turns_indexed": 4221
 }
