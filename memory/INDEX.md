@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s42.text.034`
+# Карта мира NPR · на ходе `s42.text.036`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,13 +6,13 @@
 - места · `places/INDEX` (567) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (426)
-- Ами (Темноволосая ученица школы мечников) —  · `npc/s42_sword_student` · в сцене
-- Инструктор школы мечников —  · `npc/s42_sword_instructor` · в сцене
-- Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu` · в сцене
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei` · в сцене
 - Тёдзюро — Шиноби Киригакуре при Мидзукагэ. · `npc/chojuro` · в сцене
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
+- Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu`
+- Ами (Темноволосая ученица школы мечников) —  · `npc/s42_sword_student`
+- Инструктор школы мечников —  · `npc/s42_sword_instructor`
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Женщина из подвала —  · `npc/s42_captive_mother`
 - Освобождённый мужчина средних лет —  · `npc/s42_captive_injured`
 - Сопровождающий пограничный шиноби —  · `npc/s42_patrol_escort`
@@ -436,7 +436,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (280)
+## Вещи (281)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -629,6 +629,7 @@
 - `root_seal_needle` · `items/root_seal_needle`
 - `ryuchido_summoning_scroll` · `items/ryuchido_summoning_scroll`
 - `s17_early_shiki_aliquot` · `items/s17_early_shiki_aliquot`
+- `s42_kiri_identity` · `items/s42_kiri_identity`
 - `s42_nuibari_candidate` · `items/s42_nuibari_candidate`
 - `sai_note` · `items/sai_note`
 - `sakahone_sword` · `items/sakahone_sword`

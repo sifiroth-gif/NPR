@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.036: Кисамэ Хошигаки (`npc/kisame`)
+- s42.text.035: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_kiri_identity`
 - s42.text.034: Ами (`npc/s42_sword_student`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s42.text.033: Ами (`npc/s42_sword_student`)
 - s42.text.032: Ами (`npc/s42_sword_student`)
@@ -60,5 +62,3 @@
 - s41.text.077: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Нао (`npc/nao`), Сарада Учиха (`npc/sarada`)
 - s41.text.076: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`)
 - s41.text.075: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мицуки (`npc/mitsuki`)
-- s41.text.074: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
-- s41.text.073: Мугами Юи (`npc/mugami_yui`)

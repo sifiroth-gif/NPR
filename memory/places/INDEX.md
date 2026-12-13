@@ -106,6 +106,7 @@
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
 - Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 8 ход(ов), s34–s34
+- Киригакуре, резиденция Мидзукагэ · `places/kirigakure-rezidentsiya-midzukage` · 8 ход(ов), s42–s42
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
@@ -135,7 +136,6 @@
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
-- Киригакуре, резиденция Мидзукагэ · `places/kirigakure-rezidentsiya-midzukage` · 6 ход(ов), s42–s42
 - Конохагакуре, кабинет Шестого Хокагэ · `places/konokhagakure-kabinet-shestogo-khokage` · 6 ход(ов), s29–s29
 - Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 6 ход(ов), s41–s41
 - Конохагакуре, кладбище · `places/konokhagakure-kladbishche` · 6 ход(ов), s18–s29
