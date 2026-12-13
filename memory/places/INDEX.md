@@ -353,6 +353,7 @@
 - Конохагакуре, площадь близ главных ворот · `places/konokhagakure-ploshchad-bliz-glavnykh-vorot` · 1 ход(ов), s41–s41
 - Конохагакурэ, резиденция Шестого Хокагэ · `places/konokhagakure-rezidentsiya-shestogo-khokage` · 1 ход(ов), s28–s28
 - Конохагакуре, Служебный двор горящей гостиницы · `places/konokhagakure-sluzhebnyy-dvor-goryashchey-gostinitsy` · 1 ход(ов), s01–s01
+- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 1 ход(ов), s41–s41
 - Конохагакуре, Старый квартал у северной стены · `places/konokhagakure-staryy-kvartal-u-severnoy-steny` · 1 ход(ов), s01–s01
 - Конохагакуре, торговая улица по пути к резиденции Хокагэ · `places/konokhagakure-torgovaya-ulitsa-po-puti-k-rezidentsii-khokage` · 1 ход(ов), s15–s15
 - Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 1 ход(ов), s16–s16
