@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.053: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.052: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.042: бой
 - s41.text.036: Катасукэ Тоно (`npc/katasuke_tono`), Сай (`npc/sai`)
@@ -46,4 +47,3 @@
 - s40.text.096: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
 - s40.text.095: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
 - s40.text.094: Мугами Юи (`npc/mugami_yui`), Цунадэ (`npc/tsunade`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`), Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Кушина Узумаки (`npc/kushina_uzumaki`)
-- s40.text.093: Мугами Рику (`npc/mugami_riku`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Наруто Узумаки (`npc/naruto`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
