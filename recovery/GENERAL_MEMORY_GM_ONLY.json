@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.057",
+  "cursor": "s42.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1286,7 +1286,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 47,
+      "mention_count": 48,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1294,13 +1294,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-20T11:24:00",
-          "excerpt": "енем объявляли перерыв. Из ложи вышел Шикамару; заметив Шики, он приостановился. — Наруто освободится к полудню. Гаара уже здесь, Тёдзюро тоже. Остальные подойдут позже. Можем устроить встречу сегодня, если хочешь. Из открытой двери за его спиной доносился гол",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.055"
         },
         {
           "at": "0028-04-20T11:48:00",
@@ -1315,12 +1308,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.057"
+        },
+        {
+          "at": "0028-04-20T13:43:00",
+          "excerpt": "аруи откинулся на спинку стула. — Ну, если бы он пришёл просить разрешения, я бы удивился гораздо больше. Тёдзюро снял очки и принялся протирать их краем платка. Ему одному из пятерых уже довелось выслушать Шики в кабинете Мидзукагэ, и теперь он, по-видимому, ",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.058"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s42.text.057",
+          "seen": "s42.text.058",
           "state": "Заинтересован в договорном лечении пациентов Кири и обмене специалистами; готов условно поддержать проект на Совете при согласии даймё и наличии проекта устава.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -1762,7 +1762,7 @@
       "id": "darui",
       "kind": "npc",
       "label": "Даруи",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0011-02-17T19:58:00",
@@ -1770,13 +1770,6 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.028"
-        },
-        {
-          "at": "0011-02-17T20:02:00",
-          "excerpt": "е? Исключено. Он подошёл к двери, приоткрыл её и распорядился подготовить временное охраняемое помещение. Даруи получил приказ лично проконтролировать подготовку, пока остальные подробности оставались неизвестными ожидавшим шиноби. Закрыв дверь, Райкагэ скрест",
-          "source": "archive/session-027-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s27.text.032"
         },
         {
           "at": "0011-02-17T20:06:00",
@@ -1791,12 +1784,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.057"
+        },
+        {
+          "at": "0028-04-20T13:43:00",
+          "excerpt": "щать? — Наруто, сядь, пожалуйста, — *попросила Куроцучи*. — Мы ведь ещё даже не знаем, о чём идёт речь. Даруи откинулся на спинку стула. — Ну, если бы он пришёл просить разрешения, я бы удивился гораздо больше. Тёдзюро снял очки и принялся протирать их краем п",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.058"
         }
       ],
       "projections": [
         {
           "role": "Пятый Райкагэ, глава Кумогакуре",
-          "seen": "s42.text.057",
+          "seen": "s42.text.058",
           "state": "Присутствует на общей встрече Кагэ, интересуется мотивом Шики.",
           "voice": "Спокойный, немногословный, прагматичный."
         },
@@ -1807,8 +1807,7 @@
       ],
       "sources": [
         "recovery/cast/darui.json",
-        "recovery/HOT.json",
-        "s42.text.057"
+        "recovery/HOT.json"
       ]
     },
     "deidara": {
@@ -2886,7 +2885,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 120,
+      "mention_count": 121,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2894,13 +2893,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0028-04-20T11:24:00",
-          "excerpt": "На арене тем временем объявляли перерыв. Из ложи вышел Шикамару; заметив Шики, он приостановился. — Наруто освободится к полудню. Гаара уже здесь, Тёдзюро тоже. Остальные подойдут позже. Можем устроить встречу сегодня, если хочешь. Из открытой двери за его спи",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.055"
         },
         {
           "at": "0028-04-20T11:48:00",
@@ -2915,11 +2907,18 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.057"
+        },
+        {
+          "at": "0028-04-20T13:43:00",
+          "excerpt": "обучать медиков, нам определённо есть что обсудить. — Медицинская деревня? — *Куроцучи повернулась к нему*. Гаара отставил чашку. — Шики, я помню времена, когда некоторые из нас решали, имеешь ли ты право жить там, где пожелаешь. Не думаю, что кому-либо за эти",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.058"
         }
       ],
       "projections": [
         {
-          "seen": "s42.text.057",
+          "seen": "s42.text.058",
           "state": "Согласился обсуждать проект при всех Кагэ; тепло отреагировал на превращение прежнего независимого шиноби в основателя деревни."
         },
         {
@@ -2928,8 +2927,7 @@
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "recovery/HOT.json",
-        "s42.text.057"
+        "recovery/HOT.json"
       ]
     },
     "gai": {
@@ -7743,7 +7741,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 40,
+      "mention_count": 41,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7751,13 +7749,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0023-04-04T23:29:23",
-          "excerpt": "ни при очищении новых цепей не возникло. Десятая линия контрольной рамы погасла и не восстановилась. **Маюри Куроцучи:** — Итак, чужеродное вещество сохранялось и после отделения оболочки. Это уже не просто воздействие на поверхность тела. С происхождением сам",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.113"
         },
         {
           "at": "0023-04-04T23:59:23",
@@ -7772,12 +7763,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.057"
+        },
+        {
+          "at": "0028-04-20T13:43:00",
+          "excerpt": "смотрел на остальных. — А кто-нибудь собирался ему запрещать? — Наруто, сядь, пожалуйста, — *попросила Куроцучи*. — Мы ведь ещё даже не знаем, о чём идёт речь. Даруи откинулся на спинку стула. — Ну, если бы он пришёл просить разрешения, я бы удивился гораздо б",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.058"
         }
       ],
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s42.text.057",
+          "seen": "s42.text.058",
           "state": "Присутствует на общей встрече Кагэ, ждёт объяснения статуса новой деревни.",
           "voice": "Прямая, деловая, резкая при несогласии."
         },
@@ -7788,8 +7786,7 @@
       ],
       "sources": [
         "recovery/cast/kurotsuchi.json",
-        "recovery/HOT.json",
-        "s42.text.057"
+        "recovery/HOT.json"
       ]
     },
     "kusa_border_officer": {
@@ -10425,7 +10422,7 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.057",
+          "seen": "s42.text.058",
           "state": "Пришёл на встречу после обеденного перерыва, предложил Шики изложить проект."
         },
         {
@@ -10434,8 +10431,7 @@
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s42.text.057"
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -26845,6 +26841,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s42.text.058",
         "s42.text.057"
       ]
     },
@@ -42173,5 +42170,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4295
+  "source_turns_indexed": 4296
 }
