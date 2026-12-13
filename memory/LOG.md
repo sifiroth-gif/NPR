@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.089: koyuki (`npc/koyuki`), Манда (`npc/manda`), sirame (`npc/sirame`)
 - s41.text.088: sirame (`npc/sirame`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), koyuki (`npc/koyuki`), поправки игрока: 1
 - s41.text.087: поправки игрока: 1
 - s41.text.086: sirame (`npc/sirame`), Тёмная змея (`npc/refuge_dark_snake_1287`)
@@ -47,4 +48,3 @@
 - s41.text.032: Мугами Юи (`npc/mugami_yui`), Минато Намикадзе (`npc/minato`), Сакура Харуно (`npc/sakura`), Сарада Учиха (`npc/sarada`), Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
 - s41.text.031: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.030: Мугами Юи (`npc/mugami_yui`)
-- s41.text.029: Мугами Юи (`npc/mugami_yui`)
