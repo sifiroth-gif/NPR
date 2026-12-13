@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.005: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s43.text.004: Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), бой
 - s43.text.003: Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), вещь `sumi_sword`, бой
 - s43.text.002: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Наруто Узумаки (`npc/naruto`), вещь `sumi`
@@ -59,4 +60,3 @@
 - s42.text.008: Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), вещь `s42_nuibari_candidate`, бой
 - s42.text.007: Распорядитель склада (`npc/s42_foreman`), вещь `s42_nuibari_candidate`, бой
 - s42.text.006: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Охранник двери подвала (`npc/s42_cell_guard`), вещь `s42_nuibari_candidate`, бой
-- s42.text.005: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), бой, поправки игрока: 1
