@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.022: Суйгецу Ходзуки (`npc/suigetsu`)
+- s42.text.021: Тэруми Мэй (`npc/terumi_mei`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s42.text.020: Тэруми Мэй (`npc/terumi_mei`), Суйгецу Ходзуки (`npc/suigetsu`), Тёдзюро (`npc/chojuro`)
 - s42.text.019: Тэруми Мэй (`npc/terumi_mei`), Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`)
 - s42.text.018: Тэруми Мэй (`npc/terumi_mei`)
@@ -60,5 +62,3 @@
 - s41.text.063: Мицуки (`npc/mitsuki`), Мугами Юи (`npc/mugami_yui`)
 - s41.text.062: Мицуки (`npc/mitsuki`), Мугами Юи (`npc/mugami_yui`)
 - s41.text.061: Мицуки (`npc/mitsuki`)
-- s41.text.060: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Мицуки (`npc/mitsuki`)
-- s41.text.059: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)

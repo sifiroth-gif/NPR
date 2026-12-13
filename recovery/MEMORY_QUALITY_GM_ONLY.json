@@ -3,17 +3,17 @@
     "karin",
     "suigetsu",
     "place:ca1e7427bdcc8022",
-    "chojuro",
     "shiki_internal_diagnostics_s35",
     "shiki_internal_medicine_books_s35"
   ],
-  "cursor": "s42.text.020",
+  "cursor": "s42.text.022",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2673,
-  "index_entities": 1587,
-  "index_source_records": 4258,
-  "indexed_cursor": "s42.text.020",
+  "focus_bytes": 2304,
+  "index_entities": 1588,
+  "index_source_records": 4260,
+  "indexed_cursor": "s42.text.022",
   "kinds": {
+    "clock": 1,
     "entity": 2,
     "item": 57,
     "npc": 397,
@@ -26,6 +26,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "clock:s42_kiri_meeting",
+      "kind": "clock"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -472,9 +478,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
