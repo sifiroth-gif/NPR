@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.037",
+  "cursor": "s42.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1271,7 +1271,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 37,
+      "mention_count": 38,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1279,13 +1279,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-17T11:52:00",
-          "excerpt": "— А по медицине — можно. — Тогда я попрошу заведующего медицинской службой школы связаться с вами, — *Тёдзюро оглянулся на площадку*. — Мне хотелось бы, чтобы рекомендации учитывали особенности подготовки наших мечников. Суйгецу остался с учениками. Когда Мэй ",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.035"
         },
         {
           "at": "0028-04-17T11:55:00",
@@ -1300,12 +1293,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.037"
+        },
+        {
+          "at": "0028-04-17T12:05:00",
+          "excerpt": "лагодарность, — *отозвался Кисамэ из коммуникатора*. — На редкость разумные сущности. Мэй рассмеялась. Тёдзюро, однако, посмотрел на Шики поверх очков с некоторым сомнением: ему было довольно трудно определить, где в словах собеседника кончалась шутка. — Вот и",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.038"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s42.text.037",
+          "seen": "s42.text.038",
           "state": "Предложил добровольную преемственность Самэхады без срока передачи; готов обсуждать обучение вне деревни.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -1316,8 +1316,7 @@
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s42.text.037"
+        "recovery/HOT.json"
       ]
     },
     "clinic_assistant": {
@@ -7184,8 +7183,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "s42.text.037"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -13527,7 +13525,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.037",
+        "s42.text.038",
         "s42.text.024",
         "s42.text.025",
         "s42.text.026",
@@ -13535,7 +13533,8 @@
         "s42.text.028",
         "s42.text.029",
         "s42.text.035",
-        "s42.text.036"
+        "s42.text.036",
+        "s42.text.037"
       ]
     },
     "place:1b2c8591fcfd31c7": {
@@ -39849,7 +39848,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s42.text.037",
+          "seen": "s42.text.038",
           "state": "Поддержала преемство без принудительного срока передачи Самэхады.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
@@ -41780,5 +41779,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4275
+  "source_turns_indexed": 4276
 }
