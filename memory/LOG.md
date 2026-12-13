@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.014: Гаара (`npc/gaara`), Шикамару Нара (`npc/shikamaru`), Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.013: Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), Шикамару Нара (`npc/shikamaru`), Неизвестный крупный пришелец (`npc/kinshiki`)
 - s43.text.012: Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), Даруи (`npc/darui`), Шикамару Нара (`npc/shikamaru`)
 - s43.text.011: Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Гаара (`npc/gaara`)
@@ -59,4 +60,3 @@
 - s42.text.017: Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`), бой
 - s42.text.016: Кисамэ Хошигаки (`npc/kisame`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s42.text.015: Кисамэ Хошигаки (`npc/kisame`), Суйгецу Ходзуки (`npc/suigetsu`), поправки игрока: 1
-- s42.text.014: Суйгецу Ходзуки (`npc/suigetsu`), Мугами Карин (`npc/karin`), вещь `s42_nuibari_candidate`, поправки игрока: 1

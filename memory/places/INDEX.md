@@ -64,6 +64,7 @@
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
+- Конохагакуре, арена экзамена на чунина · `places/konokhagakure-arena-ekzamena-na-chunina` · 15 ход(ов), s42–s43
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
 - Страна Молнии, каменистое плато северного направления фронта · `places/strana-molnii-kamenistoe-plato-severnogo-napravleniya-fronta` · 15 ход(ов), s28–s28
@@ -72,7 +73,6 @@
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
 - Киригакуре, резиденция Мидзукагэ · `places/kirigakure-rezidentsiya-midzukage` · 14 ход(ов), s42–s42
-- Конохагакуре, арена экзамена на чунина · `places/konokhagakure-arena-ekzamena-na-chunina` · 14 ход(ов), s42–s43
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 14 ход(ов), s37–s37
