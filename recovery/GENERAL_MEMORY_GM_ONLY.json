@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.015",
+  "cursor": "s43.text.016",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2913,8 +2913,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s43.text.015"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -6658,17 +6657,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.015",
-          "state": "Мёртв; останки доставлены в закрытом контейнере в изоляционную секционную госпиталя, окружены активным коконом отростков Шики."
+          "seen": "s43.text.016",
+          "state": "Мёртв, в закрытом контейнере; опасные остатки техник пока не извлечены."
         },
         {
-          "state": "Мёртв; останки доставлены в закрытом контейнере в изоляционную секционную госпиталя, окружены активным коконом отростков Шики."
+          "state": "Мёртв, в закрытом контейнере; опасные остатки техник пока не извлечены."
         }
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
         "recovery/HOT.json",
-        "s43.text.015"
+        "s43.text.016"
       ]
     },
     "kira": {
@@ -10020,12 +10019,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.014",
-          "state": "Вне сцены; ухудшение физического состояния от ранения зафиксировано системой, Шики его не наблюдает."
+          "seen": "s43.text.016",
+          "state": "Вне сцены; кровопотеря усилилась до головокружения по проверке состояния; Шики не наблюдает."
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json"
+        "recovery/cast/momoshiki.json",
+        "s43.text.016"
       ]
     },
     "morioka_escort_leader": {
@@ -15116,6 +15116,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.016",
         "s43.text.015"
       ]
     },
@@ -42247,5 +42248,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4313
+  "source_turns_indexed": 4314
 }
