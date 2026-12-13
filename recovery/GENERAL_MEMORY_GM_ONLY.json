@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.009",
+  "cursor": "s43.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -945,14 +945,10 @@
         {
           "seen": "s43.text.009",
           "state": "Идёт с семьёй, оборачивается к отцу."
-        },
-        {
-          "state": "Идёт с семьёй, оборачивается к отцу."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -1324,7 +1320,7 @@
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s43.text.009",
+          "seen": "s43.text.010",
           "state": "Прикрывает проход и оставшихся людей.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -1766,7 +1762,7 @@
       "id": "darui",
       "kind": "npc",
       "label": "Даруи",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0011-02-17T19:58:00",
@@ -1774,13 +1770,6 @@
           "source": "archive/session-027-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s27.text.028"
-        },
-        {
-          "at": "0028-04-21T16:30:15",
-          "excerpt": "стые потоки чакры устремились к глазу в ней. Сфера исчезла прежде, чем достигла тела незнакомца. У края арены Даруи помогал охране выводить людей из-под осыпавшихся конструкций. Песчаная стена Гаары всё ещё стояла. Киншики снова поднял оружие. Теперь каждый ег",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.005"
         },
         {
           "at": "0028-04-21T16:30:26",
@@ -1795,23 +1784,31 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.009"
+        },
+        {
+          "at": "0028-04-21T16:32:00",
+          "excerpt": "ку осталась полоска подсыхающей крови. **Мугами Шики:** — Чёрт, не видел подготовки переноса. Это странно. Даруи, вернувшийся от места исчезновения пришельца, услышал последние слова. **Даруи:** — Я тоже ничего не заметил. Только дёрнулось пространство. Даже р",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.010"
         }
       ],
       "projections": [
         {
           "role": "Пятый Райкагэ, глава Кумогакуре",
-          "seen": "s43.text.009",
-          "state": "Держит линию выхода.",
+          "seen": "s43.text.010",
+          "state": "Подтвердил внезапное исчезновение Момошики.",
           "voice": "Спокойный, немногословный, прагматичный."
         },
         {
           "role": "Пятый Райкагэ, глава Кумогакуре",
-          "state": "Держит линию выхода."
+          "state": "Подтвердил внезапное исчезновение Момошики."
         }
       ],
       "sources": [
         "recovery/cast/darui.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.010"
       ]
     },
     "deidara": {
@@ -2889,7 +2886,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 128,
+      "mention_count": 129,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2897,13 +2894,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0028-04-21T16:30:26",
-          "excerpt": "от собственной боли и опустился на колено. Из горла вновь вырвался кашель. По площадке зашелестел песок. Гаара вышел из-за преграды. Поток песчинок потянулся к Киншики, огибая обломки. С другой стороны Куроцучи спрыгнула на землю; под её ногами приподнялась ка",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.007"
         },
         {
           "at": "0028-04-21T16:30:28",
@@ -2918,21 +2908,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.009"
+        },
+        {
+          "at": "0028-04-21T16:32:00",
+          "excerpt": "амару, слышал? Пусть инфекционисты сами решают, как его перевозить. До их приезда никому туда не лезть. Гаара поднял вокруг погибшего невысокое песчаное ограждение. Сквозь пролом в стене арены уже виднелись люди в медицинских жилетах, спешившие к пострадавшим.",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.010"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.009",
-          "state": "Удерживает периметр, не прикасается к телу."
+          "seen": "s43.text.010",
+          "state": "Изолирует место гибели Киншики песчаным ограждением."
         },
         {
-          "state": "Удерживает периметр, не прикасается к телу."
+          "state": "Изолирует место гибели Киншики песчаным ограждением."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
         "recovery/HOT.json",
-        "s43.text.009"
+        "s43.text.010"
       ]
     },
     "gai": {
@@ -4330,14 +4327,10 @@
         {
           "seen": "s43.text.009",
           "state": "Спросила мать, почему Шики живёт здесь."
-        },
-        {
-          "state": "Спросила мать, почему Шики живёт здесь."
         }
       ],
       "sources": [
-        "recovery/cast/himawari.json",
-        "recovery/HOT.json"
+        "recovery/cast/himawari.json"
       ]
     },
     "hinata": {
@@ -4384,14 +4377,10 @@
         {
           "seen": "s43.text.009",
           "state": "Уводит Химавари и Боруто к выходу."
-        },
-        {
-          "state": "Уводит Химавари и Боруто к выходу."
         }
       ],
       "sources": [
-        "recovery/cast/hinata.json",
-        "recovery/HOT.json"
+        "recovery/cast/hinata.json"
       ]
     },
     "hiraishin_quarry_barracks_s21": {
@@ -6684,7 +6673,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.009",
+          "seen": "s43.text.010",
           "state": "Мёртв, голова отсечена."
         },
         {
@@ -6693,8 +6682,7 @@
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
-        "recovery/HOT.json",
-        "s43.text.009"
+        "recovery/HOT.json"
       ]
     },
     "kira": {
@@ -7814,7 +7802,7 @@
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s43.text.009",
+          "seen": "s43.text.010",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         },
@@ -10056,8 +10044,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json",
-        "s43.text.009"
+        "recovery/cast/momoshiki.json"
       ]
     },
     "morioka_escort_leader": {
@@ -10483,17 +10470,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.009",
-          "state": "Потрясён исходом, распорядился оградить тело и вызвать медиков."
+          "seen": "s43.text.010",
+          "state": "Поручил изолировать тело и привлечь инфекционистов, заинтересован внезапным переносом."
         },
         {
-          "state": "Потрясён исходом, распорядился оградить тело и вызвать медиков."
+          "state": "Поручил изолировать тело и привлечь инфекционистов, заинтересован внезапным переносом."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s43.text.009"
+        "s43.text.010"
       ]
     },
     "neji": {
@@ -34247,7 +34234,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.009",
+        "s43.text.010",
         "s42.text.060",
         "s43.text.001",
         "s43.text.002",
@@ -34256,7 +34243,8 @@
         "s43.text.005",
         "s43.text.006",
         "s43.text.007",
-        "s43.text.008"
+        "s43.text.008",
+        "s43.text.009"
       ]
     },
     "place:f6eff379ab665ff1": {
@@ -38047,16 +38035,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.009",
-          "state": "Направляет охрану к выходам."
+          "seen": "s43.text.010",
+          "state": "Передаёт распоряжение медицинской службе, уточняет пострадавших."
         },
         {
-          "state": "Направляет охрану к выходам."
+          "state": "Передаёт распоряжение медицинской службе, уточняет пострадавших."
         }
       ],
       "sources": [
         "recovery/cast/shikamaru.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.010"
       ]
     },
     "shiki": {
@@ -42264,5 +42253,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4307
+  "source_turns_indexed": 4308
 }
