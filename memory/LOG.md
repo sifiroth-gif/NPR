@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.057: Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`)
 - s42.text.056: Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Гаара (`npc/gaara`), бой
 - s42.text.055: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
 - s42.text.054: Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`)
@@ -60,4 +61,3 @@
 - s41.text.098: Суйгецу Ходзуки (`npc/suigetsu`)
 - s41.text.097: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s41.text.096: Мугами Карин (`npc/karin`), Мугами Нао (`npc/nao`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), поправки игрока: 1
-- s41.text.095: mugami_karin (`npc/mugami_karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Нао (`npc/nao`)
