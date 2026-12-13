@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.008: Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), вещь `s42_nuibari_candidate`, бой
 - s42.text.007: Распорядитель склада (`npc/s42_foreman`), вещь `s42_nuibari_candidate`, бой
 - s42.text.006: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), Охранник двери подвала (`npc/s42_cell_guard`), вещь `s42_nuibari_candidate`, бой
 - s42.text.005: Человек с лампой у ворот склада (`npc/s42_warehouse_guard_1`), Второй человек у стены склада (`npc/s42_warehouse_guard_2`), Распорядитель склада (`npc/s42_foreman`), Охранник двери подвала (`npc/s42_cell_guard`), Женщина из подвала (`npc/s42_captive_mother`), Юноша из подвала (`npc/s42_captive_youth`), бой, поправки игрока: 1

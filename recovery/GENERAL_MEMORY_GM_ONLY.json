@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.007",
+  "cursor": "s42.text.008",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -34037,6 +34037,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s42.text.008",
         "s42.text.007"
       ]
     },
@@ -36418,7 +36419,8 @@
     "s42_cell_guard": {
       "aliases": [
         "s42 cell guard",
-        "Охранник двери подвала"
+        "Охранник двери подвала",
+        "s42_cell_guard"
       ],
       "facts": [],
       "id": "s42_cell_guard",
@@ -36428,16 +36430,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.007",
-          "state": "Завершил снятие браслетов у шести пленников, остаётся в складе."
+          "seen": "s42.text.008",
+          "state": "Положил ключи на стол и отошёл от Шики."
         },
         {
-          "state": "Завершил снятие браслетов у шести пленников, остаётся в складе."
+          "state": "Положил ключи на стол и отошёл от Шики."
         }
       ],
       "sources": [
         "recovery/cast/s42_cell_guard.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s42.text.008"
       ]
     },
     "s42_foreman": {
@@ -36454,32 +36457,46 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.007",
-          "state": "Вызвал по телефону патруль пограничного поста, сообщил об удержании людей, сел ждать; спросил имя Шики."
+          "seen": "s42.text.008",
+          "state": "Опустился на пол, подавлен аурой, патруль вызван."
         },
         {
-          "state": "Вызвал по телефону патруль пограничного поста, сообщил об удержании людей, сел ждать; спросил имя Шики."
+          "state": "Опустился на пол, подавлен аурой, патруль вызван."
         }
       ],
       "sources": [
         "recovery/cast/s42_foreman.json",
         "recovery/HOT.json",
-        "s42.text.007"
+        "s42.text.008"
       ]
     },
     "s42_nuibari_candidate": {
       "aliases": [
-        "s42 nuibari candidate"
+        "s42 nuibari candidate",
+        "Клинок, названный Нуибари"
       ],
       "facts": [],
       "id": "s42_nuibari_candidate",
       "kind": "item",
-      "label": "s42 nuibari candidate",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
+      "label": "Клинок, названный Нуибари",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-04-16T20:13:00",
+          "excerpt": "рытым. **Ход Шики.** Шики призвал освобождённых уйти и спросил о мече. Шестеро покинули склад. Распорядитель показал клинок, названный Нуибари, в открытом футляре; подлинность ещё не проверена.",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.006"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s42.text.008"
+        }
+      ],
       "sources": [
-        "s42.text.007"
+        "s42.text.008"
       ]
     },
     "s42_prisoner": {
@@ -36516,7 +36533,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.007",
+          "seen": "s42.text.008",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -36541,7 +36558,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s42.text.007",
+          "seen": "s42.text.008",
           "state": "Без сознания после быстрого удара Шики; дыхание сохранено."
         },
         {
@@ -41556,8 +41573,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "s42_nuibari_candidate",
+      "source": "s42.text.008",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4245
+  "source_turns_indexed": 4246
 }
