@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.058: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.057: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.056: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.055: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
@@ -46,4 +47,3 @@
 - s41.text.002: Хаширама Сенджу (`npc/hashirama`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Химавари Узумаки (`npc/himawari`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s41.text.001: Хаширама Сенджу (`npc/hashirama`), Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.100: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`), Хаширама Сенджу (`npc/hashirama`), Цунадэ (`npc/tsunade`), Минато Намикадзе (`npc/minato`)
-- s40.text.098: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
