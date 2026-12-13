@@ -313,6 +313,7 @@
 - Страна Огня, южные ворота Храма Огня · `places/strana-ognya-yuzhnye-vorota-khrama-ognya` · 2 ход(ов), s15–s15
 - Страна Огня, западный пограничный пост на дороге из Страны Травы · `places/strana-ognya-zapadnyy-pogranichnyy-post-na-doroge-iz-strany-` · 2 ход(ов), s15–s15
 - Страна Рек, дорога вдоль реки · `places/strana-rek-doroga-vdol-reki` · 2 ход(ов), s12–s12
+- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 2 ход(ов), s43–s43
 - Страна Рек, грузовое помещение склада · `places/strana-rek-gruzovoe-pomeshchenie-sklada` · 2 ход(ов), s42–s42
 - Страна Рек, каменный уступ у реки · `places/strana-rek-kamennyy-ustup-u-reki` · 2 ход(ов), s11–s11
 - Страна Рек, северное ущелье у убежища Акацуки · `places/strana-rek-severnoe-ushchele-u-ubezhishcha-akatsuki` · 2 ход(ов), s11–s11
@@ -490,7 +491,6 @@
 - Страна Рек, дорога к южному перевалу · `places/strana-rek-doroga-k-yuzhnomu-perevalu` · 1 ход(ов), s12–s12
 - Страна Рек, дорога на северо-восток от убежища · `places/strana-rek-doroga-na-severo-vostok-ot-ubezhishcha` · 1 ход(ов), s25–s25
 - Страна Рек, дорога у внешних ворот Седьмого колодца · `places/strana-rek-doroga-u-vneshnikh-vorot-sedmogo-kolodtsa` · 1 ход(ов), s09–s09
-- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 1 ход(ов), s43–s43
 - Страна Рек, горная тропа от убежища в направлении Страны Железа · `places/strana-rek-gornaya-tropa-ot-ubezhishcha-v-napravlenii-strany` · 1 ход(ов), s24–s24
 - Страна Рек, кабинет лекаря предгорной деревни · `places/strana-rek-kabinet-lekarya-predgornoy-derevni` · 1 ход(ов), s20–s20
 - Страна Рек, лес перед пограничным постом Страны Огня · `places/strana-rek-les-pered-pogranichnym-postom-strany-ognya` · 1 ход(ов), s25–s25
