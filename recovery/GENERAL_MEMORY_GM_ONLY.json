@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.020",
+  "cursor": "s43.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,22 +949,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s43.text.020:0": {
-      "aliases": [
-        "canon:s43.text.020:0",
-        "s43.text.020: По разрешению игрока (уточнение: развитие может произойти за кадром, но требует объяснения) установлена новая история Саске: после многолетних исследований сочетания "
-      ],
-      "facts": [],
-      "id": "canon:s43.text.020:0",
-      "kind": "canon",
-      "label": "s43.text.020: По разрешению игрока (уточнение: развитие может произойти за кадром, но требует объяснения) установлена новая история Саске: после многолетних исследований сочетания ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.020"
       ]
     },
     "captain_x": {
@@ -5138,7 +5122,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 454,
+      "mention_count": 455,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5146,13 +5130,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-04-17T12:27:00",
-          "excerpt": "о домой, а потом к даймё. Всем хорошего дня, господа. — До встречи, Шики-сан, — *отозвался Кисамэ*. — Итачи будет рад услышать новости. А насчёт поездки в Туман я сообщу отдельно. Связь прервалась. Тёдзюро поднялся из-за стола и протянул Шики руку. — Буду ждат",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.042"
         },
         {
           "at": "0028-04-21T16:30:00",
@@ -5167,6 +5144,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.020"
+        },
+        {
+          "at": "0028-04-22T09:20:00",
+          "excerpt": "о даже не предполагал. Шики невольно улыбнулся. Ему вспомнилась та давняя лаборатория, запах лекарств, Итачи, склонившийся над младшим братом. Саске было тогда столько лет, сколько сейчас приблизительно было некоторым участникам экзамена. С каким недоверием он",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.021"
         }
       ],
       "projections": [
@@ -6094,8 +6078,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s43.text.020"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -10036,8 +10019,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json",
-        "s43.text.020"
+        "recovery/cast/momoshiki.json"
       ]
     },
     "morioka_escort_leader": {
@@ -29925,6 +29907,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.021",
         "s43.text.020"
       ]
     },
@@ -37552,17 +37535,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.020",
-          "state": "Показал собственный левый Риннеган с шестью томоэ, пробуждённый 14.04.1305; правый ВМШ сохранён."
-        },
-        {
-          "state": "Показал собственный левый Риннеган с шестью томоэ, пробуждённый 14.04.1305; правый ВМШ сохранён."
+          "seen": "s43.text.021",
+          "state": "Назвал Риннешаринган рабочим названием своего нового глаза, предложил позднее обследование с Сакурой; направился к Наруто."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s43.text.020"
+        "s43.text.021"
       ]
     },
     "sayu": {
@@ -42285,5 +42264,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4317
+  "source_turns_indexed": 4318
 }

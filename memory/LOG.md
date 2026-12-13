@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.021: Саске Учиха (`npc/sasuke`)
 - s43.text.020: Саске Учиха (`npc/sasuke`), Мугами Карин (`npc/karin`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.019: Неизвестный крупный пришелец (`npc/kinshiki`), Саске Учиха (`npc/sasuke`), Мугами Карин (`npc/karin`)
 - s43.text.018: поправки игрока: 1
@@ -59,4 +60,3 @@
 - s42.text.024: Тэруми Мэй (`npc/terumi_mei`), Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_nuibari_candidate`
 - s42.text.023: Суйгецу Ходзуки (`npc/suigetsu`)
 - s42.text.022: Суйгецу Ходзуки (`npc/suigetsu`)
-- s42.text.021: Тэруми Мэй (`npc/terumi_mei`), Суйгецу Ходзуки (`npc/suigetsu`)
