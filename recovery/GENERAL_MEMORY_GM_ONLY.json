@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.038",
+  "cursor": "s42.text.039",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -936,6 +936,22 @@
         "recovery/cast/boruto.json"
       ]
     },
+    "canon:s42.text.039:0": {
+      "aliases": [
+        "canon:s42.text.039:0",
+        "17.04.1305: экспертная предварительная оценка Тёдзюро малой скрытой деревни с нуля (несколько сотен жителей, несколько десятков шиноби, госпиталь и школа) 150–360 млн рё с резервом"
+      ],
+      "facts": [],
+      "id": "canon:s42.text.039:0",
+      "kind": "canon",
+      "label": "17.04.1305: экспертная предварительная оценка Тёдзюро малой скрытой деревни с нуля (несколько сотен жителей, несколько десятков шиноби, госпиталь и школа) 150–360 млн рё с резервом",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s42.text.039"
+      ]
+    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1271,7 +1287,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 38,
+      "mention_count": 39,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1279,13 +1295,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-17T11:55:00",
-          "excerpt": "caption> *Киригакуре. Резиденция Мидзукагэ.* — А давайте ему позвоним, — *Шики достал коммуникатор*. Тёдзюро отложил приготовленное приглашение. Шики вызвал Кисамэ по прежнему каналу. — Да, Шики-сан? — Кисамэ, я у Мидзукагэ. Есть предложение, — *Шики взглянул ",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.036"
         },
         {
           "at": "0028-04-17T12:03:00",
@@ -1300,12 +1309,19 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.038"
+        },
+        {
+          "at": "0028-04-17T12:12:00",
+          "excerpt": "стоит построить скрытую деревню? — *спросил Шики*. Мэй так и осталась сидеть с чуть приоткрытым ртом. Тёдзюро снял очки и положил их на стол. — Целую деревню? Из коммуникатора донёсся смех Кисамэ. — Вот это, я понимаю, разговор о преемнике! Тёдзюро достал чист",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.039"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s42.text.038",
+          "seen": "s42.text.039",
           "state": "Предложил добровольную преемственность Самэхады без срока передачи; готов обсуждать обучение вне деревни.",
           "voice": "Вежливый, слегка смущённый."
         },
@@ -13525,7 +13541,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.038",
+        "s42.text.039",
         "s42.text.024",
         "s42.text.025",
         "s42.text.026",
@@ -13534,7 +13550,8 @@
         "s42.text.029",
         "s42.text.035",
         "s42.text.036",
-        "s42.text.037"
+        "s42.text.037",
+        "s42.text.038"
       ]
     },
     "place:1b2c8591fcfd31c7": {
@@ -39848,7 +39865,7 @@
       "projections": [
         {
           "role": "Пятая Мидзукагэ.",
-          "seen": "s42.text.038",
+          "seen": "s42.text.039",
           "state": "Поддержала преемство без принудительного срока передачи Самэхады.",
           "voice": "Мягкая, властная, не терпит перебиваний."
         },
@@ -41779,5 +41796,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4276
+  "source_turns_indexed": 4277
 }
