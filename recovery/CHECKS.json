@@ -1,7 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s41.text.051",
+ "cursor": "s41.text.052",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s41.text.052",
+   "kind": "cognition",
+   "text": "mugami_yui: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  },
+  {
+   "turn": "s41.text.052",
+   "kind": "cognition",
+   "text": "sarada: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
