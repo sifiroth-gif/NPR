@@ -219,6 +219,7 @@
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакуре, приют Ноно · `places/konokhagakure-priyut-nono` · 3 ход(ов), s40–s40
 - Конохагакурэ, реабилитационное отделение госпиталя · `places/konokhagakure-reabilitatsionnoe-otdelenie-gospitalya` · 3 ход(ов), s28–s28
+- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 3 ход(ов), s41–s41
 - Конохагакуре, Центральный госпитальный блок · `places/konokhagakure-tsentralnyy-gospitalnyy-blok` · 3 ход(ов), s02–s02
 - Конохагакуре, Восточный госпиталь · `places/konokhagakure-vostochnyy-gospital` · 3 ход(ов), s01–s01
 - Кумогакуре, кабинет Эя · `places/kumogakure-kabinet-eya` · 3 ход(ов), s27–s27
@@ -257,7 +258,6 @@
 - Конохагакуре, Медицинский учебный кабинет восточного госпиталя · `places/konokhagakure-meditsinskiy-uchebnyy-kabinet-vostochnogo-gosp` · 2 ход(ов), s01–s01
 - Конохагакуре, Полигон №44 · `places/konokhagakure-poligon-n44` · 2 ход(ов), s01–s01
 - Конохагакуре, северо-западный резервный полигон · `places/konokhagakure-severo-zapadnyy-rezervnyy-poligon` · 2 ход(ов), s17–s17
-- Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 2 ход(ов), s41–s41
 - Конохагакуре, торговый квартал у гостиницы и чайной · `places/konokhagakure-torgovyy-kvartal-u-gostinitsy-i-chaynoy` · 2 ход(ов), s15–s15
 - Конохагакуре, Тренировочная площадка за госпиталем · `places/konokhagakure-trenirovochnaya-ploshchadka-za-gospitalem` · 2 ход(ов), s01–s01
 - Конохагакуре, Тренировочный полигон за восточной оградой госпиталя · `places/konokhagakure-trenirovochnyy-poligon-za-vostochnoy-ogradoy-g` · 2 ход(ов), s01–s01

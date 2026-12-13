@@ -3,4 +3,4 @@
 ТОЛЬКО ВЕДУЩИЙ. Не раскрывать без добытых в игре доказательств.
 
 ## Психика
-- cognition: orochimaru_shiki_acquaintance: turn: s41.text.061; stimulus: Лет двадцать; outcome: received; affect: curiosity; affect_strength: 2; limit: hypothesis; evidence_ids: edb6b59f90a1486cad2a8bba04d6820be50e57dd6a2e29970bb5a701745b137f
+- cognition: orochimaru_shiki_acquaintance: turn: s41.text.061; stimulus: Лет двадцать; outcome: received; affect: curiosity; affect_strength: 2; limit: hypothesis; evidence_ids: edb6b59f90a1486cad2a8bba04d6820be50e57dd6a2e29970bb5a701745b137f; orochimaru_mitsuki_omission: turn: s41.text.062; stimulus: Про вас, молодой человек, он мне тоже не рассказывал.; outcome: received; affect: curiosity; affect_strength: 1; limit: hypothesis; evidence_ids: 8371a16227cc357bfd3d58f728f7483fab69d652f9ef7def4d550aca7abb98aa
