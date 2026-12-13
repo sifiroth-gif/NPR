@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.040: Тёдзюро (`npc/chojuro`), поправки игрока: 2
 - s42.text.039: поправки игрока: 1
 - s42.text.037: Кисамэ Хошигаки (`npc/kisame`), Тёдзюро (`npc/chojuro`)
 - s42.text.036: Кисамэ Хошигаки (`npc/kisame`)
@@ -60,4 +61,3 @@
 - s41.text.081: Молодая бурая змея (`npc/refuge_young_snake_1305`)
 - s41.text.080: Мугами Карин (`npc/karin`), Молодая бурая змея (`npc/refuge_young_snake_1305`)
 - s41.text.079: Мугами Карин (`npc/karin`), Суйгецу Ходзуки (`npc/suigetsu`), Джуго (`npc/jugo`)
-- s41.text.078: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
