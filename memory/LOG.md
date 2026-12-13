@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.025: Джуго (`npc/jugo`), Коюки (`npc/western_nest_young_courier`), Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.024: Боруто Узумаки (`npc/boruto`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Неизвестный тонкий пришелец (`npc/momoshiki`), вещь `fuchikage_haori`, вещь `fuchikage_hat`, вещь `fuchigakure`, поправки игрока: 1
 - s43.text.023: Тика Сихоин (`npc/tika_shihoin`), tika (`npc/tika`), Конан (`npc/konan`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Боруто Узумаки (`npc/boruto`), вещь `fuchigakure`, вещь `fuchikage_haori`, план сюжета, поправки игрока: 1
 - s43.text.022: Мугами Карин (`npc/karin`), tika (`npc/tika`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), вещь `fuchigakure`, план сюжета, поправки игрока: 2
@@ -59,4 +60,3 @@
 - s42.text.028: поправки игрока: 1
 - s42.text.027: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_nuibari_candidate`, поправки игрока: 1
 - s42.text.026: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_nuibari_candidate`
-- s42.text.025: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), Тэруми Мэй (`npc/terumi_mei`)

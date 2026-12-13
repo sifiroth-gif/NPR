@@ -205,6 +205,7 @@
 - Рьючидо, глубинные пещеры · `places/ryuchido-glubinnye-peshchery` · 4 ход(ов), s29–s29
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 4 ход(ов), s23–s39
 - Страна Рек, берег реки у дома семьи Мугами · `places/strana-rek-bereg-reki-u-doma-semi-mugami` · 4 ход(ов), s29–s40
+- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 4 ход(ов), s43–s43
 - Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 4 ход(ов), s37–s38
 - Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, резиденция даймё · `places/strana-rek-rezidentsiya-dayme` · 4 ход(ов), s42–s42
@@ -245,7 +246,6 @@
 - Страна Огня, северо-восточная дорога · `places/strana-ognya-severo-vostochnaya-doroga` · 3 ход(ов), s25–s25
 - Страна Рек, берег реки возле дома семьи Мугами · `places/strana-rek-bereg-reki-vozle-doma-semi-mugami` · 3 ход(ов), s29–s29
 - Страна Рек, «Чёрный створ» · `places/strana-rek-chernyy-stvor` · 3 ход(ов), s09–s09
-- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 3 ход(ов), s43–s43
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
