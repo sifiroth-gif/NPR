@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.049",
+  "cursor": "s41.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -10080,14 +10080,21 @@
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s41.text.032",
+          "seen": "s41.text.051",
           "state": "Прибыла с отцом к Минато; встреча с Сарадой в 10:00, Сакура может принять после полудня при отсутствии срочной работы.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
+          "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
+        },
+        {
+          "fears": "Не установлены.",
+          "role": "Старшая дочь",
+          "state": "Прибыла с отцом к Минато; встреча с Сарадой в 10:00, Сакура может принять после полудня при отсутствии срочной работы.",
           "wants": "Узнать, думал ли о ней отец, пока они жили порознь. Интересуется животными, листает подаренную книгу."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json"
+        "recovery/cast/mugami_yui.json",
+        "recovery/HOT.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -13209,6 +13216,25 @@
       "projections": [],
       "sources": [
         "s16.text.092"
+      ]
+    },
+    "place:17cd67c28e699a32": {
+      "aliases": [
+        "place:17cd67c28e699a32",
+        "Конохагакуре, центральный госпиталь, вестибюль",
+        "Конохагакуре",
+        "центральный госпиталь",
+        "вестибюль"
+      ],
+      "facts": [],
+      "id": "place:17cd67c28e699a32",
+      "kind": "place",
+      "label": "Конохагакуре, центральный госпиталь, вестибюль",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s41.text.051"
       ]
     },
     "place:1850dfd33de4974d": {
@@ -19356,7 +19382,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s41.text.049",
         "s15.text.123",
         "s15.text.124",
         "s15.text.189",
@@ -19368,7 +19393,9 @@
         "s16.text.135",
         "s19.text.126",
         "s19.text.127",
-        "s19.text.128"
+        "s19.text.128",
+        "s41.text.049",
+        "s41.text.050"
       ]
     },
     "place:5af726c25b70b51c": {
@@ -36128,12 +36155,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.032",
+          "seen": "s41.text.051",
+          "state": "Договорилась прийти к Минато за Юи в 10:00."
+        },
+        {
           "state": "Договорилась прийти к Минато за Юи в 10:00."
         }
       ],
       "sources": [
-        "recovery/cast/sarada.json"
+        "recovery/cast/sarada.json",
+        "recovery/HOT.json"
       ]
     },
     "saske_uchikha": {
@@ -36812,12 +36843,11 @@
       ],
       "projections": [
         {
-          "seen": "s41.text.049"
+          "seen": "s41.text.050"
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/cast/shiki.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40918,5 +40948,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4189
+  "source_turns_indexed": 4191
 }
