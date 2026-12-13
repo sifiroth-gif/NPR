@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.016",
+  "cursor": "s43.text.017",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6657,17 +6657,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.016",
-          "state": "Мёртв, в закрытом контейнере; опасные остатки техник пока не извлечены."
+          "seen": "s43.text.017",
+          "state": "Мёртв, закрытый контейнер на указанной опоре, окружён коконом отростков."
         },
         {
-          "state": "Мёртв, в закрытом контейнере; опасные остатки техник пока не извлечены."
+          "state": "Мёртв, закрытый контейнер на указанной опоре, окружён коконом отростков."
         }
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
         "recovery/HOT.json",
-        "s43.text.016"
+        "s43.text.017"
       ]
     },
     "kira": {
@@ -10024,8 +10024,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json",
-        "s43.text.016"
+        "recovery/cast/momoshiki.json"
       ]
     },
     "morioka_escort_leader": {
@@ -15116,8 +15115,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.016",
-        "s43.text.015"
+        "s43.text.017",
+        "s43.text.015",
+        "s43.text.016"
       ]
     },
     "place:29dbbe1e21977532": {
@@ -42248,5 +42248,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4314
+  "source_turns_indexed": 4315
 }
