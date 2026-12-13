@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s42.text.054",
+  "cursor": "s42.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,17 +943,13 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.054",
-          "state": "Назвал личное желание побыть с отцом после экзамена; осознал, что победа не была обязательна. Сарада ждёт его на своём поединке; спросил Шики о его отце."
-        },
-        {
-          "state": "Назвал личное желание побыть с отцом после экзамена; осознал, что победа не была обязательна. Сарада ждёт его на своём поединке; спросил Шики о его отце."
+          "seen": "s42.text.055",
+          "state": "Попросил отца пообедать вместе, ушёл с Мицуки на бой Сарады; услышал от Шики о дезертирстве и радости его отца при возвращении."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s42.text.054"
+        "s42.text.055"
       ]
     },
     "captain_x": {
@@ -1291,7 +1287,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1299,13 +1295,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-17T12:27:00",
-          "excerpt": "мэ*. — Итачи будет рад услышать новости. А насчёт поездки в Туман я сообщу отдельно. Связь прервалась. Тёдзюро поднялся из-за стола и протянул Шики руку. — Буду ждать вас в Конохе. Что касается Ходзуки-сана, мы закончим оформление соглашения сегодня. Полагаю, ",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.042"
         },
         {
           "at": "0028-04-17T12:46:00",
@@ -1320,6 +1309,13 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.048"
+        },
+        {
+          "at": "0028-04-20T11:24:00",
+          "excerpt": "енем объявляли перерыв. Из ложи вышел Шикамару; заметив Шики, он приостановился. — Наруто освободится к полудню. Гаара уже здесь, Тёдзюро тоже. Остальные подойдут позже. Можем устроить встречу сегодня, если хочешь. Из открытой двери за его спиной доносился гол",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.055"
         }
       ],
       "projections": [
@@ -2828,7 +2824,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 117,
+      "mention_count": 118,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -2836,13 +2832,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0013-03-11T20:08:00",
-          "excerpt": "аскэ, Итачи, Кисамэ, Наруто, Хината, Сакура, Какаши, Джирая, Цунадэ, Обито, Конан, Эй, Ооноки, Мэй, Гаара, Минато, Хаширама, Тобирама, Хирузен....все? Такое ощущение что не все <caption>Понедельник, 11 марта 1290 года · 20:08</caption> ### Страна Рек. Дом семь",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.022"
         },
         {
           "at": "0013-03-24T12:23:00",
@@ -2857,6 +2846,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.065"
+        },
+        {
+          "at": "0028-04-20T11:24:00",
+          "excerpt": "На арене тем временем объявляли перерыв. Из ложи вышел Шикамару; заметив Шики, он приостановился. — Наруто освободится к полудню. Гаара уже здесь, Тёдзюро тоже. Остальные подойдут позже. Можем устроить встречу сегодня, если хочешь. Из открытой двери за его спи",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.055"
         }
       ],
       "projections": [
@@ -9735,7 +9731,7 @@
       "id": "mitsuki",
       "kind": "npc",
       "label": "Мицуки",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0028-04-12T19:32:00",
@@ -9743,13 +9739,6 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.013"
-        },
-        {
-          "at": "0028-04-16T17:54:00",
-          "excerpt": "о хочет сам мальчик, Мугами? Стать отшельником? Или это всё ещё давняя мечта его отца? **Ход Шики.** Шики сообщил, что Мицуки не знает змеиной речи, и предположил адаптацию его тела Орочимару к природной энергии. Змеи вспомнили Дзюго; Манда спросил о собственн",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.090"
         },
         {
           "at": "0028-04-16T17:57:00",
@@ -9764,6 +9753,13 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.054"
+        },
+        {
+          "at": "0028-04-20T11:24:00",
+          "excerpt": "же обрадоваться успел. А потом увидел его лицо. Он вытащил телефон. На экране было несколько пропущенных вызовов от Мицуки и сообщение от матери. Боруто прочитал его, прикусил губу и начал печатать. Дважды стирал написанное, наконец отправил короткую строку. —",
+          "source": "archive/session-042-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s42.text.055"
         }
       ],
       "projections": [
@@ -10304,12 +10300,13 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.051",
-          "state": "Публично дисквалифицировал сына за установленное нарушение, болезненно воспринял его упрёк; сомневается в своём поступке как отец."
+          "seen": "s42.text.055",
+          "state": "Ответил на просьбу Боруто, согласился найти время для обеда."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "s42.text.055"
       ]
     },
     "neji": {
@@ -12760,10 +12757,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s42.text.054",
+        "s42.text.055",
         "s42.text.051",
         "s42.text.052",
-        "s42.text.053"
+        "s42.text.053",
+        "s42.text.054"
       ]
     },
     "place:12f1e761b58d3e35": {
@@ -37134,8 +37132,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sarada.json",
-        "s42.text.054"
+        "recovery/cast/sarada.json"
       ]
     },
     "saske_uchikha": {
@@ -37796,12 +37793,17 @@
       ],
       "projections": [
         {
-          "seen": "s42.text.051",
-          "state": "Вместе с Шики увидел передачу устройства Боруто, запросил проверку регламента; собирается поговорить с Наруто."
+          "seen": "s42.text.055",
+          "state": "Предложил организовать встречу Кагэ сегодня после полудня."
+        },
+        {
+          "state": "Предложил организовать встречу Кагэ сегодня после полудня."
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json"
+        "recovery/cast/shikamaru.json",
+        "recovery/HOT.json",
+        "s42.text.055"
       ]
     },
     "shiki": {
@@ -42009,5 +42011,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4292
+  "source_turns_indexed": 4293
 }
