@@ -214,6 +214,7 @@
 - Ад, убежище за разрушенным мостом · `places/ad-ubezhishche-za-razrushennym-mostom` · 3 ход(ов), s36–s36
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
+- Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 3 ход(ов), s41–s41
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакуре, приют Ноно · `places/konokhagakure-priyut-nono` · 3 ход(ов), s40–s40
@@ -252,7 +253,6 @@
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
 - Конохагакуре, двор приюта Ноно · `places/konokhagakure-dvor-priyuta-nono` · 2 ход(ов), s40–s40
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01
-- Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 2 ход(ов), s41–s41
 - Конохагакуре, Медицинский читальный зал восточного госпиталя · `places/konokhagakure-meditsinskiy-chitalnyy-zal-vostochnogo-gospita` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный кабинет восточного госпиталя · `places/konokhagakure-meditsinskiy-uchebnyy-kabinet-vostochnogo-gosp` · 2 ход(ов), s01–s01
 - Конохагакуре, Полигон №44 · `places/konokhagakure-poligon-n44` · 2 ход(ов), s01–s01

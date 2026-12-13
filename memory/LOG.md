@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.055: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.054: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.053: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
 - s41.text.052: Мугами Юи (`npc/mugami_yui`), Сарада Учиха (`npc/sarada`)
@@ -46,4 +47,3 @@
 - s40.text.098: Минато Намикадзе (`npc/minato`), Цунадэ (`npc/tsunade`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s40.text.097: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Сарада Учиха (`npc/sarada`), Химавари Узумаки (`npc/himawari`), Кушина Узумаки (`npc/kushina_uzumaki`)
 - s40.text.096: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Минато Намикадзе (`npc/minato`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Мугами Карин (`npc/karin`), Кушина Узумаки (`npc/kushina_uzumaki`), поправки игрока: 1
-- s40.text.095: Саске Учиха (`npc/sasuke`), Сарада Учиха (`npc/sarada`), Мугами Карин (`npc/karin`), Сакура Харуно (`npc/sakura`)
