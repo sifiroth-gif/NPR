@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s42.text.048: Даймё Страны Рек (`npc/rivers_daimyo_s42`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`), вещь `s42_rivers_citizenship`, вещь `s42_fuchigakure_foundation`, поправки игрока: 1
 - s42.text.047: Даймё Страны Рек (`npc/rivers_daimyo_s42`), поправки игрока: 1
 - s42.text.046: Даймё Страны Рек (`npc/rivers_daimyo_s42`), поправки игрока: 1
 - s42.text.045: Даймё Страны Рек (`npc/rivers_daimyo_s42`), бой, поправки игрока: 1
@@ -60,4 +61,3 @@
 - s41.text.089: koyuki (`npc/koyuki`), Манда (`npc/manda`), sirame (`npc/sirame`)
 - s41.text.088: sirame (`npc/sirame`), Белая Змея / Хакудзя-сэннин (`npc/white_snake_sage`), Манда (`npc/manda`), koyuki (`npc/koyuki`), поправки игрока: 1
 - s41.text.087: поправки игрока: 1
-- s41.text.086: sirame (`npc/sirame`), Тёмная змея (`npc/refuge_dark_snake_1287`)

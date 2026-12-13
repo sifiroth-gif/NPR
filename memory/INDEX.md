@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s42.text.047`
+# Карта мира NPR · на ходе `s42.text.048`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,9 +6,10 @@
 - места · `places/INDEX` (568) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (427)
-- Даймё Страны Рек — Даймё Страны Рек · `npc/rivers_daimyo_s42` · в сцене
-- Мугами Юи — Старшая дочь · `npc/mugami_yui`
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
+- Мугами Юи — Старшая дочь · `npc/mugami_yui` · в сцене
+- Даймё Страны Рек — Даймё Страны Рек · `npc/rivers_daimyo_s42`
+- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Тэруми Мэй (Тэруми) — Пятая Мидзукагэ. · `npc/terumi_mei`
 - Тёдзюро — Шиноби Киригакуре при Мидзукагэ. · `npc/chojuro`
@@ -50,7 +51,6 @@
 - Кушина Узумаки (Кушина) — Воскрешённая куноичи Конохи · `npc/kushina_uzumaki`
 - Цунадэ — Светлые волосы в двух хвостах, ромбовидная печать на лбу, з… · `npc/tsunade`
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
-- Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Хаширама Сенджу (Хаширама, Сенджу) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Химавари Узумаки (Химавари) — Дочь Наруто и Хинаты, внучка Минато и Кушины. · `npc/himawari`
@@ -437,7 +437,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (281)
+## Вещи (283)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -630,8 +630,10 @@
 - `root_seal_needle` · `items/root_seal_needle`
 - `ryuchido_summoning_scroll` · `items/ryuchido_summoning_scroll`
 - `s17_early_shiki_aliquot` · `items/s17_early_shiki_aliquot`
+- `s42_fuchigakure_foundation` · `items/s42_fuchigakure_foundation`
 - `s42_kiri_identity` · `items/s42_kiri_identity`
 - `s42_nuibari_candidate` · `items/s42_nuibari_candidate`
+- `s42_rivers_citizenship` · `items/s42_rivers_citizenship`
 - `sai_note` · `items/sai_note`
 - `sakahone_sword` · `items/sakahone_sword`
 - `sasori_puppet_body` · `items/sasori_puppet_body`
