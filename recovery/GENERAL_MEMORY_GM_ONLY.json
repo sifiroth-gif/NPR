@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.026",
+  "cursor": "s43.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.026",
+          "seen": "s43.text.027",
           "state": "Сопровождает Шики к Джуго, готов затем продемонстрировать умения."
         },
         {
@@ -952,24 +952,23 @@
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s43.text.026"
+        "recovery/HOT.json"
       ]
     },
-    "canon:s43.text.026:0": {
+    "canon:s43.text.027:0": {
       "aliases": [
-        "canon:s43.text.026:0",
-        "s43.text.026: Прямое установление игрока: Шики носит свой протектор Футигакурэ на плече. Дополнительный взят отдельно и остаётся у Шики. Брак Рин Нохары и Обито Учиха впервые упомя"
+        "canon:s43.text.027:0",
+        "s43.text.027: 20.08.1305 Джуго добровольно принял принадлежность Футигакурэ и протектор из рук Шики. Просит первоначально работать в деревне и продолжать занятия с Фукасаку; оконча"
       ],
       "facts": [],
-      "id": "canon:s43.text.026:0",
+      "id": "canon:s43.text.027:0",
       "kind": "canon",
-      "label": "s43.text.026: Прямое установление игрока: Шики носит свой протектор Футигакурэ на плече. Дополнительный взят отдельно и остаётся у Шики. Брак Рин Нохары и Обито Учиха впервые упомя",
+      "label": "s43.text.027: 20.08.1305 Джуго добровольно принял принадлежность Футигакурэ и протектор из рук Шики. Просит первоначально работать в деревне и продолжать занятия с Фукасаку; оконча",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.026"
+        "s43.text.027"
       ]
     },
     "captain_x": {
@@ -2779,7 +2778,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2787,13 +2786,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-19T15:45:00",
-          "excerpt": "аботу. Боруто, завтра к утру часам к 9:00 походи к кабинету **19 августа 1305 года · 15:20–15:45** *Футигакурэ. Резиденция первого Футикагэ.* — Я не забыл, Боруто, но давай обсудим это завтра, — *сказал Шики.* — Теперь… Шики изобразил на лице глубокую скорбь. ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.024"
         },
         {
           "at": "0028-08-20T08:55:00",
@@ -2808,6 +2800,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.026"
+        },
+        {
+          "at": "0028-08-20T09:19:00",
+          "excerpt": "ть если ты захочешь стать частью этой деревни. Что скажешь? **20 августа 1305 года · 09:15–09:19** *Футигакурэ. Берег у старых ив.* — Да, — *ответил Шики с улыбкой.* Шики достал из сумки новый протектор Футигакурэ и протянул его Джуго. — Я сочту за честь, если",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.027"
         }
       ],
       "projections": [
@@ -2945,7 +2944,7 @@
       "id": "fukasaku",
       "kind": "npc",
       "label": "Фукасаку",
-      "mention_count": 87,
+      "mention_count": 88,
       "mentions": [
         {
           "at": "0010-04-23T15:18:00",
@@ -2953,13 +2952,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.143"
-        },
-        {
-          "at": "0028-04-16T17:57:00",
-          "excerpt": "*поправила Сирамэ*. — Я говорю о тех временах, когда мы ещё жили вместе с Итачи. Наставником Джуго был Фукасаку. Помнишь, он приходил к нам, а потом принёс свиток договора? Коюки вытянула шею, устраивая голову на гладком выступе скалы. — Я иногда лежала возле ",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.091"
         },
         {
           "at": "0028-04-16T18:19:00",
@@ -2974,6 +2966,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.025"
+        },
+        {
+          "at": "0028-08-20T09:19:00",
+          "excerpt": "ю новость. Джуго взял протектор обеими руками. Большим пальцем он провёл по выгравированным линиям воды. — Фукасаку говорит, что я ещё не научился справляться с собой, когда очень устаю или сержусь, — *негромко произнёс он.* — Я хотел бы защищать деревню, Шики",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.027"
         }
       ],
       "projections": [
@@ -5625,7 +5624,7 @@
       "id": "jugo",
       "kind": "npc",
       "label": "Джуго",
-      "mention_count": 105,
+      "mention_count": 106,
       "mentions": [
         {
           "at": "0010-05-31T13:20:00",
@@ -5633,13 +5632,6 @@
           "source": "archive/session-021-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s21.text.010"
-        },
-        {
-          "at": "0028-08-19T15:20:00",
-          "excerpt": "стал ли он кагэ официально или ещё не произошло официальное принятие должности. Мать Шики и сейна, Джуго, суйгетцу, его друзья из группы генинов аки и Рэн. В общем следующей сценой закрой как можно больше этих вопросов По игре: #жалобно смотрю на карин# ты же ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.023"
         },
         {
           "at": "0028-08-20T08:55:00",
@@ -5654,21 +5646,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.026"
+        },
+        {
+          "at": "0028-08-20T09:19:00",
+          "excerpt": "в.* — Да, — *ответил Шики с улыбкой.* Шики достал из сумки новый протектор Футигакурэ и протянул его Джуго. — Я сочту за честь, если ты захочешь стать частью этой деревни, — *сказал Шики.* — Что скажешь? Джуго вытер руку о штанину, собираясь принять протектор,",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.027"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.026",
-          "state": "У старых ив Футигакурэ, добровольно помогает животным; приветствовал Шики и Боруто, ожидает разговора."
+          "seen": "s43.text.027",
+          "state": "Добровольно принял протектор Футигакурэ, носит на предплечье; желает защищать деревню, первоначально работать на месте и продолжать обучение у Фукасаку. Полевой допуск и ранг не присвоены; неполный контроль приступов сохраняется."
         },
         {
-          "state": "У старых ив Футигакурэ, добровольно помогает животным; приветствовал Шики и Боруто, ожидает разговора."
+          "state": "Добровольно принял протектор Футигакурэ, носит на предплечье; желает защищать деревню, первоначально работать на месте и продолжать обучение у Фукасаку. Полевой допуск и ранг не присвоены; неполный контроль приступов сохраняется."
         }
       ],
       "sources": [
         "recovery/cast/jugo.json",
         "recovery/HOT.json",
-        "s43.text.026"
+        "s43.text.027"
       ]
     },
     "kabuto": {
@@ -10745,8 +10744,7 @@
     "obito_uchikha": {
       "aliases": [
         "obito uchikha",
-        "Обито Учиха",
-        "obito_uchikha"
+        "Обито Учиха"
       ],
       "facts": [],
       "id": "obito_uchikha",
@@ -10791,8 +10789,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/obito_uchikha.json",
-        "s43.text.026"
+        "recovery/cast/obito_uchikha.json"
       ]
     },
     "onoki": {
@@ -22137,6 +22134,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.027",
         "s43.text.026"
       ]
     },
@@ -36069,8 +36067,7 @@
     "rin_nohara": {
       "aliases": [
         "rin nohara",
-        "Рин Нохара",
-        "rin_nohara"
+        "Рин Нохара"
       ],
       "facts": [],
       "id": "rin_nohara",
@@ -36118,8 +36115,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/rin_nohara.json",
-        "s43.text.026"
+        "recovery/cast/rin_nohara.json"
       ]
     },
     "rin_nokhara": {
@@ -37058,36 +37054,6 @@
       ],
       "sources": [
         "s42.text.035"
-      ]
-    },
-    "s42_nuibari_candidate": {
-      "aliases": [
-        "s42 nuibari candidate",
-        "Клинок, названный Нуибари"
-      ],
-      "facts": [],
-      "id": "s42_nuibari_candidate",
-      "kind": "item",
-      "label": "Клинок, названный Нуибари",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0028-04-16T20:13:00",
-          "excerpt": "рытым. **Ход Шики.** Шики призвал освобождённых уйти и спросил о мече. Шестеро покинули склад. Распорядитель показал клинок, названный Нуибари, в открытом футляре; подлинность ещё не проверена.",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.006"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "chojuro",
-          "since": "s42.text.008",
-          "turn": "s42.text.027"
-        }
-      ],
-      "sources": [
-        "s42.text.027"
       ]
     },
     "s42_patrol_chief": {
@@ -39578,12 +39544,13 @@
       ],
       "projections": [
         {
-          "holder": "shiki",
-          "since": "s43.text.026"
+          "holder": "jugo",
+          "since": "s43.text.026",
+          "turn": "s43.text.027"
         }
       ],
       "sources": [
-        "s43.text.026"
+        "s43.text.027"
       ]
     },
     "suigetsu": {
@@ -42272,13 +42239,6 @@
       "type": "held_by"
     },
     {
-      "from": "s42_nuibari_candidate",
-      "source": "s42.text.027",
-      "status": "projected",
-      "to": "chojuro",
-      "type": "held_by"
-    },
-    {
       "from": "s42_kiri_identity",
       "source": "s42.text.035",
       "status": "projected",
@@ -42322,12 +42282,12 @@
     },
     {
       "from": "spare_fuchigakure_protector_s43_026",
-      "source": "s43.text.026",
+      "source": "s43.text.027",
       "status": "projected",
-      "to": "shiki",
+      "to": "jugo",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4323
+  "source_turns_indexed": 4324
 }
