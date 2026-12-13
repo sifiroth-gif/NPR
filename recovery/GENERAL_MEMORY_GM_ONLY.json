@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s41.text.091",
+  "cursor": "s41.text.092",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7329,17 +7329,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s41.text.091",
-          "state": "Обсуждает с Сирамэ посещение колонии снаружи убежища, хочет позвать Джуго."
+          "seen": "s41.text.092",
+          "state": "В разговоре с Мандой правильно повторила одно отрабатываемое сопряжение древнего слова. Свободное владение наречием не установлено."
         },
         {
-          "state": "Обсуждает с Сирамэ посещение колонии снаружи убежища, хочет позвать Джуго."
+          "state": "В разговоре с Мандой правильно повторила одно отрабатываемое сопряжение древнего слова. Свободное владение наречием не установлено."
         }
       ],
       "sources": [
         "recovery/cast/koyuki.json",
         "recovery/HOT.json",
-        "s41.text.091"
+        "s41.text.092"
       ]
     },
     "kumoi_entetsu": {
@@ -8401,7 +8401,7 @@
       "id": "manda",
       "kind": "npc",
       "label": "Манда",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0007-12-19T00:37:00",
@@ -8409,13 +8409,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.051"
-        },
-        {
-          "at": "0028-04-16T17:50:00",
-          "excerpt": "ки заключил контракт, — *сказал Шики*. — Сын Орочимару? — *отозвалась Сирамэ*. — Да, о нём я слышала. Манда повернул голову к ней. — Ещё один Орочимару, — *проворчал он*. — Надеюсь, у этого хотя бы хватит благоразумия не путать договор с правом собственности. ",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.089"
         },
         {
           "at": "0028-04-16T17:54:00",
@@ -8430,21 +8423,28 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.091"
+        },
+        {
+          "at": "0028-04-16T18:02:00",
+          "excerpt": "Манда, ты стал добрее. Заметил? <caption>Воскресенье, 16 апреля 1305 года · 17:57–18:02</caption> *Рьючидо. Логово Манды.* — Манда, ты стал добрее. Заметил? — *спросил Шики*. У",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s41.text.091",
-          "state": "Выразил интерес к личному знакомству с Мицуки, если тот захочет; не требует от Шики организовать встречу."
+          "seen": "s41.text.092",
+          "state": "Признал возможную перемену собственного отношения к окружающим; выразил уважение Шики, вспомнил каменную игрушку Йига и радость от успехов Коюки."
         },
         {
-          "state": "Выразил интерес к личному знакомству с Мицуки, если тот захочет; не требует от Шики организовать встречу."
+          "state": "Признал возможную перемену собственного отношения к окружающим; выразил уважение Шики, вспомнил каменную игрушку Йига и радость от успехов Коюки."
         }
       ],
       "sources": [
         "recovery/cast/manda.json",
         "recovery/HOT.json",
-        "s41.text.091"
+        "s41.text.092"
       ]
     },
     "manda_messenger_s28": {
@@ -9891,7 +9891,7 @@
       "id": "molodaya_zmeya",
       "kind": "npc",
       "label": "Молодая змея",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0010-04-03T12:02:30",
@@ -9899,13 +9899,6 @@
           "source": "archive/session-013-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s13.text.054"
-        },
-        {
-          "at": "0028-04-16T16:32:00",
-          "excerpt": "ого рождения было единственным знакомым домом. **Ход Шики.** Шики сказал на змеином, что убежище было и его домом. Молодая змея удивилась языку, получила пояснение матери о прежних жильцах, освободила проход и предложила познакомить его со старшими.",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.081"
         },
         {
           "at": "0028-04-16T16:43:00",
@@ -9920,6 +9913,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.084"
+        },
+        {
+          "at": "0028-04-16T18:02:00",
+          "excerpt": "его неправильно, — *ответил Манда*. Коюки довольно прищурилась. Сирамэ слегка коснулась её бока хвостом, и молодая змея умолкла. Манда медленно поднял голову. Под ней обнаружилась гладкая, отполированная годами каменная поверхность. На шее, между рядами крупны",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.092"
         }
       ],
       "projections": [
@@ -20046,11 +20046,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s41.text.091",
+        "s41.text.092",
         "s29.text.033",
         "s41.text.088",
         "s41.text.089",
-        "s41.text.090"
+        "s41.text.090",
+        "s41.text.091"
       ]
     },
     "place:5f21e7394823c4a4": {
@@ -37714,7 +37715,7 @@
       "id": "shirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 393,
+      "mention_count": 394,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -37722,13 +37723,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0028-04-16T17:50:00",
-          "excerpt": "ю, больше людей становится. Мицуки заключил контракт, — *сказал Шики*. — Сын Орочимару? — *отозвалась Сирамэ*. — Да, о нём я слышала. Манда повернул голову к ней. — Ещё один Орочимару, — *проворчал он*. — Надеюсь, у этого хотя бы хватит благоразумия не путать ",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.089"
         },
         {
           "at": "0028-04-16T17:54:00",
@@ -37743,6 +37737,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.091"
+        },
+        {
+          "at": "0028-04-16T18:02:00",
+          "excerpt": "ея всё ещё лежала на плите. — Добрее? — *переспросил Манда*. — К кому? Коюки перестала разговаривать с Сирамэ и повернулась к ним. — Ко мне, например, — *вмешалась Коюки*. — Ты сегодня уже третий раз объясняешь мне одно и то же слово. — Потому что ты третий ра",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.092"
         }
       ],
       "projections": [
@@ -38169,7 +38170,7 @@
       "id": "sirame",
       "kind": "npc",
       "label": "Сирамэ",
-      "mention_count": 393,
+      "mention_count": 394,
       "mentions": [
         {
           "at": "0010-03-25T12:17:52",
@@ -38177,13 +38178,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.067"
-        },
-        {
-          "at": "0028-04-16T17:50:00",
-          "excerpt": "ю, больше людей становится. Мицуки заключил контракт, — *сказал Шики*. — Сын Орочимару? — *отозвалась Сирамэ*. — Да, о нём я слышала. Манда повернул голову к ней. — Ещё один Орочимару, — *проворчал он*. — Надеюсь, у этого хотя бы хватит благоразумия не путать ",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.089"
         },
         {
           "at": "0028-04-16T17:54:00",
@@ -38198,11 +38192,18 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.091"
+        },
+        {
+          "at": "0028-04-16T18:02:00",
+          "excerpt": "ея всё ещё лежала на плите. — Добрее? — *переспросил Манда*. — К кому? Коюки перестала разговаривать с Сирамэ и повернулась к ним. — Ко мне, например, — *вмешалась Коюки*. — Ты сегодня уже третий раз объясняешь мне одно и то же слово. — Потому что ты третий ра",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.092"
         }
       ],
       "projections": [
         {
-          "seen": "s41.text.091",
+          "seen": "s41.text.092",
           "state": "Уточнила, что имела в виду старое убежище, где Джуго обучался у Фукасаку, а не Рьючидо."
         },
         {
@@ -38211,8 +38212,7 @@
       ],
       "sources": [
         "recovery/cast/sirame.json",
-        "recovery/HOT.json",
-        "s41.text.091"
+        "recovery/HOT.json"
       ]
     },
     "sluice_hidden_watcher": {
@@ -40374,7 +40374,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 425,
+      "mention_count": 426,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -40382,13 +40382,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0028-04-16T17:50:00",
-          "excerpt": "крошка. — Договор с человеком заключается быстрее, чем складываются отношения с ним, Мугами. Ты это знаешь. Коюки тем временем задумчиво водила кончиком хвоста по песку, скопившемуся возле стены. — А какой он, Шики? — *спросила Коюки*. — Этот Мицуки. Орочимару",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.089"
         },
         {
           "at": "0028-04-16T17:54:00",
@@ -40403,6 +40396,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.091"
+        },
+        {
+          "at": "0028-04-16T18:02:00",
+          "excerpt": "изу вверх: голова гигантского змея всё ещё лежала на плите. — Добрее? — *переспросил Манда*. — К кому? Коюки перестала разговаривать с Сирамэ и повернулась к ним. — Ко мне, например, — *вмешалась Коюки*. — Ты сегодня уже третий раз объясняешь мне одно и то же ",
+          "source": "archive/session-041-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s41.text.092"
         }
       ],
       "projections": [
@@ -41328,5 +41328,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4231
+  "source_turns_indexed": 4232
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s41.text.092: Манда (`npc/manda`), koyuki (`npc/koyuki`)
 - s41.text.091: sirame (`npc/sirame`), Манда (`npc/manda`), koyuki (`npc/koyuki`)
 - s41.text.090: Манда (`npc/manda`), sirame (`npc/sirame`), koyuki (`npc/koyuki`)
 - s41.text.089: koyuki (`npc/koyuki`), Манда (`npc/manda`), sirame (`npc/sirame`)
@@ -47,4 +48,3 @@
 - s41.text.035: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета, бой
 - s41.text.034: Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
 - s41.text.033: Катасукэ Тоно (`npc/katasuke_tono`)
-- s41.text.032: Мугами Юи (`npc/mugami_yui`), Минато Намикадзе (`npc/minato`), Сакура Харуно (`npc/sakura`), Сарада Учиха (`npc/sarada`), Катасукэ Тоно (`npc/katasuke_tono`), план сюжета
