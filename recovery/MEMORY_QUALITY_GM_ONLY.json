@@ -1,24 +1,31 @@
 {
   "current_focus": [
+    "boruto",
+    "chojuro",
     "darui",
     "gaara",
-    "naruto",
-    "shikamaru",
-    "place:f67936565f869839"
+    "himawari",
+    "hinata",
+    "kinshiki",
+    "kurotsuchi",
+    "momoshiki",
+    "naruto"
   ],
-  "cursor": "s43.text.006",
+  "cursor": "s43.text.007",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1964,
+  "focus_bytes": 3922,
   "index_entities": 1607,
-  "index_source_records": 4304,
-  "indexed_cursor": "s43.text.006",
+  "index_source_records": 4305,
+  "indexed_cursor": "s43.text.007",
   "kinds": {
     "entity": 2,
     "item": 60,
     "npc": 405,
     "place": 1140
   },
-  "missing_critical": [],
+  "missing_critical": [
+    "shikamaru"
+  ],
   "notes": [
     "Self-query tests exact aliases and source pointers, not free-form semantic accuracy.",
     "Coverage scores cannot certify complete extraction from unstructured narrative.",
@@ -474,7 +481,7 @@
   "self_query_at_1": 74,
   "self_query_at_5": 74,
   "self_query_count": 74,
-  "status": "coverage_checks_passed",
+  "status": "review_required",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
 }
