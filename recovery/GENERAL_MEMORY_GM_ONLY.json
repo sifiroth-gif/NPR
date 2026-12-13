@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.014",
+  "cursor": "s43.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -951,22 +951,6 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s43.text.014:0": {
-      "aliases": [
-        "canon:s43.text.014:0",
-        "s43.text.014: Прямая поправка игрока о Шитоне и Бётоне: после прекращения подпитки распространения не будет; поражённые бубоны и заряженный сенбон остаются опасными, требуют безопа"
-      ],
-      "facts": [],
-      "id": "canon:s43.text.014:0",
-      "kind": "canon",
-      "label": "s43.text.014: Прямая поправка игрока о Шитоне и Бётоне: после прекращения подпитки распространения не будет; поражённые бубоны и заряженный сенбон остаются опасными, требуют безопа",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.014"
-      ]
-    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1339,15 +1323,10 @@
           "seen": "s43.text.014",
           "state": "Прикрывает проход и оставшихся людей.",
           "voice": "Вежливый, слегка смущённый."
-        },
-        {
-          "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Прикрывает проход и оставшихся людей."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "recovery/HOT.json"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -1815,15 +1794,10 @@
           "seen": "s43.text.014",
           "state": "Настаивает на оперативном обмене сведениями между деревнями.",
           "voice": "Спокойный, немногословный, прагматичный."
-        },
-        {
-          "role": "Пятый Райкагэ, глава Кумогакуре",
-          "state": "Настаивает на оперативном обмене сведениями между деревнями."
         }
       ],
       "sources": [
-        "recovery/cast/darui.json",
-        "recovery/HOT.json"
+        "recovery/cast/darui.json"
       ]
     },
     "deidara": {
@@ -2934,17 +2908,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.014",
-          "state": "Песком поднял тело и поместил его в контейнер под руководством медиков, не касаясь руками."
-        },
-        {
-          "state": "Песком поднял тело и поместил его в контейнер под руководством медиков, не касаясь руками."
+          "seen": "s43.text.015",
+          "state": "Остался на арене помогать ликвидации последствий."
         }
       ],
       "sources": [
         "recovery/cast/gaara.json",
-        "recovery/HOT.json",
-        "s43.text.014"
+        "s43.text.015"
       ]
     },
     "gai": {
@@ -6688,17 +6658,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.014",
-          "state": "Мёртв, останки в закрытом контейнере; сенбон не извлекался."
+          "seen": "s43.text.015",
+          "state": "Мёртв; останки доставлены в закрытом контейнере в изоляционную секционную госпиталя, окружены активным коконом отростков Шики."
         },
         {
-          "state": "Мёртв, останки в закрытом контейнере; сенбон не извлекался."
+          "state": "Мёртв; останки доставлены в закрытом контейнере в изоляционную секционную госпиталя, окружены активным коконом отростков Шики."
         }
       ],
       "sources": [
         "recovery/cast/kinshiki.json",
         "recovery/HOT.json",
-        "s43.text.014"
+        "s43.text.015"
       ]
     },
     "kira": {
@@ -7821,15 +7791,10 @@
           "seen": "s43.text.014",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
-        },
-        {
-          "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "state": "Вышла на площадку и отрезала боковой отход нападающих."
         }
       ],
       "sources": [
-        "recovery/cast/kurotsuchi.json",
-        "recovery/HOT.json"
+        "recovery/cast/kurotsuchi.json"
       ]
     },
     "kusa_border_officer": {
@@ -10060,8 +10025,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json",
-        "s43.text.014"
+        "recovery/cast/momoshiki.json"
       ]
     },
     "morioka_escort_leader": {
@@ -15134,6 +15098,25 @@
       "sources": [
         "s02.text.151",
         "s02.text.152"
+      ]
+    },
+    "place:299ca82f5a5d9564": {
+      "aliases": [
+        "place:299ca82f5a5d9564",
+        "Конохагакуре, госпиталь, изоляционное отделение",
+        "Конохагакуре",
+        "госпиталь",
+        "изоляционное отделение"
+      ],
+      "facts": [],
+      "id": "place:299ca82f5a5d9564",
+      "kind": "place",
+      "label": "Конохагакуре, госпиталь, изоляционное отделение",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.015"
       ]
     },
     "place:29dbbe1e21977532": {
@@ -34246,7 +34229,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.014",
         "s42.text.060",
         "s43.text.001",
         "s43.text.002",
@@ -34260,7 +34242,8 @@
         "s43.text.010",
         "s43.text.011",
         "s43.text.012",
-        "s43.text.013"
+        "s43.text.013",
+        "s43.text.014"
       ]
     },
     "place:f6eff379ab665ff1": {
@@ -38053,15 +38036,10 @@
         {
           "seen": "s43.text.014",
           "state": "Организует охрану перевозки и сообщает медикам об участии Шики."
-        },
-        {
-          "state": "Организует охрану перевозки и сообщает медикам об участии Шики."
         }
       ],
       "sources": [
-        "recovery/cast/shikamaru.json",
-        "recovery/HOT.json",
-        "s43.text.014"
+        "recovery/cast/shikamaru.json"
       ]
     },
     "shiki": {
@@ -42269,5 +42247,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4312
+  "source_turns_indexed": 4313
 }
