@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.081: Госпожа Морита (`npc/fuchi_morita_mother`)
 - s43.text.080: Уно Томонари (`npc/uno_tomonari`)
 - s43.text.079: Уно Томонари (`npc/uno_tomonari`)
 - s43.text.077: бой
@@ -43,4 +44,3 @@
 - s43.text.024: Боруто Узумаки (`npc/boruto`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Неизвестный тонкий пришелец (`npc/momoshiki`), вещь `fuchikage_haori`, вещь `fuchikage_hat`, вещь `fuchigakure`, поправки игрока: 1
 - s43.text.023: Тика Сихоин (`npc/tika_shihoin`), tika (`npc/tika`), Конан (`npc/konan`), Джуго (`npc/jugo`), Суйгецу Ходзуки (`npc/suigetsu`), Боруто Узумаки (`npc/boruto`), вещь `fuchigakure`, вещь `fuchikage_haori`, план сюжета, поправки игрока: 1
 - s43.text.022: Мугами Карин (`npc/karin`), tika (`npc/tika`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), вещь `fuchigakure`, план сюжета, поправки игрока: 2
-- s43.text.021: Саске Учиха (`npc/sasuke`)

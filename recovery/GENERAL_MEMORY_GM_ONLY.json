@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.080",
+  "cursor": "s43.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1909,7 +1909,7 @@
       "id": "dzyun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1917,13 +1917,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:39:00",
-          "excerpt": "обычный разговор врача с больным, и от этого странность происходящего на крыльце становилась ещё ощутимее. — Дзюн-сан от той фирмы, что мне аппарат дала. Вот я с него и спрашиваю, — *с заметным усилием продолжила женщина*. — А вас я только попросила посмотреть",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.003"
         },
         {
           "at": "0028-04-11T14:50:00",
@@ -1938,6 +1931,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.064"
+        },
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "сь живыми. Но Дзюна спасти не удалось. Она посмотрела на Шики. Потом снова на Итачи. — Подождите. Вы, наверное, не того… Морита Дзюн. У него вот здесь зубы… — *Женщина коснулась губы указательным пальцем.* — Может, вы перепутали? Шики помнил эту щель между зуб",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
         }
       ],
       "projections": [
@@ -2574,7 +2574,7 @@
       "id": "fire_temple_travel_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -2582,13 +2582,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:39:00",
-          "excerpt": "обычный разговор врача с больным, и от этого странность происходящего на крыльце становилась ещё ощутимее. — Дзюн-сан от той фирмы, что мне аппарат дала. Вот я с него и спрашиваю, — *с заметным усилием продолжила женщина*. — А вас я только попросила посмотреть",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.003"
         },
         {
           "at": "0028-04-11T14:50:00",
@@ -2603,6 +2596,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.064"
+        },
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "сь живыми. Но Дзюна спасти не удалось. Она посмотрела на Шики. Потом снова на Итачи. — Подождите. Вы, наверное, не того… Морита Дзюн. У него вот здесь зубы… — *Женщина коснулась губы указательным пальцем.* — Может, вы перепутали? Шики помнил эту щель между зуб",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
         }
       ],
       "projections": [
@@ -2770,6 +2770,36 @@
         "recovery/cast/front_unknown.json"
       ]
     },
+    "fuchi_morita_mother": {
+      "aliases": [
+        "fuchi morita mother",
+        "Госпожа Морита"
+      ],
+      "facts": [],
+      "id": "fuchi_morita_mother",
+      "kind": "npc",
+      "label": "Госпожа Морита",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "снулась губы указательным пальцем.* — Может, вы перепутали? Шики помнил эту щель между зубами. Итачи опустил глаза. — Мы уверены, госпожа Морита. Мне очень жаль. Её руки наконец перестали двигаться. Она приоткрыла дверь шире и прислонилась к косяку. — Заходите",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s43.text.081",
+          "state": "Только что узнала о гибели сына; потрясена, просит подтверждения у главы."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_morita_mother.json",
+        "s43.text.081"
+      ]
+    },
     "fuchigakure": {
       "aliases": [
         "fuchigakure",
@@ -2779,7 +2809,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2787,13 +2817,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:10:00",
-          "excerpt": "ики и человек, который назвал себя организатором нападения. Никаких новых признаков подготовки техники у него не было. Отряд Футигакурэ ещё не прибыл. **Ход Шики.** Предводитель утверждает, что сам организовал банду бывшей речной охраны ради поборов; отрицает ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.070"
         },
         {
           "at": "0028-09-12T11:42:00",
@@ -2808,6 +2831,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.080"
+        },
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "Но оставил. Я пойду с тобой, в конце концов это моя обязанность **12 сентября 1305 года · 11:46** *Футигакурэ. Кабинет главы.* Шики надел мантию Футикагэ. Молочно-белая ткань легла поверх чёрного плаща. Ещё месяц назад эта мантия была новой, праздничной вещью;",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
         }
       ],
       "projections": [
@@ -3541,7 +3571,7 @@
       "id": "haru_brother_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -3549,13 +3579,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:39:00",
-          "excerpt": "обычный разговор врача с больным, и от этого странность происходящего на крыльце становилась ещё ощутимее. — Дзюн-сан от той фирмы, что мне аппарат дала. Вот я с него и спрашиваю, — *с заметным усилием продолжила женщина*. — А вас я только попросила посмотреть",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.003"
         },
         {
           "at": "0028-04-11T14:50:00",
@@ -3570,6 +3593,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.064"
+        },
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "сь живыми. Но Дзюна спасти не удалось. Она посмотрела на Шики. Потом снова на Итачи. — Подождите. Вы, наверное, не того… Морита Дзюн. У него вот здесь зубы… — *Женщина коснулась губы указательным пальцем.* — Может, вы перепутали? Шики помнил эту щель между зуб",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
         }
       ],
       "projections": [
@@ -5242,7 +5272,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 465,
+      "mention_count": 466,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5250,13 +5280,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:28:00",
-          "excerpt": "ить тебя 13 раз или просто сделать так что бы твое тело само себя убило. Я думаю #по коммуникатору# Итачи а у нас есть какие-нибудь соглашения о пленных преступниках и пыток, я что-то таких не припомню? **12 сентября 1305 года · 11:27** *Страна Рек. Старая пер",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.075"
         },
         {
           "at": "0028-09-12T11:29:00",
@@ -5271,6 +5294,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.080"
+        },
+        {
+          "at": "0028-09-12T12:05:00",
+          "excerpt": "оставлять ему жизнь. Но оставил. Я пойду с тобой. В конце концов, это моя обязанность, — *сказал Шики.* Итачи внимательно посмотрел на друга. — Хорошо. Он взял со стола листок с адресом. — Пойдём вместе. *** *12:01. Жилой квартал Футигакурэ.* У дома Мориты рос",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.081"
         }
       ],
       "projections": [
@@ -27754,6 +27784,24 @@
         "s10.text.053"
       ]
     },
+    "place:ac8c53b24cebe3aa": {
+      "aliases": [
+        "place:ac8c53b24cebe3aa",
+        "Футигакурэ, дом семьи Мориты",
+        "Футигакурэ",
+        "дом семьи Мориты"
+      ],
+      "facts": [],
+      "id": "place:ac8c53b24cebe3aa",
+      "kind": "place",
+      "label": "Футигакурэ, дом семьи Мориты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.081"
+      ]
+    },
     "place:ad3ba552801d7ba2": {
       "aliases": [
         "place:ad3ba552801d7ba2",
@@ -38463,7 +38511,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.080"
+          "seen": "s43.text.081"
         }
       ],
       "sources": [
@@ -41294,8 +41342,7 @@
     "uno_tomonari": {
       "aliases": [
         "uno tomonari",
-        "Уно Томонари",
-        "uno_tomonari"
+        "Уно Томонари"
       ],
       "facts": [],
       "id": "uno_tomonari",
@@ -41318,8 +41365,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/uno_tomonari.json",
-        "s43.text.080"
+        "recovery/cast/uno_tomonari.json"
       ]
     },
     "unohana": {
@@ -42701,5 +42747,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4377
+  "source_turns_indexed": 4378
 }
