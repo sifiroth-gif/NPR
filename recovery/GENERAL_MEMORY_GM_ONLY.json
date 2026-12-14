@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.058",
+  "cursor": "s43.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 44,
+      "mention_count": 45,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T16:35:00",
-          "excerpt": "Мастеру можешь изменить реплику в более правильный ключ) **23 августа 1305 года · 16:35** *Госпиталь Футигакурэ.* — Жгучая боль, рубец, нарастающий дефицит в течение семи месяцев. И самое важное — изменение динамики. Нерв был сшит, часть чувствительности верну",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.056"
         },
         {
           "at": "0028-08-23T16:39:00",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.058"
+        },
+        {
+          "at": "0028-08-23T18:20:00",
+          "excerpt": "Дальше по игре **23 августа 1305 года · 18:20** *Госпиталь Футигакурэ. Операционный блок.* До вечера Карин успела провести предоперационное обследование Кэйты. Анестезиолог ознакомился с историей болезни, уточнил переносимость прежней ан",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.059"
         }
       ],
       "projections": [
@@ -16609,7 +16609,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.058",
         "s43.text.046",
         "s43.text.047",
         "s43.text.048",
@@ -16621,7 +16620,8 @@
         "s43.text.054",
         "s43.text.055",
         "s43.text.056",
-        "s43.text.057"
+        "s43.text.057",
+        "s43.text.058"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -22517,6 +22517,26 @@
       "projections": [],
       "sources": [
         "s25.text.171"
+      ]
+    },
+    "place:7514e3bf66957535": {
+      "aliases": [
+        "place:7514e3bf66957535",
+        "Страна Рек, Футигакурэ, госпиталь, операционный блок",
+        "Страна Рек",
+        "Футигакурэ",
+        "госпиталь",
+        "операционный блок"
+      ],
+      "facts": [],
+      "id": "place:7514e3bf66957535",
+      "kind": "place",
+      "label": "Страна Рек, Футигакурэ, госпиталь, операционный блок",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.059"
       ]
     },
     "place:758d4dc21bf12ff7": {
@@ -38221,7 +38241,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.058"
+          "seen": "s43.text.059"
         }
       ],
       "sources": [
@@ -42386,5 +42406,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4355
+  "source_turns_indexed": 4356
 }

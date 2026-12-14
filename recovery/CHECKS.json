@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.058",
+ "cursor": "s43.text.059",
  "fold_errors": [],
  "checks": [
   {
@@ -19,19 +19,19 @@
    "text": "Бой «arena-1305-04-21» идёт 6 обменов: следующей сценой сведи к исходу — смерть, увечье, плен, бегство, сдача или разрыв дистанции. Новых волн не вводи."
   },
   {
-   "turn": "s43.text.056",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 4446 знаков (норма до 4000); крупнее всего: scene 728, world_reviewed 2."
-  },
-  {
    "turn": "s43.text.058",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 6472 знаков (норма до 4000); крупнее всего: scene 581, world_reviewed 2."
   },
   {
-   "turn": "s43.text.058",
+   "turn": "s43.text.059",
+   "kind": "name",
+   "text": "В ходе приметы Мацуда (hokuryo_worker_matsuda): «На чистом операционном поле остался лишь участок левого предплечья со старым рубцом». Если это Мацуда — называй и веди как hokuryo_worker_matsuda, сверив `memory/npc/hokuryo_worker_matsuda.md`; если другой человек — смени приметы, чужие не повторяй."
+  },
+  {
+   "turn": "s43.text.059",
    "kind": "will",
-   "text": "«shiki» появляется уже 12 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 13 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
