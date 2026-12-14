@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.020",
+  "cursor": "s44.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5185,7 +5185,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 474,
+      "mention_count": 475,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5193,13 +5193,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T17:31:00",
-          "excerpt": "заметным облегчением отозвалась Карин.* Она устроилась поудобнее, опершись свободной рукой о стол. — С Итачи поговори. Из наших я бы прежде всего ему предложила стать советником. Он хорошо знает людей, умеет разговаривать с представителями других деревень. И, ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.003"
         },
         {
           "at": "0028-09-12T17:34:00",
@@ -5214,23 +5207,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.020"
+        },
+        {
+          "at": "0028-09-13T07:09:00",
+          "excerpt": "Пойдем, нужно будет зайти в кабинет перед походом. Дай минуту, я соберусь. Кстати Итачи, не хочешь занять место советника футикагэ? #иду одеваюсь и возвращаюсь к нему# **13 сентября 1305 года · 06:52** *Футигакурэ. Дом семьи Мугами.* — Пойдём. Нужно будет зайт",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.021"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.020",
-          "state": "Передал вещи семье Мориты вчера вечером. Утром был в госпитале; пришёл к Шики сообщить время похорон, намерен зайти за Томонари."
-        },
-        {
-          "state": "Передал вещи семье Мориты вчера вечером. Утром был в госпитале; пришёл к Шики сообщить время похорон, намерен зайти за Томонари."
+          "seen": "s44.text.021",
+          "state": "Согласился стать советником Футикагэ при сохранении дел Кагэро, намерен прямо высказывать несогласие. Полномочия и оформление ещё не определены; ждёт Шики у резиденции."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s44.text.020"
+        "s44.text.021"
       ]
     },
     "itachi_puppet": {
@@ -6028,8 +6024,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s44.text.020"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -10231,8 +10226,7 @@
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -10280,8 +10274,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json",
-        "s44.text.020"
+        "recovery/cast/mugami_yui.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -17548,6 +17541,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.021",
         "s43.text.099",
         "s43.text.100",
         "s44.text.001",
@@ -38628,7 +38622,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.020"
+          "seen": "s44.text.021"
         }
       ],
       "sources": [
@@ -42940,5 +42934,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4416
+  "source_turns_indexed": 4417
 }
