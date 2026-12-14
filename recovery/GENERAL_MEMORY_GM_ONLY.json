@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.053",
+  "cursor": "s43.text.054",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 39,
+      "mention_count": 40,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T15:58:00",
-          "excerpt": "делать для определения основной гипотезы и цена ошибки? **23 августа 1305 года · 15:58** *Госпиталь Футигакурэ.* — Значит, у нас две конкурирующие гипотезы. И тут сначала нужно было бы ответить на последний вопрос, прежде чем выбирать методы исследования. Вы ж",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.051"
         },
         {
           "at": "0028-08-23T16:02:00",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.053"
+        },
+        {
+          "at": "0028-08-23T16:26:00",
+          "excerpt": "эйта позволите студентам провести функциональные пробы? **23 августа 1305 года · 16:26** *Госпиталь Футигакурэ.* — Да. Кэйта, позволите студентам провести функциональные пробы? — *спросил Шики.* Кэйта посмотрел на студентов. Девушка уже встала, но, заметив его",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.054"
         }
       ],
       "projections": [
@@ -16609,14 +16609,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.053",
+        "s43.text.054",
         "s43.text.046",
         "s43.text.047",
         "s43.text.048",
         "s43.text.049",
         "s43.text.050",
         "s43.text.051",
-        "s43.text.052"
+        "s43.text.052",
+        "s43.text.053"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -38216,7 +38217,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.053"
+          "seen": "s43.text.054"
         }
       ],
       "sources": [
@@ -42381,5 +42382,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4350
+  "source_turns_indexed": 4351
 }

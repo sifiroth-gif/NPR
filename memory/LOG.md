@@ -54,4 +54,3 @@
 - s42.text.057: Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`)
 - s42.text.056: Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Гаара (`npc/gaara`), бой
 - s42.text.055: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`)
-- s42.text.054: Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`)
