@@ -54,7 +54,7 @@
         if(!touched.length||(!actor.test(q.trim())&&!fullSpeech.length)){errs.push("semantic-v1: действие должно принадлежать Шики в видимой прозе или его ремарке: "+u.source);continue;}
         if(!["done","attempt"].includes(row.outcome))errs.push("semantic-v1: действие требует done/attempt: "+u.source);
         if(row.outcome==="attempt"&&!/попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов|не удалось|не вышло|преград|не дал|сорвал/i.test(q))errs.push("semantic-v1: попытка должна быть показана явно: "+u.source);
-        if(/рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля/i.test(u.source))for(const l of fullSpeech)claimed.add(l.start);
+        if(/рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля|прямой\s+речью\s+рассказ/i.test(u.source))for(const l of fullSpeech)claimed.add(l.start);
       }
       last=p;
     }
@@ -116,6 +116,6 @@
       if(!pre)cursor=p+q.length;
     }
   }
-  if(si<spoken.length&&!sceneDelegation&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
+  if(si<spoken.length&&!sceneDelegation&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля|прямой\s+речью\s+рассказ)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
   return {ok:errors.length===0,errors,units,actions:count};
 })
