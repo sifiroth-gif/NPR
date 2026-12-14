@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.064",
+  "cursor": "s43.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,22 +949,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s43.text.064:0": {
-      "aliases": [
-        "canon:s43.text.064:0",
-        "Морита Дзюн, тюнин Футигакурэ, около 25 лет, погиб при нападении на медгруппу 12.09.1305; опознан Шики s43.text.064."
-      ],
-      "facts": [],
-      "id": "canon:s43.text.064:0",
-      "kind": "canon",
-      "label": "Морита Дзюн, тюнин Футигакурэ, около 25 лет, погиб при нападении на медгруппу 12.09.1305; опознан Шики s43.text.064.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.064"
       ]
     },
     "captain_x": {
@@ -2774,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2782,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T10:40:00",
-          "excerpt": "автономию, что-то серьезное связанное с деревней на отигрыш **24 августа — 12 сентября 1305 года** *Футигакурэ.* Шики больше не получал на подпись каждое распоряжение, касавшееся повседневной жизни деревни. Госпиталь и академия работали своим порядком; дежурны",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.062"
         },
         {
           "at": "0028-09-12T11:06:00",
@@ -2803,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.064"
+        },
+        {
+          "at": "0028-09-12T11:07:02",
+          "excerpt": "ил глазами за блеснувшей в воздухе монетой, когда человек в чёрном плаще исчез вместе с погибшим. *** *Футигакурэ. Кабинет главы.* Карин стояла возле окна. На столе лежала сложенная мантия. У каменного простенка возник Шики. Он опустил тело молодого шиноби на ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.065"
         }
       ],
       "projections": [
@@ -5237,7 +5221,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 458,
+      "mention_count": 459,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5245,13 +5229,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-08-19T13:10:00",
-          "excerpt": "овиями службы согласился получить протектор Футигакурэ и занять место старшего инструктора особой подготовки. Итачи и Кисамэ помогали в рамках Кагэро. Итачи участвовал в подборе людей, Кисамэ занялся подготовкой шиноби для работы в реках и болотах. Оба сохрани",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.022"
         },
         {
           "at": "0028-09-12T10:40:00",
@@ -5266,6 +5243,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.063"
+        },
+        {
+          "at": "0028-09-12T11:07:02",
+          "excerpt": "на мокрый нефритовый протектор. — Шики… Его уже не было. Она опустилась возле погибшего. В дверях показался Итачи. — Носилки, — *сказала Карин, не поднимая головы.* — В госпиталь его. *** *Старая переправа.* Шики вернулся к летящей монете и поймал её прежде, ч",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.065"
         }
       ],
       "projections": [
@@ -25530,6 +25514,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.065",
         "s43.text.064"
       ]
     },
@@ -38338,7 +38323,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.064"
+          "seen": "s43.text.065"
         }
       ],
       "sources": [
@@ -38431,6 +38416,27 @@
       ],
       "sources": [
         "s35.text.080"
+      ]
+    },
+    "shiki_fuchi_return_coin": {
+      "aliases": [
+        "shiki fuchi return coin",
+        "Монета с личной меткой Хирайшина"
+      ],
+      "facts": [],
+      "id": "shiki_fuchi_return_coin",
+      "kind": "item",
+      "label": "Монета с личной меткой Хирайшина",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s43.text.065"
+        }
+      ],
+      "sources": [
+        "s43.text.065"
       ]
     },
     "shiki_fuchigakure_protector": {
@@ -42507,8 +42513,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_fuchi_return_coin",
+      "source": "s43.text.065",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4361
+  "source_turns_indexed": 4362
 }
