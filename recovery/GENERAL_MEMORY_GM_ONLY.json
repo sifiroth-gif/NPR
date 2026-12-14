@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.060",
+  "cursor": "s43.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -951,20 +951,20 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s43.text.060:0": {
+    "canon:s43.text.061:0": {
       "aliases": [
-        "canon:s43.text.060:0",
-        "s43.text.060: Фудзимото Кэйта, операция 23.08.1305. Сочетанная травматическая неврома в непрерывности локтевого нерва и рубцовая компрессия. Полное клиническое восстановление к 24."
+        "canon:s43.text.061:0",
+        "s43.text.061: Кэйта — контроль 27.08.1305, три дня лёгкая бытовая активность без нагрузки; при благополучии две недели без предельных нагрузок, затем снятие медограничений (ориенти"
       ],
       "facts": [],
-      "id": "canon:s43.text.060:0",
+      "id": "canon:s43.text.061:0",
       "kind": "canon",
-      "label": "s43.text.060: Фудзимото Кэйта, операция 23.08.1305. Сочетанная травматическая неврома в непрерывности локтевого нерва и рубцовая компрессия. Полное клиническое восстановление к 24.",
+      "label": "s43.text.061: Кэйта — контроль 27.08.1305, три дня лёгкая бытовая активность без нагрузки; при благополучии две недели без предельных нагрузок, затем снятие медограничений (ориенти",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.060"
+        "s43.text.061"
       ]
     },
     "captain_x": {
@@ -2774,7 +2774,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2782,13 +2782,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T16:48:00",
-          "excerpt": ", а потом до полного восстановления возможностями шики# **23 августа 1305 года · 16:48** *Госпиталь Футигакурэ.* Сэйна вернулась с матерью Кэйты. Женщина несла в руках сложенный платок и, едва переступив порог, посмотрела на сына, словно за то время, которое о",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.058"
         },
         {
           "at": "0028-08-23T18:20:00",
@@ -2803,6 +2796,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.060"
+        },
+        {
+          "at": "0028-08-24T08:19:00",
+          "excerpt": "зок и всё, мы официально снимем медицинские ограничения **24 августа 1305 года · 08:19** *Госпиталь Футигакурэ.* — Кэйта, три дня без нагрузок на руку. Ну, палочками есть можно, а вот пакеты с продуктами носить нельзя, — *сказал Шики.* — Через три дня контроль",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.061"
         }
       ],
       "projections": [
@@ -33990,6 +33990,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.061",
         "s43.text.060"
       ]
     },
@@ -38277,7 +38278,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.060"
+          "seen": "s43.text.061"
         }
       ],
       "sources": [
@@ -42442,5 +42443,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4357
+  "source_turns_indexed": 4358
 }
