@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.048",
+  "cursor": "s43.text.049",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,32 +943,12 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.048",
-          "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
-        },
-        {
+          "seen": "s43.text.049",
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "recovery/HOT.json"
-      ]
-    },
-    "canon:s43.text.048:0": {
-      "aliases": [
-        "canon:s43.text.048:0",
-        "s43.text.048: документированные исходные повреждения и первичная операция Кэйты, динамика восстановления и ухудшения описаны в ходе. Эти данные доступны участникам осмотра."
-      ],
-      "facts": [],
-      "id": "canon:s43.text.048:0",
-      "kind": "canon",
-      "label": "s43.text.048: документированные исходные повреждения и первичная операция Кэйты, динамика восстановления и ухудшения описаны в ходе. Эти данные доступны участникам осмотра.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.048"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -2778,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2786,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T15:24:00",
-          "excerpt": "если мы пригласим студентов, что бы они увидели осмотр? **23 августа 1305 года · 15:24** *Госпиталь Футигакурэ.* — Лечение и дальнейшая жизнь — это разные вещи. Вы же приехали лечиться, верно? — *спокойно спросил Шики.* — Да… — *ответил молодой человек и вдруг",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.046"
         },
         {
           "at": "0028-08-23T15:32:00",
@@ -2807,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.048"
+        },
+        {
+          "at": "0028-08-23T15:42:00",
+          "excerpt": "перь #к студентам# дифференциальная диагностика, слушаю **23 августа 1305 года · 15:42** *Госпиталь Футигакурэ.* — Да. А теперь… — *сказал Шики.* Шики повернулся к студентам. — Дифференциальная диагностика, слушаю, — *сказал Шики.* Студентка положила тетрадь н",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.049"
         }
       ],
       "projections": [
@@ -16629,9 +16609,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.048",
+        "s43.text.049",
         "s43.text.046",
-        "s43.text.047"
+        "s43.text.047",
+        "s43.text.048"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -42395,5 +42376,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4345
+  "source_turns_indexed": 4346
 }

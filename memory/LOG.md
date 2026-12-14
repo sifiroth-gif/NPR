@@ -59,4 +59,3 @@
 - s42.text.052: Боруто Узумаки (`npc/boruto`)
 - s42.text.051: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикадай Нара (`npc/shikadai_s42`), бой
 - s42.text.050: Боруто Узумаки (`npc/boruto`), Шикамару Нара (`npc/shikamaru`), Мугами Юи (`npc/mugami_yui`)
-- s42.text.049: Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`)
