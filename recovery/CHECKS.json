@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.050",
+ "cursor": "s43.text.051",
  "fold_errors": [],
  "checks": [
   {
@@ -22,6 +22,11 @@
    "turn": "s43.text.049",
    "kind": "presence",
    "text": "Из состава сцены убраны Боруто Узумаки: 5 ходов ни реплики, ни упоминания. Если кто-то рядом — впиши его в d.scene.present и дай ему действовать."
+  },
+  {
+   "turn": "s43.text.051",
+   "kind": "will",
+   "text": "«shiki» появляется уже 5 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

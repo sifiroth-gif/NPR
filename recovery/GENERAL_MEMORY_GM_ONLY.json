@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.050",
+  "cursor": "s43.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T15:38:00",
-          "excerpt": "ерации, какая была операция, восстановительное лечение# **23 августа 1305 года · 15:38** *Госпиталь Футигакурэ.* — Да, дайте карту, — *сказал Шики.* Карин раскрыла папку на нужной странице. Шики взял папку и начал зачитывать существенные фрагменты истории боле",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.048"
         },
         {
           "at": "0028-08-23T15:42:00",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.050"
+        },
+        {
+          "at": "0028-08-23T15:58:00",
+          "excerpt": "делать для определения основной гипотезы и цена ошибки? **23 августа 1305 года · 15:58** *Госпиталь Футигакурэ.* — Значит, у нас две конкурирующие гипотезы. И тут сначала нужно было бы ответить на последний вопрос, прежде чем выбирать методы исследования. Вы ж",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.051"
         }
       ],
       "projections": [
@@ -16609,11 +16609,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.050",
+        "s43.text.051",
         "s43.text.046",
         "s43.text.047",
         "s43.text.048",
-        "s43.text.049"
+        "s43.text.049",
+        "s43.text.050"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -38213,11 +38214,12 @@
       ],
       "projections": [
         {
-          "seen": "s41.text.050"
+          "seen": "s43.text.051"
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json"
+        "recovery/cast/shiki.json",
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42377,5 +42379,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4347
+  "source_turns_indexed": 4348
 }

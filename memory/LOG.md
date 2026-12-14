@@ -57,4 +57,3 @@
 - s42.text.054: Боруто Узумаки (`npc/boruto`), Сарада Учиха (`npc/sarada`)
 - s42.text.053: Боруто Узумаки (`npc/boruto`), Шикадай Нара (`npc/shikadai_s42`)
 - s42.text.052: Боруто Узумаки (`npc/boruto`)
-- s42.text.051: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикадай Нара (`npc/shikadai_s42`), бой
