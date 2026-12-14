@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.072",
+  "cursor": "s43.text.073",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5221,7 +5221,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 460,
+      "mention_count": 461,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5229,13 +5229,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:06:00",
-          "excerpt": "кольца знакомой формулы. — Я скоро вернусь, — *тихо сказал Шики, натягивая капюшон чёрного облачения.* Итачи отступил от двери. На мгновение встретились их взгляды. — Я подготовлю людей для эвакуации, — *произнёс Итачи.* — Они останутся в деревне, пока не пона",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.063"
         },
         {
           "at": "0028-09-12T11:07:02",
@@ -5250,6 +5243,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.069"
+        },
+        {
+          "at": "0028-09-12T11:24:00",
+          "excerpt": "он почти без голоса.* — Всё, что делал. Всё, что знал. Он не спрашивал больше, отпустят ли его. В коммуникаторе раздался голос Итачи: — Передовая группа встретила освобождённых. Все пятеро с нами, раненого забирают медики. К тебе люди продолжают движение. Снар",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.073"
         }
       ],
       "projections": [
@@ -20671,12 +20671,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.072",
+        "s43.text.073",
         "s43.text.067",
         "s43.text.068",
         "s43.text.069",
         "s43.text.070",
-        "s43.text.071"
+        "s43.text.071",
+        "s43.text.072"
       ]
     },
     "place:62366af58e6cc7d5": {
@@ -38365,7 +38366,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.072"
+          "seen": "s43.text.073"
         }
       ],
       "sources": [
@@ -42565,5 +42566,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4369
+  "source_turns_indexed": 4370
 }
