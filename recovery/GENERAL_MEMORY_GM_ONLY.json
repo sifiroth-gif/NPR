@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.078",
+  "cursor": "s43.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -31888,6 +31888,24 @@
         "s32.text.166"
       ]
     },
+    "place:dac6ae65763e0f8f": {
+      "aliases": [
+        "place:dac6ae65763e0f8f",
+        "Страна Рек, старая переправа, берег",
+        "Страна Рек",
+        "старая переправа"
+      ],
+      "facts": [],
+      "id": "place:dac6ae65763e0f8f",
+      "kind": "place",
+      "label": "Страна Рек, старая переправа, берег",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.079"
+      ]
+    },
     "place:db6aa1008738b224": {
       "aliases": [
         "place:db6aa1008738b224",
@@ -38427,7 +38445,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.078"
+          "seen": "s43.text.079"
         }
       ],
       "sources": [
@@ -41255,6 +41273,36 @@
         "recovery/cast/unknown_masked_prisoner.json"
       ]
     },
+    "uno_tomonari": {
+      "aliases": [
+        "uno tomonari",
+        "Уно Томонари"
+      ],
+      "facts": [],
+      "id": "uno_tomonari",
+      "kind": "npc",
+      "label": "Уно Томонари",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-12T11:44:00",
+          "excerpt": "Ты молодец. Как тебя зовут? — *спросил Шики.* — Уно… — *Юноша выпрямился и поправил ремень снаряжения.* — Уно Томонари, Футикагэ-сама. Ему было лет девятнадцать. На подбородке виднелась маленькая царапина от неосторожного бритья. Протектор сидел чуть криво. — ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.079"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s43.text.079",
+          "state": "Переживает гибель товарища и увиденное при обезвреживании предводителя; благодарен Шики за личное внимание."
+        }
+      ],
+      "sources": [
+        "recovery/cast/uno_tomonari.json",
+        "s43.text.079"
+      ]
+    },
     "unohana": {
       "aliases": [
         "unohana",
@@ -42634,5 +42682,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4375
+  "source_turns_indexed": 4376
 }

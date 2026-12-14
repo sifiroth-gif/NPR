@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.079: Уно Томонари (`npc/uno_tomonari`)
 - s43.text.077: бой
 - s43.text.074: вещь `ferry_ledger_s43`
 - s43.text.069: бой
@@ -43,4 +44,3 @@
 - s43.text.022: Мугами Карин (`npc/karin`), tika (`npc/tika`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Боруто Узумаки (`npc/boruto`), вещь `fuchigakure`, план сюжета, поправки игрока: 2
 - s43.text.021: Саске Учиха (`npc/sasuke`)
 - s43.text.020: Саске Учиха (`npc/sasuke`), Мугами Карин (`npc/karin`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
-- s43.text.019: Неизвестный крупный пришелец (`npc/kinshiki`), Саске Учиха (`npc/sasuke`), Мугами Карин (`npc/karin`)
