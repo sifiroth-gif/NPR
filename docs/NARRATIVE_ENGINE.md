@@ -59,6 +59,9 @@ const playerGate = Function("return (" + playerGateCode + ")")();
 После написания сцены фиксация и редактура используют одну и ту же версию разрешённого исхода. Следующий вызов выполняет приём и запись вместе. При отказе любой проверки вызов завершается до CAS.
 
 ```js
+// С s44.019 draft.coverage.literary — содержательная квитанция критика (LITERARY_GATE.md).
+// playerGate — новый rpg_engine/player_gate.js с main.
+if (draft.coverage?.literary) draft.coverage.literary.text_sha256 = playerGate.digest(draft.gm);
 const turn = engine.submit(locked, draft, editorial, playerGate);
 const saved = await tools.mcp__codex_apps__github_update_file({
   repository_full_name: "sifiroth-gif/NPR", branch: "game-state/shiki",

@@ -1,8 +1,93 @@
-(function playerGate(turn) {
+(function () {
   "use strict";
+  const roots = [];
+  const constants = [];
+  for (let n = 2; constants.length < 64; n++) {
+    let prime = true;
+    for (let k = 2; k * k <= n; k++) if (n % k === 0) { prime = false; break; }
+    if (prime) {
+      if (roots.length < 8) roots.push((Math.sqrt(n) % 1 * 2 ** 32) >>> 0);
+      constants.push((Math.cbrt(n) % 1 * 2 ** 32) >>> 0);
+    }
+  }
+
+  function digest(value) {
+    const bytes = Array.from(encodeURIComponent(value).matchAll(/%([a-f0-9]{2})|(.)/gi),
+      match => match[1] ? parseInt(match[1], 16) : match[2].charCodeAt(0));
+    const bitLength = bytes.length * 8;
+    bytes.push(128);
+    while (bytes.length % 64 !== 56) bytes.push(0);
+    for (let n = 7; n >= 0; n--) bytes.push(Math.floor(bitLength / 256 ** n) & 255);
+    const hash = [...roots];
+    const rotr = (word, bits) => (word >>> bits) | (word << (32 - bits));
+    for (let start = 0; start < bytes.length; start += 64) {
+      const words = new Uint32Array(64);
+      for (let i = 0; i < 16; i++) {
+        const offset = start + i * 4;
+        words[i] = (bytes[offset] << 24) | (bytes[offset + 1] << 16)
+          | (bytes[offset + 2] << 8) | bytes[offset + 3];
+      }
+      for (let i = 16; i < 64; i++) {
+        const x = words[i - 15], y = words[i - 2];
+        const low = rotr(x, 7) ^ rotr(x, 18) ^ (x >>> 3);
+        const high = rotr(y, 17) ^ rotr(y, 19) ^ (y >>> 10);
+        words[i] = words[i - 16] + low + words[i - 7] + high;
+      }
+      let [a, b, c, d, e, f, g, h] = hash;
+      for (let i = 0; i < 64; i++) {
+        const sumE = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+        const sumA = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+        const first = (h + sumE + ((e & f) ^ (~e & g)) + constants[i] + words[i]) | 0;
+        const second = (sumA + ((a & b) ^ (a & c) ^ (b & c))) | 0;
+        [a, b, c, d, e, f, g, h] = [(first + second) | 0, a, b, c, (d + first) | 0, e, f, g];
+      }
+      [a, b, c, d, e, f, g, h].forEach((word, i) => { hash[i] = (hash[i] + word) >>> 0; });
+    }
+    return hash.map(word => word.toString(16).padStart(8, "0")).join("");
+  }
+
+  const litRefs = {"L1":"лицо прокуратора было грозно, но глаза тревожны","L2":"слышно было, как ворковали голуби","L3":"Гуров отрезал себе ломоть и стал есть не спеша.","L4":"неотвратимо глядел на своего сына","L5":"из этого воздуха прозрачный гражданин","R1":"В том-то и дело.","R2":"Я ведь на твою могилу ходила.","R3":"Сошлёшься на меня","R4":"Мисс Дойл преуменьшает","R5":"Я... Боже правый. Простите."};
+  const litCriteria = ["voice","experience","dramaturgy","prose","continuity"];
+  const litRequired = turn => {
+    const m = /^s(\d+)\.text\.(\d+)$/.exec(String(turn?.id || ""));
+    return !!m && (+m[1] > 44 || (+m[1] === 44 && +m[2] >= 19))
+      && !["ooc","technical","void"].includes(turn.kind);
+  };
+  function literary(turn) {
+    if (!litRequired(turn)) return {ok:true,errors:[],exempt:true};
+    const errors = [], raw = turn.gm, r = turn.coverage?.literary;
+    if (typeof raw !== "string" || !raw.trim() || !r || r.mode !== "literary-v1")
+      return {ok:false,errors:["LITERARY_GATE: отсутствует литературная редактура literary-v1"]};
+    if (r.text_sha256 !== digest(raw)) errors.push("LITERARY_GATE: текст изменён после редакторской оценки");
+    const visible = raw.replace(/\x60{3}[\s\S]*?\x60{3}/g,"").replace(/<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?<\/\1>/gi,"")
+      .replace(/^\s*\*\*Ход Шики\.\*\*\s*$/gm,"");
+    const specific = s => typeof s === "string" && s.trim().length >= 16;
+    const quote = q => typeof q === "string" && q.trim().length >= 8 && visible.includes(q) && !/[<>]/.test(q) && !/^\s*\*\*\d/.test(q);
+    const ref = r.reference;
+    if (!ref || !Object.hasOwn(litRefs,ref.id) || ref.excerpt !== litRefs[ref.id] || !specific(ref.application) || !quote(ref.quote))
+      errors.push("LITERARY_GATE: нет конкретного референса и его применения в сцене");
+    const checks = r.checks;
+    if (!checks || typeof checks !== "object" || Array.isArray(checks) || Object.keys(checks).sort().join() !== [...litCriteria].sort().join())
+      errors.push("LITERARY_GATE: неполный набор критериев");
+    else {
+      const reasons = new Set(), quotes = new Set();
+      for (const key of litCriteria) {
+        const c = checks[key];
+        if (!c || c.ok !== true || !specific(c.reason) || !quote(c.quote))
+          errors.push("LITERARY_GATE: отклонён или не обоснован критерий " + key);
+        else { reasons.add(c.reason.trim().toLowerCase()); quotes.add(c.quote.trim()); }
+      }
+      if (reasons.size !== litCriteria.length || quotes.size < 2)
+        errors.push("LITERARY_GATE: формальная одинаковая оценка вместо разных критериев");
+    }
+    return {ok:errors.length===0,errors};
+  }
+
+  function playerGate(turn) {
   if(!turn||typeof turn.player!=="string")return {ok:false,errors:["Нет исходной заявки"]};
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
+  const lit = literary(turn); if (!lit.ok) return lit;
   const source=turn.player.replace(/^[ \t\r\n]*(?:(?:мастеру|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*/i,""),raw=turn.gm,errors=[],units=[];
   const sceneDelegation=/^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$/i.test(source.trim());
   // Exclude non-narrative UI, fenced code and hidden/checklist material.
@@ -118,4 +203,8 @@
   }
   if(si<spoken.length&&!sceneDelegation&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля|прямой\s+речью\s+рассказ)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
   return {ok:errors.length===0,errors,units,actions:count};
-})
+  }
+  playerGate.digest = digest;
+  playerGate.literary = literary;
+  return playerGate;
+})()

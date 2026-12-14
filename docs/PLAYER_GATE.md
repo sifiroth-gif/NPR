@@ -46,10 +46,12 @@ NEXT → разрешение исходов → цельная проза → �
 
 ```js
 const repo = "sifiroth-gif/NPR";
-const code = await tools.mcp__GitHub__fetch_blob({
-  repository_full_name: repo, blob_sha: "026f69be9dc8811e1227d3c087fbf6a577902871"
+const code = await tools.mcp__GitHub__fetch_file({
+  repository_full_name: repo, ref: "main", path: "rpg_engine/player_gate.js"
 });
 const gate = Function("return (" + code.result.content + ")")();
+// С s44.text.019 критик заполняет coverage.literary до CAS (см. LITERARY_GATE.md).
+if (turn.coverage?.literary) turn.coverage.literary.text_sha256 = gate.digest(turn.gm);
 const result = gate(turn);
 if (!result.ok) { text(result); exit(); }
 const saved = await tools.mcp__GitHub__update_file({
@@ -61,6 +63,10 @@ text({saved: saved.result, gm: turn.gm});
 ```
 
 До успешного CAS не публикуй даже часть сцены. При конфликте SHA следуй FOLD_LAG, чужой ход не затирай. CI не ждать в игровом цикле. OOC не двигает часы.
+
+## Литературный барьер
+
+С s44.text.019 обязателен [LITERARY_GATE](LITERARY_GATE.md) перед PLAYER_GATE, внутри того же вызова. Содержательная оценка с конкретным отрывком и свидетельствами обязательна до хранения. Код проверяет квитанцию, но не измеряет художественность автоматически.
 
 ## Два барьера и границы гарантии
 

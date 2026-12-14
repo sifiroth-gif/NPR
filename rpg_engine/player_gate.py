@@ -176,6 +176,10 @@ def inspect(turn):
     raw = turn.get("gm")
     if not isinstance(raw, str) or not raw.strip():
         return {"ok": False, "errors": ["Пустая сцена"]}
+    from . import literary_gate
+    literary = literary_gate.inspect(turn)
+    if not literary["ok"]:
+        return literary
     source = _game_source(turn["player"])
     gm = UI.sub(_mask, re.sub(r"\x60{3}[\s\S]*?\x60{3}", _mask, raw))
     scene_delegation = bool(SCENE_DELEGATION.fullmatch(source.strip()))

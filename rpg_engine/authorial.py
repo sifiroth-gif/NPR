@@ -57,6 +57,9 @@ def _pair(ident):
     return tuple(map(int, match.groups())) if match else (0, 0)
 
 def rule_for(ident):
+    from . import literary_gate
+    if _pair(ident) >= literary_gate.CUTOVER:
+        return PSYCHOPHYSIOLOGY_RULE + " " + literary_gate.RULE
     if _pair(ident) >= PSYCHOPHYSIOLOGY_START:
         return PSYCHOPHYSIOLOGY_RULE
     if _pair(ident) >= LITERARY_START:
