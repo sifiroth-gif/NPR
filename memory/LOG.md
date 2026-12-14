@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.090: Каваки (`npc/kawaki`)
 - s43.text.089: Каваки (`npc/kawaki`)
 - s43.text.088: Каваки (`npc/kawaki`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s43.text.087: вещь `kawaki_transport_container`
@@ -42,4 +43,3 @@
 - s43.text.033: Боруто Узумаки (`npc/boruto`), Суйгецу Ходзуки (`npc/suigetsu`), Кисамэ Хошигаки (`npc/kisame`)
 - s43.text.032: Боруто Узумаки (`npc/boruto`), Джуго (`npc/jugo`), Кисамэ Хошигаки (`npc/kisame`)
 - s43.text.031: Боруто Узумаки (`npc/boruto`)
-- s43.text.030: Боруто Узумаки (`npc/boruto`), поправки игрока: 1

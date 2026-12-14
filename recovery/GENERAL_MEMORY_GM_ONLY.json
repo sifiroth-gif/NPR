@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.089",
+  "cursor": "s43.text.090",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.089",
+          "seen": "s43.text.090",
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         },
         {
@@ -6305,7 +6305,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6313,13 +6313,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T13:42:00",
-          "excerpt": "о доставки в Коноху. Состояние оставшихся механизмов не позволяло определить, что именно произошло при крушении и каким образом Каваки покинул контейнер. Шикамару долго разглядывал фотографию внутреннего ложемента. — Трубки, наблюдение за состоянием организма,",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.087"
         },
         {
           "at": "0028-09-12T14:07:00",
@@ -6334,21 +6327,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.089"
+        },
+        {
+          "at": "0028-09-12T14:18:00",
+          "excerpt": "Знаешь каваки. А какой в этом прок? я ведь тоже глава деревни, не могу же я быть тут постоянно. Я увижу, а что потом, как лечить, как проверить что получилось? #хмыкаю# это Наруто и Сакур",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.090"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.089",
-          "state": "Согласился на бесконтактный осмотр глазами без приборов; требует сначала сообщить результаты лично ему."
+          "seen": "s43.text.090",
+          "state": "Допустил визуальный осмотр без касания, ждёт личного ответа о риске смерти."
         },
         {
-          "state": "Согласился на бесконтактный осмотр глазами без приборов; требует сначала сообщить результаты лично ему."
+          "state": "Допустил визуальный осмотр без касания, ждёт личного ответа о риске смерти."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.089"
+        "s43.text.090"
       ]
     },
     "kawaki_transport_container": {
@@ -10586,7 +10586,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.089",
+          "seen": "s43.text.090",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28245,8 +28245,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.089",
-        "s43.text.088"
+        "s43.text.090",
+        "s43.text.088",
+        "s43.text.089"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37879,7 +37880,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.089",
+          "seen": "s43.text.090",
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         },
         {
@@ -38619,7 +38620,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.089"
+          "seen": "s43.text.090"
         }
       ],
       "sources": [
@@ -42876,5 +42877,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4386
+  "source_turns_indexed": 4387
 }
