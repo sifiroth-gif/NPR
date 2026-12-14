@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s43.text.099`
+# Карта мира NPR · на ходе `s43.text.100`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,6 +6,8 @@
 - места · `places/INDEX` (577) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (436)
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Боруто Узумаки (Боруто) — Сын Наруто и Хинаты, внук Минато и Кушины; генин. · `npc/boruto`
 - Каваки — Тёмные волосы, выбритые светлые виски, знак IX под левым гл… · `npc/kawaki`
 - Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
@@ -14,7 +16,6 @@
 - Госпожа Морита (Госпожа) —  · `npc/fuchi_morita_mother`
 - Уно Томонари (Томонари) —  · `npc/uno_tomonari`
 - Кирисава Сэйна (Кирисава, Сэйна) — Медицинская тюнин, детская наставница Шики, владелица старого частного врачебно… · `npc/seina`
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Джуго —  · `npc/jugo`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Суйгецу Ходзуки (Суйгецу, Ходзуки) —  · `npc/suigetsu`
@@ -26,7 +27,6 @@
 - tika —  · `npc/tika`
 - Гаара — Пятый Кадзекагэ, глава Суны; не генин. · `npc/gaara`
 - Даруи — Пятый Райкагэ, глава Кумогакуре · `npc/darui`
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Конан — Волосы немного длиннее, тёмно-синяя одежда с высоким воротн… · `npc/konan`
 - Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
 - Мидзухара Аки (Мидзухара) — генин, напарница (на 1283, экзамен) · `npc/aki`
@@ -446,7 +446,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (297)
+## Вещи (298)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -601,6 +601,7 @@
 - `minagi_receipts` · `items/minagi_receipts`
 - `minato_hiraishin_kunai_s25` · `items/minato_hiraishin_kunai_s25`
 - `minato_hiraishin_kunai_s39` · `items/minato_hiraishin_kunai_s39`
+- `morita_personal_effects` · `items/morita_personal_effects`
 - `mu_edo_talisman_s28` · `items/mu_edo_talisman_s28`
 - `mugami_family_album` · `items/mugami_family_album`
 - `mugami_family_ring` · `items/mugami_family_ring`

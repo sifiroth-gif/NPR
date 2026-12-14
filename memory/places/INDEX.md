@@ -262,6 +262,7 @@
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
+- Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 2 ход(ов), s43–s43
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
 - Конохагакуре, двор приюта Ноно · `places/konokhagakure-dvor-priyuta-nono` · 2 ход(ов), s40–s40
@@ -352,7 +353,6 @@
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
-- Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 1 ход(ов), s43–s43
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
 - Горное кладбище, поверхность над центральной частью убежища · `places/gornoe-kladbishche-poverkhnost-nad-tsentralnoy-chastyu-ubezh` · 1 ход(ов), s26–s26
