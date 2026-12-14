@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.055",
+  "cursor": "s43.text.056",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T16:07:00",
-          "excerpt": "и показываю студентам# это меняет соотношения гипотез? **23 августа 1305 года · 16:07** *Госпиталь Футигакурэ.* — Позвольте руку, Кэйта, — *сказал Шики.* Кэйта положил левую кисть на ладонь врача. Пальцы были тёплыми и совершенно обычными на вид, если не обращ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.053"
         },
         {
           "at": "0028-08-23T16:26:00",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.055"
+        },
+        {
+          "at": "0028-08-23T16:35:00",
+          "excerpt": "Мастеру можешь изменить реплику в более правильный ключ) **23 августа 1305 года · 16:35** *Госпиталь Футигакурэ.* — Жгучая боль, рубец, нарастающий дефицит в течение семи месяцев. И самое важное — изменение динамики. Нерв был сшит, часть чувствительности верну",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.056"
         }
       ],
       "projections": [
@@ -16609,7 +16609,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.055",
+        "s43.text.056",
         "s43.text.046",
         "s43.text.047",
         "s43.text.048",
@@ -16618,7 +16618,8 @@
         "s43.text.051",
         "s43.text.052",
         "s43.text.053",
-        "s43.text.054"
+        "s43.text.054",
+        "s43.text.055"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -38218,7 +38219,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.055"
+          "seen": "s43.text.056"
         }
       ],
       "sources": [
@@ -42383,5 +42384,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4352
+  "source_turns_indexed": 4353
 }

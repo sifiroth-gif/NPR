@@ -52,4 +52,3 @@
 - s42.text.060: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Боруто Узумаки (`npc/boruto`), Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), поправки игрока: 2
 - s42.text.059: Гаара (`npc/gaara`), Тёдзюро (`npc/chojuro`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`), поправки игрока: 1
 - s42.text.057: Гаара (`npc/gaara`), Наруто Узумаки (`npc/naruto`), Куроцучи (`npc/kurotsuchi`), Даруи (`npc/darui`)
-- s42.text.056: Сарада Учиха (`npc/sarada`), Боруто Узумаки (`npc/boruto`), Гаара (`npc/gaara`), бой

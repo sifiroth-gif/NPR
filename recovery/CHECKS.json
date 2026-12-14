@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.055",
+ "cursor": "s43.text.056",
  "fold_errors": [],
  "checks": [
   {
@@ -19,9 +19,14 @@
    "text": "Бой «arena-1305-04-21» идёт 6 обменов: следующей сценой сведи к исходу — смерть, увечье, плен, бегство, сдача или разрыв дистанции. Новых волн не вводи."
   },
   {
-   "turn": "s43.text.055",
+   "turn": "s43.text.056",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4446 знаков (норма до 4000); крупнее всего: scene 728, world_reviewed 2."
+  },
+  {
+   "turn": "s43.text.056",
    "kind": "will",
-   "text": "«shiki» появляется уже 9 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 10 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
