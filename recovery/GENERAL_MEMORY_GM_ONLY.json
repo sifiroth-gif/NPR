@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.082",
+  "cursor": "s43.text.083",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2780,7 +2780,7 @@
       "id": "fuchi_morita_mother",
       "kind": "npc",
       "label": "Госпожа Морита",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-12T12:05:00",
@@ -2788,17 +2788,24 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:16:00",
+          "excerpt": "казалась почти бессмысленной. Слова «я не смог» оставались болезненно точными. В комнате запахло подгоревшим рисом. Госпожа Морита вскинула голову. — Ой! Она торопливо прошла на кухню. Сдвинула крышку с кастрюли, выключила огонь и, постояв над горячим паром, з",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.083"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.082",
-          "state": "Острое горе; осознаёт гибель сына, хочет увидеть его тело, спрашивает об обстоятельствах смерти."
+          "seen": "s43.text.083",
+          "state": "Острое горе, амбивалентная благодарность и гнев; желает сама сообщить сестре, увидеть сына, встречу с выжившими отложить."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_morita_mother.json",
-        "s43.text.082"
+        "s43.text.083"
       ]
     },
     "fuchigakure": {
@@ -2810,7 +2817,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2818,13 +2825,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:46:00",
-          "excerpt": "прежнего усилия. Шики отошёл поодаль и перенёсся Хирайшином к стационарной метке в своём кабинете. *** *Футигакурэ. Кабинет главы.* Здесь было тихо. На столе лежала сложенная мантия. У каменного простенка, где Шики оставил тело Мориты, пол успели вымыть. Дерев",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.080"
         },
         {
           "at": "0028-09-12T12:05:00",
@@ -2839,6 +2839,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.082"
+        },
+        {
+          "at": "0028-09-12T12:16:00",
+          "excerpt": "ертв, я не смог его спасти #нлубина эмоций опять утеряна у всех# **12 сентября 1305 года · 12:09** *Футигакурэ. Дом семьи Мориты.* — Когда я пришёл, он был уже мёртв. Я не смог его спасти, — *ответил Шики; на последних словах голос его стал глуше.* — Уже мёртв",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.083"
         }
       ],
       "projections": [
@@ -5273,7 +5280,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 467,
+      "mention_count": 468,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5281,13 +5288,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:46:00",
-          "excerpt": "которым ещё совсем недавно можно было заговорить, оставались теперь такие мелочи. В коридоре послышались шаги. Итачи остановился в дверях, увидел Шики и прикрыл за собой дверь. — Вернулся. Он держал небольшой листок бумаги. — Нашли адрес семьи Мориты. Я съезжу",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.080"
         },
         {
           "at": "0028-09-12T12:05:00",
@@ -5302,6 +5302,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.082"
+        },
+        {
+          "at": "0028-09-12T12:16:00",
+          "excerpt": "жила пальцы к губам. — Господи, простите. Вы пришли ко мне, а я… — Не нужно извиняться, — *негромко сказал Итачи.* — Да подождите вы! Она отвернулась от него. Вся её жизнь до нынешнего полудня была полна маленьких беспокойств о сыне. Когда он задерживался, она",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.083"
         }
       ],
       "projections": [
@@ -27800,8 +27807,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.082",
-        "s43.text.081"
+        "s43.text.083",
+        "s43.text.081",
+        "s43.text.082"
       ]
     },
     "place:ad3ba552801d7ba2": {
@@ -38513,7 +38521,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.082"
+          "seen": "s43.text.083"
         }
       ],
       "sources": [
@@ -42749,5 +42757,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4379
+  "source_turns_indexed": 4380
 }
