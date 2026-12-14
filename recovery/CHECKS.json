@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.088",
+ "cursor": "s43.text.089",
  "fold_errors": [],
  "checks": [
   {
@@ -54,9 +54,14 @@
    "text": "Запись хода: вся запись сверх сцены 4368 знаков (норма до 4000); крупнее всего: cast 889, scene 676, truth 585."
   },
   {
-   "turn": "s43.text.088",
+   "turn": "s43.text.089",
+   "kind": "acquaint",
+   "text": "Виденное не удивляет заново: Наруто Узумаки уже видел «Змеиные вертикальные зрачки» (s11.text.036). Реакция — от этой памяти: узнал, сравнил, насторожился, — не открытие."
+  },
+  {
+   "turn": "s43.text.089",
    "kind": "will",
-   "text": "«shiki» появляется уже 42 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 43 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

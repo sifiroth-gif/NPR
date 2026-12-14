@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.088",
+  "cursor": "s43.text.089",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.088",
+          "seen": "s43.text.089",
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         },
         {
@@ -6305,7 +6305,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6313,13 +6313,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T13:12:00",
-          "excerpt": "це осталось только тёплое выражение глаз. — Сакура ждёт нас в госпитале. Я только попрошу её сначала поговорить с тобой отдельно. Каваки сегодня уже несколько раз отказался от обследования. Боруто придвинулся ближе к столу. — Пап, я тоже пойду. Он меня хотя бы",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.086"
         },
         {
           "at": "0028-09-12T13:42:00",
@@ -6334,21 +6327,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.088"
+        },
+        {
+          "at": "0028-09-12T14:10:00",
+          "excerpt": "по-твоему, мне это? — *спросил Шики с лёгким недоумением.* Шики указал пальцем на собственные глаза. Каваки проследил за движением его руки. Теперь, когда он всмотрелся, в светлых радужках обнаружились тонкие концентрические кольца и тёмные переплетённые серпы",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.089"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.088",
-          "state": "В палате, насторожен; допускает разговор, подробного осмотра не разрешил."
+          "seen": "s43.text.089",
+          "state": "Согласился на бесконтактный осмотр глазами без приборов; требует сначала сообщить результаты лично ему."
         },
         {
-          "state": "В палате, насторожен; допускает разговор, подробного осмотра не разрешил."
+          "state": "Согласился на бесконтактный осмотр глазами без приборов; требует сначала сообщить результаты лично ему."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.088"
+        "s43.text.089"
       ]
     },
     "kawaki_transport_container": {
@@ -10160,8 +10160,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json",
-        "s43.text.088"
+        "recovery/cast/momoshiki.json"
       ]
     },
     "morioka_escort_leader": {
@@ -10587,7 +10586,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.088",
+          "seen": "s43.text.089",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28246,6 +28245,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.089",
         "s43.text.088"
       ]
     },
@@ -37879,7 +37879,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.088",
+          "seen": "s43.text.089",
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         },
         {
@@ -38619,7 +38619,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.088"
+          "seen": "s43.text.089"
         }
       ],
       "sources": [
@@ -42876,5 +42876,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4385
+  "source_turns_indexed": 4386
 }
