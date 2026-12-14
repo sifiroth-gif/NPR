@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.097: Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), вещь `shiki_hiraishin_naruto_coin_s43`, вещь `shiki_hiraishin_sakura_coin_s43`, вещь `shiki_hiraishin_kawaki_coin`
 - s43.text.096: Каваки (`npc/kawaki`)
 - s43.text.095: Каваки (`npc/kawaki`)
 - s43.text.093: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`)
@@ -41,4 +42,3 @@
 - s43.text.040: Боруто Узумаки (`npc/boruto`)
 - s43.text.039: Боруто Узумаки (`npc/boruto`)
 - s43.text.038: Боруто Узумаки (`npc/boruto`)
-- s43.text.037: Боруто Узумаки (`npc/boruto`)

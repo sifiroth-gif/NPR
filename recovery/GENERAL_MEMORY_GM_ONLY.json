@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.096",
+  "cursor": "s43.text.097",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -141,36 +141,6 @@
       ],
       "sources": [
         "recovery/cast/aki.json"
-      ]
-    },
-    "aki_letter_s19": {
-      "aliases": [
-        "aki letter s19",
-        "Письмо Мидзухары Аки"
-      ],
-      "facts": [],
-      "id": "aki_letter_s19",
-      "kind": "item",
-      "label": "Письмо Мидзухары Аки",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0010-05-25T21:35:00",
-          "excerpt": "трещины. Комната старела вместе с домом, хотя её обстановка почти не менялась. На письменном столе лежало письмо Мидзухары Аки, оставленное матерью несколько дней назад. Конверт оставался запечатанным. Внизу раздался стук в дверь. Природная сенсорика позволила",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.156"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s20.text.157",
-          "turn": "s20.text.158"
-        }
-      ],
-      "sources": [
-        "s20.text.158"
       ]
     },
     "akihiro": {
@@ -943,7 +913,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.096",
+          "seen": "s43.text.097",
           "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         },
         {
@@ -2798,7 +2768,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2806,13 +2776,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T12:16:00",
-          "excerpt": "ертв, я не смог его спасти #нлубина эмоций опять утеряна у всех# **12 сентября 1305 года · 12:09** *Футигакурэ. Дом семьи Мориты.* — Когда я пришёл, он был уже мёртв. Я не смог его спасти, — *ответил Шики; на последних словах голос его стал глуше.* — Уже мёртв",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.083"
         },
         {
           "at": "0028-09-12T13:09:00",
@@ -2827,6 +2790,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.085"
+        },
+        {
+          "at": "0028-09-12T14:40:00",
+          "excerpt": "* Сказать это оказалось неприятнее, чем он предполагал. Всего три недели прошло с того дня, когда над Футигакурэ подняли флаг. Ещё стояли у речных набережных молодые деревья, подвязанные к деревянным кольям, а сегодня в одном из новых домов мать собиралась хор",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.097"
         }
       ],
       "projections": [
@@ -5304,28 +5274,6 @@
         "recovery/cast/itachi.json"
       ]
     },
-    "itachi_lab_results_s20": {
-      "aliases": [
-        "itachi lab results s20",
-        "Результаты ночного исследования крови и мочи Итачи"
-      ],
-      "facts": [],
-      "id": "itachi_lab_results_s20",
-      "kind": "item",
-      "label": "Результаты ночного исследования крови и мочи Итачи",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s20.text.182",
-          "turn": "s21.text.053"
-        }
-      ],
-      "sources": [
-        "s21.text.053"
-      ]
-    },
     "itachi_puppet": {
       "aliases": [
         "itachi puppet",
@@ -5345,28 +5293,6 @@
       ],
       "sources": [
         "recovery/cast/itachi_puppet.json"
-      ]
-    },
-    "itachi_rituximab_s20": {
-      "aliases": [
-        "itachi rituximab s20",
-        "Ритуксимаб, полный курс индукции Итачи"
-      ],
-      "facts": [],
-      "id": "itachi_rituximab_s20",
-      "kind": "item",
-      "label": "Ритуксимаб, полный курс индукции Итачи",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s20.text.139",
-          "turn": "s21.text.005"
-        }
-      ],
-      "sources": [
-        "s21.text.005"
       ]
     },
     "iwashi": {
@@ -6305,7 +6231,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6313,13 +6239,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:30:00",
-          "excerpt": "Боруто заходи. #пауза# Эх каваки ты думаешь я родился и на тебе основатель скрытой деревни? Конечно не мог, просто неплохо прятался и учился. А тот человек, свободен ли #указываю на голову# не знаю, но очен",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.093"
         },
         {
           "at": "0028-09-12T14:34:00",
@@ -6334,21 +6253,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.096"
+        },
+        {
+          "at": "0028-09-12T14:40:00",
+          "excerpt": "Черт. Каваки, моя деревня маленькая, я не смогу организовать защиту. Наруто, я всегда на связи и держи меня в курсе #достаю три монеты ставлю метки, одну сакуре, другую Наруто, третью ка",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.097"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.096",
-          "state": "Описал Джигена, назвал свою метку Кармой, сказал, что её поставил Джиген. Продолжает есть."
+          "seen": "s43.text.097",
+          "state": "Принял монету Хирайшина, насторожен относительно возможности отслеживания; попросил одежду с карманами."
         },
         {
-          "state": "Описал Джигена, назвал свою метку Кармой, сказал, что её поставил Джиген. Продолжает есть."
+          "state": "Принял монету Хирайшина, насторожен относительно возможности отслеживания; попросил одежду с карманами."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.096"
+        "s43.text.097"
       ]
     },
     "kawaki_transport_container": {
@@ -10586,7 +10512,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.096",
+          "seen": "s43.text.097",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28245,14 +28171,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.096",
+        "s43.text.097",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
         "s43.text.091",
         "s43.text.092",
         "s43.text.093",
-        "s43.text.095"
+        "s43.text.095",
+        "s43.text.096"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37885,16 +37812,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.096",
-          "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
+          "seen": "s43.text.097",
+          "state": "Приняла монету, намерена попросить одежду для Каваки."
         },
         {
-          "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
+          "state": "Приняла монету, намерена попросить одежду для Каваки."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.097"
       ]
     },
     "sarada": {
@@ -38625,7 +38553,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.096"
+          "seen": "s43.text.097"
         }
       ],
       "sources": [
@@ -38781,6 +38709,69 @@
       ],
       "sources": [
         "s43.text.085"
+      ]
+    },
+    "shiki_hiraishin_kawaki_coin": {
+      "aliases": [
+        "shiki hiraishin kawaki coin",
+        "Монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_kawaki_coin",
+      "kind": "item",
+      "label": "Монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "kawaki",
+          "since": "s43.text.097"
+        }
+      ],
+      "sources": [
+        "s43.text.097"
+      ]
+    },
+    "shiki_hiraishin_naruto_coin_s43": {
+      "aliases": [
+        "shiki hiraishin naruto coin s43",
+        "Монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_naruto_coin_s43",
+      "kind": "item",
+      "label": "Монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "naruto",
+          "since": "s43.text.097"
+        }
+      ],
+      "sources": [
+        "s43.text.097"
+      ]
+    },
+    "shiki_hiraishin_sakura_coin_s43": {
+      "aliases": [
+        "shiki hiraishin sakura coin s43",
+        "Монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_sakura_coin_s43",
+      "kind": "item",
+      "label": "Монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "sakura",
+          "since": "s43.text.097"
+        }
+      ],
+      "sources": [
+        "s43.text.097"
       ]
     },
     "shiki_internal_diagnostics_s35": {
@@ -42468,27 +42459,6 @@
   },
   "links": [
     {
-      "from": "itachi_rituximab_s20",
-      "source": "s21.text.005",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "aki_letter_s19",
-      "source": "s20.text.158",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "itachi_lab_results_s20",
-      "source": "s21.text.053",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "meat_purchase_s21",
       "source": "s21.text.051",
       "status": "projected",
@@ -42879,8 +42849,29 @@
       "status": "projected",
       "to": "Конохагакуре, техническая экспертиза",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_naruto_coin_s43",
+      "source": "s43.text.097",
+      "status": "projected",
+      "to": "naruto",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_sakura_coin_s43",
+      "source": "s43.text.097",
+      "status": "projected",
+      "to": "sakura",
+      "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_kawaki_coin",
+      "source": "s43.text.097",
+      "status": "projected",
+      "to": "kawaki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4392
+  "source_turns_indexed": 4393
 }
