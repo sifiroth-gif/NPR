@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.067",
+ "cursor": "s43.text.068",
  "fold_errors": [],
  "checks": [
   {
@@ -49,9 +49,19 @@
    "text": "Запись хода: вся запись сверх сцены 6152 знаков (норма до 4000); крупнее всего: fight 984, rolls 982, scene 710."
   },
   {
-   "turn": "s43.text.067",
+   "turn": "s43.text.068",
+   "kind": "review",
+   "text": "Переход состояния (передача/утрата предмета): проверь, что изменённый факт, его источник и отсутствие прежнего состояния внесены в структурную дельту."
+  },
+  {
+   "turn": "s43.text.068",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 6558 знаков (норма до 4000); крупнее всего: rolls 2784, fight 1613, scene 432."
+  },
+  {
+   "turn": "s43.text.068",
    "kind": "will",
-   "text": "«shiki» появляется уже 21 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 22 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

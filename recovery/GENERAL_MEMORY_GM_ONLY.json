@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.067",
+  "cursor": "s43.text.068",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 52,
+      "mention_count": 53,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:07:00",
-          "excerpt": "ать Мэйсайгакурэ и склонился над его лицом. Морита Дзюн. Шики помнил его по построению первых отрядов Футигакурэ. Молодой тюнин, лет двадцати пяти, с приметной щербинкой между передними зубами. На церемонии он стоял в третьем ряду; когда люди стали расходиться",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.064"
         },
         {
           "at": "0028-09-12T11:07:02",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.067"
+        },
+        {
+          "at": "0028-09-12T11:07:54",
+          "excerpt": "о слышно. — Хэй!.. — *крикнул предводитель в открытый проём.* Его голос отразился от стен. — Эй! Никто не ответил. Раненый шиноби Футигакурэ смотрел на главу, широко раскрыв глаза. В его лице было облегчение, но рядом с ним проступало ещё какое-то чувство, от ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.068"
         }
       ],
       "projections": [
@@ -20671,6 +20671,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.068",
         "s43.text.067"
       ]
     },
@@ -38360,7 +38361,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.067"
+          "seen": "s43.text.068"
         }
       ],
       "sources": [
@@ -42560,5 +42561,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4364
+  "source_turns_indexed": 4365
 }
