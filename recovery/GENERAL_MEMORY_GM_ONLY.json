@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.098",
+  "cursor": "s43.text.099",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -915,14 +915,26 @@
         {
           "seen": "s43.text.098",
           "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
-        },
-        {
-          "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s43.text.099:0": {
+      "aliases": [
+        "canon:s43.text.099:0",
+        "Прямая поправка игрока s43.text.099: Шики заранее разместил собственные физические метки Хирайшина по Футигакурэ и прилегающей местности. Точные места и число не определены; это ст"
+      ],
+      "facts": [],
+      "id": "canon:s43.text.099:0",
+      "kind": "canon",
+      "label": "Прямая поправка игрока s43.text.099: Шики заранее разместил собственные физические метки Хирайшина по Футигакурэ и прилегающей местности. Точные места и число не определены; это ст",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.099"
       ]
     },
     "captain_x": {
@@ -2768,7 +2780,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2776,13 +2788,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T13:10:00",
-          "excerpt": "ального визита, к метке в твоём кабинете? (Считаем что она есть) **12 сентября 1305 года · 13:09** *Футигакурэ.* — Я загляну. Только можно без оформления официального визита, к метке в твоём кабинете? — *спросил Шики.* — Да какой ещё официальный визит, Шики! —",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.085"
         },
         {
           "at": "0028-09-12T14:40:00",
@@ -2797,6 +2802,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.098"
+        },
+        {
+          "at": "0028-09-12T14:44:00",
+          "excerpt": "ь собственную жизнь. Шики применил Хирайшин к собственной метке на каменном простенке кабинета Футикагэ. *** *Футигакурэ. Резиденция Футикагэ.* Запах больничного белья сменился запахом прогретого дерева и речной воды. В раскрытое окно кабинета тянуло лёгкой ос",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.099"
         }
       ],
       "projections": [
@@ -5231,7 +5243,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 469,
+      "mention_count": 470,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5239,13 +5251,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T12:09:00",
-          "excerpt": "отрела на него с внезапным вниманием. — Вы сами? Она немного подалась вперёд. — На руках его принесли? Итачи кивнул. — Шики доставил его в резиденцию. Оттуда его перенесли в госпиталь. — А-а… Она прижала ладонь ко рту. До этого мгновения Дзюн ещё оставался где",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.082"
         },
         {
           "at": "0028-09-12T12:16:00",
@@ -5260,6 +5265,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
+        },
+        {
+          "at": "0028-09-12T14:44:00",
+          "excerpt": "Теперь перед его окнами лежала целая деревня. Там, среди крыш, жила и женщина, к которой он сегодня пришёл вместе с Итачи. У мантии, которую Шики носил менее месяца, уже появилась собственная тяжесть. На столе лежали оставленные секретариатом бумаги. За стеной",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.099"
         }
       ],
       "projections": [
@@ -6231,7 +6243,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6239,13 +6251,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:37:00",
-          "excerpt": "*12 сентября 1305 года · 14:34** *Конохагакуре. Госпиталь.* — Можешь описать его? — *спросил Шики.* Каваки прожевал рис. Подняв глаза на Шики, он с некоторым удивлением обнаружил, что тот ещё ждёт ответа. — Высокий. Худой. Волосы чёрные, по бокам голова выбрит",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.096"
         },
         {
           "at": "0028-09-12T14:40:00",
@@ -6260,21 +6265,23 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.098"
+        },
+        {
+          "at": "0028-09-12T14:44:00",
+          "excerpt": "теру будем считать что Шики оставил свои метки по своей деревне и окрестностям) Тогда я домой. Пока каваки. Доброго дня сакура Наруто боруто. #хирайшин в кабинет футикагэ# **12 сентября 1305 года · 14:43** *Конохагакуре. Госпиталь.* — Хорошо. Тогда я домой. По",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.099"
         }
       ],
       "projections": [
         {
           "seen": "s43.text.098",
           "state": "Получил больничные брюки с карманами, монету оставляет себе; понял различие метки на предмете и постоянного наблюдения."
-        },
-        {
-          "state": "Получил больничные брюки с карманами, монету оставляет себе; понял различие метки на предмете и постоянного наблюдения."
         }
       ],
       "sources": [
-        "recovery/cast/kawaki.json",
-        "recovery/HOT.json",
-        "s43.text.098"
+        "recovery/cast/kawaki.json"
       ]
     },
     "kawaki_transport_container": {
@@ -9426,28 +9433,6 @@
         "recovery/cast/mayuri.json"
       ]
     },
-    "meat_purchase_s21": {
-      "aliases": [
-        "meat purchase s21",
-        "Мясо и продукты для стейков и тартара"
-      ],
-      "facts": [],
-      "id": "meat_purchase_s21",
-      "kind": "item",
-      "label": "Мясо и продукты для стейков и тартара",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s21.text.048",
-          "turn": "s21.text.051"
-        }
-      ],
-      "sources": [
-        "s21.text.051"
-      ]
-    },
     "medical_panel_operator": {
       "aliases": [
         "medical panel operator",
@@ -10514,14 +10499,10 @@
         {
           "seen": "s43.text.098",
           "state": "Покинул арену, направился к семье."
-        },
-        {
-          "state": "Покинул арену, направился к семье."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -17531,6 +17512,24 @@
       "projections": [],
       "sources": [
         "s11.text.058"
+      ]
+    },
+    "place:439b5fee94944c3b": {
+      "aliases": [
+        "place:439b5fee94944c3b",
+        "Футигакурэ, кабинет Футикагэ",
+        "Футигакурэ",
+        "кабинет Футикагэ"
+      ],
+      "facts": [],
+      "id": "place:439b5fee94944c3b",
+      "kind": "place",
+      "label": "Футигакурэ, кабинет Футикагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.099"
       ]
     },
     "place:43aabfe9e05f8ad7": {
@@ -28171,7 +28170,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.098",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
@@ -28180,7 +28178,8 @@
         "s43.text.093",
         "s43.text.095",
         "s43.text.096",
-        "s43.text.097"
+        "s43.text.097",
+        "s43.text.098"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37815,14 +37814,10 @@
         {
           "seen": "s43.text.098",
           "state": "Приняла монету, намерена попросить одежду для Каваки."
-        },
-        {
-          "state": "Приняла монету, намерена попросить одежду для Каваки."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json",
-        "recovery/HOT.json"
+        "recovery/cast/sakura.json"
       ]
     },
     "sarada": {
@@ -38553,7 +38548,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.098"
+          "seen": "s43.text.099"
         }
       ],
       "sources": [
@@ -38646,6 +38641,27 @@
       ],
       "sources": [
         "s35.text.080"
+      ]
+    },
+    "shiki_fuchi_hiraishin_network": {
+      "aliases": [
+        "shiki fuchi hiraishin network",
+        "Сеть физических меток Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_fuchi_hiraishin_network",
+      "kind": "item",
+      "label": "Сеть физических меток Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s43.text.099"
+        }
+      ],
+      "sources": [
+        "s43.text.099"
       ]
     },
     "shiki_fuchi_return_coin": {
@@ -42460,13 +42476,6 @@
   },
   "links": [
     {
-      "from": "meat_purchase_s21",
-      "source": "s21.text.051",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "hiraishin_quarry_s21",
       "source": "s21.text.059",
       "status": "projected",
@@ -42871,8 +42880,15 @@
       "status": "projected",
       "to": "kawaki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_fuchi_hiraishin_network",
+      "source": "s43.text.099",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4394
+  "source_turns_indexed": 4395
 }
