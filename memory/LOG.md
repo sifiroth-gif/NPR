@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.085: вещь `shiki_hiraishin_hokage_office`, поправки игрока: 1
 - s43.text.084: Госпожа Морита (`npc/fuchi_morita_mother`), Каваки (`npc/kawaki`), поправки игрока: 1
 - s43.text.083: Госпожа Морита (`npc/fuchi_morita_mother`)
 - s43.text.082: Госпожа Морита (`npc/fuchi_morita_mother`)
@@ -43,4 +44,3 @@
 - s43.text.028: Джуго (`npc/jugo`), Боруто Узумаки (`npc/boruto`), поправки игрока: 1
 - s43.text.027: Джуго (`npc/jugo`), вещь `spare_fuchigakure_protector_s43_026`, поправки игрока: 1
 - s43.text.026: Джуго (`npc/jugo`), Боруто Узумаки (`npc/boruto`), Рин Нохара (`npc/rin_nohara`), Обито Учиха (`npc/obito_uchikha`), вещь `shiki_fuchigakure_protector`, вещь `spare_fuchigakure_protector_s43_026`, поправки игрока: 1
-- s43.text.025: Джуго (`npc/jugo`), Коюки (`npc/western_nest_young_courier`), Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1

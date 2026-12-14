@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.084",
+  "cursor": "s43.text.085",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -951,20 +951,20 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s43.text.084:0": {
+    "canon:s43.text.085:0": {
       "aliases": [
-        "canon:s43.text.084:0",
-        "12.09.1305: Наруто сообщил Шики, что команда Боруто нашла живого Каваки в контейнере разбившегося транспортного судна; Сакура выявила значительные модификации научными инструментам"
+        "canon:s43.text.085:0",
+        "В действующем кабинете Наруто имеется стационарная метка Хирайшина Шики; подтверждено прямой поправкой игрока s43.text.085."
       ],
       "facts": [],
-      "id": "canon:s43.text.084:0",
+      "id": "canon:s43.text.085:0",
       "kind": "canon",
-      "label": "12.09.1305: Наруто сообщил Шики, что команда Боруто нашла живого Каваки в контейнере разбившегося транспортного судна; Сакура выявила значительные модификации научными инструментам",
+      "label": "В действующем кабинете Наруто имеется стационарная метка Хирайшина Шики; подтверждено прямой поправкой игрока s43.text.085.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.084"
+        "s43.text.085"
       ]
     },
     "captain_x": {
@@ -2789,8 +2789,7 @@
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
-        "Госпожа Морита",
-        "fuchi_morita_mother"
+        "Госпожа Морита"
       ],
       "facts": [],
       "id": "fuchi_morita_mother",
@@ -2820,8 +2819,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fuchi_morita_mother.json",
-        "s43.text.084"
+        "recovery/cast/fuchi_morita_mother.json"
       ]
     },
     "fuchigakure": {
@@ -2833,7 +2831,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2841,13 +2839,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T12:09:00",
-          "excerpt": "Да, это точно он я помню его, я его забрал. **12 сентября 1305 года · 12:05** *Футигакурэ. Дом семьи Мориты.* — Да. Это точно он. Я помню его. Я его забрал, — *тихо ответил Шики.* Женщина посмотрела на него с внезапным вниманием. — Вы сами? Она немного п",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.082"
         },
         {
           "at": "0028-09-12T12:16:00",
@@ -2862,6 +2853,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
+        },
+        {
+          "at": "0028-09-12T13:10:00",
+          "excerpt": "ального визита, к метке в твоём кабинете? (Считаем что она есть) **12 сентября 1305 года · 13:09** *Футигакурэ.* — Я загляну. Только можно без оформления официального визита, к метке в твоём кабинете? — *спросил Шики.* — Да какой ещё официальный визит, Шики! —",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.085"
         }
       ],
       "projections": [
@@ -5339,28 +5337,6 @@
         "recovery/cast/itachi.json"
       ]
     },
-    "itachi_induction_meds_s20": {
-      "aliases": [
-        "itachi induction meds s20",
-        "Метилпреднизолон, преднизолон и циклофосфамид для лечения Итачи"
-      ],
-      "facts": [],
-      "id": "itachi_induction_meds_s20",
-      "kind": "item",
-      "label": "Метилпреднизолон, преднизолон и циклофосфамид для лечения Итачи",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s20.text.131",
-          "turn": "s21.text.053"
-        }
-      ],
-      "sources": [
-        "s21.text.053"
-      ]
-    },
     "itachi_lab_results_s20": {
       "aliases": [
         "itachi lab results s20",
@@ -6362,7 +6338,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6370,6 +6346,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
+        },
+        {
+          "at": "0028-09-12T13:10:00",
+          "excerpt": "сил неофициальный визит через метку Хирайшина в кабинете Наруто. Наруто согласился, предупредил Шикамару; Сакура с Каваки в госпитале. Перенос ещё не выполнен.",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.085"
         }
       ],
       "projections": [
@@ -6379,8 +6362,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kawaki.json",
-        "s43.text.084"
+        "recovery/cast/kawaki.json"
       ]
     },
     "keigo_shibata": {
@@ -24661,6 +24643,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.085",
         "s43.text.084"
       ]
     },
@@ -38583,7 +38566,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.084"
+          "seen": "s43.text.085"
         }
       ],
       "sources": [
@@ -38718,6 +38701,27 @@
       ],
       "sources": [
         "s43.text.026"
+      ]
+    },
+    "shiki_hiraishin_hokage_office": {
+      "aliases": [
+        "shiki hiraishin hokage office",
+        "Стационарная метка Хирайшина Шики в кабинете Хокагэ"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_hokage_office",
+      "kind": "item",
+      "label": "Стационарная метка Хирайшина Шики в кабинете Хокагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Шики",
+          "since": "s43.text.085"
+        }
+      ],
+      "sources": [
+        "s43.text.085"
       ]
     },
     "shiki_internal_diagnostics_s35": {
@@ -42405,13 +42409,6 @@
   },
   "links": [
     {
-      "from": "itachi_induction_meds_s20",
-      "source": "s21.text.053",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "cash_1184",
       "source": "s28.text.104",
       "status": "projected",
@@ -42816,8 +42813,15 @@
       "status": "projected",
       "to": "Футигакурэ, прибывший отряд",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_hokage_office",
+      "source": "s43.text.085",
+      "status": "projected",
+      "to": "Шики",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4381
+  "source_turns_indexed": 4382
 }
