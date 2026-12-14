@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.061",
+ "cursor": "s43.text.062",
  "fold_errors": [],
  "checks": [
   {
@@ -19,14 +19,14 @@
    "text": "Бой «arena-1305-04-21» идёт 6 обменов: следующей сценой сведи к исходу — смерть, увечье, плен, бегство, сдача или разрыв дистанции. Новых волн не вводи."
   },
   {
-   "turn": "s43.text.059",
-   "kind": "name",
-   "text": "В ходе приметы Мацуда (hokuryo_worker_matsuda): «На чистом операционном поле остался лишь участок левого предплечья со старым рубцом». Если это Мацуда — называй и веди как hokuryo_worker_matsuda, сверив `memory/npc/hokuryo_worker_matsuda.md`; если другой человек — смени приметы, чужие не повторяй."
+   "turn": "s43.text.062",
+   "kind": "player",
+   "text": "реплика игрока вошла в сцену на 40%: слова Шики переносятся в прозу полностью и в заданном порядке"
   },
   {
-   "turn": "s43.text.061",
+   "turn": "s43.text.062",
    "kind": "will",
-   "text": "«shiki» появляется уже 15 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 16 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
