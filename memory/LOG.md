@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.020: Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
 - s44.text.019: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s44.text.018: Мугами Карин (`npc/karin`)
 - s44.text.017: Мугами Карин (`npc/karin`)
@@ -52,4 +53,3 @@
 - s43.text.063: вещь `fuchikage_haori`, вещь `fuchikage_office_hiraishin`, план сюжета, бой, поправки игрока: 1
 - s43.text.062: поправки игрока: 2
 - s43.text.061: поправки игрока: 1
-- s43.text.060: бой, поправки игрока: 1

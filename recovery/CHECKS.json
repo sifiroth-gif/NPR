@@ -1,7 +1,13 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s44.text.019",
+ "cursor": "s44.text.020",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s44.text.020",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты memory/npc/karin.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
