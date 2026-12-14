@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.059",
+  "cursor": "s43.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,6 +949,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s43.text.060:0": {
+      "aliases": [
+        "canon:s43.text.060:0",
+        "s43.text.060: Фудзимото Кэйта, операция 23.08.1305. Сочетанная травматическая неврома в непрерывности локтевого нерва и рубцовая компрессия. Полное клиническое восстановление к 24."
+      ],
+      "facts": [],
+      "id": "canon:s43.text.060:0",
+      "kind": "canon",
+      "label": "s43.text.060: Фудзимото Кэйта, операция 23.08.1305. Сочетанная травматическая неврома в непрерывности локтевого нерва и рубцовая компрессия. Полное клиническое восстановление к 24.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.060"
       ]
     },
     "captain_x": {
@@ -2758,7 +2774,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 45,
+      "mention_count": 46,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2782,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T16:39:00",
-          "excerpt": "оперировать и если не против, студенты будут наблюдать? **23 августа 1305 года · 16:39** *Госпиталь Футигакурэ.* — Да, но додзюцу есть у меня, а не у вас. Карин, нужно, наверное, открывать факультатив по чакровой диагностике. Учить людей слышать морфологически",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.057"
         },
         {
           "at": "0028-08-23T16:48:00",
@@ -2787,6 +2796,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.059"
+        },
+        {
+          "at": "0028-08-24T08:15:00",
+          "excerpt": "конце полное восстановление с помощью возможностей шики **23 августа 1305 года · 18:20** *Госпиталь Футигакурэ. Операционная.* Сэйна придержала край стерильной простыни. Из-под неё выступала левая рука Кэйты — рука спящего человека, которого теперь ничего не о",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.060"
         }
       ],
       "projections": [
@@ -33957,6 +33973,26 @@
         "s12.text.048"
       ]
     },
+    "place:f12d1fe0474b65c5": {
+      "aliases": [
+        "place:f12d1fe0474b65c5",
+        "Страна Рек, Футигакурэ, госпиталь, послеоперационная палата",
+        "Страна Рек",
+        "Футигакурэ",
+        "госпиталь",
+        "послеоперационная палата"
+      ],
+      "facts": [],
+      "id": "place:f12d1fe0474b65c5",
+      "kind": "place",
+      "label": "Страна Рек, Футигакурэ, госпиталь, послеоперационная палата",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.060"
+      ]
+    },
     "place:f1c0ee7d704abeb2": {
       "aliases": [
         "place:f1c0ee7d704abeb2",
@@ -38241,7 +38277,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.059"
+          "seen": "s43.text.060"
         }
       ],
       "sources": [
@@ -42406,5 +42442,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4356
+  "source_turns_indexed": 4357
 }
