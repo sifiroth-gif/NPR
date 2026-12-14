@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.096: Каваки (`npc/kawaki`)
 - s43.text.095: Каваки (`npc/kawaki`)
 - s43.text.093: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`)
 - s43.text.092: Каваки (`npc/kawaki`)
@@ -41,4 +42,3 @@
 - s43.text.039: Боруто Узумаки (`npc/boruto`)
 - s43.text.038: Боруто Узумаки (`npc/boruto`)
 - s43.text.037: Боруто Узумаки (`npc/boruto`)
-- s43.text.036: Боруто Узумаки (`npc/boruto`)

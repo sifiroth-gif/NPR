@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.095",
+  "cursor": "s43.text.096",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.095",
+          "seen": "s43.text.096",
           "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         },
         {
@@ -6305,7 +6305,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 11,
+      "mention_count": 12,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6313,13 +6313,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:27:00",
-          "excerpt": "тно даже мысленно возвращаться к тому, что чужая прихоть когда-то могла определять меру чужих страданий. Каваки так и не поставил стакан на тумбочку. Он держал его обеими руками. — Не мог? — *переспросил он.* Наруто посмотрел на Шики. Сакура опустила глаза. Па",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.092"
         },
         {
           "at": "0028-09-12T14:30:00",
@@ -6334,21 +6327,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.095"
+        },
+        {
+          "at": "0028-09-12T14:37:00",
+          "excerpt": "*12 сентября 1305 года · 14:34** *Конохагакуре. Госпиталь.* — Можешь описать его? — *спросил Шики.* Каваки прожевал рис. Подняв глаза на Шики, он с некоторым удивлением обнаружил, что тот ещё ждёт ответа. — Высокий. Худой. Волосы чёрные, по бокам голова выбрит",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.096"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.095",
-          "state": "Назвал Джигена, Амадо и «Кару»; рассказал о продаже отцом и названии «сосуд». Начал есть, не хочет обсуждать отца."
+          "seen": "s43.text.096",
+          "state": "Описал Джигена, назвал свою метку Кармой, сказал, что её поставил Джиген. Продолжает есть."
         },
         {
-          "state": "Назвал Джигена, Амадо и «Кару»; рассказал о продаже отцом и названии «сосуд». Начал есть, не хочет обсуждать отца."
+          "state": "Описал Джигена, назвал свою метку Кармой, сказал, что её поставил Джиген. Продолжает есть."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.095"
+        "s43.text.096"
       ]
     },
     "kawaki_transport_container": {
@@ -10586,7 +10586,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.095",
+          "seen": "s43.text.096",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28245,13 +28245,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.095",
+        "s43.text.096",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
         "s43.text.091",
         "s43.text.092",
-        "s43.text.093"
+        "s43.text.093",
+        "s43.text.095"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37884,7 +37885,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.095",
+          "seen": "s43.text.096",
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         },
         {
@@ -38624,7 +38625,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.095"
+          "seen": "s43.text.096"
         }
       ],
       "sources": [
@@ -42881,5 +42882,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4391
+  "source_turns_indexed": 4392
 }
