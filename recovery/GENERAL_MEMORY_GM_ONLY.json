@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.045",
+  "cursor": "s43.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.045",
+          "seen": "s43.text.046",
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         },
         {
@@ -953,22 +953,6 @@
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json"
-      ]
-    },
-    "canon:s43.text.045:0": {
-      "aliases": [
-        "canon:s43.text.045:0",
-        "s43.text.045: первый согласованный перевод пациента Сэйны из Кусы завершён 23.08; пациент и мать в госпитале, решение о лечении и заключение впереди. Игрок повторно требует литерат"
-      ],
-      "facts": [],
-      "id": "canon:s43.text.045:0",
-      "kind": "canon",
-      "label": "s43.text.045: первый согласованный перевод пациента Сэйны из Кусы завершён 23.08; пациент и мать в госпитале, решение о лечении и заключение впереди. Игрок повторно требует литерат",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.045"
       ]
     },
     "captain_x": {
@@ -2778,7 +2762,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 31,
+      "mention_count": 32,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2786,13 +2770,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-20T10:13:00",
-          "excerpt": "о в рассенгане, что в скальпеле я лишь подпитываю созданную форму **20 августа 1305 года · 10:13** *Футигакурэ. Тренировочная площадка.* — Да, хорошая техника для освоения формы. Так вот, к твоему вопросу… — *произнёс Шики.* Шики повторил попытку, на этот раз ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.043"
         },
         {
           "at": "0028-08-20T11:18:00",
@@ -2807,6 +2784,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.045"
+        },
+        {
+          "at": "0028-08-23T15:24:00",
+          "excerpt": "если мы пригласим студентов, что бы они увидели осмотр? **23 августа 1305 года · 15:24** *Госпиталь Футигакурэ.* — Лечение и дальнейшая жизнь — это разные вещи. Вы же приехали лечиться, верно? — *спокойно спросил Шики.* — Да… — *ответил молодой человек и вдруг",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.046"
         }
       ],
       "projections": [
@@ -6123,8 +6107,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s43.text.045"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -16612,6 +16595,25 @@
         "s35.text.034",
         "s35.text.035",
         "s35.text.036"
+      ]
+    },
+    "place:3973943448dd2c4c": {
+      "aliases": [
+        "place:3973943448dd2c4c",
+        "Страна Рек, Футигакурэ, госпиталь, палата",
+        "Страна Рек",
+        "Футигакурэ",
+        "госпиталь"
+      ],
+      "facts": [],
+      "id": "place:3973943448dd2c4c",
+      "kind": "place",
+      "label": "Страна Рек, Футигакурэ, госпиталь, палата",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.046"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -37841,8 +37843,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/seina.json",
-        "s43.text.045"
+        "recovery/cast/seina.json"
       ]
     },
     "sekido_tadao": {
@@ -42376,5 +42377,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4342
+  "source_turns_indexed": 4343
 }
