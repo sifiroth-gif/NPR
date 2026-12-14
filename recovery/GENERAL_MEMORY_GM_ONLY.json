@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.056",
+  "cursor": "s43.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,6 +949,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s43.text.057:0": {
+      "aliases": [
+        "canon:s43.text.057:0",
+        "s43.text.057: Карин согласилась организовать факультатив морфологической чакродиагностики; программа пока не утверждена."
+      ],
+      "facts": [],
+      "id": "canon:s43.text.057:0",
+      "kind": "canon",
+      "label": "s43.text.057: Карин согласилась организовать факультатив морфологической чакродиагностики; программа пока не утверждена.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.057"
       ]
     },
     "captain_x": {
@@ -2758,7 +2774,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 42,
+      "mention_count": 43,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2782,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-23T16:26:00",
-          "excerpt": "эйта позволите студентам провести функциональные пробы? **23 августа 1305 года · 16:26** *Госпиталь Футигакурэ.* — Да. Кэйта, позволите студентам провести функциональные пробы? — *спросил Шики.* Кэйта посмотрел на студентов. Девушка уже встала, но, заметив его",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.054"
         },
         {
           "at": "0028-08-23T16:29:00",
@@ -2787,6 +2796,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.056"
+        },
+        {
+          "at": "0028-08-23T16:39:00",
+          "excerpt": "оперировать и если не против, студенты будут наблюдать? **23 августа 1305 года · 16:39** *Госпиталь Футигакурэ.* — Да, но додзюцу есть у меня, а не у вас. Карин, нужно, наверное, открывать факультатив по чакровой диагностике. Учить людей слышать морфологически",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.057"
         }
       ],
       "projections": [
@@ -16609,7 +16625,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.056",
+        "s43.text.057",
         "s43.text.046",
         "s43.text.047",
         "s43.text.048",
@@ -16619,7 +16635,8 @@
         "s43.text.052",
         "s43.text.053",
         "s43.text.054",
-        "s43.text.055"
+        "s43.text.055",
+        "s43.text.056"
       ]
     },
     "place:3a45e99000a6cc7e": {
@@ -38219,7 +38236,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.056"
+          "seen": "s43.text.057"
         }
       ],
       "sources": [
@@ -42384,5 +42401,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4353
+  "source_turns_indexed": 4354
 }
