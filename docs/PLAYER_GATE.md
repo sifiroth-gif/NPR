@@ -47,7 +47,7 @@ NEXT → разрешение исходов → цельная проза → �
 ```js
 const repo = "sifiroth-gif/NPR";
 const code = await tools.mcp__GitHub__fetch_blob({
-  repository_full_name: repo, blob_sha: "329d3adf1603ad2f54c886fea44f968c326f1c36"
+  repository_full_name: repo, blob_sha: "026f69be9dc8811e1227d3c087fbf6a577902871"
 });
 const gate = Function("return (" + code.result.content + ")")();
 const result = gate(turn);
