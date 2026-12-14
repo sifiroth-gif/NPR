@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.074",
+  "cursor": "s43.text.075",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5242,7 +5242,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 462,
+      "mention_count": 463,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5250,13 +5250,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:08:45",
-          "excerpt": "сказал Шики в коммуникатор.* На другом конце связи несколько мгновений было тихо. — Принял, — *отозвался Итачи.* — Отряд уже готов. Проверку по спискам разыскиваемых тоже организуем. Пленные? Шики освободил всех пятерых пленников от верёвок. Мужчина-ирьёнин до",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.069"
         },
         {
           "at": "0028-09-12T11:24:00",
@@ -5271,6 +5264,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.074"
+        },
+        {
+          "at": "0028-09-12T11:28:00",
+          "excerpt": "ить тебя 13 раз или просто сделать так что бы твое тело само себя убило. Я думаю #по коммуникатору# Итачи а у нас есть какие-нибудь соглашения о пленных преступниках и пыток, я что-то таких не припомню? **12 сентября 1305 года · 11:27** *Страна Рек. Старая пер",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.075"
         }
       ],
       "projections": [
@@ -20692,14 +20692,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.074",
+        "s43.text.075",
         "s43.text.067",
         "s43.text.068",
         "s43.text.069",
         "s43.text.070",
         "s43.text.071",
         "s43.text.072",
-        "s43.text.073"
+        "s43.text.073",
+        "s43.text.074"
       ]
     },
     "place:62366af58e6cc7d5": {
@@ -38388,7 +38389,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.074"
+          "seen": "s43.text.075"
         }
       ],
       "sources": [
@@ -42595,5 +42596,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4371
+  "source_turns_indexed": 4372
 }
