@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.093: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`)
 - s43.text.092: Каваки (`npc/kawaki`)
 - s43.text.091: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), бой, поправки игрока: 1
 - s43.text.090: Каваки (`npc/kawaki`)
@@ -42,4 +43,3 @@
 - s43.text.036: Боруто Узумаки (`npc/boruto`)
 - s43.text.035: Боруто Узумаки (`npc/boruto`), поправки игрока: 1
 - s43.text.034: Боруто Узумаки (`npc/boruto`), Кисамэ Хошигаки (`npc/kisame`), Суйгецу Ходзуки (`npc/suigetsu`)
-- s43.text.033: Боруто Узумаки (`npc/boruto`), Суйгецу Ходзуки (`npc/suigetsu`), Кисамэ Хошигаки (`npc/kisame`)

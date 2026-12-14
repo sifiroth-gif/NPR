@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.092",
+  "cursor": "s43.text.093",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,12 +943,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.091",
-          "state": "Обиженный вышел в коридор; демонстрации не видел."
+          "seen": "s43.text.093",
+          "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
+        },
+        {
+          "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "recovery/HOT.json",
+        "s43.text.093"
       ]
     },
     "captain_x": {
@@ -6301,7 +6306,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6309,13 +6314,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:18:00",
-          "excerpt": "Знаешь каваки. А какой в этом прок? я ведь тоже глава деревни, не могу же я быть тут постоянно. Я увижу, а что потом, как лечить, как проверить что получилось? #хмыкаю# это Наруто и Сакур",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.090"
         },
         {
           "at": "0028-09-12T14:24:00",
@@ -6330,21 +6328,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.092"
+        },
+        {
+          "at": "0028-09-12T14:30:00",
+          "excerpt": "Боруто заходи. #пауза# Эх каваки ты думаешь я родился и на тебе основатель скрытой деревни? Конечно не мог, просто неплохо прятался и учился. А тот человек, свободен ли #указываю на голову# не знаю, но очен",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.093"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.092",
-          "state": "Спросил, свободен ли близкий человек Шики; проверяет, можно ли прекратить обследование. Пока не согласился."
+          "seen": "s43.text.093",
+          "state": "Помнит необычное восстановление и уничтожение образца; механизм не знает. Предупредил, что ответственный за его модификации будет искать его."
         },
         {
-          "state": "Спросил, свободен ли близкий человек Шики; проверяет, можно ли прекратить обследование. Пока не согласился."
+          "state": "Помнит необычное восстановление и уничтожение образца; механизм не знает. Предупредил, что ответственный за его модификации будет искать его."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.092"
+        "s43.text.093"
       ]
     },
     "kawaki_transport_container": {
@@ -10582,7 +10587,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.092",
+          "seen": "s43.text.093",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28241,11 +28246,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.092",
+        "s43.text.093",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
-        "s43.text.091"
+        "s43.text.091",
+        "s43.text.092"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37878,7 +37884,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.092",
+          "seen": "s43.text.093",
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         },
         {
@@ -38618,7 +38624,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.092"
+          "seen": "s43.text.093"
         }
       ],
       "sources": [
@@ -42875,5 +42881,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4389
+  "source_turns_indexed": 4390
 }
