@@ -416,7 +416,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else preflight_rule
     attach_narrative(pack, (extra or {}).get("narrative"))
     if authorial._pair(pack.get("next_id")) >= authorial.NOVEL_START and isinstance(pack.get("preflight"), str):
-        pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.NOVEL_RULE)
+        pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.rule_for(pack.get("next_id")))
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
     _fit(pack)
