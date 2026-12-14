@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.001: Мугами Карин (`npc/karin`)
 - s43.text.100: Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), вещь `morita_personal_effects`
 - s43.text.099: вещь `shiki_fuchi_hiraishin_network`, поправки игрока: 1
 - s43.text.098: Каваки (`npc/kawaki`), вещь `shiki_hiraishin_kawaki_coin`

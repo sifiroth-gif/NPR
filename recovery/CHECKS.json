@@ -1,7 +1,13 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.100",
+ "cursor": "s44.text.001",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s44.text.001",
+   "kind": "cognition",
+   "text": "karin: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
