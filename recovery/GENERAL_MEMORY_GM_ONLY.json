@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.086",
+  "cursor": "s43.text.087",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1062,27 +1062,6 @@
       ],
       "sources": [
         "recovery/cast/caravan_prisoner.json"
-      ]
-    },
-    "cash_1184": {
-      "aliases": [
-        "cash 1184"
-      ],
-      "facts": [],
-      "id": "cash_1184",
-      "kind": "item",
-      "label": "cash 1184",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s20.text.139",
-          "turn": "s28.text.104"
-        }
-      ],
-      "sources": [
-        "s28.text.104"
       ]
     },
     "chelovek_v_maske": {
@@ -6322,7 +6301,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6344,6 +6323,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.086"
+        },
+        {
+          "at": "0028-09-12T13:42:00",
+          "excerpt": "о доставки в Коноху. Состояние оставшихся механизмов не позволяло определить, что именно произошло при крушении и каким образом Каваки покинул контейнер. Шикамару долго разглядывал фотографию внутреннего ложемента. — Трубки, наблюдение за состоянием организма,",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.087"
         }
       ],
       "projections": [
@@ -6354,6 +6340,27 @@
       ],
       "sources": [
         "recovery/cast/kawaki.json"
+      ]
+    },
+    "kawaki_transport_container": {
+      "aliases": [
+        "kawaki transport container",
+        "Транспортный контейнер Каваки"
+      ],
+      "facts": [],
+      "id": "kawaki_transport_container",
+      "kind": "item",
+      "label": "Транспортный контейнер Каваки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Конохагакуре, техническая экспертиза",
+          "since": "s43.text.087"
+        }
+      ],
+      "sources": [
+        "s43.text.087"
       ]
     },
     "keigo_shibata": {
@@ -21869,7 +21876,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.086",
         "s16.text.055",
         "s16.text.056",
         "s16.text.058",
@@ -21892,7 +21898,8 @@
         "s17.text.104",
         "s17.text.105",
         "s17.text.106",
-        "s17.text.107"
+        "s17.text.107",
+        "s17.text.108"
       ]
     },
     "place:6cae211673b720ee": {
@@ -33260,6 +33267,24 @@
         "s30.text.017"
       ]
     },
+    "place:e8921c0935f1675c": {
+      "aliases": [
+        "place:e8921c0935f1675c",
+        "Конохагакуре, защищённое помещение технической экспертизы",
+        "Конохагакуре",
+        "защищённое помещение технической экспертизы"
+      ],
+      "facts": [],
+      "id": "place:e8921c0935f1675c",
+      "kind": "place",
+      "label": "Конохагакуре, защищённое помещение технической экспертизы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.087"
+      ]
+    },
     "place:e89300d5995e718a": {
       "aliases": [
         "place:e89300d5995e718a",
@@ -38557,7 +38582,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.086"
+          "seen": "s43.text.087"
         }
       ],
       "sources": [
@@ -42400,13 +42425,6 @@
   },
   "links": [
     {
-      "from": "cash_1184",
-      "source": "s28.text.104",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "itachi_rituximab_s20",
       "source": "s21.text.005",
       "status": "projected",
@@ -42811,8 +42829,15 @@
       "status": "projected",
       "to": "Шики",
       "type": "held_by"
+    },
+    {
+      "from": "kawaki_transport_container",
+      "source": "s43.text.087",
+      "status": "projected",
+      "to": "Конохагакуре, техническая экспертиза",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4383
+  "source_turns_indexed": 4384
 }

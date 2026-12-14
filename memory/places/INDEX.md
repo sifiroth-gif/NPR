@@ -386,6 +386,7 @@
 - Конохагакуре, южные ворота · `places/konokhagakure-yuzhnye-vorota` · 1 ход(ов), s15–s15
 - Конохагакуре, Западное медицинское крыло главной арены · `places/konokhagakure-zapadnoe-meditsinskoe-krylo-glavnoy-areny` · 1 ход(ов), s02–s02
 - Конохагакурэ, западный жилой квартал · `places/konokhagakure-zapadnyy-zhiloy-kvartal` · 1 ход(ов), s29–s29
+- Конохагакуре, защищённое помещение технической экспертизы · `places/konokhagakure-zashchishchennoe-pomeshchenie-tekhnicheskoy-ek` · 1 ход(ов), s43–s43
 - Конохагакуре, жилой квартал неподалёку от госпиталя · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-gospitalya` · 1 ход(ов), s41–s41
 - Конохагакуре, жилой квартал неподалёку от родительского дома · `places/konokhagakure-zhiloy-kvartal-nepodaleku-ot-roditelskogo-doma` · 1 ход(ов), s19–s19
 - Кумогакуре, штаб объединённых сил шиноби · `places/kumogakure-shtab-obedinennykh-sil-shinobi` · 1 ход(ов), s28–s28
