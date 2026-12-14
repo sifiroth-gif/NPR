@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.083",
+  "cursor": "s43.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,6 +949,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s43.text.084:0": {
+      "aliases": [
+        "canon:s43.text.084:0",
+        "12.09.1305: Наруто сообщил Шики, что команда Боруто нашла живого Каваки в контейнере разбившегося транспортного судна; Сакура выявила значительные модификации научными инструментам"
+      ],
+      "facts": [],
+      "id": "canon:s43.text.084:0",
+      "kind": "canon",
+      "label": "12.09.1305: Наруто сообщил Шики, что команда Боруто нашла живого Каваки в контейнере разбившегося транспортного судна; Сакура выявила значительные модификации научными инструментам",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.084"
       ]
     },
     "captain_x": {
@@ -1909,7 +1925,7 @@
       "id": "dzyun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1917,13 +1933,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-09-12T11:07:00",
-          "excerpt": "ва.* Шики подошёл к погибшему, прекратил поддерживать Мэйсайгакурэ и склонился над его лицом. Морита Дзюн. Шики помнил его по построению первых отрядов Футигакурэ. Молодой тюнин, лет двадцати пяти, с приметной щербинкой между передними зубами. На церемонии он ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.064"
         },
         {
           "at": "0028-09-12T12:05:00",
@@ -1938,6 +1947,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.082"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "а госпожи Мориты открыла дверь с кухонным ножом в руке. — Ты вовремя, я как раз овощи… Что с тобой? — Дзюн умер. Нож женщина положила прямо на деревянную ступеньку. Она долго обнимала сестру, не произнося ни слова, и та, ещё недавно державшаяся перед двумя шин",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -2574,7 +2590,7 @@
       "id": "fire_temple_travel_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -2582,13 +2598,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-09-12T11:07:00",
-          "excerpt": "ва.* Шики подошёл к погибшему, прекратил поддерживать Мэйсайгакурэ и склонился над его лицом. Морита Дзюн. Шики помнил его по построению первых отрядов Футигакурэ. Молодой тюнин, лет двадцати пяти, с приметной щербинкой между передними зубами. На церемонии он ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.064"
         },
         {
           "at": "0028-09-12T12:05:00",
@@ -2603,6 +2612,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.082"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "а госпожи Мориты открыла дверь с кухонным ножом в руке. — Ты вовремя, я как раз овощи… Что с тобой? — Дзюн умер. Нож женщина положила прямо на деревянную ступеньку. Она долго обнимала сестру, не произнося ни слова, и та, ещё недавно державшаяся перед двумя шин",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -2799,13 +2815,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.083",
-          "state": "Острое горе, амбивалентная благодарность и гнев; желает сама сообщить сестре, увидеть сына, встречу с выжившими отложить."
+          "seen": "s43.text.084",
+          "state": "Сестра рядом; Итачи сопровождает их к телу сына. Похороны по выбору семьи."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_morita_mother.json",
-        "s43.text.083"
+        "s43.text.084"
       ]
     },
     "fuchigakure": {
@@ -2817,7 +2833,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2825,13 +2841,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T12:05:00",
-          "excerpt": "Но оставил. Я пойду с тобой, в конце концов это моя обязанность **12 сентября 1305 года · 11:46** *Футигакурэ. Кабинет главы.* Шики надел мантию Футикагэ. Молочно-белая ткань легла поверх чёрного плаща. Ещё месяц назад эта мантия была новой, праздничной вещью;",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.081"
         },
         {
           "at": "0028-09-12T12:09:00",
@@ -2846,6 +2855,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.083"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "Дальше по игре **12 сентября 1305 года · 12:16** *Футигакурэ. Жилой квартал.* Сестра госпожи Мориты открыла дверь с кухонным ножом в руке. — Ты вовремя, я как раз овощи… Что с тобой? — Дзюн умер. Нож женщина положила прямо на",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -3579,7 +3595,7 @@
       "id": "haru_brother_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 70,
+      "mention_count": 71,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -3587,13 +3603,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-09-12T11:07:00",
-          "excerpt": "ва.* Шики подошёл к погибшему, прекратил поддерживать Мэйсайгакурэ и склонился над его лицом. Морита Дзюн. Шики помнил его по построению первых отрядов Футигакурэ. Молодой тюнин, лет двадцати пяти, с приметной щербинкой между передними зубами. На церемонии он ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.064"
         },
         {
           "at": "0028-09-12T12:05:00",
@@ -3608,6 +3617,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.082"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "а госпожи Мориты открыла дверь с кухонным ножом в руке. — Ты вовремя, я как раз овощи… Что с тобой? — Дзюн умер. Нож женщина положила прямо на деревянную ступеньку. Она долго обнимала сестру, не произнося ни слова, и та, ещё недавно державшаяся перед двумя шин",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -5280,7 +5296,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 468,
+      "mention_count": 469,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5288,13 +5304,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T12:05:00",
-          "excerpt": "оставлять ему жизнь. Но оставил. Я пойду с тобой. В конце концов, это моя обязанность, — *сказал Шики.* Итачи внимательно посмотрел на друга. — Хорошо. Он взял со стола листок с адресом. — Пойдём вместе. *** *12:01. Жилой квартал Футигакурэ.* У дома Мориты рос",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.081"
         },
         {
           "at": "0028-09-12T12:09:00",
@@ -5309,6 +5318,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.083"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "еред двумя шиноби с почти болезненной учтивостью, наконец позволила себе прижаться лицом к чужому плечу. Итачи дождался, когда обе женщины смогут его услышать, объяснил, где находится тело, и предложил сопровождение. Сестра сама решила поехать вместе с госпожо",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -6335,6 +6351,36 @@
       ],
       "sources": [
         "recovery/cast/katasuke_tono.json"
+      ]
+    },
+    "kawaki": {
+      "aliases": [
+        "kawaki",
+        "Каваки"
+      ],
+      "facts": [],
+      "id": "kawaki",
+      "kind": "npc",
+      "label": "Каваки",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "онял тебя. Подожди за дверью, хорошо? Послышались удаляющиеся шаги. Дверь закрылась несколько громче, чем требовалось. — Его зовут Каваки, — *продолжил Наруто.* — Пока это почти всё, что он о себе сообщил. Мы обеспечили ему безопасность, но, похоже, он уверен,",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s43.text.084",
+          "state": "Жив, в Конохе под защитой, ограниченно допускает осмотр. Тело выраженно модифицировано; опасается передачи другим людям."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kawaki.json",
+        "s43.text.084"
       ]
     },
     "keigo_shibata": {
@@ -24602,6 +24648,22 @@
         "s19.text.124"
       ]
     },
+    "place:8a3a12fbc5921257": {
+      "aliases": [
+        "place:8a3a12fbc5921257",
+        "Футигакурэ"
+      ],
+      "facts": [],
+      "id": "place:8a3a12fbc5921257",
+      "kind": "place",
+      "label": "Футигакурэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.084"
+      ]
+    },
     "place:8a4dfeb26a1cf4f0": {
       "aliases": [
         "place:8a4dfeb26a1cf4f0",
@@ -27807,9 +27869,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.083",
         "s43.text.081",
-        "s43.text.082"
+        "s43.text.082",
+        "s43.text.083"
       ]
     },
     "place:ad3ba552801d7ba2": {
@@ -38521,7 +38583,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.083"
+          "seen": "s43.text.084"
         }
       ],
       "sources": [
@@ -42039,7 +42101,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 78,
+      "mention_count": 79,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -42047,13 +42109,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0013-03-12T11:50:00",
-          "excerpt": "травм и хирургических вмешательств. **Манда:** — У них была собственная цивилизация. Город исчез. Вместо него возникло Хранилище — огромное живое образование, внутри которого ещё сохранялись отдельные сознания поглощённых существ. В прозрачных полостях сокраща",
-          "source": "archive/session-029-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s29.text.039"
         },
         {
           "at": "0028-04-09T09:32:00",
@@ -42068,6 +42123,13 @@
           "source": "archive/session-039-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s39.text.020"
+        },
+        {
+          "at": "0028-09-12T13:09:00",
+          "excerpt": "ано. Похищенные медикаменты были найдены на переправе. Отдельная группа обнаружила и опечатала названное пленником хранилище; установлением владельцев займутся без участия главы. А затем по линии связи с Конохой пришёл вызов от Наруто. — Шики? Удобно говорить?",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.084"
         }
       ],
       "projections": [
@@ -42757,5 +42819,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4380
+  "source_turns_indexed": 4381
 }
