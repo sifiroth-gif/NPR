@@ -174,9 +174,11 @@ def _migration(state_dir):
     return result
 
 
-def _authorial_rows(rows):
-    """Project the explicitly approved revision; preserve old sources in history."""
-    for ident, text in authorial.REVISIONS.items():
+def _authorial_rows(rows, revisions=None, since="09.12.2026", source=None):
+    """Project explicitly approved revisions without rewriting historical sources."""
+    revisions = authorial.REVISIONS if revisions is None else revisions
+    source = authorial.SOURCE if source is None else source
+    for ident, text in revisions.items():
         old = rows.pop(ident, None)
         if old is not None and text:
             new_id = stable_id(text)
@@ -184,7 +186,7 @@ def _authorial_rows(rows):
             if isinstance(sources, str):
                 sources = [sources]
             rows.setdefault(new_id, dict(old, id=new_id, text=text,
-                                        since="09.12.2026", **{"from": [*sources, authorial.SOURCE]}))
+                                        since=since, **{"from": [*sources, source]}))
     return rows
 
 
@@ -193,10 +195,14 @@ def active(state_dir, hot):
     base = standing(state_dir) + _migration(state_dir) if state_dir is not None else []
     rows = {row["id"]: dict(row) for row in base}
     migrated = False
+    literary_migrated = False
     for event in hot.get("directive_events") or []:
         if not migrated and authorial.enabled(event.get("turn")):
             _authorial_rows(rows)
             migrated = True
+        if not literary_migrated and authorial._pair(event.get("turn")) >= authorial.LITERARY_START:
+            _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
+            literary_migrated = True
         kind = event["op"]
         if kind in ("revoke", "replace"):
             rows.pop(event["id"], None)
@@ -206,6 +212,8 @@ def active(state_dir, hot):
                                       "from": [event["turn"], event["quote"]]}
     if not migrated and authorial.active_cursor(hot):
         _authorial_rows(rows)
+    if not literary_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.LITERARY_CURSOR:
+        _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
     return list(rows.values())
 
 
@@ -300,6 +308,13 @@ def project_view(view, turn):
                 migrated = True
                 if replacement:
                     texts.setdefault(stable_id(replacement), f"{replacement} (09.12.2026)")
+    if authorial._pair(turn.get("id")) >= authorial.LITERARY_START:
+        for ident, replacement in authorial.LITERARY_REVISIONS.items():
+            if ident in texts:
+                texts.pop(ident)
+                migrated = True
+                if replacement:
+                    texts.setdefault(stable_id(replacement), f"{replacement} (14.12.2026)")
     for item in _items(turn):
         if classify(item) == "standing" and not any(_norm(op["quote"]) in item for op in ops):
             ops = [*ops, {"op": "add", "text": item}]
