@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.097",
+  "cursor": "s43.text.098",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -913,7 +913,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.097",
+          "seen": "s43.text.098",
           "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         },
         {
@@ -2768,7 +2768,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2776,13 +2776,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T13:09:00",
-          "excerpt": "Дальше по игре **12 сентября 1305 года · 12:16** *Футигакурэ. Жилой квартал.* Сестра госпожи Мориты открыла дверь с кухонным ножом в руке. — Ты вовремя, я как раз овощи… Что с тобой? — Дзюн умер. Нож женщина положила прямо на",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.084"
         },
         {
           "at": "0028-09-12T13:10:00",
@@ -2797,6 +2790,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.097"
+        },
+        {
+          "at": "0028-09-12T14:43:00",
+          "excerpt": "они встретились сегодня: фотография семьи, папки на столе, недопитая чашка чая. Собственный кабинет во Футигакурэ уже начинал приобретать приблизительно такой же вид. Каваки поднёс монету к оконному свету. — Значит, она сама по себе ничего со мной не делает? —",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.098"
         }
       ],
       "projections": [
@@ -6231,7 +6231,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6239,13 +6239,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:34:00",
-          "excerpt": "По игре: о ком ты говоришь каваки? **12 сентября 1305 года · 14:30** *Конохагакуре. Госпиталь.* — О ком ты говоришь, Каваки? — *спросил Шики.* За окном, во внутреннем дворике госпиталя, санитарка снимала",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.095"
         },
         {
           "at": "0028-09-12T14:37:00",
@@ -6260,21 +6253,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.097"
+        },
+        {
+          "at": "0028-09-12T14:43:00",
+          "excerpt": "Каваки не буду знать где ты, но переместиться к ней все равно могу, пропустив чакру я просто пойму что ты меня зовёшь. И да господа, монеты крайний случай, если можете позвонить, п",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.098"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.097",
-          "state": "Принял монету Хирайшина, насторожен относительно возможности отслеживания; попросил одежду с карманами."
+          "seen": "s43.text.098",
+          "state": "Получил больничные брюки с карманами, монету оставляет себе; понял различие метки на предмете и постоянного наблюдения."
         },
         {
-          "state": "Принял монету Хирайшина, насторожен относительно возможности отслеживания; попросил одежду с карманами."
+          "state": "Получил больничные брюки с карманами, монету оставляет себе; понял различие метки на предмете и постоянного наблюдения."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s43.text.097"
+        "s43.text.098"
       ]
     },
     "kawaki_transport_container": {
@@ -10512,7 +10512,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.097",
+          "seen": "s43.text.098",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28171,7 +28171,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.097",
+        "s43.text.098",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
@@ -28179,7 +28179,8 @@
         "s43.text.092",
         "s43.text.093",
         "s43.text.095",
-        "s43.text.096"
+        "s43.text.096",
+        "s43.text.097"
       ]
     },
     "place:b10bca452d21359d": {
@@ -37812,7 +37813,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.097",
+          "seen": "s43.text.098",
           "state": "Приняла монету, намерена попросить одежду для Каваки."
         },
         {
@@ -37821,8 +37822,7 @@
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json",
-        "s43.text.097"
+        "recovery/HOT.json"
       ]
     },
     "sarada": {
@@ -38553,7 +38553,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.097"
+          "seen": "s43.text.098"
         }
       ],
       "sources": [
@@ -38725,11 +38725,12 @@
       "projections": [
         {
           "holder": "kawaki",
-          "since": "s43.text.097"
+          "since": "s43.text.097",
+          "turn": "s43.text.098"
         }
       ],
       "sources": [
-        "s43.text.097"
+        "s43.text.098"
       ]
     },
     "shiki_hiraishin_naruto_coin_s43": {
@@ -42866,12 +42867,12 @@
     },
     {
       "from": "shiki_hiraishin_kawaki_coin",
-      "source": "s43.text.097",
+      "source": "s43.text.098",
       "status": "projected",
       "to": "kawaki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4393
+  "source_turns_indexed": 4394
 }

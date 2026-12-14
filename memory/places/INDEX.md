@@ -25,8 +25,8 @@
 - Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 40 ход(ов), s39–s41
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
+- Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 33 ход(ов), s01–s43
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 33 ход(ов), s19–s37
-- Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 32 ход(ов), s01–s43
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 31 ход(ов), s16–s43
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
 - Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 29 ход(ов), s25–s25
