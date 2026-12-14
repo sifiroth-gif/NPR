@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.048: поправки игрока: 1
 - s43.text.047: поправки игрока: 1
 - s43.text.046: бой
 - s43.text.045: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), поправки игрока: 1
@@ -59,4 +60,3 @@
 - s42.text.051: Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Шикадай Нара (`npc/shikadai_s42`), бой
 - s42.text.050: Боруто Узумаки (`npc/boruto`), Шикамару Нара (`npc/shikamaru`), Мугами Юи (`npc/mugami_yui`)
 - s42.text.049: Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`)
-- s42.text.048: Даймё Страны Рек (`npc/rivers_daimyo_s42`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Наруто Узумаки (`npc/naruto`), вещь `s42_rivers_citizenship`, вещь `s42_fuchigakure_foundation`, поправки игрока: 1
