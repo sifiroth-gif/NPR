@@ -16,6 +16,27 @@ NOVEL_RULE = ("Интерактивный психологический ром�
               "Свободное время наполняй автономными событиями или продвигай часы. "
               "Арбитр → писатель → хранитель; без квот. Исходы, знания, воля NPC и свобода Шики неизменны.")
 
+# Second transition: the player's 14.12.2026 correction after s43.text.093.
+# It retires stale formatting instructions only in the live projection.
+LITERARY_CURSOR = (43, 93)
+LITERARY_START = (43, 94)
+LITERARY_SOURCE = "14.12.2026: просьба убрать устаревшие директивы о вёрстке и автоматически напоминать о литературности каждой заявки"
+LITERARY_REMINDER = (
+    "Каждая заявка: цельная художественная проза, значимые описания, эмоции NPC и Шики по их характерам, "
+    "движения и интонации в курсивных ремарках, индивидуальные голоса, причинное развитие и драматургия. "
+    "Только книжный диалог с ясным говорящим через авторскую речь; без ярлыков «Имя:» перед репликой. "
+    "Проверь и отредактируй всю сцену до допуска и CAS. Исходный player дословен; "
+    "эмоциональная конкретизация не добавляет выборов Шики."
+)
+LITERARY_RULE = NOVEL_RULE + " " + LITERARY_REMINDER
+
+LITERARY_REVISIONS = {
+    # Old screenplay label mandate; the book-dialogue rule already preserves attribution.
+    "dir_c16336cc41cdbdb6": None,
+    # Earlier literal speech restriction superseded by semantic-v1 + delegated emotion.
+    "dir_66dfcbb14cff6402": "Сохраняй смысл и все заявленные действия Шики; литературная редактура и раскрытие эмоций разрешены без новых существенных решений. Подробно разыгрывай заявленные медицинские процедуры.",
+}
+
 # Exact obsolete directive IDs; the surviving substance is consolidated, not lost.
 REVISIONS = {
     "dir_cb0a641145221bf0": "Адаптивная авторская личность v2: психологизм, эмоции, драматургия и самостоятельный мир. Лавкрафт и регистр Сюна — уместные инструменты, не обязательный тон каждого эпизода; близость, радость, юмор и спокойствие полноценны. Без придуманной ауры, новых механик или управления Шики; облик при встрече или перемене.",
@@ -33,6 +54,8 @@ def _pair(ident):
     return tuple(map(int, match.groups())) if match else (0, 0)
 
 def rule_for(ident):
+    if _pair(ident) >= LITERARY_START:
+        return LITERARY_RULE
     return NOVEL_RULE if _pair(ident) >= NOVEL_START else RULE
 
 
