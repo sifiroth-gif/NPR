@@ -36,6 +36,28 @@ class AuthorialTest(unittest.TestCase):
         turn = {"id": "s38.text.059", "player": "Дальше"}
         self.assertEqual(directives.project_view(view, turn)["standing_ids"], [])
 
+    def test_literary_reminder_and_retired_screenplay_directive(self):
+        old_id = "dir_c16336cc41cdbdb6"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / directives.SEED
+            path.parent.mkdir(parents=True)
+            data = {"standing": [{"id": old_id, "text": "old screenplay label"},
+                                 {"text": "Unrelated"}]}
+            path.write_text(json.dumps(data), encoding="utf-8")
+            old = directives.active(root, {"cursor": {"id": "s43.text.092"}})
+            live = directives.active(root, {"cursor": {"id": "s43.text.093"}})
+            self.assertIn(old_id, {r["id"] for r in old})
+            self.assertNotIn(old_id, {r["id"] for r in live})
+            self.assertIn("Unrelated", [r["text"] for r in live])
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), data)
+        view = {"standing_ids": [old_id], "standing": ["old screenplay label"]}
+        projected = directives.project_view(view, {"id": "s43.text.094", "player": "Дальше"})
+        self.assertEqual(projected["standing_ids"], [])
+        self.assertEqual(authorial.NOVEL_RULE, authorial.rule_for("s43.text.093"))
+        self.assertIn(authorial.LITERARY_REMINDER, authorial.rule_for("s43.text.094"))
+        self.assertIn(authorial.LITERARY_REMINDER, authorial.rule_for("s44.text.001"))
+
     def test_calm_scene_needs_no_dread(self):
         h = {"cursor": {"id": "s38.text.058"}, "cast": {"friend": {}},
              "scene": {"present": ["shiki", "friend"]},
