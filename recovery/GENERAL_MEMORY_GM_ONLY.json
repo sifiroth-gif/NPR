@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.066",
+  "cursor": "s43.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:06:00",
-          "excerpt": "юшон# я скоро вернусь #туда, перед подходом маскировочное дзюцу# **12 сентября 1305 года · 10:45** *Футигакурэ. Кабинет Футикагэ.* Шики снял молочно-белую мантию Футикагэ, аккуратно сложил её нефритовым кантом внутрь и оставил на столе. Затем нанёс метку Хирай",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.063"
         },
         {
           "at": "0028-09-12T11:07:00",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.065"
+        },
+        {
+          "at": "0028-09-12T11:07:25",
+          "excerpt": "на попятился к боковой двери. Снаружи один из караульных окликнул его; ответа не последовало. Раненый шиноби Футигакурэ приподнял голову. В отличие от остальных пленников, он уже узнал Шики. — Футикагэ-сама… Женщина-ирьёнин повернулась к товарищу. По её лицу п",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.067"
         }
       ],
       "projections": [
@@ -20656,6 +20656,24 @@
         "s12.text.028"
       ]
     },
+    "place:6217aab1cfcb958d": {
+      "aliases": [
+        "place:6217aab1cfcb958d",
+        "Страна Рек, старая переправа, склад",
+        "Страна Рек",
+        "старая переправа"
+      ],
+      "facts": [],
+      "id": "place:6217aab1cfcb958d",
+      "kind": "place",
+      "label": "Страна Рек, старая переправа, склад",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.067"
+      ]
+    },
     "place:62366af58e6cc7d5": {
       "aliases": [
         "place:62366af58e6cc7d5",
@@ -38342,7 +38360,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.066"
+          "seen": "s43.text.067"
         }
       ],
       "sources": [
@@ -42542,5 +42560,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4363
+  "source_turns_indexed": 4364
 }

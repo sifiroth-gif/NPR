@@ -179,6 +179,7 @@
 - Страна Огня, северная дорога у старой лесопилки · `places/strana-ognya-severnaya-doroga-u-staroy-lesopilki` · 5 ход(ов), s41–s41
 - Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 5 ход(ов), s41–s41
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
+- Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 5 ход(ов), s43–s43
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24
 - Страна Травы, главные ворота Кусагакуре · `places/strana-travy-glavnye-vorota-kusagakure` · 5 ход(ов), s37–s39
 - Страна Травы, мост Тэнти · `places/strana-travy-most-tenti` · 5 ход(ов), s12–s12
@@ -210,7 +211,6 @@
 - Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, резиденция даймё · `places/strana-rek-rezidentsiya-dayme` · 4 ход(ов), s42–s42
 - Страна Рек, рынок к северу от убежища · `places/strana-rek-rynok-k-severu-ot-ubezhishcha` · 4 ход(ов), s21–s21
-- Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 4 ход(ов), s43–s43
 - Страна Рек, верховья Сиран · `places/strana-rek-verkhovya-siran` · 4 ход(ов), s09–s09
 - Страна Рек, ворота склада · `places/strana-rek-vorota-sklada` · 4 ход(ов), s42–s42
 - Страна Рек, западные предгорья · `places/strana-rek-zapadnye-predgorya` · 4 ход(ов), s17–s17

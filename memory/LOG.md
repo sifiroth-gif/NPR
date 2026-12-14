@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.067: бой
 - s43.text.066: план сюжета, бой
 - s43.text.065: вещь `shiki_fuchi_return_coin`, бой
 - s43.text.064: поправки игрока: 1
@@ -50,4 +51,3 @@
 - s43.text.010: Наруто Узумаки (`npc/naruto`), Шикамару Нара (`npc/shikamaru`), Гаара (`npc/gaara`), Даруи (`npc/darui`)
 - s43.text.009: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), вещь `sumi_sword`, бой
 - s43.text.008: Неизвестный тонкий пришелец (`npc/momoshiki`), Неизвестный крупный пришелец (`npc/kinshiki`), Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), бой
-- s43.text.007: Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), Гаара (`npc/gaara`), Куроцучи (`npc/kurotsuchi`), Тёдзюро (`npc/chojuro`), Даруи (`npc/darui`), вещь `sumi_sword`, бой
