@@ -36,8 +36,8 @@
 - Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 24 ход(ов), s27–s28
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 23 ход(ов), s01–s43
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 23 ход(ов), s05–s39
+- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 23 ход(ов), s43–s43
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
-- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 22 ход(ов), s43–s43
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 22 ход(ов), s20–s29
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
