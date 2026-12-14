@@ -37,11 +37,11 @@
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 23 ход(ов), s01–s43
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 23 ход(ов), s05–s39
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
+- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 22 ход(ов), s43–s43
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 22 ход(ов), s20–s29
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 21 ход(ов), s10–s41
-- Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 21 ход(ов), s43–s43
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 20 ход(ов), s32–s32
