@@ -2755,55 +2755,6 @@
         "recovery/cast/fuchi_morita_mother.json"
       ]
     },
-    "fuchigakure": {
-      "aliases": [
-        "fuchigakure",
-        "Футигакурэ"
-      ],
-      "facts": [],
-      "id": "fuchigakure",
-      "kind": "item",
-      "label": "Футигакурэ",
-      "mention_count": 65,
-      "mentions": [
-        {
-          "at": "0028-04-17T16:05:00",
-          "excerpt": "Деревня, скрытая в Омутах… — *сказал Шики*. — И ещё, мне бы самому получить гражданство Страны Рек. — Футигакурэ, — *негромко повторил даймё*. Секретарь вписал название в верхнюю строку. Правитель задержал взгляд на свежих знаках, затем вдруг поднял голову. — ",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T14:43:00",
-          "excerpt": "они встретились сегодня: фотография семьи, папки на столе, недопитая чашка чая. Собственный кабинет во Футигакурэ уже начинал приобретать приблизительно такой же вид. Каваки поднёс монету к оконному свету. — Значит, она сама по себе ничего со мной не делает? —",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.098"
-        },
-        {
-          "at": "0028-09-12T14:44:00",
-          "excerpt": "ь собственную жизнь. Шики применил Хирайшин к собственной метке на каменном простенке кабинета Футикагэ. *** *Футигакурэ. Резиденция Футикагэ.* Запах больничного белья сменился запахом прогретого дерева и речной воды. В раскрытое окно кабинета тянуло лёгкой ос",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.099"
-        },
-        {
-          "at": "0028-09-12T17:25:00",
-          "excerpt": "Дальше по игре **12 сентября 1305 года · 17:20** *Футигакурэ. Резиденция Футикагэ.* К вечеру речная вода приобрела густой медный оттенок. С западного берега возвращались лодки; на пристани двое мальчишек ловили длинной палкой уп",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.100"
-        }
-      ],
-      "projections": [
-        {
-          "since": "s43.text.024"
-        }
-      ],
-      "sources": [
-        "s43.text.024"
-      ]
-    },
     "fuchikage_haori": {
       "aliases": [
         "fuchikage haori",
@@ -38547,8 +38498,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/cast/shiki.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40067,36 +40017,6 @@
       ],
       "sources": [
         "recovery/cast/south_signaller.json"
-      ]
-    },
-    "spare_fuchigakure_protector_s43_026": {
-      "aliases": [
-        "spare fuchigakure protector s43 026",
-        "Дополнительный протектор Футигакурэ"
-      ],
-      "facts": [],
-      "id": "spare_fuchigakure_protector_s43_026",
-      "kind": "item",
-      "label": "Дополнительный протектор Футигакурэ",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0028-08-20T09:15:00",
-          "excerpt": "скочил со стула. Тетрадь он сунул в сумку, так и не успев её открыть. Шики надел мантию Футикагэ, взял дополнительный протектор Футигакурэ и, выйдя вместе с Боруто, направился к Джуго. Собственный серебряный протектор с чёрным знаком омута Шики носил на плече,",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.026"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "jugo",
-          "since": "s43.text.026",
-          "turn": "s43.text.027"
-        }
-      ],
-      "sources": [
-        "s43.text.027"
       ]
     },
     "suigetsu": {
@@ -42804,13 +42724,6 @@
       "source": "s43.text.026",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "spare_fuchigakure_protector_s43_026",
-      "source": "s43.text.027",
-      "status": "projected",
-      "to": "jugo",
       "type": "held_by"
     },
     {
