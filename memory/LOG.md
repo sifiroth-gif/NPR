@@ -48,4 +48,3 @@
 - s43.text.015: Неизвестный крупный пришелец (`npc/kinshiki`), Гаара (`npc/gaara`)
 - s43.text.014: Гаара (`npc/gaara`), Шикамару Нара (`npc/shikamaru`), Неизвестный крупный пришелец (`npc/kinshiki`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.013: Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), Шикамару Нара (`npc/shikamaru`), Неизвестный крупный пришелец (`npc/kinshiki`)
-- s43.text.012: Наруто Узумаки (`npc/naruto`), Гаара (`npc/gaara`), Даруи (`npc/darui`), Шикамару Нара (`npc/shikamaru`)
