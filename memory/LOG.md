@@ -60,4 +60,3 @@
 - s42.text.044: Даймё Страны Рек (`npc/rivers_daimyo_s42`), Мугами Юи (`npc/mugami_yui`)
 - s42.text.043: Мугами Карин (`npc/karin`)
 - s42.text.042: Кисамэ Хошигаки (`npc/kisame`), Тэруми Мэй (`npc/terumi_mei`)
-- s42.text.041: Тёдзюро (`npc/chojuro`), поправки игрока: 2
