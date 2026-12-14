@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.087",
+  "cursor": "s43.text.088",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,12 +943,16 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.049",
+          "seen": "s43.text.088",
+          "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
+        },
+        {
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "recovery/HOT.json"
       ]
     },
     "captain_x": {
@@ -6301,7 +6305,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6309,13 +6313,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T13:10:00",
-          "excerpt": "сил неофициальный визит через метку Хирайшина в кабинете Наруто. Наруто согласился, предупредил Шикамару; Сакура с Каваки в госпитале. Перенос ещё не выполнен.",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.085"
         },
         {
           "at": "0028-09-12T13:12:00",
@@ -6330,16 +6327,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.087"
+        },
+        {
+          "at": "0028-09-12T14:07:00",
+          "excerpt": ", незнакомый, хрипловатый: — Поставь и проваливай. Наруто поморщился. Сакура поднялась. У открытой двери палаты стоял Боруто с подносом. Каваки сидел на кровати, спустив ноги на пол. Тёмные волосы над выбритыми светлыми висками падали на лоб; под левым глазом ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.088"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.084",
-          "state": "Жив, в Конохе под защитой, ограниченно допускает осмотр. Тело выраженно модифицировано; опасается передачи другим людям."
+          "seen": "s43.text.088",
+          "state": "В палате, насторожен; допускает разговор, подробного осмотра не разрешил."
+        },
+        {
+          "state": "В палате, насторожен; допускает разговор, подробного осмотра не разрешил."
         }
       ],
       "sources": [
-        "recovery/cast/kawaki.json"
+        "recovery/cast/kawaki.json",
+        "recovery/HOT.json",
+        "s43.text.088"
       ]
     },
     "kawaki_transport_container": {
@@ -10146,12 +10155,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.029",
+          "seen": "s43.text.088",
           "state": "Вне сцены, очередная проверка не установила восстановления сознания; Шики сведений не получил."
         }
       ],
       "sources": [
-        "recovery/cast/momoshiki.json"
+        "recovery/cast/momoshiki.json",
+        "s43.text.088"
       ]
     },
     "morioka_escort_leader": {
@@ -10577,12 +10587,16 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.023",
+          "seen": "s43.text.088",
+          "state": "Покинул арену, направился к семье."
+        },
+        {
           "state": "Покинул арену, направился к семье."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json"
       ]
     },
     "neji": {
@@ -28216,6 +28230,25 @@
         "s12.text.004"
       ]
     },
+    "place:b0f632bd068585db": {
+      "aliases": [
+        "place:b0f632bd068585db",
+        "Конохагакуре, госпиталь, палата Каваки",
+        "Конохагакуре",
+        "госпиталь",
+        "палата Каваки"
+      ],
+      "facts": [],
+      "id": "place:b0f632bd068585db",
+      "kind": "place",
+      "label": "Конохагакуре, госпиталь, палата Каваки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.088"
+      ]
+    },
     "place:b10bca452d21359d": {
       "aliases": [
         "place:b10bca452d21359d",
@@ -37846,12 +37879,16 @@
       ],
       "projections": [
         {
-          "seen": "s41.text.032",
+          "seen": "s43.text.088",
+          "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
+        },
+        {
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json"
+        "recovery/cast/sakura.json",
+        "recovery/HOT.json"
       ]
     },
     "sarada": {
@@ -38582,7 +38619,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.087"
+          "seen": "s43.text.088"
         }
       ],
       "sources": [
@@ -42839,5 +42876,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4384
+  "source_turns_indexed": 4385
 }

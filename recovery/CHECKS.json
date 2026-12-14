@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.087",
+ "cursor": "s43.text.088",
  "fold_errors": [],
  "checks": [
   {
@@ -49,9 +49,14 @@
    "text": "d.fight без открытого боя: начни его полем start."
   },
   {
-   "turn": "s43.text.087",
+   "turn": "s43.text.088",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4368 знаков (норма до 4000); крупнее всего: cast 889, scene 676, truth 585."
+  },
+  {
+   "turn": "s43.text.088",
    "kind": "will",
-   "text": "«shiki» появляется уже 41 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 42 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
