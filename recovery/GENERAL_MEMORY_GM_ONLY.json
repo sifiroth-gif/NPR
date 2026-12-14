@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.069",
+  "cursor": "s43.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2758,7 +2758,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2766,13 +2766,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:07:02",
-          "excerpt": "ил глазами за блеснувшей в воздухе монетой, когда человек в чёрном плаще исчез вместе с погибшим. *** *Футигакурэ. Кабинет главы.* Карин стояла возле окна. На столе лежала сложенная мантия. У каменного простенка возник Шики. Он опустил тело молодого шиноби на ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.065"
         },
         {
           "at": "0028-09-12T11:07:25",
@@ -2787,6 +2780,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.068"
+        },
+        {
+          "at": "0028-09-12T11:10:00",
+          "excerpt": "ики и человек, который назвал себя организатором нападения. Никаких новых признаков подготовки техники у него не было. Отряд Футигакурэ ещё не прибыл. **Ход Шики.** Предводитель утверждает, что сам организовал банду бывшей речной охраны ради поборов; отрицает ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.070"
         }
       ],
       "projections": [
@@ -20671,9 +20671,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.069",
+        "s43.text.070",
         "s43.text.067",
-        "s43.text.068"
+        "s43.text.068",
+        "s43.text.069"
       ]
     },
     "place:62366af58e6cc7d5": {
@@ -38362,7 +38363,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.069"
+          "seen": "s43.text.070"
         }
       ],
       "sources": [
@@ -42562,5 +42563,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4366
+  "source_turns_indexed": 4367
 }

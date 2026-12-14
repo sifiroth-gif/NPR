@@ -118,6 +118,7 @@
 - Северная дорога к Стране Молнии, заброшенное придорожное святилище · `places/severnaya-doroga-k-strane-molnii-zabroshennoe-pridorozhnoe-s` · 8 ход(ов), s25–s25
 - Страна Огня, северо-восточные предгорья · `places/strana-ognya-severo-vostochnye-predgorya` · 8 ход(ов), s25–s25
 - Страна Рек, широкая речная отмель возле дома Мугами · `places/strana-rek-shirokaya-rechnaya-otmel-vozle-doma-mugami` · 8 ход(ов), s37–s37
+- Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 8 ход(ов), s43–s43
 - Сунагакуре, центральный госпиталь · `places/sunagakure-tsentralnyy-gospital` · 8 ход(ов), s11–s11
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
@@ -134,7 +135,6 @@
 - Рьючидо, логово Манды · `places/ryuchido-logovo-mandy` · 7 ход(ов), s29–s41
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
 - Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 7 ход(ов), s28–s28
-- Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 7 ход(ов), s43–s43
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
