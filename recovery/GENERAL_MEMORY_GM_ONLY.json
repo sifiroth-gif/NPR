@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.081",
+  "cursor": "s43.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1909,7 +1909,7 @@
       "id": "dzyun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -1917,13 +1917,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:50:00",
-          "excerpt": "авил Шики*. — Да… конечно, — *торопливо отозвалась женщина, прижимая к коленям снятый аппарат*. — Завтра Дзюн-сану отдам. Пусть забирает. Шики поднялся, направился к реке и, медленно идя по берегу, закурил ещё одну сигарету. За спиной послышался голос Карин: —",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.006"
         },
         {
           "at": "0028-09-12T11:07:00",
@@ -1938,6 +1931,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:09:00",
+          "excerpt": "ил его в резиденцию. Оттуда его перенесли в госпиталь. — А-а… Она прижала ладонь ко рту. До этого мгновения Дзюн ещё оставался где-то далеко, на реке, среди чужих людей, и могла существовать какая-то ошибка: в имени, в сообщении, в лице погибшего. Теперь он бы",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.082"
         }
       ],
       "projections": [
@@ -2574,7 +2574,7 @@
       "id": "fire_temple_travel_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -2582,13 +2582,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:50:00",
-          "excerpt": "авил Шики*. — Да… конечно, — *торопливо отозвалась женщина, прижимая к коленям снятый аппарат*. — Завтра Дзюн-сану отдам. Пусть забирает. Шики поднялся, направился к реке и, медленно идя по берегу, закурил ещё одну сигарету. За спиной послышался голос Карин: —",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.006"
         },
         {
           "at": "0028-09-12T11:07:00",
@@ -2603,6 +2596,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:09:00",
+          "excerpt": "ил его в резиденцию. Оттуда его перенесли в госпиталь. — А-а… Она прижала ладонь ко рту. До этого мгновения Дзюн ещё оставался где-то далеко, на реке, среди чужих людей, и могла существовать какая-то ошибка: в имени, в сообщении, в лице погибшего. Теперь он бы",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.082"
         }
       ],
       "projections": [
@@ -2773,7 +2773,8 @@
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
-        "Госпожа Морита"
+        "Госпожа Морита",
+        "fuchi_morita_mother"
       ],
       "facts": [],
       "id": "fuchi_morita_mother",
@@ -2791,13 +2792,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.081",
-          "state": "Только что узнала о гибели сына; потрясена, просит подтверждения у главы."
+          "seen": "s43.text.082",
+          "state": "Острое горе; осознаёт гибель сына, хочет увидеть его тело, спрашивает об обстоятельствах смерти."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_morita_mother.json",
-        "s43.text.081"
+        "s43.text.082"
       ]
     },
     "fuchigakure": {
@@ -2809,7 +2810,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2817,13 +2818,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:42:00",
-          "excerpt": "ди кого он удерживал себя от падения, были люди, которых он сегодня не сумел уберечь. И один из них теперь лежал в госпитале Футигакурэ под белым покрывалом. С пристани донёсся плеск вёсел. Конвой увозил живого пленника. Сбор тел продолжался; журнал и счета уж",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.078"
         },
         {
           "at": "0028-09-12T11:46:00",
@@ -2838,6 +2832,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:09:00",
+          "excerpt": "Да, это точно он я помню его, я его забрал. **12 сентября 1305 года · 12:05** *Футигакурэ. Дом семьи Мориты.* — Да. Это точно он. Я помню его. Я его забрал, — *тихо ответил Шики.* Женщина посмотрела на него с внезапным вниманием. — Вы сами? Она немного п",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.082"
         }
       ],
       "projections": [
@@ -3571,7 +3572,7 @@
       "id": "haru_brother_jun",
       "kind": "npc",
       "label": "Дзюн",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0006-09-22T09:52:00",
@@ -3579,13 +3580,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.081"
-        },
-        {
-          "at": "0028-04-11T14:50:00",
-          "excerpt": "авил Шики*. — Да… конечно, — *торопливо отозвалась женщина, прижимая к коленям снятый аппарат*. — Завтра Дзюн-сану отдам. Пусть забирает. Шики поднялся, направился к реке и, медленно идя по берегу, закурил ещё одну сигарету. За спиной послышался голос Карин: —",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.006"
         },
         {
           "at": "0028-09-12T11:07:00",
@@ -3600,6 +3594,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:09:00",
+          "excerpt": "ил его в резиденцию. Оттуда его перенесли в госпиталь. — А-а… Она прижала ладонь ко рту. До этого мгновения Дзюн ещё оставался где-то далеко, на реке, среди чужих людей, и могла существовать какая-то ошибка: в имени, в сообщении, в лице погибшего. Теперь он бы",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.082"
         }
       ],
       "projections": [
@@ -5272,7 +5273,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 466,
+      "mention_count": 467,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5280,13 +5281,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:29:00",
-          "excerpt": "Знаешь Итачи, оххх черт я сейчас в таком бешенстве #хотя лицо спокойное# хочется срезать ему всю кожу и заставить побежать #к шиноби# следите попытается сбежать убейте #вызожу на улицу и",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.076"
         },
         {
           "at": "0028-09-12T11:46:00",
@@ -5301,6 +5295,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.081"
+        },
+        {
+          "at": "0028-09-12T12:09:00",
+          "excerpt": "отрела на него с внезапным вниманием. — Вы сами? Она немного подалась вперёд. — На руках его принесли? Итачи кивнул. — Шики доставил его в резиденцию. Оттуда его перенесли в госпиталь. — А-а… Она прижала ладонь ко рту. До этого мгновения Дзюн ещё оставался где",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.082"
         }
       ],
       "projections": [
@@ -27799,6 +27800,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.082",
         "s43.text.081"
       ]
     },
@@ -38511,7 +38513,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.081"
+          "seen": "s43.text.082"
         }
       ],
       "sources": [
@@ -42747,5 +42749,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4378
+  "source_turns_indexed": 4379
 }

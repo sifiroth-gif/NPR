@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.081",
+ "cursor": "s43.text.082",
  "fold_errors": [],
  "checks": [
   {
@@ -49,11 +49,6 @@
    "text": "d.fight без открытого боя: начни его полем start."
   },
   {
-   "turn": "s43.text.079",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты recovery/HOT.json: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
-  },
-  {
    "turn": "s43.text.081",
    "kind": "name",
    "text": "fuchi_morita_mother: часть имени (Морита) совпадает с ayame_morita_iv"
@@ -64,9 +59,9 @@
    "text": "fuchi_morita_mother: часть имени (Морита) совпадает с p4_marked_hunter"
   },
   {
-   "turn": "s43.text.081",
+   "turn": "s43.text.082",
    "kind": "will",
-   "text": "«shiki» появляется уже 35 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 36 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
