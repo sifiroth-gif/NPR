@@ -43,4 +43,3 @@
 - s43.text.029: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), поправки игрока: 1
 - s43.text.028: Джуго (`npc/jugo`), Боруто Узумаки (`npc/boruto`), поправки игрока: 1
 - s43.text.027: Джуго (`npc/jugo`), вещь `spare_fuchigakure_protector_s43_026`, поправки игрока: 1
-- s43.text.026: Джуго (`npc/jugo`), Боруто Узумаки (`npc/boruto`), Рин Нохара (`npc/rin_nohara`), Обито Учиха (`npc/obito_uchikha`), вещь `shiki_fuchigakure_protector`, вещь `spare_fuchigakure_protector_s43_026`, поправки игрока: 1

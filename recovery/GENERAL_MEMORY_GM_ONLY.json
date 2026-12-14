@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.085",
+  "cursor": "s43.text.086",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -949,22 +949,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s43.text.085:0": {
-      "aliases": [
-        "canon:s43.text.085:0",
-        "В действующем кабинете Наруто имеется стационарная метка Хирайшина Шики; подтверждено прямой поправкой игрока s43.text.085."
-      ],
-      "facts": [],
-      "id": "canon:s43.text.085:0",
-      "kind": "canon",
-      "label": "В действующем кабинете Наруто имеется стационарная метка Хирайшина Шики; подтверждено прямой поправкой игрока s43.text.085.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.085"
       ]
     },
     "captain_x": {
@@ -6338,7 +6322,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6353,6 +6337,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.085"
+        },
+        {
+          "at": "0028-09-12T13:12:00",
+          "excerpt": "це осталось только тёплое выражение глаз. — Сакура ждёт нас в госпитале. Я только попрошу её сначала поговорить с тобой отдельно. Каваки сегодня уже несколько раз отказался от обследования. Боруто придвинулся ближе к столу. — Пап, я тоже пойду. Он меня хотя бы",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.086"
         }
       ],
       "projections": [
@@ -21878,6 +21869,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.086",
         "s16.text.055",
         "s16.text.056",
         "s16.text.058",
@@ -21900,8 +21892,7 @@
         "s17.text.104",
         "s17.text.105",
         "s17.text.106",
-        "s17.text.107",
-        "s17.text.108"
+        "s17.text.107"
       ]
     },
     "place:6cae211673b720ee": {
@@ -24643,8 +24634,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.085",
-        "s43.text.084"
+        "s43.text.084",
+        "s43.text.085"
       ]
     },
     "place:8a4dfeb26a1cf4f0": {
@@ -38566,7 +38557,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.085"
+          "seen": "s43.text.086"
         }
       ],
       "sources": [
@@ -42823,5 +42814,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4382
+  "source_turns_indexed": 4383
 }
