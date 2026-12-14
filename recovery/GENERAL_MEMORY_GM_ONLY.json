@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.094",
+  "cursor": "s43.text.095",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.094",
+          "seen": "s43.text.095",
           "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
         },
         {
@@ -6305,7 +6305,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6313,13 +6313,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:24:00",
-          "excerpt": "ртное распределение чакры, но угрозы жизни я не вижу. Он немного волнуется, не более. И ещё кое что каваки, я кое что покажу, боруто на выход, тебе не покажу #теперь жду пока он выйдет, оголяю предплечье левой руки и чакроскальпелем отсекаю кисть и сразу восст",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.091"
         },
         {
           "at": "0028-09-12T14:27:00",
@@ -6334,20 +6327,28 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.093"
+        },
+        {
+          "at": "0028-09-12T14:34:00",
+          "excerpt": "По игре: о ком ты говоришь каваки? **12 сентября 1305 года · 14:30** *Конохагакуре. Госпиталь.* — О ком ты говоришь, Каваки? — *спросил Шики.* За окном, во внутреннем дворике госпиталя, санитарка снимала",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.095"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.094",
-          "state": "Помнит необычное восстановление и уничтожение образца; механизм не знает. Предупредил, что ответственный за его модификации будет искать его."
+          "seen": "s43.text.095",
+          "state": "Назвал Джигена, Амадо и «Кару»; рассказал о продаже отцом и названии «сосуд». Начал есть, не хочет обсуждать отца."
         },
         {
-          "state": "Помнит необычное восстановление и уничтожение образца; механизм не знает. Предупредил, что ответственный за его модификации будет искать его."
+          "state": "Назвал Джигена, Амадо и «Кару»; рассказал о продаже отцом и названии «сосуд». Начал есть, не хочет обсуждать отца."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s43.text.095"
       ]
     },
     "kawaki_transport_container": {
@@ -10585,7 +10586,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.094",
+          "seen": "s43.text.095",
           "state": "Покинул арену, направился к семье."
         },
         {
@@ -28244,7 +28245,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.094",
+        "s43.text.095",
         "s43.text.088",
         "s43.text.089",
         "s43.text.090",
@@ -37883,7 +37884,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.094",
+          "seen": "s43.text.095",
           "state": "Согласилась ненадолго принять Юи после полудня при отсутствии срочной работы."
         },
         {
@@ -38623,7 +38624,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.094"
+          "seen": "s43.text.095"
         }
       ],
       "sources": [
@@ -42880,5 +42881,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4390
+  "source_turns_indexed": 4391
 }

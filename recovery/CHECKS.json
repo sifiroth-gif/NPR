@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s43.text.094",
+ "cursor": "s43.text.095",
  "fold_errors": [],
  "checks": [
   {
@@ -49,14 +49,9 @@
    "text": "d.fight без открытого боя: начни его полем start."
   },
   {
-   "turn": "s43.text.092",
-   "kind": "cognition",
-   "text": "kawaki: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s43.text.094",
+   "turn": "s43.text.095",
    "kind": "will",
-   "text": "«shiki» появляется уже 47 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "text": "«shiki» появляется уже 48 раз, а воли у него нет: задай d.cast.shiki.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
