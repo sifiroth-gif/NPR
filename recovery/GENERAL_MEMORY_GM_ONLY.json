@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.079",
+  "cursor": "s43.text.080",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2779,7 +2779,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 55,
+      "mention_count": 56,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2787,13 +2787,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:07:54",
-          "excerpt": "о слышно. — Хэй!.. — *крикнул предводитель в открытый проём.* Его голос отразился от стен. — Эй! Никто не ответил. Раненый шиноби Футигакурэ смотрел на главу, широко раскрыв глаза. В его лице было облегчение, но рядом с ним проступало ещё какое-то чувство, от ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.068"
         },
         {
           "at": "0028-09-12T11:10:00",
@@ -2808,6 +2801,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.078"
+        },
+        {
+          "at": "0028-09-12T11:46:00",
+          "excerpt": "прежнего усилия. Шики отошёл поодаль и перенёсся Хирайшином к стационарной метке в своём кабинете. *** *Футигакурэ. Кабинет главы.* Здесь было тихо. На столе лежала сложенная мантия. У каменного простенка, где Шики оставил тело Мориты, пол успели вымыть. Дерев",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.080"
         }
       ],
       "projections": [
@@ -5242,7 +5242,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 464,
+      "mention_count": 465,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5250,13 +5250,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:27:00",
-          "excerpt": "ола соседней комнаты. — Нужно будет проверить и вернуть людям, — *сказал Шики.* — Сделаем, — *ответил Итачи.* — По журналу установим владельцев. Если кого-то из них уже нет в живых, разыщем семьи. Раненого доставляют в госпиталь. Седовласый слушал переговоры, ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.074"
         },
         {
           "at": "0028-09-12T11:28:00",
@@ -5271,6 +5264,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.076"
+        },
+        {
+          "at": "0028-09-12T11:46:00",
+          "excerpt": "которым ещё совсем недавно можно было заговорить, оставались теперь такие мелочи. В коридоре послышались шаги. Итачи остановился в дверях, увидел Шики и прикрыл за собой дверь. — Вернулся. Он держал небольшой листок бумаги. — Нашли адрес семьи Мориты. Я съезжу",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.080"
         }
       ],
       "projections": [
@@ -22687,6 +22687,24 @@
         "s11.text.009"
       ]
     },
+    "place:763387e2163e50e8": {
+      "aliases": [
+        "place:763387e2163e50e8",
+        "Футигакурэ, кабинет главы",
+        "Футигакурэ",
+        "кабинет главы"
+      ],
+      "facts": [],
+      "id": "place:763387e2163e50e8",
+      "kind": "place",
+      "label": "Футигакурэ, кабинет главы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.080"
+      ]
+    },
     "place:76c286fcc0155eba": {
       "aliases": [
         "place:76c286fcc0155eba",
@@ -38445,7 +38463,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.079"
+          "seen": "s43.text.080"
         }
       ],
       "sources": [
@@ -41276,7 +41294,8 @@
     "uno_tomonari": {
       "aliases": [
         "uno tomonari",
-        "Уно Томонари"
+        "Уно Томонари",
+        "uno_tomonari"
       ],
       "facts": [],
       "id": "uno_tomonari",
@@ -41294,13 +41313,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.079",
-          "state": "Переживает гибель товарища и увиденное при обезвреживании предводителя; благодарен Шики за личное внимание."
+          "seen": "s43.text.080",
+          "state": "Принял поддержку главы, начал пить воду, остаётся с отрядом на переправе."
         }
       ],
       "sources": [
         "recovery/cast/uno_tomonari.json",
-        "s43.text.079"
+        "s43.text.080"
       ]
     },
     "unohana": {
@@ -42682,5 +42701,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4376
+  "source_turns_indexed": 4377
 }
