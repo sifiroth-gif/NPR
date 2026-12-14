@@ -29,6 +29,9 @@ LITERARY_REMINDER = (
     "эмоциональная конкретизация не добавляет выборов Шики."
 )
 LITERARY_RULE = NOVEL_RULE + " " + LITERARY_REMINDER
+# Player correction at the S43 → S44 handoff.
+PSYCHOPHYSIOLOGY_START = (43, 100)
+PSYCHOPHYSIOLOGY_RULE = LITERARY_RULE + (" Выборочные психофизиологические детали NPC и Шики: мимика, микродвижения, дыхание, интонация в значимые моменты; без перечислений, диагностических догадок и квот.")
 
 LITERARY_REVISIONS = {
     # Old screenplay label mandate; the book-dialogue rule already preserves attribution.
@@ -54,6 +57,8 @@ def _pair(ident):
     return tuple(map(int, match.groups())) if match else (0, 0)
 
 def rule_for(ident):
+    if _pair(ident) >= PSYCHOPHYSIOLOGY_START:
+        return PSYCHOPHYSIOLOGY_RULE
     if _pair(ident) >= LITERARY_START:
         return LITERARY_RULE
     return NOVEL_RULE if _pair(ident) >= NOVEL_START else RULE

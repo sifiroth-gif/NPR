@@ -198,6 +198,8 @@ def review(hot, turns):
                      f"«{goal or 'не записана'}». Есть ли у него повод сделать свой ход — надавить, солгать, "
                      "сторговаться, ошибиться, пойти против Шики? Повода нет — ждать тоже его решение.")
         for key in (hot.get("scene") or {}).get("present") or []:
+            if key in ("shiki", "player"):
+                continue  # Player character has no autonomous NPC agenda.
             card = (hot.get("cast") or {}).get(key) or {}
             profile = (hot.get("_psyche") or {}).get(key) or {}
             if card.get("tier") in ("developed", "deep") and not profile.get("psyche") and not profile.get("intent"):
