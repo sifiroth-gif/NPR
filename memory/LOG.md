@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.003: Мугами Карин (`npc/karin`), вещь `fuchi_operating_summary_1305_09_11`
 - s44.text.002: Мугами Карин (`npc/karin`)
 - s44.text.001: Мугами Карин (`npc/karin`)
 - s43.text.100: Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), вещь `morita_personal_effects`
@@ -42,4 +43,3 @@
 - s43.text.046: бой
 - s43.text.045: Кирисава Сэйна (`npc/seina`), Мугами Карин (`npc/karin`), поправки игрока: 1
 - s43.text.044: Боруто Узумаки (`npc/boruto`), Джуго (`npc/jugo`), Кирисава Сэйна (`npc/seina`), поправки игрока: 1
-- s43.text.043: Боруто Узумаки (`npc/boruto`), бой, поправки игрока: 1
