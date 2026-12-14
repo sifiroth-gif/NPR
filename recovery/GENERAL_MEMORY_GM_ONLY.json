@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.039",
+  "cursor": "s43.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,17 +943,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.039",
-          "state": "Пробует менять направление потока вместо усиления подачи. Краткое более равномерное свечение, устойчивой формы нет; затрудняется воспринимать чакру вне тела."
+          "seen": "s43.text.040",
+          "state": "Сообщил о самостоятельных неудачных попытках Расэнгана; интересуется управлением направлениями чакры и опытом Шики."
         },
         {
-          "state": "Пробует менять направление потока вместо усиления подачи. Краткое более равномерное свечение, устойчивой формы нет; затрудняется воспринимать чакру вне тела."
+          "state": "Сообщил о самостоятельных неудачных попытках Расэнгана; интересуется управлением направлениями чакры и опытом Шики."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s43.text.039"
+        "s43.text.040"
       ]
     },
     "captain_x": {
@@ -2763,7 +2763,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2771,13 +2771,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-20T10:03:00",
-          "excerpt": "е объяснение работы техники и опасности которые могут возникнуть# **20 августа 1305 года · 10:03** *Футигакурэ. Тренировочная площадка.* — Это хороший вопрос, — *одобрительно сказал Шики.* Шики прекратил подачу чакры. Чёрная кромка исчезла, и над ладонью снова",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.037"
         },
         {
           "at": "0028-08-20T10:05:00",
@@ -2792,6 +2785,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.039"
+        },
+        {
+          "at": "0028-08-20T10:10:00",
+          "excerpt": "Ты пытался выучить рассенган? **20 августа 1305 года · 10:10** *Футигакурэ. Тренировочная площадка.* — Ты пытался выучить Расэнган? — *спросил Шики.* — Да, пытался, — *ответил Боруто и поморщился.* — Дома. Я видел, как его делает папа. Тольк",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.040"
         }
       ],
       "projections": [
@@ -22202,7 +22202,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.039",
+        "s43.text.040",
         "s43.text.029",
         "s43.text.030",
         "s43.text.031",
@@ -22212,7 +22212,8 @@
         "s43.text.035",
         "s43.text.036",
         "s43.text.037",
-        "s43.text.038"
+        "s43.text.038",
+        "s43.text.039"
       ]
     },
     "place:7233ff783ca8e800": {
@@ -42317,5 +42318,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4336
+  "source_turns_indexed": 4337
 }
