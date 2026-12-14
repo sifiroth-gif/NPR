@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.077",
+  "cursor": "s43.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2779,7 +2779,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 54,
+      "mention_count": 55,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2787,13 +2787,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-09-12T11:07:25",
-          "excerpt": "на попятился к боковой двери. Снаружи один из караульных окликнул его; ответа не последовало. Раненый шиноби Футигакурэ приподнял голову. В отличие от остальных пленников, он уже узнал Шики. — Футикагэ-сама… Женщина-ирьёнин повернулась к товарищу. По её лицу п",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.067"
         },
         {
           "at": "0028-09-12T11:07:54",
@@ -2808,6 +2801,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.070"
+        },
+        {
+          "at": "0028-09-12T11:42:00",
+          "excerpt": "ди кого он удерживал себя от падения, были люди, которых он сегодня не сумел уберечь. И один из них теперь лежал в госпитале Футигакурэ под белым покрывалом. С пристани донёсся плеск вёсел. Конвой увозил живого пленника. Сбор тел продолжался; журнал и счета уж",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.078"
         }
       ],
       "projections": [
@@ -18303,6 +18303,24 @@
         "s09.text.093"
       ]
     },
+    "place:4c4bb8f6c7757c10": {
+      "aliases": [
+        "place:4c4bb8f6c7757c10",
+        "Страна Рек, старая переправа",
+        "Страна Рек",
+        "старая переправа"
+      ],
+      "facts": [],
+      "id": "place:4c4bb8f6c7757c10",
+      "kind": "place",
+      "label": "Страна Рек, старая переправа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.078"
+      ]
+    },
     "place:4c70b56856663742": {
       "aliases": [
         "place:4c70b56856663742",
@@ -20692,7 +20710,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.077",
         "s43.text.067",
         "s43.text.068",
         "s43.text.069",
@@ -20701,7 +20718,8 @@
         "s43.text.072",
         "s43.text.073",
         "s43.text.074",
-        "s43.text.075"
+        "s43.text.075",
+        "s43.text.077"
       ]
     },
     "place:62366af58e6cc7d5": {
@@ -38409,7 +38427,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.077"
+          "seen": "s43.text.078"
         }
       ],
       "sources": [
@@ -42616,5 +42634,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4374
+  "source_turns_indexed": 4375
 }
