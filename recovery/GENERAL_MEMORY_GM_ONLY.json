@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.062",
+  "cursor": "s43.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -951,36 +951,20 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s43.text.062:0": {
+    "canon:s43.text.063:0": {
       "aliases": [
-        "canon:s43.text.062:0",
-        "s43.text.062: по прямому указанию игрока рутинные дела Футигакурэ идут автономно в пределах установленных полномочий; отыгрыш только существенных событий."
+        "canon:s43.text.063:0",
+        "Поправка игрока к s43.text.063: мантия оставлена в кабинете Футикагэ; стационарная метка Хирайшина на каменном простенке, на ткани метки нет."
       ],
       "facts": [],
-      "id": "canon:s43.text.062:0",
+      "id": "canon:s43.text.063:0",
       "kind": "canon",
-      "label": "s43.text.062: по прямому указанию игрока рутинные дела Футигакурэ идут автономно в пределах установленных полномочий; отыгрыш только существенных событий.",
+      "label": "Поправка игрока к s43.text.063: мантия оставлена в кабинете Футикагэ; стационарная метка Хирайшина на каменном простенке, на ткани метки нет.",
       "mention_count": 0,
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.062"
-      ]
-    },
-    "canon:s43.text.062:1": {
-      "aliases": [
-        "canon:s43.text.062:1",
-        "Кэйта 27.08 контроль без дефицита, 10.09 ограничения сняты после повторного осмотра. Факультатив морфологической чакродиагностики начал работу в сентябре."
-      ],
-      "facts": [],
-      "id": "canon:s43.text.062:1",
-      "kind": "canon",
-      "label": "Кэйта 27.08 контроль без дефицита, 10.09 ограничения сняты после повторного осмотра. Факультатив морфологической чакродиагностики начал работу в сентябре.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s43.text.062"
+        "s43.text.063"
       ]
     },
     "captain_x": {
@@ -2790,7 +2774,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2798,13 +2782,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-24T08:15:00",
-          "excerpt": "конце полное восстановление с помощью возможностей шики **23 августа 1305 года · 18:20** *Госпиталь Футигакурэ. Операционная.* Сэйна придержала край стерильной простыни. Из-под неё выступала левая рука Кэйты — рука спящего человека, которого теперь ничего не о",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.060"
         },
         {
           "at": "0028-08-24T08:19:00",
@@ -2819,6 +2796,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.062"
+        },
+        {
+          "at": "0028-09-12T11:06:00",
+          "excerpt": "юшон# я скоро вернусь #туда, перед подходом маскировочное дзюцу# **12 сентября 1305 года · 10:45** *Футигакурэ. Кабинет Футикагэ.* Шики снял молочно-белую мантию Футикагэ, аккуратно сложил её нефритовым кантом внутрь и оставил на столе. Затем нанёс метку Хирай",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.063"
         }
       ],
       "projections": [
@@ -2844,11 +2828,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s43.text.024"
+          "since": "s43.text.024",
+          "turn": "s43.text.063"
         }
       ],
       "sources": [
-        "s43.text.024"
+        "s43.text.063"
       ]
     },
     "fuchikage_hat": {
@@ -2878,6 +2863,27 @@
       ],
       "sources": [
         "s43.text.024"
+      ]
+    },
+    "fuchikage_office_hiraishin": {
+      "aliases": [
+        "fuchikage office hiraishin",
+        "Стационарная метка Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "fuchikage_office_hiraishin",
+      "kind": "item",
+      "label": "Стационарная метка Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s43.text.063"
+        }
+      ],
+      "sources": [
+        "s43.text.063"
       ]
     },
     "fuin_master_v7": {
@@ -5231,7 +5237,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 457,
+      "mention_count": 458,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5239,13 +5245,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-04-22T09:20:00",
-          "excerpt": "о даже не предполагал. Шики невольно улыбнулся. Ему вспомнилась та давняя лаборатория, запах лекарств, Итачи, склонившийся над младшим братом. Саске было тогда столько лет, сколько сейчас приблизительно было некоторым участникам экзамена. С каким недоверием он",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.021"
         },
         {
           "at": "0028-08-19T13:10:00",
@@ -5260,6 +5259,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.062"
+        },
+        {
+          "at": "0028-09-12T11:06:00",
+          "excerpt": "кольца знакомой формулы. — Я скоро вернусь, — *тихо сказал Шики, натягивая капюшон чёрного облачения.* Итачи отступил от двери. На мгновение встретились их взгляды. — Я подготовлю людей для эвакуации, — *произнёс Итачи.* — Они останутся в деревне, пока не пона",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.063"
         }
       ],
       "projections": [
@@ -12866,8 +12872,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.062",
-        "s43.text.045"
+        "s43.text.045",
+        "s43.text.062"
       ]
     },
     "place:11453e3f1fdde269": {
@@ -13115,6 +13121,25 @@
       "projections": [],
       "sources": [
         "s01.text.122"
+      ]
+    },
+    "place:14764fd430043970": {
+      "aliases": [
+        "place:14764fd430043970",
+        "Страна Рек, старая переправа, укрытие у склада",
+        "Страна Рек",
+        "старая переправа",
+        "укрытие у склада"
+      ],
+      "facts": [],
+      "id": "place:14764fd430043970",
+      "kind": "place",
+      "label": "Страна Рек, старая переправа, укрытие у склада",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.063"
       ]
     },
     "place:147f081f20d7f80c": {
@@ -38295,7 +38320,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.062"
+          "seen": "s43.text.063"
         }
       ],
       "sources": [
@@ -42432,7 +42457,7 @@
     },
     {
       "from": "fuchikage_haori",
-      "source": "s43.text.024",
+      "source": "s43.text.063",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -42457,8 +42482,15 @@
       "status": "projected",
       "to": "jugo",
       "type": "held_by"
+    },
+    {
+      "from": "fuchikage_office_hiraishin",
+      "source": "s43.text.063",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4359
+  "source_turns_indexed": 4360
 }
