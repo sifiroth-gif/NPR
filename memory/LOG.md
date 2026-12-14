@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s43.text.034: Боруто Узумаки (`npc/boruto`), Кисамэ Хошигаки (`npc/kisame`), Суйгецу Ходзуки (`npc/suigetsu`)
 - s43.text.033: Боруто Узумаки (`npc/boruto`), Суйгецу Ходзуки (`npc/suigetsu`), Кисамэ Хошигаки (`npc/kisame`)
 - s43.text.032: Боруто Узумаки (`npc/boruto`), Джуго (`npc/jugo`), Кисамэ Хошигаки (`npc/kisame`)
 - s43.text.031: Боруто Узумаки (`npc/boruto`)
@@ -59,4 +60,3 @@
 - s42.text.037: Кисамэ Хошигаки (`npc/kisame`), Тёдзюро (`npc/chojuro`)
 - s42.text.036: Кисамэ Хошигаки (`npc/kisame`)
 - s42.text.035: Тёдзюро (`npc/chojuro`), Суйгецу Ходзуки (`npc/suigetsu`), вещь `s42_kiri_identity`
-- s42.text.034: Ами (`npc/s42_sword_student`), Суйгецу Ходзуки (`npc/suigetsu`)
