@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.073",
+  "cursor": "s43.text.074",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2076,6 +2076,27 @@
       ],
       "sources": [
         "recovery/cast/endo_hajime.json"
+      ]
+    },
+    "ferry_ledger_s43": {
+      "aliases": [
+        "ferry ledger s43",
+        "Журнал речной банды и счета"
+      ],
+      "facts": [],
+      "id": "ferry_ledger_s43",
+      "kind": "item",
+      "label": "Журнал речной банды и счета",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Футигакурэ, прибывший отряд",
+          "since": "s43.text.074"
+        }
+      ],
+      "sources": [
+        "s43.text.074"
       ]
     },
     "fire_bounty_station_trader": {
@@ -5221,7 +5242,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 461,
+      "mention_count": 462,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5229,13 +5250,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T11:07:02",
-          "excerpt": "на мокрый нефритовый протектор. — Шики… Его уже не было. Она опустилась возле погибшего. В дверях показался Итачи. — Носилки, — *сказала Карин, не поднимая головы.* — В госпиталь его. *** *Старая переправа.* Шики вернулся к летящей монете и поймал её прежде, ч",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.065"
         },
         {
           "at": "0028-09-12T11:08:45",
@@ -5250,6 +5264,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.073"
+        },
+        {
+          "at": "0028-09-12T11:27:00",
+          "excerpt": "ола соседней комнаты. — Нужно будет проверить и вернуть людям, — *сказал Шики.* — Сделаем, — *ответил Итачи.* — По журналу установим владельцев. Если кого-то из них уже нет в живых, разыщем семьи. Раненого доставляют в госпиталь. Седовласый слушал переговоры, ",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.074"
         }
       ],
       "projections": [
@@ -20671,13 +20692,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.073",
+        "s43.text.074",
         "s43.text.067",
         "s43.text.068",
         "s43.text.069",
         "s43.text.070",
         "s43.text.071",
-        "s43.text.072"
+        "s43.text.072",
+        "s43.text.073"
       ]
     },
     "place:62366af58e6cc7d5": {
@@ -38366,7 +38388,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.073"
+          "seen": "s43.text.074"
         }
       ],
       "sources": [
@@ -42563,8 +42585,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "ferry_ledger_s43",
+      "source": "s43.text.074",
+      "status": "projected",
+      "to": "Футигакурэ, прибывший отряд",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4370
+  "source_turns_indexed": 4371
 }
