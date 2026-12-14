@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.036",
+  "cursor": "s43.text.037",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,17 +943,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.036",
-          "state": "Увидел чакровый скальпель Шики; интересуется устойчивостью формы, будущим сочетанием с Ветром и безопасным обучением."
+          "seen": "s43.text.037",
+          "state": "Понял различие формирования чакры и режущих свойств; самостоятельно начал безопасные попытки удержания обычной чакры без стихии. Неустойчивый поток, скальпель не освоен."
         },
         {
-          "state": "Увидел чакровый скальпель Шики; интересуется устойчивостью формы, будущим сочетанием с Ветром и безопасным обучением."
+          "state": "Понял различие формирования чакры и режущих свойств; самостоятельно начал безопасные попытки удержания обычной чакры без стихии. Неустойчивый поток, скальпель не освоен."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s43.text.036"
+        "s43.text.037"
       ]
     },
     "captain_x": {
@@ -2763,7 +2763,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2771,13 +2771,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-20T09:51:00",
-          "excerpt": "я, глубокое изучение техник (мастеру продолжи прямой речью фразу) **20 августа 1305 года · 09:51** *Футигакурэ. Тренировочная площадка.* Шики заговорил тише. — Научиться создавать техники. Научиться творчеству, — *задумчиво произнёс Шики.* — Пожалуй, для этого",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.034"
         },
         {
           "at": "0028-08-20T09:55:00",
@@ -2792,6 +2785,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.036"
+        },
+        {
+          "at": "0028-08-20T10:03:00",
+          "excerpt": "е объяснение работы техники и опасности которые могут возникнуть# **20 августа 1305 года · 10:03** *Футигакурэ. Тренировочная площадка.* — Это хороший вопрос, — *одобрительно сказал Шики.* Шики прекратил подачу чакры. Чёрная кромка исчезла, и над ладонью снова",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.037"
         }
       ],
       "projections": [
@@ -22202,14 +22202,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s43.text.036",
+        "s43.text.037",
         "s43.text.029",
         "s43.text.030",
         "s43.text.031",
         "s43.text.032",
         "s43.text.033",
         "s43.text.034",
-        "s43.text.035"
+        "s43.text.035",
+        "s43.text.036"
       ]
     },
     "place:7233ff783ca8e800": {
@@ -42314,5 +42315,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4333
+  "source_turns_indexed": 4334
 }
