@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s43.text.046",
+  "cursor": "s43.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -943,7 +943,7 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.046",
+          "seen": "s43.text.047",
           "state": "Завершил утреннее занятие, несколько раз удержал краткое облачко чакры, устойчивую сферу не сформировал. Направился в библиотеку, намерен позвонить домой вечером."
         },
         {
@@ -953,6 +953,22 @@
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json"
+      ]
+    },
+    "canon:s43.text.047:0": {
+      "aliases": [
+        "canon:s43.text.047:0",
+        "s43.text.047: имя пациента Фудзимото Кэйта, 25 лет. Клинический анамнез в ходе — субъективные сведения, не окончательный диагноз."
+      ],
+      "facts": [],
+      "id": "canon:s43.text.047:0",
+      "kind": "canon",
+      "label": "s43.text.047: имя пациента Фудзимото Кэйта, 25 лет. Клинический анамнез в ходе — субъективные сведения, не окончательный диагноз.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s43.text.047"
       ]
     },
     "captain_x": {
@@ -2762,7 +2778,7 @@
       "id": "fuchigakure",
       "kind": "item",
       "label": "Футигакурэ",
-      "mention_count": 32,
+      "mention_count": 33,
       "mentions": [
         {
           "at": "0028-04-17T16:05:00",
@@ -2770,13 +2786,6 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.047"
-        },
-        {
-          "at": "0028-08-20T11:18:00",
-          "excerpt": "Дальше по игре **20 августа 1305 года · 11:18** *Футигакурэ.* Боруто ещё некоторое время наблюдал за вращением чёрной сферы, прежде чем Расэнган погас. Оставшуюся часть занятия мальчик посвятил одному упражнению. Ему удалось н",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.044"
         },
         {
           "at": "0028-08-23T15:20:00",
@@ -2791,6 +2800,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.046"
+        },
+        {
+          "at": "0028-08-23T15:32:00",
+          "excerpt": "д обращения. Не переживайте, я повторю, много наговорил **23 августа 1305 года · 15:32** *Госпиталь Футигакурэ.* — Начнём с анамнеза. Давайте пройдёмся по основным данным: имя, возраст, хронические болезни, деятельность и обстоятельства получения травмы. Что б",
+          "source": "archive/session-043-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s43.text.047"
         }
       ],
       "projections": [
@@ -16613,6 +16629,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s43.text.047",
         "s43.text.046"
       ]
     },
@@ -42377,5 +42394,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4343
+  "source_turns_indexed": 4344
 }
