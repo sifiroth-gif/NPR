@@ -112,12 +112,27 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
         return {"ok": not errors, "errors": errors, "units": parts,
                 "actions": count, "mode": "semantic-v1"}
     review = cov.get("review")
+    match = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
+    shared = bool(match and tuple(map(int, match.groups())) >= (45, 24))
     if (not isinstance(review, dict) or review.get("faithful") is not True
-            or review.get("no_new_choices") is not True
+            or review.get("character_consistent" if shared else "no_new_choices") is not True
             or not isinstance(review.get("reason"), str) or not review["reason"].strip()):
         errors.append("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности")
     if not isinstance(rows, list) or len(rows) != len(parts):
         errors.append(f"semantic-v1: требуется ровно {len(parts)} свидетельств смысловых единиц")
+        return result()
+    # Shared authorship: evidence can be a causal interruption, not just Shiki's words.
+    if shared:
+        for u, row in zip(parts, rows):
+            src = u["source"]
+            if (not isinstance(row, dict) or row.get("source") != src
+                    or not isinstance(row.get("meaning"), str) or not row["meaning"].strip()
+                    or not isinstance(row.get("evidence"), str) or not row["evidence"].strip()
+                    or row["evidence"] not in gm or re.search(r"[<>]", row["evidence"])):
+                errors.append("semantic-v1: нет точного источника, свидетельства или объяснения исхода: "+src)
+                continue
+            if row.get("outcome") not in ("done", "attempt", "interrupted", "reconsidered"):
+                errors.append("semantic-v1: намерение требует done/attempt/interrupted/reconsidered: "+src)
         return result()
     actor = re.compile(r"^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)")
     named = re.compile(r"(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])", re.I)
