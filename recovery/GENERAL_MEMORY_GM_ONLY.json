@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.007",
+  "cursor": "s46.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -967,15 +967,10 @@
         {
           "seen": "s46.text.007",
           "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
-        },
-        {
-          "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s46.text.007"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -10617,17 +10612,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.007",
-          "state": "Ест принесённую сыном еду, попросил Боруто побыть дома с матерью."
+          "seen": "s46.text.010",
+          "state": "Передал Шики воду, вернулся к своим бумагам, спросил о работе на островах."
         },
         {
-          "state": "Ест принесённую сыном еду, попросил Боруто побыть дома с матерью."
+          "state": "Передал Шики воду, вернулся к своим бумагам, спросил о работе на островах."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s46.text.007"
+        "s46.text.010"
       ]
     },
     "neji": {
@@ -13032,7 +13027,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.007",
+        "s46.text.010",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -13045,7 +13040,10 @@
         "s46.text.003",
         "s46.text.004",
         "s46.text.005",
-        "s46.text.006"
+        "s46.text.006",
+        "s46.text.007",
+        "s46.text.008",
+        "s46.text.009"
       ]
     },
     "place:11014cbdb7475554": {
@@ -38674,15 +38672,10 @@
         {
           "seen": "s46.text.007",
           "state": "Разрешила Наруто есть, попросила Боруто говорить тише."
-        },
-        {
-          "state": "Разрешила Наруто есть, попросила Боруто говорить тише."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json",
-        "recovery/HOT.json",
-        "s46.text.007"
+        "recovery/cast/sakura.json"
       ]
     },
     "sarada": {
@@ -38851,15 +38844,10 @@
         {
           "seen": "s46.text.007",
           "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
-        },
-        {
-          "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s46.text.007"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -39437,7 +39425,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39445,13 +39433,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-15T10:37:00",
-          "excerpt": "каф с отрезами ткани и широкое окно, выходившее на соседские сливы. Теперь женщина пыталась объяснить Тору, почему терпеть не могла шить из бархата. — Его даже гладить нормально нельзя. Чуть прижмёшь утюгом… Тору вдруг издал низкий протяжный стон. Нао оборвала",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.033"
         },
         {
           "at": "0028-09-15T12:52:00",
@@ -39466,6 +39447,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.036"
+        },
+        {
+          "at": "0028-09-16T06:38:00",
+          "excerpt": "состояние за два дня… — *Шики осёкся на последних словах.* Два дня. В памяти вдруг возникли лица Нао и Тору. То, как долго приходилось ждать первого движения ног после лечения. И собственное беспомощное тело на больничной постели. Пальцы Шики медленно смяли то",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.010"
         }
       ],
       "projections": [
@@ -43671,5 +43659,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4536
+  "source_turns_indexed": 4539
 }

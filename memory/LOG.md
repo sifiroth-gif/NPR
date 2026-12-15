@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.010: Наруто Узумаки (`npc/naruto`)
+- s46.text.009: Наруто Узумаки (`npc/naruto`)
+- s46.text.008: Наруто Узумаки (`npc/naruto`)
 - s46.text.007: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Боруто Узумаки (`npc/boruto`)
 - s46.text.006: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.005: Сакура Харуно (`npc/sakura`)
@@ -57,6 +60,3 @@
 - s44.text.088: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`)
 - s44.text.087: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), поправки игрока: 1
 - s44.text.086: Тёдзюро (`npc/chojuro`)
-- s44.text.085: Тёдзюро (`npc/chojuro`)
-- s44.text.084: Идзумия Сэйго (`npc/izumiya_seigo`), Тёдзюро (`npc/chojuro`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), вещь `sekiguchi_case_materials`
-- s44.text.083: Идзумия Сэйго (`npc/izumiya_seigo`), вещь `fuchi_izumiya_receipt`, вещь `hayama_contract_route_1305_09_13`, бой
