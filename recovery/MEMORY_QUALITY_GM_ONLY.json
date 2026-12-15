@@ -6,13 +6,14 @@
     "sekiguchi_kento",
     "shige_patient_toru"
   ],
-  "cursor": "s45.text.016",
+  "cursor": "s45.text.017",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2313,
-  "index_entities": 1677,
-  "index_source_records": 4502,
-  "indexed_cursor": "s45.text.016",
+  "focus_bytes": 2193,
+  "index_entities": 1678,
+  "index_source_records": 4503,
+  "indexed_cursor": "s45.text.017",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 419,
@@ -26,6 +27,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s45.text.017:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -484,9 +491,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

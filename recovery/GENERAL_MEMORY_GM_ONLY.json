@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.016",
+  "cursor": "s45.text.017",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -993,6 +993,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s45.text.017:0": {
+      "aliases": [
+        "canon:s45.text.017:0",
+        "s45.017: Песнь костей и плоти — начатая вариация хтонических искусств с бессловесной песнью без локализуемого источника; локальное преобразование производной культуры у Нао подтвер"
+      ],
+      "facts": [],
+      "id": "canon:s45.text.017:0",
+      "kind": "canon",
+      "label": "s45.017: Песнь костей и плоти — начатая вариация хтонических искусств с бессловесной песнью без локализуемого источника; локальное преобразование производной культуры у Нао подтвер",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s45.text.017"
       ]
     },
     "captain_x": {
@@ -5492,7 +5508,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 488,
+      "mention_count": 489,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5500,13 +5516,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-13T21:09:40",
-          "excerpt": "Представители камня, прибудут Учиха Итачи и Кисамэ хошигаки, я попросил их сопровождать процессы на месте. #пл коммуникатору# Итачи, Кисамэ я за вами прийду, у вас при себе монета? **Среда, 13 сентября 1305 год",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.075"
         },
         {
           "at": "0028-09-13T21:10:30",
@@ -5521,6 +5530,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.077"
+        },
+        {
+          "at": "0028-09-14T09:17:00",
+          "excerpt": "мы начинаем. Исскусство темных богов: песнь костей и плоти (ориентируемся на то что было сделано с Итачи и пусть звучит песнь как из под пространства без слов и без источника) #и ещё Шики не кричит изображая его боль мимикой# **Четверг, 14 сентября 1305 года ·",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.017"
         }
       ],
       "projections": [
@@ -7594,17 +7610,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.016",
-          "state": "Подготовила мониторинг, две кушетки; запросила сменного врача; остаётся у Нао."
+          "seen": "s45.text.017",
+          "state": "Держит Нао за руку и сообщает показатели; Сато наблюдает монитор."
         },
         {
-          "state": "Подготовила мониторинг, две кушетки; запросила сменного врача; остаётся у Нао."
+          "state": "Держит Нао за руку и сообщает показатели; Сато наблюдает монитор."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.016"
+        "s45.text.017"
       ]
     },
     "kisame": {
@@ -13519,6 +13535,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s45.text.017",
         "s45.text.016"
       ]
     },
@@ -39211,8 +39228,7 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто",
-        "sekiguchi_kento"
+        "Кэнто"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
@@ -39257,8 +39273,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json",
-        "s45.text.016"
+        "recovery/cast/sekiguchi_kento.json"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39501,18 +39516,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.016",
-          "state": "На процедурной кушетке с мониторингом; подтвердила готовность, просит предупредить о начале и держать за руку."
+          "seen": "s45.text.017",
+          "state": "Первый этап операции, выраженная боль, сознание сохранено."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "На процедурной кушетке с мониторингом; подтвердила готовность, просит предупредить о начале и держать за руку."
+          "state": "Первый этап операции, выраженная боль, сознание сохранено."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.016"
+        "s45.text.017"
       ]
     },
     "shige_patient_toru": {
@@ -43828,5 +43843,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4502
+  "source_turns_indexed": 4503
 }
