@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.005",
-  "anchor": "s46.text.007",
+  "checkpoint": "s46.text.010",
+  "anchor": "s46.text.013",
   "source_hashes": {
-    "s46.text.007": "b2f95205b154ce965df9d09e1d82e3f84ec237dbfe23008b4ac0689473ced2b2",
-    "s46.text.006": "75d36ba33924a2275b55afb5a2a77df9b4a1439a92f6a99d1d46a4b0b91869dd",
-    "s41.text.004": "513eeb1a3994c17724776e3822f3289e3fe3f922ee2e608808b61ff171517c28",
-    "s45.text.043": "e20b56107b1ab4e2ff3bbc9ba500494aebc26795ad88f1d9ab85dc306f55b963",
-    "s45.text.027": "7c9f0bcdedd7fd6192581f05e354d45a184c0872b0744b2b3bea59294b2a59cf"
+    "s46.text.013": "7acddcaefff997b22532ebb2d7c5c39ad80dcbbfcf63a12b571968d97af6a1e0",
+    "s46.text.012": "aff356bf158bb3c6292f30c05797aef7bc6d41cffb56ea9ca03a5b94a238a4e6",
+    "s26.text.007": "e9b8b0454716879baeacbdab47e33877852c4e71bd6879222eae0a6ec2da5fe9",
+    "s45.text.041": "d9df616170ad1649941225f349042294cc9776c1ed24cb6eac68091d4e991484",
+    "s43.text.036": "0339f7934ac354f6ddab41cd9f8a38b0ca4acd2b9ec00bf606d16f51bb15cdef"
   },
   "ranges": {
-    "s46.text.007": [
-      1169,
-      1656
+    "s46.text.013": [
+      662,
+      1165
     ],
-    "s46.text.006": [
-      515,
-      927
+    "s46.text.012": [
+      322,
+      738
     ],
-    "s41.text.004": [
-      1483,
-      1885
+    "s26.text.007": [
+      5108,
+      5402
     ],
-    "s45.text.043": [
-      2531,
-      2970
+    "s45.text.041": [
+      589,
+      1115
     ],
-    "s45.text.027": [
-      1450,
-      1990
+    "s43.text.036": [
+      899,
+      1434
     ]
   },
   "selection": {
-    "s46.text.007": "recent",
-    "s46.text.006": "recent",
-    "s41.text.004": "route",
-    "s45.text.043": "e5",
-    "s45.text.027": "e5"
+    "s46.text.013": "recent",
+    "s46.text.012": "recent",
+    "s26.text.007": "route",
+    "s45.text.041": "e5",
+    "s43.text.036": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.007",
-    "request_sha256": "7edb6586f762e657627fefa049697d4d33117736604f76a0fa900870852deed0",
+    "cursor": "s46.text.013",
+    "request_sha256": "32e2e75ec5110a18deef8bb6028e8249423e64dff2e326a11606f2a11ca14fd3",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s46.text.007",
-        "quote": "— Там ещё остались, — *совершенно серьёзно ответил Боруто.*"
+        "kind": "followup",
+        "source": "s46.text.013",
+        "quote": "— Помнишь, как я вчера удивился, когда Сакура сказала, что у тебя уже полно чакры?"
       },
       {
         "kind": "npc",
-        "source": "s45.text.043",
-        "quote": "От слова «домой» у Шики возникло почти осязаемое воспоминание о собственной постели, о волосах Карин на подушке, о привычных звуках дома перед сном."
+        "source": "s45.text.041",
+        "quote": "Запас у тебя уже восстановился. Я проверяла циркуляцию несколько раз."
       }
     ]
   }
