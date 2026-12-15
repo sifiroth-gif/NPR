@@ -87,12 +87,13 @@ class StepTest(unittest.TestCase):
         self.assertEqual(item["why"], "новые сутки")
         self.assertIn("01.03 12:00 — Минаги Дзэн.", item["must"])
 
-    def test_long_scene_lets_the_world_in(self):
+    def test_long_scene_does_not_force_pacing(self):
         hot = _hot()
         for n in range(1, news.LONG + 1):
             hot["cursor"]["id"] = f"s10.text.{n:03}"
             item = news.step(hot, [{"id": f"s10.text.{n:03}", "gm": "Операция."}])
-        self.assertIn("мир войдёт", item["must"])
+        self.assertIsNone(item)
+        self.assertEqual(hot["_will"]["news"]["scene_turns"], news.LONG)
 
 
 class ScheduleTest(unittest.TestCase):
