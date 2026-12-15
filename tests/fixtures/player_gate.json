@@ -1334,5 +1334,23 @@
       }
     },
     "ok": true
+  },
+  {
+    "name": "master address and continue game",
+    "turn": {
+      "id": "s45.text.036",
+      "player": "Мастер: молодец.\nПо игре: дальше по игре",
+      "gm": "Кавасэ поднялась.\n\n**Ход Шики.**",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Обращение к ведущему отделено от игрового продолжения."
+        },
+        "units": []
+      }
+    },
+    "ok": true
   }
 ]

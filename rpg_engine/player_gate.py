@@ -18,8 +18,8 @@ EXEMPT = {"ooc", "technical", "void"}
 WORD = re.compile(r"[а-яёa-z0-9]+", re.I)
 SCENE_DELEGATION = re.compile(r"^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$", re.I)
 PACING = re.compile(r"^(?:ну\s+)?(?:дальше(?: по (?:игре|сцене))?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$", re.I)
-META = re.compile(r"^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
-META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
+META = re.compile(r"^(?:мастеру?|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
+META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру?\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
 SPEECH = re.compile(r"^[ \t]*\*\*Мугами Шики:\*\*[ \t]*[—–-][ \t]*([^\r\n]*)", re.I | re.M)
 LITERARY_SPEECH = re.compile(r"^[ \t]*[—–-][ \t]*([^\r\n]+?)[ \t]+[—–-][ \t]+(\*?(?:(?:тихо|спокойно|негромко|сдержанно|задумчиво|мягко|шутливо|смущ[её]нно|весело|серь[её]зно|устало|ласково|иронично|удивл[её]нно|сухо|резко|печально|радостно|неуверенно|несколько|немного|чуть|с[ \t]+(?:улыбкой|усмешкой|досадой|смешком|тревогой|шуткой|иронией|нежностью))[ \t]+)*(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил)[ \t]+(?:Мугами[ \t]+)?Шики(?:,[ \t]+[^*\r\n—–]+)?\*?)[.!?]\*?(?:[ \t]+[—–-][ \t]*([^\r\n]+))?[ \t]*$", re.I | re.M)
 UI = re.compile(r"<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?</\1>", re.I)
@@ -51,7 +51,7 @@ def words(s):
 
 def _game_source(source):
     # Strip an explicit leading OOC-to-game boundary; retain original turn.player.
-    return re.sub(r"^[ \t\r\n]*(?:(?:мастеру|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*", "", source, count=1, flags=re.I)
+    return re.sub(r"^[ \t\r\n]*(?:(?:мастеру?|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*", "", source, count=1, flags=re.I)
 
 
 def units(source):
@@ -207,7 +207,7 @@ def inspect(turn):
     source = _game_source(turn["player"])
     ooc_cursor = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
     if ooc_cursor and tuple(map(int, ooc_cursor.groups())) >= (44, 30):
-        for marker in re.finditer(r"[.!?…]\s+мастеру\s*:", source, re.I):
+        for marker in re.finditer(r"[.!?…]\s+мастеру?\s*:", source, re.I):
             if source[:marker.start()].count("#") % 2 == 0:
                 source = source[:marker.start()+1]
                 break

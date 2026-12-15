@@ -104,7 +104,7 @@
     else {
       for(const m of text.matchAll(/#([^#]+)#/g)){
         if(head.test(m[1])) found.push(m[1]);
-        else {const h=/(?:^|[\s,;])мастеру\s*:/i.exec(m[1]);if(h)found.push(m[1].slice(h.index).replace(/^[ ,;]+|[ ,;]+$/g,""));}
+        else {const h=/(?:^|[\s,;])мастеру?\s*:/i.exec(m[1]);if(h)found.push(m[1].slice(h.index).replace(/^[ ,;]+|[ ,;]+$/g,""));}
       }
       for(let s of text.replace(/#([^#]+)#/g," ").split(/[\n\r]+/)){
         const hit=line.exec(s);if(!hit)continue;
@@ -175,10 +175,10 @@
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
   const lit = literary(turn); if (!lit.ok) return lit;
-  let source=turn.player.replace(/^[ \t\r\n]*(?:(?:мастеру|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*/i,"");
+  let source=turn.player.replace(/^[ \t\r\n]*(?:(?:мастеру?|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*/i,"");
   const oocCursor=/^s(\d+)\.text\.(\d+)$/.exec(String(turn.id||""));
   if(oocCursor && (+oocCursor[1]>44 || (+oocCursor[1]===44 && +oocCursor[2]>=30))){
-    const tail=/[.!?…]\s+мастеру\s*:/ig;
+    const tail=/[.!?…]\s+мастеру?\s*:/ig;
     for(const m of source.matchAll(tail)){
       if((source.slice(0,m.index).match(/#/g)||[]).length%2===0){source=source.slice(0,m.index+1);break;}
     }
@@ -192,8 +192,8 @@
     .replace(/<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?<\/\1>/gi,mask);
   const words=s=>(s.toLowerCase().replace(/ё/g,"е").match(/[а-яa-z0-9]+/g)||[]);
   const pacing=/^(?:ну\s+)?(?:дальше(?: по (?:игре|сцене))?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$/i;
-  const meta=/^(?:мастеру|ooc|вне игры|режиссура|технически)(?:\s|:|$)/i;
-  const metaTail=/(?:[,;]\s*|\s+)(?:мастеру\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)/i;
+  const meta=/^(?:мастеру?|ooc|вне игры|режиссура|технически)(?:\s|:|$)/i;
+  const metaTail=/(?:[,;]\s*|\s+)(?:мастеру?\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)/i;
   function add(raw,type){
     let s=raw.trim();if(!s||!words(s).length||pacing.test(s)||meta.test(s))return;
     if(type==="action"){const m=metaTail.exec(s);if(m)s=s.slice(0,m.index).trim();}
