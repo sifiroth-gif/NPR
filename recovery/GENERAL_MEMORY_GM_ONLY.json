@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.089",
+  "cursor": "s44.text.090",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -17262,6 +17262,24 @@
         "s02.text.050"
       ]
     },
+    "place:3b3011e005373bb9": {
+      "aliases": [
+        "place:3b3011e005373bb9",
+        "Остров Сигэ, вестибюль санитарной станции",
+        "Остров Сигэ",
+        "вестибюль санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:3b3011e005373bb9",
+      "kind": "place",
+      "label": "Остров Сигэ, вестибюль санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.090"
+      ]
+    },
     "place:3bdfb2ac35d5c5ef": {
       "aliases": [
         "place:3bdfb2ac35d5c5ef",
@@ -30043,8 +30061,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.089",
-        "s44.text.088"
+        "s44.text.088",
+        "s44.text.089"
       ]
     },
     "place:bb89e3edf8204443": {
@@ -39163,7 +39181,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39178,6 +39196,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.089"
+        },
+        {
+          "at": "0028-09-14T08:08:37",
+          "excerpt": "ться. На лице его появилось выражение такой тоски, что прежнее возмущение казалось чем-то давно забытым. — Кэнто… — *позвал он едва слышно.* Снизу ответили: — Нобухиро-сан?! Сэкигути зажмурился, с усилием выпрямился и прижал ладонь к формуле на перилах. Голуба",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.090"
         }
       ],
       "projections": [
@@ -39214,18 +39239,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.089",
-          "state": "Открыл дверь под кратким гендзюцу, сбросил воздействие, отступил, активирует защитную формулу."
+          "seen": "s44.text.090",
+          "state": "У перил, в сознании, промок, потрясён видом и воздействием Сусаноо; применил водяную защиту, формирует лестничный контур."
         },
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "state": "Открыл дверь под кратким гендзюцу, сбросил воздействие, отступил, активирует защитную формулу."
+          "state": "У перил, в сознании, промок, потрясён видом и воздействием Сусаноо; применил водяную защиту, формирует лестничный контур."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
         "recovery/HOT.json",
-        "s44.text.089"
+        "s44.text.090"
       ]
     },
     "senior_orderly": {
@@ -39545,7 +39570,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.089"
+          "seen": "s44.text.090"
         }
       ],
       "sources": [
@@ -43672,5 +43697,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4484
+  "source_turns_indexed": 4485
 }
