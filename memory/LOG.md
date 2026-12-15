@@ -52,4 +52,3 @@
 - s43.text.074: вещь `ferry_ledger_s43`
 - s43.text.069: бой
 - s43.text.068: бой
-- s43.text.067: бой
