@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.052: вещь `fuchi_earth_hostages_receipt_1305_09_13`
 - s44.text.051: вещь `shiki_hiraishin_earth_mill_door`
 - s44.text.046: поправки игрока: 1
 - s44.text.043: вещь `hayama_high_contracts_1305_09_13`
@@ -52,4 +53,3 @@
 - s43.text.096: Каваки (`npc/kawaki`)
 - s43.text.095: Каваки (`npc/kawaki`)
 - s43.text.093: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`)
-- s43.text.092: Каваки (`npc/kawaki`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.051",
+  "cursor": "s44.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2740,6 +2740,27 @@
         "s44.text.030"
       ]
     },
+    "fuchi_earth_hostages_receipt_1305_09_13": {
+      "aliases": [
+        "fuchi earth hostages receipt 1305 09 13",
+        "Акт освобождения 18 работников и подтверждение выплаты"
+      ],
+      "facts": [],
+      "id": "fuchi_earth_hostages_receipt_1305_09_13",
+      "kind": "item",
+      "label": "Акт освобождения 18 работников и подтверждение выплаты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.052"
+        }
+      ],
+      "sources": [
+        "s44.text.052"
+      ]
+    },
     "fuchi_expedition_receipt_1305_09_13": {
       "aliases": [
         "fuchi expedition receipt 1305 09 13",
@@ -4231,7 +4252,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 29,
+      "mention_count": 30,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -4239,13 +4260,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0028-04-09T15:51:00",
-          "excerpt": "#сажусь и рассказываю содержание разговора с Мори# <caption>Воскресенье, 9 апреля 1305 года · 15:51</caption> ### Лечебница семьи Мугами Шики сел на свободный стул и начал рассказывать содержание разговора с Мори. **Мугами",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.034"
         },
         {
           "at": "0028-04-09T15:57:00",
@@ -4260,6 +4274,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.043"
+        },
+        {
+          "at": "0028-09-13T17:34:00",
+          "excerpt": "ребовали деньги… Все восемнадцать живы? За шумом телефонной связи послышался чей-то торопливый голос. — Мори-сан! Слышали? Все живы! Собеседник вернулся к телефону. — Я передам шиноби. Медиков сейчас пришлют. Пожалуйста, оставайтесь там, пока вас не сменят. **",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.052"
         }
       ],
       "projections": [
@@ -11539,13 +11560,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.051",
         "s44.text.045",
         "s44.text.046",
         "s44.text.047",
         "s44.text.048",
         "s44.text.049",
-        "s44.text.050"
+        "s44.text.050",
+        "s44.text.051"
       ]
     },
     "place:022bc981c426a393": {
@@ -24724,6 +24745,24 @@
       "projections": [],
       "sources": [
         "s03.text.072"
+      ]
+    },
+    "place:89d65bf93f70f819": {
+      "aliases": [
+        "place:89d65bf93f70f819",
+        "Страна Земли, северная контора рудника",
+        "Страна Земли",
+        "северная контора рудника"
+      ],
+      "facts": [],
+      "id": "place:89d65bf93f70f819",
+      "kind": "place",
+      "label": "Страна Земли, северная контора рудника",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.052"
       ]
     },
     "place:89db43f82d950164": {
@@ -38931,7 +38970,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.051"
+          "seen": "s44.text.052"
         }
       ],
       "sources": [
@@ -42749,13 +42788,6 @@
   },
   "links": [
     {
-      "from": "alliance_intel_mimics_s25",
-      "source": "s25.text.176",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "cloud_guest_return_mark_s26",
       "source": "s26.text.060",
       "status": "projected",
@@ -43167,8 +43199,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "fuchi_earth_hostages_receipt_1305_09_13",
+      "source": "s44.text.052",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "alliance_intel_mimics_s25",
+      "source": "s25.text.176",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4447
+  "source_turns_indexed": 4448
 }
