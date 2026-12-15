@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.002",
-  "anchor": "s46.text.002",
+  "checkpoint": "s46.text.003",
+  "anchor": "s46.text.005",
   "source_hashes": {
-    "s46.text.002": "4b436138a91767d4257cb0d942be7555d44873e0ca23b44a71e1b9dc7d2bc99c",
-    "s46.text.001": "2bc6d0a0bebcab6295db6e73abc6600b1e7f58678527fcd9b447e103499fb08d",
-    "s11.text.036": "19a41897baed65770f17b94ec7c4f6cd4e45c813aaf56e64d53b748bdf8ddaf0",
-    "s45.text.043": "e20b56107b1ab4e2ff3bbc9ba500494aebc26795ad88f1d9ab85dc306f55b963",
-    "s45.text.042": "0ca17fa93e5657d68791dd592b023dbe01b0ead1af60d42cd29c506f16d7f4b4"
+    "s46.text.005": "d5c1a1e8ad0fbfa715c6e5c1418144dc35704657465318212a9f798b7ade9017",
+    "s46.text.004": "ffaaff95585a206d8b561724fc13660379a0bf92062f4b3b124a86973772f69a",
+    "s12.text.065": "2370dd937c4f7cbf594f348ecc9f2d623dda6e1936b9d312fcc4d8930eecef61",
+    "s12.text.019": "7b14b7cbffdbf911bd3eb981c692a5d24a14baf093126a4223b45c646aa90e69",
+    "s45.text.040": "91a214d9dbd165955a3cdf4e406eec6f638992e3410aa81cf1cae41ac9f33564"
   },
   "ranges": {
-    "s46.text.002": [
-      1162,
-      1662
+    "s46.text.005": [
+      838,
+      1218
     ],
-    "s46.text.001": [
-      514,
-      1007
+    "s46.text.004": [
+      415,
+      845
     ],
-    "s11.text.036": [
-      2406,
-      2954
+    "s12.text.065": [
+      2082,
+      2591
     ],
-    "s45.text.043": [
-      0,
-      277
+    "s12.text.019": [
+      2090,
+      2623
     ],
-    "s45.text.042": [
-      1287,
-      1723
+    "s45.text.040": [
+      3350,
+      3851
     ]
   },
   "selection": {
-    "s46.text.002": "recent",
-    "s46.text.001": "recent",
-    "s11.text.036": "route",
-    "s45.text.043": "e5",
-    "s45.text.042": "e5"
+    "s46.text.005": "recent",
+    "s46.text.004": "recent",
+    "s12.text.065": "route",
+    "s12.text.019": "e5",
+    "s45.text.040": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.002",
-    "request_sha256": "ee4705b00167ad25ae8463d5a31511da3c1b23f981c4e7166c61119aaa751013",
+    "cursor": "s46.text.005",
+    "request_sha256": "213b0f601bcbd8a1a9b416d4848df8f9d49826fa6451231d772b9a1884f62070",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.043",
-        "quote": "— Планирую так и поступить. Не знаю… Вспомни Итачи. Вот в таком состоянии я отключался и услышал монету. А потом, когда очнулся, не смог прислушаться к… — *сказал Шики.*"
+        "source": "s46.text.005",
+        "quote": "— Вот так. — *Её голос заметно смягчился.* — Нигде не тянет?"
       },
       {
         "kind": "npc",
-        "source": "s45.text.042",
-        "quote": "— И когда ты сказал мне «прости»… — *Карин запнулась; следующую фразу она произнесла низким, почти сердитым голосом.* — Никогда больше не говори мне так, когда я не могу даже взять тебя за руку."
+        "source": "s12.text.065",
+        "quote": "— Сустав цел. Только после такой травмы связкам потребуется время, чтобы выдерживать полную нагрузку. Двуручные техники пока ограничьте."
       }
     ]
   }
