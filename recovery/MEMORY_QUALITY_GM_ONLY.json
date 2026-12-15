@@ -6,18 +6,18 @@
     "shige_patient_toru",
     "place:ca004038e6cdace1"
   ],
-  "cursor": "s45.text.012",
+  "cursor": "s45.text.013",
   "focus_byte_limit": 6600,
-  "focus_bytes": 2590,
-  "index_entities": 1674,
-  "index_source_records": 4498,
-  "indexed_cursor": "s45.text.012",
+  "focus_bytes": 2460,
+  "index_entities": 1675,
+  "index_source_records": 4499,
+  "indexed_cursor": "s45.text.013",
   "kinds": {
     "entity": 2,
     "item": 55,
     "npc": 418,
     "place": 1198,
-    "thread": 1
+    "thread": 2
   },
   "missing_critical": [],
   "notes": [
@@ -475,12 +475,18 @@
       "at_5": true,
       "id": "thread:sekiguchi_archive",
       "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "thread:shige_archive",
+      "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 75,
-  "self_query_at_5": 75,
-  "self_query_count": 75,
+  "self_query_at_1": 76,
+  "self_query_at_5": 76,
+  "self_query_count": 76,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
