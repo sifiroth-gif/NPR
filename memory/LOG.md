@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.011: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`)
 - s45.text.010: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`)
 - s45.text.009: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), Кэнто (`npc/sekiguchi_kento`), поправки игрока: 1
 - s45.text.008: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`)
@@ -49,4 +50,3 @@
 - s44.text.052: вещь `fuchi_earth_hostages_receipt_1305_09_13`
 - s44.text.051: вещь `shiki_hiraishin_earth_mill_door`
 - s44.text.046: поправки игрока: 1
-- s44.text.043: вещь `hayama_high_contracts_1305_09_13`
