@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.003",
+  "cursor": "s45.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -31235,7 +31235,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.003",
+        "s45.text.004",
         "s45.text.002"
       ]
     },
@@ -39147,13 +39147,14 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто"
+        "Кэнто",
+        "sekiguchi_kento"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 7,
+      "mention_count": 8,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39161,13 +39162,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:08:43",
-          "excerpt": "было утрачено. На лице медика проступал кровоподтёк. Снизу застучали подошвы. — Нобухиро-сан, что у вас… Кэнто остановился на повороте лестницы. Молодому человеку было лет двадцать пять; поверх домашней рубашки на нём был надет медицинский халат. В руке он дер",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.092"
         },
         {
           "at": "0028-09-14T08:09:25",
@@ -39182,28 +39176,37 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.002"
+        },
+        {
+          "at": "0028-09-14T08:12:00",
+          "excerpt": "Да, за вами, на ними и за документами. #Кладу на кушетку тело и в кокон, лечение# Кэнто, рассказывайте всё **Четверг, 14 сентября 1305 года · 08:09–08:12** *Остров Сигэ. Санитарная станция.* — Да, за вами, за ним и за документами, — *ответил Шики, взглянув на",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.004"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.003",
-          "state": "Дал мужчине воды, освободил смотровую кушетку и просит разрешить осмотреть Сэкигути; осторожен."
+          "seen": "s45.text.004",
+          "state": "Дал показания о своей работе, инъекциях, расположении архива и доступе; просит не оставлять больных."
         },
         {
           "role": "Молодой спутник Сэкигути",
-          "state": "Дал мужчине воды, освободил смотровую кушетку и просит разрешить осмотреть Сэкигути; осторожен."
+          "state": "Дал показания о своей работе, инъекциях, расположении архива и доступе; просит не оставлять больных."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s45.text.004"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро"
+        "Сэкигути Нобухиро",
+        "sekiguchi_nobuhiro"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39222,17 +39225,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s45.text.003",
-          "state": "Ёмоцу-Хэгуи прекращено, сердцебиение и дыхание восстановлены; без сознания после удара, кровоподтёк на лице, сенбон в предплечье."
+          "seen": "s45.text.004",
+          "state": "Жив, без сознания, в удерживающем коконе; сенбон удалён, рана и ушиб мягких тканей восстановлены, функция руки и неврологический исход пока не проверены."
         },
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "state": "Ёмоцу-Хэгуи прекращено, сердцебиение и дыхание восстановлены; без сознания после удара, кровоподтёк на лице, сенбон в предплечье."
+          "state": "Жив, без сознания, в удерживающем коконе; сенбон удалён, рана и ушиб мягких тканей восстановлены, функция руки и неврологический исход пока не проверены."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s45.text.004"
       ]
     },
     "senior_orderly": {
@@ -41875,6 +41879,27 @@
         "recovery/cast/tetsu.json"
       ]
     },
+    "thread:sekiguchi_archive": {
+      "aliases": [
+        "thread:sekiguchi archive",
+        "sekiguchi archive",
+        "sekiguchi_archive"
+      ],
+      "facts": [],
+      "id": "thread:sekiguchi_archive",
+      "kind": "thread",
+      "label": "sekiguchi archive",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "По свидетельству Кэнто архив в комнате за лабораторией, металлические шкафы, дверь защищена печатями; ключ обычно у Сэкигути. Нужна проверка."
+        }
+      ],
+      "sources": [
+        "s45.text.004"
+      ]
+    },
     "tika": {
       "aliases": [
         "tika"
@@ -43650,5 +43675,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4489
+  "source_turns_indexed": 4490
 }

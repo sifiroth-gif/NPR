@@ -4,17 +4,18 @@
     "sekiguchi_nobuhiro",
     "place:ca004038e6cdace1"
   ],
-  "cursor": "s45.text.003",
+  "cursor": "s45.text.004",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1641,
-  "index_entities": 1671,
-  "index_source_records": 4489,
-  "indexed_cursor": "s45.text.003",
+  "focus_bytes": 1690,
+  "index_entities": 1672,
+  "index_source_records": 4490,
+  "indexed_cursor": "s45.text.004",
   "kinds": {
     "entity": 2,
     "item": 55,
     "npc": 416,
-    "place": 1198
+    "place": 1198,
+    "thread": 1
   },
   "missing_critical": [],
   "notes": [
@@ -466,12 +467,18 @@
       "at_5": true,
       "id": "place:04fb08535c94f557",
       "kind": "place"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "thread:sekiguchi_archive",
+      "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
