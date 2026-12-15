@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.037",
+  "cursor": "s44.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -197,27 +197,6 @@
       ],
       "sources": [
         "recovery/cast/akihiro.json"
-      ]
-    },
-    "alliance_comms_prototype_s25": {
-      "aliases": [
-        "alliance comms prototype s25",
-        "Опытная пластина связи Шики для Союза"
-      ],
-      "facts": [],
-      "id": "alliance_comms_prototype_s25",
-      "kind": "item",
-      "label": "Опытная пластина связи Шики для Союза",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s25.text.046"
-        }
-      ],
-      "sources": [
-        "s25.text.046"
       ]
     },
     "alliance_intel_mimics_s25": {
@@ -3713,6 +3692,27 @@
         "recovery/cast/hashirama.json"
       ]
     },
+    "hayama_contract_route_1305_09_13": {
+      "aliases": [
+        "hayama contract route 1305 09 13",
+        "Предварительный маршрут семи заказов"
+      ],
+      "facts": [],
+      "id": "hayama_contract_route_1305_09_13",
+      "kind": "item",
+      "label": "Предварительный маршрут семи заказов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.038"
+        }
+      ],
+      "sources": [
+        "s44.text.038"
+      ]
+    },
     "hayama_high_contracts_1305_09_13": {
       "aliases": [
         "hayama high contracts 1305 09 13",
@@ -3760,8 +3760,7 @@
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
-        "Хаяма Кэйдзо",
-        "hayama_keizo"
+        "Хаяма Кэйдзо"
       ],
       "facts": [],
       "id": "hayama_keizo",
@@ -3793,7 +3792,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.037",
+          "seen": "s44.text.038",
           "state": "Оформил пять контрактов, передал приложения, согласует оплату ещё двух и места передач задержанных."
         },
         {
@@ -3802,8 +3801,7 @@
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
-        "recovery/HOT.json",
-        "s44.text.037"
+        "recovery/HOT.json"
       ]
     },
     "hayashi_iii": {
@@ -6130,8 +6128,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s44.text.037"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -28681,13 +28678,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.037",
+        "s44.text.038",
         "s44.text.031",
         "s44.text.032",
         "s44.text.033",
         "s44.text.034",
         "s44.text.035",
-        "s44.text.036"
+        "s44.text.036",
+        "s44.text.037"
       ]
     },
     "place:b3d0d5edc8d26bf2": {
@@ -38853,7 +38851,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.037"
+          "seen": "s44.text.038"
         }
       ],
       "sources": [
@@ -42657,13 +42655,6 @@
   },
   "links": [
     {
-      "from": "alliance_comms_prototype_s25",
-      "source": "s25.text.046",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "minato_hiraishin_kunai_s25",
       "source": "s25.text.065",
       "status": "projected",
@@ -43075,8 +43066,15 @@
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
+    },
+    {
+      "from": "hayama_contract_route_1305_09_13",
+      "source": "s44.text.038",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4433
+  "source_turns_indexed": 4434
 }
