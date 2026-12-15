@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.020: Мугами Карин (`npc/karin`)
 - s46.text.019: Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `fuchikage_hat`
 - s46.text.018: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.017: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)

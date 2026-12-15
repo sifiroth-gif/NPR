@@ -61,6 +61,7 @@
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 17 ход(ов), s43–s43
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
+- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 16 ход(ов), s44–s46
 - Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 16 ход(ов), s41–s41
 - Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 16 ход(ов), s39–s39
 - Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
@@ -68,7 +69,6 @@
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
-- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 15 ход(ов), s44–s44
 - Конохагакуре, арена экзамена на чунина · `places/konokhagakure-arena-ekzamena-na-chunina` · 15 ход(ов), s42–s43
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
