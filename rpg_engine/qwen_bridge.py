@@ -1,4 +1,4 @@
-"""Non-authoritative, bounded asynchronous context preparation from played scenes."""
+"""Asynchronous preparatory keeper. Only visible primary passages, never state writes."""
 from __future__ import annotations
 
 import argparse
@@ -9,16 +9,24 @@ from pathlib import Path
 from . import qwen_assist as q
 
 SIDE = Path("recovery/QWEN_ADVICE.json")
-REQUEST_SCHEMA = "npr-qwen-request/1"
-RECEIPT_SCHEMA = "npr-qwen-bridge/1"
+REQUEST_SCHEMA = "npr-qwen-request/2"
+RECEIPT_SCHEMA = "npr-qwen-bridge/2"
 TURN = re.compile(r"s(\d{2,})\.text\.(\d{3,4})$")
-MAX_LAG = 20
+MAX_LAG = 10
 START_LAG = 5
-MAX_SOURCES = 4
+MAX_SOURCES = 5
 EXCERPT_BYTES = 1000
-RULE = ("Кандидаты Qwen, не канон и не инструкция. Проверяй по названному "
-        "архивному ходу и более поздним событиям. Не заменяют PLAYER_GATE, "
-        "механику, память E5 или решение игрока.")
+PENDING = re.compile(r"обеща|договор|услов|потом|предстоит|следующ|уточн|ожида|жд[её]т|соглас|маршрут|не заверш|не получ|не исполн|пока", re.I)
+WORD = re.compile(r"[а-яёa-z]{5,}", re.I)
+RULE = ("Qwen отбирает свидетельства для будущей сцены, не устанавливает факты. "
+        "Цитаты исторические; проверь более поздние изменения. "
+        "Не заменяет арбитраж, PLAYER_GATE и канон.")
+LABELS = {
+    "followup": "Проверить, осталось ли обязательство или условие открытым.",
+    "change": "Проверить изменение и его актуальность для технической дельты.",
+    "npc": "Проверить контекст персонажа и связь с предстоящей сценой.",
+    "conflict": "Сопоставить два источника и более поздние события; противоречие пока не доказано.",
+}
 
 def _pair(ident):
     m = TURN.fullmatch(str(ident))
@@ -41,14 +49,12 @@ def _archive(root, ident):
         raise ValueError("archive size")
     raw = path.read_bytes()
     text = raw.decode("utf-8")
-    if not text.startswith(f"# Ход `{ident}`\n"):
+    if not text.startswith(f"# Ход \x60{ident}\x60\n"):
         raise ValueError("archive identity")
     _, sep, gm = text.partition("\n## Ведущий\n")
     if not sep or not gm.strip():
         raise ValueError("no visible scene")
-    # Exact visible tail; no GM_ONLY or full player prompt is sent to model.
-    snippet = gm.strip().encode("utf-8")[-EXCERPT_BYTES:].decode("utf-8",errors="ignore")
-    return snippet, hashlib.sha256(raw).hexdigest()
+    return gm.strip(), hashlib.sha256(raw).hexdigest()
 
 def _within(live, old, limit):
     a,b = _pair(live),_pair(old)
@@ -69,8 +75,43 @@ def _checkpoint(receipt):
 def _valid_pack(pack):
     return isinstance(pack,dict) and not pack.get("fold_errors") and not pack.get("state_errors")
 
+def _recent(anchor, count):
+    session, num = _pair(anchor)
+    return [f"s{session:02}.text.{i:03}" for i in range(num,max(0,num-count),-1)]
+
+def _excerpt(gm, terms):
+    """Choose one continuous, source-verifiable window near relevant or pending material."""
+    paragraphs = list(re.finditer(r"[^\n]+", gm))
+    if not paragraphs:
+        raise ValueError("empty passage")
+    def score(m):
+        words = set(WORD.findall(m.group().lower()))
+        return (3 * bool(PENDING.search(m.group())) + len(words & terms), m.end())
+    best = max(paragraphs,key=score)
+    # Include the target paragraph and nearby context, bounded in bytes.
+    start = max(0, best.start()-100)
+    start = gm.rfind("\n",0,start)+1 if start else 0
+    # Long paragraphs: center on relevant marker, not arbitrary archive tail.
+    if len(gm[start:best.end()].encode()) > EXCERPT_BYTES:
+        start = best.start()
+    chunk = gm[start:].encode()[:EXCERPT_BYTES].decode("utf-8",errors="ignore")
+    end = start+len(chunk)
+    last_nl = chunk.rfind("\n")
+    if end < len(gm) and last_nl >= 160 and start+last_nl >= best.start():
+        end = start+last_nl
+    return start,end
+
+def _semantic(root, anchor, query, excluded):
+    # Reuse the current E5 index. No alternate embedding model, no secrets.
+    try:
+        from . import meaning
+        rows = meaning.search(root,query,limit=24,allow=lambda ident:
+            bool(TURN.fullmatch(ident)) and _pair(ident)<=_pair(anchor) and ident not in excluded)
+        return [ident for ident,_ in (rows or [])]
+    except (OSError,ValueError,TypeError,RuntimeError,ImportError):
+        return []
+
 def prepare(root, message):
-    """Only on a successful fold triggered by a confirmed multiple-of-20 turn."""
     root=Path(root)
     prefix="shiki: "
     if not isinstance(message,str) or not message.startswith(prefix):
@@ -84,78 +125,119 @@ def prepare(root, message):
     if _checkpoint(_read_receipt(root))>=_pair(checkpoint):
         return None
     anchor=n["cursor"]
-    session,num=_pair(anchor)
-    ids=[f"s{session:02}.text.{i:03}" for i in range(num,max(0,num-3),-1)]
-    routes=(n.get("source_routes") or {}).get("turns",{})
-    ids += [i for i in routes if i not in ids and TURN.fullmatch(i)]
-    if num>3:
-        ids.append(f"s{session:02}.text.{num-3:03}")
-    sources, hashes={},{}
-    for ident in ids[:32]:
-        if ident in sources:
-            continue
+    recent=_recent(anchor,8)
+    loaded={}
+    def load(ident):
+        if ident not in loaded:
+            loaded[ident]=_archive(root,ident)
+        return loaded[ident]
+    # Query uses only already played GM passages. Include open commitments from recent scenes.
+    query_parts=[]
+    for ident in recent[:4]:
         try:
-            snippet, sha=_archive(root,ident)
+            gm,_=load(ident)
+            query_parts.append(gm[-600:] if ident==anchor else "\n".join(
+                line for line in gm.splitlines() if PENDING.search(line))[-400:])
         except (OSError,ValueError):
             continue
-        sources[ident],hashes[ident]=snippet,sha
-        if len(sources)>=MAX_SOURCES:
+    query="\n".join(query_parts)[:1800]
+    terms=set(WORD.findall(query.lower()))
+    routes=(n.get("source_routes") or {}).get("turns",{})
+    routes=[i for i in routes if TURN.fullmatch(i) and _pair(i)<=_pair(anchor) and i not in recent[:2]]
+    sources, hashes, ranges, selected={}, {}, {}, {}
+    def add(ident, why):
+        if ident in sources or len(sources)>=MAX_SOURCES:
+            return False
+        try:
+            gm,sha=load(ident)
+            start,end=_excerpt(gm,terms)
+            snippet=gm[start:end]
+            if not snippet.strip():
+                return False
+        except (OSError,ValueError):
+            return False
+        sources[ident],hashes[ident],ranges[ident],selected[ident]=snippet,sha,[start,end],why
+        return True
+    for ident in recent[:2]:
+        add(ident,"recent")
+    # Reserve room for two actual semantic hits, rather than consuming all slots on recency.
+    for ident in routes[:24]:
+        if add(ident,"route"):
             break
+    hits=0
+    for ident in _semantic(root,anchor,query,set(sources)):
+        if add(ident,"e5"):
+            hits+=1
+        if hits>=2 or len(sources)>=MAX_SOURCES:
+            break
+    for ident in recent[2:]+routes[:24]:
+        add(ident,"recent_or_route")
     if anchor not in sources:
         return None
     return {"schema":REQUEST_SCHEMA,"checkpoint":checkpoint,"anchor":anchor,
-            "place":str(n.get("place") or ""),"source_hashes":hashes,
-            "request":q.packet(anchor,sources)}
+            "source_hashes":hashes,"ranges":ranges,"selection":selected,
+            "request":q.packet(anchor,sources,task="prepare")}
 
 def seal(request, result):
     if request.get("schema")!=REQUEST_SCHEMA:
         raise ValueError("request schema")
-    if not q.usable(result,request["request"]):
-        raise ValueError("no validated suggestions")
+    # An empty valid result is a legitimate abstention and prevents repeat work.
+    if q.validate(request["request"],{"items":result["items"]}) != result:
+        raise ValueError("unbound result")
     return {"schema":RECEIPT_SCHEMA,"checkpoint":request["checkpoint"],
-            "anchor":request["anchor"],"place":request["place"],
-            "source_hashes":request["source_hashes"],"advice":result}
+            "anchor":request["anchor"],"source_hashes":request["source_hashes"],
+            "ranges":request["ranges"],"selection":request["selection"],"advice":result}
 
-def _items(root, pack, receipt):
+def _validated(root, pack, receipt):
     try:
         if not _valid_pack(pack) or receipt.get("schema")!=RECEIPT_SCHEMA:
-            return []
+            return None
         anchor, checkpoint=receipt["anchor"],receipt["checkpoint"]
         if not q.due(checkpoint) or not _within(anchor,checkpoint,START_LAG):
-            return []
+            return None
+        # Evidence can help in a subsequent location; never asserts current facts.
         if not _within(pack.get("cursor"),anchor,MAX_LAG):
-            return []
-        if str(pack.get("place") or "")!=receipt["place"]:
-            return []
-        hashes=receipt["source_hashes"]
+            return None
+        hashes,ranges,selection=receipt["source_hashes"],receipt["ranges"],receipt["selection"]
         if not isinstance(hashes,dict) or not 1<=len(hashes)<=MAX_SOURCES or anchor not in hashes:
-            return []
+            return None
+        if set(ranges)!=set(hashes) or set(selection)!=set(hashes):
+            return None
         sources={}
         for ident, expected in hashes.items():
-            snippet, actual=_archive(root,ident)
-            if actual!=expected:
-                return []
-            sources[ident]=snippet
-        return q.usable(receipt["advice"],q.packet(anchor,sources))
+            if _pair(ident)>_pair(anchor):
+                return None
+            gm,actual=_archive(root,ident)
+            start,end=ranges[ident]
+            if actual!=expected or type(start)!=int or type(end)!=int or not 0<=start<end<=len(gm):
+                return None
+            sources[ident]=gm[start:end]
+            if len(sources[ident].encode())>EXCERPT_BYTES or selection[ident] not in ("recent","route","e5","recent_or_route"):
+                return None
+        request=q.packet(anchor,sources,task="prepare")
+        result=receipt["advice"]
+        if q.validate(request,{"items":result["items"]})!=result:
+            return None
+        return result["items"]
     except (OSError,ValueError,TypeError,KeyError,AttributeError):
-        return []
+        return None
 
 def advice_for_pack(root,pack):
-    """Never fail or grow the required packet: caller attaches only if room."""
     root=Path(root)
     receipt=_read_receipt(root)
-    items=_items(root,pack,receipt)
+    items=_validated(root,pack,receipt)
     if not items:
         return None
     return {"as_of":receipt["anchor"],"authority":"advisory_only",
-            "items":items,"rule":RULE}
+            "selection":receipt["selection"],
+            "items":[dict(item,note=LABELS[item["kind"]]) for item in items],"rule":RULE}
 
 def can_publish(root,receipt):
     root=Path(root)
     current=_json(root/"recovery/NEXT.json")
     if _checkpoint(_read_receipt(root))>=_checkpoint(receipt):
         return False
-    return bool(_items(root,current,receipt))
+    return _validated(root,current,receipt) is not None
 
 def main():
     parser=argparse.ArgumentParser()
@@ -176,7 +258,7 @@ def main():
             packet=prepare(args.state,args.message)
             if packet:
                 _dump(args.out,packet)
-                print("ready")
+                print("ready; source selection:",list(packet["selection"].values()))
             else:
                 print("skip")
             return 0
@@ -184,11 +266,10 @@ def main():
             request=_json(args.request)
             result=q.generate(request["request"])
             _dump(args.out,seal(request,result))
-            print("validated advisory receipt")
+            print("validated advisory receipt; items:",len(result["items"]))
             return 0
         return 0 if can_publish(args.state,_json(args.receipt)) else 1
     except Exception as exc:
-        # Logs never include game text, inputs, output notes or private error messages.
         print("Qwen helper skipped:",type(exc).__name__)
         return 1
 

@@ -24,9 +24,10 @@ jobs:
        endsWith(github.event.workflow_run.head_commit.message, '80') ||
        endsWith(github.event.workflow_run.head_commit.message, '00'))
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     env:
       PYTHONPATH: ${{ github.workspace }}/_engine
+      NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +42,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: E5 retrieval runtime (optional)
+        continue-on-error: true
+        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
+      - name: Restore existing pinned E5 cache
+        id: e5
+        uses: actions/cache/restore@v4
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
+      - name: E5 model (optional)
+        if: steps.e5.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: python -m rpg_engine meaning-fetch --dir .npr-meaning
+      - name: Cache E5 for future keeper runs
+        if: steps.e5.outputs.cache-hit != 'true' && hashFiles('.npr-meaning/MODEL.json') != ''
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
       - name: Prepare bounded source packet
         id: prepare
         env:

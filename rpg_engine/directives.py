@@ -35,7 +35,16 @@ def _norm(text):
 def extract(player):
     """Обращения к ведущему в заявке: #…# с адресом мастеру и строки с прямой поправкой."""
     text = str(player or "")
-    found = [m.group(1) for m in HASH.finditer(text) if TO_GM.match(m.group(1))]
+    found = []
+    for m in HASH.finditer(text):
+        body = m.group(1)
+        if TO_GM.match(body):
+            found.append(body)
+        else:
+            # Mixed action plus an explicit address to the GM.
+            hit = re.search(r"(?:^|[\s,;])мастеру\s*:", body, re.I)
+            if hit:
+                found.append(body[hit.start():].strip(" ,;"))
     bare = HASH.sub(" ", text)
     for line in re.split(r"[\n\r]+", bare):
         hit = LINE.search(line)

@@ -83,8 +83,60 @@
     return {ok:errors.length===0,errors};
   }
 
+  // Match directives.validate_ops for new turns before CAS. Legacy coverage fixtures stay intact.
+  function directiveErrors(turn) {
+    const ops = turn?.d?.directive_ops;
+    if (ops == null) return [];
+    if (!Array.isArray(ops) || ops.some(x=>!x||typeof x!=="object"||Array.isArray(x)))
+      return ["directive_ops: expected list of objects"];
+    const norm=s=>String(s||"").trim().replace(/\s+/g," ");
+    // JS \b is ASCII-oriented; use Unicode letter/number boundaries for Russian.
+    const boundary="(?:(?<![\\p{L}\\p{N}_])(?=[\\p{L}\\p{N}_])|(?<=[\\p{L}\\p{N}_])(?![\\p{L}\\p{N}_]))";
+    const rx=(s,flags="iu")=>new RegExp(s.replace(/\\b/g,boundary),flags);
+    const permanent=rx("\\b(?:всегда|впредь|отныне|постоянно|до отмены|с этого момента|в каждом ходе|в каждой сцене|во всех сценах|на постоянной основе|новое постоянное правило)\\b");
+    const cancel=rx("\\b(?:отмен[яи][\\p{L}\\p{N}_]*|отмена|сними|замени|заменяю|больше не действует)\\b");
+    const one=rx("\\b(?:только сейчас|на этот ход|в этой сцене|один раз|перепиши|заново|выведи|покажи заново)\\b");
+    const question=rx("^(?:мастеру\\s*[:,]?\\s*)?(?:а\\s+)?(?:как|почему|зачем|что|где|когда|кто|сколько|можешь ли)\\b");
+    const head=rx("^\\s*(мастер[\\p{L}\\p{N}_]*|прошу\\b|перед тем как|учти\\b|не забы[\\p{L}\\p{N}_]+|сделай\\b|перепиши\\b|заново\\b|важно\\b|обязательно\\b|ooc\\b)");
+    const line=rx("(мастеру\\s*:|перепиши|заново\\b|это важно|сделай так|оцени все|не теряй|не потеряй)");
+    const text=turn.player, found=[];
+    if(turn.kind==="ooc") found.push(norm(text.split(/по игре\s*:/i)[0]));
+    else {
+      for(const m of text.matchAll(/#([^#]+)#/g)){
+        if(head.test(m[1])) found.push(m[1]);
+        else {const h=/(?:^|[\s,;])мастеру\s*:/i.exec(m[1]);if(h)found.push(m[1].slice(h.index).replace(/^[ ,;]+|[ ,;]+$/g,""));}
+      }
+      for(let s of text.replace(/#([^#]+)#/g," ").split(/[\n\r]+/)){
+        const hit=line.exec(s);if(!hit)continue;
+        if(s.includes("#")){
+          let left=s.lastIndexOf("#",hit.index-1)+1;
+          const matches=[...s.slice(0,hit.index+hit[0].length).matchAll(/(мастеру|прошу тебя|прошу|перепиши|сделай|учти)/gi)];
+          if(matches.length)left=Math.max(left,matches[matches.length-1].index);
+          const right=s.indexOf("#",hit.index);s=s.slice(left,right<0?undefined:right);
+        }
+        found.push(s.split(/по игре\s*:/i)[0]);
+      }
+    }
+    const addressed=found.map(x=>turn.kind==="ooc"?norm(x):norm(x).replace(/^\s*мастеру\s*[:,]?\s*/i,"")).filter(x=>x.length>=8||turn.kind==="ooc");
+    for(const op of ops){
+      const k=op.op,quote=op.quote;
+      if(!["add","revoke","replace"].includes(k)||typeof quote!=="string"||!quote.trim())return ["directive_ops: operation and verbatim quote required"];
+      if(!text.includes(quote)||!addressed.some(x=>x.includes(norm(quote))))return ["directive_ops: quote is not in player GM address"];
+      if(["revoke","replace"].includes(k)&&(!/^dir_[0-9a-f]{16}$/.test(op.id||"")||!cancel.test(quote)))return ["directive_ops: explicit cancellation and target ID required"];
+      if(["add","replace"].includes(k)){
+        if(typeof op.text!=="string"||!op.text.trim()||!quote.includes(op.text))return ["directive_ops: new text must be a verbatim part of quote"];
+        if(!["general","shiki"].includes(op.scope??"shiki"))return ["directive_ops: invalid scope"];
+        if(op.scope==="general"&&!rx("\\b(?:в любой игре|для всех игр|во всех кампаниях|общ[еи]е правил[\\p{L}\\p{N}_]*)\\b").test(quote))return ["directive_ops: general scope must be explicit"];
+        if(k==="add"&&(!permanent.test(quote)||cancel.test(quote)||quote.includes("?")||question.test(quote)||one.test(quote)))return ["directive_ops: add requires explicit ongoing instruction, not question/one-shot"];
+        if(k==="replace"&&(op.text.includes("?")||one.test(op.text)))return ["directive_ops: replacement cannot be a question/one-shot"];
+      }
+    }
+    return [];
+  }
   function playerGate(turn) {
   if(!turn||typeof turn.player!=="string")return {ok:false,errors:["Нет исходной заявки"]};
+  const directiveCursor=/^s(\d+)\.text\.(\d+)$/.exec(String(turn.id||""));
+  if(directiveCursor&&(+directiveCursor[1]>44||(+directiveCursor[1]===44&&+directiveCursor[2]>=44))){const errs=directiveErrors(turn);if(errs.length)return {ok:false,errors:errs};}
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
   const lit = literary(turn); if (!lit.ok) return lit;
@@ -212,6 +264,7 @@
   if(si<spoken.length&&!sceneDelegation&&!units.some(u=>u.type==="action"&&/(рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля|прямой\s+речью\s+рассказ)/i.test(u.source)))errors.push("У Шики появилась незаявленная речь");
   return {ok:errors.length===0,errors,units,actions:count};
   }
+  playerGate.directiveErrors = directiveErrors;
   playerGate.digest = digest;
   playerGate.literary = literary;
   return playerGate;
