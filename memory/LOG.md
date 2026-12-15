@@ -53,4 +53,3 @@
 - s43.text.093: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`)
 - s43.text.092: Каваки (`npc/kawaki`)
 - s43.text.091: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), бой, поправки игрока: 1
-- s43.text.090: Каваки (`npc/kawaki`)
