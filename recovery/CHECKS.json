@@ -1,12 +1,12 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s44.text.070",
+ "cursor": "s44.text.072",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s44.text.068",
-   "kind": "name",
-   "text": "glassmaker_captive_arai: часть имени (Араи) совпадает с arai_mitiko"
+   "turn": "s44.text.072",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты recovery/TURN.json: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

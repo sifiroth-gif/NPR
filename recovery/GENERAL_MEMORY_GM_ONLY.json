@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.070",
+  "cursor": "s44.text.072",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3331,8 +3331,7 @@
     "glassmaker_captive_arai": {
       "aliases": [
         "glassmaker captive arai",
-        "Араи",
-        "glassmaker_captive_arai"
+        "Араи"
       ],
       "facts": [],
       "id": "glassmaker_captive_arai",
@@ -3377,8 +3376,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_captive_arai.json",
-        "s44.text.070"
+        "recovery/cast/glassmaker_captive_arai.json"
       ]
     },
     "glassmaker_ishida": {
@@ -3396,18 +3394,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s44.text.070",
-          "state": "Сообщил предложение Шики собравшимся рабочим, предоставил им самим решать; сбор остальных продолжается."
+          "seen": "s44.text.072",
+          "state": "Собрал работников и отряд, передал предложение без давления, все пятеро условно согласились на передачу. Предъявил копии трудовых заявлений и ответов."
         },
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Сообщил предложение Шики собравшимся рабочим, предоставил им самим решать; сбор остальных продолжается."
+          "state": "Собрал работников и отряд, передал предложение без давления, все пятеро условно согласились на передачу. Предъявил копии трудовых заявлений и ответов."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
         "recovery/HOT.json",
-        "s44.text.070"
+        "s44.text.072"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -5304,6 +5302,48 @@
         "s32.text.166"
       ]
     },
+    "ishida_labor_claim_copies": {
+      "aliases": [
+        "ishida labor claim copies",
+        "Копии заявлений рабочих и ответов окружного управления"
+      ],
+      "facts": [],
+      "id": "ishida_labor_claim_copies",
+      "kind": "item",
+      "label": "Копии заявлений рабочих и ответов окружного управления",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Исида Гэнъити",
+          "since": "s44.text.072"
+        }
+      ],
+      "sources": [
+        "s44.text.072"
+      ]
+    },
+    "ishida_resettlement_list": {
+      "aliases": [
+        "ishida resettlement list",
+        "Предварительный список переселенцев из северных выработок"
+      ],
+      "facts": [],
+      "id": "ishida_resettlement_list",
+      "kind": "item",
+      "label": "Предварительный список переселенцев из северных выработок",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Масару",
+          "since": "s44.text.072"
+        }
+      ],
+      "sources": [
+        "s44.text.072"
+      ]
+    },
     "itachi": {
       "aliases": [
         "itachi",
@@ -5384,7 +5424,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 481,
+      "mention_count": 483,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5394,37 +5434,38 @@
           "turn": "s09.text.023"
         },
         {
-          "at": "0028-09-13T08:48:00",
-          "excerpt": "Итачи, я наверно сегодня схожу за чьей-то головой, бюджет деревни не слишком ..... Эх в общем не слишком. Ты узнал что-то по наградам за тех 11 человек **13 сентября 1305 года · 08",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.025"
-        },
-        {
-          "at": "0028-09-13T08:51:00",
-          "excerpt": "тьдесят миллионов? Он, очевидно, не собирался вмешиваться в разговор, но цифра заставила его заговорить. Итачи искоса посмотрел на него. — Вы что-то хотели сказать? — Простите, Итачи-сан. Просто я подумал, что речь идёт о вчерашних расходах… — Нет. Речь идёт о",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.026"
-        },
-        {
           "at": "0028-09-13T11:36:00",
           "excerpt": "дками. Если управишься за три дня, ещё успеешь. Он вчера долго возился с парусом. Карин помолчала. — И про Итачи не забудь. Если он согласится помогать мне с делами деревни в твоё отсутствие, я буду только рада. В коридоре госпиталя снова послышались голоса. —",
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.037"
+        },
+        {
+          "at": "0028-09-13T18:57:30",
+          "excerpt": "#По коммуникатору# Итачи, есть вопрос, можешь говорить? **Среда, 13 сентября 1305 года · 18:57** *Страна Земли. Северные выработки.* Шики достал коммуникатор и вызвал Итачи. — Итачи, есть вопрос.",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.071"
+        },
+        {
+          "at": "0028-09-13T19:36:00",
+          "excerpt": "ью# **Среда, 13 сентября 1305 года · 18:57–19:36** *Страна Земли. Северные выработки.* Шики изложил Итачи обстоятельства дела Исиды и своё предложение о переселении рабочих. Особенно подробно он остановился на вопросах жилья и занятости: люди должны были знать",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.072"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.026",
-          "state": "Знает ориентир Шики 50–70 млн рё; отправился к Кисамэ, намерен узнать свежие сведения о розыске."
+          "seen": "s44.text.072",
+          "state": "Обсудил с Шики переселение, готов передать предварительные данные хозяйственной службе."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s44.text.072"
       ]
     },
     "itachi_puppet": {
@@ -5670,7 +5711,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5678,13 +5719,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:20:00",
-          "excerpt": "готов взять её, когда объект контракта договороспособен. Это редкость в нашем мире, — *сказал Шики.* Дзиро сунул кунай в ножны. Металлическое кольцо на рукояти ударилось о пряжку ремня. — В Реках? — переспросил он. — Прямо с семьями? Счетовод повернулся к нему",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.066"
         },
         {
           "at": "0028-09-13T18:43:00",
@@ -5699,6 +5733,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.070"
+        },
+        {
+          "at": "0028-09-13T19:36:00",
+          "excerpt": "янув в его листок.* — Я пятнадцать лет пробы проверяла. Если руки иногда болят, это ещё не значит, что я разучилась считать. Дзиро зачеркнул что-то и передал лист Масару. Одна из женщин спросила о дороге обратно. Шики и Итачи обсудили возможность организованно",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.072"
         }
       ],
       "projections": [
@@ -16437,7 +16478,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.070"
+        "s44.text.072",
+        "s44.text.070",
+        "s44.text.071"
       ]
     },
     "place:332d3a00ee5e1f4c": {
@@ -39132,7 +39175,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.070"
+          "seen": "s44.text.072"
         }
       ],
       "sources": [
@@ -39489,27 +39532,6 @@
       ],
       "sources": [
         "s27.text.015"
-      ]
-    },
-    "shiki_marriage_certificate_s26": {
-      "aliases": [
-        "shiki marriage certificate s26",
-        "Свидетельство о браке Мугами Шики и Мугами Карин"
-      ],
-      "facts": [],
-      "id": "shiki_marriage_certificate_s26",
-      "kind": "item",
-      "label": "Свидетельство о браке Мугами Шики и Мугами Карин",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s26.text.068"
-        }
-      ],
-      "sources": [
-        "s26.text.068"
       ]
     },
     "shiki_minato_coin_s39": {
@@ -42875,27 +42897,6 @@
         "recovery/cast/zabuza.json"
       ]
     },
-    "zetsu_graveyard_photo_s26": {
-      "aliases": [
-        "zetsu graveyard photo s26",
-        "Архивный снимок ущелья Горного кладбища"
-      ],
-      "facts": [],
-      "id": "zetsu_graveyard_photo_s26",
-      "kind": "item",
-      "label": "Архивный снимок ущелья Горного кладбища",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s26.text.119"
-        }
-      ],
-      "sources": [
-        "s26.text.119"
-      ]
-    },
     "zhaba": {
       "aliases": [
         "zhaba",
@@ -42949,20 +42950,6 @@
     }
   },
   "links": [
-    {
-      "from": "shiki_marriage_certificate_s26",
-      "source": "s26.text.068",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "zetsu_graveyard_photo_s26",
-      "source": "s26.text.119",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
     {
       "from": "shiki_karin_dragon_cups_s27",
       "source": "s27.text.015",
@@ -43368,8 +43355,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "ishida_resettlement_list",
+      "source": "s44.text.072",
+      "status": "projected",
+      "to": "Масару",
+      "type": "held_by"
+    },
+    {
+      "from": "ishida_labor_claim_copies",
+      "source": "s44.text.072",
+      "status": "projected",
+      "to": "Исида Гэнъити",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4465
+  "source_turns_indexed": 4467
 }

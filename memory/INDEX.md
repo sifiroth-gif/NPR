@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s44.text.070`
+# Карта мира NPR · на ходе `s44.text.072`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,13 +7,13 @@
 
 ## Персонажи (438)
 - Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Араи — Пленный выживший исполнитель второго отряда · `npc/glassmaker_captive_arai`
 - Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
 - Хаяма Кэйдзо (Хаяма, Кэйдзо) — Преемник Минаги: принял обязательства МД-091 полностью на прежних условиях 09.0… · `npc/hayama_keizo`
 - Гаара — Пятый Кадзекагэ, глава Суны; не генин. · `npc/gaara`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Минаги Дзэн (Минаги, Дзэн) — Худой мужчина около 50, короткие седые волосы, глубокий ожо… · `npc/minagi_zen`
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Госпожа Морита (Госпожа) —  · `npc/fuchi_morita_mother`
 - Уно Томонари (Томонари) —  · `npc/uno_tomonari`
 - Мугами Юи — Старшая дочь · `npc/mugami_yui`
@@ -448,7 +448,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (309)
+## Вещи (311)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -523,6 +523,8 @@
 - `iron_kagero_friendship_copy` · `items/iron_kagero_friendship_copy`
 - `iron_north_watchtower_photo_s25` · `items/iron_north_watchtower_photo_s25`
 - `isane_lesson_letter_s32` · `items/isane_lesson_letter_s32`
+- `ishida_labor_claim_copies` · `items/ishida_labor_claim_copies`
+- `ishida_resettlement_list` · `items/ishida_resettlement_list`
 - `itachi_akatsuki_cloak_s20` · `items/itachi_akatsuki_cloak_s20`
 - `itachi_akatsuki_ring_s20` · `items/itachi_akatsuki_ring_s20`
 - `itachi_hiraishin_coin` · `items/itachi_hiraishin_coin`
