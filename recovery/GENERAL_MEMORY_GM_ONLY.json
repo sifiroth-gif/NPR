@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.023",
+  "cursor": "s45.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 61,
+      "mention_count": 62,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T08:08:00",
-          "excerpt": "я 1305 года · 08:07–08:08** *Страна Воды. Северный берег острова Сигэ.* — Я пойду, — *сказал Шики.* Тёдзюро кивнул и отступил от стола. Шики сосредоточился на снимке санитарной станции. Каменная лестница, два узких вентиляционных выступа над крышей, косая трещ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.087"
         },
         {
           "at": "0028-09-14T08:09:25",
@@ -1338,19 +1331,26 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.023"
+        },
+        {
+          "at": "0028-09-14T22:44:00",
+          "excerpt": "Ну давай попробуем. По игре: Тедзюро, а сколько людей вы нашли? **Четверг, 14 сентября 1305 года · 22:37–22:44** *Остров Сигэ. Санитарная станция.* От супа поднимался пар. Шики взял ложку, но при движении пл",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.024"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s45.text.023",
-          "state": "Проверил K-0418 и журналы с Ао; передал результаты по связи, просит медицинское заключение, предлагает помощь.",
+          "seen": "s45.text.024",
+          "state": "Подтвердил девять найденных; намерен запросить пересмотр семи историй и согласие пациентов на передачу сведений.",
           "voice": "Вежливый, слегка смущённый."
         }
       ],
       "sources": [
         "recovery/cast/chojuro.json",
-        "s45.text.023"
+        "s45.text.024"
       ]
     },
     "clinic_assistant": {
@@ -7617,17 +7617,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.023",
-          "state": "Вернулась с ужином, наблюдает Шики."
+          "seen": "s45.text.024",
+          "state": "Подложила полотенце под локоть Шики, ест рядом, поддержала Нао."
         },
         {
-          "state": "Вернулась с ужином, наблюдает Шики."
+          "state": "Подложила полотенце под локоть Шики, ест рядом, поддержала Нао."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.023"
+        "s45.text.024"
       ]
     },
     "kisame": {
@@ -13542,14 +13542,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.023",
+        "s45.text.024",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
         "s45.text.019",
         "s45.text.020",
         "s45.text.021",
-        "s45.text.022"
+        "s45.text.022",
+        "s45.text.023"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39529,18 +39530,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.023",
-          "state": "Читает свою историю, услышала часть разговора о Сэкигути."
+          "seen": "s45.text.024",
+          "state": "Узнала о других пострадавших; рассказала, что Нобухиро объяснял её боль особой чувствительностью и уверял в хорошей переносимости у остальных."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "Читает свою историю, услышала часть разговора о Сэкигути."
+          "state": "Узнала о других пострадавших; рассказала, что Нобухиро объяснял её боль особой чувствительностью и уверял в хорошей переносимости у остальных."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.023"
+        "s45.text.024"
       ]
     },
     "shige_patient_toru": {
@@ -43863,5 +43864,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4509
+  "source_turns_indexed": 4510
 }
