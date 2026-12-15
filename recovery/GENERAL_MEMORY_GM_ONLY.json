@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.035",
+  "cursor": "s45.text.036",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 64,
+      "mention_count": 65,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T22:44:00",
-          "excerpt": "Ну давай попробуем. По игре: Тедзюро, а сколько людей вы нашли? **Четверг, 14 сентября 1305 года · 22:37–22:44** *Остров Сигэ. Санитарная станция.* От супа поднимался пар. Шики взял ложку, но при движении пл",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.024"
         },
         {
           "at": "0028-09-14T22:49:00",
@@ -1338,6 +1331,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.026"
+        },
+        {
+          "at": "0028-09-15T20:41:00",
+          "excerpt": "частившийся пульс. — Я искала тебя весь день, — *Карин выговорила это быстро, и голос её на мгновение сделался резким.* — Потом Тёдзюро сообщил, где ты и что с тобой. Шики, я… Она умолкла. С другого конца донёсся знакомый скрип стула. Карин, должно быть, села.",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.036"
         }
       ],
       "projections": [
@@ -7597,7 +7597,8 @@
     "kirigakure_med_kawase_midori": {
       "aliases": [
         "kirigakure med kawase midori",
-        "Кавасэ Мидори"
+        "Кавасэ Мидори",
+        "kirigakure_med_kawase_midori"
       ],
       "facts": [],
       "id": "kirigakure_med_kawase_midori",
@@ -7622,16 +7623,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.035",
-          "state": "Проверила первые движения Тору, помогает Шики после обратной перестройки."
+          "seen": "s45.text.036",
+          "state": "Наблюдала Шики, перевела пациентов в соседнюю палату, передала связь с Карин."
         },
         {
-          "state": "Проверила первые движения Тору, помогает Шики после обратной перестройки."
+          "state": "Наблюдала Шики, перевела пациентов в соседнюю палату, передала связь с Карин."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s45.text.036"
       ]
     },
     "kisame": {
@@ -13546,7 +13548,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.035",
+        "s45.text.036",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
@@ -13565,7 +13567,8 @@
         "s45.text.031",
         "s45.text.032",
         "s45.text.033",
-        "s45.text.034"
+        "s45.text.034",
+        "s45.text.035"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39299,15 +39302,10 @@
           "role": "Молодой спутник Сэкигути",
           "seen": "s45.text.035",
           "state": "Начал записывать собственные наблюдения для предстоящих показаний."
-        },
-        {
-          "role": "Молодой спутник Сэкигути",
-          "state": "Начал записывать собственные наблюдения для предстоящих показаний."
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json",
-        "recovery/HOT.json"
+        "recovery/cast/sekiguchi_kento.json"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39538,7 +39536,8 @@
     "shige_patient_nao": {
       "aliases": [
         "shige patient nao",
-        "Нао"
+        "Нао",
+        "shige_patient_nao"
       ],
       "facts": [],
       "id": "shige_patient_nao",
@@ -39549,29 +39548,26 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.035",
-          "state": "Присутствовала до конца, увидела возвращение движений Тору."
-        },
-        {
-          "role": "Пациентка санитарной станции",
-          "state": "Присутствовала до конца, увидела возвращение движений Тору."
+          "seen": "s45.text.036",
+          "state": "Стабильна, в соседней палате, восстановленные движения сохраняются."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "recovery/HOT.json"
+        "s45.text.036"
       ]
     },
     "shige_patient_toru": {
       "aliases": [
         "shige patient toru",
-        "Тору"
+        "Тору",
+        "shige_patient_toru"
       ],
       "facts": [],
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39579,13 +39575,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-15T09:41:00",
-          "excerpt": "1305 года · 09:26–09:41** *Остров Сигэ. Санитарная станция.* — Будет очень больно, — *сказал Шики.* Тору перестал улыбаться. Он посмотрел на Нао, но та опустила глаза. Пальцы её правой руки приподнялись над простынёй и опять легли на неё. Шики опустился на пол",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.032"
         },
         {
           "at": "0028-09-15T10:37:00",
@@ -39600,22 +39589,25 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.034"
+        },
+        {
+          "at": "0028-09-15T20:41:00",
+          "excerpt": "мную куртку, согнутые колени. За ней, сквозь стену, Сангэнган позволял увидеть две знакомые чакровые сети. Нао и Тору находились в соседней палате. Их дыхание было ровным. Мидори прикоснулась к запястью Шики. — Почти восемь часов. Оба пациента стабильны. Мы пе",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.036"
         }
       ],
       "projections": [
         {
           "role": "Пациент санитарной станции",
-          "seen": "s45.text.035",
-          "state": "Песнь завершена, активная патологическая организация устранена; произвольное движение справа и слабое слева, остаточная денервационная атрофия; необходима реабилитация."
-        },
-        {
-          "role": "Пациент санитарной станции",
-          "state": "Песнь завершена, активная патологическая организация устранена; произвольное движение справа и слабое слева, остаточная денервационная атрофия; необходима реабилитация."
+          "seen": "s45.text.036",
+          "state": "Стабилен, в соседней палате, необходима реабилитация."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_toru.json",
-        "recovery/HOT.json"
+        "s45.text.036"
       ]
     },
     "shikadai_s42": {
@@ -43887,5 +43879,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4521
+  "source_turns_indexed": 4522
 }

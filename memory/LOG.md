@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.036: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), план сюжета
 - s45.text.034: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.033: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.032: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
@@ -59,4 +60,3 @@
 - s44.text.071: Итачи Учиха (`npc/itachi`)
 - s44.text.070: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s44.text.069: Араи Рё (`npc/glassmaker_captive_arai`)
-- s44.text.068: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
