@@ -1,64 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.013",
-  "anchor": "s45.text.013",
+  "checkpoint": "s45.text.015",
+  "anchor": "s45.text.015",
   "source_hashes": {
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
+    "s45.text.014": "02001141e14ff3b66bce518bb2f2ba604a2a8ef077d952e0e1afb7c3706fb9bb",
     "s45.text.013": "f6f8b6c90e61a9b550b635693fe89405fb5cd2bd42ff11c6d166e6bc833343cc",
-    "s45.text.012": "862ac488889db1a03c16d1e72104faeab0177edc6f8efc7c348ddb3629e54631",
-    "s44.text.084": "b5cdb1c86409dee92bd1ce5124047cc21d9881fe7a313dd2e51dfabb364a694a",
-    "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a",
-    "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f"
+    "s07.text.038": "7c65d04092f1b890fa729ebd23c9ec420ad8bb6478f6da4cbaa8444ebc2a3a11",
+    "s45.text.009": "655cbfdaa5d689b05ad4138123850c8afbf648dfce67d51f351d0c3fd02df07c"
   },
   "ranges": {
+    "s45.text.015": [
+      5530,
+      5948
+    ],
+    "s45.text.014": [
+      6415,
+      6722
+    ],
     "s45.text.013": [
       4673,
       5189
     ],
-    "s45.text.012": [
-      1501,
-      2009
+    "s07.text.038": [
+      2672,
+      3205
     ],
-    "s44.text.084": [
-      3454,
-      3874
-    ],
-    "s45.text.010": [
-      2051,
-      2588
-    ],
-    "s45.text.011": [
-      1544,
-      2063
+    "s45.text.009": [
+      3149,
+      3696
     ]
   },
   "selection": {
-    "s45.text.013": "recent",
-    "s45.text.012": "recent",
-    "s44.text.084": "route",
-    "s45.text.010": "e5",
-    "s45.text.011": "e5"
+    "s45.text.015": "recent",
+    "s45.text.014": "recent",
+    "s45.text.013": "route",
+    "s07.text.038": "e5",
+    "s45.text.009": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.013",
-    "request_sha256": "42c0ae6f2c573568363c52e6ce1596e71331b8c5780fedf4f3be51ca34e10d0c",
+    "cursor": "s45.text.015",
+    "request_sha256": "8ef32bd2ce638ed719b46fad163116ea45192bf49868d9427df7f9e88f21dd46",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s45.text.013",
-        "quote": "— Доктор, — *позвала Нао.*\n\nНа её тумбочке стоял нетронутый стакан воды. Она смотрела на раскрытую перед Шики историю болезни.\n\n— Нашли?"
+        "kind": "change",
+        "source": "s45.text.015",
+        "quote": "Теперь, когда она произнесла своё согласие, страшное и пока ещё невообразимое лечение приобрело для неё близость реального события."
       },
       {
         "kind": "npc",
-        "source": "s45.text.010",
-        "quote": "— Вы ведь со мной так не будете? — *спросила она тихо.*"
-      },
-      {
-        "kind": "change",
-        "source": "s45.text.011",
-        "quote": "— Когда приедут люди из деревни, я хочу, чтобы у меня была копия. Свою историю я имею право прочитать?"
+        "source": "s45.text.014",
+        "quote": "К тому же при его перерождении отделённые образцы, полученные после заключения Договора, были уничтожены."
       }
     ]
   }
