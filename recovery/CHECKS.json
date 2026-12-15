@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s45.text.022",
+ "cursor": "s45.text.023",
  "fold_errors": [],
  "checks": [
   {
@@ -18,6 +18,11 @@
    "turn": "s45.text.022",
    "kind": "things",
    "text": "fuchi_sekiguchi_receipt: изменён предмет вне учёта; введён без проверки прежнего состояния"
+  },
+  {
+   "turn": "s45.text.023",
+   "kind": "review",
+   "text": "chojuro: offscreen knows+ requires knowledge_events with source/channel"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

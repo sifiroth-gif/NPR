@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s45.text.022`
+# Карта мира NPR · на ходе `s45.text.023`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,12 +6,12 @@
 - места · `places/INDEX` (601) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (445)
+- Кавасэ Мидори (Кавасэ, Мидори) — Женщина в тёмно-синей куртке медицинской службы, старший ме… · `npc/kirigakure_med_kawase_midori` · в сцене
 - Нао — Пациентка санитарной станции · `npc/shige_patient_nao` · в сцене
-- Кавасэ Мидори (Кавасэ, Мидори) — Женщина в тёмно-синей куртке медицинской службы, старший ме… · `npc/kirigakure_med_kawase_midori`
+- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro`
 - Кэнто — Молодой спутник Сэкигути · `npc/sekiguchi_kento`
 - Сэкигути Нобухиро (Сэкигути, Нобухиро) — Бывший начальник секретного медицинского подразделения Кири, разыскиваемый · `npc/sekiguchi_nobuhiro`
 - Тору — Пациент санитарной станции · `npc/shige_patient_toru`
-- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro`
 - Идзумия Сэйго (Идзумия, Сэйго) — Бывший тюнин Кири, разыскиваемый по контракту · `npc/izumiya_seigo`
 - Накамура Михо (Накамура, Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
 - Кэй — Пострадавший работник торгового дома Аоки · `npc/aoki_patient_kei`
@@ -454,7 +454,7 @@
 
 ## Линии (2)
 - `sekiguchi_archive` — По свидетельству Кэнто архив в комнате за лабораторией, металлические… · `threads/sekiguchi_archive`
-- `shige_archive` — Сэкигути и архив приняты, контракт завершён и оплачен. Следствие прод… · `threads/shige_archive`
+- `shige_archive` — Проверка K-0418 сообщена Шики, оригиналы сохранены отдельно; сопостав… · `threads/shige_archive`
 
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`

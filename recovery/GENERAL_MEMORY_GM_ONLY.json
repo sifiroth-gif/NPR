@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.022",
+  "cursor": "s45.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T08:07:00",
-          "excerpt": "чи вызывала у него странное, почти профессиональное любопытство.* — По глазам, наверное, — *отозвался Тёдзюро и с некоторым сомнением посмотрел на серебристые волосы Шики.* — Хотя даже мне трудно поверить, что ты и тот мальчик с фотографии — один человек. Он п",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.086"
         },
         {
           "at": "0028-09-14T08:08:00",
@@ -1338,18 +1331,26 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.001"
+        },
+        {
+          "at": "0028-09-14T22:37:00",
+          "excerpt": "Кавасэ сообщила, что ты потерял сознание после операции. Я попросил её не будить тебя ради моего звонка. Тёдзюро вздохнул. — Послушай, я ведь посылал тебя за Сэкигути, а не для того, чтобы потом вывозить тебя самого на носилках. В голосе его прозвучало невольн",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.023"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s45.text.001",
-          "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз.",
+          "seen": "s45.text.023",
+          "state": "Проверил K-0418 и журналы с Ао; передал результаты по связи, просит медицинское заключение, предлагает помощь.",
           "voice": "Вежливый, слегка смущённый."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json"
+        "recovery/cast/chojuro.json",
+        "s45.text.023"
       ]
     },
     "clinic_assistant": {
@@ -7616,13 +7617,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.022",
-          "state": "Приняла отсрочку, поручила передать Тору, что ночью пока не оперируют; пошла за ужином."
+          "seen": "s45.text.023",
+          "state": "Вернулась с ужином, наблюдает Шики."
+        },
+        {
+          "state": "Вернулась с ужином, наблюдает Шики."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
-        "s45.text.022"
+        "recovery/HOT.json",
+        "s45.text.023"
       ]
     },
     "kisame": {
@@ -13537,13 +13542,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.022",
+        "s45.text.023",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
         "s45.text.019",
         "s45.text.020",
-        "s45.text.021"
+        "s45.text.021",
+        "s45.text.022"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39523,18 +39529,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.022",
-          "state": "Рада, что узнала возраст Шики, переживает за Тору."
+          "seen": "s45.text.023",
+          "state": "Читает свою историю, услышала часть разговора о Сэкигути."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "Рада, что узнала возраст Шики, переживает за Тору."
+          "state": "Читает свою историю, услышала часть разговора о Сэкигути."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.022"
+        "s45.text.023"
       ]
     },
     "shige_patient_toru": {
@@ -42068,11 +42074,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Сэкигути и архив приняты, контракт завершён и оплачен. Следствие продолжается независимо от оплаты."
+          "state": "Проверка K-0418 сообщена Шики, оригиналы сохранены отдельно; сопоставление иных пациентов продолжается. Тёдзюро запросил медицинское заключение."
         }
       ],
       "sources": [
-        "s45.text.022"
+        "s45.text.023"
       ]
     },
     "tika": {
@@ -43857,5 +43863,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4508
+  "source_turns_indexed": 4509
 }
