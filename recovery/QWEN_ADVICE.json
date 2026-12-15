@@ -1,26 +1,26 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.022",
-  "anchor": "s45.text.022",
+  "checkpoint": "s45.text.023",
+  "anchor": "s45.text.023",
   "source_hashes": {
+    "s45.text.023": "c7dac15d31c9795855467c78fcd5af0d858be4c65bbae32481f9bf97df4932eb",
     "s45.text.022": "299a6e1363cfc2afe6f93188b5c43896f8d365f7893101ccd737f7dedc488ab6",
-    "s45.text.021": "46e062a9be3241a0b73a5f6488bd38820f5ee426a3c8490c85f9a84e8fc20494",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
     "s45.text.020": "6f751022fc6b2cc660c3e576b7e1130313f6fbda7baa5cea90bf7daaaeb35992",
     "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952"
   },
   "ranges": {
-    "s45.text.022": [
-      2292,
-      2627
+    "s45.text.023": [
+      2416,
+      2946
     ],
-    "s45.text.021": [
-      942,
-      1381
+    "s45.text.022": [
+      1818,
+      2340
     ],
     "s45.text.008": [
-      3647,
-      4043
+      400,
+      842
     ],
     "s45.text.020": [
       5054,
@@ -32,23 +32,23 @@
     ]
   },
   "selection": {
+    "s45.text.023": "recent",
     "s45.text.022": "recent",
-    "s45.text.021": "recent",
     "s45.text.008": "route",
     "s45.text.020": "e5",
     "s45.text.015": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.022",
-    "request_sha256": "0528dceb711aeac150eb74c7b1645c20eba79b93e550485e1b6f6a524a4cb39c",
+    "cursor": "s45.text.023",
+    "request_sha256": "ce1188da5500b0a4da586393b3c53e3cfc0a6eb963cd375e9a26034737f94eef",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.022",
-        "quote": "— Принесу ужин. А то я сама за сегодня поела только один раз."
+        "source": "s45.text.023",
+        "quote": "Если тебе требуется помощь с этими больными, скажи. Контракт закрыт. Дальнейшее лечение — наша ответственность тоже."
       }
     ]
   }
