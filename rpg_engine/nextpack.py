@@ -633,6 +633,13 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                  happened=happened, echoed=echoed, near=near, recall=recall, news=news,
                  extra={**(extra or {}), "narrative": chapter})
     _attach_source_routes(state_dir, pack)
+    # Optional Qwen advice is source-bound, expires, and cannot displace memory or rules.
+    from .qwen_bridge import advice_for_pack
+    advice = advice_for_pack(state_dir, pack)
+    if advice and _size(pack) < TARGET_BYTES:
+        pack["qwen_advice"] = advice
+        if _size(pack) > TARGET_BYTES:
+            pack.pop("qwen_advice", None)
     _write(state_dir, pack)
     return pack
 
