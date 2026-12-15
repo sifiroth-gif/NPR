@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.009",
-  "anchor": "s45.text.009",
+  "checkpoint": "s45.text.010",
+  "anchor": "s45.text.010",
   "source_hashes": {
+    "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a",
     "s45.text.009": "655cbfdaa5d689b05ad4138123850c8afbf648dfce67d51f351d0c3fd02df07c",
-    "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
     "s44.text.084": "b5cdb1c86409dee92bd1ce5124047cc21d9881fe7a313dd2e51dfabb364a694a",
-    "s45.text.006": "4ea929ea802597ae06bd4c44585eb059373e1f2227f95f99c19b148d7c9087e3",
-    "s45.text.007": "241290d28923d92cb300f5907d32f0ec001887c326d2f730ed29b759ee8df35f"
+    "s45.text.004": "a60db29f94180c7d6342269f4d8bda0241fdab7b5056f1f9064577afaad7958f",
+    "s45.text.005": "2317e6f6e3c8fe1574845befb88423fa91e36c795fc6836a9b6a054437b4df6d"
   },
   "ranges": {
-    "s45.text.009": [
-      3149,
-      3696
+    "s45.text.010": [
+      2976,
+      3292
     ],
-    "s45.text.008": [
-      1020,
-      1443
+    "s45.text.009": [
+      2022,
+      2466
     ],
     "s44.text.084": [
       1279,
       1728
     ],
-    "s45.text.006": [
-      80,
-      436
+    "s45.text.004": [
+      4290,
+      4817
     ],
-    "s45.text.007": [
+    "s45.text.005": [
       1246,
-      1755
+      1660
     ]
   },
   "selection": {
+    "s45.text.010": "recent",
     "s45.text.009": "recent",
-    "s45.text.008": "recent",
     "s44.text.084": "route",
-    "s45.text.006": "e5",
-    "s45.text.007": "e5"
+    "s45.text.004": "e5",
+    "s45.text.005": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.009",
-    "request_sha256": "5bc700c47182665aed53199106ab978224cf6ce635f4195c018beaaf2174c685",
+    "cursor": "s45.text.010",
+    "request_sha256": "321488277b24e6cc831939265fc0487c4185474c1e053940012aa8cb052f7c21",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.009",
-        "quote": "Если вы собираетесь удалять образования у этой женщины, сначала прочитайте мои записи."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.008",
-        "quote": "Я ещё собираюсь работать."
+        "source": "s45.text.010",
+        "quote": "Я предпочёл бы, чтобы на этом мы ограничились медициной."
       }
     ]
   }
