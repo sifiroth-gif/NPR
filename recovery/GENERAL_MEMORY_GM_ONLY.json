@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.041",
+  "cursor": "s45.text.042",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -987,17 +987,13 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.041",
-          "state": "Спросил о метаморфозе и возможности пациентов ходить, поставил воду возле Шики."
-        },
-        {
-          "state": "Спросил о метаморфозе и возможности пациентов ходить, поставил воду возле Шики."
+          "seen": "s45.text.042",
+          "state": "Помог Шики выпить воды, ушёл с Саске."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s45.text.041"
+        "s45.text.042"
       ]
     },
     "captain_x": {
@@ -10769,17 +10765,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.041",
-          "state": "Уточнил возможность пить и налил воду Шики."
+          "seen": "s45.text.042",
+          "state": "Остался на своей кровати, отпустил Боруто поесть."
         },
         {
-          "state": "Уточнил возможность пить и налил воду Шики."
+          "state": "Остался на своей кровати, отпустил Боруто поесть."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s45.text.041"
+        "s45.text.042"
       ]
     },
     "neji": {
@@ -13184,11 +13180,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.041",
+        "s45.text.042",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
-        "s45.text.040"
+        "s45.text.040",
+        "s45.text.041"
       ]
     },
     "place:11014cbdb7475554": {
@@ -38815,17 +38812,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.041",
-          "state": "Сообщила результаты осмотра, хочет выяснить характер метаморфозы; связалась с Карин."
+          "seen": "s45.text.042",
+          "state": "Помогла Шики попить и проверила инфузию, остаётся в палате."
         },
         {
-          "state": "Сообщила результаты осмотра, хочет выяснить характер метаморфозы; связалась с Карин."
+          "state": "Помогла Шики попить и проверила инфузию, остаётся в палате."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s45.text.041"
+        "s45.text.042"
       ]
     },
     "sarada": {
@@ -38992,17 +38989,13 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.041",
-          "state": "Вспомнил прежнее лечение Итачи и восстановление брата."
-        },
-        {
-          "state": "Вспомнил прежнее лечение Итачи и восстановление брата."
+          "seen": "s45.text.042",
+          "state": "Вышел с Боруто искать еду."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s45.text.041"
+        "s45.text.042"
       ]
     },
     "sayu": {
@@ -43884,5 +43877,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4527
+  "source_turns_indexed": 4528
 }
