@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.033: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.032: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.031: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), ishida (`npc/ishida`), поправки игрока: 1
 - s46.text.030: Сугияма Масато (`npc/fuchi_treasurer`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s45.text.019: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), линия `shige_archive`, бой
 - s45.text.018: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), бой
 - s45.text.017: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), поправки игрока: 1
-- s45.text.016: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`)
