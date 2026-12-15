@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.060",
+  "cursor": "s44.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5588,7 +5588,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5596,13 +5596,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0023-04-05T06:29:23",
-          "excerpt": "ы к такой цене? Сидзима остановился у выхода. **Тигири Сидзима:** — Во все? Из соседней ниши показался Дзиро. Вместе с другим узником он нёс лежачего больного на полотнище, натянутом между двумя шестами. Сидзима пропустил их вперёд. У больного с каждым неглубо",
-          "source": "archive/session-036-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s36.text.010"
         },
         {
           "at": "0023-04-06T20:29:23",
@@ -5617,6 +5610,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.060"
+        },
+        {
+          "at": "0028-09-13T18:05:00",
+          "excerpt": "протектор, а усмешка на лице незнакомца. Он слегка втянул щёки, прикусив их изнутри. — Сколько за меня дают? Дзиро повернулся к нему. — Да какая разница! — Помолчи. Из штольни донёсся голос одного из караульных. Ему ответил старший рабочий. Несколько секунд он",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.061"
         }
       ],
       "projections": [
@@ -15679,8 +15679,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.060",
-        "s44.text.059"
+        "s44.text.061",
+        "s44.text.059",
+        "s44.text.060"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39004,7 +39005,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.060"
+          "seen": "s44.text.061"
         }
       ],
       "sources": [
@@ -43243,5 +43244,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4455
+  "source_turns_indexed": 4456
 }
