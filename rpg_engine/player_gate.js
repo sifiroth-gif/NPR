@@ -178,10 +178,11 @@
     const result=()=>({ok:errs.length===0,errors:errs,units:parts,actions:count,mode:"semantic-v1"});
     const review=cov.review;
     const match=/^s(\d+)\.text\.(\d+)$/.exec(turn.id||"");
-    const shared=!!match&&(Number(match[1])>45||(Number(match[1])===45&&Number(match[2])>=24));
+    const shared=!!match&&Number(match[1])===45&&Number(match[2])===24;
+    const embodied=!!match&&(Number(match[1])>45||(Number(match[1])===45&&Number(match[2])>=25));
     if(!review||review.faithful!==true||(shared?review.character_consistent!==true:review.no_new_choices!==true)||typeof review.reason!=="string"||!review.reason.trim())errs.push("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности");
     if(!Array.isArray(rows)||rows.length!==parts.length){errs.push("semantic-v1: требуется ровно "+parts.length+" свидетельств смысловых единиц");return result();}
-    // Since s45.024, the player supplies intentions; the author may continue Shiki.
+    // One experimental shared-authorship turn: s45.024 only.
     // Evidence may be the world's interruption rather than a completed Shiki utterance.
     if(shared){
       for(let i=0;i<parts.length;i++){
@@ -208,6 +209,12 @@
       if(p<0||/[<>]/.test(q)){errs.push("semantic-v1: свидетельство отсутствует в видимой сцене или нарушен порядок: "+u.source);continue;}
       const touched=lines.filter(l=>l.start<p+q.length&&l.end>p);
       const fullSpeech=touched.filter(l=>l.speech&&q.includes(l.text.trim()));
+      if(embodied&&row.outcome==="interrupted"){
+        // An external interruption may precede the first word or movement.
+        for(const l of fullSpeech)if(u.type==="speech")claimed.add(l.start);
+        last=p;continue;
+      }
+      if(embodied&&!["done","attempt"].includes(row.outcome))errs.push("semantic-v1: нужен исход done/attempt/interrupted: "+u.source);
       if(u.type==="speech"){
         if(!fullSpeech.length||touched.some(l=>!l.speech)){errs.push("semantic-v1: речь должна быть полной явно атрибутированной репликой Шики: "+u.source);continue;}
         for(const l of fullSpeech)claimed.add(l.start);
@@ -219,7 +226,7 @@
       }
       last=p;
     }
-    if(!sceneDelegation&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
+    if((embodied||!sceneDelegation)&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
     return result();
   }
   if(turn.coverage?.mode==="semantic-v1")return semantic();
