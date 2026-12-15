@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.077",
+  "cursor": "s44.text.078",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -295,7 +295,8 @@
     "aoki_doctor_miho": {
       "aliases": [
         "aoki doctor miho",
-        "Накамура Михо"
+        "Накамура Михо",
+        "aoki_doctor_miho"
       ],
       "facts": [],
       "id": "aoki_doctor_miho",
@@ -335,18 +336,18 @@
       "projections": [
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "seen": "s44.text.077",
-          "state": "Встретила Шики, передала доступ к девяти историям, анализам и схеме установки, просит первым осмотреть Кэя."
+          "seen": "s44.text.078",
+          "state": "Приняла результаты лечения девяти, оставляет под наблюдением до утра, обеспокоена повторной аварией, готова подписать акт."
         },
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "state": "Встретила Шики, передала доступ к девяти историям, анализам и схеме установки, просит первым осмотреть Кэя."
+          "state": "Приняла результаты лечения девяти, оставляет под наблюдением до утра, обеспокоена повторной аварией, готова подписать акт."
         }
       ],
       "sources": [
         "recovery/cast/aoki_doctor_miho.json",
         "recovery/HOT.json",
-        "s44.text.077"
+        "s44.text.078"
       ]
     },
     "aoki_medical_records": {
@@ -363,17 +364,19 @@
       "projections": [
         {
           "holder": "Накамура Михо",
-          "since": "s44.text.077"
+          "since": "s44.text.077",
+          "turn": "s44.text.078"
         }
       ],
       "sources": [
-        "s44.text.077"
+        "s44.text.078"
       ]
     },
     "aoki_patient_kei": {
       "aliases": [
         "aoki patient kei",
-        "Кэй"
+        "Кэй",
+        "aoki_patient_kei"
       ],
       "facts": [],
       "id": "aoki_patient_kei",
@@ -384,18 +387,13 @@
       "projections": [
         {
           "role": "Пострадавший работник торгового дома Аоки",
-          "seen": "s44.text.077",
-          "state": "В сознании, сидит в палате; мелкий тремор правой кисти, уронил стакан, со слов врача сегодня нарушена функция и левой руки."
-        },
-        {
-          "role": "Пострадавший работник торгового дома Аоки",
-          "state": "В сознании, сидит в палате; мелкий тремор правой кисти, уронил стакан, со слов врача сегодня нарушена функция и левой руки."
+          "seen": "s44.text.078",
+          "state": "После реконструкции удерживает полотенце двумя руками, разгибает пальцы; мизинец запаздывает, длительная нагрузка не проверена."
         }
       ],
       "sources": [
         "recovery/cast/aoki_patient_kei.json",
-        "recovery/HOT.json",
-        "s44.text.077"
+        "s44.text.078"
       ]
     },
     "arai_mitiko": {
@@ -5543,8 +5541,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s44.text.077"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -18834,6 +18831,24 @@
       "sources": [
         "s08.text.064",
         "s08.text.065"
+      ]
+    },
+    "place:4c91381f77902547": {
+      "aliases": [
+        "place:4c91381f77902547",
+        "Страна Горячих Источников, лечебное отделение торгового дома Аоки",
+        "Страна Горячих Источников",
+        "лечебное отделение торгового дома Аоки"
+      ],
+      "facts": [],
+      "id": "place:4c91381f77902547",
+      "kind": "place",
+      "label": "Страна Горячих Источников, лечебное отделение торгового дома Аоки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.078"
       ]
     },
     "place:4ca48bb17196b9e9": {
@@ -39256,7 +39271,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.077"
+          "seen": "s44.text.078"
         }
       ],
       "sources": [
@@ -43446,12 +43461,12 @@
     },
     {
       "from": "aoki_medical_records",
-      "source": "s44.text.077",
+      "source": "s44.text.078",
       "status": "projected",
       "to": "Накамура Михо",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4472
+  "source_turns_indexed": 4473
 }

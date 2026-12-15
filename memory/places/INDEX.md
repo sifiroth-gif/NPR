@@ -490,6 +490,7 @@
 - Старый учебный полигон госпиталя · `places/staryy-uchebnyy-poligon-gospitalya` · 1 ход(ов), s01–s01
 - Страна Дождя, южный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-yuzhnyy-rechnoy-bereg-za-predelami-amegakure` · 1 ход(ов), s17–s17
 - Страна Горячих Источников, Куромори · `places/strana-goryachikh-istochnikov-kuromori` · 1 ход(ов), s09–s09
+- Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 1 ход(ов), s44–s44
 - Страна Горячих Источников, южная торговая станция «Трёх переправ» · `places/strana-goryachikh-istochnikov-yuzhnaya-torgovaya-stantsiya-t` · 1 ход(ов), s09–s09
 - Страна Камня, скалы над старой гранитной каменоломней · `places/strana-kamnya-skaly-nad-staroy-granitnoy-kamenolomney` · 1 ход(ов), s21–s21
 - Страна Молнии, западные предгорья · `places/strana-molnii-zapadnye-predgorya` · 1 ход(ов), s25–s25
