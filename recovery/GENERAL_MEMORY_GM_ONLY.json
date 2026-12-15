@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.040",
+  "cursor": "s45.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -987,17 +987,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.040",
-          "state": "Признался отцу, что боялся его потерять; хочет лично рассказать Шики о спасении. На правой ладони новая тёмная ромбовидная отметина."
+          "seen": "s45.text.041",
+          "state": "Спросил о метаморфозе и возможности пациентов ходить, поставил воду возле Шики."
         },
         {
-          "state": "Признался отцу, что боялся его потерять; хочет лично рассказать Шики о спасении. На правой ладони новая тёмная ромбовидная отметина."
+          "state": "Спросил о метаморфозе и возможности пациентов ходить, поставил воду возле Шики."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s45.text.040"
+        "s45.text.041"
       ]
     },
     "captain_x": {
@@ -2795,27 +2795,6 @@
       ],
       "sources": [
         "s44.text.052"
-      ]
-    },
-    "fuchi_expedition_receipt_1305_09_13": {
-      "aliases": [
-        "fuchi expedition receipt 1305 09 13",
-        "Поступление за спасение геологов"
-      ],
-      "facts": [],
-      "id": "fuchi_expedition_receipt_1305_09_13",
-      "kind": "item",
-      "label": "Поступление за спасение геологов",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Казначейство Футигакурэ",
-          "since": "s44.text.041"
-        }
-      ],
-      "sources": [
-        "s44.text.041"
       ]
     },
     "fuchi_izumiya_receipt": {
@@ -5519,7 +5498,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 489,
+      "mention_count": 490,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5527,13 +5506,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-13T21:10:30",
-          "excerpt": "#ставлю метку хирайшина в пещере и за Итачи с Кисамэ и обратно# **Среда, 13 сентября 1305 года · 21:10** *Страна Земли — Футигакурэ.* Шики приложил ладонь к каменной стене возле выхода из штольни. На серой породе про",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.076"
         },
         {
           "at": "0028-09-13T21:42:00",
@@ -5548,6 +5520,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.017"
+        },
+        {
+          "at": "0028-09-15T23:59:00",
+          "excerpt": "когда вы лечили людей? Саске закрыл книгу, оставив между страницами указательный палец. — Я видел, как он лечил Итачи. Боруто повернулся к нему. Наруто тоже взглянул на Саске. — Давно, — *продолжил Саске.* — Ещё до твоего рождения. Итачи потом долго восстанавл",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.041"
         }
       ],
       "projections": [
@@ -10790,17 +10769,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.040",
-          "state": "Поговорил с сыном об их страхе во время похищения; предложил Шики взаимно звать друг друга."
+          "seen": "s45.text.041",
+          "state": "Уточнил возможность пить и налил воду Шики."
         },
         {
-          "state": "Поговорил с сыном об их страхе во время похищения; предложил Шики взаимно звать друг друга."
+          "state": "Уточнил возможность пить и налил воду Шики."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s45.text.040"
+        "s45.text.041"
       ]
     },
     "neji": {
@@ -13205,10 +13184,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.040",
+        "s45.text.041",
         "s45.text.037",
         "s45.text.038",
-        "s45.text.039"
+        "s45.text.039",
+        "s45.text.040"
       ]
     },
     "place:11014cbdb7475554": {
@@ -38835,17 +38815,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.040",
-          "state": "Провела поддерживающую терапию и наблюдение, отмечает улучшение показателей, намерена сообщить Карин."
+          "seen": "s45.text.041",
+          "state": "Сообщила результаты осмотра, хочет выяснить характер метаморфозы; связалась с Карин."
         },
         {
-          "state": "Провела поддерживающую терапию и наблюдение, отмечает улучшение показателей, намерена сообщить Карин."
+          "state": "Сообщила результаты осмотра, хочет выяснить характер метаморфозы; связалась с Карин."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s45.text.040"
+        "s45.text.041"
       ]
     },
     "sarada": {
@@ -39012,17 +38992,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.040",
-          "state": "Остался в палате, первым заметил пробуждение Шики и позвал Сакуру."
+          "seen": "s45.text.041",
+          "state": "Вспомнил прежнее лечение Итачи и восстановление брата."
         },
         {
-          "state": "Остался в палате, первым заметил пробуждение Шики и позвал Сакуру."
+          "state": "Вспомнил прежнее лечение Итачи и восстановление брата."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s45.text.040"
+        "s45.text.041"
       ]
     },
     "sayu": {
@@ -43819,13 +43799,6 @@
       "type": "held_by"
     },
     {
-      "from": "fuchi_expedition_receipt_1305_09_13",
-      "source": "s44.text.041",
-      "status": "projected",
-      "to": "Казначейство Футигакурэ",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_hiraishin_earth_mill_door",
       "source": "s44.text.051",
       "status": "projected",
@@ -43911,5 +43884,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4526
+  "source_turns_indexed": 4527
 }
