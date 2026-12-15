@@ -11,8 +11,7 @@
   весть появляется в ``NEXT.news_offer``. Проверь последующие события и канал
   Шики. Доставка подтверждается ``d.news_delivered``. За ``HOLD`` ходов предложение
   может уйти в очередь до следующего подходящего момента;
-* **темп**: сцена дольше ``LONG`` ходов даёт ведущему повод проверить, есть ли
-  у разговора или действия новая ставка;
+* Длина сцены учитывается только для диагностики, не управляет темпом.
 * **PACE.json** — числа для разбора ведения: по ним, а не по самоощущению.
 """
 from __future__ import annotations
@@ -315,8 +314,7 @@ def step(hot, applied):
     since = _parse(state.get("last_at"))
     quiet = now - int(state.get("last") or now) >= PULSE and (
         not since or not at or (at - since).total_seconds() >= PULSE_HOURS * 3600)
-    long = int(state.get("scene_turns") or 0) >= LONG and now - int(state.get("nudged") or -10**6) >= LONG
-    if state.get("current") or not (jump or quiet or long or day or rotated):
+    if state.get("current") or not (jump or quiet or day or rotated):
         return _view(state)
     candidates = pending(hot)
     if candidates:
@@ -324,7 +322,7 @@ def step(hot, applied):
         state["current"] = {"text": _text(event, hot)[:400], "markers": _markers(event, hot), "set": now,
                             "set_at": cursor.get("at"),
                             "npc": event.get("npc"), "plan": event.get("plan"), "at": event.get("at"),
-                            "why": "скачок времени" if jump else "долгая сцена" if long else
+                            "why": "скачок времени" if jump else
                                    "новые сутки" if day else "давно без вестей"}
         if strict:
             event.setdefault("id", event_id(event))
@@ -332,8 +330,6 @@ def step(hot, applied):
         event["news"] = "offered"
         state["offered"] += 1
         state["last"], state["last_at"] = now, cursor.get("at")
-        if long:
-            state["nudged"] = now
         return _view(state)
     if strict:
         deferred = state.get("deferred") or {}
@@ -350,14 +346,6 @@ def step(hot, applied):
                     event["news"] = "offered"
             state["last"], state["last_at"] = now, cursor.get("at")
             return _view(state)
-    if long:
-        state["nudged"] = now
-        return {"must": (f"Сцена идёт {state['scene_turns']} ходов. Понятое сожми до результата и цены; "
-                         "мир войдёт, только если есть причина и доступный канал. Не решай за Шики; "
-                         "игрок волен продолжить." if strict else
-                         f"Сцена идёт {state['scene_turns']} ходов. Понятое игроком сожми до результата и цены "
-                         "одним ходом; пусть мир войдёт в сцену сам — чужой человек, весть, помеха или наступивший "
-                         "срок, — не решая за Шики; игрок волен продолжить.")}
     return _view(state)
 
 
@@ -388,7 +376,6 @@ def _view(state):
     current = state.get("current")
     if not current:
         return None
-    long = state.get("scene_turns", 0) >= LONG
     if current.get("id"):
         return {"id": current["id"], "must": "Весть " + current["id"] + " — " + current["text"] +
                 " Это исход на указанную дату. Перед передачей сверь последующие события и доступный Шики канал. " +
@@ -397,7 +384,7 @@ def _view(state):
     return {"must": (f"Весть мира — {current['text']} Доведи до Шики в ближайшие {HOLD} хода одним видимым фактом "
                      f"(кто пришёл, что пропало, кто ранен, что говорят), {CHANNEL}. Не сочиняй новую интригу и не "
                      "объявляй «новость»: Шики слышит часть, с искажением, и сам решает, что делать."
-                     + (f" Сцена идёт {state['scene_turns']} ходов — повод." if long else "")),
+),
             "why": current.get("why")}
 
 
