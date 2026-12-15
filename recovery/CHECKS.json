@@ -1,12 +1,17 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s46.text.031",
+ "cursor": "s46.text.032",
  "fold_errors": [],
  "checks": [
   {
    "turn": "s46.text.030",
    "kind": "player",
    "text": "реплика игрока вошла в сцену на 25%: слова Шики переносятся в прозу полностью и в заданном порядке"
+  },
+  {
+   "turn": "s46.text.032",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты recovery/cast/itachi.json, archive/session-044-turns.jsonl: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.031",
+  "cursor": "s46.text.032",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -971,22 +971,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s46.text.031:0": {
-      "aliases": [
-        "canon:s46.text.031:0",
-        "s46.text.031: по сообщению Итачи, к 08:58 16.09.1305 он и Кисамэ доставили Исиду и четырёх спутников в Футигакурэ без происшествий; гражданские 11 семей (34 человека, предварительн"
-      ],
-      "facts": [],
-      "id": "canon:s46.text.031:0",
-      "kind": "canon",
-      "label": "s46.text.031: по сообщению Итачи, к 08:58 16.09.1305 он и Кисамэ доставили Исиду и четырёх спутников в Футигакурэ без происшествий; гражданские 11 семей (34 человека, предварительн",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s46.text.031"
       ]
     },
     "captain_x": {
@@ -5289,8 +5273,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ishida.json",
-        "s46.text.031"
+        "recovery/cast/ishida.json"
       ]
     },
     "itachi": {
@@ -5373,7 +5356,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 493,
+      "mention_count": 494,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5381,13 +5364,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T00:06:00",
-          "excerpt": "Планирую так и поступить. Не знаю вспомни Итачи, вот в таком состоянии я отключался и услышал монету, а потом, когда очнулся, не смог прислушаться к ..#пауза# наверно кто-то назвал бы это благоразумием. В общем #пацза# я н",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.043"
         },
         {
           "at": "0028-09-16T08:54:00",
@@ -5402,19 +5378,30 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.031"
+        },
+        {
+          "at": "0028-09-16T09:19:00",
+          "excerpt": "казал Шики; при упоминании Хошигаки его голос потеплел.* — Хорошо. Я передам ему. — Да я и сам слышу, Итачи-сан, — *донёсся из коммуникатора низкий голос Кисамэ.* — Шики, у тебя там чай есть? Итачи негромко рассмеялся. — Скоро будем. Связь прервалась. Вновь ст",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.032"
         }
       ],
       "projections": [
         {
-          "seen": "s46.text.031",
-          "state": "Прибыл в Футигакурэ с Кисамэ и пятью обвиняемыми; передаёт местной охране, намерен согласовать режим содержания с Шики."
+          "seen": "s46.text.032",
+          "state": "В кабинете Шики; принёс документы передачи, подтвердил готовность стать официальным советником, спрашивает о полномочиях. Назначение ещё не оформлено."
+        },
+        {
+          "state": "В кабинете Шики; принёс документы передачи, подтвердил готовность стать официальным советником, спрашивает о полномочиях. Назначение ещё не оформлено."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s46.text.031"
+        "recovery/HOT.json",
+        "s46.text.032"
       ]
     },
     "itachi_puppet": {
@@ -7539,13 +7526,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.031",
-          "state": "Вернулся в Футигакурэ с Итачи, помогает при передаче обвиняемых."
+          "seen": "s46.text.032",
+          "state": "В кабинете Шики вместе с Итачи, Самэхада оставлена за дверью; считает необходимой охрану обвиняемых без обращения с ними как с беглецами."
+        },
+        {
+          "state": "В кабинете Шики вместе с Итачи, Самэхада оставлена за дверью; считает необходимой охрану обвиняемых без обращения с ними как с беглецами."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "s46.text.031"
+        "recovery/HOT.json",
+        "s46.text.032"
       ]
     },
     "konan": {
@@ -14025,13 +14016,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.031",
+        "s46.text.032",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
         "s46.text.028",
         "s46.text.029",
-        "s46.text.030"
+        "s46.text.030",
+        "s46.text.031"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -43759,5 +43751,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4560
+  "source_turns_indexed": 4561
 }
