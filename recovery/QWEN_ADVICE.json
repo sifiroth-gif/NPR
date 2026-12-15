@@ -1,64 +1,64 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.012",
-  "anchor": "s45.text.012",
+  "checkpoint": "s45.text.013",
+  "anchor": "s45.text.013",
   "source_hashes": {
+    "s45.text.013": "f6f8b6c90e61a9b550b635693fe89405fb5cd2bd42ff11c6d166e6bc833343cc",
     "s45.text.012": "862ac488889db1a03c16d1e72104faeab0177edc6f8efc7c348ddb3629e54631",
-    "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f",
     "s44.text.084": "b5cdb1c86409dee92bd1ce5124047cc21d9881fe7a313dd2e51dfabb364a694a",
     "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a",
-    "s45.text.009": "655cbfdaa5d689b05ad4138123850c8afbf648dfce67d51f351d0c3fd02df07c"
+    "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f"
   },
   "ranges": {
-    "s45.text.012": [
-      4153,
-      4682
+    "s45.text.013": [
+      4673,
+      5189
     ],
-    "s45.text.011": [
-      1544,
-      2063
+    "s45.text.012": [
+      1501,
+      2009
     ],
     "s44.text.084": [
-      1279,
-      1728
+      3454,
+      3874
     ],
     "s45.text.010": [
       2051,
       2588
     ],
-    "s45.text.009": [
-      2022,
-      2466
+    "s45.text.011": [
+      1544,
+      2063
     ]
   },
   "selection": {
+    "s45.text.013": "recent",
     "s45.text.012": "recent",
-    "s45.text.011": "recent",
     "s44.text.084": "route",
     "s45.text.010": "e5",
-    "s45.text.009": "e5"
+    "s45.text.011": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.012",
-    "request_sha256": "074c163b66be6740e57f0c87cd5cbbe9f476480bf833f2421ee5e0a3d5a29aa9",
+    "cursor": "s45.text.013",
+    "request_sha256": "42c0ae6f2c573568363c52e6ce1596e71331b8c5780fedf4f3be51ca34e10d0c",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s45.text.012",
-        "quote": "Поражение было распределённым. Некоторые нервные пути сохранялись, другие выглядели существенно повреждёнными."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.011",
-        "quote": "— Когда приедут люди из деревни, я хочу, чтобы у меня была копия. Свою историю я имею право прочитать?"
+        "kind": "followup",
+        "source": "s45.text.013",
+        "quote": "— Доктор, — *позвала Нао.*\n\nНа её тумбочке стоял нетронутый стакан воды. Она смотрела на раскрытую перед Шики историю болезни.\n\n— Нашли?"
       },
       {
         "kind": "npc",
         "source": "s45.text.010",
         "quote": "— Вы ведь со мной так не будете? — *спросила она тихо.*"
+      },
+      {
+        "kind": "change",
+        "source": "s45.text.011",
+        "quote": "— Когда приедут люди из деревни, я хочу, чтобы у меня была копия. Свою историю я имею право прочитать?"
       }
     ]
   }
