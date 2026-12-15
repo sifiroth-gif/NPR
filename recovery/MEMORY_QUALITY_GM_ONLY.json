@@ -3,13 +3,14 @@
     "fuchi_treasurer",
     "place:1a00fdf80a8cec6b"
   ],
-  "cursor": "s46.text.028",
+  "cursor": "s46.text.029",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1008,
-  "index_entities": 1672,
-  "index_source_records": 4557,
-  "indexed_cursor": "s46.text.028",
+  "focus_bytes": 1043,
+  "index_entities": 1673,
+  "index_source_records": 4558,
+  "indexed_cursor": "s46.text.029",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 46,
     "npc": 421,
@@ -22,6 +23,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s46.text.029:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -468,9 +475,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

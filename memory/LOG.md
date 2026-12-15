@@ -2,7 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s46.text.028: Глава казначейства Футигакурэ (`npc/fuchi_treasurer`)
+- s46.text.029: Сугияма Масато (`npc/fuchi_treasurer`), поправки игрока: 1
+- s46.text.028: Сугияма Масато (`npc/fuchi_treasurer`)
 - s46.text.027: riku (`npc/riku`), Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `shiki_carried_gear_s35`
 - s46.text.026: Мугами Карин (`npc/karin`), riku (`npc/riku`)
 - s46.text.025: Мугами Карин (`npc/karin`), поправки игрока: 1
@@ -60,4 +61,3 @@
 - s45.text.015: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), линия `shige_archive`
 - s45.text.014: Тору (`npc/shige_patient_toru`), линия `shige_archive`
 - s45.text.013: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), Кэнто (`npc/sekiguchi_kento`), линия `shige_archive`
-- s45.text.012: Тору (`npc/shige_patient_toru`), Кэнто (`npc/sekiguchi_kento`)

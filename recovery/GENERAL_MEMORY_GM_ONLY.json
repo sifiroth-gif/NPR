@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.028",
+  "cursor": "s46.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -971,6 +971,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s46.text.029:0": {
+      "aliases": [
+        "canon:s46.text.029:0",
+        "s46.text.029: ранее безымянный распорядитель финансов Футигакурэ из s44.text.027–030 — Сугияма Масато, глава казначейства; Шики знает его имя. Не Хаяма."
+      ],
+      "facts": [],
+      "id": "canon:s46.text.029:0",
+      "kind": "canon",
+      "label": "s46.text.029: ранее безымянный распорядитель финансов Футигакурэ из s44.text.027–030 — Сугияма Масато, глава казначейства; Шики знает его имя. Не Хаяма.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s46.text.029"
       ]
     },
     "captain_x": {
@@ -2844,29 +2860,38 @@
     "fuchi_treasurer": {
       "aliases": [
         "fuchi treasurer",
-        "Глава казначейства Футигакурэ"
+        "Сугияма Масато"
       ],
       "facts": [],
       "id": "fuchi_treasurer",
       "kind": "npc",
-      "label": "Глава казначейства Футигакурэ",
-      "mention_count": 0,
-      "mentions": [],
+      "label": "Сугияма Масато",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-16T08:22:00",
+          "excerpt": "Если вы утверждаете предложенный размер, я сегодня же подготовлю платёжное поручение. **Ход Шики.** Глава казначейства Сугияма Масато подтвердил 194,75 млн рё по шести контрактам, предложил резерв 17 млн и два годовых оклада семье Мориты. Ждёт утверждения выпл",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.029"
+        }
+      ],
       "projections": [
         {
-          "role": "Руководитель местного казначейства; личное имя пока не установлено, не Хаяма.",
-          "seen": "s46.text.028",
-          "state": "Прибыл по вызову Шики с текущей ведомостью, ожидает вопросов."
+          "role": "Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не посредник Хаяма.",
+          "seen": "s46.text.029",
+          "state": "Подтвердил поступления 194,75 млн, предложил прежние резерв и пособие. Ждёт решения Шики.",
+          "voice": "Обстоятельный, сдержанно ироничный, говорит конкретно; отделяет поступления от прогнозов и обязательств, спорит по делу."
         },
         {
-          "role": "Руководитель местного казначейства; личное имя пока не установлено, не Хаяма.",
-          "state": "Прибыл по вызову Шики с текущей ведомостью, ожидает вопросов."
+          "role": "Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не посредник Хаяма.",
+          "state": "Подтвердил поступления 194,75 млн, предложил прежние резерв и пособие. Ждёт решения Шики."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_treasurer.json",
         "recovery/HOT.json",
-        "s46.text.028"
+        "s46.text.029"
       ]
     },
     "fuchikage_haori": {
@@ -5485,7 +5510,7 @@
       "id": "izumiya_seigo",
       "kind": "npc",
       "label": "Идзумия Сэйго",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0028-09-13T10:52:00",
@@ -5507,6 +5532,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.082"
+        },
+        {
+          "at": "0028-09-16T08:22:00",
+          "excerpt": "ждение работников | 32 300 000 | | Кадзама Рёдзо | 39 900 000 | | Медицинский контракт Аоки | 15 200 000 | | Идзумия Сэйго | 25 650 000 | | Сэкигути Нобухиро | 60 800 000 | | **Всего** | **194 750 000** | — Сумма уже в распоряжении казначейства. Отдельно от об",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.029"
         }
       ],
       "projections": [
@@ -13976,10 +14008,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.028",
+        "s46.text.029",
         "s46.text.018",
         "s46.text.019",
-        "s46.text.027"
+        "s46.text.027",
+        "s46.text.028"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -39254,7 +39287,7 @@
       "id": "sekiguchi_nobuhiro",
       "kind": "npc",
       "label": "Сэкигути Нобухиро",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-14T08:03:00",
@@ -39262,6 +39295,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.084"
+        },
+        {
+          "at": "0028-09-16T08:22:00",
+          "excerpt": "| | Кадзама Рёдзо | 39 900 000 | | Медицинский контракт Аоки | 15 200 000 | | Идзумия Сэйго | 25 650 000 | | Сэкигути Нобухиро | 60 800 000 | | **Всего** | **194 750 000** | — Сумма уже в распоряжении казначейства. Отдельно от обычных доходов деревни. Вознагра",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.029"
         }
       ],
       "projections": [
@@ -43700,5 +43740,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4557
+  "source_turns_indexed": 4558
 }
