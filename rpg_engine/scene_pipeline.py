@@ -221,7 +221,7 @@ def run_pipeline(bundle, ask, *, bridge=_bridge, inspect=None):
         keeper_system += ("\nНовый coverage — исключительно semantic-v1: mode, "
                           "review {faithful:true,character_consistent:true,reason}, units: "
                           "{source,evidence,meaning,kind (для немаркированного действия),"
-                          "outcome (done/attempt для действия)}. Каждый игровой смысловой "
+                          "outcome (done/attempt/interrupted/reconsidered для каждой единицы)}. Каждый игровой смысловой "
                           "блок в исходном порядке, исключи OOC и команды темпа. "
                           "Цитируй целую реплику с явным именем Шики. Не создавай literary.")
     report = json.loads(ask("keeper", keeper_system,
