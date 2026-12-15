@@ -214,7 +214,7 @@ def active(state_dir, hot):
             _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
             literary_migrated = True
         if not pacing_migrated and authorial._pair(event.get("turn")) >= authorial.PACING_START:
-            _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE)
+            _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE + " / " + authorial.SHARED_SOURCE)
             pacing_migrated = True
         kind = event["op"]
         if kind in ("revoke", "replace"):
@@ -228,7 +228,7 @@ def active(state_dir, hot):
     if not literary_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.LITERARY_CURSOR:
         _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
     if not pacing_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.PACING_CURSOR:
-        _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE)
+        _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE + " / " + authorial.SHARED_SOURCE)
     return list(rows.values())
 
 
