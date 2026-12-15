@@ -9,7 +9,7 @@ permissions:
   contents: write
 jobs:
   advice:
-    # Skipped per-turn workflow runs must not cancel an active checkpoint job.
+    # Keep one running job and the latest pending job; never cancel an active inference.
     concurrency:
       group: npr-qwen-advisory-only
       cancel-in-progress: false
@@ -17,12 +17,7 @@ jobs:
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       github.event.workflow_run.conclusion == 'success' &&
-      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s') &&
-      (endsWith(github.event.workflow_run.head_commit.message, '20') ||
-       endsWith(github.event.workflow_run.head_commit.message, '40') ||
-       endsWith(github.event.workflow_run.head_commit.message, '60') ||
-       endsWith(github.event.workflow_run.head_commit.message, '80') ||
-       endsWith(github.event.workflow_run.head_commit.message, '00'))
+      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
