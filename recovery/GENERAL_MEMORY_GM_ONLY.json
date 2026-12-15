@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.059",
+  "cursor": "s44.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -898,22 +898,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s44.text.059:0": {
-      "aliases": [
-        "canon:s44.text.059:0",
-        "s44.059: Футигакурэ основана 19.08.1305, ей меньше месяца. Осведомлённость о деревне, титуле Сэнкагэ и внешности Шики неоднородна; рядовые шиноби и жители других стран не обязаны у"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.059:0",
-      "kind": "canon",
-      "label": "s44.059: Футигакурэ основана 19.08.1305, ей меньше месяца. Осведомлённость о деревне, титуле Сэнкагэ и внешности Шики неоднородна; рядовые шиноби и жители других стран не обязаны у",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.059"
       ]
     },
     "captain_x": {
@@ -5604,7 +5588,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5612,13 +5596,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0023-04-05T06:25:23",
-          "excerpt": "каждого из них уходили сквозь пол и стены. Сидзима подозвал мужчину, принёсшего воду. **Тигири Сидзима:** — Дзиро, собери ходячих. Западную галерею придётся оставить. Теперь стражи знают, где мост. Дзиро молча кивнул и скрылся за поворотом. Сидзима поднял с по",
-          "source": "archive/session-036-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s36.text.009"
         },
         {
           "at": "0023-04-05T06:29:23",
@@ -5633,6 +5610,13 @@
           "source": "archive/session-036-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s36.text.011"
+        },
+        {
+          "at": "0028-09-13T18:04:20",
+          "excerpt": "ластине протектора. — Это ещё какая деревня? Он подался в сторону, чтобы видеть проход за спиной Шики. — Дзиро, убери нож. Здесь свод держится на честном слове. Рабочий, стоявший ближе к вагонетке, с надеждой посмотрел на Стекольщика. — Нам наверх можно? — До ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.060"
         }
       ],
       "projections": [
@@ -15695,6 +15679,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.060",
         "s44.text.059"
       ]
     },
@@ -39019,7 +39004,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.059"
+          "seen": "s44.text.060"
         }
       ],
       "sources": [
@@ -43258,5 +43243,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4454
+  "source_turns_indexed": 4455
 }

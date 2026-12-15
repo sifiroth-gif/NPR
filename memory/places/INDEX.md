@@ -256,6 +256,7 @@
 - Страна Рек, горная долина неподалёку от убежища Шики · `places/strana-rek-gornaya-dolina-nepodaleku-ot-ubezhishcha-shiki` · 3 ход(ов), s20–s20
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
+- Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 3 ход(ов), s44–s44
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
 - Внутреннее пространство Наруто, внутри клетки Курамы · `places/vnutrennee-prostranstvo-naruto-vnutri-kletki-kuramy` · 3 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
@@ -343,7 +344,6 @@
 - Страна Травы, заброшенный сушильный двор возле подпольных складов · `places/strana-travy-zabroshennyy-sushilnyy-dvor-vozle-podpolnykh-sk` · 2 ход(ов), s12–s12
 - Страна Ветра, безлюдная дорога у старого водосборника · `places/strana-vetra-bezlyudnaya-doroga-u-starogo-vodosbornika` · 2 ход(ов), s09–s09
 - Страна Ветра, медицинский пункт поисковой станции · `places/strana-vetra-meditsinskiy-punkt-poiskovoy-stantsii` · 2 ход(ов), s44–s44
-- Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 2 ход(ов), s44–s44
 - Страна Земли, старый обогатительный корпус у рудника · `places/strana-zemli-staryy-obogatitelnyy-korpus-u-rudnika` · 2 ход(ов), s44–s44
 - Страна Железа, главный вход в здание Совета пяти Кагэ · `places/strana-zheleza-glavnyy-vkhod-v-zdanie-soveta-pyati-kage` · 2 ход(ов), s41–s41
 - Страна Железа, северная сторожевая башня · `places/strana-zheleza-severnaya-storozhevaya-bashnya` · 2 ход(ов), s25–s25
