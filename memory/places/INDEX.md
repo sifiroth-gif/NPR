@@ -307,6 +307,7 @@
 - Кусагакуре, западное медицинское отделение · `places/kusagakure-zapadnoe-meditsinskoe-otdelenie` · 2 ход(ов), s11–s11
 - Мьёбоку, дом Фукасаку и Симы · `places/meboku-dom-fukasaku-i-simy` · 2 ход(ов), s16–s16
 - Мьёбокудзан, тренировочная площадка · `places/mebokudzan-trenirovochnaya-ploshchadka` · 2 ход(ов), s22–s22
+- Остров Сигэ, вход санитарной станции · `places/ostrov-sige-vkhod-sanitarnoy-stantsii` · 2 ход(ов), s44–s44
 - Рьючидо, Галерея переменчивого камня · `places/ryuchido-galereya-peremenchivogo-kamnya` · 2 ход(ов), s10–s10
 - Рьючидо, вход во внутренние галереи · `places/ryuchido-vkhod-vo-vnutrennie-galerei` · 2 ход(ов), s41–s41
 - Рьючидо, внешние врата · `places/ryuchido-vneshnie-vrata` · 2 ход(ов), s10–s10
@@ -462,7 +463,6 @@
 - Медицинский учебный кабинет · `places/meditsinskiy-uchebnyy-kabinet` · 1 ход(ов), s01–s01
 - Неизвестное подземное сооружение, Диагностический шлюз Седьмой палаты · `places/neizvestnoe-podzemnoe-sooruzhenie-diagnosticheskiy-shlyuz-se` · 1 ход(ов), s03–s03
 - Неизвестное подземное сооружение, Внешний приёмный предел · `places/neizvestnoe-podzemnoe-sooruzhenie-vneshniy-priemnyy-predel` · 1 ход(ов), s03–s03
-- Остров Сигэ, вход санитарной станции · `places/ostrov-sige-vkhod-sanitarnoy-stantsii` · 1 ход(ов), s44–s44
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08
 - Передовой пост Сунагакуре, сухая долина на дороге к Стране Ветра · `places/peredovoy-post-sunagakure-sukhaya-dolina-na-doroge-k-strane-` · 1 ход(ов), s11–s11
 - Полевой штаб дивизии Какаши · `places/polevoy-shtab-divizii-kakashi` · 1 ход(ов), s28–s28

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.088",
+  "cursor": "s44.text.089",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -30043,6 +30043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.089",
         "s44.text.088"
       ]
     },
@@ -39162,7 +39163,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39170,6 +39171,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
+        },
+        {
+          "at": "0028-09-14T08:08:34",
+          "excerpt": "вдоль кафельного пола пробежали тонкие полосы голубой чакры. Формулы на косяках отозвались ровным свечением. — Кэнто! Оставайся внизу! Открытая дверь медленно качнулась от морского ветра. Сэкигути стоял в трёх метрах за порогом. Шики видел начало формирования ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.089"
         }
       ],
       "projections": [
@@ -39180,8 +39188,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json",
-        "s44.text.088"
+        "recovery/cast/sekiguchi_kento.json"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39207,18 +39214,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.088",
-          "state": "За входной дверью, видит лицо Шики, спрашивает принадлежность; удерживает незавершённую формулу. Назвал двух людей больными."
+          "seen": "s44.text.089",
+          "state": "Открыл дверь под кратким гендзюцу, сбросил воздействие, отступил, активирует защитную формулу."
         },
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "state": "За входной дверью, видит лицо Шики, спрашивает принадлежность; удерживает незавершённую формулу. Назвал двух людей больными."
+          "state": "Открыл дверь под кратким гендзюцу, сбросил воздействие, отступил, активирует защитную формулу."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
         "recovery/HOT.json",
-        "s44.text.088"
+        "s44.text.089"
       ]
     },
     "senior_orderly": {
@@ -39538,7 +39545,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.088"
+          "seen": "s44.text.089"
         }
       ],
       "sources": [
@@ -43665,5 +43672,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4483
+  "source_turns_indexed": 4484
 }
