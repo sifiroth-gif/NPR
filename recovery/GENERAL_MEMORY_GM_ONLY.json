@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.011",
+  "cursor": "s45.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -31235,7 +31235,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.011",
+        "s45.text.012",
         "s45.text.002",
         "s45.text.004",
         "s45.text.005",
@@ -31243,7 +31243,8 @@
         "s45.text.007",
         "s45.text.008",
         "s45.text.009",
-        "s45.text.010"
+        "s45.text.010",
+        "s45.text.011"
       ]
     },
     "place:ca1e7427bdcc8022": {
@@ -39161,7 +39162,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39169,13 +39170,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:19:00",
-          "excerpt": "вдруг задержал взгляд на лице Шики. Несколько секунд он изучал его с таким пристальным вниманием, что Кэнто, стоявший сбоку от кушетки, тоже невольно посмотрел на незнакомца. — Мугами?.. Старик произнёс фамилию с вопросительной интонацией. Склонил голову набок",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.009"
         },
         {
           "at": "0028-09-14T08:20:00",
@@ -39190,30 +39184,36 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.011"
+        },
+        {
+          "at": "0028-09-14T08:25:30",
+          "excerpt": "ью. Тору проследил за его взглядом. — Штаны раньше одинаково сидели, — *сказал он и попробовал улыбнуться.* — Кэнто теперь тесёмки пришивает, чтобы с меня всё это не сваливалось. У кушетки молодой человек снова смочил полотенце. Нобухиро приоткрыл глаза, услыш",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.012"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.011",
-          "state": "Помог Сэкигути холодным компрессом; не уверен в разрешении взять историю Нао."
+          "seen": "s45.text.012",
+          "state": "Продолжает ухаживать за Сэкигути, остаётся возле кушетки."
         },
         {
           "role": "Молодой спутник Сэкигути",
-          "state": "Помог Сэкигути холодным компрессом; не уверен в разрешении взять историю Нао."
+          "state": "Продолжает ухаживать за Сэкигути, остаётся возле кушетки."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
         "recovery/HOT.json",
-        "s45.text.011"
+        "s45.text.012"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро",
-        "sekiguchi_nobuhiro"
+        "Сэкигути Нобухиро"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39232,7 +39232,7 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s45.text.011",
+          "seen": "s45.text.012",
           "state": "В сознании в коконе, ушиб скулы; принял холодное полотенце, допрос отложен."
         },
         {
@@ -39242,8 +39242,7 @@
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
-        "recovery/HOT.json",
-        "s45.text.011"
+        "recovery/HOT.json"
       ]
     },
     "senior_orderly": {
@@ -39444,8 +39443,7 @@
     "shige_patient_nao": {
       "aliases": [
         "shige patient nao",
-        "Нао",
-        "shige_patient_nao"
+        "Нао"
       ],
       "facts": [],
       "id": "shige_patient_nao",
@@ -39456,7 +39454,7 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.011",
+          "seen": "s45.text.012",
           "state": "Согласие на перевод не отозвала; тревожится, хочет получить копию истории болезни."
         },
         {
@@ -39466,8 +39464,7 @@
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "recovery/HOT.json",
-        "s45.text.011"
+        "recovery/HOT.json"
       ]
     },
     "shige_patient_toru": {
@@ -39480,7 +39477,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 10,
+      "mention_count": 11,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39488,13 +39485,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T08:19:00",
-          "excerpt": "ункции после повреждения этих тканей. Они связаны с её собственной чакропроводящей системой гораздо теснее, чем я рассчитывал. Тору смотрел на Сэкигути. Весь разговор он лежал молча, придерживая одеяло обеими руками. — А у меня? — *наконец спросил он.* — У мен",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.009"
         },
         {
           "at": "0028-09-14T08:20:00",
@@ -39509,23 +39499,30 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.011"
+        },
+        {
+          "at": "0028-09-14T08:25:30",
+          "excerpt": "года · 08:21–08:25** *Остров Сигэ. Санитарная станция.* — Ложитесь, — *сказал Шики.* Шики поддержал Тору под спину и помог перенести ноги на постель. Устроив его на спине, он приступил к подробному осмотру. Тору оказался тяжелее, чем можно было предположить по",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.012"
         }
       ],
       "projections": [
         {
           "role": "Пациент санитарной станции",
-          "seen": "s45.text.011",
-          "state": "Подтвердил согласие на оба метода осмотра, просит объяснить возможности восстановления; осмотр не начат."
+          "seen": "s45.text.012",
+          "state": "Преимущественно периферическое двигательное поражение нижних конечностей слева больше, с атрофией и сниженной глубокой чувствительностью; осмотр окончен, лечение не начато."
         },
         {
           "role": "Пациент санитарной станции",
-          "state": "Подтвердил согласие на оба метода осмотра, просит объяснить возможности восстановления; осмотр не начат."
+          "state": "Преимущественно периферическое двигательное поражение нижних конечностей слева больше, с атрофией и сниженной глубокой чувствительностью; осмотр окончен, лечение не начато."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_toru.json",
         "recovery/HOT.json",
-        "s45.text.011"
+        "s45.text.012"
       ]
     },
     "shikadai_s42": {
@@ -43769,5 +43766,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4497
+  "source_turns_indexed": 4498
 }
