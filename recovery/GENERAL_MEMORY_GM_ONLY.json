@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.061",
+  "cursor": "s44.text.062",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5588,7 +5588,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5596,13 +5596,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0023-04-06T20:29:23",
-          "excerpt": "ние. Повторяющиеся процедуры свёрнуты. Перенос больных закончился через двадцать минут. Сидзима передал Дзиро свои обязанности и показал, где хранятся запасы. Когда Аки попыталась пойти следом за ним, бывший капитан отдал ей своё хаори. **Тигири Сидзима:** — Н",
-          "source": "archive/session-036-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s36.text.011"
         },
         {
           "at": "0028-09-13T18:04:20",
@@ -5617,6 +5610,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.061"
+        },
+        {
+          "at": "0028-09-13T18:06:20",
+          "excerpt": "го Тумана. Шики подошёл к столу. Сидевший за ним мужчина поспешно забрал книгу расчётов, освобождая место. Дзиро проводил Шики взглядом, но не двинулся с места: Стекольщик остановил его поднятой ладонью. Шики сел на свободный стул, достал контракт и принялся в",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.062"
         }
       ],
       "projections": [
@@ -15679,9 +15679,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.061",
+        "s44.text.062",
         "s44.text.059",
-        "s44.text.060"
+        "s44.text.060",
+        "s44.text.061"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39005,7 +39006,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.061"
+          "seen": "s44.text.062"
         }
       ],
       "sources": [
@@ -43244,5 +43245,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4456
+  "source_turns_indexed": 4457
 }
