@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.065",
+  "cursor": "s44.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3343,18 +3343,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s44.text.065",
-          "state": "Повторил Цучикагэ показания и признания; ещё не решил вопрос сдачи."
+          "seen": "s44.text.066",
+          "state": "Согласен предстать перед судом, интересуется условиями содержания в Футигакурэ; не решает сдачу за остальных."
         },
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Повторил Цучикагэ показания и признания; ещё не решил вопрос сдачи."
+          "state": "Согласен предстать перед судом, интересуется условиями содержания в Футигакурэ; не решает сдачу за остальных."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
         "recovery/HOT.json",
-        "s44.text.065"
+        "s44.text.066"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -5617,7 +5617,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5625,13 +5625,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:06:20",
-          "excerpt": "го Тумана. Шики подошёл к столу. Сидевший за ним мужчина поспешно забрал книгу расчётов, освобождая место. Дзиро проводил Шики взглядом, но не двинулся с места: Стекольщик остановил его поднятой ладонью. Шики сел на свободный стул, достал контракт и принялся в",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.062"
         },
         {
           "at": "0028-09-13T18:11:00",
@@ -5646,6 +5639,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.065"
+        },
+        {
+          "at": "0028-09-13T18:20:00",
+          "excerpt": "готов взять её, когда объект контракта договороспособен. Это редкость в нашем мире, — *сказал Шики.* Дзиро сунул кунай в ножны. Металлическое кольцо на рукояти ударилось о пряжку ремня. — В Реках? — переспросил он. — Прямо с семьями? Счетовод повернулся к нему",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.066"
         }
       ],
       "projections": [
@@ -7910,7 +7910,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 49,
+      "mention_count": 50,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7918,13 +7918,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-13T12:36:00",
-          "excerpt": "сентября 1305 года · 11:50–12:36** *Страна Рек — Страна Ветра.* Шики связался с канцеляриями Гаары, Куроцучи и Тёдзюро, предупредив о предстоящей работе на территории их стран. Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.040"
         },
         {
           "at": "0028-09-13T18:12:30",
@@ -7939,19 +7932,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.065"
+        },
+        {
+          "at": "0028-09-13T18:20:00",
+          "excerpt": "учикагэ, если меня здесь будут судить… — Тебя будут судить за то, что ты сделал, Гэнъити! — *резко оборвала его Куроцучи.* — И я уже сказала, что Накано тебя не получит. Ты мне настолько не веришь? Исида открыл рот, но ответил не сразу. — Я ведь вам раньше не ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.066"
         }
       ],
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s44.text.065",
+          "seen": "s44.text.066",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         }
       ],
       "sources": [
         "recovery/cast/kurotsuchi.json",
-        "s44.text.065"
+        "s44.text.066"
       ]
     },
     "kusa_border_officer": {
@@ -15709,13 +15709,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.065",
+        "s44.text.066",
         "s44.text.059",
         "s44.text.060",
         "s44.text.061",
         "s44.text.062",
         "s44.text.063",
-        "s44.text.064"
+        "s44.text.064",
+        "s44.text.065"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39039,7 +39040,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.065"
+          "seen": "s44.text.066"
         }
       ],
       "sources": [
@@ -43278,5 +43279,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4460
+  "source_turns_indexed": 4461
 }
