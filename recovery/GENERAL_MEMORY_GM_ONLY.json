@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.015",
+  "cursor": "s45.text.016",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7575,7 +7575,8 @@
     "kirigakure_med_kawase_midori": {
       "aliases": [
         "kirigakure med kawase midori",
-        "Кавасэ Мидори"
+        "Кавасэ Мидори",
+        "kirigakure_med_kawase_midori"
       ],
       "facts": [],
       "id": "kirigakure_med_kawase_midori",
@@ -7593,17 +7594,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.015",
-          "state": "Остаётся с больными; запросила группу для образцов, поручила проверку операционной. Уточняет признаки ожидаемых изменений Шики и порядок помощи."
+          "seen": "s45.text.016",
+          "state": "Подготовила мониторинг, две кушетки; запросила сменного врача; остаётся у Нао."
         },
         {
-          "state": "Остаётся с больными; запросила группу для образцов, поручила проверку операционной. Уточняет признаки ожидаемых изменений Шики и порядок помощи."
+          "state": "Подготовила мониторинг, две кушетки; запросила сменного врача; остаётся у Нао."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.015"
+        "s45.text.016"
       ]
     },
     "kisame": {
@@ -13501,6 +13502,24 @@
       "projections": [],
       "sources": [
         "s22.text.118"
+      ]
+    },
+    "place:14ac64bfa1114695": {
+      "aliases": [
+        "place:14ac64bfa1114695",
+        "Остров Сигэ, процедурная санитарной станции",
+        "Остров Сигэ",
+        "процедурная санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:14ac64bfa1114695",
+      "kind": "place",
+      "label": "Остров Сигэ, процедурная санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s45.text.016"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -31269,7 +31288,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.015",
         "s45.text.002",
         "s45.text.004",
         "s45.text.005",
@@ -31281,7 +31299,8 @@
         "s45.text.011",
         "s45.text.012",
         "s45.text.013",
-        "s45.text.014"
+        "s45.text.014",
+        "s45.text.015"
       ]
     },
     "place:ca1e7427bdcc8022": {
@@ -39192,13 +39211,14 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто"
+        "Кэнто",
+        "sekiguchi_kento"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39206,13 +39226,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:39:00",
-          "excerpt": "сли бы знала, ради чего. Вот это «есть вероятность» меня пугает гораздо больше. В течение нескольких минут Кэнто занимался больными. Он поправил съехавшую простыню под ногами Тору, принёс Нао свежей воды. Когда он нагнулся над её тумбочкой, она придержала его ",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.013"
         },
         {
           "at": "0028-09-14T08:48:00",
@@ -39227,29 +39240,31 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.015"
+        },
+        {
+          "at": "0028-09-14T08:58:00",
+          "excerpt": "станция.* — Кому распорядитесь? — *спросил Шики.* Шики усмехнулся. Кавасэ приподняла брови. — Сато и Кэнто. У меня всего два помощника, но пока справляемся. — Мне не нужно оборудование. Так уж вышло, что я отчасти божество. Операцию я буду делать, обращаясь к ",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.016"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.015",
-          "state": "Помог открыть архив, принёс истории и журнал; рядом с больными."
-        },
-        {
-          "role": "Молодой спутник Сэкигути",
-          "state": "Помог открыть архив, принёс истории и журнал; рядом с больными."
+          "seen": "s45.text.016",
+          "state": "Помог подготовить процедурную; вернулся к Тору."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
-        "recovery/HOT.json"
+        "s45.text.016"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро",
-        "sekiguchi_nobuhiro"
+        "Сэкигути Нобухиро"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39273,8 +39288,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_nobuhiro.json",
-        "s45.text.015"
+        "recovery/cast/sekiguchi_nobuhiro.json"
       ]
     },
     "senior_orderly": {
@@ -39487,31 +39501,30 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.015",
-          "state": "Согласна остаться и на лечение Шики, просит предупредить перед началом; боится боли и повторения прежнего опыта."
+          "seen": "s45.text.016",
+          "state": "На процедурной кушетке с мониторингом; подтвердила готовность, просит предупредить о начале и держать за руку."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "Согласна остаться и на лечение Шики, просит предупредить перед началом; боится боли и повторения прежнего опыта."
+          "state": "На процедурной кушетке с мониторингом; подтвердила готовность, просит предупредить о начале и держать за руку."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.015"
+        "s45.text.016"
       ]
     },
     "shige_patient_toru": {
       "aliases": [
         "shige patient toru",
-        "Тору",
-        "shige_patient_toru"
+        "Тору"
       ],
       "facts": [],
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 14,
+      "mention_count": 15,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39519,13 +39532,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T08:39:00",
-          "excerpt": "Дождемся патруля, я взгляну на документы. После этого скажу точнее. Нао, Тору, есть вероятность, в особенности если в вас есть часть моих клеток, что я вылечу вас на месте. Но это будет жутко больно и вам и мне. Обезболивание не спасёт **Четверг, 14 сен",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.013"
         },
         {
           "at": "0028-09-14T08:48:00",
@@ -39540,6 +39546,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.015"
+        },
+        {
+          "at": "0028-09-14T08:58:00",
+          "excerpt": "Кавасэ её кисть заметно дрожала. — Я готова, доктор. Только предупредите меня в самом начале. Как обещали. В соседней палате оставался Тору; Кэнто вернулся к нему. Приборы в процедурной работали, Кавасэ записала исходные показатели Нао. Вторая кушетка была сво",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.016"
         }
       ],
       "projections": [
@@ -39547,16 +39560,10 @@
           "role": "Пациент санитарной станции",
           "seen": "s45.text.015",
           "state": "Согласен остаться, ждать 18 часов и пройти лечение после отдельного объяснения."
-        },
-        {
-          "role": "Пациент санитарной станции",
-          "state": "Согласен остаться, ждать 18 часов и пройти лечение после отдельного объяснения."
         }
       ],
       "sources": [
-        "recovery/cast/shige_patient_toru.json",
-        "recovery/HOT.json",
-        "s45.text.015"
+        "recovery/cast/shige_patient_toru.json"
       ]
     },
     "shikadai_s42": {
@@ -43821,5 +43828,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4501
+  "source_turns_indexed": 4502
 }
