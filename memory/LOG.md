@@ -49,4 +49,3 @@
 - s44.text.038: вещь `hayama_contract_route_1305_09_13`
 - s44.text.037: Мугами Карин (`npc/karin`), Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
 - s44.text.036: Хаяма Кэйдзо (`npc/hayama_keizo`), Мугами Карин (`npc/karin`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
-- s44.text.035: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
