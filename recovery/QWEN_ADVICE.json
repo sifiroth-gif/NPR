@@ -1,64 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.027",
-  "anchor": "s46.text.028",
+  "checkpoint": "s46.text.028",
+  "anchor": "s46.text.029",
   "source_hashes": {
+    "s46.text.029": "7cd564de41dfa16d4a9b1d12c065ac488de95940448114e911c252206ff4a9b7",
     "s46.text.028": "0757134e2ff2c5f88d1439f9339079f98bc042fb388e47c6667dc953933f7282",
-    "s46.text.027": "a0ac37f699529ab69b3c3d749cff0562d31ded412c8799eba7f3e3fd77ef1bb0",
-    "s19.text.056": "94643af92e3b82894e0a43df65d0c942658cee8f1bf1981b96965d7382b51c3b",
-    "s46.text.026": "1c8d57ff5e6495a8277bbb720bc4ee1277fe6a5fe882ee656614a768e8ab3e5d",
-    "s46.text.025": "bf2869557727ccd20d3f876e61d0d8699990e58507d6739ba7d6498772a5d4c3"
+    "s44.text.030": "80b67e0c204e2350e7402e9fc5f9d25834fad8367f0b2323e1c4ff9bfa08035e",
+    "s44.text.029": "04fefd4ebc8ebfacd1c4c16c5b0ac247b0d617aa6188d07cc2c310592fcfc095",
+    "s46.text.027": "a0ac37f699529ab69b3c3d749cff0562d31ded412c8799eba7f3e3fd77ef1bb0"
   },
   "ranges": {
+    "s46.text.029": [
+      2841,
+      3335
+    ],
     "s46.text.028": [
-      656,
-      1122
+      372,
+      907
+    ],
+    "s44.text.030": [
+      133,
+      547
+    ],
+    "s44.text.029": [
+      1615,
+      1961
     ],
     "s46.text.027": [
-      1258,
-      1540
-    ],
-    "s19.text.056": [
-      516,
-      969
-    ],
-    "s46.text.026": [
-      619,
-      1154
-    ],
-    "s46.text.025": [
-      780,
-      1224
+      797,
+      1257
     ]
   },
   "selection": {
+    "s46.text.029": "recent",
     "s46.text.028": "recent",
-    "s46.text.027": "recent",
-    "s19.text.056": "e5",
-    "s46.text.026": "e5",
-    "s46.text.025": "recent_or_route"
+    "s44.text.030": "e5",
+    "s44.text.029": "e5",
+    "s46.text.027": "recent_or_route"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.028",
-    "request_sha256": "9f702fa6507ba380a044efc94c78b0a4d8d299628e346bbab25a37cc9b9ea9a4",
+    "cursor": "s46.text.029",
+    "request_sha256": "d299d8fc98aa362d4cd89553d139c59a78162119ad8f6e6b591941cc91c3fb74",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s46.text.028",
-        "quote": "Вспомнились слова Карин о трёх срочных вопросах у каждого посетителя."
+        "kind": "change",
+        "source": "s46.text.029",
+        "quote": "— Затем можем перейти к текущим обязательствам, госпиталю, расширению штата, строительству и расходам на приём переселенцев."
       },
       {
         "kind": "npc",
-        "source": "s46.text.026",
-        "quote": "Я завтра участвую в гонках! — *Рику выпустил отца и заговорил быстрее, возбуждённо жестикулируя.* — Ты же придёшь смотреть?"
-      },
-      {
-        "kind": "change",
-        "source": "s46.text.025",
-        "quote": "— А Юи, представляешь, уже пытается его наставлять. — *Карин засмеялась, не оборачиваясь.* — Говорит ему, что главное — не дёргаться перед стартом."
+        "source": "s44.text.030",
+        "quote": "— А с госпиталем сначала поговорю с Карин-сан. Ей виднее, скольким людям мы можем обещать лечение, не оставив собственных больных без мест."
       }
     ]
   }
