@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.085",
+  "cursor": "s44.text.086",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 57,
+      "mention_count": 58,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T07:26:00",
-          "excerpt": "ночи обыкновенный утренний шум казался Шики удивительно приятным. Он связался с канцелярией Мидзукагэ. Тёдзюро ответил сам. — Шики? Доброе утро. Ты уже закончил в Стране Земли? — *спросил он с удивлением.* — Хорошо, что позвонил. По Идзумии вчера вечером посту",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.082"
         },
         {
           "at": "0028-09-14T08:03:00",
@@ -1338,24 +1331,31 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.085"
+        },
+        {
+          "at": "0028-09-14T08:07:00",
+          "excerpt": "чи вызывала у него странное, почти профессиональное любопытство.* — По глазам, наверное, — *отозвался Тёдзюро и с некоторым сомнением посмотрел на серебристые волосы Шики.* — Хотя даже мне трудно поверить, что ты и тот мальчик с фотографии — один человек. Он п",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.086"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s44.text.085",
-          "state": "Поручил Ае поднять закрытый K-0418 и установить ответственных за образцы, намерен запросить помощь Ао.",
+          "seen": "s44.text.086",
+          "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз.",
           "voice": "Вежливый, слегка смущённый."
         },
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Поручил Ае поднять закрытый K-0418 и установить ответственных за образцы, намерен запросить помощь Ао."
+          "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз."
         }
       ],
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s44.text.085"
+        "s44.text.086"
       ]
     },
     "clinic_assistant": {
@@ -16111,8 +16111,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.085",
-        "s44.text.084"
+        "s44.text.086",
+        "s44.text.084",
+        "s44.text.085"
       ]
     },
     "place:2cd40953da903fa9": {
@@ -39489,7 +39490,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.085"
+          "seen": "s44.text.086"
         }
       ],
       "sources": [
@@ -43623,5 +43624,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4480
+  "source_turns_indexed": 4481
 }

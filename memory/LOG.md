@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.086: Тёдзюро (`npc/chojuro`)
 - s44.text.085: Тёдзюро (`npc/chojuro`)
 - s44.text.084: Идзумия Сэйго (`npc/izumiya_seigo`), Тёдзюро (`npc/chojuro`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), вещь `sekiguchi_case_materials`
 - s44.text.083: Идзумия Сэйго (`npc/izumiya_seigo`), вещь `fuchi_izumiya_receipt`, вещь `hayama_contract_route_1305_09_13`, бой
@@ -48,4 +49,3 @@
 - s44.text.030: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`, вещь `fuchi_operating_contract_proposal`
 - s44.text.029: вещь `fuchi_operating_contract_proposal`
 - s44.text.028: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`
-- s44.text.026: Итачи Учиха (`npc/itachi`)
