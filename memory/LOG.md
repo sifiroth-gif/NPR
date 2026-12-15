@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.076: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), вещь `shiki_hiraishin_ishida_mine`
+- s44.text.075: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s44.text.074: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s44.text.073: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Араи Рё (`npc/glassmaker_captive_arai`), Куроцучи (`npc/kurotsuchi`), Итачи Учиха (`npc/itachi`), вещь `ishida_labor_claim_copies`, вещь `ishida_custody_act`, поправки игрока: 1
 - s44.text.072: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Итачи Учиха (`npc/itachi`), вещь `ishida_resettlement_list`, вещь `ishida_labor_claim_copies`
@@ -47,5 +49,3 @@
 - s44.text.019: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s44.text.018: Мугами Карин (`npc/karin`)
 - s44.text.017: Мугами Карин (`npc/karin`)
-- s44.text.016: Мугами Карин (`npc/karin`)
-- s44.text.015: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
