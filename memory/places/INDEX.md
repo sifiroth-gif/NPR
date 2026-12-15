@@ -58,6 +58,7 @@
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 17 ход(ов), s43–s43
+- Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 17 ход(ов), s44–s44
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
 - Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 16 ход(ов), s41–s41
 - Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 16 ход(ов), s39–s39
@@ -65,7 +66,6 @@
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
-- Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 16 ход(ов), s44–s44
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
 - Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 15 ход(ов), s44–s44
 - Конохагакуре, арена экзамена на чунина · `places/konokhagakure-arena-ekzamena-na-chunina` · 15 ход(ов), s42–s43
