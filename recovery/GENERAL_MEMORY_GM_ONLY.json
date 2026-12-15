@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.081",
+  "cursor": "s44.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -295,8 +295,7 @@
     "aoki_doctor_miho": {
       "aliases": [
         "aoki doctor miho",
-        "Накамура Михо",
-        "aoki_doctor_miho"
+        "Накамура Михо"
       ],
       "facts": [],
       "id": "aoki_doctor_miho",
@@ -341,8 +340,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/aoki_doctor_miho.json",
-        "s44.text.081"
+        "recovery/cast/aoki_doctor_miho.json"
       ]
     },
     "aoki_medical_records": {
@@ -1311,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 54,
+      "mention_count": 55,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1319,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-21T16:36:00",
-          "excerpt": "Сведения об атаке соберём здесь. Копии получит каждая деревня. Наруто посмотрел в сторону выхода. Там уже стоял Тёдзюро, разговаривая с охраной. **Наруто:** — Шикамару, побудь здесь. Я хочу увидеть детей. Он сказал это просто, без привычного оправдания своей з",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.012"
         },
         {
           "at": "0028-08-19T15:20:00",
@@ -1340,6 +1331,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.040"
+        },
+        {
+          "at": "0028-09-14T07:26:00",
+          "excerpt": "ночи обыкновенный утренний шум казался Шики удивительно приятным. Он связался с канцелярией Мидзукагэ. Тёдзюро ответил сам. — Шики? Доброе утро. Ты уже закончил в Стране Земли? — *спросил он с удивлением.* — Хорошо, что позвонил. По Идзумии вчера вечером посту",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.082"
         }
       ],
       "projections": [
@@ -5656,6 +5654,56 @@
       ],
       "sources": [
         "s34.text.037"
+      ]
+    },
+    "izumiya_seigo": {
+      "aliases": [
+        "izumiya seigo",
+        "Идзумия Сэйго"
+      ],
+      "facts": [],
+      "id": "izumiya_seigo",
+      "kind": "npc",
+      "label": "Идзумия Сэйго",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0028-09-13T10:52:00",
+          "excerpt": "объединения Страны Земли; оплата за возвращение людей, дополнительные документы у заказчика. | 34 млн рё | | Идзумия Сэйго, бывший шиноби Страны Воды. Разыскивается за нападения на пассажирские суда. Захват живым по требованию властей. | 27 млн рё | | Разыскат",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.033"
+        },
+        {
+          "at": "0028-09-13T11:24:00",
+          "excerpt": "условлена возвращением людей; условия частичного исполнения и обеспечение полной суммы ещё требуют согласования. **5. Идзумия Сэйго — 27 млн рё. Страна Воды.** Бывший шиноби, разыскиваемый в связи с нападениями на пассажирские суда. Последнее сообщение от 10 с",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.035"
+        },
+        {
+          "at": "0028-09-14T07:26:00",
+          "excerpt": "ино Ая, и повела Шики под навес, где на широком деревянном столе обычно проверяли документы прибывающих. — Идзумия Сэйго. Сорок один год, бывший тюнин нашей деревни. Работал в морском сопровождении, — *начала она, раскладывая бумаги в порядке дат.* — За послед",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.082"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Бывший тюнин Кири, разыскиваемый по контракту",
+          "seen": "s44.text.082",
+          "state": "Ждёт окончания ремонта катера, заметил Шики; клинок в ножнах."
+        },
+        {
+          "role": "Бывший тюнин Кири, разыскиваемый по контракту",
+          "state": "Ждёт окончания ремонта катера, заметил Шики; клинок в ножнах."
+        }
+      ],
+      "sources": [
+        "recovery/cast/izumiya_seigo.json",
+        "recovery/HOT.json",
+        "s44.text.082"
       ]
     },
     "izumo": {
@@ -29143,6 +29191,25 @@
         "s08.text.068"
       ]
     },
+    "place:b3e235d136f6ac89": {
+      "aliases": [
+        "place:b3e235d136f6ac89",
+        "Страна Воды, остров Хама, южная пристань",
+        "Страна Воды",
+        "остров Хама",
+        "южная пристань"
+      ],
+      "facts": [],
+      "id": "place:b3e235d136f6ac89",
+      "kind": "place",
+      "label": "Страна Воды, остров Хама, южная пристань",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.082"
+      ]
+    },
     "place:b3e4305355294f26": {
       "aliases": [
         "place:b3e4305355294f26",
@@ -39305,7 +39372,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.081"
+          "seen": "s44.text.082"
         }
       ],
       "sources": [
@@ -43481,5 +43548,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4476
+  "source_turns_indexed": 4477
 }
