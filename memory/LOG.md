@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.031: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.030: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.029: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.028: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
