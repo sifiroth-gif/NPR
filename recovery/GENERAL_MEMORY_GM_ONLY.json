@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.033",
+  "cursor": "s44.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3734,6 +3734,27 @@
         "s44.text.033"
       ]
     },
+    "hayama_high_risk_contracts_1305_09_13": {
+      "aliases": [
+        "hayama high risk contracts 1305 09 13",
+        "Особо рискованные контракты Хаямы"
+      ],
+      "facts": [],
+      "id": "hayama_high_risk_contracts_1305_09_13",
+      "kind": "item",
+      "label": "Особо рискованные контракты Хаямы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Хаяма Кэйдзо",
+          "since": "s44.text.034"
+        }
+      ],
+      "sources": [
+        "s44.text.034"
+      ]
+    },
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
@@ -3770,17 +3791,17 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.033",
-          "state": "Показал весь текущий верхний ценовой диапазон заказов, предложил прямое оформление выплат деревне."
+          "seen": "s44.text.034",
+          "state": "Показал отдельные рискованные предложения, настаивает на чтении полных условий до принятия."
         },
         {
-          "state": "Показал весь текущий верхний ценовой диапазон заказов, предложил прямое оформление выплат деревне."
+          "state": "Показал отдельные рискованные предложения, настаивает на чтении полных условий до принятия."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
         "recovery/HOT.json",
-        "s44.text.033"
+        "s44.text.034"
       ]
     },
     "hayashi_iii": {
@@ -28657,9 +28678,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.033",
+        "s44.text.034",
         "s44.text.031",
-        "s44.text.032"
+        "s44.text.032",
+        "s44.text.033"
       ]
     },
     "place:b3d0d5edc8d26bf2": {
@@ -36525,7 +36547,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 62,
+      "mention_count": 63,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -36533,13 +36555,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0023-03-24T20:53:00",
-          "excerpt": "ешность его спутника. **Кагэцу Арата:** — Фурофуси Сайто принадлежала к первому поколению Готэя. Капитан Шестого отряда. Тогда наша организация была гораздо менее благородной, чем принято изображать в учебниках. Он ненадолго замолчал. **Кагэцу Арата:** — Что к",
-          "source": "archive/session-031-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s31.text.014"
         },
         {
           "at": "0023-04-01T04:20:20",
@@ -36554,6 +36569,13 @@
           "source": "archive/session-035-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s35.text.033"
+        },
+        {
+          "at": "0028-09-13T10:57:00",
+          "excerpt": "отряда уже пытались исполнить контракт. Один отступил, второй потерял связь с заказчиком. Награду подтвердили шестого сентября. Принимают живого или достоверно опознанное тело. Под этим листом оказался другой, с печатью властей Страны Воды. — Шестьдесят четыре",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.034"
         }
       ],
       "projections": [],
@@ -38825,7 +38847,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.033"
+          "seen": "s44.text.034"
         }
       ],
       "sources": [
@@ -39189,28 +39211,6 @@
       ],
       "sources": [
         "s39.text.046"
-      ]
-    },
-    "shiki_new_outfit_first_s24": {
-      "aliases": [
-        "shiki new outfit first s24",
-        "Первый новый комплект формы Шики"
-      ],
-      "facts": [],
-      "id": "shiki_new_outfit_first_s24",
-      "kind": "item",
-      "label": "Первый новый комплект формы Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s24.text.081",
-          "turn": "s35.text.047"
-        }
-      ],
-      "sources": [
-        "s35.text.047"
       ]
     },
     "shiki_old_communicator_s28": {
@@ -42651,13 +42651,6 @@
   },
   "links": [
     {
-      "from": "shiki_new_outfit_first_s24",
-      "source": "s35.text.047",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "alliance_comms_prototype_s25",
       "source": "s25.text.046",
       "status": "projected",
@@ -43069,8 +43062,15 @@
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
+    },
+    {
+      "from": "hayama_high_risk_contracts_1305_09_13",
+      "source": "s44.text.034",
+      "status": "projected",
+      "to": "Хаяма Кэйдзо",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4429
+  "source_turns_indexed": 4430
 }
