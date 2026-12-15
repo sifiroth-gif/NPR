@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.092",
+  "cursor": "s45.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -995,6 +995,22 @@
         "recovery/cast/boruto.json"
       ]
     },
+    "canon:s45.text.001:0": {
+      "aliases": [
+        "canon:s45.text.001:0",
+        "s45.text.001: при компактном Сусаноо голос Шики двойной; аура тоски и безысходности перманентна, по заявке ослаблена до доступного минимума."
+      ],
+      "facts": [],
+      "id": "canon:s45.text.001:0",
+      "kind": "canon",
+      "label": "s45.text.001: при компактном Сусаноо голос Шики двойной; аура тоски и безысходности перманентна, по заявке ослаблена до доступного минимума.",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s45.text.001"
+      ]
+    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1309,7 +1325,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 59,
+      "mention_count": 60,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1333,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T08:05:00",
-          "excerpt": "о у него неприятное чувство, слишком хорошо знакомое со времён собственной молодости.* — Книга Бинго. Тёдзюро перестал перелистывать бумаги. — Твоя старая запись? Он посмотрел на Аю. — Принеси материалы по К-0418. Отменённый розыск Мугами. Мне нужны сведения о",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.085"
         },
         {
           "at": "0028-09-14T08:07:00",
@@ -1338,18 +1347,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.087"
+        },
+        {
+          "at": "0028-09-14T08:09:25",
+          "excerpt": "один сотрудник. Вряд ли он полезет в бой. На другом конце несколько секунд слышался треск. — Принял, Шики. — *Тёдзюро ответил уже совсем деловым голосом.* — Направлю группу с медиками с северных островов. Двоих пациентов эвакуируем. Ая! Последнее слово прозвуч",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.001"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s44.text.086",
+          "seen": "s45.text.001",
           "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз.",
           "voice": "Вежливый, слегка смущённый."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json"
+        "recovery/cast/chojuro.json",
+        "s45.text.001"
       ]
     },
     "clinic_assistant": {
@@ -11529,6 +11546,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s45.text.001",
         "s44.text.092"
       ]
     },
@@ -39134,7 +39152,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39142,13 +39160,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:08:37",
-          "excerpt": "ться. На лице его появилось выражение такой тоски, что прежнее возмущение казалось чем-то давно забытым. — Кэнто… — *позвал он едва слышно.* Снизу ответили: — Нобухиро-сан?! Сэкигути зажмурился, с усилием выпрямился и прижал ладонь к формуле на перилах. Голуба",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.090"
         },
         {
           "at": "0028-09-14T08:08:39",
@@ -39163,30 +39174,36 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.092"
+        },
+        {
+          "at": "0028-09-14T08:09:25",
+          "excerpt": "доступного ему минимума. Тяжёлое, тоскливое ощущение безысходности всё же оставалось в тесном пролёте. Кэнто посмотрел вниз, потом снова на Сэкигути. Вцепившиеся в перила пальцы его постепенно разжались. — Он ведь дышит? — *спросил молодой человек, стараясь ра",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.001"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s44.text.092",
-          "state": "На повороте лестницы, около 25 лет, медицинский халат поверх рубашки; уронил футляр со шприцем, испуган состоянием Сэкигути и видом Сусаноо, реагирует на звонок больного."
+          "seen": "s45.text.001",
+          "state": "Вернулся к больным, подобрал футляр со шприцем, осматривает одного пациента; не пытался выйти."
         },
         {
           "role": "Молодой спутник Сэкигути",
-          "state": "На повороте лестницы, около 25 лет, медицинский халат поверх рубашки; уронил футляр со шприцем, испуган состоянием Сэкигути и видом Сусаноо, реагирует на звонок больного."
+          "state": "Вернулся к больным, подобрал футляр со шприцем, осматривает одного пациента; не пытался выйти."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
         "recovery/HOT.json",
-        "s44.text.092"
+        "s45.text.001"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро",
-        "sekiguchi_nobuhiro"
+        "Сэкигути Нобухиро"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39205,7 +39222,7 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.092",
+          "seen": "s45.text.001",
           "state": "Ёмоцу-Хэгуи прекращено, сердцебиение и дыхание восстановлены; без сознания после удара, кровоподтёк на лице, сенбон в предплечье."
         },
         {
@@ -39215,8 +39232,7 @@
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
-        "recovery/HOT.json",
-        "s44.text.092"
+        "recovery/HOT.json"
       ]
     },
     "senior_orderly": {
@@ -43634,5 +43650,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4487
+  "source_turns_indexed": 4488
 }

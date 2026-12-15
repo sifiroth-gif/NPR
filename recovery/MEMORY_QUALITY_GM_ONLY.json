@@ -2,15 +2,17 @@
   "current_focus": [
     "sekiguchi_kento",
     "sekiguchi_nobuhiro",
-    "place:00267f1cfcf1d34f"
+    "place:00267f1cfcf1d34f",
+    "chojuro"
   ],
-  "cursor": "s44.text.092",
+  "cursor": "s45.text.001",
   "focus_byte_limit": 6600,
-  "focus_bytes": 1765,
-  "index_entities": 1670,
-  "index_source_records": 4487,
-  "indexed_cursor": "s44.text.092",
+  "focus_bytes": 2167,
+  "index_entities": 1671,
+  "index_source_records": 4488,
+  "indexed_cursor": "s45.text.001",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 55,
     "npc": 416,
@@ -23,6 +25,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s45.text.001:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -469,9 +477,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
