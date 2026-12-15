@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s44.text.078`
+# Карта мира NPR · на ходе `s44.text.079`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -449,7 +449,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (314)
+## Вещи (315)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -487,6 +487,7 @@
 - `foreign_observation_case` · `items/foreign_observation_case`
 - `forest_signal_seal` · `items/forest_signal_seal`
 - `front_wagon_frame` · `items/front_wagon_frame`
+- `fuchi_aoki_medical_receipt` · `items/fuchi_aoki_medical_receipt`
 - `fuchi_crossing_bounty_claim` · `items/fuchi_crossing_bounty_claim`
 - `fuchi_death_benefit_draft` · `items/fuchi_death_benefit_draft`
 - `fuchi_earth_hostages_receipt_1305_09_13` · `items/fuchi_earth_hostages_receipt_1305_09_13`

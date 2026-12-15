@@ -315,6 +315,7 @@
 - Седьмой колодец, двор комплекса Кэйсин перед приёмным архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-priemnym-arkhivo` · 2 ход(ов), s09–s09
 - Севернее Горного кладбища, подземные галереи · `places/severnee-gornogo-kladbishcha-podzemnye-galerei` · 2 ход(ов), s28–s28
 - Старая переправа, северная граница Страны Травы · `places/staraya-pereprava-severnaya-granitsa-strany-travy` · 2 ход(ов), s11–s11
+- Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 2 ход(ов), s44–s44
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
 - Страна Молнии, закрытая прибрежная гавань · `places/strana-molnii-zakrytaya-pribrezhnaya-gavan` · 2 ход(ов), s25–s25
@@ -490,7 +491,6 @@
 - Старый учебный полигон госпиталя · `places/staryy-uchebnyy-poligon-gospitalya` · 1 ход(ов), s01–s01
 - Страна Дождя, южный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-yuzhnyy-rechnoy-bereg-za-predelami-amegakure` · 1 ход(ов), s17–s17
 - Страна Горячих Источников, Куромори · `places/strana-goryachikh-istochnikov-kuromori` · 1 ход(ов), s09–s09
-- Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 1 ход(ов), s44–s44
 - Страна Горячих Источников, южная торговая станция «Трёх переправ» · `places/strana-goryachikh-istochnikov-yuzhnaya-torgovaya-stantsiya-t` · 1 ход(ов), s09–s09
 - Страна Камня, скалы над старой гранитной каменоломней · `places/strana-kamnya-skaly-nad-staroy-granitnoy-kamenolomney` · 1 ход(ов), s21–s21
 - Страна Молнии, западные предгорья · `places/strana-molnii-zapadnye-predgorya` · 1 ход(ов), s25–s25

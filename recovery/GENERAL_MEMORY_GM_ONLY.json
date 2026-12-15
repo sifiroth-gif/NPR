@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.078",
+  "cursor": "s44.text.079",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -336,18 +336,18 @@
       "projections": [
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "seen": "s44.text.078",
-          "state": "Приняла заключения и девять пациентов для консервативной терапии и контроля, подписала акт."
+          "seen": "s44.text.079",
+          "state": "Подтвердила исполнение, передала акт, ведёт девять пациентов; попросила возможность консультаций с госпиталем Футигакурэ."
         },
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "state": "Приняла заключения и девять пациентов для консервативной терапии и контроля, подписала акт."
+          "state": "Подтвердила исполнение, передала акт, ведёт девять пациентов; попросила возможность консультаций с госпиталем Футигакурэ."
         }
       ],
       "sources": [
         "recovery/cast/aoki_doctor_miho.json",
         "recovery/HOT.json",
-        "s44.text.078"
+        "s44.text.079"
       ]
     },
     "aoki_medical_records": {
@@ -375,8 +375,7 @@
     "aoki_patient_kei": {
       "aliases": [
         "aoki patient kei",
-        "Кэй",
-        "aoki_patient_kei"
+        "Кэй"
       ],
       "facts": [],
       "id": "aoki_patient_kei",
@@ -392,8 +391,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/aoki_patient_kei.json",
-        "s44.text.078"
+        "recovery/cast/aoki_patient_kei.json"
       ]
     },
     "arai_mitiko": {
@@ -1002,22 +1000,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s44.text.078:0": {
-      "aliases": [
-        "canon:s44.text.078:0",
-        "Прямая поправка игрока 15.12.2026 к s44.text.078: Нулевой Геном Шики позволяет определять яды и токсические метаболиты в доступном образце, исследовать их взаимодействие с живой тк"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.078:0",
-      "kind": "canon",
-      "label": "Прямая поправка игрока 15.12.2026 к s44.text.078: Нулевой Геном Шики позволяет определять яды и токсические метаболиты в доступном образце, исследовать их взаимодействие с живой тк",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.078"
       ]
     },
     "captain_x": {
@@ -2775,6 +2757,27 @@
         "recovery/cast/front_unknown.json"
       ]
     },
+    "fuchi_aoki_medical_receipt": {
+      "aliases": [
+        "fuchi aoki medical receipt",
+        "Акт исполнения медицинского контракта Аоки"
+      ],
+      "facts": [],
+      "id": "fuchi_aoki_medical_receipt",
+      "kind": "item",
+      "label": "Акт исполнения медицинского контракта Аоки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.079"
+        }
+      ],
+      "sources": [
+        "s44.text.079"
+      ]
+    },
     "fuchi_crossing_bounty_claim": {
       "aliases": [
         "fuchi crossing bounty claim",
@@ -3873,11 +3876,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.077"
+          "turn": "s44.text.079"
         }
       ],
       "sources": [
-        "s44.text.077"
+        "s44.text.079"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -18864,6 +18867,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.079",
         "s44.text.078"
       ]
     },
@@ -39287,7 +39291,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.078"
+          "seen": "s44.text.079"
         }
       ],
       "sources": [
@@ -39337,27 +39341,6 @@
       ],
       "sources": [
         "s36.text.012"
-      ]
-    },
-    "shiki_communicator_s28": {
-      "aliases": [
-        "shiki communicator s28",
-        "Личная пластина-коммуникатор Шики"
-      ],
-      "facts": [],
-      "id": "shiki_communicator_s28",
-      "kind": "item",
-      "label": "Личная пластина-коммуникатор Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "kabuto",
-          "since": "s28.text.053"
-        }
-      ],
-      "sources": [
-        "s28.text.053"
       ]
     },
     "shiki_debt_arata_s35": {
@@ -43063,13 +43046,6 @@
   },
   "links": [
     {
-      "from": "shiki_communicator_s28",
-      "source": "s28.text.053",
-      "status": "projected",
-      "to": "kabuto",
-      "type": "held_by"
-    },
-    {
       "from": "sota_ward_hiraishin_mark",
       "source": "s28.text.078",
       "status": "projected",
@@ -43414,7 +43390,7 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.077",
+      "source": "s44.text.079",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43481,8 +43457,15 @@
       "status": "projected",
       "to": "Накамура Михо",
       "type": "held_by"
+    },
+    {
+      "from": "fuchi_aoki_medical_receipt",
+      "source": "s44.text.079",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4473
+  "source_turns_indexed": 4474
 }
