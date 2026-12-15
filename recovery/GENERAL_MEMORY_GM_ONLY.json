@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.019",
+  "cursor": "s45.text.020",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7594,17 +7594,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.019",
-          "state": "Поддержала Шики при обратной перестройке, проверила первые функции Нао; наблюдает обоих."
+          "seen": "s45.text.020",
+          "state": "Ведёт послеоперационное наблюдение обоих, считает необходимым отдых Шики перед Тору."
         },
         {
-          "state": "Поддержала Шики при обратной перестройке, проверила первые функции Нао; наблюдает обоих."
+          "state": "Ведёт послеоперационное наблюдение обоих, считает необходимым отдых Шики перед Тору."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.019"
+        "s45.text.020"
       ]
     },
     "kisame": {
@@ -13519,10 +13519,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.019",
+        "s45.text.020",
         "s45.text.016",
         "s45.text.017",
-        "s45.text.018"
+        "s45.text.018",
+        "s45.text.019"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39214,13 +39215,14 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто"
+        "Кэнто",
+        "sekiguchi_kento"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39228,13 +39230,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:58:00",
-          "excerpt": "станция.* — Кому распорядитесь? — *спросил Шики.* Шики усмехнулся. Кавасэ приподняла брови. — Сато и Кэнто. У меня всего два помощника, но пока справляемся. — Мне не нужно оборудование. Так уж вышло, что я отчасти божество. Операцию я буду делать, обращаясь к ",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.016"
         },
         {
           "at": "0028-09-14T10:46:00",
@@ -39249,23 +39244,32 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.019"
+        },
+        {
+          "at": "0028-09-14T22:24:00",
+          "excerpt": "ся история её пребывания здесь. Теперь она лежала на расстоянии вытянутой руки. *** За дверью послышались шаги. Кавасэ вышла ненадолго и вернулась с Кэнто. — Сэнкагэ-сама, — *произнёс молодой человек, увидев открытые глаза Шики.* — Как вы? Он тут же смутился с",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.020"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.016",
-          "state": "Помог подготовить процедурную; вернулся к Тору."
+          "seen": "s45.text.020",
+          "state": "Остался помогать до окончания лечения с разрешения группы; завтра должен дать показания."
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json"
+        "recovery/cast/sekiguchi_kento.json",
+        "s45.text.020"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро"
+        "Сэкигути Нобухиро",
+        "sekiguchi_nobuhiro"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39284,12 +39288,13 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s45.text.015",
-          "state": "Жив, в сознании, удерживается печатями Кири; передан сотруднику розыска, выводят со станции."
+          "seen": "s45.text.020",
+          "state": "Доставлен под охраной Кири, жив при передаче."
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_nobuhiro.json"
+        "recovery/cast/sekiguchi_nobuhiro.json",
+        "s45.text.020"
       ]
     },
     "senior_orderly": {
@@ -39502,30 +39507,31 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.019",
-          "state": "Песнь завершена; произвольные движения пальцев ног частично вернулись, касание различает, ходьба ещё невозможна."
+          "seen": "s45.text.020",
+          "state": "Самостоятельно сгибает ноги, справа лучше; проприоцепция улучшилась, слева ошибки; жжение почти исчезло, не ходит. Получила копию истории."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "Песнь завершена; произвольные движения пальцев ног частично вернулись, касание различает, ходьба ещё невозможна."
+          "state": "Самостоятельно сгибает ноги, справа лучше; проприоцепция улучшилась, слева ошибки; жжение почти исчезло, не ходит. Получила копию истории."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.019"
+        "s45.text.020"
       ]
     },
     "shige_patient_toru": {
       "aliases": [
         "shige patient toru",
-        "Тору"
+        "Тору",
+        "shige_patient_toru"
       ],
       "facts": [],
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39533,13 +39539,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T08:58:00",
-          "excerpt": "Кавасэ её кисть заметно дрожала. — Я готова, доктор. Только предупредите меня в самом начале. Как обещали. В соседней палате оставался Тору; Кэнто вернулся к нему. Приборы в процедурной работали, Кавасэ записала исходные показатели Нао. Вторая кушетка была сво",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.016"
         },
         {
           "at": "0028-09-14T10:46:00",
@@ -39554,17 +39553,25 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.019"
+        },
+        {
+          "at": "0028-09-14T22:24:00",
+          "excerpt": "го и вернулась с Кэнто. — Сэнкагэ-сама, — *произнёс молодой человек, увидев открытые глаза Шики.* — Как вы? Он тут же смутился собственного вопроса. — Тору-сан просил передать, что не торопит вас. Он слышал, что Нао стало лучше. Я ему рассказал. — Он сегодня у",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.020"
         }
       ],
       "projections": [
         {
           "role": "Пациент санитарной станции",
-          "seen": "s45.text.015",
-          "state": "Согласен остаться, ждать 18 часов и пройти лечение после отдельного объяснения."
+          "seen": "s45.text.020",
+          "state": "Стабилен, поел и спал, не торопит Шики."
         }
       ],
       "sources": [
-        "recovery/cast/shige_patient_toru.json"
+        "recovery/cast/shige_patient_toru.json",
+        "s45.text.020"
       ]
     },
     "shikadai_s42": {
@@ -42047,11 +42054,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Копии обеих историй оставлены в палате; прибывшая дополнительная группа упаковывает культуры, вывоз ещё не подтверждён."
+          "state": "Группа Кири вывезла архив и культуры, Сэкигути доставлен под охраной; Кавасэ передала сведения Шики. Расчёт награды не подтверждён."
         }
       ],
       "sources": [
-        "s45.text.019"
+        "s45.text.020"
       ]
     },
     "tika": {
@@ -43829,5 +43836,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4505
+  "source_turns_indexed": 4506
 }
