@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.050",
+  "cursor": "s44.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11539,12 +11539,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.050",
+        "s44.text.051",
         "s44.text.045",
         "s44.text.046",
         "s44.text.047",
         "s44.text.048",
-        "s44.text.049"
+        "s44.text.049",
+        "s44.text.050"
       ]
     },
     "place:022bc981c426a393": {
@@ -38930,7 +38931,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.050"
+          "seen": "s44.text.051"
         }
       ],
       "sources": [
@@ -39086,6 +39087,42 @@
       ],
       "sources": [
         "s43.text.026"
+      ]
+    },
+    "shiki_hiraishin_earth_mill_door": {
+      "aliases": [
+        "shiki hiraishin earth mill door",
+        "Физическая метка Хирайшина"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_earth_mill_door",
+      "kind": "item",
+      "label": "Физическая метка Хирайшина",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0010-05-13T10:43:00",
+          "excerpt": "енно образуя индивидуальную формулу пространственного перемещения. [Программная схема: индивидуальная физическая метка Хирайшина на деревянном дверном косяке: концентрические кольца, 18 внешних знаков, три ромбовидных области, четыре наружных радиальных элемен",
+          "source": "archive/session-017-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s17.text.101"
+        },
+        {
+          "at": "0010-10-21T06:52:00",
+          "excerpt": "а разрушенной деревни — прохладный воздух подземных помещений. Знакомые стены, дверные проёмы, предметы обстановки. Физическая метка Хирайшина сохранилась и позволила осуществить переход без каких-либо затруднений. До слуха Шики больше не доносились голоса шин",
+          "source": "archive/session-023-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s23.text.083"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.051"
+        }
+      ],
+      "sources": [
+        "s44.text.051"
       ]
     },
     "shiki_hiraishin_hokage_office": {
@@ -41598,28 +41635,6 @@
         "recovery/cast/tsunade.json"
       ]
     },
-    "turtle_island_return_mark_s25": {
-      "aliases": [
-        "turtle island return mark s25",
-        "Стационарная метка Хирайшина Шики"
-      ],
-      "facts": [],
-      "id": "turtle_island_return_mark_s25",
-      "kind": "item",
-      "label": "Стационарная метка Хирайшина Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s25.text.165",
-          "turn": "s25.text.165"
-        }
-      ],
-      "sources": [
-        "s25.text.165"
-      ]
-    },
     "ubbo_sathla": {
       "aliases": [
         "ubbo sathla",
@@ -42734,13 +42749,6 @@
   },
   "links": [
     {
-      "from": "turtle_island_return_mark_s25",
-      "source": "s25.text.165",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "alliance_intel_mimics_s25",
       "source": "s25.text.176",
       "status": "projected",
@@ -43152,8 +43160,15 @@
       "status": "projected",
       "to": "Казначейство Футигакурэ",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_earth_mill_door",
+      "source": "s44.text.051",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4446
+  "source_turns_indexed": 4447
 }
