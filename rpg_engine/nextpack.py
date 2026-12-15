@@ -419,8 +419,11 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.rule_for(pack.get("next_id")))
     if authorial._pair(pack.get("next_id")) >= authorial.FREE_PROSE_START:
         from .preflight import LIVE_RULE, LIVE_NARRATIVE_RULE
-        pack["form"] = ("Дата · время, место. Книжный диалог, ясные говорящие, авторские ремарки при репликах курсивом. "
-                        "Числа механики только в записи. Последняя строка — **Ход Шики.**")
+        pack["form"] = ("Пиши эпизод романа по обоим литературным навыкам и конкретному отрывку. "
+                        "Переживание NPC и Шики развивается в речи, голосе, мимике, дыхании и поступке; "
+                        "значимые ремарки вплетай внутрь реплик курсивом, с ясным говорящим. "
+                        "Сначала цельная проза, затем техническая запись; без литературной квитанции. "
+                        "Дата · время, место. Числа механики только в записи. Последняя строка — **Ход Шики.**")
         if "preflight" in pack:
             pack["preflight"] = LIVE_NARRATIVE_RULE if pack.get("narrative") else LIVE_RULE
     pack["source_priority"] = SOURCE_PRIORITY
