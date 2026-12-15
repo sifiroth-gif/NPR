@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.025: Тёдзюро (`npc/chojuro`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
 - s45.text.024: Тёдзюро (`npc/chojuro`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.023: Тёдзюро (`npc/chojuro`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), линия `shige_archive`
 - s45.text.022: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), вещь `fuchi_sekiguchi_receipt`, вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`, линия `shige_archive`
@@ -55,4 +56,3 @@
 - s44.text.065: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.064: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.059: поправки игрока: 1
-- s44.text.057: Хаяма Кэйдзо (`npc/hayama_keizo`)
