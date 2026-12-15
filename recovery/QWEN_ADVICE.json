@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.033",
-  "anchor": "s45.text.033",
+  "checkpoint": "s45.text.034",
+  "anchor": "s45.text.034",
   "source_hashes": {
+    "s45.text.034": "992a0e930750f4bc26653a9879fd0dc87192a319a0155985524d35377dd75ec9",
     "s45.text.033": "18c7cc063edf918697e1980b940924a787de34c258fccfb5b42ab327343432e9",
-    "s45.text.032": "9850c9bd91818fd22d1e6ba852c505d171e7d8e15edc540007647c7502f94b18",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
-    "s45.text.030": "80cbf9f132a87933124916a81cdafc767bf455c176a83e66659ed290ebb46f25",
-    "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f"
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
+    "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a"
   },
   "ranges": {
-    "s45.text.033": [
-      2861,
-      3286
+    "s45.text.034": [
+      3640,
+      4034
     ],
-    "s45.text.032": [
-      3180,
-      3578
+    "s45.text.033": [
+      2605,
+      3027
     ],
     "s45.text.008": [
-      1020,
-      1443
+      400,
+      842
     ],
-    "s45.text.030": [
-      848,
-      1340
+    "s45.text.015": [
+      1368,
+      1922
     ],
-    "s45.text.011": [
-      879,
-      1422
+    "s45.text.010": [
+      2051,
+      2588
     ]
   },
   "selection": {
+    "s45.text.034": "recent",
     "s45.text.033": "recent",
-    "s45.text.032": "recent",
     "s45.text.008": "route",
-    "s45.text.030": "e5",
-    "s45.text.011": "e5"
+    "s45.text.015": "e5",
+    "s45.text.010": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.033",
-    "request_sha256": "5153bddbf596e421747453806b8a329c01667a6f1542fdf380cedff1798e0441",
+    "cursor": "s45.text.034",
+    "request_sha256": "4133328ec3c700fbd361f9066151a1000668f7d2e6bb6288d6812ed203154d07",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "followup",
-        "source": "s45.text.033",
-        "quote": "Кавасэ воспользовалась этой передышкой, чтобы дать Нао воды."
+        "source": "s45.text.034",
+        "quote": "Тот самый условленный сигнал. Наруто звал его."
+      },
+      {
+        "kind": "npc",
+        "source": "s45.text.008",
+        "quote": "Если согласитесь отправиться в мою деревню, я приложу все силы, чтобы вас вылечить."
       }
     ]
   }
