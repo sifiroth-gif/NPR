@@ -101,7 +101,7 @@ def sensory_review_notes(turn, present=None):
 
 
 CHECKLIST = (
-    "Заявка: сохранить смысл речи, все поступки и волю Шики; попытка ≠ исход; OOC отдельно. PLAYER_GATE semantic-v1 (docs/PLAYER_GATE.md): полный TURN, coverage.units, проверка и CAS до gm.",
+    "Заявка: намерение Шики, авторские реакции и решения, причинные прерывания и фактический исход; OOC отдельно. PLAYER_GATE semantic-v1 (docs/PLAYER_GATE.md): полный TURN, coverage.units, проверка и CAS до gm.",
     "Источник: current_facts/последний переход важнее старого look/who. Не возвращай утраченное; проверяй отрицательные факты и оформляй новый переход.",
     "Перспектива: доступ Шики и канал NPC; никаких скрытых мыслей/GM_ONLY.",
     "Цена: время, ресурс, кости, техника, функция и остаточный дефицит.",
@@ -298,7 +298,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
         cues.append("Сверь литературно отредактированную речь Шики с заявкой: смысл, намерение, интонация и атрибуция; дословность не требуется.")
     actions = re.findall(r"#([^#]+)#", turn["player"])
     if actions:
-        cues.append("Сверь все %d фрагментов действий; прерванное — попытка, не добавляй решения." % len(actions))
+        cues.append("Сверь все %d намерений: исполнение, попытка или причинное прерывание; авторские решения по характеру." % len(actions))
     for hit in (prose_lint.speakers(gm), prose_lint.mechanics(gm)):
         if hit:
             errors.append(hit["quote"])
