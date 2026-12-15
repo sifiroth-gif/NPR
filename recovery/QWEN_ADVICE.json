@@ -1,22 +1,22 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.029",
-  "anchor": "s45.text.029",
+  "checkpoint": "s45.text.031",
+  "anchor": "s45.text.031",
   "source_hashes": {
-    "s45.text.029": "2e5520677a942bdea39674fe301c89f9b9d7fde78b3bdf58e671f78e5c03d14b",
-    "s45.text.028": "3812900df727afb7c3f3dc4716072beebf3f42fb6a04356fa27ce44c1f57a227",
+    "s45.text.031": "a5f694093291e862a62329c5a7aea456a234486b8fb7f1c7a19d5bac3ddb265f",
+    "s45.text.030": "80cbf9f132a87933124916a81cdafc767bf455c176a83e66659ed290ebb46f25",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
     "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f",
-    "s45.text.012": "862ac488889db1a03c16d1e72104faeab0177edc6f8efc7c348ddb3629e54631"
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952"
   },
   "ranges": {
-    "s45.text.029": [
-      2165,
-      2700
+    "s45.text.031": [
+      1362,
+      1877
     ],
-    "s45.text.028": [
-      2542,
-      3045
+    "s45.text.030": [
+      848,
+      1340
     ],
     "s45.text.008": [
       1020,
@@ -26,29 +26,34 @@
       1544,
       2063
     ],
-    "s45.text.012": [
-      2302,
-      2790
+    "s45.text.015": [
+      4816,
+      5273
     ]
   },
   "selection": {
-    "s45.text.029": "recent",
-    "s45.text.028": "recent",
+    "s45.text.031": "recent",
+    "s45.text.030": "recent",
     "s45.text.008": "route",
     "s45.text.011": "e5",
-    "s45.text.012": "e5"
+    "s45.text.015": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.029",
-    "request_sha256": "7893228256613581de258c7082082b0886fed620af87f9af62a8e2e67350739d",
+    "cursor": "s45.text.031",
+    "request_sha256": "d43e4db53e03413c186abffac3ae8dbd689f5d81e34a9ac4074fec0b7bde3180",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s45.text.029",
-        "quote": "Я уже Сато велела вас не трогать. Он полчаса ходил вокруг, всё спрашивал, можно ли вам завтрак оставить."
+        "kind": "change",
+        "source": "s45.text.031",
+        "quote": "Теперь в этих словах слышалось нечто совсем иное. Мужчина впервые за время их знакомства говорил о предстоящей зиме так, словно рассчитывал в ней участвовать."
+      },
+      {
+        "kind": "npc",
+        "source": "s45.text.030",
+        "quote": "— Не хочу, чтобы он заранее мучился."
       }
     ]
   }
