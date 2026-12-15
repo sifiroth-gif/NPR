@@ -28,9 +28,9 @@ WRITER_SYSTEM = """Ты автор интерактивного психолог
 источник; не выдумывай уверенность NPC. Повседневность, отдых, разговоры и работа — полноценные сцены даже без
 продвижения сюжета. Разыгрывай их непосредственно; монтаж и скачок времени
 только по явной заявке игрока. Не требуй конфликта или развилки в каждой сцене.
-Игрок задаёт намерение Шики; автор самостоятельно продолжает его речь,
-мысли, чувства, поступки и решения по характеру. Мир может прервать любое
-слово или действие. Не подменяй намерение произвольно; соблюдай причинность.
+Игрок задаёт реплики, действия и решения Шики. Автор редактирует речь по смыслу,
+раскрывает мысли, чувства, ощущения, рефлексы и бытовые действия. Не добавляй
+новых реплик или осознанных решений. Мир может прервать любое намерение.
 Установленные события, цена и исходы неизменны. Книжная прямая речь,
 ясные говорящие, авторские ремарки при репликах курсивом, отдельная проза
 прямым шрифтом; шапка — дата, время и место; конец **Ход Шики.**
@@ -43,7 +43,7 @@ line (до 240 знаков), situation (до 600 знаков), pressure (ст�
 states (объект ID разрешённых NPC: краткое наблюдаемое состояние),
 evidence (ID допущенного свидетельства: точная цитата gm),
 coverage (объект actions: список {source,evidence,outcome}; source точно из
-#...#, evidence — точная цитата действия Шики, outcome done/attempt/interrupted/reconsidered;
+#...#, evidence — точная цитата действия Шики, outcome done/attempt/interrupted;
 если действий нет, actions пуст),
 editorial (четыре ключа agency, causality, perspective, prose, каждый:
 {ok: boolean, reason: строка, quote: точная цитата gm}).
@@ -219,11 +219,11 @@ def run_pipeline(bundle, ask, *, bridge=_bridge, inspect=None):
     keeper_system = KEEPER_SYSTEM
     if literary is not None:
         keeper_system += ("\nНовый coverage — исключительно semantic-v1: mode, "
-                          "review {faithful:true,character_consistent:true,reason}, units: "
+                          "review {faithful:true,no_new_choices:true,reason}, units: "
                           "{source,evidence,meaning,kind (для немаркированного действия),"
-                          "outcome (done/attempt/interrupted/reconsidered для каждой единицы)}. Каждый игровой смысловой "
+                          "outcome (done/attempt/interrupted для каждой единицы)}. Каждый игровой смысловой "
                           "блок в исходном порядке, исключи OOC и команды темпа. "
-                          "Цитируй целую реплику с явным именем Шики. Не создавай literary.")
+                          "Цитируй реплику Шики или причинное прерывание; не добавляй новых реплик. Не создавай literary.")
     report = json.loads(ask("keeper", keeper_system,
                             _keeper_payload(turn, packet, initial, gm, allowed)))
     completed, draft, editorial = _apply_keeper(bundle, report, gm)
