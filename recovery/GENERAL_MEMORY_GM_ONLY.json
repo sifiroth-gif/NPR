@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.087",
+  "cursor": "s44.text.088",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -993,22 +993,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s44.text.087:0": {
-      "aliases": [
-        "canon:s44.text.087:0",
-        "Прямая поправка игрока 15.12.2026: фотография Шики в Книге Бинго Кири изображает его двадцатилетним, не пятнадцатилетним; Сангэнган сформирован позднее (s19.031–033), поэтому по ст"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.087:0",
-      "kind": "canon",
-      "label": "Прямая поправка игрока 15.12.2026: фотография Шики в Книге Бинго Кири изображает его двадцатилетним, не пятнадцатилетним; Сангэнган сформирован позднее (s19.031–033), поэтому по ст",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.087"
       ]
     },
     "captain_x": {
@@ -30044,6 +30028,24 @@
         "s39.text.044"
       ]
     },
+    "place:bb6710de2f3e5b5a": {
+      "aliases": [
+        "place:bb6710de2f3e5b5a",
+        "Остров Сигэ, вход санитарной станции",
+        "Остров Сигэ",
+        "вход санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:bb6710de2f3e5b5a",
+      "kind": "place",
+      "label": "Остров Сигэ, вход санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.088"
+      ]
+    },
     "place:bb89e3edf8204443": {
       "aliases": [
         "place:bb89e3edf8204443",
@@ -39151,6 +39153,37 @@
         "s44.text.084"
       ]
     },
+    "sekiguchi_kento": {
+      "aliases": [
+        "sekiguchi kento",
+        "Кэнто"
+      ],
+      "facts": [],
+      "id": "sekiguchi_kento",
+      "kind": "npc",
+      "label": "Кэнто",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-14T08:08:30",
+          "excerpt": "с формулами на косяках. — Он идёт сюда, — *встревоженно произнёс молодой человек наверху.* — Я слышу, Кэнто. Останься у больных. Послышались неторопливые шаги по лестнице. Сэкигути спускался к входу. Его спутник остался наверху ещё на мгновение, затем двинулся",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.088"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Молодой спутник Сэкигути",
+          "seen": "s44.text.088",
+          "state": "По распоряжению спускается к больным."
+        }
+      ],
+      "sources": [
+        "recovery/cast/sekiguchi_kento.json",
+        "s44.text.088"
+      ]
+    },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
@@ -39174,18 +39207,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.087",
-          "state": "Визуально опознан на станции Сигэ, узнал о постороннем, запретил спутнику выходить."
+          "seen": "s44.text.088",
+          "state": "За входной дверью, видит лицо Шики, спрашивает принадлежность; удерживает незавершённую формулу. Назвал двух людей больными."
         },
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "state": "Визуально опознан на станции Сигэ, узнал о постороннем, запретил спутнику выходить."
+          "state": "За входной дверью, видит лицо Шики, спрашивает принадлежность; удерживает незавершённую формулу. Назвал двух людей больными."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
         "recovery/HOT.json",
-        "s44.text.087"
+        "s44.text.088"
       ]
     },
     "senior_orderly": {
@@ -39505,7 +39538,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.087"
+          "seen": "s44.text.088"
         }
       ],
       "sources": [
@@ -43632,5 +43665,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4482
+  "source_turns_indexed": 4483
 }

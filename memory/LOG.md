@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.088: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`)
 - s44.text.087: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), поправки игрока: 1
 - s44.text.086: Тёдзюро (`npc/chojuro`)
 - s44.text.085: Тёдзюро (`npc/chojuro`)
@@ -49,4 +50,3 @@
 - s44.text.031: Хаяма Кэйдзо (`npc/hayama_keizo`), Минаги Дзэн (`npc/minagi_zen`), вещь `fuchikage_haori`, вещь `fuchikage_hat`
 - s44.text.030: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`, вещь `fuchi_operating_contract_proposal`
 - s44.text.029: вещь `fuchi_operating_contract_proposal`
-- s44.text.028: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`
