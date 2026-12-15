@@ -1,14 +1,16 @@
-# Карта мира NPR · на ходе `s44.text.076`
+# Карта мира NPR · на ходе `s44.text.077`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (589) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (438)
-- Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida` · в сцене
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi` · в сцене
-- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame` · в сцене
+## Персонажи (439)
+- Кэй — Пострадавший работник торгового дома Аоки · `npc/aoki_patient_kei` · в сцене
+- Накамура Михо (Накамура, Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho` · в сцене
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
+- Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida`
+- Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Араи Рё (Араи) — Пленный выживший исполнитель второго отряда · `npc/glassmaker_captive_arai`
 - Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
 - Хаяма Кэйдзо (Хаяма, Кэйдзо) — Преемник Минаги: принял обязательства МД-091 полностью на прежних условиях 09.0… · `npc/hayama_keizo`
@@ -435,7 +437,6 @@
 - Мидарэ — генин, участник (на 1283, экзамен) · `npc/midare`
 - Мисуми Цуруги (Мисуми, Цуруги) — генин, участник (на 1283, экзамен) · `npc/misumi`
 - Муби — генин, участник (на 1283, экзамен) · `npc/mubi`
-- Накамура Михо (Михо) — секретарь протокола при проверочных беседах комиссии (на 1283, экзамен) · `npc/exam_commission_secretary_nakamura`
 - Оборо — генин, участник (на 1283, экзамен) · `npc/oboro`
 - Осава Нари (Нари) — генин, участница (на 1283, экзамен) · `npc/kusa_rival2`
 - Темари — генин, участница (на 1283, экзамен) · `npc/temari`
@@ -448,11 +449,12 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (313)
+## Вещи (314)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
 - `alliance_intel_mimics_s25` · `items/alliance_intel_mimics_s25`
+- `aoki_medical_records` · `items/aoki_medical_records`
 - `arakawa_patient_ampoule` · `items/arakawa_patient_ampoule`
 - `arakawa_transport_copy` · `items/arakawa_transport_copy`
 - `arata_gifts_children_s36` · `items/arata_gifts_children_s36`

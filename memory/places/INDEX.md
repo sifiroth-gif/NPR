@@ -248,6 +248,7 @@
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
 - Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
+- Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 3 ход(ов), s22–s44
 - Страна Молнии, окрестности Кумогакуре · `places/strana-molnii-okrestnosti-kumogakure` · 3 ход(ов), s25–s25
 - Страна Огня, дорога за пределами Конохагакуре · `places/strana-ognya-doroga-za-predelami-konokhagakure` · 3 ход(ов), s16–s16
 - Страна Огня, лес у пункта выплаты наград · `places/strana-ognya-les-u-punkta-vyplaty-nagrad` · 3 ход(ов), s15–s15
@@ -314,7 +315,6 @@
 - Седьмой колодец, двор комплекса Кэйсин перед приёмным архивом П-4 · `places/sedmoy-kolodets-dvor-kompleksa-keysin-pered-priemnym-arkhivo` · 2 ход(ов), s09–s09
 - Севернее Горного кладбища, подземные галереи · `places/severnee-gornogo-kladbishcha-podzemnye-galerei` · 2 ход(ов), s28–s28
 - Старая переправа, северная граница Страны Травы · `places/staraya-pereprava-severnaya-granitsa-strany-travy` · 2 ход(ов), s11–s11
-- Страна Горячих Источников, северный торговый тракт · `places/strana-goryachikh-istochnikov-severnyy-torgovyy-trakt` · 2 ход(ов), s22–s22
 - Страна Горячих Источников, ущелье Куромори · `places/strana-goryachikh-istochnikov-ushchele-kuromori` · 2 ход(ов), s09–s09
 - Страна Камня, торговое поселение в южных предгорьях · `places/strana-kamnya-torgovoe-poselenie-v-yuzhnykh-predgoryakh` · 2 ход(ов), s21–s21
 - Страна Молнии, закрытая прибрежная гавань · `places/strana-molnii-zakrytaya-pribrezhnaya-gavan` · 2 ход(ов), s25–s25

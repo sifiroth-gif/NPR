@@ -1,7 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s44.text.076",
+ "cursor": "s44.text.077",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s44.text.077",
+   "kind": "name",
+   "text": "aoki_doctor_miho: часть имени (Накамура) совпадает с hell_inmate_nakamura"
+  },
+  {
+   "turn": "s44.text.077",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4897 знаков (норма до 4000); крупнее всего: cast 1122, things 1044, scene 924."
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }

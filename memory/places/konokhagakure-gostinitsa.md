@@ -9,7 +9,8 @@
 ## Кто здесь говорил с Шики
 - Хаясэ Рэн · `npc/ren` — 7 ход(ов)
 - Мидзухара Аки · `npc/aki` — 6 ход(ов)
-- Накамура Михо · `npc/exam_commission_secretary_nakamura` — 1 ход(ов)
+- Накамура Михо · `npc/aoki_doctor_miho` — 1 ход(ов)
+- Накамура · `npc/hell_inmate_nakamura` — 1 ход(ов)
 - Кабуто Якуши · `npc/kabuto` — 1 ход(ов)
 
 ## Как место записано в ходах

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.076",
+  "cursor": "s44.text.077",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -290,6 +290,112 @@
       ],
       "sources": [
         "recovery/cast/aoda.json"
+      ]
+    },
+    "aoki_doctor_miho": {
+      "aliases": [
+        "aoki doctor miho",
+        "Накамура Михо"
+      ],
+      "facts": [],
+      "id": "aoki_doctor_miho",
+      "kind": "npc",
+      "label": "Накамура Михо",
+      "mention_count": 13,
+      "mentions": [
+        {
+          "at": "0001-07-03T08:02:00",
+          "excerpt": "н посмотрел на секретаря. **Хасэгава\\:** — Запишите дословно. «Противник представлял потенциальную угрозу». **Накамура Михо\\:** — Записано. Перо заскользило по бумаге. Хасэгава переплёл пальцы и откинулся на спинку стула. Несколько секунд он изучал Шики, словн",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.082"
+        },
+        {
+          "at": "0001-07-07T11:15:00",
+          "excerpt": "тыскать Кабуто Якуши. Не угрожал. Не требовал. Отчего-то это не делало просьбу менее настораживающей. **Накамура Михо\\:** — Я передам сообщение немедленно. Но срочная доставка по личным вопросам не предусмотрена. Она вытащила из регистрационного журнала карточ",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.113"
+        },
+        {
+          "at": "0001-07-07T11:19:00",
+          "excerpt": "ась. И теперь Шики зачем-то добивался второй. Женщина провела большим пальцем по краю закрытой папки. **Накамура Михо\\:** — Тогда надеюсь, вы сумеете договориться. Ни просьбы объяснить причину, ни дополнительного вопроса. Но когда Шики вышел, Накамура ещё неск",
+          "source": "archive/session-001-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s01.text.114"
+        },
+        {
+          "at": "0028-09-13T21:42:00",
+          "excerpt": "чернил. — Доктор Мугами? — *спросила она, и при виде протектора на плече Шики её лицо заметно оживилось.* — Слава богу. Я Накамура Михо, местный врач. Думала, что вы будете только завтра. Из глубины коридора раздался звон разбившейся посуды. Женщина вздрогнула",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.077"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Врач лечебного отделения торгового дома Аоки",
+          "seen": "s44.text.077",
+          "state": "Встретила Шики, передала доступ к девяти историям, анализам и схеме установки, просит первым осмотреть Кэя."
+        },
+        {
+          "role": "Врач лечебного отделения торгового дома Аоки",
+          "state": "Встретила Шики, передала доступ к девяти историям, анализам и схеме установки, просит первым осмотреть Кэя."
+        }
+      ],
+      "sources": [
+        "recovery/cast/aoki_doctor_miho.json",
+        "recovery/HOT.json",
+        "s44.text.077"
+      ]
+    },
+    "aoki_medical_records": {
+      "aliases": [
+        "aoki medical records",
+        "Девять историй болезни, результаты анализов и схема установки Аоки"
+      ],
+      "facts": [],
+      "id": "aoki_medical_records",
+      "kind": "item",
+      "label": "Девять историй болезни, результаты анализов и схема установки Аоки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Накамура Михо",
+          "since": "s44.text.077"
+        }
+      ],
+      "sources": [
+        "s44.text.077"
+      ]
+    },
+    "aoki_patient_kei": {
+      "aliases": [
+        "aoki patient kei",
+        "Кэй"
+      ],
+      "facts": [],
+      "id": "aoki_patient_kei",
+      "kind": "npc",
+      "label": "Кэй",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "Пострадавший работник торгового дома Аоки",
+          "seen": "s44.text.077",
+          "state": "В сознании, сидит в палате; мелкий тремор правой кисти, уронил стакан, со слов врача сегодня нарушена функция и левой руки."
+        },
+        {
+          "role": "Пострадавший работник торгового дома Аоки",
+          "state": "В сознании, сидит в палате; мелкий тремор правой кисти, уронил стакан, со слов врача сегодня нарушена функция и левой руки."
+        }
+      ],
+      "sources": [
+        "recovery/cast/aoki_patient_kei.json",
+        "recovery/HOT.json",
+        "s44.text.077"
       ]
     },
     "arai_mitiko": {
@@ -3353,15 +3459,10 @@
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
           "seen": "s44.text.076",
           "state": "Добровольно разоружился; временная передача в Футигакурэ согласована, ожидает обычного транспорта под охраной Ивы. Предложил инженерную работу после суда, если будет возможность."
-        },
-        {
-          "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Добровольно разоружился; временная передача в Футигакурэ согласована, ожидает обычного транспорта под охраной Ивы. Предложил инженерную работу после суда, если будет возможность."
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_ishida.json",
-        "recovery/HOT.json"
+        "recovery/cast/glassmaker_ishida.json"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -3758,11 +3859,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.055"
+          "turn": "s44.text.077"
         }
       ],
       "sources": [
-        "s44.text.055"
+        "s44.text.077"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3780,11 +3881,11 @@
         {
           "holder": "Хаяма Кэйдзо",
           "since": "s44.text.033",
-          "turn": "s44.text.055"
+          "turn": "s44.text.077"
         }
       ],
       "sources": [
-        "s44.text.055"
+        "s44.text.077"
       ]
     },
     "hayama_high_risk_contracts_1305_09_13": {
@@ -4311,7 +4412,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4319,13 +4420,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0023-04-02T09:37:23",
-          "excerpt": "отростком, предложил Катори обратиться к мечу внутри себя. Тацу подошёл и получил лечение поверхностных повреждений; Накамура не лечился. Катори сообщила, что слышит Садзанами.",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.078"
         },
         {
           "at": "0023-04-02T09:45:23",
@@ -4340,6 +4434,13 @@
           "source": "archive/session-034-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s34.text.080"
+        },
+        {
+          "at": "0028-09-13T21:42:00",
+          "excerpt": "чернил. — Доктор Мугами? — *спросила она, и при виде протектора на плече Шики её лицо заметно оживилось.* — Слава богу. Я Накамура Михо, местный врач. Думала, что вы будете только завтра. Из глубины коридора раздался звон разбившейся посуды. Женщина вздрогнула",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.077"
         }
       ],
       "projections": [
@@ -5402,7 +5503,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 487,
+      "mention_count": 488,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5410,13 +5511,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-13T21:09:00",
-          "excerpt": "#по коммуникатору# Итачи, а можешь на месте помочь, кстати и Кисамэ тоже не помешал бы, хочу что бы участвовал в перевозке обвиняемых. Я что-то немного тревожась. Вы согласны господа? **Среда, 13 сен",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.074"
         },
         {
           "at": "0028-09-13T21:09:40",
@@ -5431,23 +5525,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.076"
+        },
+        {
+          "at": "0028-09-13T21:42:00",
+          "excerpt": "Да и если возможно Итачи, попрошу тебя взять контроль за возможными переездами. Надо правда искать себе заместителя. Эххххх ......#мастеру: литературный навык во всех аспектах просел. Дальше по игре,",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.077"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.076",
-          "state": "Прибыл в северные выработки со Шики, лично согласует с Ивой перевозку и охрану обвиняемых."
-        },
-        {
-          "state": "Прибыл в северные выработки со Шики, лично согласует с Ивой перевозку и охрану обвиняемых."
+          "seen": "s44.text.077",
+          "state": "На месте в шахте с Кисамэ, принял контроль добровольного переселения, расспрашивает Масару; вопрос формальной должности отложен."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s44.text.076"
+        "s44.text.077"
       ]
     },
     "itachi_puppet": {
@@ -7508,15 +7605,10 @@
         {
           "seen": "s44.text.076",
           "state": "Прибыл в северные выработки с Самэхадой; остаётся с Итачи для сопровождения пятерых обвиняемых."
-        },
-        {
-          "state": "Прибыл в северные выработки с Самэхадой; остаётся с Итачи для сопровождения пятерых обвиняемых."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s44.text.076"
+        "recovery/cast/kisame.json"
       ]
     },
     "konan": {
@@ -10351,27 +10443,6 @@
       ],
       "sources": [
         "recovery/cast/mu.json"
-      ]
-    },
-    "mu_edo_talisman_s28": {
-      "aliases": [
-        "mu edo talisman s28",
-        "Управляющий кунай внешней половины Муу"
-      ],
-      "facts": [],
-      "id": "mu_edo_talisman_s28",
-      "kind": "item",
-      "label": "Управляющий кунай внешней половины Муу",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s28.text.032"
-        }
-      ],
-      "sources": [
-        "s28.text.032"
       ]
     },
     "mugami_karin": {
@@ -16465,13 +16536,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.076",
         "s44.text.070",
         "s44.text.071",
         "s44.text.072",
         "s44.text.073",
         "s44.text.074",
-        "s44.text.075"
+        "s44.text.075",
+        "s44.text.076"
       ]
     },
     "place:332d3a00ee5e1f4c": {
@@ -19940,6 +20011,25 @@
         "s13.text.032",
         "s13.text.037",
         "s13.text.038"
+      ]
+    },
+    "place:55840117ae19c28c": {
+      "aliases": [
+        "place:55840117ae19c28c",
+        "Страна Горячих Источников, северный торговый тракт, лечебное отделение торгового дома Аоки",
+        "Страна Горячих Источников",
+        "северный торговый тракт",
+        "лечебное отделение торгового дома Аоки"
+      ],
+      "facts": [],
+      "id": "place:55840117ae19c28c",
+      "kind": "place",
+      "label": "Страна Горячих Источников, северный торговый тракт, лечебное отделение торгового дома Аоки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.077"
       ]
     },
     "place:55f55208113e6983": {
@@ -39166,7 +39256,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.076"
+          "seen": "s44.text.077"
         }
       ],
       "sources": [
@@ -42942,13 +43032,6 @@
   },
   "links": [
     {
-      "from": "mu_edo_talisman_s28",
-      "source": "s28.text.032",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_communicator_s28",
       "source": "s28.text.053",
       "status": "projected",
@@ -43286,7 +43369,7 @@
     },
     {
       "from": "hayama_high_contracts_1305_09_13",
-      "source": "s44.text.055",
+      "source": "s44.text.077",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
@@ -43300,7 +43383,7 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.055",
+      "source": "s44.text.077",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43360,8 +43443,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "aoki_medical_records",
+      "source": "s44.text.077",
+      "status": "projected",
+      "to": "Накамура Михо",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4471
+  "source_turns_indexed": 4472
 }
