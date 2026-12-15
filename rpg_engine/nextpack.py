@@ -643,6 +643,13 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
         pack["qwen_advice"] = advice
         if _size(pack) > TARGET_BYTES:
             pack.pop("qwen_advice", None)
+    # Optional literary proposal: cannot evict canon or Qwen evidence.
+    from .gemma_bridge import draft_for_pack
+    literary = draft_for_pack(state_dir, pack)
+    if literary and _size(pack) < TARGET_BYTES:
+        pack["gemma_draft"] = literary
+        if _size(pack) > TARGET_BYTES:
+            pack.pop("gemma_draft", None)
     _write(state_dir, pack)
     return pack
 
