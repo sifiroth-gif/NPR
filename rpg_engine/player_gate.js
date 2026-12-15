@@ -122,10 +122,10 @@
       const k=op.op,quote=op.quote;
       if(!["add","revoke","replace"].includes(k)||typeof quote!=="string"||!quote.trim())return ["directive_ops: operation and verbatim quote required"];
       if(!text.includes(quote)||!addressed.some(x=>x.includes(norm(quote))))return ["directive_ops: quote is not in player GM address"];
-      if(["revoke","replace"].includes(k)&&(!/^dir_[0-9a-f]{16}$/.test(op.id||"")||!cancel.test(quote)))return ["directive_ops: explicit cancellation and target ID required"];
+      if(["revoke","replace"].includes(k)&&((typeof op.id!=="string"||!/^dir_[0-9a-f]{16}$/.test(op.id))||!cancel.test(quote)))return ["directive_ops: explicit cancellation and target ID required"];
       if(["add","replace"].includes(k)){
         if(typeof op.text!=="string"||!op.text.trim()||!quote.includes(op.text))return ["directive_ops: new text must be a verbatim part of quote"];
-        if(!["general","shiki"].includes(op.scope??"shiki"))return ["directive_ops: invalid scope"];
+        if(!["general","shiki"].includes(Object.hasOwn(op,"scope")?op.scope:"shiki"))return ["directive_ops: invalid scope"];
         if(op.scope==="general"&&!rx("\\b(?:в любой игре|для всех игр|во всех кампаниях|общ[еи]е правил[\\p{L}\\p{N}_]*)\\b").test(quote))return ["directive_ops: general scope must be explicit"];
         if(k==="add"&&(!permanent.test(quote)||cancel.test(quote)||quote.includes("?")||question.test(quote)||one.test(quote)))return ["directive_ops: add requires explicit ongoing instruction, not question/one-shot"];
         if(k==="replace"&&(op.text.includes("?")||one.test(op.text)))return ["directive_ops: replacement cannot be a question/one-shot"];
