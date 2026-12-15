@@ -177,8 +177,24 @@
     const errs=errors.slice(), count=parts.filter(u=>u.type==="action").length;
     const result=()=>({ok:errs.length===0,errors:errs,units:parts,actions:count,mode:"semantic-v1"});
     const review=cov.review;
-    if(!review||review.faithful!==true||review.no_new_choices!==true||typeof review.reason!=="string"||!review.reason.trim())errs.push("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности");
+    const match=/^s(\d+)\.text\.(\d+)$/.exec(turn.id||"");
+    const shared=!!match&&(Number(match[1])>45||(Number(match[1])===45&&Number(match[2])>=24));
+    if(!review||review.faithful!==true||(shared?review.character_consistent!==true:review.no_new_choices!==true)||typeof review.reason!=="string"||!review.reason.trim())errs.push("semantic-v1: нужна содержательная редакторская проверка смысла и субъектности");
     if(!Array.isArray(rows)||rows.length!==parts.length){errs.push("semantic-v1: требуется ровно "+parts.length+" свидетельств смысловых единиц");return result();}
+    // Since s45.024, the player supplies intentions; the author may continue Shiki.
+    // Evidence may be the world's interruption rather than a completed Shiki utterance.
+    if(shared){
+      for(let i=0;i<parts.length;i++){
+        const u=parts[i],row=rows[i];
+        if(!row||row.source!==u.source||typeof row.meaning!=="string"||!row.meaning.trim()||
+           typeof row.evidence!=="string"||!row.evidence.trim()||!gm.includes(row.evidence)||/[<>]/.test(row.evidence)){
+          errs.push("semantic-v1: нет точного источника, свидетельства или объяснения исхода: "+u.source);continue;
+        }
+        if(!["done","attempt","interrupted","reconsidered"].includes(row.outcome))
+          errs.push("semantic-v1: намерение требует done/attempt/interrupted/reconsidered: "+u.source);
+      }
+      return result();
+    }
     const actor=/^(?:Мугами[ \t]+)?Шики(?:[ \t,.:]|$)/;
     const named=/(?:^|[^а-яё])(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
     const verb=/(?:сказал|ответил|добавил|спросил|заметил|проговорил|произ[н]?[её]с|уточнил|продолжил|повторил|пояснил|объяснил|признался|возразил|отозвался|прошептал|пробормотал|воскликнул|усмехнулся|рассмеялся|пошутил|попросил|согласился|буркнул|перебил|промолвил|улыбнулся)[ \t]+(?:Мугами[ \t]+)?Шики(?:$|[^а-яё])/i;
