@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.066",
+  "cursor": "s44.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3343,18 +3343,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s44.text.066",
-          "state": "Согласен предстать перед судом, интересуется условиями содержания в Футигакурэ; не решает сдачу за остальных."
+          "seen": "s44.text.067",
+          "state": "Согласен показать пленника и предстать перед судом; не утверждает виновность Накано без доказательств, хочет безопасных опросов рабочих."
         },
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Согласен предстать перед судом, интересуется условиями содержания в Футигакурэ; не решает сдачу за остальных."
+          "state": "Согласен показать пленника и предстать перед судом; не утверждает виновность Накано без доказательств, хочет безопасных опросов рабочих."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
         "recovery/HOT.json",
-        "s44.text.066"
+        "s44.text.067"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -7910,7 +7910,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7918,13 +7918,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-13T18:12:30",
-          "excerpt": "достал коммуникатор и связался с канцелярией Цучикагэ. Через некоторое время в динамике раздался голос Куроцучи: — Шики? Мне доложили о двух твоих заказах. Что-нибудь случилось? — Госпожа Цучикагэ, я тут у… Слушай, Стекольщик, а у тебя имя-то есть? — *спросил ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.064"
         },
         {
           "at": "0028-09-13T18:17:00",
@@ -7939,19 +7932,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.066"
+        },
+        {
+          "at": "0028-09-13T18:22:00",
+          "excerpt": "аленькая. Перемещение обвиняемого — это вопрос безопасности обвиняемого. — Да я поняла тебя, Шики! — *Куроцучи выдохнула прямо в микрофон, и резкость её голоса сменилась почти личной досадой.* — Думаешь, мне самой нравится, что за право привести человека на до",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.067"
         }
       ],
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s44.text.066",
+          "seen": "s44.text.067",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         }
       ],
       "sources": [
         "recovery/cast/kurotsuchi.json",
-        "s44.text.066"
+        "s44.text.067"
       ]
     },
     "kusa_border_officer": {
@@ -15709,14 +15709,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.066",
+        "s44.text.067",
         "s44.text.059",
         "s44.text.060",
         "s44.text.061",
         "s44.text.062",
         "s44.text.063",
         "s44.text.064",
-        "s44.text.065"
+        "s44.text.065",
+        "s44.text.066"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39040,7 +39041,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.066"
+          "seen": "s44.text.067"
         }
       ],
       "sources": [
@@ -43279,5 +43280,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4461
+  "source_turns_indexed": 4462
 }
