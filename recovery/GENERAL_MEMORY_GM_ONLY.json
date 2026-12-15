@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.055",
+  "cursor": "s44.text.056",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2824,11 +2824,12 @@
       "projections": [
         {
           "holder": "Распорядитель резиденции",
-          "since": "s44.text.030"
+          "since": "s44.text.030",
+          "turn": "s44.text.056"
         }
       ],
       "sources": [
-        "s44.text.030"
+        "s44.text.056"
       ]
     },
     "fuchi_operating_summary_1305_09_11": {
@@ -2845,63 +2846,56 @@
       "projections": [
         {
           "holder": "Хозяйственная служба Футигакурэ",
-          "since": "s44.text.003"
+          "since": "s44.text.003",
+          "turn": "s44.text.056"
         }
       ],
       "sources": [
-        "s44.text.003"
+        "s44.text.056"
       ]
     },
     "fuchikage_haori": {
       "aliases": [
         "fuchikage haori",
-        "Церемониальная мантия Футикагэ"
+        "Церемониальная мантия Сэнкагэ"
       ],
       "facts": [],
       "id": "fuchikage_haori",
       "kind": "item",
-      "label": "Церемониальная мантия Футикагэ",
+      "label": "Церемониальная мантия Сэнкагэ",
       "mention_count": 0,
       "mentions": [],
       "projections": [
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s44.text.031"
+          "turn": "s44.text.056"
         }
       ],
       "sources": [
-        "s44.text.031"
+        "s44.text.056"
       ]
     },
     "fuchikage_hat": {
       "aliases": [
         "fuchikage hat",
-        "Шляпа Футикагэ"
+        "Шляпа Сэнкагэ"
       ],
       "facts": [],
       "id": "fuchikage_hat",
       "kind": "item",
-      "label": "Шляпа Футикагэ",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0028-08-19T15:45:00",
-          "excerpt": "исела карта Страны Рек. У дальней стены поставили длинный стол для совещаний, а на подоконнике лежала нефритовая шляпа Футикагэ с белым полем и иероглифом 淵. На столе действительно оказалось много бумаг. Среди них — первые заявки на миссии, перечень штатных до",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.024"
-        }
-      ],
+      "label": "Шляпа Сэнкагэ",
+      "mention_count": 0,
+      "mentions": [],
       "projections": [
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s44.text.031"
+          "turn": "s44.text.056"
         }
       ],
       "sources": [
-        "s44.text.031"
+        "s44.text.056"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -2918,11 +2912,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s43.text.063"
+          "since": "s43.text.063",
+          "turn": "s44.text.056"
         }
       ],
       "sources": [
-        "s43.text.063"
+        "s44.text.056"
       ]
     },
     "fuin_master_v7": {
@@ -24759,9 +24754,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.055",
+        "s44.text.056",
         "s44.text.052",
-        "s44.text.054"
+        "s44.text.054",
+        "s44.text.055"
       ]
     },
     "place:89db43f82d950164": {
@@ -38969,7 +38965,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.055"
+          "seen": "s44.text.056"
         }
       ],
       "sources": [
@@ -43033,14 +43029,14 @@
     },
     {
       "from": "fuchikage_haori",
-      "source": "s44.text.031",
+      "source": "s44.text.056",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "fuchikage_hat",
-      "source": "s44.text.031",
+      "source": "s44.text.056",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43054,7 +43050,7 @@
     },
     {
       "from": "fuchikage_office_hiraishin",
-      "source": "s43.text.063",
+      "source": "s44.text.056",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43124,7 +43120,7 @@
     },
     {
       "from": "fuchi_operating_summary_1305_09_11",
-      "source": "s44.text.003",
+      "source": "s44.text.056",
       "status": "projected",
       "to": "Хозяйственная служба Футигакурэ",
       "type": "held_by"
@@ -43145,7 +43141,7 @@
     },
     {
       "from": "fuchi_operating_contract_proposal",
-      "source": "s44.text.030",
+      "source": "s44.text.056",
       "status": "projected",
       "to": "Распорядитель резиденции",
       "type": "held_by"
