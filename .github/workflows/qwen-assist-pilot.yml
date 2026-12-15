@@ -1,0 +1,62 @@
+name: Qwen assist isolated pilot
+on:
+  push:
+    branches: [qwen-assist-pilot]
+    paths: ["rpg_engine/qwen_assist.py", "tests/test_qwen_assist.py", ".github/workflows/qwen-assist-pilot.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: qwen-assist-pilot
+  cancel-in-progress: true
+jobs:
+  pilot:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -p test_qwen_assist.py -v
+      - name: Cache pinned model
+        uses: actions/cache@v4
+        with:
+          path: .npr-qwen-pilot
+          key: npr-qwen-4b-8d43d974-b12678-v1
+      - name: Verify weights and runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .npr-qwen-pilot
+          cd .npr-qwen-pilot
+          if [ ! -f llama.tar.gz ]; then
+            curl -fL --retry 2 --max-time 120 -o llama.tar.gz.part https://github.com/ggml-org/llama.cpp/releases/download/b12678/llama-b12678-bin-ubuntu-x64.tar.gz
+            mv llama.tar.gz.part llama.tar.gz
+          fi
+          echo '6ab90945ce1190484b060c74ba9e5bda918c7d2f05559c6d2d4e40d9c1ffd904  llama.tar.gz' | sha256sum -c -
+          if [ ! -f model.gguf ]; then
+            curl -fL --retry 2 --max-time 420 -o model.gguf.part https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf
+            mv model.gguf.part model.gguf
+          fi
+          test "$(stat -c %s model.gguf)" = 3032091584
+          echo '217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14  model.gguf' | sha256sum -c -
+      - name: Synthetic inference only
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$PWD/.npr-qwen-pilot"
+          tar xzf "$d/llama.tar.gz" -C "$RUNNER_TEMP"
+          server="$(find "$RUNNER_TEMP" -type f -name llama-server -print -quit)"
+          test -n "$server"
+          "$server" -m "$d/model.gguf" --host 127.0.0.1 --port 8080 -c 4096 -np 1 -t 4 -ngl 0 --jinja >"$RUNNER_TEMP/qwen.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8080/health >/dev/null 2>&1; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:8080/health >/dev/null
+          python -m rpg_engine.qwen_assist
