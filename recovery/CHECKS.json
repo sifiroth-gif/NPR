@@ -1,13 +1,8 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s44.text.032",
+ "cursor": "s44.text.033",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s44.text.030",
-   "kind": "player",
-   "text": "реплика игрока вошла в сцену на 11%: слова Шики переносятся в прозу полностью и в заданном порядке"
-  },
   {
    "turn": "s44.text.031",
    "kind": "write",
@@ -24,9 +19,9 @@
    "text": "Запись хода: повторно открыты archive/turns/s38/s38.text.007.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   },
   {
-   "turn": "s44.text.032",
-   "kind": "will",
-   "text": "«Хаяма Кэйдзо» появляется уже 4 раз, а воли у него нет: задай d.cast.hayama_keizo.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s44.text.033",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4211 знаков (норма до 4000); крупнее всего: cast 1092, things 675, cognition 540."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."

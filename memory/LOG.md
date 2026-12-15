@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.033: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`
 - s44.text.032: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `md091_balance_1305_09_13`
 - s44.text.031: Хаяма Кэйдзо (`npc/hayama_keizo`), Минаги Дзэн (`npc/minagi_zen`), вещь `fuchikage_haori`, вещь `fuchikage_hat`
 - s44.text.030: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`, вещь `fuchi_operating_contract_proposal`
