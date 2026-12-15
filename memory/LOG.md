@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.054: вещь `hayama_contract_route_1305_09_13`, бой, поправки игрока: 1
 - s44.text.053: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
 - s44.text.052: вещь `fuchi_earth_hostages_receipt_1305_09_13`
 - s44.text.051: вещь `shiki_hiraishin_earth_mill_door`
