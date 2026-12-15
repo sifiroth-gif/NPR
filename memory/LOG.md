@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.038: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`)
 - s45.text.037: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), вещь `shiki_hiraishin_sakura_coin_s43`
 - s45.text.036: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), план сюжета
 - s45.text.034: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
@@ -59,4 +60,3 @@
 - s44.text.073: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Араи Рё (`npc/glassmaker_captive_arai`), Куроцучи (`npc/kurotsuchi`), Итачи Учиха (`npc/itachi`), вещь `ishida_labor_claim_copies`, вещь `ishida_custody_act`, поправки игрока: 1
 - s44.text.072: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Итачи Учиха (`npc/itachi`), вещь `ishida_resettlement_list`, вещь `ishida_labor_claim_copies`
 - s44.text.071: Итачи Учиха (`npc/itachi`)
-- s44.text.070: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)

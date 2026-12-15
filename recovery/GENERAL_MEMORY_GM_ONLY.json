@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.037",
+  "cursor": "s45.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -987,12 +987,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.098",
-          "state": "Вернулся в палату, слышал рассказ Шики и предупреждение Каваки; демонстрации регенерации не видел."
+          "seen": "s45.text.038",
+          "state": "Пришёл с водой, увидел резко ослабленного Шики и услышал, что тот спасал пациентов."
+        },
+        {
+          "state": "Пришёл с водой, увидел резко ослабленного Шики и услышал, что тот спасал пациентов."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "recovery/HOT.json",
+        "s45.text.038"
       ]
     },
     "captain_x": {
@@ -7597,8 +7602,7 @@
     "kirigakure_med_kawase_midori": {
       "aliases": [
         "kirigakure med kawase midori",
-        "Кавасэ Мидори",
-        "kirigakure_med_kawase_midori"
+        "Кавасэ Мидори"
       ],
       "facts": [],
       "id": "kirigakure_med_kawase_midori",
@@ -7628,8 +7632,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kirigakure_med_kawase_midori.json",
-        "s45.text.037"
+        "recovery/cast/kirigakure_med_kawase_midori.json"
       ]
     },
     "kisame": {
@@ -10787,17 +10790,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.037",
-          "state": "В сознании в госпитале после спасения, увидел состояние Шики, спрашивает о сигнале."
+          "seen": "s45.text.038",
+          "state": "Узнал, почему Шики не ответил; рассказал, что ждал его появления, сидит на своей кровати."
         },
         {
-          "state": "В сознании в госпитале после спасения, увидел состояние Шики, спрашивает о сигнале."
+          "state": "Узнал, почему Шики не ответил; рассказал, что ждал его появления, сидит на своей кровати."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s45.text.037"
+        "s45.text.038"
       ]
     },
     "neji": {
@@ -13202,6 +13205,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s45.text.038",
         "s45.text.037"
       ]
     },
@@ -38829,17 +38833,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.037",
-          "state": "У кровати Шики, поддержала и начала медицинскую оценку."
+          "seen": "s45.text.038",
+          "state": "Измерила АД Шики 88/56, уложила удобнее, наблюдает."
         },
         {
-          "state": "У кровати Шики, поддержала и начала медицинскую оценку."
+          "state": "Измерила АД Шики 88/56, уложила удобнее, наблюдает."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s45.text.037"
+        "s45.text.038"
       ]
     },
     "sarada": {
@@ -39006,17 +39010,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.037",
-          "state": "Помог уложить Шики, отвечает Карин по коммуникатору."
+          "seen": "s45.text.038",
+          "state": "Сообщил Карин, что Шики в сознании, собрал его вещи, поддерживает разговор."
         },
         {
-          "state": "Помог уложить Шики, отвечает Карин по коммуникатору."
+          "state": "Сообщил Карин, что Шики в сознании, собрал его вещи, поддерживает разговор."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s45.text.037"
+        "s45.text.038"
       ]
     },
     "sayu": {
@@ -40033,8 +40037,7 @@
         }
       ],
       "sources": [
-        "s43.text.097",
-        "s45.text.037"
+        "s43.text.097"
       ]
     },
     "shiki_internal_diagnostics_s35": {
@@ -43906,5 +43909,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4523
+  "source_turns_indexed": 4524
 }
