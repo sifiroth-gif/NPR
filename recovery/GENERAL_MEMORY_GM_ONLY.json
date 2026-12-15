@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.034",
+  "cursor": "s44.text.035",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3727,11 +3727,12 @@
       "projections": [
         {
           "holder": "Хаяма Кэйдзо",
-          "since": "s44.text.033"
+          "since": "s44.text.033",
+          "turn": "s44.text.035"
         }
       ],
       "sources": [
-        "s44.text.033"
+        "s44.text.035"
       ]
     },
     "hayama_high_risk_contracts_1305_09_13": {
@@ -3748,11 +3749,12 @@
       "projections": [
         {
           "holder": "Хаяма Кэйдзо",
-          "since": "s44.text.034"
+          "since": "s44.text.034",
+          "turn": "s44.text.035"
         }
       ],
       "sources": [
-        "s44.text.034"
+        "s44.text.035"
       ]
     },
     "hayama_keizo": {
@@ -3791,17 +3793,17 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.034",
-          "state": "Показал отдельные рискованные предложения, настаивает на чтении полных условий до принятия."
+          "seen": "s44.text.035",
+          "state": "Провёл запросы представителям заказчиков, предъявил материалы и расчёт комиссии; ждёт уточнения числа контрактов."
         },
         {
-          "state": "Показал отдельные рискованные предложения, настаивает на чтении полных условий до принятия."
+          "state": "Провёл запросы представителям заказчиков, предъявил материалы и расчёт комиссии; ждёт уточнения числа контрактов."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
         "recovery/HOT.json",
-        "s44.text.034"
+        "s44.text.035"
       ]
     },
     "hayashi_iii": {
@@ -28678,10 +28680,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.034",
+        "s44.text.035",
         "s44.text.031",
         "s44.text.032",
-        "s44.text.033"
+        "s44.text.033",
+        "s44.text.034"
       ]
     },
     "place:b3d0d5edc8d26bf2": {
@@ -38847,7 +38850,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.034"
+          "seen": "s44.text.035"
         }
       ],
       "sources": [
@@ -43058,19 +43061,19 @@
     },
     {
       "from": "hayama_high_contracts_1305_09_13",
-      "source": "s44.text.033",
+      "source": "s44.text.035",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
     },
     {
       "from": "hayama_high_risk_contracts_1305_09_13",
-      "source": "s44.text.034",
+      "source": "s44.text.035",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4430
+  "source_turns_indexed": 4431
 }
