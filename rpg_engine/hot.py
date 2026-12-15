@@ -587,6 +587,11 @@ def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
     if (session, number) >= (14, 24) and review is not None:
         if not isinstance(review, dict) or review.get("predecessor") != before_cursor.get("id"):
             raise TurnError(f"{turn['id']}: predecessor mismatch; expected {before_cursor.get('id')}")
+    from . import reactions
+    try:
+        reactions.transition(((candidate.get("_fight") or {}).get("active") or {}).get("reaction_window"), turn)
+    except ValueError as exc:
+        raise TurnError(str(exc)) from exc
     chapter_progress = narrative.advance(candidate.get("narrative"), turn, before_cursor.get("id"),
                                          before_cursor.get("at"), narrative_entry)
 

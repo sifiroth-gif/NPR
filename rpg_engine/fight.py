@@ -16,6 +16,7 @@
 """
 from __future__ import annotations
 
+import copy
 import hashlib
 import math
 from pathlib import Path
@@ -23,7 +24,7 @@ import json
 import re
 from datetime import datetime
 
-from . import bands, body
+from . import bands, body, reactions
 
 DICE = 12
 EXCHANGE_LIMIT = 6        # обменов в одном бою до требования развязки
@@ -383,8 +384,9 @@ def apply(hot, delta, turn, pool, legacy=None):
     """Бой, броски, раны, чакра одного хода. Возвращает замечания для CHECKS."""
     notes = []
     turn_id, at = turn["id"], turn["at"]
-    _regen(hot, at)
     state = hot.setdefault("_fight", {})
+    previous_window = (state.get("active") or {}).get("reaction_window")
+    _regen(hot, at)
     data = delta.get("fight") if isinstance(delta.get("fight"), dict) else {}
     if data.get("start"):
         start = data["start"] if isinstance(data["start"], dict) else {"id": str(data["start"])}
@@ -395,7 +397,7 @@ def apply(hot, delta, turn, pool, legacy=None):
                            "bursts": {}}
     active = state.get("active")
     if active and data:
-        if active.get("last") != turn_id:
+        if active.get("last") != turn_id and not previous_window:
             active["exchanges"] = int(active.get("exchanges") or 0) + 1
             active["last"] = turn_id
         for key, foe in (data.get("foes") or {}).items():
@@ -409,8 +411,18 @@ def apply(hot, delta, turn, pool, legacy=None):
         _note(notes, turn_id, "Бой с именным противником идёт, а d.fight в ходе нет: обмен не записан — "
               "его ход, кости и раны пропали.")
 
+    window = reactions.transition(previous_window, {**turn, "d": delta}, (active or {}).get("foes", {}))
+    if window and not active:
+        raise ValueError("REACTION_WINDOW: нет открытого боя")
     rolled = _rolls(hot, delta, turn_id, pool, notes, legacy)
-    if active and data and not data.get("end"):
+    if active:
+        if window:
+            active["reaction_window"] = window
+        else:
+            active.pop("reaction_window", None)
+    if active and reactions.enabled(turn) and not previous_window:
+        active["reaction_bursts"] = 0
+    if active and data and not data.get("end") and not previous_window:
         _review_exchange(active, rolled, data, turn_id, notes)
     _wounds(hot, data.get("wounds"), turn_id, at)
     for item in delta.get("heal") or data.get("heal") or []:
@@ -426,6 +438,10 @@ def apply(hot, delta, turn, pool, legacy=None):
     if bursts:
         if active is not None:
             active["bursts"][turn_id] = bursts
+            if reactions.enabled(turn):
+                active["reaction_bursts"] = int(active.get("reaction_bursts", 0)) + bursts
+                if previous_window and active["reaction_bursts"] > BURSTS_PER_EXCHANGE:
+                    _note(notes, turn_id, "Рывки в продолжении обмена: предел 3–4 не сбрасывается окном.")
         if bursts > BURSTS_PER_EXCHANGE:
             _note(notes, turn_id, f"{bursts} жёстких рывков шуншина за обмен, предел листа 3–4: "
                   "следующие рывки — с помехой −1 и риском ошибки опоры, пока Шики не переведёт дух.")
@@ -468,12 +484,13 @@ def _review_exchange(active, rolled, data, turn_id, notes):
         foe = active["foes"][key]
         name = foe.get("name") or key
         own = [r for r in rolled if r.get("by") == key]
-        acted = own or key in (data.get("foe_actions") or {})
+        pending = any(a["by"] == key for a in (active.get("reaction_window") or {}).get("attacks", []))
+        acted = own or pending or key in (data.get("foe_actions") or {})
         if not acted:
             _note(notes, turn_id, f"Именной противник «{name}» в этом обмене не действовал: у него свой ход "
                   f"каждый обмен — прервать длинное действие Шики, ударить между его шагами, сменить позицию, "
                   f"уйти. Кость d.rolls с \"by\": \"{key}\" (interrupt, long) или d.fight.foe_actions.{key}.")
-        if not [r for r in rolled if r.get("vs") == key and not r.get("by")] and not own:
+        if not [r for r in rolled if r.get("vs") == key and not r.get("by")] and not own and not pending:
             _note(notes, turn_id, f"Против «{name}» в обмене нет ни одной кости: с именным противником исход "
                   "решает бросок, перевес Шики не выше +2.")
 
@@ -549,15 +566,21 @@ def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
             if _legacy_roll(hot, roll, index, label, turn_id, pool, legacy, notes, active):
                 done.append(roll)
             continue
+        if index >= len(pool) and roll.get("reaction_id"):
+            raise ValueError("REACTION_WINDOW: не хватает последовательных d20")
         if index >= len(pool):
             _note(notes, turn_id, f"{label}: костей на ход {len(pool)}; лишний бросок не проверен.")
             continue
         value = pool[index]
+        if roll.get("reaction_id") and roll.get("value") != value:
+            raise ValueError("REACTION_WINDOW: нарушен порядок d20")
         if roll.get("value") != value:
             _note(notes, turn_id, f"{label}: взята кость {roll.get('value')}, по порядку была {value} "
                   f"(dice[{index}]). Кости берут подряд, не выбирают.")
         done.append(roll)
         got = resolve(hot, roll)
+        if got is None and roll.get("reaction_id"):
+            raise ValueError("REACTION_WINDOW: не найден участник")
         if got is None:
             _note(notes, turn_id, f"{label}: не найден участник ({roll.get('by') or 'shiki'} → {roll.get('vs')}) — "
                   "vs: id противника из d.fight.foes или число-уровень.")
@@ -576,6 +599,8 @@ def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
             use = computed
         expected = bands.from_die(use, value)
         cat = roll.get("cat")
+        if roll.get("reaction_id") and cat != expected:
+            raise ValueError(f"REACTION_WINDOW: категория {cat}, ожидалась {expected}")
         if isinstance(cat, int) and cat > expected:
             _note(notes, turn_id, f"{label}: записана категория {cat}, по кости {value} и полосе "
                   f"{bands.text(use)} — {expected} ({bands.CATEGORIES[expected]}). Исход не смягчается.")
@@ -959,7 +984,7 @@ def _review_active(hot, active, turn_id, notes):
                   "объясни (техника, стимулятор) или выведи его из боя (foe_state.status).")
     if foes and all(f.get("status", ACTIVE) != ACTIVE for f in foes.values()):
         _note(notes, turn_id, "Ни одного действующего противника: закрой бой полем d.fight.end с исходом.")
-    if int(active.get("exchanges") or 0) >= EXCHANGE_LIMIT:
+    if not active.get("reaction_window") and int(active.get("exchanges") or 0) >= EXCHANGE_LIMIT:
         _note(notes, turn_id, f"Бой «{active['id']}» идёт {active['exchanges']} обменов: следующей сценой "
               "сведи к исходу — смерть, увечье, плен, бегство, сдача или разрыв дистанции. Новых волн не вводи.")
 
@@ -1034,6 +1059,8 @@ def brief(hot):
                        for k, (_r, c) in allies(hot).items()},
             "nemera": ("Отдельной Немеры нет. Отростки — действия Шики из единого запаса." if fusion.active(hot) else NEMERA_PROTOCOL), "arsenal_rule": ARSENAL_RULE,
             "recent_rolls": active.get("rolls", [])[-4:]}
+        if active.get("reaction_window"):
+            result["active"]["reaction_window"] = copy.deepcopy(active["reaction_window"])
     if state.get("closed"):
         result["last_fight"] = state["closed"][-1]
     return result

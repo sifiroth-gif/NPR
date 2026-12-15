@@ -10,7 +10,7 @@ import copy
 import hashlib
 import json
 
-from . import directives, fight, hot, fusion, entity_memory, narrative
+from . import directives, fight, hot, fusion, entity_memory, narrative, reactions
 
 
 def obligation_ids(cursor, items):
@@ -68,6 +68,7 @@ def project(packet, records):
         ledger = {"shiki": {}}
     if (packet.get("fusion_profile") or {}).get("id") == fusion.PROFILE:
         ledger["shiki"]["fusion_profile"] = {"id": fusion.PROFILE}
+    reaction_window = copy.deepcopy(packet.get("reaction_window") or ((packet.get("fight") or {}).get("active") or {}).get("reaction_window"))
     pending = []
     receipts = set()
     declared_present = None
@@ -113,6 +114,7 @@ def project(packet, records):
             errors.append("time precedes predecessor")
             break
         try:
+            reaction_window = reactions.transition(reaction_window, turn)
             projected_directives = directives.project_view(projected_directives, turn)
             if chapter:
                 chapter["progress"] = narrative.advance(chapter["progress"], turn, cursor, at, chapter)
@@ -208,6 +210,9 @@ def project(packet, records):
         result.pop("directives", None)
         result["lag_status"]["uncertain"].append("directives: exact accepted chain unavailable")
         return result
+    result.pop("reaction_window", None)
+    if reaction_window:
+        result["reaction_window"] = reaction_window
     if projected_directives:
         result["directives"] = projected_directives
     facts = entity_memory.current_view(fact_ledger, fact_ledger["entities"], at)

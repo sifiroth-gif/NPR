@@ -361,6 +361,8 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack.setdefault("chakra", {})["nemera"] = {k: nemera[k] for k in ("value", "max", "range_meters") if k in nemera}
     if fight.get("active"):
         pack["fight"] = {k: v for k, v in fight.items() if k not in ("dice", "rules", "ref")}
+        if fight["active"].get("reaction_window"):
+            pack["reaction_window"] = fight["active"]["reaction_window"]
         # Подсказка не потеряется в длинном чате: ключевые постоянные способности
         # должны проявляться в описании боя до выбора действий Шики.
         pack["battle_passives"] = fusion.passives(hot) if fusion.active(hot) else (

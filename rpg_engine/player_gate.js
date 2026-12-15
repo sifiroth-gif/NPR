@@ -133,8 +133,43 @@
     }
     return [];
   }
-  function playerGate(turn) {
+  function reactionErrors(turn, previous) {
+    const m=/^s(\d+)\.text\.(\d+)$/.exec(turn.id||"");
+    if(!m || (+m[1]<45 || (+m[1]===45 && +m[2]<29)))return [];
+    if(["ooc","technical","void"].includes(turn.kind))return turn.d?.fight?["REACTION_WINDOW: OOC не меняет бой"]:[];
+    const d=turn.d||{}, f=d.fight||{}, rx=f.reaction||{}, op=rx.open, res=rx.resolve;
+    const rolls=[...(d.rolls||[]),...(f.rolls||[])], tagged=rolls.filter(r=>r.reaction_id);
+    const err=[], str=(x,n=500)=>typeof x==="string"&&x.trim().length>0&&x.length<=n;
+    if(Boolean(previous)!==Boolean(res))err.push("REACTION_WINDOW: сначала разреши сохранённое окно");
+    if(previous&&res){
+      if(res.id!==previous.id||!["response","accept","prepared"].includes(res.mode)||!str(res.action)||f.start)err.push("REACTION_WINDOW: неверное разрешение окна");
+      const a=new Map(previous.attacks.map(x=>[x.key,x])), seen=new Set();
+      for(const r of tagged){
+        const x=a.get(r.attack);
+        if(!x||seen.has(r.attack)||r.reaction_id!==previous.id||r.by!==x.by||(r.vs??"shiki")!=="shiki"||r.skill!==x.skill||r.risk!==x.risk||r.kind==="world"||!str(r.vs_skill,40)||!Number.isInteger(r.value)||r.value<1||r.value>20||!Number.isInteger(r.cat)||r.cat<1||r.cat>7)err.push("REACTION_WINDOW: неверный бросок атаки");
+        seen.add(r.attack);
+      }
+      for(const c of res.cancelled||[]){
+        if(!a.has(c.attack)||seen.has(c.attack)||!str(c.reason)||!str(c.evidence,2000)||!(turn.gm||"").includes(c.evidence))err.push("REACTION_WINDOW: отмена без причины в сцене");
+        seen.add(c.attack);
+      }
+      if(seen.size!==a.size||[...a.keys()].some(k=>!seen.has(k)))err.push("REACTION_WINDOW: не все угрозы разрешены");
+    }else if(tagged.length)err.push("REACTION_WINDOW: бросок без открытого окна");
+    for(const r of rolls){
+      if(r.kind==="world"||!r.by||r.by==="shiki"||(r.vs??"shiki")!=="shiki"||r.reaction_id)continue;
+      if(!["reflex","unavoidable","prepared","nonattack"].includes(r.reaction_mode)||!str(r.reaction_reason)||(r.reaction_mode==="reflex"&&!str(r.vs_skill,40)))err.push("REACTION_WINDOW: бросок против Шики без окна или обоснованного исключения");
+    }
+    for(const w of f.wounds||[])if(w.reaction_id&&w.reaction_id!==previous?.id)err.push("REACTION_WINDOW: рана неразрешённой угрозы");
+    if(op){
+      if(op.id!==turn.id||f.end||!["perception","position","window"].every(k=>str(op[k]))||!Array.isArray(op.attacks)||!op.attacks.length||op.attacks.length>6)err.push("REACTION_WINDOW: неполное открытие");
+      else if(new Set(op.attacks.map(a=>a.key)).size!==op.attacks.length||op.attacks.some(a=>a.by==="shiki"||!["key","by","skill","threat","risk"].every(k=>str(a[k],["key","by","skill"].includes(k)?80:500))))err.push("REACTION_WINDOW: неверная угроза");
+      if((f.wounds||[]).some(w=>w.who==="shiki"&&!w.reaction_id))err.push("REACTION_WINDOW: преждевременная рана");
+    }
+    return err;
+  }
+  function playerGate(turn, previousWindow=null) {
   if(!turn||typeof turn.player!=="string")return {ok:false,errors:["Нет исходной заявки"]};
+  const reactionIssues=reactionErrors(turn,previousWindow);if(reactionIssues.length)return {ok:false,errors:reactionIssues};
   const directiveCursor=/^s(\d+)\.text\.(\d+)$/.exec(String(turn.id||""));
   if(directiveCursor&&(+directiveCursor[1]>44||(+directiveCursor[1]===44&&+directiveCursor[2]>=44))){const errs=directiveErrors(turn);if(errs.length)return {ok:false,errors:errs};}
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};

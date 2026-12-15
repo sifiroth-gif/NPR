@@ -43,7 +43,7 @@
 
 ## Выполнение и CAS
 
-NEXT → разрешение исходов → цельная проза → дельта и смысловая редактура → исполняемый допуск → одна CAS-запись → публикация принятого gm дословно. При `NEXT.narrative` используй объединённый вызов из [NARRATIVE_ENGINE.md](NARRATIVE_ENGINE.md), передавая semantic coverage в draft. Для обычного хода:
+NEXT → разрешение исходов → цельная проза → дельта и смысловая редактура → исполняемый допуск → одна CAS-запись → публикация принятого gm дословно. При `NEXT.narrative` используй объединённый вызов из [NARRATIVE_ENGINE.md](NARRATIVE_ENGINE.md), передавая semantic coverage в draft. Для обычного хода: `reactionWindow = NEXT.reaction_window ?? null` (при лаге — подтверждённая проекция, см. REACTION_WINDOWS.md).
 
 ```js
 const repo = "sifiroth-gif/NPR";
@@ -53,7 +53,8 @@ const code = await tools.mcp__GitHub__fetch_file({
 const gate = Function("return (" + code.result.content + ")")();
 // coverage.literary обязателен только для исторических s44.text.019–026.
 if (turn.coverage?.literary) turn.coverage.literary.text_sha256 = gate.digest(turn.gm);
-const result = gate(turn);
+// В бою передай реальное окно из NEXT или проекции подтверждённых TURN; иначе null.
+const result = gate(turn, reactionWindow);
 if (!result.ok) { text(result); exit(); }
 const saved = await tools.mcp__GitHub__update_file({
   repository_full_name: repo, branch: "game-state/shiki",
