@@ -1,0 +1,139 @@
+name: Shiki optional Gemma literary coauthor
+on:
+  workflow_run:
+    workflows: ["Shiki live memory fold"]
+    types: [completed]
+    branches: ["game-state/shiki"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  literary:
+    concurrency:
+      group: npr-gemma-literary-only
+      cancel-in-progress: false
+    if: >-
+      github.repository == 'sifiroth-gif/NPR' &&
+      github.event.repository.private == false &&
+      github.event.workflow_run.conclusion == 'success' &&
+      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s') &&
+      (endsWith(github.event.workflow_run.head_commit.message, '20') ||
+       endsWith(github.event.workflow_run.head_commit.message, '40') ||
+       endsWith(github.event.workflow_run.head_commit.message, '60') ||
+       endsWith(github.event.workflow_run.head_commit.message, '80') ||
+       endsWith(github.event.workflow_run.head_commit.message, '00'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONPATH: ${{ github.workspace }}/_engine
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: _engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: game-state/shiki
+          path: _state
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare visible literary material
+        id: prepare
+        env:
+          TRIGGER_MESSAGE: ${{ github.event.workflow_run.head_commit.message }}
+        run: |
+          set -euo pipefail
+          python -m rpg_engine.gemma_bridge prepare --state _state --message "$TRIGGER_MESSAGE" --out "$RUNNER_TEMP/gemma-request.json"
+          if [ -f "$RUNNER_TEMP/gemma-request.json" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; else echo "ready=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Restore pinned Gemma cache if available
+        if: steps.prepare.outputs.ready == 'true'
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .npr-gemma-literary
+          key: npr-gemma4-12b-q4-0-40f93e4-b12678-v1
+      - name: Verify pinned CPU runtime and Gemma 4 12B weights
+        if: steps.prepare.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .npr-gemma-literary
+          cd .npr-gemma-literary
+          if [ ! -f llama.tar.gz ]; then
+            curl -fL --retry 1 --max-time 120 -o llama.tar.gz.part https://github.com/ggml-org/llama.cpp/releases/download/b12678/llama-b12678-bin-ubuntu-x64.tar.gz
+            mv llama.tar.gz.part llama.tar.gz
+          fi
+          echo '6ab90945ce1190484b060c74ba9e5bda918c7d2f05559c6d2d4e40d9c1ffd904  llama.tar.gz' | sha256sum -c -
+          if [ ! -f model.gguf ]; then
+            curl -fL --retry 1 --max-time 540 -o model.gguf.part https://huggingface.co/ggml-org/gemma-4-12B-it-GGUF/resolve/40f93e48293c7a12c1608d2a8959d2084641f5fb/gemma-4-12B-it-Q4_0.gguf
+            mv model.gguf.part model.gguf
+          fi
+          echo '3712b9bd32cae83a22f67ee7a4466d8d7a4f21646ac8a07d19bf9418e8767a70  model.gguf' | sha256sum -c -
+      - name: Generate optional literary fragments locally
+        if: steps.prepare.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$PWD/.npr-gemma-literary"
+          mkdir -p "$RUNNER_TEMP/gemma-runtime"
+          tar xzf "$d/llama.tar.gz" -C "$RUNNER_TEMP/gemma-runtime"
+          server="$(find "$RUNNER_TEMP/gemma-runtime" -type f -name llama-server -print -quit)"
+          test -n "$server"
+          "$server" -m "$d/model.gguf" --host 127.0.0.1 --port 8080 -c 8192 -np 1 -t 4 -ngl 0 --jinja >"$RUNNER_TEMP/gemma.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8080/health >/dev/null 2>&1; then break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then echo "Gemma runtime exited"; exit 1; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:8080/health >/dev/null
+          python -m rpg_engine.gemma_bridge run --request "$RUNNER_TEMP/gemma-request.json" --out "$RUNNER_TEMP/gemma-receipt.json"
+      - name: Publish only noncanonical prose, with freshness check
+        if: steps.prepare.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C _state config user.name "github-actions[bot]"
+          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2; do
+            git -C _state fetch origin refs/heads/game-state/shiki
+            git -C _state checkout -B game-state/shiki FETCH_HEAD
+            if ! python -m rpg_engine.gemma_bridge publish-check --state _state --receipt "$RUNNER_TEMP/gemma-receipt.json"; then
+              echo "Draft stale or already superseded; no write"
+              exit 0
+            fi
+            cp "$RUNNER_TEMP/gemma-receipt.json" _state/recovery/GEMMA_DRAFT.json
+            git -C _state add -- recovery/GEMMA_DRAFT.json
+            if git -C _state diff --cached --quiet; then exit 0; fi
+            git -C _state commit -q -m "Derived Gemma literary draft (non-canonical)"
+            if git -C _state push origin HEAD:refs/heads/game-state/shiki; then exit 0; fi
+          done
+          echo "Concurrent game update; draft discarded."
+      - name: Check free cache allowance without raising quota
+        id: budget
+        if: steps.prepare.outputs.ready == 'true' && steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          used="$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)"
+          size="$(du -sb .npr-gemma-literary | cut -f1)"
+          avail="$(df -PB1 . | awk 'NR==2 {print $4}')"
+          if [[ "$used" =~ ^[0-9]+$ ]] && (( used + size + 67108864 <= 10737418240 )) && (( avail > size + 268435456 )); then
+            echo "save=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Cache skipped: existing storage allowance or temporary disk insufficient"
+          fi
+      - name: Save pinned model only within existing free cache allowance
+        if: steps.budget.outputs.save == 'true'
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .npr-gemma-literary
+          key: npr-gemma4-12b-q4-0-40f93e4-b12678-v1
