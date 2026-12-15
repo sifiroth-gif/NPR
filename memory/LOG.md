@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.005: Сакура Харуно (`npc/sakura`)
+- s46.text.004: Сакура Харуно (`npc/sakura`)
+- s46.text.003: Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`)
 - s46.text.002: Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`)
 - s46.text.001: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`)
 - s45.text.043: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
@@ -57,6 +60,3 @@
 - s44.text.083: Идзумия Сэйго (`npc/izumiya_seigo`), вещь `fuchi_izumiya_receipt`, вещь `hayama_contract_route_1305_09_13`, бой
 - s44.text.082: Идзумия Сэйго (`npc/izumiya_seigo`)
 - s44.text.081: Накамура Михо (`npc/aoki_doctor_miho`)
-- s44.text.080: Накамура Михо (`npc/aoki_doctor_miho`)
-- s44.text.079: Накамура Михо (`npc/aoki_doctor_miho`), вещь `fuchi_aoki_medical_receipt`, вещь `hayama_contract_route_1305_09_13`
-- s44.text.078: Накамура Михо (`npc/aoki_doctor_miho`), Кэй (`npc/aoki_patient_kei`), вещь `aoki_medical_records`, поправки игрока: 1
