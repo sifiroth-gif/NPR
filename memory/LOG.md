@@ -60,4 +60,3 @@
 - s44.text.070: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s44.text.069: Араи Рё (`npc/glassmaker_captive_arai`)
 - s44.text.068: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s44.text.067: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
