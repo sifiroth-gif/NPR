@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.021",
+  "cursor": "s44.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2728,7 +2728,7 @@
       "id": "fuchi_morita_mother",
       "kind": "npc",
       "label": "Госпожа Морита",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0028-09-12T12:05:00",
@@ -2750,6 +2750,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.020"
+        },
+        {
+          "at": "0028-09-13T07:49:00",
+          "excerpt": ", понизив голос.* — Думал, что скажу ей про Дзюна. А теперь даже не знаю, как обращаться. Итачи продел нитку в ушко. — Госпожа Морита. — Да. Это я понимаю, — *Томонари чуть смутился.* — Я про другое. Он потёр ладонью подбородок. — Мы с ним дежурили позавчера. ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.022"
         }
       ],
       "projections": [
@@ -5185,7 +5192,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 475,
+      "mention_count": 476,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5193,13 +5200,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-12T17:34:00",
-          "excerpt": "талась приподняться с кушетки, пока Карин занималась её раной. — Не знаю, были ли за них назначены награды. У Итачи нужно спросить. И деньги, которые они у людей отобрали, придётся возвращать. Ты ведь сам этого хотел. На улице кто-то окликнул ребёнка. Карин по",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.004"
         },
         {
           "at": "0028-09-13T06:52:00",
@@ -5214,19 +5214,30 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.021"
+        },
+        {
+          "at": "0028-09-13T07:49:00",
+          "excerpt": "#нпдвею плащ кагэ и шляпу, волосы распущены# Итачи, спасибо что согласился, но по хорошему тебе бы вступить в ряды шиноби деревни, но если не хочешь, я подумаю какие документы создать что бы это обойти. Ладно, это позже, пой",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.021",
-          "state": "Согласился стать советником Футикагэ при сохранении дел Кагэро, намерен прямо высказывать несогласие. Полномочия и оформление ещё не определены; ждёт Шики у резиденции."
+          "seen": "s44.text.022",
+          "state": "Не против вступить в ряды шиноби Фути, хочет прежде обсудить перемену с Кисамэ. Помог Томонари, пришёл к дому Мориты."
+        },
+        {
+          "state": "Не против вступить в ряды шиноби Фути, хочет прежде обсудить перемену с Кисамэ. Помог Томонари, пришёл к дому Мориты."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s44.text.021"
+        "recovery/HOT.json",
+        "s44.text.022"
       ]
     },
     "itachi_puppet": {
@@ -17541,14 +17552,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.021",
         "s43.text.099",
         "s43.text.100",
         "s44.text.001",
         "s44.text.002",
         "s44.text.003",
         "s44.text.004",
-        "s44.text.005"
+        "s44.text.005",
+        "s44.text.021"
       ]
     },
     "place:43aabfe9e05f8ad7": {
@@ -34014,6 +34025,24 @@
         "s08.text.083"
       ]
     },
+    "place:eee9a7ec1cc00eed": {
+      "aliases": [
+        "place:eee9a7ec1cc00eed",
+        "Футигакурэ, у калитки дома Мориты",
+        "Футигакурэ",
+        "у калитки дома Мориты"
+      ],
+      "facts": [],
+      "id": "place:eee9a7ec1cc00eed",
+      "kind": "place",
+      "label": "Футигакурэ, у калитки дома Мориты",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.022"
+      ]
+    },
     "place:ef0324e086dc2693": {
       "aliases": [
         "place:ef0324e086dc2693",
@@ -38622,7 +38651,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.021"
+          "seen": "s44.text.022"
         }
       ],
       "sources": [
@@ -41529,7 +41558,8 @@
     "uno_tomonari": {
       "aliases": [
         "uno tomonari",
-        "Уно Томонари"
+        "Уно Томонари",
+        "uno_tomonari"
       ],
       "facts": [],
       "id": "uno_tomonari",
@@ -41547,12 +41577,13 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.080",
-          "state": "Принял поддержку главы, начал пить воду, остаётся с отрядом на переправе."
+          "seen": "s44.text.022",
+          "state": "Устал после ночного пребывания у раненых, волнуется перед встречей с матерью Дзюна; после разговора с Итачи решил рассказать ей о последнем дежурстве. Вошёл во двор."
         }
       ],
       "sources": [
-        "recovery/cast/uno_tomonari.json"
+        "recovery/cast/uno_tomonari.json",
+        "s44.text.022"
       ]
     },
     "unohana": {
@@ -42934,5 +42965,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4417
+  "source_turns_indexed": 4418
 }
