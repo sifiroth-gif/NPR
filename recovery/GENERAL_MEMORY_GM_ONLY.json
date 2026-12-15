@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.042",
+  "cursor": "s45.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -992,8 +992,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "s45.text.042"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -5494,7 +5493,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 490,
+      "mention_count": 491,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5502,13 +5501,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-13T21:42:00",
-          "excerpt": "Да и если возможно Итачи, попрошу тебя взять контроль за возможными переездами. Надо правда искать себе заместителя. Эххххх ......#мастеру: литературный навык во всех аспектах просел. Дальше по игре,",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.077"
         },
         {
           "at": "0028-09-14T09:17:00",
@@ -5523,6 +5515,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.041"
+        },
+        {
+          "at": "0028-09-16T00:06:00",
+          "excerpt": "Планирую так и поступить. Не знаю вспомни Итачи, вот в таком состоянии я отключался и услышал монету, а потом, когда очнулся, не смог прислушаться к ..#пауза# наверно кто-то назвал бы это благоразумием. В общем #пацза# я н",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.043"
         }
       ],
       "projections": [
@@ -10765,17 +10764,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.042",
-          "state": "Остался на своей кровати, отпустил Боруто поесть."
+          "seen": "s45.text.043",
+          "state": "Услышал объяснение Шики, подтвердил Карин возвращение троих, отдыхает на кровати."
         },
         {
-          "state": "Остался на своей кровати, отпустил Боруто поесть."
+          "state": "Услышал объяснение Шики, подтвердил Карин возвращение троих, отдыхает на кровати."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s45.text.042"
+        "s45.text.043"
       ]
     },
     "neji": {
@@ -13180,12 +13179,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.042",
+        "s45.text.043",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
         "s45.text.040",
-        "s45.text.041"
+        "s45.text.041",
+        "s45.text.042"
       ]
     },
     "place:11014cbdb7475554": {
@@ -38812,17 +38812,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.042",
-          "state": "Помогла Шики попить и проверила инфузию, остаётся в палате."
+          "seen": "s45.text.043",
+          "state": "Проверила остаток раствора и подачу, оставила Шики в удобном положении."
         },
         {
-          "state": "Помогла Шики попить и проверила инфузию, остаётся в палате."
+          "state": "Проверила остаток раствора и подачу, оставила Шики в удобном положении."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s45.text.042"
+        "s45.text.043"
       ]
     },
     "sarada": {
@@ -38994,8 +38994,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s45.text.042"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -43877,5 +43876,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4528
+  "source_turns_indexed": 4529
 }
