@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.005",
+  "cursor": "s46.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -965,12 +965,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.042",
-          "state": "Помог Шики выпить воды, ушёл с Саске."
+          "seen": "s46.text.007",
+          "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
+        },
+        {
+          "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "recovery/HOT.json",
+        "s46.text.007"
       ]
     },
     "captain_x": {
@@ -10612,16 +10617,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.005",
-          "state": "Отдыхает на кровати; спросил Сакуру, когда она будет спать, по её просьбе говорит тише."
+          "seen": "s46.text.007",
+          "state": "Ест принесённую сыном еду, попросил Боруто побыть дома с матерью."
         },
         {
-          "state": "Отдыхает на кровати; спросил Сакуру, когда она будет спать, по её просьбе говорит тише."
+          "state": "Ест принесённую сыном еду, попросил Боруто побыть дома с матерью."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s46.text.007"
       ]
     },
     "neji": {
@@ -13026,7 +13032,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.005",
+        "s46.text.007",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -13037,7 +13043,9 @@
         "s46.text.001",
         "s46.text.002",
         "s46.text.003",
-        "s46.text.004"
+        "s46.text.004",
+        "s46.text.005",
+        "s46.text.006"
       ]
     },
     "place:11014cbdb7475554": {
@@ -38664,17 +38672,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.005",
-          "state": "Помогла Шики повернуться, проверила катетер, уточняет комфорт."
+          "seen": "s46.text.007",
+          "state": "Разрешила Наруто есть, попросила Боруто говорить тише."
         },
         {
-          "state": "Помогла Шики повернуться, проверила катетер, уточняет комфорт."
+          "state": "Разрешила Наруто есть, попросила Боруто говорить тише."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s46.text.005"
+        "s46.text.007"
       ]
     },
     "sarada": {
@@ -38841,12 +38849,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.042",
-          "state": "Вышел с Боруто искать еду."
+          "seen": "s46.text.007",
+          "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
+        },
+        {
+          "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s46.text.007"
       ]
     },
     "sayu": {
@@ -43658,5 +43671,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4534
+  "source_turns_indexed": 4536
 }
