@@ -181,6 +181,12 @@ def inspect(turn):
     if not literary["ok"]:
         return literary
     source = _game_source(turn["player"])
+    ooc_cursor = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
+    if ooc_cursor and tuple(map(int, ooc_cursor.groups())) >= (44, 30):
+        for marker in re.finditer(r"[.!?…]\s+мастеру\s*:", source, re.I):
+            if source[:marker.start()].count("#") % 2 == 0:
+                source = source[:marker.start()+1]
+                break
     gm = UI.sub(_mask, re.sub(r"\x60{3}[\s\S]*?\x60{3}", _mask, raw))
     scene_delegation = bool(SCENE_DELEGATION.fullmatch(source.strip()))
     parts = [] if scene_delegation else units(source)

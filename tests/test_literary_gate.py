@@ -82,3 +82,17 @@ class LiteraryGateTest(unittest.TestCase):
             self.assertEqual(literary_gate.inspect(turn)["ok"], expected)
             if expected:
                 self.assertTrue(player_gate.inspect(turn)["ok"])
+
+    def test_explicit_mixed_player_ooc_boundary(self):
+        turn = {"id":"s44.text.030","player":"Да, пожалуйста. Мастеру: добавь ремарки.",
+                "gm":"— Да, пожалуйста, — *сказал Шики.*\n\n**Ход Шики.**",
+                "coverage":{"mode":"semantic-v1","review":{"faithful":True,"no_new_choices":True,
+                  "reason":"Согласие сохранено, режиссёрское замечание не произносится."},
+                  "units":[{"source":"Да, пожалуйста.","evidence":"— Да, пожалуйста, — *сказал Шики.*",
+                            "meaning":"Согласие игрока."}]}}
+        self.assertTrue(player_gate.inspect(turn)["ok"])
+        self.assertFalse(player_gate.inspect(dict(turn,id="s44.text.029"))["ok"])
+        if shutil.which("node"):
+            runner = "const fs=require('fs');const gate=eval(fs.readFileSync(process.argv[1],'utf8'));console.log(JSON.stringify(gate(JSON.parse(fs.readFileSync(0,'utf8'))).ok))"
+            out=subprocess.check_output(["node","-e",runner,str(ROOT/"rpg_engine/player_gate.js")],input=json.dumps(turn,ensure_ascii=False),text=True)
+            self.assertTrue(json.loads(out))
