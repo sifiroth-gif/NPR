@@ -57,4 +57,3 @@
 - s43.text.088: Каваки (`npc/kawaki`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s43.text.087: вещь `kawaki_transport_container`
 - s43.text.085: вещь `shiki_hiraishin_hokage_office`, поправки игрока: 1
-- s43.text.084: Госпожа Морита (`npc/fuchi_morita_mother`), Каваки (`npc/kawaki`), поправки игрока: 1
