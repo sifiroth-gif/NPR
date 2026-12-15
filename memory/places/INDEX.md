@@ -90,12 +90,12 @@
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
+- Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 12 ход(ов), s45–s45
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
 - Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 11 ход(ов), s22–s22
-- Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 11 ход(ов), s45–s45
 - Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 11 ход(ов), s25–s25
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30

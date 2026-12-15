@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.013",
+  "cursor": "s45.text.014",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -31235,7 +31235,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.013",
+        "s45.text.014",
         "s45.text.002",
         "s45.text.004",
         "s45.text.005",
@@ -31245,7 +31245,8 @@
         "s45.text.009",
         "s45.text.010",
         "s45.text.011",
-        "s45.text.012"
+        "s45.text.012",
+        "s45.text.013"
       ]
     },
     "place:ca1e7427bdcc8022": {
@@ -39156,14 +39157,13 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто",
-        "sekiguchi_kento"
+        "Кэнто"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39171,13 +39171,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:20:45",
-          "excerpt": "ая станция.* — Не сейчас. Приедет патруль, с ними и будете разговаривать, — *ответил Шики Сэкигути.* Кэнто, всё ещё державший ладонь на подушке Сэкигути, посмотрел на старика. Тот едва заметно кивнул. Припухшая щека постепенно приобретала багровый оттенок. — П",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.011"
         },
         {
           "at": "0028-09-14T08:25:30",
@@ -39192,12 +39185,19 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.013"
+        },
+        {
+          "at": "0028-09-14T08:48:00",
+          "excerpt": "ий. Он сопоставлял даты процедур с изменениями состояния больных, восстанавливая весь ход исследований. Кэнто приносил ему нужные журналы из лаборатории. У Сэкигути была мелкая, аккуратная рука; ещё лучше, чем почерк, Шики узнавал в его записях привычку исслед",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.014"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.013",
+          "seen": "s45.text.014",
           "state": "Помог открыть архив, принёс истории и журнал; рядом с больными."
         },
         {
@@ -39207,15 +39207,13 @@
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
-        "recovery/HOT.json",
-        "s45.text.013"
+        "recovery/HOT.json"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро",
-        "sekiguchi_nobuhiro"
+        "Сэкигути Нобухиро"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39234,7 +39232,7 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s45.text.013",
+          "seen": "s45.text.014",
           "state": "В сознании в коконе; сообщил группе местонахождение ключа и порядок снятия печати, архив открыт."
         },
         {
@@ -39244,8 +39242,7 @@
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
-        "recovery/HOT.json",
-        "s45.text.013"
+        "recovery/HOT.json"
       ]
     },
     "senior_orderly": {
@@ -39446,8 +39443,7 @@
     "shige_patient_nao": {
       "aliases": [
         "shige patient nao",
-        "Нао",
-        "shige_patient_nao"
+        "Нао"
       ],
       "facts": [],
       "id": "shige_patient_nao",
@@ -39458,7 +39454,7 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.013",
+          "seen": "s45.text.014",
           "state": "Попросила копию истории у сотрудника розыска; обещана после изъятия, ещё не получена; ждёт результата."
         },
         {
@@ -39468,8 +39464,7 @@
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "recovery/HOT.json",
-        "s45.text.013"
+        "recovery/HOT.json"
       ]
     },
     "shige_patient_toru": {
@@ -39482,7 +39477,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 12,
+      "mention_count": 13,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39490,13 +39485,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T08:20:45",
-          "excerpt": "Не сейчас, приедет патруль с ними и будете разговаривать. #выдох# Тору, все ещё разрешаете осмотр? **Четверг, 14 сентября 1305 года · 08:20–08:21** *Остров Сигэ. Санитарная станция.* — Не сейчас. Приедет патруль, с ними и будете разговаривать,",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.011"
         },
         {
           "at": "0028-09-14T08:25:30",
@@ -39511,23 +39499,30 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.013"
+        },
+        {
+          "at": "0028-09-14T08:48:00",
+          "excerpt": "свободный стул. На его сиденье лежала сложенная газета; она убрала её на подоконник, затем вернулась к Тору и занялась осмотром его стоп. Шики последовательно изучил обе истории болезни, все протоколы вмешательств, паспорта использованных культур, результаты ф",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.014"
         }
       ],
       "projections": [
         {
           "role": "Пациент санитарной станции",
-          "seen": "s45.text.013",
-          "state": "Выслушал предупреждение о боли, ждёт прогноза по истории."
+          "seen": "s45.text.014",
+          "state": "Ждёт заключения; сообщил прибывшей медику, что живёт один; интересуется возможностью возвращения домой даже без ходьбы."
         },
         {
           "role": "Пациент санитарной станции",
-          "state": "Выслушал предупреждение о боли, ждёт прогноза по истории."
+          "state": "Ждёт заключения; сообщил прибывшей медику, что живёт один; интересуется возможностью возвращения домой даже без ходьбы."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_toru.json",
         "recovery/HOT.json",
-        "s45.text.013"
+        "s45.text.014"
       ]
     },
     "shikadai_s42": {
@@ -42010,11 +42005,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Архив открыт группой Кири; идёт опись, пациентские истории и журнал доступны. Подтверждено применение производных материала Шики в обеих сериях; у Нао также Ходзуки. Передача архива и пленника не завершена."
+          "state": "Истории и лабораторный журнал полностью просмотрены в .014; клинические сведения доступны; опись продолжается."
         }
       ],
       "sources": [
-        "s45.text.013"
+        "s45.text.014"
       ]
     },
     "tika": {
@@ -43792,5 +43787,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4499
+  "source_turns_indexed": 4500
 }
