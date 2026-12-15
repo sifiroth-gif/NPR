@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.052",
+  "cursor": "s44.text.053",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1277,28 +1277,6 @@
       ],
       "sources": [
         "recovery/cast/clinic_assistant.json"
-      ]
-    },
-    "cloud_guest_return_mark_s26": {
-      "aliases": [
-        "cloud guest return mark s26",
-        "Физическая метка Хирайшина в гостевых апартаментах"
-      ],
-      "facts": [],
-      "id": "cloud_guest_return_mark_s26",
-      "kind": "item",
-      "label": "Физическая метка Хирайшина в гостевых апартаментах",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s26.text.038",
-          "turn": "s26.text.060"
-        }
-      ],
-      "sources": [
-        "s26.text.060"
       ]
     },
     "cloud_intelligence_chief_s26": {
@@ -3749,11 +3727,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.041"
+          "turn": "s44.text.053"
         }
       ],
       "sources": [
-        "s44.text.041"
+        "s44.text.053"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3771,11 +3749,11 @@
         {
           "holder": "Хаяма Кэйдзо",
           "since": "s44.text.033",
-          "turn": "s44.text.043"
+          "turn": "s44.text.053"
         }
       ],
       "sources": [
-        "s44.text.043"
+        "s44.text.053"
       ]
     },
     "hayama_high_risk_contracts_1305_09_13": {
@@ -17853,6 +17831,25 @@
         "s08.text.034",
         "s08.text.036",
         "s08.text.037"
+      ]
+    },
+    "place:4533f7b8422ca392": {
+      "aliases": [
+        "place:4533f7b8422ca392",
+        "Страна Земли, западные рудники, посёлок при закрытом руднике",
+        "Страна Земли",
+        "западные рудники",
+        "посёлок при закрытом руднике"
+      ],
+      "facts": [],
+      "id": "place:4533f7b8422ca392",
+      "kind": "place",
+      "label": "Страна Земли, западные рудники, посёлок при закрытом руднике",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.053"
       ]
     },
     "place:453c1d7e7dfbb4dc": {
@@ -38970,7 +38967,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.052"
+          "seen": "s44.text.053"
         }
       ],
       "sources": [
@@ -42788,13 +42785,6 @@
   },
   "links": [
     {
-      "from": "cloud_guest_return_mark_s26",
-      "source": "s26.text.060",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_marriage_certificate_s26",
       "source": "s26.text.068",
       "status": "projected",
@@ -43167,7 +43157,7 @@
     },
     {
       "from": "hayama_high_contracts_1305_09_13",
-      "source": "s44.text.043",
+      "source": "s44.text.053",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
@@ -43181,7 +43171,7 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.041",
+      "source": "s44.text.053",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43216,5 +43206,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4448
+  "source_turns_indexed": 4449
 }
