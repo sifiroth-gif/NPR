@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.055: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
 - s44.text.054: вещь `hayama_contract_route_1305_09_13`, бой, поправки игрока: 1
 - s44.text.053: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
 - s44.text.052: вещь `fuchi_earth_hostages_receipt_1305_09_13`
@@ -53,4 +54,3 @@
 - s43.text.098: Каваки (`npc/kawaki`), вещь `shiki_hiraishin_kawaki_coin`
 - s43.text.097: Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), вещь `shiki_hiraishin_naruto_coin_s43`, вещь `shiki_hiraishin_sakura_coin_s43`, вещь `shiki_hiraishin_kawaki_coin`
 - s43.text.096: Каваки (`npc/kawaki`)
-- s43.text.095: Каваки (`npc/kawaki`)

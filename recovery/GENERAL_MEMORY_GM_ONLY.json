@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.054",
+  "cursor": "s44.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -898,22 +898,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s44.text.054:0": {
-      "aliases": [
-        "canon:s44.text.054:0",
-        "s44.054: первый успешный Шаг в бездну по знакомому обратному адресу с тремя живыми взрослыми в физических удерживающих коконах собственных отростков. Расход данного опыта 40 фактич"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.054:0",
-      "kind": "canon",
-      "label": "s44.054: первый успешный Шаг в бездну по знакомому обратному адресу с тремя живыми взрослыми в физических удерживающих коконах собственных отростков. Расход данного опыта 40 фактич",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.054"
       ]
     },
     "captain_x": {
@@ -3743,11 +3727,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.054"
+          "turn": "s44.text.055"
         }
       ],
       "sources": [
-        "s44.text.054"
+        "s44.text.055"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3765,11 +3749,11 @@
         {
           "holder": "Хаяма Кэйдзо",
           "since": "s44.text.033",
-          "turn": "s44.text.053"
+          "turn": "s44.text.055"
         }
       ],
       "sources": [
-        "s44.text.053"
+        "s44.text.055"
       ]
     },
     "hayama_high_risk_contracts_1305_09_13": {
@@ -24775,8 +24759,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.054",
-        "s44.text.052"
+        "s44.text.055",
+        "s44.text.052",
+        "s44.text.054"
       ]
     },
     "place:89db43f82d950164": {
@@ -38984,7 +38969,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.054"
+          "seen": "s44.text.055"
         }
       ],
       "sources": [
@@ -43174,7 +43159,7 @@
     },
     {
       "from": "hayama_high_contracts_1305_09_13",
-      "source": "s44.text.053",
+      "source": "s44.text.055",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
@@ -43188,7 +43173,7 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.054",
+      "source": "s44.text.055",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43223,5 +43208,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4450
+  "source_turns_indexed": 4451
 }
