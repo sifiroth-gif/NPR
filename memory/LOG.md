@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.059: поправки игрока: 1
 - s44.text.057: Хаяма Кэйдзо (`npc/hayama_keizo`)
 - s44.text.056: вещь `fuchikage_haori`, вещь `fuchikage_hat`, вещь `fuchikage_office_hiraishin`, вещь `fuchi_operating_summary_1305_09_11`, вещь `fuchi_operating_contract_proposal`, поправки игрока: 1
 - s44.text.055: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
@@ -52,4 +53,3 @@
 - s44.text.002: Мугами Карин (`npc/karin`)
 - s44.text.001: Мугами Карин (`npc/karin`)
 - s43.text.100: Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), вещь `morita_personal_effects`
-- s43.text.099: вещь `shiki_fuchi_hiraishin_network`, поправки игрока: 1
