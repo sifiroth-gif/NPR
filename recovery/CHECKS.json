@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s45.text.025",
+ "cursor": "s45.text.026",
  "fold_errors": [],
  "checks": [
   {
@@ -8,11 +8,6 @@
    "kind": "fight",
    "text": "d.fight без открытого боя: начни его полем start.",
    "since": "s45.text.018"
-  },
-  {
-   "turn": "s45.text.023",
-   "kind": "review",
-   "text": "chojuro: offscreen knows+ requires knowledge_events with source/channel"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
