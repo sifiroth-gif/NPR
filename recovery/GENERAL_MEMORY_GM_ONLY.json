@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.046",
+  "cursor": "s44.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -898,22 +898,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s44.text.046:0": {
-      "aliases": [
-        "canon:s44.text.046:0",
-        "Прямая поправка игрока после s44.text.046: на металлической пластине протектора Шики на плече выгравирован знак деревни Футигакурэ, не иероглиф. Не переносить надпись головного убо"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.046:0",
-      "kind": "canon",
-      "label": "Прямая поправка игрока после s44.text.046: на металлической пластине протектора Шики на плече выгравирован знак деревни Футигакурэ, не иероглиф. Не переносить надпись головного убо",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.046"
       ]
     },
     "captain_x": {
@@ -8753,7 +8737,7 @@
       "id": "market_kunai_s37_062",
       "kind": "item",
       "label": "Кунаи",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0001-07-01T15:29:00",
@@ -8761,13 +8745,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.019"
-        },
-        {
-          "at": "0023-04-03T17:56:23",
-          "excerpt": "всё занятие не возникло. К половине второго фехтовальщики покинули двор. Тика закончил очередную серию, собрал все свои кунаи и сюрикены и принёс их под навес. Он сел рядом с записями, сравнил первые отметки с последними и довольно кивнул. **Тика Сихоин:** — В",
-          "source": "archive/session-035-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s35.text.079"
         },
         {
           "at": "0028-04-08T17:43:00",
@@ -8782,6 +8759,13 @@
           "source": "archive/session-041-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s41.text.073"
+        },
+        {
+          "at": "0028-09-13T17:02:30",
+          "excerpt": "кна атаки и уклонений По игре: #по телефону, тихо# не отключайтесь. #рвспустить отростки подхватить кунаи и к шеям нейтрализованный противников, если кто-то вернётся, убить# всем тихо #освободить пленных и вылечить раненого отростком так что бы жизни ничего не",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.047"
         }
       ],
       "projections": [
@@ -11555,8 +11539,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.046",
-        "s44.text.045"
+        "s44.text.047",
+        "s44.text.045",
+        "s44.text.046"
       ]
     },
     "place:022bc981c426a393": {
@@ -38942,7 +38927,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.046"
+          "seen": "s44.text.047"
         }
       ],
       "sources": [
@@ -43167,5 +43152,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4442
+  "source_turns_indexed": 4443
 }
