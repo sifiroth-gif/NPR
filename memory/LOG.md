@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.043: вещь `hayama_high_contracts_1305_09_13`
+- s44.text.041: вещь `hayama_contract_route_1305_09_13`, вещь `fuchi_expedition_receipt_1305_09_13`
 - s44.text.040: Гаара (`npc/gaara`), вещь `hayama_contract_route_1305_09_13`
 - s44.text.039: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_contract_route_1305_09_13`, поправки игрока: 1
 - s44.text.038: вещь `hayama_contract_route_1305_09_13`
@@ -56,6 +58,3 @@
 - s43.text.087: вещь `kawaki_transport_container`
 - s43.text.085: вещь `shiki_hiraishin_hokage_office`, поправки игрока: 1
 - s43.text.084: Госпожа Морита (`npc/fuchi_morita_mother`), Каваки (`npc/kawaki`), поправки игрока: 1
-- s43.text.083: Госпожа Морита (`npc/fuchi_morita_mother`)
-- s43.text.082: Госпожа Морита (`npc/fuchi_morita_mother`)
-- s43.text.081: Госпожа Морита (`npc/fuchi_morita_mother`)

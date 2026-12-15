@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.040",
+  "cursor": "s44.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2740,6 +2740,27 @@
         "s44.text.030"
       ]
     },
+    "fuchi_expedition_receipt_1305_09_13": {
+      "aliases": [
+        "fuchi expedition receipt 1305 09 13",
+        "Поступление за спасение геологов"
+      ],
+      "facts": [],
+      "id": "fuchi_expedition_receipt_1305_09_13",
+      "kind": "item",
+      "label": "Поступление за спасение геологов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Казначейство Футигакурэ",
+          "since": "s44.text.041"
+        }
+      ],
+      "sources": [
+        "s44.text.041"
+      ]
+    },
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
@@ -3069,8 +3090,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json",
-        "s44.text.040"
+        "recovery/cast/gaara.json"
       ]
     },
     "gai": {
@@ -3708,11 +3728,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.040"
+          "turn": "s44.text.041"
         }
       ],
       "sources": [
-        "s44.text.040"
+        "s44.text.041"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3730,11 +3750,11 @@
         {
           "holder": "Хаяма Кэйдзо",
           "since": "s44.text.033",
-          "turn": "s44.text.037"
+          "turn": "s44.text.043"
         }
       ],
       "sources": [
-        "s44.text.037"
+        "s44.text.043"
       ]
     },
     "hayama_high_risk_contracts_1305_09_13": {
@@ -4211,7 +4231,7 @@
       "id": "hell_inmate_mori",
       "kind": "npc",
       "label": "Мори",
-      "mention_count": 28,
+      "mention_count": 29,
       "mentions": [
         {
           "at": "0010-03-10T16:40:00",
@@ -4219,13 +4239,6 @@
           "source": "archive/session-010-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s10.text.116"
-        },
-        {
-          "at": "0028-04-09T15:39:00",
-          "excerpt": "ла на папку с предложением совета. От прежней резкости осталась усталость. **Мугами Карин:** — Ну что, о чём вы с Мори договорились? Я не хочу отказываться от школы. Очень не хочу. Но мне страшно, что мы дадим детям профессию и одновременно отнимем возможность",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.033"
         },
         {
           "at": "0028-04-09T15:51:00",
@@ -4240,6 +4253,13 @@
           "source": "archive/session-038-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s38.text.035"
+        },
+        {
+          "at": "0028-09-13T16:59:00",
+          "excerpt": "ди них. Я сам вчера слышал его голос по телефону. Шиноби Ивы посмотрел на него. — Оставайтесь здесь, господин Мори. Мы договорились. Служащий не ответил. Он смотрел, как Шики изучает план, и машинально разглаживал загнутый край письма. *** **16:59. Старый обог",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.043"
         }
       ],
       "projections": [
@@ -9844,27 +9864,6 @@
         "recovery/cast/minato.json"
       ]
     },
-    "minato_hiraishin_kunai_s25": {
-      "aliases": [
-        "minato hiraishin kunai s25"
-      ],
-      "facts": [],
-      "id": "minato_hiraishin_kunai_s25",
-      "kind": "item",
-      "label": "minato hiraishin kunai s25",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s25.text.063",
-          "turn": "s25.text.065"
-        }
-      ],
-      "sources": [
-        "s25.text.065"
-      ]
-    },
     "minato_hiraishin_kunai_s39": {
       "aliases": [
         "minato hiraishin kunai s39",
@@ -11952,6 +11951,25 @@
       "projections": [],
       "sources": [
         "s08.text.050"
+      ]
+    },
+    "place:059fb88fbdbfedde": {
+      "aliases": [
+        "place:059fb88fbdbfedde",
+        "Страна Ветра, медицинский пункт поисковой станции",
+        "Страна Ветра",
+        "медицинский пункт поисковой станции"
+      ],
+      "facts": [],
+      "id": "place:059fb88fbdbfedde",
+      "kind": "place",
+      "label": "Страна Ветра, медицинский пункт поисковой станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.041",
+        "s44.text.042"
       ]
     },
     "place:05ef300898e88541": {
@@ -26236,6 +26254,24 @@
         "s28.text.076"
       ]
     },
+    "place:98036dff1b0a3564": {
+      "aliases": [
+        "place:98036dff1b0a3564",
+        "Страна Земли, старый обогатительный корпус у рудника",
+        "Страна Земли",
+        "старый обогатительный корпус у рудника"
+      ],
+      "facts": [],
+      "id": "place:98036dff1b0a3564",
+      "kind": "place",
+      "label": "Страна Земли, старый обогатительный корпус у рудника",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.043"
+      ]
+    },
     "place:98587b681a6c9716": {
       "aliases": [
         "place:98587b681a6c9716",
@@ -38869,7 +38905,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.040"
+          "seen": "s44.text.043"
         }
       ],
       "sources": [
@@ -42673,13 +42709,6 @@
   },
   "links": [
     {
-      "from": "minato_hiraishin_kunai_s25",
-      "source": "s25.text.065",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "turtle_island_return_mark_s25",
       "source": "s25.text.165",
       "status": "projected",
@@ -43073,7 +43102,7 @@
     },
     {
       "from": "hayama_high_contracts_1305_09_13",
-      "source": "s44.text.037",
+      "source": "s44.text.043",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
@@ -43087,12 +43116,19 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.040",
+      "source": "s44.text.041",
       "status": "projected",
       "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "fuchi_expedition_receipt_1305_09_13",
+      "source": "s44.text.041",
+      "status": "projected",
+      "to": "Казначейство Футигакурэ",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4436
+  "source_turns_indexed": 4439
 }
