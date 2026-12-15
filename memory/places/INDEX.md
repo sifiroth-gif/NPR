@@ -77,6 +77,7 @@
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
 - Киригакуре, резиденция Мидзукагэ · `places/kirigakure-rezidentsiya-midzukage` · 14 ход(ов), s42–s42
+- Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 14 ход(ов), s45–s45
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
 - Страна Рек, берег реки ниже дома семьи Мугами · `places/strana-rek-bereg-reki-nizhe-doma-semi-mugami` · 14 ход(ов), s37–s37
@@ -85,7 +86,6 @@
 - Конохагакурэ, центральный госпиталь · `places/konokhagakure-tsentralnyy-gospital` · 13 ход(ов), s28–s41
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 13 ход(ов), s45–s45
-- Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 13 ход(ов), s45–s45
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25

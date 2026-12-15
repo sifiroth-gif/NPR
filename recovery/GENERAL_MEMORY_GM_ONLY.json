@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.028",
+  "cursor": "s45.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7623,17 +7623,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.028",
-          "state": "Продолжает ночное дежурство, наблюдает восстановление Шики."
+          "seen": "s45.text.029",
+          "state": "Отдохнула после ночного дежурства, принесла чай, сообщила о Тору."
         },
         {
-          "state": "Продолжает ночное дежурство, наблюдает восстановление Шики."
+          "state": "Отдохнула после ночного дежурства, принесла чай, сообщила о Тору."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.028"
+        "s45.text.029"
       ]
     },
     "kisame": {
@@ -13548,7 +13548,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.028",
+        "s45.text.029",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
@@ -13560,7 +13560,8 @@
         "s45.text.024",
         "s45.text.025",
         "s45.text.026",
-        "s45.text.027"
+        "s45.text.027",
+        "s45.text.028"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39258,7 +39259,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39266,13 +39267,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T22:24:00",
-          "excerpt": "ся история её пребывания здесь. Теперь она лежала на расстоянии вытянутой руки. *** За дверью послышались шаги. Кавасэ вышла ненадолго и вернулась с Кэнто. — Сэнкагэ-сама, — *произнёс молодой человек, увидев открытые глаза Шики.* — Как вы? Он тут же смутился с",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.020"
         },
         {
           "at": "0028-09-14T22:27:00",
@@ -39287,6 +39281,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.022"
+        },
+        {
+          "at": "0028-09-15T09:14:00",
+          "excerpt": "круг, всё спрашивал, можно ли вам завтрак оставить. Она поставила чашку на тумбочку Шики. — Тору ночью спал. Сейчас Кэнто с ним. Я сказала, что вы зайдёте, когда будете готовы. Нао снова взяла миску, но не поднесла её ко рту. Её взгляд переместился с лица Шики",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.029"
         }
       ],
       "projections": [
@@ -39540,13 +39541,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.028",
-          "state": "Спит после вечернего разговора с Мидори."
+          "seen": "s45.text.029",
+          "state": "Проснулась, завтракает, замечает восстановление Шики."
+        },
+        {
+          "role": "Пациентка санитарной станции",
+          "state": "Проснулась, завтракает, замечает восстановление Шики."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "s45.text.028"
+        "recovery/HOT.json",
+        "s45.text.029"
       ]
     },
     "shige_patient_toru": {
@@ -39558,7 +39564,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39566,13 +39572,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T22:27:00",
-          "excerpt": "хали. Странно, правда? Она посмотрела на свои колени. Под одеялом одно из них едва заметно приподнялось. — Только Тору я пока ничего не рассказывала про саму операцию. Не знала, как ему сказать. Сато снял с полки сложенную одежду Шики и вынул из перевязи комму",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.021"
         },
         {
           "at": "0028-09-14T22:31:00",
@@ -39587,6 +39586,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.025"
+        },
+        {
+          "at": "0028-09-15T09:14:00",
+          "excerpt": "идори-сан, ложитесь, — *сказал он у двери, понизив голос до шёпота.* — Я до шести здесь побуду. — Если у Тору что-нибудь изменится… — Разбужу. И если у Нао, и если у Сэнкагэ. И даже если чайник убежит. Кавасэ выдохнула через нос. Шуршание её куртки удалилось п",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.029"
         }
       ],
       "projections": [
@@ -43869,5 +43875,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4514
+  "source_turns_indexed": 4515
 }
