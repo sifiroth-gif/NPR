@@ -16,12 +16,7 @@ jobs:
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       github.event.workflow_run.conclusion == 'success' &&
-      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s') &&
-      (endsWith(github.event.workflow_run.head_commit.message, '20') ||
-       endsWith(github.event.workflow_run.head_commit.message, '40') ||
-       endsWith(github.event.workflow_run.head_commit.message, '60') ||
-       endsWith(github.event.workflow_run.head_commit.message, '80') ||
-       endsWith(github.event.workflow_run.head_commit.message, '00'))
+      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s')
     runs-on: ubuntu-latest
     timeout-minutes: 18
     env:
