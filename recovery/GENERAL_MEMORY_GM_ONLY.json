@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.056",
+  "cursor": "s44.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3808,7 +3808,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.039",
+          "seen": "s44.text.057",
           "state": "Организует местные передачи и подтверждения исполнения, уточняет оплату частичного спасения и условия медицинского контракта; вызван к телефону."
         }
       ],
@@ -15116,6 +15116,25 @@
         "s02.text.035"
       ]
     },
+    "place:27851a2f8156d0bc": {
+      "aliases": [
+        "place:27851a2f8156d0bc",
+        "Страна Земли, северные выработки, надшахтная постройка",
+        "Страна Земли",
+        "северные выработки",
+        "надшахтная постройка"
+      ],
+      "facts": [],
+      "id": "place:27851a2f8156d0bc",
+      "kind": "place",
+      "label": "Страна Земли, северные выработки, надшахтная постройка",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.058"
+      ]
+    },
     "place:2794a0e3e11bd8a6": {
       "aliases": [
         "place:2794a0e3e11bd8a6",
@@ -24754,10 +24773,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.056",
         "s44.text.052",
         "s44.text.054",
-        "s44.text.055"
+        "s44.text.055",
+        "s44.text.057"
       ]
     },
     "place:89db43f82d950164": {
@@ -36665,7 +36684,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 63,
+      "mention_count": 64,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -36673,13 +36692,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0023-04-01T04:20:20",
-          "excerpt": "По игре: Да #вхожу в ад и на поиски шестого# <text color=\"secondary\" size=\"xs\">8 ноября 2015 года · 23:47–23:51</text> ### Пограничная камера **Мугами Шики:** — Да. Дежурный дождался подтверждения от помощника и о",
-          "source": "archive/session-033-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s33.text.029"
         },
         {
           "at": "0023-04-02T20:49:23",
@@ -36694,6 +36706,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.034"
+        },
+        {
+          "at": "0028-09-13T18:00:15",
+          "excerpt": "ики подтвердили, что требования платы за безопасность продолжают поступать. Но самого Стекольщика после шестого сентября достоверно никто не видел. Шиноби Ивы, услышав прозвище, подошёл к столу. — Северные выработки? У нас есть план этих шахт. Ещё до закрытия ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.057"
         }
       ],
       "projections": [],
@@ -38965,7 +38984,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.056"
+          "seen": "s44.text.058"
         }
       ],
       "sources": [
@@ -43204,5 +43223,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4451
+  "source_turns_indexed": 4453
 }
