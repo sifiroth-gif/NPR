@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.062",
+  "cursor": "s44.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5588,7 +5588,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5596,13 +5596,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:04:20",
-          "excerpt": "ластине протектора. — Это ещё какая деревня? Он подался в сторону, чтобы видеть проход за спиной Шики. — Дзиро, убери нож. Здесь свод держится на честном слове. Рабочий, стоявший ближе к вагонетке, с надеждой посмотрел на Стекольщика. — Нам наверх можно? — До ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.060"
         },
         {
           "at": "0028-09-13T18:05:00",
@@ -5617,6 +5610,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.062"
+        },
+        {
+          "at": "0028-09-13T18:11:00",
+          "excerpt": "Семьдесят восемь… Стекольщик опустился на ящик. Несколько секунд он рассматривал свои ладони. — Слышь, Дзиро. За меня теперь дают больше, чем за всю нашу шахту. Дзиро не ответил. — Я двадцать три года служил в Камне, — начал Стекольщик. — Последние семь занима",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.063"
         }
       ],
       "projections": [
@@ -15679,10 +15679,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.062",
+        "s44.text.063",
         "s44.text.059",
         "s44.text.060",
-        "s44.text.061"
+        "s44.text.061",
+        "s44.text.062"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39006,7 +39007,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.062"
+          "seen": "s44.text.063"
         }
       ],
       "sources": [
@@ -43245,5 +43246,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4457
+  "source_turns_indexed": 4458
 }

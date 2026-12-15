@@ -49,4 +49,3 @@
 - s44.text.006: Мугами Карин (`npc/karin`)
 - s44.text.005: Мугами Карин (`npc/karin`)
 - s44.text.004: Мугами Карин (`npc/karin`)
-- s44.text.003: Мугами Карин (`npc/karin`), вещь `fuchi_operating_summary_1305_09_11`
