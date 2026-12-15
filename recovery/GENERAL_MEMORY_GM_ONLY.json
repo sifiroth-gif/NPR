@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.090",
+  "cursor": "s44.text.091",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -14617,6 +14617,24 @@
       "projections": [],
       "sources": [
         "s38.text.016"
+      ]
+    },
+    "place:1ead8deb0dab55b7": {
+      "aliases": [
+        "place:1ead8deb0dab55b7",
+        "Остров Сигэ, лестничный пролёт санитарной станции",
+        "Остров Сигэ",
+        "лестничный пролёт санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:1ead8deb0dab55b7",
+      "kind": "place",
+      "label": "Остров Сигэ, лестничный пролёт санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.091"
       ]
     },
     "place:1eef0f0623f316b3": {
@@ -39175,13 +39193,14 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто"
+        "Кэнто",
+        "sekiguchi_kento"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39203,17 +39222,25 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.090"
+        },
+        {
+          "at": "0028-09-14T08:08:39",
+          "excerpt": "городка над лестницей погасла. Сэкигути осел на ступени. Его глаза были открыты. — Нобухиро-сан? — *голос Кэнто снизу стал тревожнее.* — У вас всё в порядке? Ответа не последовало. Сангэнган различал неподвижное сердце, отсутствие дыхательных движений и сохран",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.091"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s44.text.088",
-          "state": "По распоряжению спускается к больным."
+          "seen": "s44.text.091",
+          "state": "Оставил больных, направился к лестнице на зов и последующую тишину."
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json"
+        "recovery/cast/sekiguchi_kento.json",
+        "s44.text.091"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39239,18 +39266,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.090",
-          "state": "У перил, в сознании, промок, потрясён видом и воздействием Сусаноо; применил водяную защиту, формирует лестничный контур."
+          "seen": "s44.text.091",
+          "state": "Под действием Ёмоцу-Хэгуи: клиническая смерть с сохранением сознания; сенбон в правом предплечье, активное сопротивление прекращено."
         },
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "state": "У перил, в сознании, промок, потрясён видом и воздействием Сусаноо; применил водяную защиту, формирует лестничный контур."
+          "state": "Под действием Ёмоцу-Хэгуи: клиническая смерть с сохранением сознания; сенбон в правом предплечье, активное сопротивление прекращено."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_nobuhiro.json",
         "recovery/HOT.json",
-        "s44.text.090"
+        "s44.text.091"
       ]
     },
     "senior_orderly": {
@@ -39570,7 +39597,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.090"
+          "seen": "s44.text.091"
         }
       ],
       "sources": [
@@ -43697,5 +43724,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4485
+  "source_turns_indexed": 4486
 }
