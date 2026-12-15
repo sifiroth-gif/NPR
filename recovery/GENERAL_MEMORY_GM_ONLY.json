@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.039",
+  "cursor": "s44.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -900,22 +900,6 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s44.text.039:0": {
-      "aliases": [
-        "canon:s44.text.039:0",
-        "s44.text.039, прямая поправка игрока: протектор Футигакурэ носится на плече как часть штатного внешнего облика Шики, сохраняется при снятии церемониальной мантии и шляпы. Подтвержд"
-      ],
-      "facts": [],
-      "id": "canon:s44.text.039:0",
-      "kind": "canon",
-      "label": "s44.text.039, прямая поправка игрока: протектор Футигакурэ носится на плече как часть штатного внешнего облика Шики, сохраняется при снятии церемониальной мантии и шляпы. Подтвержд",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.039"
-      ]
-    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1230,7 +1214,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1238,13 +1222,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-04-21T16:30:34",
-          "excerpt": "исчез Момошики. **Наруто:** — Чёрт. Один ушёл… Из-за ворот доносились голоса родителей, разыскивавших своих детей. Тёдзюро и Даруи остались у прохода. Гаара стоял рядом с телом, не позволяя никому приблизиться. Наруто повернулся к Шики. На его лице ещё оставал",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.009"
         },
         {
           "at": "0028-04-21T16:36:00",
@@ -1259,6 +1236,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.023"
+        },
+        {
+          "at": "0028-09-13T12:36:00",
+          "excerpt": "05 года · 11:50–12:36** *Страна Рек — Страна Ветра.* Шики связался с канцеляриями Гаары, Куроцучи и Тёдзюро, предупредив о предстоящей работе на территории их стран. Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих Источников",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.040"
         }
       ],
       "projections": [
@@ -3047,7 +3031,7 @@
       "id": "gaara",
       "kind": "npc",
       "label": "Гаара",
-      "mention_count": 134,
+      "mention_count": 135,
       "mentions": [
         {
           "at": "0001-07-02T13:52:00",
@@ -3055,13 +3039,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.060"
-        },
-        {
-          "at": "0028-04-21T16:41:00",
-          "excerpt": "ограждением послышался голос Наруто: — Шикамару, я ненадолго. И почти сразу — быстрые шаги, удалявшиеся к выходу. Гаара проводил его взглядом. На лице казекагэ отразилась усталость; только теперь, когда исчезла необходимость удерживать громадную стену песка, с",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.013"
         },
         {
           "at": "0028-04-21T16:44:00",
@@ -3076,16 +3053,24 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.023"
+        },
+        {
+          "at": "0028-09-13T12:36:00",
+          "excerpt": ". Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих Источников. Сам Гаара ответил через несколько минут. — Экспедиция геологов? — *уточнил он.* — Да, о ней поступало сообщение. Подойди к нашим воротам. Я распоряжусь, чтобы теб",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.040"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.023",
-          "state": "Остался на арене помогать ликвидации последствий."
+          "seen": "s44.text.040",
+          "state": "Получил уведомление Шики о визите по работе; организовал передачу материалов поиска экспедиции у ворот Суны."
         }
       ],
       "sources": [
-        "recovery/cast/gaara.json"
+        "recovery/cast/gaara.json",
+        "s44.text.040"
       ]
     },
     "gai": {
@@ -3723,11 +3708,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.039"
+          "turn": "s44.text.040"
         }
       ],
       "sources": [
-        "s44.text.039"
+        "s44.text.040"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3777,8 +3762,7 @@
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
-        "Хаяма Кэйдзо",
-        "hayama_keizo"
+        "Хаяма Кэйдзо"
       ],
       "facts": [],
       "id": "hayama_keizo",
@@ -3812,15 +3796,10 @@
         {
           "seen": "s44.text.039",
           "state": "Организует местные передачи и подтверждения исполнения, уточняет оплату частичного спасения и условия медицинского контракта; вызван к телефону."
-        },
-        {
-          "state": "Организует местные передачи и подтверждения исполнения, уточняет оплату частичного спасения и условия медицинского контракта; вызван к телефону."
         }
       ],
       "sources": [
-        "recovery/cast/hayama_keizo.json",
-        "recovery/HOT.json",
-        "s44.text.039"
+        "recovery/cast/hayama_keizo.json"
       ]
     },
     "hayashi_iii": {
@@ -7888,7 +7867,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 46,
+      "mention_count": 47,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7896,13 +7875,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-04-21T16:30:34",
-          "excerpt": "х трибун. **Мугами Шики:** — Этого лучше не трогать без перчаток. Гаара остановил движение песка возле тела. Куроцучи подошла ближе, но оставила между собой и погибшим несколько шагов. **Куроцучи:** — Он опасен даже мёртвым? Наруто медленно погасил золотистый ",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.009"
         },
         {
           "at": "0028-04-21T16:36:00",
@@ -7917,6 +7889,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.023"
+        },
+        {
+          "at": "0028-09-13T12:36:00",
+          "excerpt": "сентября 1305 года · 11:50–12:36** *Страна Рек — Страна Ветра.* Шики связался с канцеляриями Гаары, Куроцучи и Тёдзюро, предупредив о предстоящей работе на территории их стран. Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.040"
         }
       ],
       "projections": [
@@ -26191,6 +26170,25 @@
         "s25.text.155"
       ]
     },
+    "place:973b41187fc3ec5f": {
+      "aliases": [
+        "place:973b41187fc3ec5f",
+        "Страна Ветра, предгорья, расселина у последней стоянки геологов",
+        "Страна Ветра",
+        "предгорья",
+        "расселина у последней стоянки геологов"
+      ],
+      "facts": [],
+      "id": "place:973b41187fc3ec5f",
+      "kind": "place",
+      "label": "Страна Ветра, предгорья, расселина у последней стоянки геологов",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.040"
+      ]
+    },
     "place:97dd118ac5fd60ac": {
       "aliases": [
         "place:97dd118ac5fd60ac",
@@ -28697,7 +28695,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.039",
         "s44.text.031",
         "s44.text.032",
         "s44.text.033",
@@ -28705,7 +28702,8 @@
         "s44.text.035",
         "s44.text.036",
         "s44.text.037",
-        "s44.text.038"
+        "s44.text.038",
+        "s44.text.039"
       ]
     },
     "place:b3d0d5edc8d26bf2": {
@@ -38871,7 +38869,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.039"
+          "seen": "s44.text.040"
         }
       ],
       "sources": [
@@ -43089,12 +43087,12 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.039",
+      "source": "s44.text.040",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4435
+  "source_turns_indexed": 4436
 }
