@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.030: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`, вещь `fuchi_operating_contract_proposal`
 - s44.text.029: вещь `fuchi_operating_contract_proposal`
 - s44.text.028: вещь `fuchi_death_benefit_draft`, вещь `fuchi_crossing_bounty_claim`
 - s44.text.026: Итачи Учиха (`npc/itachi`)

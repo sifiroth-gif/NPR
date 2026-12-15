@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.029",
+  "cursor": "s44.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2719,6 +2719,48 @@
         "recovery/cast/front_unknown.json"
       ]
     },
+    "fuchi_crossing_bounty_claim": {
+      "aliases": [
+        "fuchi crossing bounty claim",
+        "Оформление наград за двух опознанных преступников"
+      ],
+      "facts": [],
+      "id": "fuchi_crossing_bounty_claim",
+      "kind": "item",
+      "label": "Оформление наград за двух опознанных преступников",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Распорядитель резиденции",
+          "since": "s44.text.030"
+        }
+      ],
+      "sources": [
+        "s44.text.030"
+      ]
+    },
+    "fuchi_death_benefit_draft": {
+      "aliases": [
+        "fuchi death benefit draft",
+        "Проект положения о посмертной выплате"
+      ],
+      "facts": [],
+      "id": "fuchi_death_benefit_draft",
+      "kind": "item",
+      "label": "Проект положения о посмертной выплате",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Распорядитель резиденции",
+          "since": "s44.text.030"
+        }
+      ],
+      "sources": [
+        "s44.text.030"
+      ]
+    },
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
@@ -2772,17 +2814,22 @@
     "fuchi_operating_contract_proposal": {
       "aliases": [
         "fuchi operating contract proposal",
-        "Предложения распорядителя по устойчивому бюджету Футигакурэ"
+        "Хозяйственные договоры Футигакурэ"
       ],
       "facts": [],
       "id": "fuchi_operating_contract_proposal",
       "kind": "item",
-      "label": "Предложения распорядителя по устойчивому бюджету Футигакурэ",
+      "label": "Хозяйственные договоры Футигакурэ",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "Распорядитель резиденции",
+          "since": "s44.text.030"
+        }
+      ],
       "sources": [
-        "s44.text.029"
+        "s44.text.030"
       ]
     },
     "fuchi_operating_summary_1305_09_11": {
@@ -4472,27 +4519,6 @@
       ],
       "sources": [
         "recovery/cast/hinata.json"
-      ]
-    },
-    "hiraishin_quarry_barracks_s21": {
-      "aliases": [
-        "hiraishin quarry barracks s21",
-        "Метка Хирайшина внутри барака"
-      ],
-      "facts": [],
-      "id": "hiraishin_quarry_barracks_s21",
-      "kind": "item",
-      "label": "Метка Хирайшина внутри барака",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s21.text.060"
-        }
-      ],
-      "sources": [
-        "s21.text.060"
       ]
     },
     "hirano": {
@@ -6208,7 +6234,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6216,13 +6242,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-12T14:40:00",
-          "excerpt": "Черт. Каваки, моя деревня маленькая, я не смогу организовать защиту. Наруто, я всегда на связи и держи меня в курсе #достаю три монеты ставлю метки, одну сакуре, другую Наруто, третью ка",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.097"
         },
         {
           "at": "0028-09-12T14:43:00",
@@ -6237,6 +6256,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.099"
+        },
+        {
+          "at": "0028-09-13T09:14:00",
+          "excerpt": "твенной работой. Шики взглянул на книжку. Сколько таких разговоров уже состоялось здесь, пока он занимался Каваки, госпиталем, поиском похищенных? Оказывается, людям по ту сторону его кабинета иногда достаточно было одного слова, чтобы дело сдвинулось с места.",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.030"
         }
       ],
       "projections": [
@@ -22143,9 +22169,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.029",
+        "s44.text.030",
         "s44.text.027",
-        "s44.text.028"
+        "s44.text.028",
+        "s44.text.029"
       ]
     },
     "place:6f129332a8747c06": {
@@ -38721,7 +38748,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.029"
+          "seen": "s44.text.030"
         }
       ],
       "sources": [
@@ -39590,27 +39617,6 @@
       ],
       "sources": [
         "recovery/cast/shrine_elder_visitor_s20.json"
-      ]
-    },
-    "shrine_signal_marks_s21": {
-      "aliases": [
-        "shrine signal marks s21",
-        "Пять сигнальных меток Хирайшина у гнездовий"
-      ],
-      "facts": [],
-      "id": "shrine_signal_marks_s21",
-      "kind": "item",
-      "label": "Пять сигнальных меток Хирайшина у гнездовий",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s21.text.070"
-        }
-      ],
-      "sources": [
-        "s21.text.070"
       ]
     },
     "shub_child_foothill_s23": {
@@ -42619,20 +42625,6 @@
   },
   "links": [
     {
-      "from": "hiraishin_quarry_barracks_s21",
-      "source": "s21.text.060",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "shrine_signal_marks_s21",
-      "source": "s21.text.070",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_living_safe_s21",
       "source": "s25.text.076",
       "status": "projected",
@@ -43030,8 +43022,29 @@
       "status": "projected",
       "to": "Хозяйственная служба Футигакурэ",
       "type": "held_by"
+    },
+    {
+      "from": "fuchi_death_benefit_draft",
+      "source": "s44.text.030",
+      "status": "projected",
+      "to": "Распорядитель резиденции",
+      "type": "held_by"
+    },
+    {
+      "from": "fuchi_crossing_bounty_claim",
+      "source": "s44.text.030",
+      "status": "projected",
+      "to": "Распорядитель резиденции",
+      "type": "held_by"
+    },
+    {
+      "from": "fuchi_operating_contract_proposal",
+      "source": "s44.text.030",
+      "status": "projected",
+      "to": "Распорядитель резиденции",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4425
+  "source_turns_indexed": 4426
 }
