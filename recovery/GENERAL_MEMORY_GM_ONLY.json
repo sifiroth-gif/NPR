@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.068",
+  "cursor": "s44.text.069",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3331,13 +3331,14 @@
     "glassmaker_captive_arai": {
       "aliases": [
         "glassmaker captive arai",
-        "Араи"
+        "Араи",
+        "glassmaker_captive_arai"
       ],
       "facts": [],
       "id": "glassmaker_captive_arai",
       "kind": "npc",
       "label": "Араи",
-      "mention_count": 3,
+      "mention_count": 4,
       "mentions": [
         {
           "at": "0006-10-02T09:31:30",
@@ -3359,30 +3360,36 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.068"
+        },
+        {
+          "at": "0028-09-13T18:46:00",
+          "excerpt": "полнения подобных заказов его всё ещё удивляло, как редко люди пользовались возможностью поговорить.* Араи перестал ощупывать здоровую голень. — А вы с ним разговаривали? Масару, стоявший возле двери с лампой, опустил глаза. — Долго разговаривали, — ответил он",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.069"
         }
       ],
       "projections": [
         {
           "role": "Пленный выживший исполнитель второго отряда",
-          "seen": "s44.text.068",
-          "state": "В сознании, голень восстановлена, общая слабость, сидит с опорой; хочет показать местонахождение погибших."
+          "seen": "s44.text.069",
+          "state": "Рассказал версию начала боя, раздражён Масару, переживает гибель отряда и сомневается в правильности решения командира. Фамилия совпадает с фамилией другого NPC, связи не установлены."
         },
         {
           "role": "Пленный выживший исполнитель второго отряда",
-          "state": "В сознании, голень восстановлена, общая слабость, сидит с опорой; хочет показать местонахождение погибших."
+          "state": "Рассказал версию начала боя, раздражён Масару, переживает гибель отряда и сомневается в правильности решения командира. Фамилия совпадает с фамилией другого NPC, связи не установлены."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_captive_arai.json",
         "recovery/HOT.json",
-        "s44.text.068"
+        "s44.text.069"
       ]
     },
     "glassmaker_ishida": {
       "aliases": [
         "glassmaker ishida",
-        "Исида Гэнъити (Стекольщик)",
-        "glassmaker_ishida"
+        "Исида Гэнъити (Стекольщик)"
       ],
       "facts": [],
       "id": "glassmaker_ishida",
@@ -3398,8 +3405,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_ishida.json",
-        "s44.text.068"
+        "recovery/cast/glassmaker_ishida.json"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -24501,6 +24507,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.069",
         "s44.text.068"
       ]
     },
@@ -39104,7 +39111,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.068"
+          "seen": "s44.text.069"
         }
       ],
       "sources": [
@@ -43343,5 +43350,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4463
+  "source_turns_indexed": 4464
 }
