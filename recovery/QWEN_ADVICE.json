@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.026",
-  "anchor": "s45.text.026",
+  "checkpoint": "s45.text.027",
+  "anchor": "s45.text.028",
   "source_hashes": {
-    "s45.text.026": "8b33466f879be0d7256c2ac158e68dcd0134754de02bdf0642137bdedebbe88a",
-    "s45.text.025": "6195d8be03a9d3a78419ba5db326715d231a50d48f9a0f4dbba9e9fb991039b7",
-    "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
-    "s45.text.024": "27298eb3ba7b8e9e862de77a6bb7ebdbbd73e8d135de037eea2991e51ad090d4",
-    "s45.text.023": "c7dac15d31c9795855467c78fcd5af0d858be4c65bbae32481f9bf97df4932eb"
+    "s45.text.028": "3812900df727afb7c3f3dc4716072beebf3f42fb6a04356fa27ce44c1f57a227",
+    "s45.text.027": "7c9f0bcdedd7fd6192581f05e354d45a184c0872b0744b2b3bea59294b2a59cf",
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
+    "s20.text.065": "5e5d90908c5ae97a53e09480377aad8fdee749694fe1de3ce2e7f5ee7321ff15",
+    "s12.text.021": "beadbf0e224c92518b8296f6493f626c5f660ce8486d4652ed6e5073da3f32dd"
   },
   "ranges": {
-    "s45.text.026": [
-      1766,
-      2078
+    "s45.text.028": [
+      2542,
+      3045
     ],
-    "s45.text.025": [
-      3404,
-      3845
+    "s45.text.027": [
+      1450,
+      1990
     ],
-    "s45.text.008": [
-      400,
-      842
+    "s45.text.015": [
+      4060,
+      4519
     ],
-    "s45.text.024": [
-      2760,
-      3270
+    "s20.text.065": [
+      387,
+      890
     ],
-    "s45.text.023": [
-      2111,
-      2567
+    "s12.text.021": [
+      1894,
+      2437
     ]
   },
   "selection": {
-    "s45.text.026": "recent",
-    "s45.text.025": "recent",
-    "s45.text.008": "route",
-    "s45.text.024": "e5",
-    "s45.text.023": "e5"
+    "s45.text.028": "recent",
+    "s45.text.027": "recent",
+    "s45.text.015": "route",
+    "s20.text.065": "e5",
+    "s12.text.021": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.026",
-    "request_sha256": "6f3343dd5d8ce745f84200d8c32f63561305944912911ec1d9dd720d6a6b9aee",
+    "cursor": "s45.text.028",
+    "request_sha256": "97d45be87499565192155fc3ad7702cd87bc8c30b4c1bf2a7a9f0e9a9436a5dd",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s45.text.025",
-        "quote": "Я приеду к ним в госпиталь, когда их доставят. Хочу поговорить с обоими лично."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.008",
-        "quote": "Если согласитесь отправиться в мою деревню, я приложу все силы, чтобы вас вылечить."
+        "kind": "change",
+        "source": "s45.text.028",
+        "quote": "За минувший час запас чакры заметно восполнился. Боль в плечевом поясе ослабла, дыхание стало свободнее, однако глубокая усталость после перестройки скелета ещё не прошла."
       }
     ]
   }
