@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.032",
-  "anchor": "s45.text.032",
+  "checkpoint": "s45.text.033",
+  "anchor": "s45.text.033",
   "source_hashes": {
+    "s45.text.033": "18c7cc063edf918697e1980b940924a787de34c258fccfb5b42ab327343432e9",
     "s45.text.032": "9850c9bd91818fd22d1e6ba852c505d171e7d8e15edc540007647c7502f94b18",
-    "s45.text.031": "a5f694093291e862a62329c5a7aea456a234486b8fb7f1c7a19d5bac3ddb265f",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
-    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
+    "s45.text.030": "80cbf9f132a87933124916a81cdafc767bf455c176a83e66659ed290ebb46f25",
     "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f"
   },
   "ranges": {
+    "s45.text.033": [
+      2861,
+      3286
+    ],
     "s45.text.032": [
       3180,
       3578
     ],
-    "s45.text.031": [
-      0,
-      562
-    ],
     "s45.text.008": [
-      400,
-      842
+      1020,
+      1443
     ],
-    "s45.text.015": [
-      1368,
-      1922
+    "s45.text.030": [
+      848,
+      1340
     ],
     "s45.text.011": [
-      1544,
-      2063
+      879,
+      1422
     ]
   },
   "selection": {
+    "s45.text.033": "recent",
     "s45.text.032": "recent",
-    "s45.text.031": "recent",
     "s45.text.008": "route",
-    "s45.text.015": "e5",
+    "s45.text.030": "e5",
     "s45.text.011": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.032",
-    "request_sha256": "41a8606ee603422e572349d92444974c539ccfd02de4969083d4db69b28120ac",
+    "cursor": "s45.text.033",
+    "request_sha256": "5153bddbf596e421747453806b8a329c01667a6f1542fdf380cedff1798e0441",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s45.text.032",
-        "quote": "— Никак, — *выдавил Тору между короткими вдохами.*"
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.031",
-        "quote": "— Да. А потом врачи Киригакурэ организуют вам восстановление. Я уберу болезнь, но телу нужно будет время, чтобы восстановиться, — *сказал Шики.*"
+        "kind": "followup",
+        "source": "s45.text.033",
+        "quote": "Кавасэ воспользовалась этой передышкой, чтобы дать Нао воды."
       }
     ]
   }
