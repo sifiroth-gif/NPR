@@ -1,22 +1,22 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.010",
-  "anchor": "s45.text.010",
+  "checkpoint": "s45.text.011",
+  "anchor": "s45.text.011",
   "source_hashes": {
+    "s45.text.011": "b03afd3ed5731d79183961a99aa6e49318bef52ca6abca9878c198a4b43a661f",
     "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a",
-    "s45.text.009": "655cbfdaa5d689b05ad4138123850c8afbf648dfce67d51f351d0c3fd02df07c",
     "s44.text.084": "b5cdb1c86409dee92bd1ce5124047cc21d9881fe7a313dd2e51dfabb364a694a",
     "s45.text.004": "a60db29f94180c7d6342269f4d8bda0241fdab7b5056f1f9064577afaad7958f",
     "s45.text.005": "2317e6f6e3c8fe1574845befb88423fa91e36c795fc6836a9b6a054437b4df6d"
   },
   "ranges": {
-    "s45.text.010": [
-      2976,
-      3292
+    "s45.text.011": [
+      1544,
+      2063
     ],
-    "s45.text.009": [
-      2022,
-      2466
+    "s45.text.010": [
+      2051,
+      2588
     ],
     "s44.text.084": [
       1279,
@@ -32,23 +32,23 @@
     ]
   },
   "selection": {
+    "s45.text.011": "recent",
     "s45.text.010": "recent",
-    "s45.text.009": "recent",
     "s44.text.084": "route",
     "s45.text.004": "e5",
     "s45.text.005": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.010",
-    "request_sha256": "321488277b24e6cc831939265fc0487c4185474c1e053940012aa8cb052f7c21",
+    "cursor": "s45.text.011",
+    "request_sha256": "5cfa6762d49182826b2981eee0acc2c5f6c84f2b1225bb4534c6589ce1d491e0",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s45.text.010",
-        "quote": "Я предпочёл бы, чтобы на этом мы ограничились медициной."
+        "kind": "followup",
+        "source": "s45.text.011",
+        "quote": "— Когда приедут люди из деревни, я хочу, чтобы у меня была копия."
       }
     ]
   }
