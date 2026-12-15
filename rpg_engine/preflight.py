@@ -123,6 +123,10 @@ ADAPTIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE)
 ADAPTIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_CHECKLIST)
 ADAPTIVE_NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE, QUALITY_RULE.replace("Для этой главы", "Для новых сцен"))
 ADAPTIVE_NARRATIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_NARRATIVE_CHECKLIST)
+LIVE_CHECKLIST = (*CHECKLIST[:4], "Мир: независимые действия NPC, сроки и доступные вести.", CHECKLIST[5])
+LIVE_NARRATIVE_CHECKLIST = (*LIVE_CHECKLIST, "Narrative Engine: lock, свидетельства, PLAYER_GATE и CAS; художественная квитанция не нужна.")
+LIVE_RULE = "До публикации: " + " ".join(LIVE_CHECKLIST)
+LIVE_NARRATIVE_RULE = "До публикации: " + " ".join(LIVE_NARRATIVE_CHECKLIST)
 LABEL = re.compile(r"^\*\*Мугами Шики:\*\*\s*[—–]\s*(.*)$", re.I | re.M)
 
 
@@ -350,7 +354,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if (packet.get("lag_status") or {}).get("status") == "projected":
         cues.append("Локальная проекция не обновляет знания NPC/мир/раны; проверь неизвестное адресно.")
     return {"mechanical_ok": not errors, "errors": errors, "review": cues,
-            "cost": cost, "checklist": list((ADAPTIVE_NARRATIVE_CHECKLIST if chapter else ADAPTIVE_CHECKLIST) if authorial.enabled(turn.get("id")) else (NARRATIVE_CHECKLIST if chapter else CHECKLIST))}
+            "cost": cost, "checklist": list((LIVE_NARRATIVE_CHECKLIST if chapter else LIVE_CHECKLIST) if authorial._pair(turn.get("id")) >= authorial.FREE_PROSE_START else ((ADAPTIVE_NARRATIVE_CHECKLIST if chapter else ADAPTIVE_CHECKLIST) if authorial.enabled(turn.get("id")) else (NARRATIVE_CHECKLIST if chapter else CHECKLIST)))}
 
 
 def postcheck(turn):

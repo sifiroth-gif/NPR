@@ -5,6 +5,7 @@ import hashlib
 import re
 
 CUTOVER = (44, 19)
+RETIRE = (44, 27)  # historical receipts only; last accepted s44.text.026
 CRITERIA = ("voice", "experience", "dramaturgy", "prose", "continuity")
 REFERENCES = {
     "L1": "лицо прокуратора было грозно, но глаза тревожны",
@@ -26,7 +27,7 @@ RULE = ("LITERARY_GATE literary-v1: до дельты оцени цельную 
 
 def required(turn):
     match = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
-    return (bool(match) and tuple(map(int, match.groups())) >= CUTOVER
+    return (bool(match) and CUTOVER <= tuple(map(int, match.groups())) < RETIRE
             and turn.get("kind") not in ("ooc", "technical", "void"))
 
 def digest(gm):

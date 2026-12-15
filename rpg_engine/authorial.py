@@ -56,8 +56,14 @@ def _pair(ident):
     match = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(ident or ""))
     return tuple(map(int, match.groups())) if match else (0, 0)
 
+FREE_PROSE_START = (44, 27)
+FREE_PROSE_RULE = "Сцена первична. Арбитр → писатель → хранитель; техническая запись после прозы."
+
+
 def rule_for(ident):
     from . import literary_gate
+    if _pair(ident) >= FREE_PROSE_START:
+        return FREE_PROSE_RULE
     if _pair(ident) >= literary_gate.CUTOVER:
         return PSYCHOPHYSIOLOGY_RULE + " " + literary_gate.RULE
     if _pair(ident) >= PSYCHOPHYSIOLOGY_START:

@@ -73,3 +73,12 @@ class LiteraryGateTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "LITERARY_GATE"):
             scene_pipeline._write_reviewed(turn, {"context": {}}, ask)
         self.assertEqual(calls, ["writer","critic"] * 3)
+
+    def test_retired_boundary(self):
+        for ident, expected in (("s44.text.026", False), ("s44.text.027", True), ("s45.text.001", True)):
+            turn = copy.deepcopy(cases()[0]["turn"])
+            turn["id"] = ident
+            turn["coverage"].pop("literary", None)
+            self.assertEqual(literary_gate.inspect(turn)["ok"], expected)
+            if expected:
+                self.assertTrue(player_gate.inspect(turn)["ok"])

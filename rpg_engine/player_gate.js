@@ -50,7 +50,7 @@
   const litCriteria = ["voice","experience","dramaturgy","prose","continuity"];
   const litRequired = turn => {
     const m = /^s(\d+)\.text\.(\d+)$/.exec(String(turn?.id || ""));
-    return !!m && (+m[1] > 44 || (+m[1] === 44 && +m[2] >= 19))
+    return !!m && (+m[1] === 44 && +m[2] >= 19 && +m[2] < 27)
       && !["ooc","technical","void"].includes(turn.kind);
   };
   function literary(turn) {

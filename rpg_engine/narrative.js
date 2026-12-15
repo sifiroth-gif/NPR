@@ -282,19 +282,24 @@
   function submit(locked, draft, editorial, playerGate) {
     require(locked?.seal === digest(locked.seed), "исход изменён после фиксации");
     const record = JSON.parse(locked.seed);
-    require(isText(draft?.gm) && editorial?.text_sha256 === digest(draft.gm),
-      "редактура относится к другой версии прозы");
-    for (const key of CRITERIA) {
-      const row = editorial[key];
-      require(row?.ok === true && isText(row.reason) && isText(row.quote) && draft.gm.includes(row.quote),
-        "редактор не подтвердил критерий " + key);
+    require(isText(draft?.gm), "нет художественного текста");
+    const prose = digest(draft.gm);
+    const m = /^s(\d+)\.text\.(\d+)$/.exec(String(record.turn.id || ""));
+    const freeProse = !!m && (+m[1] > 44 || (+m[1] === 44 && +m[2] >= 27));
+    if (!freeProse) {
+      require(editorial?.text_sha256 === prose, "редактура относится к другой версии прозы");
+      for (const key of CRITERIA) {
+        const row = editorial[key];
+        require(row?.ok === true && isText(row.reason) && isText(row.quote) && draft.gm.includes(row.quote),
+          "редактор не подтвердил критерий " + key);
+      }
     }
     for (const clue of record.writer.observations) {
       const quote = draft.evidence?.[clue.id];
       require(isText(quote) && draft.gm.includes(quote), "в прозе отсутствует допущенное свидетельство");
     }
     const turn = {...record.turn, gm: draft.gm,
-      narrative: {...record.receipt, prose: editorial.text_sha256}};
+      narrative: {...record.receipt, prose}};
     if (draft.coverage !== undefined) turn.coverage = draft.coverage;
     const verdict = playerGate(turn);
     require(verdict.ok, verdict.errors.join("; "));

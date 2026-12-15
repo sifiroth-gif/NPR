@@ -50,7 +50,7 @@ const code = await tools.mcp__GitHub__fetch_file({
   repository_full_name: repo, ref: "main", path: "rpg_engine/player_gate.js"
 });
 const gate = Function("return (" + code.result.content + ")")();
-// С s44.text.019 критик заполняет coverage.literary до CAS (см. LITERARY_GATE.md).
+// coverage.literary обязателен только для исторических s44.text.019–026.
 if (turn.coverage?.literary) turn.coverage.literary.text_sha256 = gate.digest(turn.gm);
 const result = gate(turn);
 if (!result.ok) { text(result); exit(); }
@@ -66,7 +66,7 @@ text({saved: saved.result, gm: turn.gm});
 
 ## Литературный барьер
 
-С s44.text.019 обязателен [LITERARY_GATE](LITERARY_GATE.md) перед PLAYER_GATE, внутри того же вызова. Содержательная оценка с конкретным отрывком и свидетельствами обязательна до хранения. Код проверяет квитанцию, но не измеряет художественность автоматически.
+С s44.text.027 [LITERARY_GATE](LITERARY_GATE.md) отменён для новых ходов. Старые s44.text.019–026 проверяются по прежней схеме. Литературные навыки и референсы остаются инструментами автора, без доказательств художественности. PLAYER_GATE и CAS обязательны.
 
 ## Два барьера и границы гарантии
 
