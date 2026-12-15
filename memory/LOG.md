@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.027: riku (`npc/riku`), Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `shiki_carried_gear_s35`
 - s46.text.026: Мугами Карин (`npc/karin`), riku (`npc/riku`)
 - s46.text.025: Мугами Карин (`npc/karin`), поправки игрока: 1
 - s46.text.024: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s45.text.013: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), Кэнто (`npc/sekiguchi_kento`), линия `shige_archive`
 - s45.text.012: Тору (`npc/shige_patient_toru`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.011: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`)
-- s45.text.010: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`)
