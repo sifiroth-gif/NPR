@@ -550,6 +550,7 @@
 - Страна Ветра, юго-западный проход возле старого водосборника · `places/strana-vetra-yugo-zapadnyy-prokhod-vozle-starogo-vodosbornik` · 1 ход(ов), s09–s09
 - Страна Водопадов, посёлок Тихий Порог · `places/strana-vodopadov-poselok-tikhiy-porog` · 1 ход(ов), s08–s08
 - Страна Воды, остров Хама · `places/strana-vody-ostrov-khama` · 1 ход(ов), s44–s44
+- Страна Воды, остров Сигэ · `places/strana-vody-ostrov-sige` · 1 ход(ов), s44–s44
 - Страна Земли, западные рудники · `places/strana-zemli-zapadnye-rudniki` · 1 ход(ов), s44–s44
 - Страна Железа, резиденция Совета пяти Кагэ · `places/strana-zheleza-rezidentsiya-soveta-pyati-kage` · 1 ход(ов), s25–s25
 - Страна Звука, лесная дорога за западным периметром Кагэн · `places/strana-zvuka-lesnaya-doroga-za-zapadnym-perimetrom-kagen` · 1 ход(ов), s09–s09

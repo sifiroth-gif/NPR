@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.087: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), поправки игрока: 1
 - s44.text.086: Тёдзюро (`npc/chojuro`)
 - s44.text.085: Тёдзюро (`npc/chojuro`)
 - s44.text.084: Идзумия Сэйго (`npc/izumiya_seigo`), Тёдзюро (`npc/chojuro`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), вещь `sekiguchi_case_materials`

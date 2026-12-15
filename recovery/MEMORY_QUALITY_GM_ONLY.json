@@ -1,8 +1,8 @@
 {
   "current_focus": [
-    "chojuro",
+    "sekiguchi_nobuhiro",
     "shiki",
-    "place:2c596fc570206e98",
+    "place:4f977ad43d0a15a1",
     "alliance_intel_mimics_s25",
     "bleach_guest_id",
     "bleach_legal_folder",
@@ -11,17 +11,18 @@
     "fuchi_izumiya_receipt",
     "fuchikage_haori"
   ],
-  "cursor": "s44.text.086",
+  "cursor": "s44.text.087",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3398,
-  "index_entities": 1669,
-  "index_source_records": 4481,
-  "indexed_cursor": "s44.text.086",
+  "focus_bytes": 3509,
+  "index_entities": 1670,
+  "index_source_records": 4482,
+  "indexed_cursor": "s44.text.087",
   "kinds": {
+    "canon": 1,
     "entity": 2,
-    "item": 60,
+    "item": 59,
     "npc": 415,
-    "place": 1192
+    "place": 1193
   },
   "missing_critical": [],
   "notes": [
@@ -30,6 +31,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s44.text.087:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -476,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

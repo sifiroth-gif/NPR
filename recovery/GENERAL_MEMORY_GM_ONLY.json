@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.086",
+  "cursor": "s44.text.087",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -995,6 +995,22 @@
         "recovery/cast/boruto.json"
       ]
     },
+    "canon:s44.text.087:0": {
+      "aliases": [
+        "canon:s44.text.087:0",
+        "Прямая поправка игрока 15.12.2026: фотография Шики в Книге Бинго Кири изображает его двадцатилетним, не пятнадцатилетним; Сангэнган сформирован позднее (s19.031–033), поэтому по ст"
+      ],
+      "facts": [],
+      "id": "canon:s44.text.087:0",
+      "kind": "canon",
+      "label": "Прямая поправка игрока 15.12.2026: фотография Шики в Книге Бинго Кири изображает его двадцатилетним, не пятнадцатилетним; Сангэнган сформирован позднее (s19.031–033), поэтому по ст",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.087"
+      ]
+    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1309,7 +1325,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1333,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-14T08:03:00",
-          "excerpt": "редстояло записать местному сотруднику Кири. — С этим закончили. Пойдёмте, Сэнкагэ-сама. *** В кабинете Тёдзюро было открыто окно. Морской ветер перелистывал незакреплённые бумаги на подоконнике, и Мидзукагэ то и дело отвлекался, чтобы придавить их тяжёлой сте",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.084"
         },
         {
           "at": "0028-09-14T08:05:00",
@@ -1338,6 +1347,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.086"
+        },
+        {
+          "at": "0028-09-14T08:08:00",
+          "excerpt": "я 1305 года · 08:07–08:08** *Страна Воды. Северный берег острова Сигэ.* — Я пойду, — *сказал Шики.* Тёдзюро кивнул и отступил от стола. Шики сосредоточился на снимке санитарной станции. Каменная лестница, два узких вентиляционных выступа над крышей, косая трещ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.087"
         }
       ],
       "projections": [
@@ -1346,16 +1362,10 @@
           "seen": "s44.text.086",
           "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз.",
           "voice": "Вежливый, слегка смущённый."
-        },
-        {
-          "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Завершил брифинг, предложил медицинскую группу северных островов по запросу Шики, готовится принять рыболовецкий союз."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "recovery/HOT.json",
-        "s44.text.086"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -6623,27 +6633,6 @@
       ],
       "sources": [
         "recovery/cast/kawaki.json"
-      ]
-    },
-    "kawaki_transport_container": {
-      "aliases": [
-        "kawaki transport container",
-        "Транспортный контейнер Каваки"
-      ],
-      "facts": [],
-      "id": "kawaki_transport_container",
-      "kind": "item",
-      "label": "Транспортный контейнер Каваки",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Конохагакуре, техническая экспертиза",
-          "since": "s43.text.087"
-        }
-      ],
-      "sources": [
-        "s43.text.087"
       ]
     },
     "keigo_shibata": {
@@ -16111,9 +16100,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.086",
         "s44.text.084",
-        "s44.text.085"
+        "s44.text.085",
+        "s44.text.086"
       ]
     },
     "place:2cd40953da903fa9": {
@@ -19389,6 +19378,25 @@
       "projections": [],
       "sources": [
         "s09.text.064"
+      ]
+    },
+    "place:4f977ad43d0a15a1": {
+      "aliases": [
+        "place:4f977ad43d0a15a1",
+        "Страна Воды, остров Сигэ, площадка бывшей санитарной станции",
+        "Страна Воды",
+        "остров Сигэ",
+        "площадка бывшей санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:4f977ad43d0a15a1",
+      "kind": "place",
+      "label": "Страна Воды, остров Сигэ, площадка бывшей санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.087"
       ]
     },
     "place:4fb55968c348848c": {
@@ -39146,7 +39154,8 @@
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро"
+        "Сэкигути Нобухиро",
+        "sekiguchi_nobuhiro"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39165,12 +39174,18 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s44.text.084",
-          "state": "29.08 подтверждён на острове Сигэ; вчера свидетельство перевозчика о вероятном нахождении на бывшей санитарной станции. Текущее место не доказано."
+          "seen": "s44.text.087",
+          "state": "Визуально опознан на станции Сигэ, узнал о постороннем, запретил спутнику выходить."
+        },
+        {
+          "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
+          "state": "Визуально опознан на станции Сигэ, узнал о постороннем, запретил спутнику выходить."
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_nobuhiro.json"
+        "recovery/cast/sekiguchi_nobuhiro.json",
+        "recovery/HOT.json",
+        "s44.text.087"
       ]
     },
     "senior_orderly": {
@@ -39490,7 +39505,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.086"
+          "seen": "s44.text.087"
         }
       ],
       "sources": [
@@ -43441,13 +43456,6 @@
       "type": "held_by"
     },
     {
-      "from": "kawaki_transport_container",
-      "source": "s43.text.087",
-      "status": "projected",
-      "to": "Конохагакуре, техническая экспертиза",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_hiraishin_naruto_coin_s43",
       "source": "s43.text.097",
       "status": "projected",
@@ -43624,5 +43632,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4481
+  "source_turns_indexed": 4482
 }
