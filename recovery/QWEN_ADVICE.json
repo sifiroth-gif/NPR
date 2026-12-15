@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s44.text.060",
-  "anchor": "s44.text.060",
+  "checkpoint": "s45.text.008",
+  "anchor": "s45.text.008",
   "source_hashes": {
-    "s44.text.060": "d41b6db21c68f857dbd2318a47710d4f4de959519eab04cb797f36cba3193659",
-    "s44.text.059": "cb4d031b529b339fba501dd153fc837a7812c0b28638d33841e0ecc68121deca",
-    "s44.text.058": "357ddaa1ad47bde3f10af46d62fddf03728d7ce52598e96c1a060c046a0779f4",
-    "s44.text.049": "5a45ee4dd2da09fefffbd597e0e9fb799deeeef5ec3e9812f4575805eeb0dd63",
-    "s44.text.057": "1bbe74933ec7d195443f1dbe7b91e93428aad6466a37730da3403427295a4f73"
+    "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
+    "s45.text.007": "241290d28923d92cb300f5907d32f0ec001887c326d2f730ed29b759ee8df35f",
+    "s44.text.084": "b5cdb1c86409dee92bd1ce5124047cc21d9881fe7a313dd2e51dfabb364a694a",
+    "s45.text.005": "2317e6f6e3c8fe1574845befb88423fa91e36c795fc6836a9b6a054437b4df6d",
+    "s45.text.006": "4ea929ea802597ae06bd4c44585eb059373e1f2227f95f99c19b148d7c9087e3"
   },
   "ranges": {
-    "s44.text.060": [
-      1113,
-      1538
+    "s45.text.008": [
+      3919,
+      4390
     ],
-    "s44.text.059": [
-      1764,
-      2192
+    "s45.text.007": [
+      1246,
+      1755
     ],
-    "s44.text.058": [
-      848,
-      1344
+    "s44.text.084": [
+      1279,
+      1728
     ],
-    "s44.text.049": [
-      898,
-      1255
+    "s45.text.005": [
+      2077,
+      2539
     ],
-    "s44.text.057": [
-      0,
-      535
+    "s45.text.006": [
+      80,
+      436
     ]
   },
   "selection": {
-    "s44.text.060": "recent",
-    "s44.text.059": "recent",
-    "s44.text.058": "e5",
-    "s44.text.049": "e5",
-    "s44.text.057": "recent_or_route"
+    "s45.text.008": "recent",
+    "s45.text.007": "recent",
+    "s44.text.084": "route",
+    "s45.text.005": "e5",
+    "s45.text.006": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s44.text.060",
-    "request_sha256": "fb915ff8a18d91961bfbf6b35e1e8ffb6375bb3f5b20ed0ad797a4e5e636725c",
+    "cursor": "s45.text.008",
+    "request_sha256": "4e8952b9f0b09b626071514ec38f9032b7240e2dc31b7262ba92b92b4a671af5",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s44.text.057",
-        "quote": "Стекольщика после шестого сентября достоверно никто не видел."
-      },
-      {
-        "kind": "npc",
-        "source": "s44.text.060",
-        "quote": "Из Камня вас прислали или у меня опять с заказчиками недоразумение?"
+        "source": "s45.text.008",
+        "quote": "Тору протянул руку в сторону её кровати, но между ними оставался широкий проход. Он опустил ладонь на собственную простыню."
       }
     ]
   }
