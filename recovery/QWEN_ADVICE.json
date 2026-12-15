@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.028",
-  "anchor": "s46.text.029",
+  "checkpoint": "s46.text.029",
+  "anchor": "s46.text.031",
   "source_hashes": {
-    "s46.text.029": "7cd564de41dfa16d4a9b1d12c065ac488de95940448114e911c252206ff4a9b7",
-    "s46.text.028": "0757134e2ff2c5f88d1439f9339079f98bc042fb388e47c6667dc953933f7282",
-    "s44.text.030": "80b67e0c204e2350e7402e9fc5f9d25834fad8367f0b2323e1c4ff9bfa08035e",
+    "s46.text.031": "61e16750658f37b4c683a55401017a71d5301fa96e3b176aded74bf299411601",
+    "s46.text.030": "aa7fca6cfd46d4711b96c3ed92321099240a7b5de81bcef9bae05f344abccc18",
+    "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
     "s44.text.029": "04fefd4ebc8ebfacd1c4c16c5b0ac247b0d617aa6188d07cc2c310592fcfc095",
-    "s46.text.027": "a0ac37f699529ab69b3c3d749cff0562d31ded412c8799eba7f3e3fd77ef1bb0"
+    "s44.text.074": "4fd80a7eed592bc3d049f7da6635f89ddfbc6c42c96df5367cdeb99951e9bfed"
   },
   "ranges": {
-    "s46.text.029": [
-      2841,
-      3335
+    "s46.text.031": [
+      583,
+      1126
     ],
-    "s46.text.028": [
-      372,
-      907
+    "s46.text.030": [
+      823,
+      1165
     ],
-    "s44.text.030": [
-      133,
-      547
+    "s20.text.049": [
+      382,
+      622
     ],
     "s44.text.029": [
-      1615,
-      1961
+      1856,
+      2197
     ],
-    "s46.text.027": [
-      797,
-      1257
+    "s44.text.074": [
+      0,
+      558
     ]
   },
   "selection": {
-    "s46.text.029": "recent",
-    "s46.text.028": "recent",
-    "s44.text.030": "e5",
+    "s46.text.031": "recent",
+    "s46.text.030": "recent",
+    "s20.text.049": "route",
     "s44.text.029": "e5",
-    "s46.text.027": "recent_or_route"
+    "s44.text.074": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.029",
-    "request_sha256": "d299d8fc98aa362d4cd89553d139c59a78162119ad8f6e6b591941cc91c3fb74",
+    "cursor": "s46.text.031",
+    "request_sha256": "6c4b4c404c7d8909f7701f204207d4dccc6a3d9e469f584f590e90985cd63e74",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s46.text.029",
-        "quote": "— Затем можем перейти к текущим обязательствам, госпиталю, расширению штата, строительству и расходам на приём переселенцев."
+        "kind": "followup",
+        "source": "s46.text.031",
+        "quote": "— Оставь у себя пока."
       },
       {
         "kind": "npc",
-        "source": "s44.text.030",
-        "quote": "— А с госпиталем сначала поговорю с Карин-сан. Ей виднее, скольким людям мы можем обещать лечение, не оставив собственных больных без мест."
+        "source": "s46.text.030",
+        "quote": "Сугияма должен был самостоятельно вести расчёты и подготовку договоров, оставляя главе деревни решения о крупных вложениях и новых долговременных обязательствах."
       }
     ]
   }
