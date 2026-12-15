@@ -1,7 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s45.text.006",
+ "cursor": "s45.text.007",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s45.text.007",
+   "kind": "name",
+   "text": "shige_patient_nao: часть имени (Нао) совпадает с nao"
+  },
+  {
+   "turn": "s45.text.007",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 4476 знаков (норма до 4000); крупнее всего: cast 964, scene 755, directive_ops 258."
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
