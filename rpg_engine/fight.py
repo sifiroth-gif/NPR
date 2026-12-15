@@ -566,20 +566,20 @@ def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
             if _legacy_roll(hot, roll, index, label, turn_id, pool, legacy, notes, active):
                 done.append(roll)
             continue
-        if index >= len(pool) and roll.get("reaction_id"):
+        if index >= len(pool) and (roll.get("reaction_id") or roll.get("reaction_mode") == "reflex"):
             raise ValueError("REACTION_WINDOW: не хватает последовательных d20")
         if index >= len(pool):
             _note(notes, turn_id, f"{label}: костей на ход {len(pool)}; лишний бросок не проверен.")
             continue
         value = pool[index]
-        if roll.get("reaction_id") and roll.get("value") != value:
+        if (roll.get("reaction_id") or roll.get("reaction_mode") == "reflex") and roll.get("value") != value:
             raise ValueError("REACTION_WINDOW: нарушен порядок d20")
         if roll.get("value") != value:
             _note(notes, turn_id, f"{label}: взята кость {roll.get('value')}, по порядку была {value} "
                   f"(dice[{index}]). Кости берут подряд, не выбирают.")
         done.append(roll)
         got = resolve(hot, roll)
-        if got is None and roll.get("reaction_id"):
+        if got is None and (roll.get("reaction_id") or roll.get("reaction_mode") == "reflex"):
             raise ValueError("REACTION_WINDOW: не найден участник")
         if got is None:
             _note(notes, turn_id, f"{label}: не найден участник ({roll.get('by') or 'shiki'} → {roll.get('vs')}) — "
@@ -599,7 +599,7 @@ def _rolls(hot, delta, turn_id, pool, notes, legacy=None):
             use = computed
         expected = bands.from_die(use, value)
         cat = roll.get("cat")
-        if roll.get("reaction_id") and cat != expected:
+        if (roll.get("reaction_id") or roll.get("reaction_mode") == "reflex") and cat != expected:
             raise ValueError(f"REACTION_WINDOW: категория {cat}, ожидалась {expected}")
         if isinstance(cat, int) and cat > expected:
             _note(notes, turn_id, f"{label}: записана категория {cat}, по кости {value} и полосе "

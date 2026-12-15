@@ -157,7 +157,7 @@
     }else if(tagged.length)err.push("REACTION_WINDOW: бросок без открытого окна");
     for(const r of rolls){
       if(r.kind==="world"||!r.by||r.by==="shiki"||(r.vs??"shiki")!=="shiki"||r.reaction_id)continue;
-      if(!["reflex","unavoidable","prepared","nonattack"].includes(r.reaction_mode)||!str(r.reaction_reason)||(r.reaction_mode==="reflex"&&!str(r.vs_skill,40)))err.push("REACTION_WINDOW: бросок против Шики без окна или обоснованного исключения");
+      if(!["reflex","unavoidable","prepared","nonattack"].includes(r.reaction_mode)||!str(r.reaction_reason)||(r.reaction_mode==="reflex"&&(!str(r.vs_skill,40)||!Number.isInteger(r.value)||r.value<1||r.value>20||!Number.isInteger(r.cat)||r.cat<1||r.cat>7)))err.push("REACTION_WINDOW: бросок против Шики без окна или обоснованного исключения");
     }
     for(const w of f.wounds||[])if(w.reaction_id&&w.reaction_id!==previous?.id)err.push("REACTION_WINDOW: рана неразрешённой угрозы");
     if(op){

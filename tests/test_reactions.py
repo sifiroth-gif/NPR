@@ -40,7 +40,7 @@ class ReactionTest(unittest.TestCase):
         self.assertIsNone(reactions.transition(None,turn(28,{},[r])))
         with self.assertRaises(ValueError): reactions.transition(None,turn(29,{},[r]))
         self.assertIsNone(reactions.transition(None,turn(29,{},[{**r,"reaction_mode":"reflex",
-                         "reaction_reason":"видит слишком поздно","vs_skill":"reaction"}])))
+                         "reaction_reason":"видит слишком поздно","vs_skill":"reaction","value":12,"cat":4}])))
 
     def test_cancel_and_chain(self):
         res={**self.res,"cancelled":[{"attack":"a","reason":"потерял оружие","evidence":"Оружие упало."}]}
@@ -62,3 +62,20 @@ class ReactionTest(unittest.TestCase):
         fight.apply(h,t2["d"],t2,[12]*12)
         self.assertNotIn("reaction_window",active)
         self.assertEqual(active["exchanges"],n)
+
+    def test_roll_resolves_once(self):
+        h={"cursor":{"id":"s45.text.028","at":"0028-09-15T00:19:00"},
+           "shiki":{"stats":{"taijutsu":4.5},"chakra":{"value":80,"at":"0028-09-15T00:19:00"}}}
+        t=turn(29,{"start":{"id":"test"},"foes":{"enemy":{"name":"Enemy","rank":"jonin"}},
+                   "reaction":{"open":self.op}})
+        fight.apply(h,t["d"],t,[12]*12)
+        active=h["_fight"]["active"]
+        self.assertEqual(active["rolls"],[])
+        roll={**self.roll,"what":"удар","axes":{"C":0,"D":0,"E":0}}
+        calc=fight.resolve(h,roll)
+        roll["cat"]=fight.bands.from_die(calc["band"],12)
+        t2=turn(30,{"reaction":{"resolve":self.res}},[roll])
+        fight.apply(h,t2["d"],t2,[12]*12)
+        self.assertNotIn("reaction_window",active)
+        self.assertEqual(len(active["rolls"]),1)
+        self.assertEqual(active["rolls"][0]["cat"],roll["cat"])

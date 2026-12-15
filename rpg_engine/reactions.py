@@ -74,7 +74,9 @@ def transition(previous, turn, foes=None):
         require(r.get("reaction_mode") in IMMEDIATE and string(r.get("reaction_reason")),
                 "бросок против Шики: открой окно либо обоснуй reflex/unavoidable/prepared/nonattack")
         if r["reaction_mode"] == "reflex":
-            require(string(r.get("vs_skill"), 40), "спасбросок: укажи защитное умение")
+            require(string(r.get("vs_skill"), 40) and type(r.get("value")) is int and 1 <= r["value"] <= 20
+                    and type(r.get("cat")) is int and 1 <= r["cat"] <= 7,
+                    "спасбросок: защитное умение, d20 и категория обязательны")
     for w in f.get("wounds") or []:
         if w.get("reaction_id"):
             require(previous and w["reaction_id"] == previous["id"], "рана неразрешённого окна")
