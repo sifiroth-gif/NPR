@@ -7,7 +7,9 @@ class QwenAssistTests(unittest.TestCase):
         self.item={"kind":"npc","source":"x","quote":"Мира придёт в субботу","note":"Проверить условие."}
     def test_schedule(self):
         self.assertTrue(q.due("s44.text.040"))
-        self.assertFalse(q.due("s44.text.041"))
+        self.assertTrue(q.due("s44.text.041"))
+        self.assertTrue(q.due("s45.text.001"))
+        self.assertFalse(q.due("not-a-turn"))
         self.assertFalse(q.due("s44.text.000"))
     def test_binding(self):
         receipt=q.validate(self.req,{"items":[self.item]})
