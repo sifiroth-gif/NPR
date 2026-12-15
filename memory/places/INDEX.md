@@ -273,6 +273,7 @@
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 2 ход(ов), s46–s46
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01

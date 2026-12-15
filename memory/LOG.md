@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.019: Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `fuchikage_hat`
+- s46.text.018: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.017: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.016: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.015: Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`)
@@ -58,5 +60,3 @@
 - s45.text.006: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.005: Кэнто (`npc/sekiguchi_kento`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`)
 - s45.text.004: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), линия `sekiguchi_archive`
-- s45.text.002: Кэнто (`npc/sekiguchi_kento`)
-- s45.text.001: Кэнто (`npc/sekiguchi_kento`), Тёдзюро (`npc/chojuro`), поправки игрока: 1
