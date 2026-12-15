@@ -208,13 +208,13 @@ def talk(hot):
 
 
 def must(hot, always=()):
-    """Один пункт за свёртку: глава > почин > разговор > ритм; вид — не чаще COOLDOWN ходов."""
+    """Один пункт за свёртку: глава > почин > разговор; вид — не чаще COOLDOWN ходов."""
     from .aging import _ordinal
     state = _state(hot)
     now = _ordinal((hot.get("cursor") or {}).get("id")) or 0
     said = state.setdefault("said", {})
     for kind, item in (("chapter", chapter_gap(hot)), ("passive", passive(hot, always)),
-                       ("talk", talk(hot)), ("rhythm", rhythm(hot))):
+                       ("talk", talk(hot))):
         if not item:
             continue
         if said.get(kind) is not None and now - said[kind] < COOLDOWN and said.get(f"{kind}@") != now:
