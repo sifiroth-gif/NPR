@@ -1316,5 +1316,23 @@
       }
     },
     "ok": true
+  },
+  {
+    "name": "continue current scene is pacing, not Shiki speech",
+    "turn": {
+      "id": "s45.text.033",
+      "player": "Дальше по сцене",
+      "gm": "Кэнто продолжил рассказ.\n\n**Ход Шики.**",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Продолжена текущая сцена без новых решений."
+        },
+        "units": []
+      }
+    },
+    "ok": true
   }
 ]
