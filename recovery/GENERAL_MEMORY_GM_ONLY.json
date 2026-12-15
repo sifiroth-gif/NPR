@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.026",
+  "cursor": "s45.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1349,8 +1349,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "s45.text.026"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -7624,17 +7623,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.026",
-          "state": "Страхует Шики при первом подъёме, поручила Сато принести обувь."
+          "seen": "s45.text.028",
+          "state": "Продолжает ночное дежурство, наблюдает восстановление Шики."
         },
         {
-          "state": "Страхует Шики при первом подъёме, поручила Сато принести обувь."
+          "state": "Продолжает ночное дежурство, наблюдает восстановление Шики."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.026"
+        "s45.text.028"
       ]
     },
     "kisame": {
@@ -13549,7 +13548,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.026",
+        "s45.text.028",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
@@ -13559,7 +13558,9 @@
         "s45.text.022",
         "s45.text.023",
         "s45.text.024",
-        "s45.text.025"
+        "s45.text.025",
+        "s45.text.026",
+        "s45.text.027"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39539,18 +39540,13 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.026",
-          "state": "Следит за подъёмом Шики с тревогой."
-        },
-        {
-          "role": "Пациентка санитарной станции",
-          "state": "Следит за подъёмом Шики с тревогой."
+          "seen": "s45.text.028",
+          "state": "Спит после вечернего разговора с Мидори."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "recovery/HOT.json",
-        "s45.text.026"
+        "s45.text.028"
       ]
     },
     "shige_patient_toru": {
@@ -43873,5 +43869,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4512
+  "source_turns_indexed": 4514
 }

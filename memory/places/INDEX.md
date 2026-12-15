@@ -85,6 +85,7 @@
 - Конохагакурэ, центральный госпиталь · `places/konokhagakure-tsentralnyy-gospital` · 13 ход(ов), s28–s41
 - Нижний госпиталь, Седьмая палата · `places/nizhniy-gospital-sedmaya-palata` · 13 ход(ов), s03–s04
 - Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 13 ход(ов), s45–s45
+- Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 13 ход(ов), s45–s45
 - Страна Рек, северная лаборатория Орочимару · `places/strana-rek-severnaya-laboratoriya-orochimaru` · 13 ход(ов), s23–s23
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
@@ -96,7 +97,6 @@
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
 - Мьёбокудзан, дом Фукасаку и Симы · `places/mebokudzan-dom-fukasaku-i-simy` · 11 ход(ов), s22–s22
-- Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 11 ход(ов), s45–s45
 - Страна Огня, лес вне Конохагакуре · `places/strana-ognya-les-vne-konokhagakure` · 11 ход(ов), s25–s25
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
