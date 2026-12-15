@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.068: Араи (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s44.text.067: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.066: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.065: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
@@ -48,4 +49,3 @@
 - s44.text.011: Мугами Юи (`npc/mugami_yui`)
 - s44.text.010: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s44.text.009: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
-- s44.text.008: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)

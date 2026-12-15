@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.067",
+  "cursor": "s44.text.068",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3328,6 +3328,56 @@
         "recovery/cast/gin.json"
       ]
     },
+    "glassmaker_captive_arai": {
+      "aliases": [
+        "glassmaker captive arai",
+        "Араи"
+      ],
+      "facts": [],
+      "id": "glassmaker_captive_arai",
+      "kind": "npc",
+      "label": "Араи",
+      "mention_count": 3,
+      "mentions": [
+        {
+          "at": "0006-10-02T09:31:30",
+          "excerpt": "мые приступы? **Фудзита:** — Да. Дыхание поддерживаем. После диазепама спазмы ослабли. Она коротко кивнула. **Женщина:** — Араи Митико. Анестезиолог медицинского корпуса. Кто ведёт больного? Фудзита указал на Шики. Араи подняла голову. Её взгляд задержался на ",
+          "source": "archive/session-005-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s05.text.053"
+        },
+        {
+          "at": "0006-10-02T09:46:00",
+          "excerpt": "степенно мутнели от крови, грязи и следов сапог. Медицинская бригада завершала погрузку пострадавшего. Араи Митико шла возле носилок, придерживая одной рукой дыхательный контур. **Араи:** — Давление удерживается. Вентиляция эффективная. Судорожной активности п",
+          "source": "archive/session-005-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s05.text.054"
+        },
+        {
+          "at": "0028-09-13T18:43:00",
+          "excerpt": "снаружи, стояла койка; возле неё на табурете лежали две сложенные полосы ткани и жестяная миска с водой. — Араи! — *позвал Масару, отодвигая засов.* — К тебе врач. Мужчина на койке резко приподнялся. Лет тридцати, заросший за неделю щетиной, с обветренными губ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.068"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Пленный выживший исполнитель второго отряда",
+          "seen": "s44.text.068",
+          "state": "В сознании, голень восстановлена, общая слабость, сидит с опорой; хочет показать местонахождение погибших."
+        },
+        {
+          "role": "Пленный выживший исполнитель второго отряда",
+          "state": "В сознании, голень восстановлена, общая слабость, сидит с опорой; хочет показать местонахождение погибших."
+        }
+      ],
+      "sources": [
+        "recovery/cast/glassmaker_captive_arai.json",
+        "recovery/HOT.json",
+        "s44.text.068"
+      ]
+    },
     "glassmaker_ishida": {
       "aliases": [
         "glassmaker ishida",
@@ -3343,18 +3393,13 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s44.text.067",
-          "state": "Согласен показать пленника и предстать перед судом; не утверждает виновность Накано без доказательств, хочет безопасных опросов рабочих."
-        },
-        {
-          "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
+          "seen": "s44.text.068",
           "state": "Согласен показать пленника и предстать перед судом; не утверждает виновность Накано без доказательств, хочет безопасных опросов рабочих."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
-        "recovery/HOT.json",
-        "s44.text.067"
+        "s44.text.068"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -5617,7 +5662,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5625,13 +5670,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:11:00",
-          "excerpt": "Семьдесят восемь… Стекольщик опустился на ящик. Несколько секунд он рассматривал свои ладони. — Слышь, Дзиро. За меня теперь дают больше, чем за всю нашу шахту. Дзиро не ответил. — Я двадцать три года служил в Камне, — начал Стекольщик. — Последние семь занима",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.063"
         },
         {
           "at": "0028-09-13T18:17:00",
@@ -5646,6 +5684,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.066"
+        },
+        {
+          "at": "0028-09-13T18:43:00",
+          "excerpt": "ь его. Родственникам пока ничего говорить не буду. Связь прервалась. Масару взял лампу. Исида подозвал Дзиро и велел ему сходить наверх, привести остальных и позвать рабочих, которые захотят поговорить о переезде. — Скажи им, что есть предложение, — *добавил о",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.068"
         }
       ],
       "projections": [
@@ -7910,7 +7955,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7918,13 +7963,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-13T18:17:00",
-          "excerpt": "е не даёт вам права удерживать человека в шахте. Счетовод при этих словах придвинул книгу ближе к Шики. — Шики, — голос Куроцучи стал тише, — можешь сначала удостовериться, что пленник жив? По остальному я распоряжусь поднять материалы трудового спора. Если Ис",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.065"
         },
         {
           "at": "0028-09-13T18:20:00",
@@ -7939,6 +7977,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.067"
+        },
+        {
+          "at": "0028-09-13T18:43:00",
+          "excerpt": "х и чужих интересах ему предстояло дело, в котором он знал, что нужно делать.* — Спасибо, — *ответила Куроцучи с неожиданной сердечностью.* — И предупреди меня, когда увидишь его. Родственникам пока ничего говорить не буду. Связь прервалась. Масару взял лампу.",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.068"
         }
       ],
       "projections": [
@@ -7950,8 +7995,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kurotsuchi.json",
-        "s44.text.067"
+        "recovery/cast/kurotsuchi.json"
       ]
     },
     "kusa_border_officer": {
@@ -15709,7 +15753,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.067",
         "s44.text.059",
         "s44.text.060",
         "s44.text.061",
@@ -15717,7 +15760,8 @@
         "s44.text.063",
         "s44.text.064",
         "s44.text.065",
-        "s44.text.066"
+        "s44.text.066",
+        "s44.text.067"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -24439,6 +24483,25 @@
         "s02.text.054",
         "s02.text.056",
         "s02.text.057"
+      ]
+    },
+    "place:83340f90e4dbb9f3": {
+      "aliases": [
+        "place:83340f90e4dbb9f3",
+        "Страна Земли, северные выработки, нижняя бытовка",
+        "Страна Земли",
+        "северные выработки",
+        "нижняя бытовка"
+      ],
+      "facts": [],
+      "id": "place:83340f90e4dbb9f3",
+      "kind": "place",
+      "label": "Страна Земли, северные выработки, нижняя бытовка",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.068"
       ]
     },
     "place:838a42f007e00da3": {
@@ -39041,7 +39104,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.067"
+          "seen": "s44.text.068"
         }
       ],
       "sources": [
@@ -43280,5 +43343,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4462
+  "source_turns_indexed": 4463
 }
