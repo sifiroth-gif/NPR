@@ -247,6 +247,7 @@
 - Кусагакуре, резиденция Кагэ · `places/kusagakure-rezidentsiya-kage` · 3 ход(ов), s05–s11
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
+- Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 3 ход(ов), s45–s45
 - Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 3 ход(ов), s44–s44
@@ -308,7 +309,6 @@
 - Мьёбоку, дом Фукасаку и Симы · `places/meboku-dom-fukasaku-i-simy` · 2 ход(ов), s16–s16
 - Мьёбокудзан, тренировочная площадка · `places/mebokudzan-trenirovochnaya-ploshchadka` · 2 ход(ов), s22–s22
 - Остров Сигэ, лестница санитарной станции · `places/ostrov-sige-lestnitsa-sanitarnoy-stantsii` · 2 ход(ов), s44–s45
-- Остров Сигэ, нижняя палата санитарной станции · `places/ostrov-sige-nizhnyaya-palata-sanitarnoy-stantsii` · 2 ход(ов), s45–s45
 - Остров Сигэ, вход санитарной станции · `places/ostrov-sige-vkhod-sanitarnoy-stantsii` · 2 ход(ов), s44–s44
 - Рьючидо, Галерея переменчивого камня · `places/ryuchido-galereya-peremenchivogo-kamnya` · 2 ход(ов), s10–s10
 - Рьючидо, вход во внутренние галереи · `places/ryuchido-vkhod-vo-vnutrennie-galerei` · 2 ход(ов), s41–s41
