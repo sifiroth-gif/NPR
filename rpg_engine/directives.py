@@ -205,6 +205,7 @@ def active(state_dir, hot):
     rows = {row["id"]: dict(row) for row in base}
     migrated = False
     literary_migrated = False
+    pacing_migrated = False
     for event in hot.get("directive_events") or []:
         if not migrated and authorial.enabled(event.get("turn")):
             _authorial_rows(rows)
@@ -212,6 +213,9 @@ def active(state_dir, hot):
         if not literary_migrated and authorial._pair(event.get("turn")) >= authorial.LITERARY_START:
             _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
             literary_migrated = True
+        if not pacing_migrated and authorial._pair(event.get("turn")) >= authorial.PACING_START:
+            _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE)
+            pacing_migrated = True
         kind = event["op"]
         if kind in ("revoke", "replace"):
             rows.pop(event["id"], None)
@@ -223,6 +227,8 @@ def active(state_dir, hot):
         _authorial_rows(rows)
     if not literary_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.LITERARY_CURSOR:
         _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
+    if not pacing_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.PACING_CURSOR:
+        _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE)
     return list(rows.values())
 
 
@@ -324,6 +330,13 @@ def project_view(view, turn):
                 migrated = True
                 if replacement:
                     texts.setdefault(stable_id(replacement), f"{replacement} (14.12.2026)")
+    if authorial._pair(turn.get("id")) >= authorial.PACING_START:
+        for ident, replacement in authorial.PACING_REVISIONS.items():
+            if ident in texts:
+                texts.pop(ident)
+                migrated = True
+                if replacement:
+                    texts.setdefault(stable_id(replacement), f"{replacement} (15.12.2026)")
     for item in _items(turn):
         if classify(item) == "standing" and not any(_norm(op["quote"]) in item for op in ops):
             ops = [*ops, {"op": "add", "text": item}]
