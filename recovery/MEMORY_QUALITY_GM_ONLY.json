@@ -13,11 +13,12 @@
   ],
   "cursor": "s44.text.078",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3478,
-  "index_entities": 1663,
+  "focus_bytes": 3421,
+  "index_entities": 1664,
   "index_source_records": 4473,
   "indexed_cursor": "s44.text.078",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 413,
@@ -30,6 +31,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s44.text.078:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -476,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
