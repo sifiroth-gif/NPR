@@ -1,54 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.039",
-  "anchor": "s45.text.039",
+  "checkpoint": "s45.text.041",
+  "anchor": "s45.text.041",
   "source_hashes": {
+    "s45.text.041": "d9df616170ad1649941225f349042294cc9776c1ed24cb6eac68091d4e991484",
+    "s45.text.040": "91a214d9dbd165955a3cdf4e406eec6f638992e3410aa81cf1cae41ac9f33564",
+    "s12.text.001": "8202214d6b6e9d05e3f67ee885edc8de7115c6f822910d5314184c5b90764cd9",
     "s45.text.039": "f153ad950532bb280604c2dc279bfc4f01ea46705c07b378416c84aa23f9f396",
-    "s45.text.038": "683872c0c44c49b9ff116c5700660056806f7ee60e1cb8da2c6a09fbb65ee804",
-    "s12.text.065": "2370dd937c4f7cbf594f348ecc9f2d623dda6e1936b9d312fcc4d8930eecef61",
-    "s43.text.092": "1b86178022625abe88b33cd5fd1a311be2d139708a2bcb5598c1ac4410c845e1",
-    "s45.text.037": "af0a7a11b7b3f267f0024c7bedaa38ca5ee78dc6b00ed1822a06c509e52c74bf"
+    "s45.text.038": "683872c0c44c49b9ff116c5700660056806f7ee60e1cb8da2c6a09fbb65ee804"
   },
   "ranges": {
+    "s45.text.041": [
+      2836,
+      3348
+    ],
+    "s45.text.040": [
+      4106,
+      4575
+    ],
+    "s12.text.001": [
+      375,
+      907
+    ],
     "s45.text.039": [
-      3042,
-      3398
+      2681,
+      3200
     ],
     "s45.text.038": [
       2418,
       2954
-    ],
-    "s12.text.065": [
-      2082,
-      2591
-    ],
-    "s43.text.092": [
-      1108,
-      1638
-    ],
-    "s45.text.037": [
-      841,
-      1273
     ]
   },
   "selection": {
-    "s45.text.039": "recent",
-    "s45.text.038": "recent",
-    "s12.text.065": "route",
-    "s43.text.092": "e5",
-    "s45.text.037": "e5"
+    "s45.text.041": "recent",
+    "s45.text.040": "recent",
+    "s12.text.001": "route",
+    "s45.text.039": "e5",
+    "s45.text.038": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.039",
-    "request_sha256": "216114853334ff1c8a59c63af338f13a85e924f866d6e3e4d3dc72556a9bc3ad",
+    "cursor": "s45.text.041",
+    "request_sha256": "c4e76543744feab999b008e84e3c7e574fe854e1e34166c73ee34bd8a9366418",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.039",
-        "quote": "Шики потерял сознание."
+        "source": "s45.text.040",
+        "quote": "Я хочу, чтобы вы знали."
       }
     ]
   }
