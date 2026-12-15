@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.002: Кэнто (`npc/sekiguchi_kento`)
 - s45.text.001: Кэнто (`npc/sekiguchi_kento`), Тёдзюро (`npc/chojuro`), поправки игрока: 1
 - s44.text.092: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), бой
 - s44.text.091: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), бой
@@ -49,4 +50,3 @@
 - s44.text.037: Мугами Карин (`npc/karin`), Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
 - s44.text.036: Хаяма Кэйдзо (`npc/hayama_keizo`), Мугами Карин (`npc/karin`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
 - s44.text.035: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
-- s44.text.034: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_risk_contracts_1305_09_13`

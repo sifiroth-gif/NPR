@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.001",
+  "cursor": "s45.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -995,22 +995,6 @@
         "recovery/cast/boruto.json"
       ]
     },
-    "canon:s45.text.001:0": {
-      "aliases": [
-        "canon:s45.text.001:0",
-        "s45.text.001: при компактном Сусаноо голос Шики двойной; аура тоски и безысходности перманентна, по заявке ослаблена до доступного минимума."
-      ],
-      "facts": [],
-      "id": "canon:s45.text.001:0",
-      "kind": "canon",
-      "label": "s45.text.001: при компактном Сусаноо голос Шики двойной; аура тоски и безысходности перманентна, по заявке ослаблена до доступного минимума.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s45.text.001"
-      ]
-    },
     "captain_x": {
       "aliases": [
         "captain x",
@@ -1365,8 +1349,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json",
-        "s45.text.001"
+        "recovery/cast/chojuro.json"
       ]
     },
     "clinic_assistant": {
@@ -11546,8 +11529,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.001",
-        "s44.text.092"
+        "s44.text.092",
+        "s45.text.001"
       ]
     },
     "place:008777951953c52a": {
@@ -31237,6 +31220,24 @@
         "s16.text.139"
       ]
     },
+    "place:ca004038e6cdace1": {
+      "aliases": [
+        "place:ca004038e6cdace1",
+        "Остров Сигэ, нижняя палата санитарной станции",
+        "Остров Сигэ",
+        "нижняя палата санитарной станции"
+      ],
+      "facts": [],
+      "id": "place:ca004038e6cdace1",
+      "kind": "place",
+      "label": "Остров Сигэ, нижняя палата санитарной станции",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s45.text.002"
+      ]
+    },
     "place:ca1e7427bdcc8022": {
       "aliases": [
         "place:ca1e7427bdcc8022",
@@ -39152,7 +39153,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 6,
+      "mention_count": 7,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39160,13 +39161,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T08:08:39",
-          "excerpt": "городка над лестницей погасла. Сэкигути осел на ступени. Его глаза были открыты. — Нобухиро-сан? — *голос Кэнто снизу стал тревожнее.* — У вас всё в порядке? Ответа не последовало. Сангэнган различал неподвижное сердце, отсутствие дыхательных движений и сохран",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.091"
         },
         {
           "at": "0028-09-14T08:08:43",
@@ -39181,23 +39175,30 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.001"
+        },
+        {
+          "at": "0028-09-14T08:09:48",
+          "excerpt": "з двух коек горела лампа. Между ними стоял старый деревянный столик с тазом и сложенными полотенцами. — Кэнто, воды бы… Лежавший у стены мужчина с коротко остриженными волосами попытался приподнять голову. Кэнто поддержал его под затылок и поднёс стакан к губа",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.002"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.001",
-          "state": "Вернулся к больным, подобрал футляр со шприцем, осматривает одного пациента; не пытался выйти."
+          "seen": "s45.text.002",
+          "state": "Дал мужчине воды, освободил смотровую кушетку и просит разрешить осмотреть Сэкигути; осторожен."
         },
         {
           "role": "Молодой спутник Сэкигути",
-          "state": "Вернулся к больным, подобрал футляр со шприцем, осматривает одного пациента; не пытался выйти."
+          "state": "Дал мужчине воды, освободил смотровую кушетку и просит разрешить осмотреть Сэкигути; осторожен."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
         "recovery/HOT.json",
-        "s45.text.001"
+        "s45.text.002"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39222,7 +39223,7 @@
       "projections": [
         {
           "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
-          "seen": "s45.text.001",
+          "seen": "s45.text.002",
           "state": "Ёмоцу-Хэгуи прекращено, сердцебиение и дыхание восстановлены; без сознания после удара, кровоподтёк на лице, сенбон в предплечье."
         },
         {
@@ -43650,5 +43651,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4488
+  "source_turns_indexed": 4489
 }
