@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.084",
+  "cursor": "s44.text.085",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-09-13T12:36:00",
-          "excerpt": "05 года · 11:50–12:36** *Страна Рек — Страна Ветра.* Шики связался с канцеляриями Гаары, Куроцучи и Тёдзюро, предупредив о предстоящей работе на территории их стран. Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих Источников",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.040"
         },
         {
           "at": "0028-09-14T07:26:00",
@@ -1338,24 +1331,31 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.084"
+        },
+        {
+          "at": "0028-09-14T08:05:00",
+          "excerpt": "о у него неприятное чувство, слишком хорошо знакомое со времён собственной молодости.* — Книга Бинго. Тёдзюро перестал перелистывать бумаги. — Твоя старая запись? Он посмотрел на Аю. — Принеси материалы по К-0418. Отменённый розыск Мугами. Мне нужны сведения о",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.085"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s44.text.084",
-          "state": "Передал материалы розыска Сэкигути, просит вернуть полный архив включая свидетельства против прежнего руководства Кири.",
+          "seen": "s44.text.085",
+          "state": "Поручил Ае поднять закрытый K-0418 и установить ответственных за образцы, намерен запросить помощь Ао.",
           "voice": "Вежливый, слегка смущённый."
         },
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "state": "Передал материалы розыска Сэкигути, просит вернуть полный архив включая свидетельства против прежнего руководства Кири."
+          "state": "Поручил Ае поднять закрытый K-0418 и установить ответственных за образцы, намерен запросить помощь Ао."
         }
       ],
       "sources": [
         "recovery/cast/chojuro.json",
         "recovery/HOT.json",
-        "s44.text.084"
+        "s44.text.085"
       ]
     },
     "clinic_assistant": {
@@ -5686,8 +5686,7 @@
     "izumiya_seigo": {
       "aliases": [
         "izumiya seigo",
-        "Идзумия Сэйго",
-        "izumiya_seigo"
+        "Идзумия Сэйго"
       ],
       "facts": [],
       "id": "izumiya_seigo",
@@ -5725,8 +5724,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/izumiya_seigo.json",
-        "s44.text.084"
+        "recovery/cast/izumiya_seigo.json"
       ]
     },
     "izumo": {
@@ -16113,6 +16111,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.085",
         "s44.text.084"
       ]
     },
@@ -39170,8 +39169,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_nobuhiro.json",
-        "s44.text.084"
+        "recovery/cast/sekiguchi_nobuhiro.json"
       ]
     },
     "senior_orderly": {
@@ -39491,7 +39489,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.084"
+          "seen": "s44.text.085"
         }
       ],
       "sources": [
@@ -42921,7 +42919,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 79,
+      "mention_count": 80,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -42929,13 +42927,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0028-04-09T09:32:00",
-          "excerpt": "бо сохранение моего договора до отдельного расчёта. Учтите, это стоимость капитала, а не сумма наличных в хранилище. На столе лежали два комплекта бумаг. В соответствии с просьбой Шики, высказанной накануне, Хаяма подготовил договор передачи на своё имя. Поряд",
-          "source": "archive/session-038-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s38.text.007"
         },
         {
           "at": "0028-04-11T10:59:00",
@@ -42950,6 +42941,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
+        },
+        {
+          "at": "0028-09-14T08:05:00",
+          "excerpt": "вовал в составлении заключений. Тёдзюро придвинул к себе фотографию пожилого медика. — Помнишь, Ао отвечал за хранилище образцов? Попрошу его помочь с проверкой старых журналов. Мне самому хотелось бы знать ответ на твой вопрос. **Ход Шики.** Шики предположил ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.085"
         }
       ],
       "projections": [
@@ -43625,5 +43623,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4479
+  "source_turns_indexed": 4480
 }
