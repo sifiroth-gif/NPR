@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.032",
+  "cursor": "s45.text.033",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7623,17 +7623,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.032",
-          "state": "У руки Тору, наблюдает его состояние; Сато у прибора."
+          "seen": "s45.text.033",
+          "state": "Наблюдает Тору, дала Нао воду; Сато следит за прибором."
         },
         {
-          "state": "У руки Тору, наблюдает его состояние; Сато у прибора."
+          "state": "Наблюдает Тору, дала Нао воду; Сато следит за прибором."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.032"
+        "s45.text.033"
       ]
     },
     "kisame": {
@@ -13548,7 +13548,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.032",
+        "s45.text.033",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
@@ -13564,7 +13564,8 @@
         "s45.text.028",
         "s45.text.029",
         "s45.text.030",
-        "s45.text.031"
+        "s45.text.031",
+        "s45.text.032"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39256,13 +39257,14 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто"
+        "Кэнто",
+        "sekiguchi_kento"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 29,
+      "mention_count": 30,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39270,13 +39272,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-15T09:23:00",
-          "excerpt": "ора донёсся неровный грохот колёс. На пороге показался Сато, пятясь и придерживая изголовье передвижной койки. Кэнто толкал её с другой стороны. При пересечении порога колёса на мгновение застряли, и молодому медику пришлось приподнять раму. Тору лежал, положи",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.030"
         },
         {
           "at": "0028-09-15T09:26:00",
@@ -39291,22 +39286,30 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.032"
+        },
+        {
+          "at": "0028-09-15T10:37:00",
+          "excerpt": "но смыкать веки. Тогда на несколько секунд перед ним оставался только воспринимаемый сенсорикой рисунок чакры. *** Кэнто подошёл к Нао с чашкой воды. — Давайте немного отдохнёте. — Потом. — Вы уже почти час говорите. Она посмотрела на него. На нижней губе видн",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.033"
         }
       ],
       "projections": [
         {
           "role": "Молодой спутник Сэкигути",
-          "seen": "s45.text.032",
-          "state": "Подвинул столик Нао, остаётся в процедурной."
+          "seen": "s45.text.033",
+          "state": "По собственной инициативе сменил Нао в разговоре с Тору."
         },
         {
           "role": "Молодой спутник Сэкигути",
-          "state": "Подвинул столик Нао, остаётся в процедурной."
+          "state": "По собственной инициативе сменил Нао в разговоре с Тору."
         }
       ],
       "sources": [
         "recovery/cast/sekiguchi_kento.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s45.text.033"
       ]
     },
     "sekiguchi_nobuhiro": {
@@ -39549,18 +39552,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.032",
-          "state": "Разговаривает с Тору по его просьбе, поддерживает его присутствием."
+          "seen": "s45.text.033",
+          "state": "Долго разговаривала с Тору, теперь пьёт воду, следит за ним."
         },
         {
           "role": "Пациентка санитарной станции",
-          "state": "Разговаривает с Тору по его просьбе, поддерживает его присутствием."
+          "state": "Долго разговаривала с Тору, теперь пьёт воду, следит за ним."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
         "recovery/HOT.json",
-        "s45.text.032"
+        "s45.text.033"
       ]
     },
     "shige_patient_toru": {
@@ -39573,7 +39576,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39581,13 +39584,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-15T09:23:00",
-          "excerpt": "Да лучше, можно готовить Тору к процедуре. С ним будет легче, надеюсь **Пятница, 15 сентября 1305 года · 09:14–09:23** *Остров Сигэ. Санитарная станция.* — Да, лучше. Можно готовить Тору к процедуре, — *",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.030"
         },
         {
           "at": "0028-09-15T09:26:00",
@@ -39602,23 +39598,30 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.032"
+        },
+        {
+          "at": "0028-09-15T10:37:00",
+          "excerpt": "каф с отрезами ткани и широкое окно, выходившее на соседские сливы. Теперь женщина пыталась объяснить Тору, почему терпеть не могла шить из бархата. — Его даже гладить нормально нельзя. Чуть прижмёшь утюгом… Тору вдруг издал низкий протяжный стон. Нао оборвала",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.033"
         }
       ],
       "projections": [
         {
           "role": "Пациент санитарной станции",
-          "seen": "s45.text.032",
-          "state": "Первый ответ патологической ткани на Песнь; сильная боль, в сознании, самостоятельное дыхание; лечение продолжается."
+          "seen": "s45.text.033",
+          "state": "Патологическая активность слева проксимально значительно уменьшена; боль и усталость, сознание и самостоятельное дыхание сохранены."
         },
         {
           "role": "Пациент санитарной станции",
-          "state": "Первый ответ патологической ткани на Песнь; сильная боль, в сознании, самостоятельное дыхание; лечение продолжается."
+          "state": "Патологическая активность слева проксимально значительно уменьшена; боль и усталость, сознание и самостоятельное дыхание сохранены."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_toru.json",
         "recovery/HOT.json",
-        "s45.text.032"
+        "s45.text.033"
       ]
     },
     "shikadai_s42": {
@@ -43890,5 +43893,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4518
+  "source_turns_indexed": 4519
 }
