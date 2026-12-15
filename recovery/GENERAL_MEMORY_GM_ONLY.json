@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.080",
+  "cursor": "s44.text.081",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -336,18 +336,13 @@
       "projections": [
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "seen": "s44.text.080",
-          "state": "46 лет, ранее принята на подготовительный курс медицинского ниндзюцу в Югакурэ, не училась из-за болезни матери; муж и дети. Заинтересована в сотрудничестве, обучении сестёр и визите."
-        },
-        {
-          "role": "Врач лечебного отделения торгового дома Аоки",
-          "state": "46 лет, ранее принята на подготовительный курс медицинского ниндзюцу в Югакурэ, не училась из-за болезни матери; муж и дети. Заинтересована в сотрудничестве, обучении сестёр и визите."
+          "seen": "s44.text.081",
+          "state": "Получила приглашение, записала Футигакурэ в книжку; намерена организовать визит после стабилизации пациентов."
         }
       ],
       "sources": [
         "recovery/cast/aoki_doctor_miho.json",
-        "recovery/HOT.json",
-        "s44.text.080"
+        "s44.text.081"
       ]
     },
     "aoki_medical_records": {
@@ -4429,7 +4424,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4437,13 +4432,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0023-04-02T09:46:23",
-          "excerpt": "ничная камера Сейрейтея. Последнее, что было видно из долины, — белые повязки на плечах уходящих узников. Накамура шёл среди них самостоятельно. *** ### Сейрейтей. Пограничная камера Дежурный у контрольных печатей резко поднялся. Его напарник, до этого склонив",
-          "source": "archive/session-034-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s34.text.080"
         },
         {
           "at": "0028-09-13T21:42:00",
@@ -4458,6 +4446,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.078"
+        },
+        {
+          "at": "0028-09-14T06:38:00",
+          "excerpt": "У меня для этого даже слов подходящих нет. Из коридора вышла Сати, держа в руках телефонную записку. — Накамура-сан, заведующий спрашивает, когда сможет забрать больных. Михо резко обернулась. — Когда я разрешу. Передай ему именно так. Сестра хотела что-то доб",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.081"
         }
       ],
       "projections": [
@@ -18867,9 +18862,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.080",
         "s44.text.078",
-        "s44.text.079"
+        "s44.text.079",
+        "s44.text.080"
       ]
     },
     "place:4ca48bb17196b9e9": {
@@ -34666,6 +34661,24 @@
         "s44.text.022"
       ]
     },
+    "place:eef373ad4c59139c": {
+      "aliases": [
+        "place:eef373ad4c59139c",
+        "Страна Горячих Источников, у выхода лечебного отделения Аоки",
+        "Страна Горячих Источников",
+        "у выхода лечебного отделения Аоки"
+      ],
+      "facts": [],
+      "id": "place:eef373ad4c59139c",
+      "kind": "place",
+      "label": "Страна Горячих Источников, у выхода лечебного отделения Аоки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.081"
+      ]
+    },
     "place:ef0324e086dc2693": {
       "aliases": [
         "place:ef0324e086dc2693",
@@ -39292,7 +39305,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.080"
+          "seen": "s44.text.081"
         }
       ],
       "sources": [
@@ -43468,5 +43481,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4475
+  "source_turns_indexed": 4476
 }

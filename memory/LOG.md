@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.081: Накамура Михо (`npc/aoki_doctor_miho`)
 - s44.text.080: Накамура Михо (`npc/aoki_doctor_miho`)
 - s44.text.079: Накамура Михо (`npc/aoki_doctor_miho`), вещь `fuchi_aoki_medical_receipt`, вещь `hayama_contract_route_1305_09_13`
 - s44.text.078: Накамура Михо (`npc/aoki_doctor_miho`), Кэй (`npc/aoki_patient_kei`), вещь `aoki_medical_records`, поправки игрока: 1
@@ -48,4 +49,3 @@
 - s44.text.024: Итачи Учиха (`npc/itachi`), Уно Томонари (`npc/uno_tomonari`), Госпожа Морита (`npc/fuchi_morita_mother`)
 - s44.text.023: Уно Томонари (`npc/uno_tomonari`), Госпожа Морита (`npc/fuchi_morita_mother`)
 - s44.text.022: Итачи Учиха (`npc/itachi`), Уно Томонари (`npc/uno_tomonari`)
-- s44.text.021: Итачи Учиха (`npc/itachi`)
