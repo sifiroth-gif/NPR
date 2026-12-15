@@ -113,7 +113,8 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
                 "actions": count, "mode": "semantic-v1"}
     review = cov.get("review")
     match = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
-    shared = bool(match and tuple(map(int, match.groups())) >= (45, 24))
+    shared = bool(match and tuple(map(int, match.groups())) == (45, 24))
+    embodied = bool(match and tuple(map(int, match.groups())) >= (45, 25))
     if (not isinstance(review, dict) or review.get("faithful") is not True
             or review.get("character_consistent" if shared else "no_new_choices") is not True
             or not isinstance(review.get("reason"), str) or not review["reason"].strip()):
@@ -121,7 +122,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
     if not isinstance(rows, list) or len(rows) != len(parts):
         errors.append(f"semantic-v1: требуется ровно {len(parts)} свидетельств смысловых единиц")
         return result()
-    # Shared authorship: evidence can be a causal interruption, not just Shiki's words.
+    # Historical shared-authorship experiment, s45.024 only.
     if shared:
         for u, row in zip(parts, rows):
             src = u["source"]
@@ -161,6 +162,14 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
             continue
         touched = [l for l in lines if l[0] < p+len(q) and l[1] > p]
         full_speech = [l for l in touched if l[3] and l[2].strip() in q]
+        if embodied and row.get("outcome") == "interrupted":
+            # External interruption may precede the first word or movement.
+            if u["type"] == "speech":
+                claimed.update(l[0] for l in full_speech)
+            last = p
+            continue
+        if embodied and row.get("outcome") not in ("done", "attempt"):
+            errors.append("semantic-v1: нужен исход done/attempt/interrupted: "+src)
         if u["type"] == "speech":
             if not full_speech or any(not l[3] for l in touched):
                 errors.append("semantic-v1: речь должна быть полной явно атрибутированной репликой Шики: "+src)
@@ -178,7 +187,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
             if DELEGATE.search(src):
                 claimed.update(l[0] for l in full_speech)
         last = p
-    if not scene_delegation and any(l[3] and l[0] not in claimed for l in lines):
+    if (embodied or not scene_delegation) and any(l[3] and l[0] not in claimed for l in lines):
         errors.append("semantic-v1: есть неохваченная реплика Шики")
     return result()
 
