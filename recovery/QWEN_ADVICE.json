@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.038",
-  "anchor": "s45.text.038",
+  "checkpoint": "s45.text.039",
+  "anchor": "s45.text.039",
   "source_hashes": {
+    "s45.text.039": "f153ad950532bb280604c2dc279bfc4f01ea46705c07b378416c84aa23f9f396",
     "s45.text.038": "683872c0c44c49b9ff116c5700660056806f7ee60e1cb8da2c6a09fbb65ee804",
-    "s45.text.037": "af0a7a11b7b3f267f0024c7bedaa38ca5ee78dc6b00ed1822a06c509e52c74bf",
-    "s11.text.036": "19a41897baed65770f17b94ec7c4f6cd4e45c813aaf56e64d53b748bdf8ddaf0",
+    "s12.text.065": "2370dd937c4f7cbf594f348ecc9f2d623dda6e1936b9d312fcc4d8930eecef61",
     "s43.text.092": "1b86178022625abe88b33cd5fd1a311be2d139708a2bcb5598c1ac4410c845e1",
-    "s45.text.036": "59bc2020c4a2936ba937147fcc7d7a0baf7d3f4108bf592abfeb262ca77097b5"
+    "s45.text.037": "af0a7a11b7b3f267f0024c7bedaa38ca5ee78dc6b00ed1822a06c509e52c74bf"
   },
   "ranges": {
+    "s45.text.039": [
+      3042,
+      3398
+    ],
     "s45.text.038": [
-      3897,
-      4251
-    ],
-    "s45.text.037": [
-      1851,
-      2384
-    ],
-    "s11.text.036": [
-      2406,
+      2418,
       2954
+    ],
+    "s12.text.065": [
+      2082,
+      2591
     ],
     "s43.text.092": [
       1108,
       1638
     ],
-    "s45.text.036": [
-      0,
-      520
+    "s45.text.037": [
+      841,
+      1273
     ]
   },
   "selection": {
+    "s45.text.039": "recent",
     "s45.text.038": "recent",
-    "s45.text.037": "recent",
-    "s11.text.036": "route",
+    "s12.text.065": "route",
     "s43.text.092": "e5",
-    "s45.text.036": "e5"
+    "s45.text.037": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.038",
-    "request_sha256": "6530abc00df7ad7838c3e8535ce959a774f169d880ce3501948a240e8f1c42b4",
+    "cursor": "s45.text.039",
+    "request_sha256": "216114853334ff1c8a59c63af338f13a85e924f866d6e3e4d3dc72556a9bc3ad",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.038",
-        "quote": "— Сакура, — *позвала она.* — Пожалуйста. Не дай ему опять куда-нибудь уйти, пока он не сможет хотя бы на ногах стоять."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.037",
-        "quote": "— Ты откуда в таком состоянии прилетел? — *спросила она тихо, но каждое слово произнесла отдельно, с отчётливым нажимом.*"
+        "source": "s45.text.039",
+        "quote": "Шики потерял сознание."
       }
     ]
   }
