@@ -1,59 +1,64 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.019",
-  "anchor": "s46.text.020",
+  "checkpoint": "s46.text.024",
+  "anchor": "s46.text.026",
   "source_hashes": {
-    "s46.text.020": "4d0403a8d8974de75a100a0d2e9a39fd927696b2601000531ccb5e6caf01e179",
-    "s46.text.019": "52a11a3e868ef847c28be6747c9751b3219df068903ae17b628501cf7db8b6fa",
+    "s46.text.026": "1c8d57ff5e6495a8277bbb720bc4ee1277fe6a5fe882ee656614a768e8ab3e5d",
+    "s46.text.025": "bf2869557727ccd20d3f876e61d0d8699990e58507d6739ba7d6498772a5d4c3",
     "s24.text.112": "32c887973fa238bfa31c8c9869d71f106aa4a1fa87c8ac5b57f72b03b8b484ac",
-    "s45.text.043": "e20b56107b1ab4e2ff3bbc9ba500494aebc26795ad88f1d9ab85dc306f55b963",
-    "s45.text.041": "d9df616170ad1649941225f349042294cc9776c1ed24cb6eac68091d4e991484"
+    "s46.text.024": "737a1b7187ac6831d31b7be5fa79d154191a710a2fd57f4f2b21d57e10116b03",
+    "s44.text.008": "7a0535f8a65f8c98dc749c1ff7e0167734c17db8176e0704a54f98deeb715b86"
   },
   "ranges": {
-    "s46.text.020": [
-      565,
-      998
+    "s46.text.026": [
+      619,
+      1154
     ],
-    "s46.text.019": [
-      82,
-      617
+    "s46.text.025": [
+      780,
+      1224
     ],
     "s24.text.112": [
-      1424,
-      1942
+      995,
+      1423
     ],
-    "s45.text.043": [
+    "s46.text.024": [
       0,
-      277
+      510
     ],
-    "s45.text.041": [
-      589,
-      1115
+    "s44.text.008": [
+      2200,
+      2719
     ]
   },
   "selection": {
-    "s46.text.020": "recent",
-    "s46.text.019": "recent",
+    "s46.text.026": "recent",
+    "s46.text.025": "recent",
     "s24.text.112": "route",
-    "s45.text.043": "e5",
-    "s45.text.041": "e5"
+    "s46.text.024": "e5",
+    "s44.text.008": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.020",
-    "request_sha256": "2cb558973d0d7bd0a8a1164583eef7b46e4f0cedaada25ddf949a27b8d7434b1",
+    "cursor": "s46.text.026",
+    "request_sha256": "68e645367e6c1a02ea67bea0b6c624353ac55e521bd3ce4c49b412945d920a90",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s46.text.019",
-        "quote": "— Карин, я в кабинете, — *сказал Шики, заметно оживившись; на его лице появилась улыбка.* — Позавтракаем, пока я не начал работу?"
+        "kind": "followup",
+        "source": "s46.text.026",
+        "quote": "— Я завтра участвую в гонках! — *Рику выпустил отца и заговорил быстрее, возбуждённо жестикулируя.* — Ты же придёшь смотреть?"
       },
       {
         "kind": "npc",
-        "source": "s46.text.020",
-        "quote": "Карин привстала на цыпочки и поцеловала его."
+        "source": "s46.text.025",
+        "quote": "— А Юи, представляешь, уже пытается его наставлять. — *Карин засмеялась, не оборачиваясь.* — Говорит ему, что главное — не дёргаться перед стартом."
+      },
+      {
+        "kind": "change",
+        "source": "s46.text.024",
+        "quote": "— Четыре, — *Карин кивнула, разглядывая свою чашку.* — Я их тоже считала."
       }
     ]
   }
