@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.028",
+  "cursor": "s44.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2719,38 +2719,6 @@
         "recovery/cast/front_unknown.json"
       ]
     },
-    "fuchi_crossing_bounty_claim": {
-      "aliases": [
-        "fuchi crossing bounty claim",
-        "Оформление наград за двух опознанных преступников переправы"
-      ],
-      "facts": [],
-      "id": "fuchi_crossing_bounty_claim",
-      "kind": "item",
-      "label": "Оформление наград за двух опознанных преступников переправы",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.028"
-      ]
-    },
-    "fuchi_death_benefit_draft": {
-      "aliases": [
-        "fuchi death benefit draft",
-        "Проект положения о посмертной выплате шиноби Футигакурэ"
-      ],
-      "facts": [],
-      "id": "fuchi_death_benefit_draft",
-      "kind": "item",
-      "label": "Проект положения о посмертной выплате шиноби Футигакурэ",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s44.text.028"
-      ]
-    },
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
@@ -2799,6 +2767,22 @@
       ],
       "sources": [
         "recovery/cast/fuchi_morita_mother.json"
+      ]
+    },
+    "fuchi_operating_contract_proposal": {
+      "aliases": [
+        "fuchi operating contract proposal",
+        "Предложения распорядителя по устойчивому бюджету Футигакурэ"
+      ],
+      "facts": [],
+      "id": "fuchi_operating_contract_proposal",
+      "kind": "item",
+      "label": "Предложения распорядителя по устойчивому бюджету Футигакурэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.029"
       ]
     },
     "fuchi_operating_summary_1305_09_11": {
@@ -22159,8 +22143,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.028",
-        "s44.text.027"
+        "s44.text.029",
+        "s44.text.027",
+        "s44.text.028"
       ]
     },
     "place:6f129332a8747c06": {
@@ -38736,7 +38721,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.028"
+          "seen": "s44.text.029"
         }
       ],
       "sources": [
@@ -43048,5 +43033,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4424
+  "source_turns_indexed": 4425
 }
