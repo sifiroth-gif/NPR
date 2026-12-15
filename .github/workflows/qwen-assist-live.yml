@@ -7,11 +7,12 @@ on:
     branches: ["game-state/shiki"]
 permissions:
   contents: write
-concurrency:
-  group: npr-qwen-advisory-only
-  cancel-in-progress: true
 jobs:
   advice:
+    # Skipped per-turn workflow runs must not cancel an active checkpoint job.
+    concurrency:
+      group: npr-qwen-advisory-only
+      cancel-in-progress: false
     if: >-
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
