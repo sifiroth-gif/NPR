@@ -201,6 +201,7 @@
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 4 ход(ов), s46–s46
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
@@ -235,7 +236,6 @@
 - Ад, убежище за разрушенным мостом · `places/ad-ubezhishche-za-razrushennym-mostom` · 3 ход(ов), s36–s36
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
-- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 3 ход(ов), s46–s46
 - Киригакурэ, кабинет Мидзукагэ · `places/kirigakure-kabinet-midzukage` · 3 ход(ов), s44–s44
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02

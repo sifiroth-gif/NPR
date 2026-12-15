@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.027",
+  "cursor": "s46.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2839,6 +2839,34 @@
       ],
       "sources": [
         "recovery/cast/fuchi_morita_mother.json"
+      ]
+    },
+    "fuchi_treasurer": {
+      "aliases": [
+        "fuchi treasurer",
+        "Глава казначейства Футигакурэ"
+      ],
+      "facts": [],
+      "id": "fuchi_treasurer",
+      "kind": "npc",
+      "label": "Глава казначейства Футигакурэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "Руководитель местного казначейства; личное имя пока не установлено, не Хаяма.",
+          "seen": "s46.text.028",
+          "state": "Прибыл по вызову Шики с текущей ведомостью, ожидает вопросов."
+        },
+        {
+          "role": "Руководитель местного казначейства; личное имя пока не установлено, не Хаяма.",
+          "state": "Прибыл по вызову Шики с текущей ведомостью, ожидает вопросов."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_treasurer.json",
+        "recovery/HOT.json",
+        "s46.text.028"
       ]
     },
     "fuchikage_haori": {
@@ -6187,8 +6215,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s46.text.027"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -13949,9 +13976,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.027",
+        "s46.text.028",
         "s46.text.018",
-        "s46.text.019"
+        "s46.text.019",
+        "s46.text.027"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -37390,8 +37418,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/riku.json",
-        "s46.text.027"
+        "recovery/cast/riku.json"
       ]
     },
     "rin_nohara": {
@@ -43673,5 +43700,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4556
+  "source_turns_indexed": 4557
 }
