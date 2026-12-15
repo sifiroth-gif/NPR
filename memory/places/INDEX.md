@@ -264,6 +264,7 @@
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
+- Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 2 ход(ов), s44–s44
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
@@ -356,7 +357,6 @@
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
-- Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 1 ход(ов), s44–s44
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
