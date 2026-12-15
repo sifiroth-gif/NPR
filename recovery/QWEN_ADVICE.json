@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.024",
-  "anchor": "s45.text.024",
+  "checkpoint": "s45.text.025",
+  "anchor": "s45.text.025",
   "source_hashes": {
+    "s45.text.025": "6195d8be03a9d3a78419ba5db326715d231a50d48f9a0f4dbba9e9fb991039b7",
     "s45.text.024": "27298eb3ba7b8e9e862de77a6bb7ebdbbd73e8d135de037eea2991e51ad090d4",
-    "s45.text.023": "c7dac15d31c9795855467c78fcd5af0d858be4c65bbae32481f9bf97df4932eb",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
     "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
-    "s45.text.022": "299a6e1363cfc2afe6f93188b5c43896f8d365f7893101ccd737f7dedc488ab6"
+    "s43.text.056": "bedd58c5db06cd911ba6a5a51fd0c72ff20ee473cab651a142fae36275d3d3a8"
   },
   "ranges": {
+    "s45.text.025": [
+      3404,
+      3845
+    ],
     "s45.text.024": [
       2760,
       3270
-    ],
-    "s45.text.023": [
-      2111,
-      2567
     ],
     "s45.text.008": [
       400,
       842
     ],
     "s45.text.015": [
-      1368,
-      1922
+      4060,
+      4519
     ],
-    "s45.text.022": [
-      1818,
-      2340
+    "s43.text.056": [
+      59,
+      603
     ]
   },
   "selection": {
+    "s45.text.025": "recent",
     "s45.text.024": "recent",
-    "s45.text.023": "recent",
     "s45.text.008": "route",
     "s45.text.015": "e5",
-    "s45.text.022": "e5"
+    "s43.text.056": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.024",
-    "request_sha256": "3dd74514de830011568a377ed9e8aac082276527442baa64793193bee2c2f542",
+    "cursor": "s45.text.025",
+    "request_sha256": "bfedd5c85ec844fe0a1558396a75ee01d90ff773329ebfe383ad6a0887cc024f",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "followup",
-        "source": "s45.text.024",
-        "quote": "Я лучше не стану называть тебе число, пока не выясним, не относятся ли некоторые из них к уже найденным людям."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.022",
-        "quote": "Простите. Просто Тору хороший человек. Очень хороший."
+        "source": "s45.text.025",
+        "quote": "Я приеду к ним в госпиталь, когда их доставят. Хочу поговорить с обоими лично."
       }
     ]
   }
