@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.015",
-  "anchor": "s45.text.015",
+  "checkpoint": "s45.text.016",
+  "anchor": "s45.text.016",
   "source_hashes": {
+    "s45.text.016": "9ac87436c571ee1120a670d9fa264b5c12fe9042a00dce92f86ea5c0e782c036",
     "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
-    "s45.text.014": "02001141e14ff3b66bce518bb2f2ba604a2a8ef077d952e0e1afb7c3706fb9bb",
+    "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
     "s45.text.013": "f6f8b6c90e61a9b550b635693fe89405fb5cd2bd42ff11c6d166e6bc833343cc",
-    "s07.text.038": "7c65d04092f1b890fa729ebd23c9ec420ad8bb6478f6da4cbaa8444ebc2a3a11",
-    "s45.text.009": "655cbfdaa5d689b05ad4138123850c8afbf648dfce67d51f351d0c3fd02df07c"
+    "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a"
   },
   "ranges": {
+    "s45.text.016": [
+      3977,
+      4429
+    ],
     "s45.text.015": [
       5530,
       5948
     ],
-    "s45.text.014": [
-      6415,
-      6722
+    "s45.text.008": [
+      1020,
+      1443
     ],
     "s45.text.013": [
       4673,
       5189
     ],
-    "s07.text.038": [
-      2672,
-      3205
-    ],
-    "s45.text.009": [
-      3149,
-      3696
+    "s45.text.010": [
+      2051,
+      2588
     ]
   },
   "selection": {
+    "s45.text.016": "recent",
     "s45.text.015": "recent",
-    "s45.text.014": "recent",
-    "s45.text.013": "route",
-    "s07.text.038": "e5",
-    "s45.text.009": "e5"
+    "s45.text.008": "route",
+    "s45.text.013": "e5",
+    "s45.text.010": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.015",
-    "request_sha256": "8ef32bd2ce638ed719b46fad163116ea45192bf49868d9427df7f9e88f21dd46",
+    "cursor": "s45.text.016",
+    "request_sha256": "92a5ae2a78adf31f08ca18e155573a655d03d71384f765c3aee9282258731784",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s45.text.015",
-        "quote": "Теперь, когда она произнесла своё согласие, страшное и пока ещё невообразимое лечение приобрело для неё близость реального события."
-      },
-      {
-        "kind": "npc",
-        "source": "s45.text.014",
-        "quote": "К тому же при его перерождении отделённые образцы, полученные после заключения Договора, были уничтожены."
+        "kind": "followup",
+        "source": "s45.text.016",
+        "quote": "Я готова, доктор. Только предупредите меня в самом начале. Как обещали."
       }
     ]
   }
