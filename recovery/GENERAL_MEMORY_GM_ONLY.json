@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.083",
+  "cursor": "s44.text.084",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1309,7 +1309,7 @@
       "id": "chojuro",
       "kind": "npc",
       "label": "Тёдзюро",
-      "mention_count": 55,
+      "mention_count": 56,
       "mentions": [
         {
           "at": "0010-05-21T09:52:00",
@@ -1317,13 +1317,6 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.006"
-        },
-        {
-          "at": "0028-08-19T15:20:00",
-          "excerpt": "я мантия Хокагэ на ветру вздулась за его спиной. Рядом шли Гаара и Даруи; чуть поодаль Куроцучи о чём-то спорила с Тёдзюро, который держал в руках небольшую деревянную коробочку. — А вот и наш виновник торжества! — *обрадовался Наруто.* Он подошёл к Шики, посм",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.023"
         },
         {
           "at": "0028-09-13T12:36:00",
@@ -1338,18 +1331,31 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.082"
+        },
+        {
+          "at": "0028-09-14T08:03:00",
+          "excerpt": "редстояло записать местному сотруднику Кири. — С этим закончили. Пойдёмте, Сэнкагэ-сама. *** В кабинете Тёдзюро было открыто окно. Морской ветер перелистывал незакреплённые бумаги на подоконнике, и Мидзукагэ то и дело отвлекался, чтобы придавить их тяжёлой сте",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.084"
         }
       ],
       "projections": [
         {
           "role": "Шиноби Киригакуре при Мидзукагэ.",
-          "seen": "s43.text.023",
-          "state": "Прикрывает проход и оставшихся людей.",
+          "seen": "s44.text.084",
+          "state": "Передал материалы розыска Сэкигути, просит вернуть полный архив включая свидетельства против прежнего руководства Кири.",
           "voice": "Вежливый, слегка смущённый."
+        },
+        {
+          "role": "Шиноби Киригакуре при Мидзукагэ.",
+          "state": "Передал материалы розыска Сэкигути, просит вернуть полный архив включая свидетельства против прежнего руководства Кири."
         }
       ],
       "sources": [
-        "recovery/cast/chojuro.json"
+        "recovery/cast/chojuro.json",
+        "recovery/HOT.json",
+        "s44.text.084"
       ]
     },
     "clinic_assistant": {
@@ -5714,18 +5720,13 @@
       "projections": [
         {
           "role": "Бывший тюнин Кири, разыскиваемый по контракту",
-          "seen": "s44.text.083",
-          "state": "Жив, пришёл в сознание после обезвреживания, передан под охрану Кири."
-        },
-        {
-          "role": "Бывший тюнин Кири, разыскиваемый по контракту",
-          "state": "Жив, пришёл в сознание после обезвреживания, передан под охрану Кири."
+          "seen": "s44.text.084",
+          "state": "Под охраной Кири, отвечает связно, головная боль после утраты сознания, медик оставил под наблюдением; клинок изъят."
         }
       ],
       "sources": [
         "recovery/cast/izumiya_seigo.json",
-        "recovery/HOT.json",
-        "s44.text.083"
+        "s44.text.084"
       ]
     },
     "izumo": {
@@ -16095,6 +16096,24 @@
       "projections": [],
       "sources": [
         "s11.text.057"
+      ]
+    },
+    "place:2c596fc570206e98": {
+      "aliases": [
+        "place:2c596fc570206e98",
+        "Киригакурэ, кабинет Мидзукагэ",
+        "Киригакурэ",
+        "кабинет Мидзукагэ"
+      ],
+      "facts": [],
+      "id": "place:2c596fc570206e98",
+      "kind": "place",
+      "label": "Киригакурэ, кабинет Мидзукагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.084"
       ]
     },
     "place:2cd40953da903fa9": {
@@ -39095,6 +39114,66 @@
         "recovery/cast/sekido_tadao.json"
       ]
     },
+    "sekiguchi_case_materials": {
+      "aliases": [
+        "sekiguchi case materials",
+        "Материалы дела Сэкигути Нобухиро"
+      ],
+      "facts": [],
+      "id": "sekiguchi_case_materials",
+      "kind": "item",
+      "label": "Материалы дела Сэкигути Нобухиро",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-14T08:03:00",
+          "excerpt": "иллиона рё подтверждено властями Страны Воды; условие остаётся прежним — Сэкигути живым и архив. **Ход Шики.** Тёдзюро раскрыл материалы дела Сэкигути Нобухиро: 63 года, бывший начальник исследовательского подразделения. Последняя вероятная точка — санитарная ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.084"
+        }
+      ],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.084"
+        }
+      ],
+      "sources": [
+        "s44.text.084"
+      ]
+    },
+    "sekiguchi_nobuhiro": {
+      "aliases": [
+        "sekiguchi nobuhiro",
+        "Сэкигути Нобухиро"
+      ],
+      "facts": [],
+      "id": "sekiguchi_nobuhiro",
+      "kind": "npc",
+      "label": "Сэкигути Нобухиро",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-14T08:03:00",
+          "excerpt": "следующий раз мы встретимся по поводу медицинского сотрудничества. Он снял очки и протёр их краем платка. — Сэкигути Нобухиро. Шестьдесят три года. В прошлом дзёнин, медицинский шиноби, начальник подразделения, которое занималось исследованиями наследственных ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.084"
+        }
+      ],
+      "projections": [
+        {
+          "role": "Бывший начальник секретного медицинского подразделения Кири, разыскиваемый",
+          "seen": "s44.text.084",
+          "state": "29.08 подтверждён на острове Сигэ; вчера свидетельство перевозчика о вероятном нахождении на бывшей санитарной станции. Текущее место не доказано."
+        }
+      ],
+      "sources": [
+        "recovery/cast/sekiguchi_nobuhiro.json",
+        "s44.text.084"
+      ]
+    },
     "senior_orderly": {
       "aliases": [
         "senior orderly",
@@ -39412,7 +39491,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.083"
+          "seen": "s44.text.084"
         }
       ],
       "sources": [
@@ -39770,27 +39849,6 @@
       ],
       "sources": [
         "s39.text.046"
-      ]
-    },
-    "shiki_old_communicator_s28": {
-      "aliases": [
-        "shiki old communicator s28",
-        "Старый коммуникатор Шики"
-      ],
-      "facts": [],
-      "id": "shiki_old_communicator_s28",
-      "kind": "item",
-      "label": "Старый коммуникатор Шики",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s28.text.120"
-        }
-      ],
-      "sources": [
-        "s28.text.120"
       ]
     },
     "shiki_wound_gigai_sample": {
@@ -43146,13 +43204,6 @@
   },
   "links": [
     {
-      "from": "shiki_old_communicator_s28",
-      "source": "s28.text.120",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "bleach_guest_id",
       "source": "s31.text.037",
       "status": "projected",
@@ -43564,8 +43615,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "sekiguchi_case_materials",
+      "source": "s44.text.084",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4478
+  "source_turns_indexed": 4479
 }

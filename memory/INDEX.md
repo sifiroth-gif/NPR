@@ -1,12 +1,14 @@
-# Карта мира NPR · на ходе `s44.text.083`
+# Карта мира NPR · на ходе `s44.text.084`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (593) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (594) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (440)
-- Идзумия Сэйго (Идзумия, Сэйго) — Бывший тюнин Кири, разыскиваемый по контракту · `npc/izumiya_seigo` · в сцене
+## Персонажи (441)
+- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro` · в сцене
+- Идзумия Сэйго (Идзумия, Сэйго) — Бывший тюнин Кири, разыскиваемый по контракту · `npc/izumiya_seigo`
+- Сэкигути Нобухиро (Сэкигути, Нобухиро) — Бывший начальник секретного медицинского подразделения Кири, разыскиваемый · `npc/sekiguchi_nobuhiro`
 - Накамура Михо (Накамура, Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
 - Кэй — Пострадавший работник торгового дома Аоки · `npc/aoki_patient_kei`
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
@@ -41,7 +43,6 @@
 - Орочимару — саннин, скрытый организатор (на 1283, экзамен) · `npc/orochimaru`
 - Такаги Рэн (Такаги) — Действующий глава Кусагакуре; ранее старший личной охраны главы. · `npc/takagi_ren`
 - Тика Сихоин (Тика, Сихоин) — Старший инструктор особой подготовки Футигакурэ. · `npc/tika_shihoin`
-- Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro`
 - Хаясэ Рэн — генин, напарник (на 1283, экзамен) · `npc/ren`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Неизвестный крупный пришелец — Высокий, широкоплечий, бледный, белая одежда, рог, признаки… · `npc/kinshiki`
@@ -450,7 +451,7 @@
 ## Давние линии (42, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (316)
+## Вещи (317)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -678,6 +679,7 @@
 - `seal_boot_scrap` · `items/seal_boot_scrap`
 - `sealing_cloth_scrap` · `items/sealing_cloth_scrap`
 - `seina_clinic_spare_key_s19` · `items/seina_clinic_spare_key_s19`
+- `sekiguchi_case_materials` · `items/sekiguchi_case_materials`
 - `seven_locks_scroll_fragments` · `items/seven_locks_scroll_fragments`
 - `shigyo_zanpakuto` · `items/shigyo_zanpakuto`
 - `shijima_sword` · `items/shijima_sword`
