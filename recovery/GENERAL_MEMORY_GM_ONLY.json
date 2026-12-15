@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.031",
+  "cursor": "s44.text.032",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3749,17 +3749,17 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.031",
-          "state": "Ведёт работу в прежней конторе Минаги; встретил Шики и предложил обсудить капитал или работу."
+          "seen": "s44.text.032",
+          "state": "Предъявил текущий расчёт МД-091, готов исполнить условия полного возврата; уточняет, намерен ли Шики расторгнуть договор."
         },
         {
-          "state": "Ведёт работу в прежней конторе Минаги; встретил Шики и предложил обсудить капитал или работу."
+          "state": "Предъявил текущий расчёт МД-091, готов исполнить условия полного возврата; уточняет, намерен ли Шики расторгнуть договор."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
         "recovery/HOT.json",
-        "s44.text.031"
+        "s44.text.032"
       ]
     },
     "hayashi_iii": {
@@ -9438,6 +9438,27 @@
         "recovery/cast/mayuri.json"
       ]
     },
+    "md091_balance_1305_09_13": {
+      "aliases": [
+        "md091 balance 1305 09 13",
+        "Сверка МД-091 от 13.09.1305"
+      ],
+      "facts": [],
+      "id": "md091_balance_1305_09_13",
+      "kind": "item",
+      "label": "Сверка МД-091 от 13.09.1305",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Хаяма Кэйдзо",
+          "since": "s44.text.032"
+        }
+      ],
+      "sources": [
+        "s44.text.032"
+      ]
+    },
     "medical_panel_operator": {
       "aliases": [
         "medical panel operator",
@@ -9625,8 +9646,7 @@
     "minagi_zen": {
       "aliases": [
         "minagi zen",
-        "Минаги Дзэн",
-        "minagi_zen"
+        "Минаги Дзэн"
       ],
       "facts": [],
       "id": "minagi_zen",
@@ -9673,8 +9693,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/minagi_zen.json",
-        "s44.text.031"
+        "recovery/cast/minagi_zen.json"
       ]
     },
     "minase": {
@@ -28617,6 +28636,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s44.text.032",
         "s44.text.031"
       ]
     },
@@ -38783,7 +38803,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.031"
+          "seen": "s44.text.032"
         }
       ],
       "sources": [
@@ -39104,36 +39124,6 @@
       ],
       "sources": [
         "s27.text.015"
-      ]
-    },
-    "shiki_living_safe_s21": {
-      "aliases": [
-        "shiki living safe s21",
-        "Сейф гостиной"
-      ],
-      "facts": [],
-      "id": "shiki_living_safe_s21",
-      "kind": "item",
-      "label": "Сейф гостиной",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0010-06-04T14:46:00",
-          "excerpt": "*Ход Шики.** Шики разрешил жильцам брать средства по необходимости без злоупотреблений. Суйгецу с Карин убрали 36,1 млн в сейф гостиной; Карин предложила тетрадь учёта. Змеи заинтересованы его новой речью.",
-          "source": "archive/session-021-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s21.text.078"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s21.text.078",
-          "turn": "s25.text.076"
-        }
-      ],
-      "sources": [
-        "s25.text.076"
       ]
     },
     "shiki_marriage_certificate_s26": {
@@ -42660,13 +42650,6 @@
   },
   "links": [
     {
-      "from": "shiki_living_safe_s21",
-      "source": "s25.text.076",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "sumi_sword",
       "source": "s43.text.009",
       "status": "projected",
@@ -43078,8 +43061,15 @@
       "status": "projected",
       "to": "Распорядитель резиденции",
       "type": "held_by"
+    },
+    {
+      "from": "md091_balance_1305_09_13",
+      "source": "s44.text.032",
+      "status": "projected",
+      "to": "Хаяма Кэйдзо",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4427
+  "source_turns_indexed": 4428
 }
