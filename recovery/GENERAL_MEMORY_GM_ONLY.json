@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.021",
+  "cursor": "s45.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2928,6 +2928,28 @@
         "s44.text.056"
       ]
     },
+    "fuchi_sekiguchi_receipt": {
+      "aliases": [
+        "fuchi sekiguchi receipt",
+        "Подтверждение исполнения контракта Сэкигути"
+      ],
+      "facts": [],
+      "id": "fuchi_sekiguchi_receipt",
+      "kind": "item",
+      "label": "Подтверждение исполнения контракта Сэкигути",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Казначейство Футигакурэ",
+          "since": "s45.text.022",
+          "turn": "s45.text.022"
+        }
+      ],
+      "sources": [
+        "s45.text.022"
+      ]
+    },
     "fuchikage_haori": {
       "aliases": [
         "fuchikage haori",
@@ -3848,11 +3870,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.083"
+          "turn": "s45.text.022"
         }
       ],
       "sources": [
-        "s44.text.083"
+        "s45.text.022"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3892,11 +3914,11 @@
         {
           "holder": "Хаяма Кэйдзо",
           "since": "s44.text.034",
-          "turn": "s44.text.037"
+          "turn": "s45.text.022"
         }
       ],
       "sources": [
-        "s44.text.037"
+        "s45.text.022"
       ]
     },
     "hayama_keizo": {
@@ -7594,17 +7616,13 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.021",
-          "state": "Поддержала Шики при подъёме, измерила АД сидя; предлагает ужин, уточняет характер боли."
-        },
-        {
-          "state": "Поддержала Шики при подъёме, измерила АД сидя; предлагает ужин, уточняет характер боли."
+          "seen": "s45.text.022",
+          "state": "Приняла отсрочку, поручила передать Тору, что ночью пока не оперируют; пошла за ужином."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
-        "recovery/HOT.json",
-        "s45.text.021"
+        "s45.text.022"
       ]
     },
     "kisame": {
@@ -13519,12 +13537,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.021",
+        "s45.text.022",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
         "s45.text.019",
-        "s45.text.020"
+        "s45.text.020",
+        "s45.text.021"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39222,7 +39241,7 @@
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39230,13 +39249,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T13:30:00",
-          "excerpt": "движением костей. На его рукаве виднелись красные пятна. За дверью постучали. — Кавасэ-сан, копии историй оставили в палате, — *сообщил Кэнто.* — И медики за культурами приехали. Сейчас упаковывают. — Хорошо. Как Тору? — Поел. Спрашивал, надо ли что-нибудь при",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.019"
         },
         {
           "at": "0028-09-14T22:24:00",
@@ -39251,6 +39263,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.021"
+        },
+        {
+          "at": "0028-09-14T22:31:00",
+          "excerpt": "ользованную манжету. — Ну, тогда вам ещё рано ссылаться на старость. А насчёт Тору я с вами согласна. Сато, передай Кэнто, что сегодня ночью операции не будет. Пусть Тору спит, если захочет. Сато вышел. Из коридора донёсся звон посуды; кто-то оставил крышку ка",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.022"
         }
       ],
       "projections": [
@@ -39504,13 +39523,18 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.021",
-          "state": "Рада восстановлению, боится повторной операции для Тору; пока не описывала ему увиденное."
+          "seen": "s45.text.022",
+          "state": "Рада, что узнала возраст Шики, переживает за Тору."
+        },
+        {
+          "role": "Пациентка санитарной станции",
+          "state": "Рада, что узнала возраст Шики, переживает за Тору."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "s45.text.021"
+        "recovery/HOT.json",
+        "s45.text.022"
       ]
     },
     "shige_patient_toru": {
@@ -39522,7 +39546,7 @@
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 19,
+      "mention_count": 20,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39530,13 +39554,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T13:30:00",
-          "excerpt": ". — Кавасэ-сан, копии историй оставили в палате, — *сообщил Кэнто.* — И медики за культурами приехали. Сейчас упаковывают. — Хорошо. Как Тору? — Поел. Спрашивал, надо ли что-нибудь принести вам. — Пусть отдыхает. Спасибо. Сато вдруг посмотрел на часы. — Уже дв",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.019"
         },
         {
           "at": "0028-09-14T22:24:00",
@@ -39551,6 +39568,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.021"
+        },
+        {
+          "at": "0028-09-14T22:31:00",
+          "excerpt": "Остаточная боль #беру коммуникатор, ищу сообщение о завершении контракта и перечислении средств# Тору прийдётся подождать дольше чем планировалось. И да Кавасэ #с улыбкой# мне 42 **Четверг, 14 сентября 1305 года · 22:27–22:31** *Остров Сигэ. Санитарная станция",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.022"
         }
       ],
       "projections": [
@@ -42044,11 +42068,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Группа Кири вывезла архив и культуры, Сэкигути доставлен под охраной; Кавасэ передала сведения Шики. Расчёт награды не подтверждён."
+          "state": "Сэкигути и архив приняты, контракт завершён и оплачен. Следствие продолжается независимо от оплаты."
         }
       ],
       "sources": [
-        "s45.text.020"
+        "s45.text.022"
       ]
     },
     "tika": {
@@ -43728,14 +43752,14 @@
     },
     {
       "from": "hayama_high_risk_contracts_1305_09_13",
-      "source": "s44.text.037",
+      "source": "s45.text.022",
       "status": "projected",
       "to": "Хаяма Кэйдзо",
       "type": "held_by"
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.083",
+      "source": "s45.text.022",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43823,8 +43847,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "fuchi_sekiguchi_receipt",
+      "source": "s45.text.022",
+      "status": "projected",
+      "to": "Казначейство Футигакурэ",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4507
+  "source_turns_indexed": 4508
 }
