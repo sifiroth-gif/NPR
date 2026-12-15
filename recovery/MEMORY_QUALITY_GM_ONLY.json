@@ -5,19 +5,20 @@
     "shiki",
     "place:3312ebe9c7aa7d8e",
     "glassmaker_captive_arai",
+    "kurotsuchi",
     "alliance_intel_mimics_s25",
     "bleach_guest_id",
     "bleach_legal_folder",
-    "fuchi_earth_hostages_receipt_1305_09_13",
-    "fuchikage_haori"
+    "fuchi_earth_hostages_receipt_1305_09_13"
   ],
-  "cursor": "s44.text.072",
+  "cursor": "s44.text.073",
   "focus_byte_limit": 6600,
-  "focus_bytes": 5737,
-  "index_entities": 1659,
-  "index_source_records": 4467,
-  "indexed_cursor": "s44.text.072",
+  "focus_bytes": 6000,
+  "index_entities": 1660,
+  "index_source_records": 4468,
+  "indexed_cursor": "s44.text.073",
   "kinds": {
+    "canon": 1,
     "entity": 2,
     "item": 60,
     "npc": 411,
@@ -30,6 +31,12 @@
     "Use played-source regression cases for historical disambiguation and NPC epistemics."
   ],
   "probes": [
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "canon:s44.text.073:0",
+      "kind": "canon"
+    },
     {
       "at_1": true,
       "at_5": true,
@@ -159,6 +166,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "ishida_custody_act",
+      "kind": "item"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "ishida_labor_claim_copies",
       "kind": "item"
     },
@@ -178,12 +191,6 @@
       "at_1": true,
       "at_5": true,
       "id": "kawaki_transport_container",
-      "kind": "item"
-    },
-    {
-      "at_1": true,
-      "at_5": true,
-      "id": "kumoi_forge_keys",
       "kind": "item"
     },
     {
@@ -476,9 +483,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 74,
-  "self_query_at_5": 74,
-  "self_query_count": 74,
+  "self_query_at_1": 75,
+  "self_query_at_5": 75,
+  "self_query_count": 75,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

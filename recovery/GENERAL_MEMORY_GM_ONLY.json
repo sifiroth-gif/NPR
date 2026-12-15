@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.072",
+  "cursor": "s44.text.073",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -898,6 +898,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s44.text.073:0": {
+      "aliases": [
+        "canon:s44.text.073:0",
+        "Контракт Стекольщика (78 млн рё) закрывается по распоряжению Шики без вознаграждения, Хаяма принял отказ; казначейству не зачислять 74,1 млн. Дело Исиды продолжается в юрисдикции с"
+      ],
+      "facts": [],
+      "id": "canon:s44.text.073:0",
+      "kind": "canon",
+      "label": "Контракт Стекольщика (78 млн рё) закрывается по распоряжению Шики без вознаграждения, Хаяма принял отказ; казначейству не зачислять 74,1 млн. Дело Исиды продолжается в юрисдикции с",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.073"
       ]
     },
     "captain_x": {
@@ -3331,52 +3347,32 @@
     "glassmaker_captive_arai": {
       "aliases": [
         "glassmaker captive arai",
-        "Араи"
+        "Араи Рё"
       ],
       "facts": [],
       "id": "glassmaker_captive_arai",
       "kind": "npc",
-      "label": "Араи",
-      "mention_count": 5,
+      "label": "Араи Рё",
+      "mention_count": 1,
       "mentions": [
         {
-          "at": "0006-10-02T09:31:30",
-          "excerpt": "мые приступы? **Фудзита:** — Да. Дыхание поддерживаем. После диазепама спазмы ослабли. Она коротко кивнула. **Женщина:** — Араи Митико. Анестезиолог медицинского корпуса. Кто ведёт больного? Фудзита указал на Шики. Араи подняла голову. Её взгляд задержался на ",
-          "source": "archive/session-005-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s05.text.053"
-        },
-        {
-          "at": "0028-09-13T18:43:00",
-          "excerpt": "снаружи, стояла койка; возле неё на табурете лежали две сложенные полосы ткани и жестяная миска с водой. — Араи! — *позвал Масару, отодвигая засов.* — К тебе врач. Мужчина на койке резко приподнялся. Лет тридцати, заросший за неделю щетиной, с обветренными губ",
+          "at": "0028-09-13T21:08:00",
+          "excerpt": "л медленно, придерживаясь за перила, но уже самостоятельно опирался на вылеченную ногу. Медик подставил ему плечо. — Араи Рё? — спросил следователь. — Да. — Ваша жена знает, что вас нашли. Ей сообщили из канцелярии Цучикагэ. Араи остановился посреди лестницы. ",
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
-          "turn": "s44.text.068"
-        },
-        {
-          "at": "0028-09-13T18:46:00",
-          "excerpt": "полнения подобных заказов его всё ещё удивляло, как редко люди пользовались возможностью поговорить.* Араи перестал ощупывать здоровую голень. — А вы с ним разговаривали? Масару, стоявший возле двери с лампой, опустил глаза. — Долго разговаривали, — ответил он",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.069"
-        },
-        {
-          "at": "0028-09-13T18:57:00",
-          "excerpt": "авали детям в скрытых деревнях.* — Ладно. Пока мы ждём ответ от Цучикагэ, надо поговорить с рабочими. Араи, вас заберут. Араи кивнул. Он вдруг занялся пуговицами на своей куртке, хотя надевать её ещё не собирался. Одну никак не удавалось протолкнуть в петлю. —",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.070"
+          "turn": "s44.text.073"
         }
       ],
       "projections": [
         {
           "role": "Пленный выживший исполнитель второго отряда",
-          "seen": "s44.text.070",
-          "state": "Жив, в сознании, слабость сохраняется, бытовка открыта; ждёт эвакуации, беспокоится о жене и сыне."
+          "seen": "s44.text.073",
+          "state": "Эвакуирован медиком Ивы в больницу; ходит медленно, с поддержкой при необходимости, жена уведомлена о спасении; указал расположение тел на плане."
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_captive_arai.json"
+        "recovery/cast/glassmaker_captive_arai.json",
+        "s44.text.073"
       ]
     },
     "glassmaker_ishida": {
@@ -3394,18 +3390,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s44.text.072",
-          "state": "Собрал работников и отряд, передал предложение без давления, все пятеро условно согласились на передачу. Предъявил копии трудовых заявлений и ответов."
+          "seen": "s44.text.073",
+          "state": "Добровольно разоружился; временная передача в Футигакурэ согласована, ожидает обычного транспорта под охраной Ивы. Предложил инженерную работу после суда, если будет возможность."
         },
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Собрал работников и отряд, передал предложение без давления, все пятеро условно согласились на передачу. Предъявил копии трудовых заявлений и ответов."
+          "state": "Добровольно разоружился; временная передача в Футигакурэ согласована, ожидает обычного транспорта под охраной Ивы. Предложил инженерную работу после суда, если будет возможность."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
         "recovery/HOT.json",
-        "s44.text.072"
+        "s44.text.073"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -5302,6 +5298,27 @@
         "s32.text.166"
       ]
     },
+    "ishida_custody_act": {
+      "aliases": [
+        "ishida custody act",
+        "Предварительный акт передачи группы Исиды"
+      ],
+      "facts": [],
+      "id": "ishida_custody_act",
+      "kind": "item",
+      "label": "Предварительный акт передачи группы Исиды",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "Шики и представители Ивы",
+          "since": "s44.text.073"
+        }
+      ],
+      "sources": [
+        "s44.text.073"
+      ]
+    },
     "ishida_labor_claim_copies": {
       "aliases": [
         "ishida labor claim copies",
@@ -5315,12 +5332,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "Исида Гэнъити",
-          "since": "s44.text.072"
+          "holder": "Следователь Ивы",
+          "since": "s44.text.072",
+          "turn": "s44.text.073"
         }
       ],
       "sources": [
-        "s44.text.072"
+        "s44.text.073"
       ]
     },
     "ishida_resettlement_list": {
@@ -5424,7 +5442,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 483,
+      "mention_count": 484,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5432,13 +5450,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-13T11:36:00",
-          "excerpt": "дками. Если управишься за три дня, ещё успеешь. Он вчера долго возился с парусом. Карин помолчала. — И про Итачи не забудь. Если он согласится помогать мне с делами деревни в твоё отсутствие, я буду только рада. В коридоре госпиталя снова послышались голоса. —",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.037"
         },
         {
           "at": "0028-09-13T18:57:30",
@@ -5453,11 +5464,18 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.072"
+        },
+        {
+          "at": "0028-09-13T21:08:00",
+          "excerpt": "Футигакурэ. Все пятеро добровольно сдали оружие. До отправления согласованным транспортом они оставались на месте под охраной Ивы; Итачи принял на себя организацию их приёма в деревне и взаимодействие с представителями Страны Земли. Выезд гражданских семей буд",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.073"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.072",
+          "seen": "s44.text.073",
           "state": "Обсудил с Шики переселение, готов передать предварительные данные хозяйственной службе."
         }
       ],
@@ -5465,7 +5483,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s44.text.072"
+        "s44.text.073"
       ]
     },
     "itachi_puppet": {
@@ -5711,7 +5729,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5719,13 +5737,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:43:00",
-          "excerpt": "ь его. Родственникам пока ничего говорить не буду. Связь прервалась. Масару взял лампу. Исида подозвал Дзиро и велел ему сходить наверх, привести остальных и позвать рабочих, которые захотят поговорить о переезде. — Скажи им, что есть предложение, — *добавил о",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.068"
         },
         {
           "at": "0028-09-13T18:57:00",
@@ -5740,6 +5751,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.072"
+        },
+        {
+          "at": "0028-09-13T21:08:00",
+          "excerpt": "а ящик. Из карманов торчали огрызок карандаша, моток бечёвки и маленькая линейка с выцарапанными делениями. — Дзиро, — *обратился он к молодому шиноби,* — когда наши приедут, никаких фокусов. Слышишь? Твоя мать здесь. — Да я понял. Сумиэ поправила сыну воротни",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.073"
         }
       ],
       "projections": [
@@ -8004,7 +8022,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -8012,13 +8030,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-13T18:22:00",
-          "excerpt": "аленькая. Перемещение обвиняемого — это вопрос безопасности обвиняемого. — Да я поняла тебя, Шики! — *Куроцучи выдохнула прямо в микрофон, и резкость её голоса сменилась почти личной досадой.* — Думаешь, мне самой нравится, что за право привести человека на до",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.067"
         },
         {
           "at": "0028-09-13T18:43:00",
@@ -8033,18 +8044,26 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.070"
+        },
+        {
+          "at": "0028-09-13T21:08:00",
+          "excerpt": "ё три контракта# **Среда, 13 сентября 1305 года · 19:36–21:08** *Страна Земли. Северные выработки.* Куроцучи вышла на связь, когда Масару уже начал собирать со стола пустые кружки. — Шики, я поговорила с даймё. Согласие получено, — *произнесла она, и в её голо",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.073"
         }
       ],
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s44.text.067",
+          "seen": "s44.text.073",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         }
       ],
       "sources": [
-        "recovery/cast/kurotsuchi.json"
+        "recovery/cast/kurotsuchi.json",
+        "s44.text.073"
       ]
     },
     "kusa_border_officer": {
@@ -16478,9 +16497,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.072",
+        "s44.text.073",
         "s44.text.070",
-        "s44.text.071"
+        "s44.text.071",
+        "s44.text.072"
       ]
     },
     "place:332d3a00ee5e1f4c": {
@@ -39175,7 +39195,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.072"
+          "seen": "s44.text.073"
         }
       ],
       "sources": [
@@ -39511,27 +39531,6 @@
       ],
       "sources": [
         "s36.text.019"
-      ]
-    },
-    "shiki_karin_dragon_cups_s27": {
-      "aliases": [
-        "shiki karin dragon cups s27",
-        "Две керамические чашки с переплетёнными драконами"
-      ],
-      "facts": [],
-      "id": "shiki_karin_dragon_cups_s27",
-      "kind": "item",
-      "label": "Две керамические чашки с переплетёнными драконами",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s27.text.015"
-        }
-      ],
-      "sources": [
-        "s27.text.015"
       ]
     },
     "shiki_minato_coin_s39": {
@@ -42951,13 +42950,6 @@
   },
   "links": [
     {
-      "from": "shiki_karin_dragon_cups_s27",
-      "source": "s27.text.015",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "mu_edo_talisman_s28",
       "source": "s28.text.032",
       "status": "projected",
@@ -43365,12 +43357,19 @@
     },
     {
       "from": "ishida_labor_claim_copies",
-      "source": "s44.text.072",
+      "source": "s44.text.073",
       "status": "projected",
-      "to": "Исида Гэнъити",
+      "to": "Следователь Ивы",
+      "type": "held_by"
+    },
+    {
+      "from": "ishida_custody_act",
+      "source": "s44.text.073",
+      "status": "projected",
+      "to": "Шики и представители Ивы",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4467
+  "source_turns_indexed": 4468
 }

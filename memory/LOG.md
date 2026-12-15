@@ -2,11 +2,12 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.073: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Араи Рё (`npc/glassmaker_captive_arai`), Куроцучи (`npc/kurotsuchi`), Итачи Учиха (`npc/itachi`), вещь `ishida_labor_claim_copies`, вещь `ishida_custody_act`, поправки игрока: 1
 - s44.text.072: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Итачи Учиха (`npc/itachi`), вещь `ishida_resettlement_list`, вещь `ishida_labor_claim_copies`
 - s44.text.071: Итачи Учиха (`npc/itachi`)
-- s44.text.070: Араи (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s44.text.069: Араи (`npc/glassmaker_captive_arai`)
-- s44.text.068: Араи (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
+- s44.text.070: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
+- s44.text.069: Араи Рё (`npc/glassmaker_captive_arai`)
+- s44.text.068: Араи Рё (`npc/glassmaker_captive_arai`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s44.text.067: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.066: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.065: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
@@ -48,4 +49,3 @@
 - s44.text.016: Мугами Карин (`npc/karin`)
 - s44.text.015: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
 - s44.text.014: Мугами Карин (`npc/karin`)
-- s44.text.013: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
