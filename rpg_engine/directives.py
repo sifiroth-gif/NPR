@@ -206,6 +206,7 @@ def active(state_dir, hot):
     migrated = False
     literary_migrated = False
     pacing_migrated = False
+    embodied_migrated = False
     for event in hot.get("directive_events") or []:
         if not migrated and authorial.enabled(event.get("turn")):
             _authorial_rows(rows)
@@ -216,6 +217,9 @@ def active(state_dir, hot):
         if not pacing_migrated and authorial._pair(event.get("turn")) >= authorial.PACING_START:
             _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE + " / " + authorial.SHARED_SOURCE)
             pacing_migrated = True
+        if not embodied_migrated and authorial._pair(event.get("turn")) >= authorial.EMBODIED_START:
+            _authorial_rows(rows, authorial.EMBODIED_REVISIONS, "15.12.2026", authorial.EMBODIED_SOURCE)
+            embodied_migrated = True
         kind = event["op"]
         if kind in ("revoke", "replace"):
             rows.pop(event["id"], None)
@@ -229,6 +233,8 @@ def active(state_dir, hot):
         _authorial_rows(rows, authorial.LITERARY_REVISIONS, "14.12.2026", authorial.LITERARY_SOURCE)
     if not pacing_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.PACING_CURSOR:
         _authorial_rows(rows, authorial.PACING_REVISIONS, "15.12.2026", authorial.PACING_SOURCE + " / " + authorial.SHARED_SOURCE)
+    if not embodied_migrated and authorial._pair((hot.get("cursor") or {}).get("id")) >= authorial.EMBODIED_CURSOR:
+        _authorial_rows(rows, authorial.EMBODIED_REVISIONS, "15.12.2026", authorial.EMBODIED_SOURCE)
     return list(rows.values())
 
 
@@ -332,6 +338,13 @@ def project_view(view, turn):
                     texts.setdefault(stable_id(replacement), f"{replacement} (14.12.2026)")
     if authorial._pair(turn.get("id")) >= authorial.PACING_START:
         for ident, replacement in authorial.PACING_REVISIONS.items():
+            if ident in texts:
+                texts.pop(ident)
+                migrated = True
+                if replacement:
+                    texts.setdefault(stable_id(replacement), f"{replacement} (15.12.2026)")
+    if authorial._pair(turn.get("id")) >= authorial.EMBODIED_START:
+        for ident, replacement in authorial.EMBODIED_REVISIONS.items():
             if ident in texts:
                 texts.pop(ident)
                 migrated = True
