@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.023: Уно Томонари (`npc/uno_tomonari`), Госпожа Морита (`npc/fuchi_morita_mother`)
 - s44.text.022: Итачи Учиха (`npc/itachi`), Уно Томонари (`npc/uno_tomonari`)
 - s44.text.021: Итачи Учиха (`npc/itachi`)
 - s44.text.020: Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
@@ -52,4 +53,3 @@
 - s43.text.066: план сюжета, бой
 - s43.text.065: вещь `shiki_fuchi_return_coin`, бой
 - s43.text.064: поправки игрока: 1
-- s43.text.063: вещь `fuchikage_haori`, вещь `fuchikage_office_hiraishin`, план сюжета, бой, поправки игрока: 1
