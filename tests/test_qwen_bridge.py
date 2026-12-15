@@ -31,7 +31,8 @@ class QwenBridgeTests(unittest.TestCase):
     def install(self,r):
         (self.root/b.SIDE).write_text(json.dumps(r),encoding="utf-8")
     def test_prepare_and_publish(self):
-        self.assertIsNone(b.prepare(self.root,"shiki: s44.text.039"))
+        self.assertIsNone(b.prepare(self.root,"shiki: s44.text.034"))  # more than START_LAG behind
+        self.assertIsNotNone(b.prepare(self.root,"shiki: s44.text.039"))
         r=self.receipt()
         self.assertTrue(b.can_publish(self.root,r))
         self.install(r)
