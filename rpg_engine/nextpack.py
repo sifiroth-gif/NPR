@@ -416,15 +416,20 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         from .preflight import RULE as preflight_rule, ADAPTIVE_RULE
         pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else preflight_rule
     attach_narrative(pack, (extra or {}).get("narrative"))
-    if authorial._pair(pack.get("next_id")) >= authorial.NOVEL_START and isinstance(pack.get("preflight"), str):
+    next_turn = authorial._pair(pack.get("next_id"))
+    if next_turn >= authorial.NOVEL_START and isinstance(pack.get("preflight"), str):
         pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.rule_for(pack.get("next_id")))
-    if authorial._pair(pack.get("next_id")) >= authorial.FREE_PROSE_START:
+    if next_turn >= authorial.FREE_PROSE_START:
         from .preflight import LIVE_RULE, LIVE_NARRATIVE_RULE
-        pack["form"] = ("Подхвати живое действие и состояние Шики из scene_context. Разыграй, как "
-                        "чужие слова, движения и дела меняют происходящее. Оба навыка; выбери отрывок до письма "
-                        "и по нему отредактируй всю сцену до записи. Книжный диалог, ясный голос с первой "
-                        "неочевидной реплики, значимые ремарки курсивом. В бою — референс 6 и видимое окно до попадания. "
-                        "Дата · день недели · время, место. Числа механики только в записи. Последняя строка — **Ход Шики.**")
+        writing = (authorial.EMBODIED_FORM if next_turn >= authorial.EMBODIED_START else
+                   "Подхвати живое действие и состояние Шики из scene_context. Разыграй, как "
+                   "чужие слова, движения и дела меняют происходящее. ")
+        pack["form"] = writing + (
+            "Оба навыка. Выбери отрывок до письма и по нему отредактируй всю сцену до записи. "
+            "Книжный диалог. Говорящий ясен с первой неочевидной реплики. Значимые ремарки, включая "
+            "ремарки Шики, вплетай в реплики курсивом: просодия, пауза, мимика и движение по ситуации. "
+            "В бою — референс 6 и видимое окно до попадания. Дата · день недели · время, место. "
+            "Числа механики только в записи. Последняя строка — **Ход Шики.**")
         if "preflight" in pack:
             pack["preflight"] = LIVE_NARRATIVE_RULE if pack.get("narrative") else LIVE_RULE
     pack["source_priority"] = SOURCE_PRIORITY

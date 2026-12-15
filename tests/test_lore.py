@@ -85,6 +85,10 @@ class NextFoldTest(unittest.TestCase):
         self.assertEqual(context["prose"], {"turn": played["id"], "quote": "У двери скрипнула половица."})
         self.assertEqual(context["shiki"]["equipment"], "Мантия надета.")
         self.assertEqual(context["shiki"]["body"], "Плечо ещё болит.")
+        for cue in ("Игрок — воля Шики", "Ведущий — тело и внутренняя жизнь Шики",
+                    "мысли, чувства", "Драматургия", "в авторской прозе",
+                    "ремарки Шики", "просодия", "отредактируй всю сцену"):
+            self.assertIn(cue, pack["form"])
         self.assertNotIn("private_example", context["shiki"])
         self.assertNotIn("исходная заявка", nextpack._body(pack))
         stale = nextpack.write(self.root, state, brief, {}, last_played=dict(played, place="Лазарет"))
