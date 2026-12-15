@@ -14,9 +14,9 @@
 - Кумогакуре, госпиталь · `places/kumogakure-gospital` · 52 ход(ов), s26–s28
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
+- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 50 ход(ов), s09–s44
 - Страна Рек, подземное убежище Шики · `places/strana-rek-podzemnoe-ubezhishche-shiki` · 50 ход(ов), s20–s23
 - Страна Рек, лаборатория Орочимару · `places/strana-rek-laboratoriya-orochimaru` · 49 ход(ов), s23–s24
-- Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 49 ход(ов), s09–s38
 - Кумогакуре, резиденция Райкагэ · `places/kumogakure-rezidentsiya-raykage` · 44 ход(ов), s26–s27
 - Мир живых, Каракура · `places/mir-zhivykh-karakura` · 44 ход(ов), s35–s35
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 42 ход(ов), s08–s39
