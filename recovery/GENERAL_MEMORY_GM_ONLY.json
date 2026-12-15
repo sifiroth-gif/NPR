@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.038",
+  "cursor": "s44.text.039",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -898,6 +898,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s44.text.039:0": {
+      "aliases": [
+        "canon:s44.text.039:0",
+        "s44.text.039, прямая поправка игрока: протектор Футигакурэ носится на плече как часть штатного внешнего облика Шики, сохраняется при снятии церемониальной мантии и шляпы. Подтвержд"
+      ],
+      "facts": [],
+      "id": "canon:s44.text.039:0",
+      "kind": "canon",
+      "label": "s44.text.039, прямая поправка игрока: протектор Футигакурэ носится на плече как часть штатного внешнего облика Шики, сохраняется при снятии церемониальной мантии и шляпы. Подтвержд",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.039"
       ]
     },
     "captain_x": {
@@ -3706,11 +3722,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s44.text.038"
+          "since": "s44.text.038",
+          "turn": "s44.text.039"
         }
       ],
       "sources": [
-        "s44.text.038"
+        "s44.text.039"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -3760,7 +3777,8 @@
     "hayama_keizo": {
       "aliases": [
         "hayama keizo",
-        "Хаяма Кэйдзо"
+        "Хаяма Кэйдзо",
+        "hayama_keizo"
       ],
       "facts": [],
       "id": "hayama_keizo",
@@ -3792,16 +3810,17 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.038",
-          "state": "Оформил пять контрактов, передал приложения, согласует оплату ещё двух и места передач задержанных."
+          "seen": "s44.text.039",
+          "state": "Организует местные передачи и подтверждения исполнения, уточняет оплату частичного спасения и условия медицинского контракта; вызван к телефону."
         },
         {
-          "state": "Оформил пять контрактов, передал приложения, согласует оплату ещё двух и места передач задержанных."
+          "state": "Организует местные передачи и подтверждения исполнения, уточняет оплату частичного спасения и условия медицинского контракта; вызван к телефону."
         }
       ],
       "sources": [
         "recovery/cast/hayama_keizo.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s44.text.039"
       ]
     },
     "hayashi_iii": {
@@ -28678,14 +28697,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.038",
+        "s44.text.039",
         "s44.text.031",
         "s44.text.032",
         "s44.text.033",
         "s44.text.034",
         "s44.text.035",
         "s44.text.036",
-        "s44.text.037"
+        "s44.text.037",
+        "s44.text.038"
       ]
     },
     "place:b3d0d5edc8d26bf2": {
@@ -38851,7 +38871,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.038"
+          "seen": "s44.text.039"
         }
       ],
       "sources": [
@@ -43069,12 +43089,12 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.038",
+      "source": "s44.text.039",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4434
+  "source_turns_indexed": 4435
 }

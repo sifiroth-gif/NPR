@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.039: Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_contract_route_1305_09_13`, поправки игрока: 1
 - s44.text.038: вещь `hayama_contract_route_1305_09_13`
 - s44.text.037: Мугами Карин (`npc/karin`), Хаяма Кэйдзо (`npc/hayama_keizo`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
 - s44.text.036: Хаяма Кэйдзо (`npc/hayama_keizo`), Мугами Карин (`npc/karin`), вещь `hayama_high_contracts_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`
@@ -58,4 +59,3 @@
 - s43.text.082: Госпожа Морита (`npc/fuchi_morita_mother`)
 - s43.text.081: Госпожа Морита (`npc/fuchi_morita_mother`)
 - s43.text.080: Уно Томонари (`npc/uno_tomonari`)
-- s43.text.079: Уно Томонари (`npc/uno_tomonari`)
