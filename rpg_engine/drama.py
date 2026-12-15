@@ -144,8 +144,7 @@ def rhythm(hot):
     if spread >= RHYTHM_SPREAD or max(steps) > RHYTHM_STEP:
         return None
     return (f"Ритм ровный: {RHYTHM_WINDOW} ходов по ≈{round(mean / 100) / 10:g} тыс. знаков и по "
-            f"{int(min(steps))}–{int(max(steps))} мин. Проверь, где меняется ставка. "
-            "Рутину до этой точки сожми. Важному разговору или столкновению дай столько времени, сколько нужно.")
+            f"{int(min(steps))}–{int(max(steps))} мин. Это наблюдение о ритме, не требование менять темп или сокращать сцену.")
 
 
 def _events(hot):
