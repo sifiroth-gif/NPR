@@ -1,30 +1,30 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.016",
-  "anchor": "s45.text.016",
+  "checkpoint": "s45.text.017",
+  "anchor": "s45.text.017",
   "source_hashes": {
+    "s45.text.017": "827c7e3d013c1fe9f174ec62708e810db6f6d9ee007ebe11a58e1a5a1bd5b00f",
     "s45.text.016": "9ac87436c571ee1120a670d9fa264b5c12fe9042a00dce92f86ea5c0e782c036",
-    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
-    "s45.text.013": "f6f8b6c90e61a9b550b635693fe89405fb5cd2bd42ff11c6d166e6bc833343cc",
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
     "s45.text.010": "86b154daa6fdc6501fb5436f534fb716604e392e673bf95d264c7fbafe21728a"
   },
   "ranges": {
+    "s45.text.017": [
+      5596,
+      5887
+    ],
     "s45.text.016": [
       3977,
       4429
-    ],
-    "s45.text.015": [
-      5530,
-      5948
     ],
     "s45.text.008": [
       1020,
       1443
     ],
-    "s45.text.013": [
-      4673,
-      5189
+    "s45.text.015": [
+      5530,
+      5948
     ],
     "s45.text.010": [
       2051,
@@ -32,23 +32,28 @@
     ]
   },
   "selection": {
+    "s45.text.017": "recent",
     "s45.text.016": "recent",
-    "s45.text.015": "recent",
     "s45.text.008": "route",
-    "s45.text.013": "e5",
+    "s45.text.015": "e5",
     "s45.text.010": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.016",
-    "request_sha256": "92a5ae2a78adf31f08ca18e155573a655d03d71384f765c3aee9282258731784",
+    "cursor": "s45.text.017",
+    "request_sha256": "1b6f9dedc9bcda1f36a3c5e15efae0ea6e0f741e8fed20bd7bbb4224b9df74ea",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
+        "kind": "change",
         "source": "s45.text.016",
-        "quote": "Я готова, доктор. Только предупредите меня в самом начале. Как обещали."
+        "quote": "— Я готова, доктор. Только предупредите меня в самом начале. Как обещали."
+      },
+      {
+        "kind": "npc",
+        "source": "s45.text.015",
+        "quote": "— Скажите, пожалуйста, в каком состоянии вы можете оказаться по завершении процедуры. Чего мне ожидать и чем я смогу вам помочь?"
       }
     ]
   }
