@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.020",
+  "cursor": "s45.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7594,17 +7594,17 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.020",
-          "state": "Ведёт послеоперационное наблюдение обоих, считает необходимым отдых Шики перед Тору."
+          "seen": "s45.text.021",
+          "state": "Поддержала Шики при подъёме, измерила АД сидя; предлагает ужин, уточняет характер боли."
         },
         {
-          "state": "Ведёт послеоперационное наблюдение обоих, считает необходимым отдых Шики перед Тору."
+          "state": "Поддержала Шики при подъёме, измерила АД сидя; предлагает ужин, уточняет характер боли."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
         "recovery/HOT.json",
-        "s45.text.020"
+        "s45.text.021"
       ]
     },
     "kisame": {
@@ -13519,11 +13519,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.020",
+        "s45.text.021",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
-        "s45.text.019"
+        "s45.text.019",
+        "s45.text.020"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -39215,14 +39216,13 @@
     "sekiguchi_kento": {
       "aliases": [
         "sekiguchi kento",
-        "Кэнто",
-        "sekiguchi_kento"
+        "Кэнто"
       ],
       "facts": [],
       "id": "sekiguchi_kento",
       "kind": "npc",
       "label": "Кэнто",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0028-09-14T08:08:30",
@@ -39230,13 +39230,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.088"
-        },
-        {
-          "at": "0028-09-14T10:46:00",
-          "excerpt": "и промокнула ей лоб, затем поднесла влажную салфетку к пересохшим губам. *** Около половины одиннадцатого за дверью послышался голос Кэнто. — Кавасэ-сан? Прибывшие за архивом спрашивают, можно ли взять истории. — Пусть оставят копии. Обе. И скажите Тору, что Н",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.018"
         },
         {
           "at": "0028-09-14T13:30:00",
@@ -39251,6 +39244,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.020"
+        },
+        {
+          "at": "0028-09-14T22:27:00",
+          "excerpt": "-сан велела оставить его при ваших вещах. Он положил устройство рядом со стаканом. Мидори подтянула к кушетке стул. — Кэнто оставил вам ужин. Если сможете поесть, я принесу. И ещё хотелось бы знать, сохраняется ли у вас ощущение, что кости продолжают меняться,",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.021"
         }
       ],
       "projections": [
@@ -39261,15 +39261,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_kento.json",
-        "s45.text.020"
+        "recovery/cast/sekiguchi_kento.json"
       ]
     },
     "sekiguchi_nobuhiro": {
       "aliases": [
         "sekiguchi nobuhiro",
-        "Сэкигути Нобухиро",
-        "sekiguchi_nobuhiro"
+        "Сэкигути Нобухиро"
       ],
       "facts": [],
       "id": "sekiguchi_nobuhiro",
@@ -39293,8 +39291,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekiguchi_nobuhiro.json",
-        "s45.text.020"
+        "recovery/cast/sekiguchi_nobuhiro.json"
       ]
     },
     "senior_orderly": {
@@ -39507,31 +39504,25 @@
       "projections": [
         {
           "role": "Пациентка санитарной станции",
-          "seen": "s45.text.020",
-          "state": "Самостоятельно сгибает ноги, справа лучше; проприоцепция улучшилась, слева ошибки; жжение почти исчезло, не ходит. Получила копию истории."
-        },
-        {
-          "role": "Пациентка санитарной станции",
-          "state": "Самостоятельно сгибает ноги, справа лучше; проприоцепция улучшилась, слева ошибки; жжение почти исчезло, не ходит. Получила копию истории."
+          "seen": "s45.text.021",
+          "state": "Рада восстановлению, боится повторной операции для Тору; пока не описывала ему увиденное."
         }
       ],
       "sources": [
         "recovery/cast/shige_patient_nao.json",
-        "recovery/HOT.json",
-        "s45.text.020"
+        "s45.text.021"
       ]
     },
     "shige_patient_toru": {
       "aliases": [
         "shige patient toru",
-        "Тору",
-        "shige_patient_toru"
+        "Тору"
       ],
       "facts": [],
       "id": "shige_patient_toru",
       "kind": "npc",
       "label": "Тору",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0028-09-13T17:02:30",
@@ -39539,13 +39530,6 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.047"
-        },
-        {
-          "at": "0028-09-14T10:46:00",
-          "excerpt": "ю послышался голос Кэнто. — Кавасэ-сан? Прибывшие за архивом спрашивают, можно ли взять истории. — Пусть оставят копии. Обе. И скажите Тору, что Нао в сознании. — Он слышит её. Мидори на мгновение прикрыла глаза. — Побудьте с ним, пожалуйста. Шаги удалились. С",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.018"
         },
         {
           "at": "0028-09-14T13:30:00",
@@ -39560,6 +39544,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.020"
+        },
+        {
+          "at": "0028-09-14T22:27:00",
+          "excerpt": "хали. Странно, правда? Она посмотрела на свои колени. Под одеялом одно из них едва заметно приподнялось. — Только Тору я пока ничего не рассказывала про саму операцию. Не знала, как ему сказать. Сато снял с полки сложенную одежду Шики и вынул из перевязи комму",
+          "source": "archive/session-045-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s45.text.021"
         }
       ],
       "projections": [
@@ -39570,8 +39561,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shige_patient_toru.json",
-        "s45.text.020"
+        "recovery/cast/shige_patient_toru.json"
       ]
     },
     "shikadai_s42": {
@@ -43836,5 +43826,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4506
+  "source_turns_indexed": 4507
 }

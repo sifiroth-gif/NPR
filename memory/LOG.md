@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s45.text.021: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
 - s45.text.020: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`), Тору (`npc/shige_patient_toru`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), линия `shige_archive`
 - s45.text.019: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), линия `shige_archive`, бой
 - s45.text.018: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), бой
@@ -55,4 +56,3 @@
 - s44.text.056: вещь `fuchikage_haori`, вещь `fuchikage_hat`, вещь `fuchikage_office_hiraishin`, вещь `fuchi_operating_summary_1305_09_11`, вещь `fuchi_operating_contract_proposal`, поправки игрока: 1
 - s44.text.055: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
 - s44.text.054: вещь `hayama_contract_route_1305_09_13`, бой, поправки игрока: 1
-- s44.text.053: вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_contracts_1305_09_13`
