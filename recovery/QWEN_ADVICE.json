@@ -1,47 +1,47 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.024",
-  "anchor": "s46.text.026",
+  "checkpoint": "s46.text.026",
+  "anchor": "s46.text.027",
   "source_hashes": {
+    "s46.text.027": "a0ac37f699529ab69b3c3d749cff0562d31ded412c8799eba7f3e3fd77ef1bb0",
     "s46.text.026": "1c8d57ff5e6495a8277bbb720bc4ee1277fe6a5fe882ee656614a768e8ab3e5d",
-    "s46.text.025": "bf2869557727ccd20d3f876e61d0d8699990e58507d6739ba7d6498772a5d4c3",
-    "s24.text.112": "32c887973fa238bfa31c8c9869d71f106aa4a1fa87c8ac5b57f72b03b8b484ac",
     "s46.text.024": "737a1b7187ac6831d31b7be5fa79d154191a710a2fd57f4f2b21d57e10116b03",
-    "s44.text.008": "7a0535f8a65f8c98dc749c1ff7e0167734c17db8176e0704a54f98deeb715b86"
+    "s46.text.025": "bf2869557727ccd20d3f876e61d0d8699990e58507d6739ba7d6498772a5d4c3",
+    "s46.text.023": "766ac46724f604b455b06caa6f4003dcb3a481a2ea445ac36a5389582e3dea79"
   },
   "ranges": {
+    "s46.text.027": [
+      797,
+      1257
+    ],
     "s46.text.026": [
       619,
       1154
-    ],
-    "s46.text.025": [
-      780,
-      1224
-    ],
-    "s24.text.112": [
-      995,
-      1423
     ],
     "s46.text.024": [
       0,
       510
     ],
-    "s44.text.008": [
-      2200,
-      2719
+    "s46.text.025": [
+      979,
+      1463
+    ],
+    "s46.text.023": [
+      1091,
+      1339
     ]
   },
   "selection": {
+    "s46.text.027": "recent",
     "s46.text.026": "recent",
-    "s46.text.025": "recent",
-    "s24.text.112": "route",
     "s46.text.024": "e5",
-    "s44.text.008": "e5"
+    "s46.text.025": "e5",
+    "s46.text.023": "recent_or_route"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.026",
-    "request_sha256": "68e645367e6c1a02ea67bea0b6c624353ac55e521bd3ce4c49b412945d920a90",
+    "cursor": "s46.text.027",
+    "request_sha256": "f87d31dcaabc5bbe1ca46d911ee76649d236342c56c402ae4bf82297872c0f8e",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
@@ -51,14 +51,14 @@
         "quote": "— Я завтра участвую в гонках! — *Рику выпустил отца и заговорил быстрее, возбуждённо жестикулируя.* — Ты же придёшь смотреть?"
       },
       {
-        "kind": "npc",
-        "source": "s46.text.025",
-        "quote": "— А Юи, представляешь, уже пытается его наставлять. — *Карин засмеялась, не оборачиваясь.* — Говорит ему, что главное — не дёргаться перед стартом."
-      },
-      {
         "kind": "change",
         "source": "s46.text.024",
-        "quote": "— Четыре, — *Карин кивнула, разглядывая свою чашку.* — Я их тоже считала."
+        "quote": "— Не готов обещать. После завтрака буду говорить с распорядителем. И не два дня — четыре."
+      },
+      {
+        "kind": "npc",
+        "source": "s46.text.025",
+        "quote": "— У тебя сегодня до вечера работа?"
       }
     ]
   }
