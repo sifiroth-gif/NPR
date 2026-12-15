@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s45.text.036",
+  "cursor": "s45.text.037",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7623,17 +7623,13 @@
       ],
       "projections": [
         {
-          "seen": "s45.text.036",
-          "state": "Наблюдала Шики, перевела пациентов в соседнюю палату, передала связь с Карин."
-        },
-        {
-          "state": "Наблюдала Шики, перевела пациентов в соседнюю палату, передала связь с Карин."
+          "seen": "s45.text.037",
+          "state": "Не успела удержать Шики от переноса, осталась на станции с пациентами."
         }
       ],
       "sources": [
         "recovery/cast/kirigakure_med_kawase_midori.json",
-        "recovery/HOT.json",
-        "s45.text.036"
+        "s45.text.037"
       ]
     },
     "kisame": {
@@ -10791,12 +10787,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.098",
-          "state": "Покинул арену, направился к семье."
+          "seen": "s45.text.037",
+          "state": "В сознании в госпитале после спасения, увидел состояние Шики, спрашивает о сигнале."
+        },
+        {
+          "state": "В сознании в госпитале после спасения, увидел состояние Шики, спрашивает о сигнале."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s45.text.037"
       ]
     },
     "neji": {
@@ -13185,6 +13186,25 @@
         "s23.text.177"
       ]
     },
+    "place:10cdf4ab78942a00": {
+      "aliases": [
+        "place:10cdf4ab78942a00",
+        "Конохагакуре, госпиталь, палата Наруто",
+        "Конохагакуре",
+        "госпиталь",
+        "палата Наруто"
+      ],
+      "facts": [],
+      "id": "place:10cdf4ab78942a00",
+      "kind": "place",
+      "label": "Конохагакуре, госпиталь, палата Наруто",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s45.text.037"
+      ]
+    },
     "place:11014cbdb7475554": {
       "aliases": [
         "place:11014cbdb7475554",
@@ -13548,7 +13568,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s45.text.036",
         "s45.text.016",
         "s45.text.017",
         "s45.text.018",
@@ -13568,7 +13587,8 @@
         "s45.text.032",
         "s45.text.033",
         "s45.text.034",
-        "s45.text.035"
+        "s45.text.035",
+        "s45.text.036"
       ]
     },
     "place:14b60d61af5767ba": {
@@ -38809,12 +38829,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.098",
-          "state": "Приняла монету, намерена попросить одежду для Каваки."
+          "seen": "s45.text.037",
+          "state": "У кровати Шики, поддержала и начала медицинскую оценку."
+        },
+        {
+          "state": "У кровати Шики, поддержала и начала медицинскую оценку."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json"
+        "recovery/cast/sakura.json",
+        "recovery/HOT.json",
+        "s45.text.037"
       ]
     },
     "sarada": {
@@ -38981,12 +39006,17 @@
       ],
       "projections": [
         {
-          "seen": "s43.text.021",
-          "state": "Назвал Риннешаринган рабочим названием своего нового глаза, предложил позднее обследование с Сакурой; направился к Наруто."
+          "seen": "s45.text.037",
+          "state": "Помог уложить Шики, отвечает Карин по коммуникатору."
+        },
+        {
+          "state": "Помог уложить Шики, отвечает Карин по коммуникатору."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s45.text.037"
       ]
     },
     "sayu": {
@@ -39536,8 +39566,7 @@
     "shige_patient_nao": {
       "aliases": [
         "shige patient nao",
-        "Нао",
-        "shige_patient_nao"
+        "Нао"
       ],
       "facts": [],
       "id": "shige_patient_nao",
@@ -39553,15 +39582,13 @@
         }
       ],
       "sources": [
-        "recovery/cast/shige_patient_nao.json",
-        "s45.text.036"
+        "recovery/cast/shige_patient_nao.json"
       ]
     },
     "shige_patient_toru": {
       "aliases": [
         "shige patient toru",
-        "Тору",
-        "shige_patient_toru"
+        "Тору"
       ],
       "facts": [],
       "id": "shige_patient_toru",
@@ -39606,8 +39633,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shige_patient_toru.json",
-        "s45.text.036"
+        "recovery/cast/shige_patient_toru.json"
       ]
     },
     "shikadai_s42": {
@@ -40007,7 +40033,8 @@
         }
       ],
       "sources": [
-        "s43.text.097"
+        "s43.text.097",
+        "s45.text.037"
       ]
     },
     "shiki_internal_diagnostics_s35": {
@@ -43879,5 +43906,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4522
+  "source_turns_indexed": 4523
 }
