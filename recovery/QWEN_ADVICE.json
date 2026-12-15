@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s45.text.023",
-  "anchor": "s45.text.023",
+  "checkpoint": "s45.text.024",
+  "anchor": "s45.text.024",
   "source_hashes": {
+    "s45.text.024": "27298eb3ba7b8e9e862de77a6bb7ebdbbd73e8d135de037eea2991e51ad090d4",
     "s45.text.023": "c7dac15d31c9795855467c78fcd5af0d858be4c65bbae32481f9bf97df4932eb",
-    "s45.text.022": "299a6e1363cfc2afe6f93188b5c43896f8d365f7893101ccd737f7dedc488ab6",
     "s45.text.008": "44f2f674da5e139335bcde628bb8aeca533f1fd2fccc35a1d2536aaf6e0a3128",
-    "s45.text.020": "6f751022fc6b2cc660c3e576b7e1130313f6fbda7baa5cea90bf7daaaeb35992",
-    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952"
+    "s45.text.015": "30bbab534f54a68e57af0f739eaba9c57a6b90797e0cc358d58abfa458e65952",
+    "s45.text.022": "299a6e1363cfc2afe6f93188b5c43896f8d365f7893101ccd737f7dedc488ab6"
   },
   "ranges": {
-    "s45.text.023": [
-      2416,
-      2946
+    "s45.text.024": [
+      2760,
+      3270
     ],
-    "s45.text.022": [
-      1818,
-      2340
+    "s45.text.023": [
+      2111,
+      2567
     ],
     "s45.text.008": [
       400,
       842
     ],
-    "s45.text.020": [
-      5054,
-      5601
-    ],
     "s45.text.015": [
       1368,
       1922
+    ],
+    "s45.text.022": [
+      1818,
+      2340
     ]
   },
   "selection": {
+    "s45.text.024": "recent",
     "s45.text.023": "recent",
-    "s45.text.022": "recent",
     "s45.text.008": "route",
-    "s45.text.020": "e5",
-    "s45.text.015": "e5"
+    "s45.text.015": "e5",
+    "s45.text.022": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s45.text.023",
-    "request_sha256": "ce1188da5500b0a4da586393b3c53e3cfc0a6eb963cd375e9a26034737f94eef",
+    "cursor": "s45.text.024",
+    "request_sha256": "3dd74514de830011568a377ed9e8aac082276527442baa64793193bee2c2f542",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s45.text.023",
-        "quote": "Если тебе требуется помощь с этими больными, скажи. Контракт закрыт. Дальнейшее лечение — наша ответственность тоже."
+        "kind": "followup",
+        "source": "s45.text.024",
+        "quote": "Я лучше не стану называть тебе число, пока не выясним, не относятся ли некоторые из них к уже найденным людям."
+      },
+      {
+        "kind": "npc",
+        "source": "s45.text.022",
+        "quote": "Простите. Просто Тору хороший человек. Очень хороший."
       }
     ]
   }
