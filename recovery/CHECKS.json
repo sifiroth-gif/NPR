@@ -1,7 +1,9 @@
 {
  "schema": "npr-checks/1",
  "cursor": "s46.text.022",
- "fold_errors": [],
+ "fold_errors": [
+  "recovery/TURN.json: d.cognition.karin.domain: invalid value"
+ ],
  "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
