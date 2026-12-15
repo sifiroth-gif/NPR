@@ -2771,48 +2771,6 @@
         "s44.text.079"
       ]
     },
-    "fuchi_crossing_bounty_claim": {
-      "aliases": [
-        "fuchi crossing bounty claim",
-        "Оформление наград за двух опознанных преступников"
-      ],
-      "facts": [],
-      "id": "fuchi_crossing_bounty_claim",
-      "kind": "item",
-      "label": "Оформление наград за двух опознанных преступников",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Распорядитель резиденции",
-          "since": "s44.text.030"
-        }
-      ],
-      "sources": [
-        "s44.text.030"
-      ]
-    },
-    "fuchi_death_benefit_draft": {
-      "aliases": [
-        "fuchi death benefit draft",
-        "Проект положения о посмертной выплате"
-      ],
-      "facts": [],
-      "id": "fuchi_death_benefit_draft",
-      "kind": "item",
-      "label": "Проект положения о посмертной выплате",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Распорядитель резиденции",
-          "since": "s44.text.030"
-        }
-      ],
-      "sources": [
-        "s44.text.030"
-      ]
-    },
     "fuchi_earth_hostages_receipt_1305_09_13": {
       "aliases": [
         "fuchi earth hostages receipt 1305 09 13",
@@ -9747,27 +9705,6 @@
         "recovery/cast/mayuri.json"
       ]
     },
-    "md091_balance_1305_09_13": {
-      "aliases": [
-        "md091 balance 1305 09 13",
-        "Сверка МД-091 от 13.09.1305"
-      ],
-      "facts": [],
-      "id": "md091_balance_1305_09_13",
-      "kind": "item",
-      "label": "Сверка МД-091 от 13.09.1305",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Хаяма Кэйдзо",
-          "since": "s44.text.032"
-        }
-      ],
-      "sources": [
-        "s44.text.032"
-      ]
-    },
     "medical_panel_operator": {
       "aliases": [
         "medical panel operator",
@@ -10455,27 +10392,6 @@
       ],
       "sources": [
         "recovery/cast/morioka_hideaki.json"
-      ]
-    },
-    "morita_personal_effects": {
-      "aliases": [
-        "morita personal effects",
-        "Свёрток личных вещей Мориты Дзюна"
-      ],
-      "facts": [],
-      "id": "morita_personal_effects",
-      "kind": "item",
-      "label": "Свёрток личных вещей Мориты Дзюна",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "itachi",
-          "since": "s43.text.100"
-        }
-      ],
-      "sources": [
-        "s43.text.100"
       ]
     },
     "mu": {
@@ -39624,8 +39540,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/cast/shiki.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -43599,13 +43514,6 @@
       "type": "held_by"
     },
     {
-      "from": "morita_personal_effects",
-      "source": "s43.text.100",
-      "status": "projected",
-      "to": "itachi",
-      "type": "held_by"
-    },
-    {
       "from": "fuchi_operating_summary_1305_09_11",
       "source": "s44.text.056",
       "status": "projected",
@@ -43613,31 +43521,10 @@
       "type": "held_by"
     },
     {
-      "from": "fuchi_death_benefit_draft",
-      "source": "s44.text.030",
-      "status": "projected",
-      "to": "Распорядитель резиденции",
-      "type": "held_by"
-    },
-    {
-      "from": "fuchi_crossing_bounty_claim",
-      "source": "s44.text.030",
-      "status": "projected",
-      "to": "Распорядитель резиденции",
-      "type": "held_by"
-    },
-    {
       "from": "fuchi_operating_contract_proposal",
       "source": "s44.text.056",
       "status": "projected",
       "to": "Распорядитель резиденции",
-      "type": "held_by"
-    },
-    {
-      "from": "md091_balance_1305_09_13",
-      "source": "s44.text.032",
-      "status": "projected",
-      "to": "Хаяма Кэйдзо",
       "type": "held_by"
     },
     {
