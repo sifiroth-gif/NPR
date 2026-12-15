@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.082",
+  "cursor": "s44.text.083",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2855,6 +2855,27 @@
         "s44.text.041"
       ]
     },
+    "fuchi_izumiya_receipt": {
+      "aliases": [
+        "fuchi izumiya receipt",
+        "Акт приёма Идзумии Сэйго"
+      ],
+      "facts": [],
+      "id": "fuchi_izumiya_receipt",
+      "kind": "item",
+      "label": "Акт приёма Идзумии Сэйго",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s44.text.083"
+        }
+      ],
+      "sources": [
+        "s44.text.083"
+      ]
+    },
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
@@ -3869,11 +3890,11 @@
         {
           "holder": "shiki",
           "since": "s44.text.038",
-          "turn": "s44.text.079"
+          "turn": "s44.text.083"
         }
       ],
       "sources": [
-        "s44.text.079"
+        "s44.text.083"
       ]
     },
     "hayama_high_contracts_1305_09_13": {
@@ -5659,7 +5680,8 @@
     "izumiya_seigo": {
       "aliases": [
         "izumiya seigo",
-        "Идзумия Сэйго"
+        "Идзумия Сэйго",
+        "izumiya_seigo"
       ],
       "facts": [],
       "id": "izumiya_seigo",
@@ -5692,18 +5714,18 @@
       "projections": [
         {
           "role": "Бывший тюнин Кири, разыскиваемый по контракту",
-          "seen": "s44.text.082",
-          "state": "Ждёт окончания ремонта катера, заметил Шики; клинок в ножнах."
+          "seen": "s44.text.083",
+          "state": "Жив, пришёл в сознание после обезвреживания, передан под охрану Кири."
         },
         {
           "role": "Бывший тюнин Кири, разыскиваемый по контракту",
-          "state": "Ждёт окончания ремонта катера, заметил Шики; клинок в ножнах."
+          "state": "Жив, пришёл в сознание после обезвреживания, передан под охрану Кири."
         }
       ],
       "sources": [
         "recovery/cast/izumiya_seigo.json",
         "recovery/HOT.json",
-        "s44.text.082"
+        "s44.text.083"
       ]
     },
     "izumo": {
@@ -18471,6 +18493,24 @@
       "projections": [],
       "sources": [
         "s06.text.034"
+      ]
+    },
+    "place:4812e39848bf75d6": {
+      "aliases": [
+        "place:4812e39848bf75d6",
+        "Киригакурэ, пропускной пункт",
+        "Киригакурэ",
+        "пропускной пункт"
+      ],
+      "facts": [],
+      "id": "place:4812e39848bf75d6",
+      "kind": "place",
+      "label": "Киригакурэ, пропускной пункт",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.083"
       ]
     },
     "place:484ebd78c2f47a8b": {
@@ -39372,7 +39412,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.082"
+          "seen": "s44.text.083"
         }
       ],
       "sources": [
@@ -40549,27 +40589,6 @@
       ],
       "sources": [
         "recovery/cast/sota.json"
-      ]
-    },
-    "sota_ward_hiraishin_mark": {
-      "aliases": [
-        "sota ward hiraishin mark",
-        "Физическая метка Хирайшина в палате Соты"
-      ],
-      "facts": [],
-      "id": "sota_ward_hiraishin_mark",
-      "kind": "item",
-      "label": "Физическая метка Хирайшина в палате Соты",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "shiki",
-          "since": "s28.text.078"
-        }
-      ],
-      "sources": [
-        "s28.text.078"
       ]
     },
     "sotrudnik_snabzheniya": {
@@ -43127,13 +43146,6 @@
   },
   "links": [
     {
-      "from": "sota_ward_hiraishin_mark",
-      "source": "s28.text.078",
-      "status": "projected",
-      "to": "shiki",
-      "type": "held_by"
-    },
-    {
       "from": "shiki_old_communicator_s28",
       "source": "s28.text.120",
       "status": "projected",
@@ -43471,7 +43483,7 @@
     },
     {
       "from": "hayama_contract_route_1305_09_13",
-      "source": "s44.text.079",
+      "source": "s44.text.083",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43545,8 +43557,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "fuchi_izumiya_receipt",
+      "source": "s44.text.083",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4477
+  "source_turns_indexed": 4478
 }

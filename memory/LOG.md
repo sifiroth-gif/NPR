@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.083: Идзумия Сэйго (`npc/izumiya_seigo`), вещь `fuchi_izumiya_receipt`, вещь `hayama_contract_route_1305_09_13`, бой
 - s44.text.082: Идзумия Сэйго (`npc/izumiya_seigo`)
 - s44.text.081: Накамура Михо (`npc/aoki_doctor_miho`)
 - s44.text.080: Накамура Михо (`npc/aoki_doctor_miho`)
@@ -48,4 +49,3 @@
 - s44.text.026: Итачи Учиха (`npc/itachi`)
 - s44.text.025: Итачи Учиха (`npc/itachi`)
 - s44.text.024: Итачи Учиха (`npc/itachi`), Уно Томонари (`npc/uno_tomonari`), Госпожа Морита (`npc/fuchi_morita_mother`)
-- s44.text.023: Уно Томонари (`npc/uno_tomonari`), Госпожа Морита (`npc/fuchi_morita_mother`)
