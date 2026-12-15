@@ -1,7 +1,14 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s44.text.063",
+ "cursor": "s44.text.065",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s44.text.065",
+   "kind": "review",
+   "text": "kurotsuchi: offscreen knows+ requires knowledge_events with source/channel",
+   "since": "s44.text.064"
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }

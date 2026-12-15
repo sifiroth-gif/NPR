@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s44.text.065: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
+- s44.text.064: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Куроцучи (`npc/kurotsuchi`)
 - s44.text.059: поправки игрока: 1
 - s44.text.057: Хаяма Кэйдзо (`npc/hayama_keizo`)
 - s44.text.056: вещь `fuchikage_haori`, вещь `fuchikage_hat`, вещь `fuchikage_office_hiraishin`, вещь `fuchi_operating_summary_1305_09_11`, вещь `fuchi_operating_contract_proposal`, поправки игрока: 1
@@ -47,5 +49,3 @@
 - s44.text.008: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s44.text.007: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s44.text.006: Мугами Карин (`npc/karin`)
-- s44.text.005: Мугами Карин (`npc/karin`)
-- s44.text.004: Мугами Карин (`npc/karin`)

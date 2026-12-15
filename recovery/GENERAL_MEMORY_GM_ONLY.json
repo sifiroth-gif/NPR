@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.063",
+  "cursor": "s44.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3328,6 +3328,35 @@
         "recovery/cast/gin.json"
       ]
     },
+    "glassmaker_ishida": {
+      "aliases": [
+        "glassmaker ishida",
+        "Исида Гэнъити (Стекольщик)",
+        "glassmaker_ishida"
+      ],
+      "facts": [],
+      "id": "glassmaker_ishida",
+      "kind": "npc",
+      "label": "Исида Гэнъити (Стекольщик)",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
+          "seen": "s44.text.065",
+          "state": "Повторил Цучикагэ показания и признания; ещё не решил вопрос сдачи."
+        },
+        {
+          "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
+          "state": "Повторил Цучикагэ показания и признания; ещё не решил вопрос сдачи."
+        }
+      ],
+      "sources": [
+        "recovery/cast/glassmaker_ishida.json",
+        "recovery/HOT.json",
+        "s44.text.065"
+      ]
+    },
     "grass_roads_patrol_senior": {
       "aliases": [
         "grass roads patrol senior",
@@ -5588,7 +5617,7 @@
       "id": "jiro_caravan_guard",
       "kind": "npc",
       "label": "Дзиро",
-      "mention_count": 18,
+      "mention_count": 19,
       "mentions": [
         {
           "at": "0006-09-27T17:19:00",
@@ -5596,13 +5625,6 @@
           "source": "archive/session-003-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s03.text.105"
-        },
-        {
-          "at": "0028-09-13T18:05:00",
-          "excerpt": "протектор, а усмешка на лице незнакомца. Он слегка втянул щёки, прикусив их изнутри. — Сколько за меня дают? Дзиро повернулся к нему. — Да какая разница! — Помолчи. Из штольни донёсся голос одного из караульных. Ему ответил старший рабочий. Несколько секунд он",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.061"
         },
         {
           "at": "0028-09-13T18:06:20",
@@ -5617,6 +5639,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.063"
+        },
+        {
+          "at": "0028-09-13T18:17:00",
+          "excerpt": "По чьему распоряжению? — По моему. — Хорошо. Теперь о пропавших шиноби. Исида потёр подбородок. Взглянул на Дзиро, но тот стоял, уставившись в пол. — В первом отряде одного убили в бою. Остальные ушли. Второму я обрушил проход. Рассчитывал, что они выйдут чере",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.065"
         }
       ],
       "projections": [
@@ -7881,7 +7910,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 47,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -7891,37 +7920,38 @@
           "turn": "s30.text.013"
         },
         {
-          "at": "0028-04-21T16:36:00",
-          "excerpt": "ться такими сведениями быстрее, чем обычно. Сегодня они появились в Листе. Завтра могут появиться в Облаке. **Куроцучи:** — И мне бы хотелось знать об этом до того, как один из них окажется у меня в кабинете. Шикамару вернулся к ним. На экране его телефона ост",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.012"
-        },
-        {
-          "at": "0028-08-19T15:20:00",
-          "excerpt": "езиденции вышел Наруто. Белая мантия Хокагэ на ветру вздулась за его спиной. Рядом шли Гаара и Даруи; чуть поодаль Куроцучи о чём-то спорила с Тёдзюро, который держал в руках небольшую деревянную коробочку. — А вот и наш виновник торжества! — *обрадовался Нару",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.023"
-        },
-        {
           "at": "0028-09-13T12:36:00",
           "excerpt": "сентября 1305 года · 11:50–12:36** *Страна Рек — Страна Ветра.* Шики связался с канцеляриями Гаары, Куроцучи и Тёдзюро, предупредив о предстоящей работе на территории их стран. Сведения о медицинском контракте Хаяма передал представителю властей Страны Горячих",
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.040"
+        },
+        {
+          "at": "0028-09-13T18:12:30",
+          "excerpt": "достал коммуникатор и связался с канцелярией Цучикагэ. Через некоторое время в динамике раздался голос Куроцучи: — Шики? Мне доложили о двух твоих заказах. Что-нибудь случилось? — Госпожа Цучикагэ, я тут у… Слушай, Стекольщик, а у тебя имя-то есть? — *спросил ",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.064"
+        },
+        {
+          "at": "0028-09-13T18:17:00",
+          "excerpt": "е не даёт вам права удерживать человека в шахте. Счетовод при этих словах придвинул книгу ближе к Шики. — Шики, — голос Куроцучи стал тише, — можешь сначала удостовериться, что пленник жив? По остальному я распоряжусь поднять материалы трудового спора. Если Ис",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.065"
         }
       ],
       "projections": [
         {
           "role": "Четвёртая Цучикагэ, глава Ивагакуре",
-          "seen": "s43.text.023",
+          "seen": "s44.text.065",
           "state": "Вышла на площадку и отрезала боковой отход нападающих.",
           "voice": "Прямая, деловая, резкая при несогласии."
         }
       ],
       "sources": [
-        "recovery/cast/kurotsuchi.json"
+        "recovery/cast/kurotsuchi.json",
+        "s44.text.065"
       ]
     },
     "kusa_border_officer": {
@@ -15679,11 +15709,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s44.text.063",
+        "s44.text.065",
         "s44.text.059",
         "s44.text.060",
         "s44.text.061",
-        "s44.text.062"
+        "s44.text.062",
+        "s44.text.063",
+        "s44.text.064"
       ]
     },
     "place:2bd1d11afe572db0": {
@@ -39007,7 +39039,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.063"
+          "seen": "s44.text.065"
         }
       ],
       "sources": [
@@ -43246,5 +43278,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4458
+  "source_turns_indexed": 4460
 }
