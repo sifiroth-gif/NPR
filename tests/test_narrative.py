@@ -120,6 +120,41 @@ const final = runtime.submit(locked, draft, report, gate);
 const lagged = runtime.project(packet, [{turn:final,sha:'a'.repeat(40)}]);
 assert.equal(lagged.cursor, final.id);
 assert.equal(lagged.narrative, undefined);
+assert.equal(runtime.pace('Дальше.', 0, 's44.text.027').skip, true);
+assert.equal(runtime.pace('Дальше.', 0, 's46.text.011').skip, false);
+assert.equal(runtime.pace('Перемотай до утра.', 0, 's46.text.011').skip, true);
+
+const modern = JSON.parse(JSON.stringify(packet));
+modern.cursor = modern.lag.recorded_turn = 's46.text.010';
+modern.next_id = 's46.text.011';
+const modernPlan = {...plan, after: modern.cursor, events: plan.events.map(row =>
+  row.terminal ? {...row, at:'0023-04-04T20:00:00'} : row)};
+const modernContent = JSON.stringify(modernPlan);
+modern.narrative.source.digest = runtime.digest(modernContent);
+modern.narrative.after = modern.cursor;
+const modernOpened = runtime.open(modern.narrative, {content:modernContent, sha:source.blob});
+const window = {id:modern.next_id, perception:'Он увидел взмах.', position:'На пристани.',
+  window:'Шики успевает отступить.', attacks:[{key:'a',by:'ferryman',skill:'weapons',
+    threat:'Весло летит к плечу.',risk:'Ушиб.'}]};
+const begun = {...skip, id:modern.next_id, review:{predecessor:modern.cursor},
+  d:{...skip.d, fight:{reaction:{open:window}}}};
+const lockedBegun = runtime.lock(modernOpened, modern, begun, decision);
+const begunTurn = runtime.submit(lockedBegun, draft, null, gate);
+const notes = {id:'s46.text.012',at:end,kind:'ooc',review:{predecessor:begunTurn.id}};
+const awaiting = runtime.project(modern, [{turn:begunTurn,sha:'1'.repeat(40)},
+  {turn:notes,sha:'2'.repeat(40)}]);
+assert.deepEqual(awaiting.reaction_window, window);
+const answer = {...begun,id:awaiting.next_id,review:{predecessor:awaiting.cursor},d:skip.d};
+const answerDecision = {...decision, disclosures:[]};
+assert.throws(() => runtime.submit(runtime.lock(modernOpened, awaiting, answer, answerDecision),
+  {gm}, null, gate), /сохранённое окно/);
+const resolved = {...answer,d:{...answer.d,fight:{reaction:{resolve:{
+  id:window.id, mode:'response', action:'Отступает.',
+  cancelled:[{attack:'a',reason:'Весло выпало.',evidence:'Весло выпало.'}]
+}}}}};
+const resolvedTurn = runtime.submit(runtime.lock(modernOpened, awaiting, resolved, answerDecision),
+  {gm:'Весло выпало.'}, null, gate);
+assert.equal(runtime.project(awaiting, [{turn:resolvedTurn,sha:'3'.repeat(40)}]).reaction_window, undefined);
 console.log(JSON.stringify(final));
 """
         draft = turn()

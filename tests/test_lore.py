@@ -67,6 +67,29 @@ class NextFoldTest(unittest.TestCase):
     setUp, tearDown = test_hot.HotFilesTest.setUp, test_hot.HotFilesTest.tearDown
     git, commit, put = test_hot.HotFilesTest.git, test_hot.HotFilesTest.commit, test_hot.HotFilesTest.put
 
+    def test_next_carries_only_matching_played_prose_and_shiki_snapshot(self):
+        state = test_hot.base()
+        state["session"] = 46
+        state["cursor"].update(id="s46.text.012", seq=12)
+        played = turn(11, state["cursor"]["at"], id="s46.text.011",
+                      place=state["cursor"]["place"], player="исходная заявка",
+                      gm="Вне игры. Уточнение.\n\n**16 сентября 1305 года · 09:00**\n\n*Кабинет.*\n\n"
+                         "У двери скрипнула половица.\n\n**Ход Шики.**")
+        # A later out-of-game turn advanced the cursor, but not the scene.
+        state["scene"]["as_of"] = played["id"]
+        state["shiki"] = {"body": "Плечо ещё болит.", "equipment": "Мантия надета.",
+                          "private_example": "не включать в видимую сцену"}
+        brief = {"cursor": state["cursor"]}
+        pack = nextpack.write(self.root, state, brief, {}, last_played=played)
+        context = pack["scene_context"]
+        self.assertEqual(context["prose"], {"turn": played["id"], "quote": "У двери скрипнула половица."})
+        self.assertEqual(context["shiki"]["equipment"], "Мантия надета.")
+        self.assertEqual(context["shiki"]["body"], "Плечо ещё болит.")
+        self.assertNotIn("private_example", context["shiki"])
+        self.assertNotIn("исходная заявка", nextpack._body(pack))
+        stale = nextpack.write(self.root, state, brief, {}, last_played=dict(played, place="Лазарет"))
+        self.assertNotIn("prose", stale["scene_context"])
+
     def test_fold_writes_small_next_pack_with_checks_and_sha(self):
         self.put(turn(45, "0006-10-01T07:14:00", review={"predecessor": "s04.text.044", "sources": ["x"]},
                       read=["npc/nori"], d={"scene": {"situation": "x" * 1000}}))

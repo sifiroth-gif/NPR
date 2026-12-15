@@ -2,6 +2,7 @@
 Historical turns retain historical validation. No world/character facts change.
 """
 import re
+from pathlib import Path
 
 START = (38, 59)
 CURSOR = (38, 58)
@@ -112,3 +113,46 @@ def enabled(ident):
 
 def active_cursor(hot):
     return _pair((hot.get("cursor") or {}).get("id")) >= CURSOR
+
+
+SKILL_DIR = Path(__file__).resolve().parents[1] / "skills/dark-literary-gm"
+SCENE_PROSE_CHARS = 1400
+SHIKI_SCENE_FIELDS = ("body", "equipment")
+
+
+def scene_prose(turn):
+    """A verbatim tail of the published scene, without player or arbiter data."""
+    ident, gm = turn.get("id"), turn.get("gm")
+    if not ident or not isinstance(gm, str) or turn.get("kind") in ("ooc", "technical", "void"):
+        return None
+    prose = gm.strip().removesuffix("**Ход Шики.**").rstrip()
+    heading = re.search(r"(?m)^(?:\*\*[^\n]*\d{4} года[^\n]*\*\*|<caption>[^\n]+</caption>)"
+                        r"\n\s*\*[^\n]+\*\n", prose)
+    if heading:
+        prose = prose[heading.end():].lstrip()
+    prose = prose.rsplit("\n\n***\n\n", 1)[-1]
+    if len(prose) > SCENE_PROSE_CHARS:
+        start = prose.find("\n\n", len(prose) - SCENE_PROSE_CHARS)
+        prose = prose[start + 2:] if start != -1 else prose[-SCENE_PROSE_CHARS:]
+    return {"turn": ident, "quote": prose} if prose else None
+
+
+def reference_material(pack, *, combat=False):
+    """Select an excerpt by the situation before sending any model request."""
+    scene = pack.get("scene_context") or {}
+    routes = ((pack.get("capabilities") or {}).get("scene_hint") or {}).get("routes") or []
+    if combat or pack.get("reaction_window") or (pack.get("fight") or {}).get("active"):
+        classic, sample = "L2", "combat-player-reference.md"
+    elif "medical" in routes:
+        classic, sample = "L4", "embodied-drama-reference.md"
+    elif re.search(r"\b(?:на связи|по связи|в трубке|коммуникатор)\b",
+                   str(scene.get("positions") or ""), re.I):
+        classic, sample = "L1", "ward19-player-reference.md"
+    else:
+        classic, sample = "L1", "arkham-player-reference.md"
+    root = SKILL_DIR / "references"
+    library = (root / "horror-masters.md").read_text(encoding="utf-8")
+    excerpt = re.search(rf"(?ms)^## {classic} — .*?(?=^## |\Z)", library)
+    if excerpt is None:
+        raise ValueError(f"literary reference {classic} unavailable")
+    return excerpt.group().strip(), (root / sample).read_text(encoding="utf-8")

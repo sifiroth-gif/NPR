@@ -1794,7 +1794,7 @@ def fold(state_dir):
                         secret_bytes=len(texts[1].encode("utf-8")))
     nextpack.write(state_dir, hot, brief, _checks_payload(hot), _always_present(state_dir), happened=happened,
                    echoed=echoed, near=near, recall=recall_request.view(state_dir, hot), news=news_item,
-                   extra=extra)
+                   extra=extra, last_played=latest)
     if news.modern(hot):
         # NEXT generation updates the private obligation ledger. Persist it
         # in the same fold; no separate game write or second world advance.

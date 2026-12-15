@@ -118,6 +118,28 @@ class LagProjectionTest(unittest.TestCase):
         self.assertEqual(result["capabilities"]["items"], pack["capabilities"]["items"])
         self.assertIn("scene_hint", pack["capabilities"])
 
+    def test_scene_continuation_follows_confirmed_prose_and_body_changes(self):
+        state = base()
+        state["session"] = 46
+        state["cursor"].update(id="s46.text.010", seq=10)
+        pack = self.packet(state)
+        pack["scene_context"] = {"as_of": pack["cursor"],
+                                 "shiki": {"body": "Ещё не встал.", "equipment": "Куртка надета."}}
+        pack["gemma_draft"] = {"draft": "Предыдущий прогноз"}
+        t = turn(11, state["cursor"]["at"], id="s46.text.011", player="Дальше.",
+                 gm="Шики опустил ноги на пол.\n\n**Ход Шики.**",
+                 review={"predecessor": pack["cursor"]},
+                 coverage={"mode": "semantic-v1", "units": [],
+                           "review": {"faithful": True, "no_new_choices": True, "reason": "Продолжение."}},
+                 d={"scene": {"positions": "У кровати."}, "shiki": {"body": "Сидит, опираясь на локоть."}})
+        result = overlay.project(pack, [{"turn": t, "sha": "confirmed"}])
+        self.assertTrue(result["lag_status"]["write_allowed"])
+        scene = result["scene_context"]
+        self.assertEqual(scene["prose"], {"turn": t["id"], "quote": "Шики опустил ноги на пол."})
+        self.assertEqual(scene["shiki"]["body"], "Сидит, опираясь на локоть.")
+        self.assertEqual(scene["shiki"]["equipment"], "Куртка надета.")
+        self.assertNotIn("gemma_draft", result)
+
     def test_pending_directive_revoke_projects_once_without_stale_rule(self):
         from rpg_engine import directives
         pack = self.packet(base())

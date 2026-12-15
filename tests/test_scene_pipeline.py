@@ -41,6 +41,30 @@ def bridge(mode, bundle, draft=None, editorial=None):
 
 
 class ScenePipelineTest(unittest.TestCase):
+    def test_live_writer_gets_combat_reference_without_editorial_receipt(self):
+        bundle = fixture()
+        bundle["turn"]["id"] = "s46.text.034"
+        bundle["next"]["fight"] = {"active": {"hidden": "MECHANICS_987"}}
+        notes = report()
+        del notes["editorial"]
+        notes["coverage"] = {"mode": "semantic-v1", "units": []}
+        roles = []
+
+        def ask(role, system, data):
+            roles.append(role)
+            if role == "writer":
+                material = data["literary_material"]
+                self.assertIn("## L2", material["excerpt"])
+                self.assertIn("Референс 6", material["sample"])
+                self.assertNotIn("MECHANICS_987", str(data))
+                return GM
+            self.assertIn("semantic-v1", system)
+            self.assertNotIn("editorial", system)
+            return json.dumps(notes)
+
+        pipeline.run_pipeline(bundle, ask, bridge=bridge, inspect=lambda *_: {"mechanical_ok": True})
+        self.assertEqual(roles, ["writer", "keeper"])
+
     def test_isolated_payloads_and_immutable_mechanics(self):
         requests = []
         bundle = fixture()

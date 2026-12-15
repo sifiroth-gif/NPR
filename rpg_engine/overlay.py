@@ -10,7 +10,7 @@ import copy
 import hashlib
 import json
 
-from . import directives, fight, hot, fusion, entity_memory, narrative, reactions
+from . import authorial, directives, fight, hot, fusion, entity_memory, narrative, reactions
 
 
 def obligation_ids(cursor, items):
@@ -73,6 +73,8 @@ def project(packet, records):
     receipts = set()
     declared_present = None
     declared_scene = None
+    last_played = None
+    shiki_scene = dict((result.get("scene_context") or {}).get("shiki") or {})
     inventory_changes = []
     errors = []
     projected_directives = result.get("directives")
@@ -154,6 +156,16 @@ def project(packet, records):
                                   **{k: scene[k] for k in ("situation", "positions", "pressure") if k in scene}}
             if "present" in scene:
                 declared_present = {"turn": turn["id"], "ids": list(scene["present"])}
+            if turn.get("kind") not in ("technical", "void"):
+                last_played = turn
+        shiki_patch = delta.get("shiki") or {}
+        for field in authorial.SHIKI_SCENE_FIELDS:
+            if field in shiki_patch:
+                value = shiki_patch[field]
+                if isinstance(value, str) and value.strip():
+                    shiki_scene[field] = value[:400]
+                else:
+                    shiki_scene.pop(field, None)
         if delta.get("things"):
             inventory_changes.append({"turn": turn["id"], "things": copy.deepcopy(delta["things"])})
         profile = (delta.get("shiki") or {}).get("fusion_profile")
@@ -177,7 +189,7 @@ def project(packet, records):
     result.pop("cognition", None)  # actor-specific draw and topic state are stale
     result.pop("chakra", None)
     for key in ("fight", "due", "checks", "prose", "echo", "recall", "must", "must_ids", "must_pending",
-                "news_id", "news_offer", "scene_review", "fences", "source_review"):
+                "news_id", "news_offer", "scene_review", "fences", "source_review", "gemma_draft"):
         result.pop(key, None)
     # Keep offscreen world facts, not their presumed delivery. Actor summaries
     # are stale until the fold's knowledge and presence calculations complete.
@@ -218,6 +230,14 @@ def project(packet, records):
     facts = entity_memory.current_view(fact_ledger, fact_ledger["entities"], at)
     if facts:
         result["confirmed_current_facts"] = facts
+    if last_played and authorial._pair(last_played["id"]) >= authorial.FREE_PROSE_START:
+        if not declared_scene or declared_scene["as_of"] != last_played["id"]:
+            declared_scene = {"as_of": last_played["id"], "source": "confirmed local TURN"}
+        prose = authorial.scene_prose(last_played)
+        if prose:
+            declared_scene["prose"] = prose
+        if any(field in shiki_scene for field in authorial.SHIKI_SCENE_FIELDS):
+            declared_scene["shiki"] = {**shiki_scene, "source": "confirmed snapshot and local TURN"}
     if declared_scene is not None:
         result["scene_context"] = declared_scene
     if declared_present is not None:

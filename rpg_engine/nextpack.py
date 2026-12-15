@@ -397,12 +397,6 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                 pack["capabilities"]["catalog_rule"] = (
                     "Полный арсенал по catalog_ref и ref/TECHNIQUES.md; "
                     "отсутствие в кратком пакете не означает отсутствие навыка.")
-        # Conditions change independently of the last request. The source
-        # pointer stays available outside combat, including patient function.
-        scene = hot.get("scene") or {}
-        pack["scene_context"] = {"as_of": scene.get("as_of"), "source": "recovery/HOT.json#scene",
-                                 **{key: scene[key] for key in ("situation", "positions", "pressure")
-                                    if scene.get(key)}}
         kit = (hot.get("things") or {}).get("shiki_medical_kit")
         pack["medical"] = medical.context(hot, compact=True)
         pack["state_sources"] = {
@@ -413,6 +407,11 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
             "medical_kit": {key: kit[key] for key in ("holder", "state", "turn") if key in kit}
                            if isinstance(kit, dict) else {"status": "unknown"},
         }
+    scene = hot.get("scene") or {}
+    if scene or (extra or {}).get("capabilities"):
+        pack["scene_context"] = {"as_of": scene.get("as_of"), "source": "recovery/HOT.json#scene",
+                                 **{key: scene[key] for key in ("situation", "positions", "pressure")
+                                    if scene.get(key)}}
     if (extra or {}).get("capabilities"):
         from .preflight import RULE as preflight_rule, ADAPTIVE_RULE
         pack["preflight"] = ADAPTIVE_RULE if authorial.active_cursor(hot) else preflight_rule
@@ -421,10 +420,10 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack["preflight"] = pack["preflight"].replace(authorial.RULE, authorial.rule_for(pack.get("next_id")))
     if authorial._pair(pack.get("next_id")) >= authorial.FREE_PROSE_START:
         from .preflight import LIVE_RULE, LIVE_NARRATIVE_RULE
-        pack["form"] = ("Пиши эпизод романа по обоим литературным навыкам и конкретному отрывку. "
-                        "Переживание NPC и Шики развивается в речи, голосе, мимике, дыхании и поступке; "
-                        "значимые ремарки вплетай внутрь реплик курсивом, с ясным говорящим. При управляемом бое — референс 6 и окна действий. "
-                        "Сначала цельная проза, затем техническая запись; без литературной квитанции. "
+        pack["form"] = ("Подхвати живое действие и состояние Шики из scene_context. Разыграй, как "
+                        "чужие слова, движения и дела меняют происходящее. Оба навыка; выбери отрывок до письма "
+                        "и по нему отредактируй всю сцену до записи. Книжный диалог, ясный голос с первой "
+                        "неочевидной реплики, значимые ремарки курсивом. В бою — референс 6 и видимое окно до попадания. "
                         "Дата · день недели · время, место. Числа механики только в записи. Последняя строка — **Ход Шики.**")
         if "preflight" in pack:
             pack["preflight"] = LIVE_NARRATIVE_RULE if pack.get("narrative") else LIVE_RULE
@@ -632,7 +631,7 @@ def attach_narrative(pack, chapter):
 
 
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,
-          news=None, extra=None):
+          news=None, extra=None, last_played=None):
     chapter = narrative.context(narrative.load(state_dir), hot.get("narrative"), hot.get("cursor", {}).get("id"))
     pack = build(hot, brief, checks, lore.load(state_dir), always_present, directives.view(state_dir, hot),
                  happened=happened, echoed=echoed, near=near, recall=recall, news=news,
@@ -645,6 +644,24 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
         pack["qwen_advice"] = advice
         if _size(pack) > TARGET_BYTES:
             pack.pop("qwen_advice", None)
+    # Continue from the confirmed scene, within the existing context budget.
+    # Neither a scene summary nor a draft from Gemma is its source.
+    context = pack.get("scene_context")
+    if context and not pack["fold_errors"] and authorial._pair(pack["next_id"]) >= authorial.FREE_PROSE_START:
+        shiki = hot.get("shiki") or {}
+        snapshot = {key: _short(shiki[key], 400) for key in authorial.SHIKI_SCENE_FIELDS
+                    if isinstance(shiki.get(key), str) and shiki[key].strip()}
+        if snapshot:
+            context["shiki"] = {"source": "recovery/HOT.json#shiki", **snapshot}
+            if _size(pack) > TARGET_BYTES:
+                context.pop("shiki")
+        if (last_played and last_played.get("id") == context["as_of"]
+                and last_played.get("place") == pack["place"]):
+            prose = authorial.scene_prose(last_played)
+            if prose:
+                context["prose"] = prose
+                if _size(pack) > TARGET_BYTES:
+                    context.pop("prose")
     # Optional literary proposal: cannot evict canon or Qwen evidence.
     from .gemma_bridge import draft_for_pack
     literary = draft_for_pack(state_dir, pack)
@@ -665,6 +682,9 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
         pack = {"schema": "npr-next/1"}
     pack["cursor"] = cursor
     pack[kind] = list(errors)
+    if pack.get("scene_context"):
+        pack["scene_context"].pop("prose", None)
+        pack["scene_context"].pop("shiki", None)
     pack["blocked_rule"] = rule
     if any("разросся" in str(e) for e in errors):   # предел памяти: игрок должен знать сразу
         from . import limits

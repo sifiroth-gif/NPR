@@ -7,6 +7,7 @@
   const CHANNELS = ["witness", "message", "document", "trace"];
   const CRITERIA = ["agency", "causality", "perspective", "prose"];
   const PACING = /^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжи(?: игру)?|продолжить|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$/i;
+  const TIME_SKIP = /^(?:ну\s+)?(?:(?:перемотай|пропусти)(?:[.!…\s]|$)|ускорь(?:\s+время(?:[.!…,\s]|$)|[.!…\s]*$))/i;
   const isText = value => typeof value === "string" && Boolean(value.trim());
   const copy = value => JSON.parse(JSON.stringify(value));
 
@@ -114,9 +115,11 @@
     return JSON.parse(opened.content);
   }
 
-  function pace(player, skips = 0) {
+  function pace(player, skips = 0, ident = "") {
     const intent = String(player).trim().replace(/^#([^#]+)#$/, "$1").trim();
-    return PACING.test(intent) ? {skip: true, mode: "compress", repeated: skips >= 1}
+    const m = /^s(\d+)\.text\.(\d+)$/.exec(ident);
+    const live = m && (+m[1] > 45 || (+m[1] === 45 && +m[2] >= 24));
+    return (live ? TIME_SKIP : PACING).test(intent) ? {skip: true, mode: "compress", repeated: skips >= 1}
       : {skip: false, mode: "follow-scene", repeated: false};
   }
 
@@ -129,6 +132,7 @@
     const progress = chapter.progress;
     let {cursor, next_id: expected} = result;
     let at = result.lag.at;
+    let reactionWindow = packet.reaction_window ?? packet.fight?.active?.reaction_window ?? null;
     let acknowledged = result.lag.recorded_turn === cursor;
     for (const {turn, sha} of receipts) {
       require(turn?.id === expected && turn.review?.predecessor === cursor && /^[a-f0-9]{40}$/.test(sha)
@@ -154,6 +158,12 @@
         progress.skips = row.skip ? Math.min(3, progress.skips + 1) : 0;
         progress.closed = row.closed;
       }
+      const reaction = turn.d?.fight?.reaction;
+      if (reaction?.resolve) {
+        require(reaction.resolve.id === reactionWindow?.id, "окно реакции не совпало с подтверждённой цепочкой");
+        reactionWindow = null;
+      }
+      if (reaction?.open) reactionWindow = reaction.open;
       at = turn.at;
       cursor = turn.id;
       const [session, , number] = cursor.split(".");
@@ -164,8 +174,9 @@
     result.cursor = cursor;
     result.next_id = expected;
     result.lag = {at, recorded_turn: cursor};
-    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "medical"])
+    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "medical", "fight", "gemma_draft", "reaction_window"])
       delete result[field];
+    if (reactionWindow) result.reaction_window = copy(reactionWindow);
     if (progress.closed) delete result.narrative;
     return result;
   }
@@ -181,7 +192,8 @@
         "вмешательство не подтверждено успешным броском текущего хода");
     }
     require(signal.owner !== "player" || Boolean(turn.player?.trim())
-      && !pace(turn.player).skip, "перемотка не считается действием Шики");
+      && !pace(turn.player).skip && !pace(turn.player, 0, turn.id).skip,
+      "перемотка не считается действием Шики");
   }
 
   function run(opened, packet, turn, interventions = []) {
@@ -271,10 +283,11 @@
       revealed.add(clue.id);
       return {id: clue.id, channel: clue.channel, access: row.access, content: clue.content};
     });
-    const rhythm = pace(turn.player, packet.narrative.progress.skips);
+    const rhythm = pace(turn.player, packet.narrative.progress.skips, turn.id);
     const writer = {place: turn.place, at: turn.at, player: turn.player, result: decision.result,
       change: decision.change, acts: decision.acts, observations, rhythm};
-    const seed = JSON.stringify({turn, writer, receipt: {basis: opened.basis, marks: world.marks,
+    const reactionWindow = packet.reaction_window ?? packet.fight?.active?.reaction_window ?? null;
+    const seed = JSON.stringify({turn, writer, reactionWindow, receipt: {basis: opened.basis, marks: world.marks,
       seen: [...revealed], skip: rhythm.skip, closed: world.closed}});
     return {writer: copy(writer), seed, seal: digest(seed)};
   }
@@ -301,7 +314,7 @@
     const turn = {...record.turn, gm: draft.gm,
       narrative: {...record.receipt, prose}};
     if (draft.coverage !== undefined) turn.coverage = draft.coverage;
-    const verdict = playerGate(turn);
+    const verdict = playerGate(turn, record.reactionWindow);
     require(verdict.ok, verdict.errors.join("; "));
     return turn;
   }
