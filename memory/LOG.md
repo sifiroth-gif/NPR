@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.014: Наруто Узумаки (`npc/naruto`)
 - s46.text.013: Наруто Узумаки (`npc/naruto`)
 - s46.text.012: Наруто Узумаки (`npc/naruto`)
 - s46.text.011: Наруто Узумаки (`npc/naruto`)
@@ -59,4 +60,3 @@
 - s44.text.092: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), бой
 - s44.text.091: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), Кэнто (`npc/sekiguchi_kento`), бой
 - s44.text.090: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), бой
-- s44.text.089: Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), бой
