@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.014",
-  "anchor": "s46.text.016",
+  "checkpoint": "s46.text.019",
+  "anchor": "s46.text.020",
   "source_hashes": {
-    "s46.text.016": "6e0cd9bb2a3bef24a07d8e994f6ae4ec57d12a39039fc5452a7507c24b915224",
-    "s46.text.015": "b03305e9cc85357a42979d9f20a13e594f911056390e7572387e1d60c5b65ff7",
-    "s26.text.007": "e9b8b0454716879baeacbdab47e33877852c4e71bd6879222eae0a6ec2da5fe9",
-    "s45.text.040": "91a214d9dbd165955a3cdf4e406eec6f638992e3410aa81cf1cae41ac9f33564",
-    "s46.text.007": "b2f95205b154ce965df9d09e1d82e3f84ec237dbfe23008b4ac0689473ced2b2"
+    "s46.text.020": "4d0403a8d8974de75a100a0d2e9a39fd927696b2601000531ccb5e6caf01e179",
+    "s46.text.019": "52a11a3e868ef847c28be6747c9751b3219df068903ae17b628501cf7db8b6fa",
+    "s24.text.112": "32c887973fa238bfa31c8c9869d71f106aa4a1fa87c8ac5b57f72b03b8b484ac",
+    "s45.text.043": "e20b56107b1ab4e2ff3bbc9ba500494aebc26795ad88f1d9ab85dc306f55b963",
+    "s45.text.041": "d9df616170ad1649941225f349042294cc9776c1ed24cb6eac68091d4e991484"
   },
   "ranges": {
-    "s46.text.016": [
-      1349,
-      1722
+    "s46.text.020": [
+      565,
+      998
     ],
-    "s46.text.015": [
-      78,
-      466
+    "s46.text.019": [
+      82,
+      617
     ],
-    "s26.text.007": [
-      5108,
-      5402
+    "s24.text.112": [
+      1424,
+      1942
     ],
-    "s45.text.040": [
-      3694,
-      4105
+    "s45.text.043": [
+      0,
+      277
     ],
-    "s46.text.007": [
-      305,
-      843
+    "s45.text.041": [
+      589,
+      1115
     ]
   },
   "selection": {
-    "s46.text.016": "recent",
-    "s46.text.015": "recent",
-    "s26.text.007": "route",
-    "s45.text.040": "e5",
-    "s46.text.007": "e5"
+    "s46.text.020": "recent",
+    "s46.text.019": "recent",
+    "s24.text.112": "route",
+    "s45.text.043": "e5",
+    "s45.text.041": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.016",
-    "request_sha256": "a4912a9a769cc7ecb14938265af11b91a4c172172c89ff52c0f4e98470e44016",
+    "cursor": "s46.text.020",
+    "request_sha256": "2cb558973d0d7bd0a8a1164583eef7b46e4f0cedaada25ddf949a27b8d7434b1",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s45.text.040",
-        "quote": "— Знаешь, я, наверное, ещё буду тебя звать, — *сказал он, слабо улыбнувшись.* — Только ты тоже меня зови. Договорились?"
+        "source": "s46.text.019",
+        "quote": "— Карин, я в кабинете, — *сказал Шики, заметно оживившись; на его лице появилась улыбка.* — Позавтракаем, пока я не начал работу?"
       },
       {
         "kind": "npc",
-        "source": "s46.text.016",
-        "quote": "— Наруто, у тебя завтрак через полчаса, — *Сакура даже не повернулась к нему; уголок её рта, однако, заметно дрогнул.*"
+        "source": "s46.text.020",
+        "quote": "Карин привстала на цыпочки и поцеловала его."
       }
     ]
   }
