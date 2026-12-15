@@ -9,7 +9,7 @@
 Репозиторий `sifiroth-gif/NPR`. Ветка `main`: правила и код. Ветка `game-state/shiki`: живое сохранение. Инструкция проекта внешнего чата: `campaigns/shiki/BOOT.md`.
 
 **Старт нового чата — L0, один пакет:**
-`dark-literary-gm`, отрывки `references/horror-masters.md` и установленный Literary GM (`literary-gm`) загрузи один раз на старте. Оба навыка и конкретный отрывок — художественная опора. С s44.027 формальная литературная квитанция отменена; исторические s44.019–026 сохраняются. Редактура свободная, без отчёта, повторных напоминаний и отдельного барьера. Не перечитывай файлы каждый ход. 
+`dark-literary-gm`, отрывки `references/horror-masters.md` и установленный Literary GM (`literary-gm`) загрузи один раз на старте. Оба навыка и отрывок — художественная опора. С s44.027 литературная квитанция отменена; редактура свободная. Не перечитывай файлы каждый ход. 
 1. `campaigns/shiki/GM_CORE.md`, `campaigns/shiki/SHIKI.md`, `skills/dark-literary-gm/SKILL.md`, `skills/dark-literary-gm/references/horror-masters.md` (main).
 2. `recovery/GM_BRIEF.json`, `recovery/NEXT.json` (game-state/shiki): курсор, сцена, канон к сцене, планы, директивы. При `fusion_profile` — `ref/FUSION.md`, иначе `ref/NEMERA.md`.
 3. L1 по заявке: `NEXT.capabilities.routes`/реестр, `ref/TECHNIQUES.md` для техник, `memory/npc/<id>.md`, `memory/items/<id>.md`; `memory/INDEX.md` для поиска неизвестного ID. Не загружай весь арсенал, CANON и хроники автоматически.
