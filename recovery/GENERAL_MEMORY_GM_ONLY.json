@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s44.text.024",
+  "cursor": "s44.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2722,8 +2722,7 @@
     "fuchi_morita_mother": {
       "aliases": [
         "fuchi morita mother",
-        "Госпожа Морита",
-        "fuchi_morita_mother"
+        "Госпожа Морита"
       ],
       "facts": [],
       "id": "fuchi_morita_mother",
@@ -2767,8 +2766,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fuchi_morita_mother.json",
-        "s44.text.024"
+        "recovery/cast/fuchi_morita_mother.json"
       ]
     },
     "fuchi_operating_summary_1305_09_11": {
@@ -5194,7 +5192,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 478,
+      "mention_count": 480,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5204,42 +5202,38 @@
           "turn": "s09.text.023"
         },
         {
-          "at": "0028-09-13T07:49:00",
-          "excerpt": "#нпдвею плащ кагэ и шляпу, волосы распущены# Итачи, спасибо что согласился, но по хорошему тебе бы вступить в ряды шиноби деревни, но если не хочешь, я подумаю какие документы создать что бы это обойти. Ладно, это позже, пой",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.022"
-        },
-        {
-          "at": "0028-09-13T08:04:00",
-          "excerpt": "и. Спасибо, господин Футикагэ, — *сказала она негромко и посторонилась.* — Проходите, пожалуйста. И вы, Итачи-сан. В доме пахло срезанными цветами и чаем, который заваривали для приходящих с утра людей. Стол, за которым вчера сидела госпожа Морита, отодвинули ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.023"
-        },
-        {
           "at": "0028-09-13T08:46:00",
           "excerpt": "е-какие вещи. Он дома о них говорил. Кому мне нужно сказать, чтобы их забрать? — Я выясню, где они, — *ответил Итачи.* — Принесу вам сам. — Спасибо. Мне бы ничего не потерять. Она кивнула и вернулась к сестре. Томонари поспешил вслед за женщинами: у одной из н",
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.024"
+        },
+        {
+          "at": "0028-09-13T08:48:00",
+          "excerpt": "Итачи, я наверно сегодня схожу за чьей-то головой, бюджет деревни не слишком ..... Эх в общем не слишком. Ты узнал что-то по наградам за тех 11 человек **13 сентября 1305 года · 08",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.025"
+        },
+        {
+          "at": "0028-09-13T08:51:00",
+          "excerpt": "тьдесят миллионов? Он, очевидно, не собирался вмешиваться в разговор, но цифра заставила его заговорить. Итачи искоса посмотрел на него. — Вы что-то хотели сказать? — Простите, Итачи-сан. Просто я подумал, что речь идёт о вчерашних расходах… — Нет. Речь идёт о",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s44.text.024",
-          "state": "Присутствовал на похоронах; обещал матери выяснить местонахождение вещей Дзюна и принести их. Намерен поговорить с Кисамэ и зайти в резиденцию после обеда."
-        },
-        {
-          "state": "Присутствовал на похоронах; обещал матери выяснить местонахождение вещей Дзюна и принести их. Намерен поговорить с Кисамэ и зайти в резиденцию после обеда."
+          "seen": "s44.text.026",
+          "state": "Знает ориентир Шики 50–70 млн рё; отправился к Кисамэ, намерен узнать свежие сведения о розыске."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s44.text.024"
+        "s44.text.026"
       ]
     },
     "itachi_puppet": {
@@ -5849,7 +5843,7 @@
       "id": "kakuzu",
       "kind": "npc",
       "label": "Какудзу",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0010-04-24T07:38:00",
@@ -5857,13 +5851,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.168"
-        },
-        {
-          "at": "0010-05-15T08:56:00",
-          "excerpt": "ту, прикурил и повернулся к ученикам. Шикамару подошёл первым. После совместной операции против Хидана и Какудзу его отношение к Шики заметно отличалось от поведения остальных членов команды. Он остановился рядом с Асумой, без прежней настороженности рассматри",
-          "source": "archive/session-018-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s18.text.054"
         },
         {
           "at": "0010-05-15T09:17:00",
@@ -5878,6 +5865,13 @@
           "source": "archive/session-019-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s19.text.019"
+        },
+        {
+          "at": "0028-09-13T08:51:00",
+          "excerpt": "ю сторону сказанного, хотя разговор ещё не был закончен. — Когда я состоял в Акацуки, денежными делами занимался Какудзу. Я помню, как много времени он тратил на поиски подходящей работы. А ведь ему не нужно было содержать деревню. Итачи едва заметно усмехнулс",
+          "source": "archive/session-044-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s44.text.026"
         }
       ],
       "projections": [
@@ -20707,6 +20701,25 @@
         "s15.text.173",
         "s15.text.174",
         "s15.text.175"
+      ]
+    },
+    "place:60290e9c01500b90": {
+      "aliases": [
+        "place:60290e9c01500b90",
+        "Футигакурэ, у подножия холма",
+        "Футигакурэ",
+        "у подножия холма"
+      ],
+      "facts": [],
+      "id": "place:60290e9c01500b90",
+      "kind": "place",
+      "label": "Футигакурэ, у подножия холма",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s44.text.026",
+        "s44.text.025"
       ]
     },
     "place:6031eb4576d13397": {
@@ -38672,7 +38685,7 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.024"
+          "seen": "s44.text.026"
         }
       ],
       "sources": [
@@ -41579,8 +41592,7 @@
     "uno_tomonari": {
       "aliases": [
         "uno tomonari",
-        "Уно Томонари",
-        "uno_tomonari"
+        "Уно Томонари"
       ],
       "facts": [],
       "id": "uno_tomonari",
@@ -41603,8 +41615,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/uno_tomonari.json",
-        "s44.text.024"
+        "recovery/cast/uno_tomonari.json"
       ]
     },
     "unohana": {
@@ -42986,5 +42997,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4420
+  "source_turns_indexed": 4422
 }
