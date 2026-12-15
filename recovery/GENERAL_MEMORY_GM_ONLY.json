@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.010",
+  "cursor": "s46.text.013",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -10612,17 +10612,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.010",
-          "state": "Передал Шики воду, вернулся к своим бумагам, спросил о работе на островах."
+          "seen": "s46.text.013",
+          "state": "Выслушал ответ о болезненности операции, спросил о переживаниях больных и количестве подобных операций."
         },
         {
-          "state": "Передал Шики воду, вернулся к своим бумагам, спросил о работе на островах."
+          "state": "Выслушал ответ о болезненности операции, спросил о переживаниях больных и количестве подобных операций."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s46.text.010"
+        "s46.text.013"
       ]
     },
     "neji": {
@@ -13027,7 +13027,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.010",
+        "s46.text.013",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -13043,7 +13043,10 @@
         "s46.text.006",
         "s46.text.007",
         "s46.text.008",
-        "s46.text.009"
+        "s46.text.009",
+        "s46.text.010",
+        "s46.text.011",
+        "s46.text.012"
       ]
     },
     "place:11014cbdb7475554": {
@@ -43659,5 +43662,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4539
+  "source_turns_indexed": 4542
 }
