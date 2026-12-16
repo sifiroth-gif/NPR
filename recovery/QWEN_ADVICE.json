@@ -1,54 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.004",
-  "anchor": "s47.text.004",
+  "checkpoint": "s47.text.005",
+  "anchor": "s47.text.005",
   "source_hashes": {
+    "s47.text.005": "5d9af8f026c3bdd6509e44789a97317bc35af58a66da792b5433bfbaba0be35f",
     "s47.text.004": "fa11e63b0d687bc56d744b0394128062e48e7087770a0e595b2457b8de9079d5",
-    "s47.text.003": "639e74b01047514acdb92ea3477224e52813b7920ae47604f7d856cee0a918de",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
-    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88",
-    "s46.text.073": "bf6e2eca38a2abe69fae77b67b15a14e4ba9fff70aa9f4fed8a0e928cdeb0a2d"
+    "s47.text.003": "639e74b01047514acdb92ea3477224e52813b7920ae47604f7d856cee0a918de",
+    "s44.text.030": "80b67e0c204e2350e7402e9fc5f9d25834fad8367f0b2323e1c4ff9bfa08035e"
   },
   "ranges": {
-    "s47.text.004": [
-      3628,
-      4131
+    "s47.text.005": [
+      2924,
+      3332
     ],
-    "s47.text.003": [
-      3806,
-      4315
+    "s47.text.004": [
+      3014,
+      3569
     ],
     "s20.text.049": [
       154,
       622
     ],
-    "s47.text.002": [
-      1731,
-      2281
+    "s47.text.003": [
+      3806,
+      4315
     ],
-    "s46.text.073": [
-      603,
-      922
+    "s44.text.030": [
+      1290,
+      1793
     ]
   },
   "selection": {
+    "s47.text.005": "recent",
     "s47.text.004": "recent",
-    "s47.text.003": "recent",
     "s20.text.049": "route",
-    "s47.text.002": "e5",
-    "s46.text.073": "e5"
+    "s47.text.003": "e5",
+    "s44.text.030": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.004",
-    "request_sha256": "a3f1b16a6cf5682fc3b691193d4b13d5179a5f748d0a81adea034912b55fa59a",
+    "cursor": "s47.text.005",
+    "request_sha256": "52f7eef628ab144c38941870b708863513d49291f8645a1c6acffad0703e906d",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s47.text.004",
-        "quote": "— Господин Учиха уже просил копию. Я отложил."
+        "kind": "change",
+        "source": "s47.text.005",
+        "quote": "Лист с перечнем домов остался лежать у него под рукой, и Шики ещё раз провёл взглядом по строкам — барак у причала, дом красильщика, комната над лавкой, — прежде чем придвинуть к себе следующую бумагу и взять перо."
       }
     ]
   }
