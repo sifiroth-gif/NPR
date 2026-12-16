@@ -1,12 +1,17 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s47.text.006",
+ "cursor": "s47.text.008",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s47.text.005",
-   "kind": "style",
-   "text": "Манера ушла от образцов (чистые ходы s10.text.060–092 до сбоя подписей): фразы 11.9 (слов; у образцов 5.6–10.6); абзацы-строчки 0.13 (доля; у образцов 0.31–0.76); абзацы 35.2 (слов; у образцов 8.3–17.5). Верни голос утверждённых сцен."
+   "turn": "s47.text.008",
+   "kind": "cognition",
+   "text": "hashirama: d.cognition без присутствия или доступного наблюдения"
+  },
+  {
+   "turn": "s47.text.008",
+   "kind": "review",
+   "text": "hashirama: offscreen knows+ requires knowledge_events with source/channel"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
