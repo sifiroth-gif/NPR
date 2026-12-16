@@ -1,54 +1,64 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.001",
-  "anchor": "s47.text.001",
+  "checkpoint": "s47.text.002",
+  "anchor": "s47.text.002",
   "source_hashes": {
+    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88",
     "s47.text.001": "ea6604af286e0fe8e1c1e77add45daa2aaebb2848dd207e3ee503b0b47cf2dbf",
     "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
-    "s07.text.016": "d8a2624cb160f8818cec05c30472d85a50524a54f09ce04f8c4d102865c81889",
-    "s09.text.062": "e0b40e5fb2150ea3253d39536bce2d45ad95d22eec9b16976f56f0ccdcd7adc2",
-    "s24.text.010": "f35aeca520a8d86cc13abea8eca7172fdaf71c716c00c6a3d8a812b4fb1ef11f"
+    "s43.text.082": "d842004e126e2c61a13808ca702eb2ffbb08a6aeaf177955c061701066379bef",
+    "s46.text.073": "bf6e2eca38a2abe69fae77b67b15a14e4ba9fff70aa9f4fed8a0e928cdeb0a2d"
   },
   "ranges": {
+    "s47.text.002": [
+      3148,
+      3510
+    ],
     "s47.text.001": [
-      3465,
-      3958
+      2546,
+      3077
     ],
     "s46.text.069": [
-      1621,
-      2140
+      5056,
+      5504
     ],
-    "s07.text.016": [
-      120,
-      546
+    "s43.text.082": [
+      1281,
+      1835
     ],
-    "s09.text.062": [
-      7032,
-      7466
-    ],
-    "s24.text.010": [
-      2121,
-      2466
+    "s46.text.073": [
+      923,
+      1470
     ]
   },
   "selection": {
+    "s47.text.002": "recent",
     "s47.text.001": "recent",
     "s46.text.069": "route",
-    "s07.text.016": "e5",
-    "s09.text.062": "e5",
-    "s24.text.010": "recent_or_route"
+    "s43.text.082": "e5",
+    "s46.text.073": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.001",
-    "request_sha256": "dedab155111f9ed4137e16570fdbc91209876914d9d7499273816f0791a7f6c6",
+    "cursor": "s47.text.002",
+    "request_sha256": "d88957cc5fb18564b86fcf523332a745a4dfc31f2e30aff63c6dadc0b20409b8",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.001",
-        "quote": "Почти восемнадцать лет спустя он всё ещё умел смотреть на чужую формулу так, точно перед ним лежала живая задача."
+        "source": "s47.text.002",
+        "quote": "— Пока не решу, что здесь стоит делать, — *ответил Тобирама.*"
+      },
+      {
+        "kind": "npc",
+        "source": "s46.text.069",
+        "quote": "— Вот уж кого не ожидал здесь встретить, — *произнёс он, и в привычно строгом голосе послышалось некоторое оживление.*"
+      },
+      {
+        "kind": "npc",
+        "source": "s46.text.073",
+        "quote": "— Ты ведь понимаешь, что я никогда прежде не служил другой деревне?"
       }
     ]
   }
