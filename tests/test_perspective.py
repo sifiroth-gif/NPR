@@ -5,36 +5,12 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from rpg_engine import acquaint, echo, heuristic_history, presence, prose_lint
+from rpg_engine import acquaint, echo, heuristic_history, presence
 
 TRAIT = {"id": "trait_sharingan", "kind": "trait", "title": "Шаринган Шики",
          "patterns": [r"(?:шаринган|мангек)\w* (?:шики|мугами)"], "wield": ["shiki"]}
 NAMES = {k: presence._entry([n]) for k, n in (("orochimaru", "Орочимару"), ("naruto", "Наруто Узумаки"),
                                               ("kabuto", "Кабуто Якуши"))}
-
-
-class InteriorTest(unittest.TestCase):
-    NPC = ["Орочимару", "Наруто Узумаки", "Кабуто Якуши", "Ямато"]
-
-    def test_npc_head_is_caught(self):
-        gm = ("Орочимару медленно поднял руку.\n\nНе повторил.\n\nОн знал эти глаза.\n\n"
-              "**Наруто Узумаки:** — Шаринган…\n\nВоспоминание оказалось почти болезненным.\n\n"
-              "Поэтому Ямато предпочёл воспользоваться окном.")
-        hit = prose_lint.interior(gm, self.NPC)
-        self.assertIsNotNone(hit)
-        for who in ("Орочимару", "Наруто Узумаки", "Ямато"):
-            self.assertIn(who, hit["quote"])
-
-    def test_shiki_hedges_and_speech_are_fine(self):
-        gm = ("Шики знал эти печати.\n\nОн понимал, что времени мало.\n\n"
-              "Кабуто, похоже, понял.\n\nПо лицу Орочимару было видно, что он вспомнил.\n\n"
-              "**Кабуто Якуши:** — Я знал, что ты придёшь.\n\nНемера знала его тело.")
-        self.assertIsNone(prose_lint.interior(gm, self.NPC))
-
-    def test_twin_scripts_are_identical(self):
-        root = Path(__file__).resolve().parents[1]
-        self.assertEqual((root / "rpg_engine/prose_lint.py").read_bytes(),
-                         (root / "skills/dark-literary-gm/scripts/prose_lint.py").read_bytes())
 
 
 class SmoothingAndMenuTest(unittest.TestCase):
@@ -54,12 +30,6 @@ class SmoothingAndMenuTest(unittest.TestCase):
         hot = {"fold": {"favor": {"recent": [{"id": f"s12.text.{i:03d}", "praise": 0, "grant": 0, "free": 0,
                                                "friction": 1, "smooth": 1} for i in range(55, 63)]}}}
         self.assertIn("конфликт гаснет сам", favor.must(hot))
-
-    def test_menu_ending(self):
-        gm = ("Ямато указал на склон.\n\nВпереди оставались два доступных пути: верхняя тропа и низина.\n\n**Ход Шики.**")
-        self.assertEqual(prose_lint.menu(gm)["rule"], "menu")
-        fine = "Змея повернула голову к склону. Язык коснулся камня там, где минуту назад лежала рука Сакуры.\n\n**Ход Шики.**"
-        self.assertIsNone(prose_lint.menu(fine))
 
 
 class UneaseTest(unittest.TestCase):

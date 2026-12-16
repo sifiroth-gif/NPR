@@ -26,7 +26,7 @@ NPC в сцене и без ступени или ``d.horror`` в пакет с�
 """
 from __future__ import annotations
 
-from . import authorial, prose_lint
+from . import authorial
 
 LADDER = (
     ("впечатление", "Человек видит Шики и объясняет его по своему опыту: болезнь, рана, слух, запретное искусство — или не придаёт значения. Ауры нет; телом — не больше одного штриха за сцену."),
@@ -37,7 +37,6 @@ LADDER = (
 )
 TOP = len(LADDER) - 1
 QUIET_MAX = 3
-MOTIF_TURNS = 6
 LOG_KEEP = 6
 
 
@@ -174,40 +173,6 @@ def after_turn(hot, turn, inner, delta):
                        f"{state['quiet']} ход(а) подряд рядом с Шики ни у кого не записана реакция на него "
                        f"({', '.join(present)}). Что каждый увидел и решил — d.cast.<id>.dread; d.horror "
                        "её не заменяет. Нового не было — dread.hold с тем, что подтвердилось.")
-    motifs = prose_lint.motifs(turn.get("gm") or "")
-    recent = [m for m in state.get("motifs", []) if m.get("turn") != turn_id]
-    recent.append({"turn": turn_id, **motifs})
-    state["motifs"] = recent[-MOTIF_TURNS:]
-    counts = {}
-    for item in state["motifs"]:
-        names = {part for look in item.get("look", []) for part in look.split("+")}
-        for name in names | set(item.get("soma", [])):
-            counts[name] = counts.get(name, 0) + 1
-    state["worn"] = sorted(name for name, n in counts.items() if n >= 2)
-    if not adaptive and len(motifs["look"]) > 1:
-        _check(hot, turn_id, "look",
-               f"внешность Шики описана {len(motifs['look'])} раза ({', '.join(motifs['look'])}). "
-               "Ужас — в чужом поступке и последствии, а не в облике")
-    if not adaptive and len(motifs["soma"]) > 2:
-        _check(hot, turn_id, "soma",
-               f"типовые реакции тела: {', '.join(motifs['soma'])}. Замени одним поступком")
-
-
-def seed_motifs(hot, rows):
-    """Разово: мотивы по последним сыгранным ходам, чтобы ``worn`` работал сразу."""
-    state = hot.setdefault("_horror", {})
-    if "motifs" in state:
-        return False
-    recent = [r for r in rows if r.get("gm") and r.get("kind") != "ooc"][-MOTIF_TURNS:]
-    state["motifs"] = [{"turn": r["id"], **prose_lint.motifs(r["gm"])} for r in recent]
-    counts = {}
-    for item in state["motifs"]:
-        names = {part for look in item["look"] for part in look.split("+")}
-        for name in names | set(item["soma"]):
-            counts[name] = counts.get(name, 0) + 1
-    state["worn"] = sorted(name for name, n in counts.items() if n >= 2)
-    return True
-
 
 def pending(hot, present, always_present=()):
     """Присутствующие без реакции на Шики: [(ключ, строка состояния)] — новые первыми."""

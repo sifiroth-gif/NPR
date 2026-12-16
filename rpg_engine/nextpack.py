@@ -678,18 +678,6 @@ def attach_narrative(pack, chapter):
         pack["preflight"] = ADAPTIVE_NARRATIVE_RULE if authorial.enabled(pack.get("next_id")) else NARRATIVE_RULE
 
 
-def attach_advice(pack, advice):
-    """Advisory text never squeezes out facts, deadlines or a playable scene."""
-    pack.pop("deepseek_advice", None)
-    if (advice and not pack.get("fold_errors") and not pack.get("state_errors")
-            and advice["as_of"] == pack.get("cursor") and advice["turn_sha"] == pack.get("turn_file")):
-        pack["deepseek_advice"] = advice
-        if _size(pack) <= TARGET_BYTES:
-            return True
-        pack.pop("deepseek_advice")
-    return False
-
-
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,
           news=None, extra=None, last_played=None):
     chapter = narrative.context(narrative.load(state_dir), hot.get("narrative"), hot.get("cursor", {}).get("id"))
@@ -715,18 +703,6 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                 context["prose"] = prose
                 if _size(pack) > TARGET_BYTES:
                     context.pop("prose")
-    # Optional Qwen advice is source-bound, expires, and cannot displace memory or rules.
-    from .qwen_bridge import advice_for_pack
-    advice = advice_for_pack(state_dir, pack)
-    if advice and _size(pack) < TARGET_BYTES:
-        pack["qwen_advice"] = advice
-        if _size(pack) > TARGET_BYTES:
-            pack.pop("qwen_advice", None)
-    # Optional independent dramaturgy, after canonical context and Qwen.
-    from .deepseek_bridge import advice_for_pack as deepseek_advice_for_pack
-    attach_advice(pack, deepseek_advice_for_pack(state_dir, pack))
-    # Gemma retired from live writing (player decision, 16.12.2026).
-    pack.pop("gemma_draft", None)
     _attach_episode_sources(state_dir, pack, last_played)
     _write(state_dir, pack)
     return pack
@@ -754,7 +730,7 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
                           "tell": True,
                           "rule": "Скажи игроку сейчас одной строкой вне игры: память не обновляется из-за предела, "
                                   "и предложи варианты из acts; выбор игрока исполни. Ходы не потеряны."}
-    pack.pop("deepseek_advice", None)
-    pack.pop("gemma_draft", None)
+    for retired in ("deepseek_advice", "gemma_draft", "qwen_advice"):
+        pack.pop(retired, None)
     _write(state_dir, pack)
     return pack

@@ -74,7 +74,5 @@ class AuthorialTest(unittest.TestCase):
     def test_no_word_or_gesture_quota_after_transition(self):
         turn = {"id": "s38.text.059", "gm": "**Друг:** — Спасибо.",
                 "d": {"scene": {"present": ["shiki", "friend"]}}}
-        self.assertEqual(preflight.description_errors(turn), [])
-        self.assertEqual(preflight.sensory_review_notes(turn), [])
         self.assertNotIn("≥180", preflight.ADAPTIVE_RULE)
         self.assertIn("Нет квот", preflight.ADAPTIVE_RULE)

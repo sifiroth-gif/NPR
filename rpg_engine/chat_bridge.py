@@ -1,0 +1,358 @@
+"""GitHub Actions transport for the one NPR game cycle. Only GPT supplies the prose."""
+from __future__ import annotations
+
+import argparse
+import base64
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import zlib
+from pathlib import Path
+
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey, X25519PublicKey
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+
+from . import player_gate, scene_host as gitio
+from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
+from .isolated import Context
+from .turn_agents import AuthorRevision, Turn
+
+REQUEST = "NPR_REQUEST.json"
+RESULT = "NPR_RESULT.json"
+PUBLIC = "NPR_PUBLIC.json"
+PINS = "NPR_PINS.json"
+SCHEMA = "npr-chat/1"
+LIMIT = 5 * 1024 * 1024
+HEX = re.compile(r"[0-9a-f]{40}")
+
+
+def _b64(value):
+    return base64.urlsafe_b64encode(value).decode()
+
+
+def _un64(value):
+    return base64.b64decode(value, altchars=b"-_", validate=True)
+
+
+def _derive(key, label):
+    return HKDF(algorithm=hashes.SHA256(), length=32, salt=b"NPR chat bridge v1",
+                info=label.encode()).derive(key)
+
+
+def _encrypt(key, value, purpose):
+    body = dumps(value).encode("utf-8")
+    require(len(body) <= LIMIT, "Exchange message too large")
+    nonce = os.urandom(12)
+    return _b64(nonce + AESGCM(key).encrypt(nonce, zlib.compress(body, level=5), purpose.encode()))
+
+
+def _decrypt(key, value, purpose):
+    require(isinstance(value, str) and len(value) <= (LIMIT + 40) * 4 // 3 + 4,
+            "Exchange message too large")
+    data = _un64(value)
+    packed = AESGCM(key).decrypt(data[:12], data[12:], purpose.encode())
+    inflater = zlib.decompressobj()
+    raw = inflater.decompress(packed, LIMIT + 1)
+    require(inflater.eof and len(raw) <= LIMIT, "Exchange message too large")
+    return object_response(raw)
+
+
+def _shared(private, public):
+    return _derive(private.exchange(X25519PublicKey.from_public_bytes(_un64(public))), "transport")
+
+
+def _server_key():
+    seed = os.getenv("NPR_BRIDGE_KEY") or os.getenv("DEEPSEEK_API_KEY")
+    require(seed, "Missing chat bridge key")
+    secret = seed.encode()
+    return (X25519PrivateKey.from_private_bytes(_derive(secret, "server transport")), _derive(secret, "server capsule"))
+
+
+def _read(path):
+    return object_response(path.read_text(encoding="utf-8"))
+
+
+def _write(path, value):
+    path.write_text(dumps(value) + "\n", encoding="utf-8")
+
+
+def _safe_key(path):
+    try:
+        # Keep the client private key away from the separate Git request checkout.
+        fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    except FileExistsError:
+        raw = path.read_bytes()
+        return X25519PrivateKey.from_private_bytes(raw)
+    private = X25519PrivateKey.generate()
+    with os.fdopen(fd, "wb") as stream:
+        stream.write(private.private_bytes_raw())
+    return private
+
+
+def make_request(op, payload, public, client):
+    message = {"schema": SCHEMA, "op": op, "nonce": _b64(os.urandom(16)),
+               "client": _b64(client.public_key().public_bytes_raw())}
+    message["payload"] = _encrypt(_shared(client, public), payload, dumps(message))
+    return message
+
+
+def get_reply(envelope, request, public, client):
+    require(envelope.get("nonce") == request["nonce"], "Response belongs to another request")
+    return _decrypt(_shared(client, public), envelope["payload"], "result:" + request["nonce"])
+
+
+def _pin_files(directory, pins):
+    require(isinstance(pins, dict) and len(pins) <= 8, "Invalid pinned sources")
+    from .overlay import blob_sha
+    for oid, contents in pins.items():
+        require(HEX.fullmatch(oid) and isinstance(contents, str) and len(contents) <= 360000
+                and blob_sha(contents.encode("utf-8")) == oid, "Bad chapter pin")
+        (directory / oid).write_bytes(contents.encode("utf-8"))
+
+
+def _context(state, directory, pins):
+    _pin_files(directory, pins)
+    return Context(state, pins=directory,
+                   receipts=lambda *args: gitio._chain(state, "HEAD", *args))
+
+
+def _state_fingerprint(state):
+    # Exclude projections that the normal fold can update while the author writes.
+    paths = ["recovery/NARRATIVE.json", "recovery/GATE_POLICY.json", "campaigns/shiki/plans",
+             "memory/_curated", "recovery/ENTITY_SEED_GM_ONLY.json"]
+    index = gitio.git(state, "ls-tree", "HEAD", "--", *paths)
+    # untracked fixture edits must not be used by production.
+    return hashlib.sha256(index).hexdigest()
+
+
+def _player_input(player):
+    require(isinstance(player, str) and player.strip() and
+            not re.fullmatch(r"(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9]+", player.strip()) and
+            not player_gate.META.match(player_gate._game_source(player).lstrip()), "Not an in-game action")
+
+
+def _apply_rehearsal(state, signed, seal, emit):
+    """Advance a disposable checkout only, with the same fold as the playing branch."""
+    from time import monotonic
+    from . import hot, overlay
+    start = monotonic()
+    prior = _decrypt(seal, signed, "rehearsal history")
+    confirmed = (state / gitio.TURN).read_bytes()
+    require(overlay.blob_sha(confirmed) == prior["base"], "Wrong rehearsal snapshot")
+    require(1 <= len(prior["turns"]) <= 3, "Rehearsal is limited to three turns")
+    for turn in prior["turns"]:
+        _write(state / gitio.TURN, turn)
+        output = hot.fold(state)
+        require(not output.get("errors") and output["cursor"] == turn["id"], "Rehearsal fold failed")
+    emit({"stage": "rehearsal_fold", "turns": len(prior["turns"]),
+          "seconds": round(monotonic() - start, 3)})
+    return prior
+
+
+def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
+    return {"player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
+            "data": flow.data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
+            "revised": flow.revised, "basis": flow.ctx.nxt["turn_file"], "fingerprint": fingerprint,
+            "pins": pins, "rehearsal": rehearsal, "replay": replay}
+
+
+def _restore(state, pins_dir, capsule, models, emit):
+    ctx = _context(state, pins_dir, capsule["pins"])
+    require(ctx.nxt["turn_file"] == capsule["basis"] and
+            _state_fingerprint(state) == capsule["fingerprint"], "The game snapshot has moved")
+    flow = Turn(ctx, models, capsule["player"], new_chat=capsule["new_chat"], emit=emit)
+    for name in ("data", "sources", "memory", "locked", "revised"):
+        setattr(flow, name, capsule[name])
+    flow.outcome = capsule["prepared"]
+    return flow
+
+
+def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=None):
+    """Test uses the identical flow with the final Git CAS confined to the fixture."""
+    models = models or Models(emit)
+    rehearsal = not live
+    if op == "prepare":
+        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay"}, "Invalid prepare request")
+        player = payload["player"]
+        _player_input(player)
+        pins = payload.get("pins", {})
+        if payload.get("pin_cache"):
+            pins = {**_decrypt(capsule_key, payload["pin_cache"], "chapter cache"), **pins}
+        if replay := payload.get("replay"):
+            require(rehearsal, "Isolated replay is not a live action")
+            _apply_rehearsal(state, replay, capsule_key, emit)
+        ctx = _context(state, pins_dir, pins)
+        flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
+        packet = flow.prepare()
+        prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
+        return {"status": "prepared", "packet": packet,
+                "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
+                "pin_cache": _encrypt(capsule_key, pins, "chapter cache") if pins else ""}
+    require(op in ("revise", "finish"), "Unknown operation")
+    capsule = _decrypt(capsule_key, payload["capsule"], "prepared turn")
+    require(capsule["rehearsal"] is rehearsal, "Turn from another environment")
+    if op == "finish":
+        prior = json.loads(gitio._turn(state, "HEAD"))
+        if ((prior.get("review") or {}).get("submission") == sha_text(payload["capsule"])
+                and prior.get("gm") == payload.get("scene")):
+            return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
+                    "content_sha": gitio.git(state, "rev-parse", "HEAD:" + gitio.TURN).decode().strip()}
+    prior_rehearsal = None
+    if capsule.get("replay"):
+        require(rehearsal, "Isolated replay is not a live action")
+        prior_rehearsal = _apply_rehearsal(state, capsule["replay"], capsule_key, emit)
+    flow = _restore(state, pins_dir, capsule, models, emit)
+    if op == "revise":
+        packet = flow.revise(payload["correction"])
+        prepared = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
+        return {"status": "prepared", "packet": packet,
+                "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
+    accepted = flow.finish(payload["scene"])
+    accepted["review"]["submission"] = sha_text(payload["capsule"])
+    if rehearsal:
+        prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
+        prior["turns"].append(accepted)
+        return {"status": "verified", "id": accepted["id"], "accepted": accepted,
+                "replay": _encrypt(capsule_key, prior, "rehearsal history")}
+    from time import monotonic
+    start = monotonic()
+    head = gitio._fetch(state)
+    if head != gitio.git(state, "rev-parse", "HEAD").decode().strip():
+        # A concurrent derived fold may change Git HEAD while preserving the player's turn.
+        # Admit the same draft against the latest snapshot; do not generate or arbitrate again.
+        if gitio._turn(state, head) != gitio._turn(state, "HEAD"):
+            raise gitio.Conflict("The player turn moved before publication")
+        with gitio.snapshot(state, head) as fresh:
+            current = _restore(fresh, pins_dir, capsule, models, emit)
+            current._check_transition(accepted)
+            saved = gitio.publish(fresh, head, capsule["basis"], accepted)
+    else:
+        saved = gitio.publish(state, head, capsule["basis"], accepted)
+    emit({"stage": "cas", "seconds": round(monotonic() - start, 3)})
+    return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
+
+
+def _send(chat, ref, expected, files):
+    gitio.git(chat, "fetch", "--no-tags", "origin", ref)
+    head = gitio.git(chat, "rev-parse", "FETCH_HEAD").decode().strip()
+    if expected is not None and gitio.git(chat, "show", head + ":" + REQUEST) != expected:
+        raise gitio.Conflict("Another chat command took precedence")
+    gitio.git(chat, "reset", "--hard", head)
+    for name, value in files.items():
+        _write(chat / name, value)
+    gitio.git(chat, "add", "--", *files)
+    if gitio.git(chat, "diff", "--cached", "--name-only"):
+        gitio.git(chat, "commit", "-m", "NPR chat result")
+        gitio.git(chat, "push", "--force-with-lease=" + ref + ":" + head, "origin", "HEAD:" + ref)
+
+
+def _fold_output(saved):
+    output = os.getenv("GITHUB_OUTPUT")
+    if output and saved:
+        with Path(output).open("a", encoding="utf-8") as file:
+            file.write("saved=true\n")
+
+
+
+def worker(chat, state):
+    ref = os.environ["NPR_CHAT_REF"]
+    require(ref in {"refs/heads/npr/chat", "refs/heads/architecture/literary-orchestration"},
+            "Invalid chat ref")
+    server, seal = _server_key()
+    raw = (chat / REQUEST).read_bytes() if (chat / REQUEST).is_file() else None
+    request = object_response(raw) if raw else {"op": "bootstrap"}
+    if request["op"] == "bootstrap":
+        _send(chat, ref, raw, {PUBLIC: {"server": _b64(server.public_key().public_bytes_raw())}})
+        return
+    require(set(request) == {"schema", "op", "nonce", "client", "payload"} and request["schema"] == SCHEMA,
+            "Invalid command envelope")
+    key = _shared(server, request["client"])
+    prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
+    if prior.get("nonce") == request["nonce"]:
+        previous = _decrypt(key, prior["payload"], "result:" + request["nonce"])
+        _fold_output(previous.get("status") == "saved")
+        return
+    metadata = {k: v for k, v in request.items() if k != "payload"}
+    body = _decrypt(key, request["payload"], dumps(metadata))
+    live = ref == "refs/heads/npr/chat"
+    saved_files = {}
+    try:
+        with tempfile.TemporaryDirectory(prefix="npr-pins-") as folder:
+            pins_dir = Path(folder)
+            available = {}
+            if (chat / PINS).is_file():
+                available = _decrypt(seal, _read(chat / PINS)["sealed"], "chapter cache")
+            if request["op"] == "configure":
+                pins = {**available, **body["pins"]}
+                context = _context(state, pins_dir, pins)
+                saved_files[PINS] = {"sealed": _encrypt(seal, pins, "chapter cache")}
+                result = {"status": "ready", "id": context.nxt["cursor"]}
+            else:
+                if request["op"] == "prepare":
+                    body["pins"] = {**available, **body.get("pins", {})}
+                result = execute(request["op"], body, state, pins_dir, seal, live=live,
+                                 emit=lambda event: print(dumps(event), flush=True))
+    except ProviderUnavailable as error:
+        result = {"status": "unavailable", "role": error.role, "reason": error.reason}
+    except AuthorRevision as error:
+        result = {"status": "author", "issue": str(error)}
+    except gitio.Conflict:
+        result = {"status": "conflict"}
+    except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
+        result = {"status": "error", "reason": type(error).__name__, "detail": str(error)[:650]}
+    _fold_output(result.get("status") == "saved")
+    saved_files[RESULT] = {"nonce": request["nonce"],
+                           "payload": _encrypt(key, result, "result:" + request["nonce"])}
+    _send(chat, ref, raw, saved_files)
+
+
+def main(argv=None):
+    cli = argparse.ArgumentParser(description=__doc__)
+    sub = cli.add_subparsers(dest="command", required=True)
+    job = sub.add_parser("worker")
+    job.add_argument("--chat", type=Path, required=True)
+    job.add_argument("--state", type=Path, required=True)
+    for name in ("request", "reply"):
+        parser = sub.add_parser(name)
+        parser.add_argument("--key", type=Path, required=True)
+        parser.add_argument("--public", type=Path, required=True)
+        if name == "request":
+            parser.add_argument("op", choices=("configure", "prepare", "revise", "finish"))
+            parser.add_argument("--prepared", type=Path)
+            parser.add_argument("--pins", type=Path)
+            parser.add_argument("--replay", type=Path)
+            parser.add_argument("--new-chat", action="store_true")
+        else:
+            parser.add_argument("--request", type=Path, required=True)
+    args = cli.parse_args(argv)
+    if args.command == "worker":
+        worker(args.chat, args.state)
+        return
+    client, public = _safe_key(args.key), _read(args.public)["server"]
+    if args.command == "reply":
+        print(dumps(get_reply(object_response(sys.stdin.buffer.read()), _read(args.request), public, client)))
+        return
+    value = sys.stdin.buffer.read().decode("utf-8")
+    previous = _read(args.prepared) if args.prepared else {}
+    if args.op in ("configure", "prepare"):
+        payload = {} if args.op == "configure" else {"player": value, "new_chat": args.new_chat}
+        if args.pins:
+            payload["pins"] = {p.name: p.read_text(encoding="utf-8") for p in args.pins.iterdir()
+                               if p.is_file() and HEX.fullmatch(p.name)}
+        if previous.get("pin_cache"):
+            payload["pin_cache"] = previous["pin_cache"]
+        if args.replay:
+            payload["replay"] = _read(args.replay)["replay"]
+    else:
+        payload = {"capsule": previous["capsule"], "correction" if args.op == "revise" else "scene": value}
+    print(dumps(make_request(args.op, payload, public, client)))
+
+
+if __name__ == "__main__":
+    main()

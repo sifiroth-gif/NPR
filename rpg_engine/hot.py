@@ -34,7 +34,7 @@ from pathlib import Path
 
 from . import cognition, history_access, narrative
 from .history_access import turn_digest as _turn_digest
-from . import acquaint, aging, arcs, body, canon, claims, drama, echo, expertise, favor, limits, style, continuity_guard, directives, dread, fight, identity, inquiry, keeper, lore, merge, nextpack, npc_memory, plot, presence, prose_lint, will
+from . import acquaint, aging, arcs, body, canon, claims, drama, echo, expertise, favor, limits, continuity_guard, directives, dread, fight, identity, inquiry, keeper, lore, merge, nextpack, npc_memory, plot, presence, will
 
 SCHEMA = "npr-hot/2"
 TURN_SCHEMA = "npr-turn/2"
@@ -46,11 +46,6 @@ SECRET_PATH = "recovery/GM_ONLY.json"   # скрытая правда, зака�
 UNDO_PATH = "recovery/UNDO.GM_ONLY.json"   # снимок для amend последнего хода: отдельно, чтобы GM_ONLY читался целиком
 SECRET_SCHEMA = "npr-gm-only/2"
 CHECKS_PATH = "recovery/CHECKS.json"   # замечания свёртки: ведущий читает перед новой сценой
-# Запись хода — не пересказ сцены: длинная бухгалтерия задерживает ответ ведущего.
-SITUATION_NORM = 600
-SITUATION_MAX = 900
-STATE_MAX = 400
-BOOKKEEPING_NORM = 4000    # весь ход сверх gm и player: сейчас медиана около 8000, больше самой сцены
 CHECKS_KEEP = 16
 
 TURN_ID = re.compile(r"s(\d{2})\.text\.(\d{3,4})")
@@ -63,7 +58,6 @@ KNOWS_LIMIT = 8       # в HOT — последние; все знания на 
 CHRONICLE_IN_HOT = 10   # 23.11.2026: было 4 — ведущий терял ход сессии; полная хроника — archive/session-NNN-chronicle.md
 CANON_IN_HOT = 6
 CANON_ARCHIVE = "archive/shiki-canon.jsonl"
-LINT_KEEP = 3
 RESOLVED_KEEP = 6
 CALENDAR_AHEAD = 14
 # байт. Единый норматив (19.11.2026): выше HOT_LIMIT свёртка блокируется и пишет
@@ -193,7 +187,11 @@ def validate_turn(turn):
     # S34.053: actual input coverage is an admission condition, not a post-hoc note.
     # The independent chat gate runs before CAS; this protects state from bypass.
     from . import player_gate
-    if player_gate.required(turn):
+    if isinstance(turn.get("review"), dict) and turn["review"].get("agent_protocol") == "npr-agents/1":
+        from . import agent_memory, agency
+        agency.validate(turn)
+        agent_memory.verify(turn)
+    elif player_gate.required(turn):
         verdict = player_gate.inspect(turn)
         if not verdict["ok"]:
             raise TurnError("PLAYER_GATE: " + "; ".join(verdict["errors"]))
@@ -648,16 +646,6 @@ def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
                        "awaiting": turn.get("awaiting", "player")})
         cursor.update(heading(turn["at"], year_offset=hot.get("calendar", {}).get("year_offset", 1277)))
         hot["last"] = _last_entry(turn)
-        report = _lint(turn["gm"], _npc_names(hot))
-        lint = hot.setdefault("lint", {})
-        recent = [r for r in lint.get("recent", []) if r["id"] != turn["id"]]
-        recent.append({"id": turn["id"], "score": report["score"], "verdict": report["verdict"],
-                       "hits": [{"rule": h["rule"], "quote": h["quote"]} for h in report["hits"][:6]]})
-        lint["recent"] = recent[-LINT_KEEP:]
-        totals = lint.setdefault("session_totals", {})
-        for rule, count in report["by_rule"].items():
-            totals[rule] = totals.get(rule, 0) + count
-        lint["note"] = prose_lint.GM_NOTE
     else:
         cursor["seq"] = number
         cursor["id"] = turn["id"]
@@ -691,7 +679,8 @@ def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
     npc_memory.apply(hot, turn, inner)
     will.track(hot, turn, inner)
     dread.after_turn(hot, turn, inner, delta)
-    continuity_guard.check_turn(hot, turn)
+    if (turn.get("review") or {}).get("agent_protocol") != "npr-agents/1":
+        continuity_guard.check_turn(hot, turn)
     from . import news, obligations
     news.accept(hot, turn)
     obligations.accept(hot, turn)
@@ -934,31 +923,6 @@ def _archive_canon(state_dir, hot):
 
 
 KEEPER_FILL = "memory/_curated/state_fill.json"
-
-
-def _lint(text, names=()):
-    """Диагностика, не регламент прозы. Книжная речь без жирной подписи допустима."""
-    report = prose_lint.lint(text)
-    for hit in (prose_lint.mechanics(text),):
-        if hit:   # числа механики в прозе
-            report["hits"].insert(0, hit)
-            report["by_rule"][hit["rule"]] = report["by_rule"].get(hit["rule"], 0) + 1
-            report["advice"][hit["rule"]] = prose_lint.ADVICE[hit["rule"]]
-            report["verdict"] = "переписать"
-    for hit in (prose_lint.interior(text, names) if names else None, prose_lint.menu(text)):
-        if hit:   # мысли NPC, меню в конце хода — замечание, не переписывание
-            report["hits"].insert(0, hit)
-            report["by_rule"][hit["rule"]] = report["by_rule"].get(hit["rule"], 0) + 1
-            report["advice"][hit["rule"]] = prose_lint.ADVICE[hit["rule"]]
-            if report.get("verdict") == "чисто":
-                report["verdict"] = "шум"
-    return report
-
-
-def _npc_names(hot):
-    """Имена карточек для сторожа перспективы: все, кроме Шики и Немеры."""
-    return [str(c.get("name")) for k, c in (hot.get("cast") or {}).items()
-            if isinstance(c, dict) and c.get("name") and k not in ("shiki", "nemera")]
 
 
 def _apply_fix(hot, fix):
@@ -1368,41 +1332,6 @@ def _checks_payload(hot):
                     "(d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."}
 
 
-def _write_notes(hot, turn):
-    """Замечание kind=write: запись хода длиннее нужного или страницы читаются повторно."""
-    if turn.get("kind") == "ooc":
-        return []
-    notes = []
-    extra = sorted(set(turn.get("review") or {}) - {"predecessor"})
-    if extra:
-        notes.append(f"review: нужен только predecessor, {', '.join(extra)} не пиши")
-    delta = turn.get("d") or {}
-    situation = str(((delta.get("scene") or {}) if isinstance(delta.get("scene"), dict) else {}).get("situation") or "")
-    if len(situation) > SITUATION_MAX:
-        notes.append(f"d.scene.situation {len(situation)} знаков: только перемена и то, что нужно "
-                     f"следующему ходу, до {SITUATION_NORM}; знания NPC — в knows+, не в situation")
-    extra_chars = len(json.dumps({k: v for k, v in turn.items() if k not in ("gm", "player")},
-                                 ensure_ascii=False))
-    if extra_chars > BOOKKEEPING_NORM:
-        parts = sorted(((len(json.dumps(v, ensure_ascii=False)), k) for k, v in delta.items()), reverse=True)[:3]
-        notes.append(f"вся запись сверх сцены {extra_chars} знаков (норма до {BOOKKEEPING_NORM}); крупнее всего: "
-                     + ", ".join(f"{k} {n}" for n, k in parts))
-    long_state = [k for k, v in (delta.get("cast") or {}).items()
-                  if isinstance(v, dict) and len(str(v.get("state") or "")) > STATE_MAX]
-    if long_state:
-        notes.append(f"state у {', '.join(long_state)} длиннее {STATE_MAX} знаков: одна-две фразы о перемене")
-    read = [str(r) for r in turn.get("read") or []]
-    fold_info = hot.setdefault("fold", {})
-    again = [r for r in read if r in (fold_info.get("last_read") or [])]
-    fold_info["last_read"] = read
-    if again:
-        notes.append(f"повторно открыты {', '.join(again)}: страница уже в этом чате, перед ходом "
-                     "достаточно recovery/NEXT.json")
-    if not notes:
-        return []
-    return [{"turn": turn["id"], "kind": "write", "text": "Запись хода: " + "; ".join(notes) + "."}]
-
-
 def _write_checks(state_dir, hot):
     """Короткий открытый файл замечаний: читается за один запрос перед новой сценой."""
     payload = _checks_payload(hot)
@@ -1436,7 +1365,6 @@ def ensure_npc_memory(state_dir, hot):
         for path in sorted((state_dir / "archive").glob("session-*-turns.jsonl"))[-2:]:
             rows += [json.loads(r) for r in path.read_text(encoding="utf-8").splitlines() if r.strip()]
         rows.sort(key=lambda r: npc_memory._order(r.get("id", "")))
-        dread.seed_motifs(hot, rows)
     cast_dir = state_dir / CAST_DIR
     for path in sorted(cast_dir.glob("*.json")) if cast_dir.is_dir() else ():
         if path.stem in (hot.get("cast") or {}):
@@ -1542,7 +1470,7 @@ def fold(state_dir):
             if turn.get("kind") not in ("ooc", "technical", "void"):
                 name_notes += npc_memory.check_marks(base, turn, archived, _always_present(state_dir))
                 # Сторож канона и уход манеры — только при нарушении: чистый ход ничего не добавляет.
-                hot.setdefault("_checks", []).extend(canon.guard(state_dir, turn) + style.drift(state_dir, turn))
+                hot.setdefault("_checks", []).extend(canon.guard(state_dir, turn))
             # Состав по подписям реплик, если ведущий не записал present (код не правит его запись).
             # Resolve generic dialogue labels within the actual scene, not the global roster.
             # Explicit renames in this turn take effect for its speech immediately.
@@ -1592,7 +1520,6 @@ def fold(state_dir):
                 witnesses = [k for k in dict.fromkeys(present_before + present_after) if k not in always]
                 lore_new.extend({"entry": e, "key": k, "turn": turn["id"]} for e, k in
                                 lore.track(hot, turn, lore_entries, witnesses, names))
-                checks.extend(_write_notes(hot, turn))
                 checks.extend(inquiry.track(hot, turn))
                 if visited is None:
                     visited = claims.places(state_dir)
@@ -1630,6 +1557,8 @@ def fold(state_dir):
         by_session.setdefault(turn_number(turn["id"])[0], []).append(turn)
     for session, batch in by_session.items():
         _append_log(state_dir, session, batch)
+        from . import agent_memory
+        agent_memory.record(state_dir, session, batch)
     from . import wiki
     if not (state_dir / wiki.DELTAS_DIR).is_dir():
         try:  # разово: прошлые дельты из истории TURN.json (в Actions история полная)
@@ -1648,7 +1577,7 @@ def fold(state_dir):
     _archive_canon(state_dir, hot)
     _trim_inactive_cast(hot)
     # Замечания плана — текущее состояние, не события: каждая свёртка заменяет прежние.
-    hot["_checks"] = [c for c in hot.get("_checks", []) if c.get("kind") not in ("plot", "will")]
+    hot["_checks"] = [c for c in hot.get("_checks", []) if c.get("kind") not in ("plot", "will", "style", "write")]
     hot["_checks"].extend(plot.review(hot, applied))
     hot["_checks"].extend(will.review(hot, applied))
     # Заготовки хранителя — после ходов: исправление хода (amend) восстанавливает
@@ -1751,7 +1680,7 @@ def fold(state_dir):
         meaning_report = _recall_layer(engine_root, state_dir, hot)
         mark("meaning")
     from . import recall_request
-    extra = _canon_and_style(state_dir, hot, applied)
+    extra = _canon_context(state_dir, hot, applied)
     extra["knows"] = _knows(state_dir, hot, met, lore_entries, skill_seed)
     extra["current_facts"] = entity_memory.current_view(
         ledger, (hot.get("scene") or {}).get("present") or [],
@@ -1809,12 +1738,11 @@ def fold(state_dir):
             "heuristic_history": heuristic, "meaning": meaning_report, "wiki": wiki_report,
             # Историческая память присутствующих: работал ли смысловой слой и сколько эпизодов у кого.
             "past": {"meaning": ((hot.get("fold") or {}).get("past") or {}).get("meaning"),
-                     "episodes": {k: len(v) for k, v in (extra.get("past") or {}).items()}},
-            "lint": [(r["id"], r["verdict"]) for r in hot.get("lint", {}).get("recent", [])]}
+                     "episodes": {k: len(v) for k, v in (extra.get("past") or {}).items()}}}
 
 
-def _canon_and_style(state_dir, hot, applied):
-    """Свод канона, канон к сцене, сверка раз в 20 ходов, эталоны и образец манеры; длина чата."""
+def _canon_context(state_dir, hot, applied):
+    """Canonical context and campaign capabilities."""
     engine_root = Path(__file__).resolve().parents[1]
     extra = {}
     from . import capabilities
@@ -1826,16 +1754,14 @@ def _canon_and_style(state_dir, hot, applied):
                                               "text": f"capabilities: {type(exc).__name__}: {exc}"})
     for name, step in (("canon_digest", lambda: canon.digest(state_dir)),
                        ("canon", lambda: canon.for_scene(state_dir, hot, applied, engine_root)),
-                       ("canon_review", lambda: canon.review(state_dir, hot)),
-                       ("style_tagged", lambda: style.tag(state_dir, applied)),
-                       ("style", lambda: style.sample(state_dir, hot, applied))):
+                       ("canon_review", lambda: canon.review(state_dir, hot))):
         try:
             value = step()
         except Exception as exc:   # производное: сбой не останавливает свёртку
             hot.setdefault("_checks", []).append({"turn": (hot.get("cursor") or {}).get("id"), "kind": "memory",
                                                   "text": f"{name}: {type(exc).__name__}: {exc}"})
             continue
-        if value and name in ("canon", "canon_review", "style"):
+        if value and name in ("canon", "canon_review"):
             extra[name] = value
     return extra
 
@@ -1989,14 +1915,6 @@ def bootstrap(state_dir, seed):
     hot["cursor"] = {"id": latest["id"], "seq": number, "at": latest["at"], "place": latest["place"],
                      "awaiting": "player", **heading(latest["at"], year_offset=offset)}
     hot["last"] = _last_entry(latest)
-    totals, recent = {}, []
-    for turn in ordered:
-        report = _lint(turn["gm"])
-        for rule, count in report["by_rule"].items():
-            totals[rule] = totals.get(rule, 0) + count
-        recent.append({"id": turn["id"], "score": report["score"], "verdict": report["verdict"],
-                       "hits": [{"rule": h["rule"], "quote": h["quote"]} for h in report["hits"][:6]]})
-    hot["lint"] = {"recent": recent[-LINT_KEEP:], "session_totals": totals, "note": prose_lint.GM_NOTE}
     present = hot.get("scene", {}).get("present", [])
     for key in present:
         if key in hot.get("cast", {}):

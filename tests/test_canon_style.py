@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from rpg_engine import canon, hot, limits, style
+from rpg_engine import canon, hot, limits
 
 ROOT = Path(__file__).resolve().parents[1]
 CANON = [
@@ -140,26 +140,6 @@ SCENE = ("<text color=\"secondary\" size=\"xs\">8 марта</text>\n\n### Ку�
                         "собаки и стояли пустые корзины торговцев. Где-то хлопнула ставня." for _ in range(6)])
          + "\n\n**Сэйна:** — Ты вернулся.\n\n**Мугами Шики:** — Ненадолго.\n\n**Ход Шики.**")
 
-
-class StyleTest(unittest.TestCase):
-    def test_tag_sample_and_drift(self):
-        state = Path(tempfile.mkdtemp())
-        (state / "archive").mkdir()
-        rows = [{"id": "s11.text.001", "gm": SCENE}, {"id": "s11.text.002", "gm": SCENE.replace("Сэйна", "Нори")}]
-        (state / "archive/session-011-turns.jsonl").write_text(
-            "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
-        added = style.tag(state, [{"id": "s11.text.002", "player": "#эталон, иду дальше"},
-                                  {"id": "s11.text.003", "player": "#эталон s11.text.002"}])
-        self.assertEqual(added, ["s11.text.001", "s11.text.002"])
-        self.assertNotIn("<text", style.load(state)[0]["text"])
-        h = {"cursor": {"id": "s11.text.003", "place": "Куса. Улица"}, "scene": {"situation": "дождь в Кусе"}}
-        got = style.sample(state, h, [{"id": "s11.text.003", "player": "Иду под дождём"}])
-        self.assertIn("Дождь", got["sample"])
-        style.seed_baseline(state, ["s11.text.001", "s11.text.002"], "тест")
-        choppy = "\n\n".join(["Тихо.", "Он ждёт.", "Капля.", "Ещё одна.", "Шорох.", "Никого.", "Снова тихо."] * 2)
-        notes = style.drift(state, {"id": "s11.text.004", "gm": choppy})
-        self.assertIn("Манера ушла", notes[0]["text"])
-        self.assertEqual(style.drift(state, {"id": "s11.text.005", "gm": SCENE}), [])
 
 
 if __name__ == "__main__":

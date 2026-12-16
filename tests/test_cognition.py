@@ -2,7 +2,7 @@ import copy
 import unittest
 from unittest.mock import patch
 
-from rpg_engine import cognition, hot
+from rpg_engine import agency, cognition, hot
 
 
 STIMULUS = "На столе лежат три подписанных договора."
@@ -32,6 +32,15 @@ def turn(row=None, *, ident="s18.text.102"):
 
 
 class CognitionTests(unittest.TestCase):
+    def test_live_turn_applies_explicit_cognition_without_legacy_speech_trigger(self):
+        t = turn()
+        t["review"] = {"agent_protocol": agency.PROTOCOL}
+        self.assertEqual(cognition.review(state(), t), ([], {}))
+        explicit = turn(record(stimulus="Несуществующая реплика"))
+        explicit["review"] = t["review"]
+        errors, _ = cognition.review(state(), explicit)
+        self.assertTrue(any("stimulus" in error for error in errors))
+
     def test_affect_is_separate_and_stakes_matter(self):
         self.assertEqual(cognition.affect_strength(20, "kankuro", "routine"), 0)
         self.assertEqual(cognition.affect_strength(8, "kankuro", "disruptive"), 1)

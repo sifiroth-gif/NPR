@@ -5,7 +5,6 @@
   const CLUE = /^c[0-9]{2,3}$/;
   const AT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
   const CHANNELS = ["witness", "message", "document", "trace"];
-  const CRITERIA = ["agency", "causality", "perspective", "prose"];
   const PACING = /^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжи(?: игру)?|продолжить|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$/i;
   const TIME_SKIP = /^(?:ну\s+)?(?:дальше(?:\s+по\s+(?:игре|сцене))?\s+до\s+(?:следующего\s+)?события(?:[,\s]+не\s*обязательно\s+сюжетного)?(?:[.!…]\s*ничего(?:\s+же)?\s+не\s+происходит(?:\s+как\s+такового)?)?[.!…\s]*$|(?:перемотай|пропусти)(?:[.!…\s]|$)|ускорь(?:\s+время(?:[.!…,\s]|$)|[.!…\s]*$))/i;
   const isText = value => typeof value === "string" && Boolean(value.trim());
@@ -292,21 +291,11 @@
     return {writer: copy(writer), seed, seal: digest(seed)};
   }
 
-  function submit(locked, draft, editorial, playerGate) {
+  function submit(locked, draft, _legacy, playerGate) {
     require(locked?.seal === digest(locked.seed), "исход изменён после фиксации");
     const record = JSON.parse(locked.seed);
     require(isText(draft?.gm), "нет художественного текста");
     const prose = digest(draft.gm);
-    const m = /^s(\d+)\.text\.(\d+)$/.exec(String(record.turn.id || ""));
-    const freeProse = !!m && (+m[1] > 44 || (+m[1] === 44 && +m[2] >= 27));
-    if (!freeProse) {
-      require(editorial?.text_sha256 === prose, "редактура относится к другой версии прозы");
-      for (const key of CRITERIA) {
-        const row = editorial[key];
-        require(row?.ok === true && isText(row.reason) && isText(row.quote) && draft.gm.includes(row.quote),
-          "редактор не подтвердил критерий " + key);
-      }
-    }
     for (const clue of record.writer.observations) {
       const quote = draft.evidence?.[clue.id];
       require(isText(quote) && draft.gm.includes(quote), "в прозе отсутствует допущенное свидетельство");
