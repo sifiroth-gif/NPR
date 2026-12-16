@@ -1,0 +1,21 @@
+name: GLM writer offline test
+on:
+  push:
+    branches: [tech/glm-writer-2026-12-16]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test writer integration without API keys
+        run: |
+          python -m unittest discover -s tests -p test_openrouter_writer.py -v
+          python -m unittest discover -s tests -p test_literary_agent.py -v
