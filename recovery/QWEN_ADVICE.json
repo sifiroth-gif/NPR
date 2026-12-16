@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.062",
-  "anchor": "s46.text.062",
+  "checkpoint": "s46.text.063",
+  "anchor": "s46.text.063",
   "source_hashes": {
+    "s46.text.063": "5464be961efc8e182eb0d4356cbb041d3e8b36896c21097683dcf9b39c72e11f",
     "s46.text.062": "cee1dfb3ab5ce6a3daff30df2de9357f38d94ef84f18dd83466abdc176fcec73",
-    "s46.text.061": "c94b972d5bb8fad82ab0b6a4c0d640112a3e23773638f22e21b08539c56b48d5",
-    "s22.text.060": "c566fd455c43c95c0be828cad5916f5c4e0d1bfb33e9fdc62f8078ed300216d8",
-    "s46.text.060": "9b824e0af3bf12db0a798fe7201f9ee90eda5bf15e8edf777b6a7fe78ced0072",
-    "s46.text.054": "2e9e1fa01396a118b0fbc6f77957b01ccd5c537f7a1003f788f1acdd16e04c01"
+    "s26.text.007": "e9b8b0454716879baeacbdab47e33877852c4e71bd6879222eae0a6ec2da5fe9",
+    "s40.text.087": "aa1f84a7217b0f8cc8402a8433244c6855e6cab1b62550cdfac8c092c411173d",
+    "s43.text.092": "1b86178022625abe88b33cd5fd1a311be2d139708a2bcb5598c1ac4410c845e1"
   },
   "ranges": {
+    "s46.text.063": [
+      1497,
+      2047
+    ],
     "s46.text.062": [
       2375,
       2821
     ],
-    "s46.text.061": [
-      0,
-      484
+    "s26.text.007": [
+      5108,
+      5402
     ],
-    "s22.text.060": [
-      1401,
-      1831
+    "s40.text.087": [
+      91,
+      609
     ],
-    "s46.text.060": [
-      887,
-      1353
-    ],
-    "s46.text.054": [
-      1703,
-      2055
+    "s43.text.092": [
+      1108,
+      1638
     ]
   },
   "selection": {
+    "s46.text.063": "recent",
     "s46.text.062": "recent",
-    "s46.text.061": "recent",
-    "s22.text.060": "route",
-    "s46.text.060": "e5",
-    "s46.text.054": "e5"
+    "s26.text.007": "route",
+    "s40.text.087": "e5",
+    "s43.text.092": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.062",
-    "request_sha256": "8057632b13a4372be79f3954d376b9ccefa1f106d56a1c09a4193a18d431e5b3",
+    "cursor": "s46.text.063",
+    "request_sha256": "3ddae9d06eb76ff7f7ea5a6fffd473d584b1e72af833ca80bb959f5d0ef8093a",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s46.text.062",
-        "quote": "— Как ты намерен ему это предложить. С глазу на глаз, в кабинете, за бумагой? Или так, как ты это сейчас сделал — с хохотом и при друзьях? Потому что если хохотом, то он тебе это припомнит."
+        "kind": "change",
+        "source": "s46.text.063",
+        "quote": "— Тогда, может быть, ваш друг поможет вам освободить тумбочку, Наруто-сама?"
+      },
+      {
+        "kind": "npc",
+        "source": "s40.text.087",
+        "quote": "— С превеликим удовольствием. Только верни завтра к девяти."
       }
     ]
   }
