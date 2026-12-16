@@ -33,6 +33,11 @@ jobs:
           ref: ${{ github.sha }}
           path: _state
           persist-credentials: true
+          sparse-checkout: |
+            /recovery/TURN.json
+            /recovery/DEEPSEEK_WRITE_REQUEST.json
+            /recovery/DEEPSEEK_WRITE_RESULT.json
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -48,6 +53,8 @@ jobs:
             echo "New arbitration replaced this request"
             exit 0
           fi
+          python -m rpg_engine.deepseek_writer checkout-paths --state _state > "$RUNNER_TEMP/npr-writer-paths"
+          git -C _state sparse-checkout set --no-cone --stdin < "$RUNNER_TEMP/npr-writer-paths"
           echo "ready=true" >> "$GITHUB_OUTPUT"
       - name: Write and revise the resolved scene
         id: generate
