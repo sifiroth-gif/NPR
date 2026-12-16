@@ -1,7 +1,8 @@
 """External literary author for the ordinary Shiki chat.
 
 Only the host decides outcomes. This worker has no canonical write path.
-One paid generation per submitted arbitration packet; no model-side tools.
+Read-only episode agent: rehydrate accepted prose and approved historical sources,
+load both literary skills, then make one isolated paid author request. No model-side tools.
 """
 from __future__ import annotations
 
@@ -33,7 +34,7 @@ REFERENCES = {
 PROMPT = """Ты самостоятельный писатель русскоязычного интерактивного психологического романа «Мугами Шики».
 Арбитр уже разрешил мир, действия, исходы, время, цену и границу хода.
 Твоя работа — целая оригинальная художественная сцена, а не отчёт и не заполнение протокола.
-Используй полный литературный навык, психологию, драматургию и дословный выбранный референс.
+Используй оба полных литературных навыка (dark-literary-gm и Literary GM), психологию, драматургию и дословный выбранный референс. Оба навыка и библиотека сцен уже предоставлены в литературном материале; не требуются новые поиски. При различии общих установок приоритет у действующего авторства кампании: внутренняя жизнь Шики, включая мысли и чувства, принадлежит писателю, сознательная воля — игроку. Не превращай литературный материал в проверочный список и не воспроизводи прошлую сцену как композиционный шаблон.
 Изучи их до письма; после черновика художественно отредактируй всю сцену, сравнив с конкретным отрывком.
 Заимствуй способ изображения, не фабулу, не чужие имена, не голос автора.
 Изображай происходящее непосредственно; у каждого человека своё ремесло, возраст, мотив,
@@ -79,9 +80,13 @@ def request_digest(packet):
 
 
 def validate(packet):
-    require(isinstance(packet, dict) and set(packet) == {
-        "schema", "id", "predecessor", "turn_sha", "player", "header", "place",
-        "decision", "visible", "reference"}, "request envelope")
+    required = {"schema", "id", "predecessor", "turn_sha", "player", "header",
+                "place", "decision", "visible", "reference"}
+    require(isinstance(packet, dict) and required <= set(packet)
+            and set(packet) <= required | {"source_ids"}, "request envelope")
+    ids = packet.get("source_ids", [])
+    require(isinstance(ids, list) and all(isinstance(i, str) and TURN.fullmatch(i)
+            for i in ids), "historical source IDs")
     require(packet["schema"] == SCHEMA, "schema")
     for key in ("id", "predecessor"):
         require(isinstance(packet[key], str) and TURN.fullmatch(packet[key]), key)
@@ -105,12 +110,16 @@ def is_current(root, packet):
 def material(kind):
     root = authorial.SKILL_DIR
     refs = root / "references"
+    supplement = root.parent / "literary-gm"
     classic, filename = REFERENCES[kind]
     library = (refs / "horror-masters.md").read_text(encoding="utf-8")
     excerpt = re.search(rf"(?ms)^## {classic} — .*?(?=^## |\Z)", library)
     require(excerpt is not None, "reference missing")
     return {
         "literary_skill": (root / "SKILL.md").read_text(encoding="utf-8"),
+        "literary_gm_skill": (supplement / "SKILL.md").read_text(encoding="utf-8"),
+        "literary_gm_scene_library": (supplement / "references/scene-library.md").read_text(encoding="utf-8"),
+        "literary_gm_craft": (supplement / "references/craft.md").read_text(encoding="utf-8"),
         "classical_library": library,
         "selected_classical_reference": excerpt.group(),
         "selected_player_reference": (refs / filename).read_text(encoding="utf-8"),
@@ -120,16 +129,46 @@ def material(kind):
     }
 
 
+def author_input(root, packet):
+    """Build fresh literary input from accepted history, not the technical chat.
+
+    The arbiter authorizes source IDs and visible facts. The local worker fetches
+    complete published gm only; no raw journal, player history, or NEXT is sent.
+    """
+    from .episode import Episode, public_text
+
+    root = Path(root)
+    validate(packet)
+    require(is_current(root, packet), "stale arbitration")
+    previous = _json(root / "recovery/TURN.json")
+    episode = Episode(root, {"cursor": packet["predecessor"]},
+                      {previous["id"]: previous})
+    fields = dict(packet["visible"])
+    for key in ("setting", "people", "senses", "known_facts", "boundary"):
+        if fields.get(key, "").strip():
+            public_text(fields[key])
+    latest = next(reversed(episode.recent))
+    fields["previous_scene"] = episode.recent[latest]
+    fields["episode"] = {i: gm for i, gm in episode.recent.items() if i != latest}
+    fields["history"] = {i: episode.scene(i)
+                         for i in dict.fromkeys(packet.get("source_ids", []))
+                         if i not in episode.recent}
+    if fields.get("literary_gm", "").strip() == (
+            authorial.SKILL_DIR.parent / "literary-gm/SKILL.md").read_text(encoding="utf-8").strip():
+        fields.pop("literary_gm")  # bundled skill is loaded below
+    visible = {k: packet[k] for k in ("player", "header", "place", "decision")}
+    visible["visible"] = fields
+    visible["literary_material"] = material(packet["reference"])
+    return visible
+
+
 def generate(root):
     root = Path(root)
     packet = _json(root / REQUEST)
     validate(packet)
     require(is_current(root, packet), "stale arbitration")
     request_blob = blob(root, str(REQUEST))
-    # No NEXT, GM_ONLY, dice, technical delta, repository or secret in model input.
-    visible = {k: packet[k] for k in ("player", "header", "place", "decision", "visible")}
-    visible["literary_material"] = material(packet["reference"])
-    data = json.dumps(visible, ensure_ascii=False)
+    data = json.dumps(author_input(root, packet), ensure_ascii=False)
     require(len(data.encode()) <= MAX_INPUT_BYTES, "literary input size")
     key = os.environ.get("DEEPSEEK_API_KEY")
     require(key, "missing API key")

@@ -13,6 +13,7 @@ jobs:
       group: npr-gemma-literary-only
       cancel-in-progress: false
     if: >-
+      false &&
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       github.event.workflow_run.conclusion == 'success' &&

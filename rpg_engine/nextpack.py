@@ -698,7 +698,7 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                  extra={**(extra or {}), "narrative": chapter})
     _attach_source_routes(state_dir, pack)
     # Continue from the confirmed scene, within the existing context budget.
-    # Neither a scene summary nor a draft from Gemma is its source.
+    # A scene summary is not the source of the accepted episode.
     context = pack.get("scene_context")
     if context and not pack["fold_errors"] and authorial._pair(pack["next_id"]) >= authorial.FREE_PROSE_START:
         shiki = hot.get("shiki") or {}
@@ -725,13 +725,8 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
     # Optional independent dramaturgy, after canonical context and Qwen.
     from .deepseek_bridge import advice_for_pack as deepseek_advice_for_pack
     attach_advice(pack, deepseek_advice_for_pack(state_dir, pack))
-    # Optional literary proposal: cannot evict canon or Qwen evidence.
-    from .gemma_bridge import draft_for_pack
-    literary = draft_for_pack(state_dir, pack)
-    if literary and _size(pack) < TARGET_BYTES:
-        pack["gemma_draft"] = literary
-        if _size(pack) > TARGET_BYTES:
-            pack.pop("gemma_draft", None)
+    # Gemma retired from live writing (player decision, 16.12.2026).
+    pack.pop("gemma_draft", None)
     _attach_episode_sources(state_dir, pack, last_played)
     _write(state_dir, pack)
     return pack
@@ -760,5 +755,6 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
                           "rule": "Скажи игроку сейчас одной строкой вне игры: память не обновляется из-за предела, "
                                   "и предложи варианты из acts; выбор игрока исполни. Ходы не потеряны."}
     pack.pop("deepseek_advice", None)
+    pack.pop("gemma_draft", None)
     _write(state_dir, pack)
     return pack
