@@ -1,63 +1,118 @@
-name: OpenRouter isolated smoke test
+name: OpenRouter historical writer comparison
 on:
   push:
-    branches:
-      - tech/openrouter-smoke-2026-12-16
-    paths:
-      - .github/workflows/openrouter-smoke.yml
-permissions: {}
+    branches: [tech/openrouter-smoke-2026-12-16]
+    paths: [.github/workflows/openrouter-smoke.yml]
+permissions:
+  contents: read
+  actions: read
 jobs:
-  smoke:
+  compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 8
     steps:
-      - name: Recheck exact GLM 5.3 free literary generation
+      - uses: actions/checkout@v4
+        with:
+          ref: game-state/shiki
+          fetch-depth: 0
+          path: state
+          persist-credentials: false
+      - name: Locate original request commit and writer run
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd state
+          request_commit=$(git log --format=%H --fixed-strings --grep='shiki writer: s47.text.002' -1)
+          test -n "$request_commit"
+          test "$(git rev-parse "$request_commit:recovery/DEEPSEEK_WRITE_REQUEST.json")" = 7311416a30efb8a939429642fa1cd4574ad9e707
+          test "$(git rev-parse "$request_commit:recovery/TURN.json")" = 277fa53421d154fef07a005fbd89684e08792f01
+          git checkout --detach "$request_commit"
+          echo "request_commit=$request_commit" >> "$GITHUB_OUTPUT"
+          echo "Original request commit: $request_commit"
+          run_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$request_commit&event=push&per_page=100" --jq '.workflow_runs[] | select(.path | contains("deepseek-writer-live.yml")) | .id' | head -1)
+          test -n "$run_id"
+          echo "Original writer run: $run_id"
+          gh run view "$run_id" --repo "$GITHUB_REPOSITORY" --log > "$RUNNER_TEMP/original.log"
+          python - <<'PY'
+          import os,re
+          from pathlib import Path
+          s=Path(os.environ["RUNNER_TEMP"],"original.log").read_text()
+          # Checkout action prints the exact checked-out commit immediately after git log -1.
+          section=s.split("path: _engine",1)[-1]
+          lines=section.splitlines()
+          for i,line in enumerate(lines):
+              if "log -1" in line and "format=" in line:
+                  for follow in lines[i+1:i+5]:
+                      m=re.search(r"(?:^|\s)([0-9a-f]{40})\s*$",follow)
+                      if m:
+                          sha=m.group(1)
+                          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+                              print("engine_sha="+sha,file=out)
+                          print("Pinned writer engine:",sha)
+                          raise SystemExit(0)
+          raise SystemExit("FAIL: original engine checkout SHA could not be established")
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.source.outputs.engine_sha }}
+          path: engine
+          persist-credentials: false
+      - name: Rebuild original author input and test Gemma
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PYTHONPATH: ${{ github.workspace }}/engine
         run: |
           python - <<'PY'
-          import json, os, time, urllib.request, urllib.error
-          key = os.environ.get("OPENROUTER_API_KEY")
-          if not key:
-              raise SystemExit("FAIL: secret unavailable")
-          def request(path, payload=None):
-              req = urllib.request.Request("https://openrouter.ai/api/v1/" + path,
-                  data=json.dumps(payload).encode() if payload is not None else None,
-                  headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+          import json, os, time, urllib.request, urllib.error, hashlib
+          from pathlib import Path
+          from rpg_engine import deepseek_writer as w
+          root=Path("state").resolve()
+          packet=json.loads((root/w.REQUEST).read_text())
+          assert packet["id"]=="s47.text.002"
+          assert w.request_digest(packet)=="7ee165a461148704f46134ac222d9c19848432bc195209785abab48ae375e163"
+          context=w.author_input(root,packet)
+          original=w.model_payload(packet,context)
+          messages=original["messages"]
+          serialized=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
+          print("INPUT_SHA256",hashlib.sha256(serialized).hexdigest(),"bytes",len(serialized),flush=True)
+          print("EPISODE_SCENES",len(context["visible"]["episode"]),"HISTORY_SCENES",len(context["visible"]["history"]),flush=True)
+          key=os.environ["OPENROUTER_API_KEY"]
+          def call(path,payload=None):
+              req=urllib.request.Request("https://openrouter.ai/api/v1/"+path,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
               try:
-                  with urllib.request.urlopen(req, timeout=150) as r:
-                      print(path, "HTTP", r.status, flush=True)
+                  with urllib.request.urlopen(req,timeout=240) as r:
                       return json.load(r)
               except urllib.error.HTTPError as e:
                   try:
-                      err = json.load(e).get("error", {})
-                  except (ValueError, AttributeError):
-                      err = {}
-                  md = err.get("metadata") or {}
-                  print("HTTP", e.code, "message:", str(err.get("message",""))[:300], "provider:", md.get("provider_name"), "limit_source:", md.get("limit_source"), "retry_after:", e.headers.get("Retry-After"), flush=True)
+                      obj=json.load(e).get("error",{})
+                  except ValueError:
+                      obj={}
+                  md=obj.get("metadata") or {}
+                  print("HTTP",e.code,"provider",md.get("provider_name"),"limit_source",md.get("limit_source"),"retry_after",e.headers.get("Retry-After"),flush=True)
                   raise SystemExit(1)
-          info = request("key").get("data", {})
-          print("Key limit remaining:", info.get("limit_remaining"), flush=True)
-          models = request("models").get("data", [])
-          target = "z-ai/glm-5.3:free"
-          print("GLM catalog:", [(m.get("id"),m.get("pricing",{}).get("prompt"),m.get("pricing",{}).get("completion")) for m in models if "glm-5.3" in m.get("id","")], flush=True)
-          chosen = next((m for m in models if m.get("id") == target), None)
-          if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
-              raise SystemExit("Refusing unavailable or nonzero-price model")
-          print("Model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "parameters:", chosen.get("supported_parameters"), flush=True)
-          payload = {"model": target, "messages": [{"role":"system","content":"Ты русский писатель. Напиши цельную сцену, не пересказ. Живой книжный диалог, самостоятельные голоса, психологическая достоверность, подтекст, авторская проза. Игрок определяет сознательные поступки и реплики героя; ты изображаешь его чувства, мысли и тело. Не добавляй сознательного выбора героя. 250–400 слов. Не объясняй приёмы."},{"role":"user","content":"Вымышленная тестовая сцена вне игрового канона. Утром после ночного дежурства врач Павел возвращается в пустую ординаторскую, где его ждёт коллега Ирина, с которой он вчера поссорился. Павел не спал, болит плечо. Ирина хочет получить ключ от шкафа и не готова обсуждать вчерашний спор. Единственное сознательное действие игрока за Павла: он кладёт ключ на стол и говорит: «Я не хотел тебя подставлять». Дальше покажи реакцию Ирины, внутреннюю жизнь Павла и остановись до его следующего решения."}], "max_tokens": 8192, "reasoning":{"effort":"low"}, "provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
-          started = time.monotonic()
-          result = request("chat/completions", payload)
-          print("Generation seconds:", round(time.monotonic()-started,2), flush=True)
-          choice = result.get("choices", [])
-          print("Diagnostic:", {"model":result.get("model"),"provider":result.get("provider"),"usage":result.get("usage"),"finish":choice[0].get("finish_reason") if choice else None,"reasoning_chars":len((choice[0].get("message",{}).get("reasoning") or "")) if choice else 0}, flush=True)
-          if not choice or not choice[0].get("message", {}).get("content"):
-              raise SystemExit("FAIL: no completion content")
-          cost = result.get("usage", {}).get("cost")
-          print("Free completion OK; model:", result.get("model"), "provider:", result.get("provider"), "usage:", result.get("usage"), "finish:", choice[0].get("finish_reason"), flush=True)
-          if cost != 0 or result.get("model") not in (target,target.removesuffix(":free")):
-              raise SystemExit("FAIL: exact zero-cost model not confirmed")
-          print("SAMPLE_START", flush=True)
-          print(choice[0]["message"]["content"], flush=True)
-          print("SAMPLE_END", flush=True)
+          model="google/gemma-4-31b-it:free"
+          models=call("models")["data"]
+          item=next((x for x in models if x.get("id")==model),None)
+          print("GEMMA_FREE_IDS",[x["id"] for x in models if "gemma" in x["id"] and x["id"].endswith(":free")],flush=True)
+          if not item or any(float(item.get("pricing",{}).get(k,-1))!=0 for k in ("prompt","completion")):
+              raise SystemExit("FAIL: exact zero-price model unavailable")
+          print("MODEL",model,"CONTEXT",item.get("context_length"),"MAX_OUTPUT",item.get("top_provider",{}).get("max_completion_tokens"),flush=True)
+          payload={"model":model,"messages":messages,"max_tokens":min(original.get("max_tokens",8192),item.get("top_provider",{}).get("max_completion_tokens") or 8192),"provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
+          if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"enabled":False}
+          t=time.monotonic()
+          result=call("chat/completions",payload)
+          print("GENERATION_SECONDS",round(time.monotonic()-t,2),flush=True)
+          usage=result.get("usage") or {}
+          print("ACTUAL_MODEL",result.get("model"),"PROVIDER",result.get("provider"),"USAGE",json.dumps(usage),flush=True)
+          if usage.get("cost")!=0 or result.get("model") not in (model,model.removesuffix(":free")):
+              raise SystemExit("FAIL: zero-cost exact model not confirmed")
+          choice=result["choices"][0]
+          gm=choice["message"].get("content")
+          print("FINISH",choice.get("finish_reason"),flush=True)
+          if not gm: raise SystemExit("FAIL: no prose")
+          print("SAMPLE_START",flush=True)
+          print(gm,flush=True)
+          print("SAMPLE_END",flush=True)
           PY
