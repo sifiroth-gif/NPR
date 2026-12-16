@@ -699,5 +699,12 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
                           "tell": True,
                           "rule": "Скажи игроку сейчас одной строкой вне игры: память не обновляется из-за предела, "
                                   "и предложи варианты из acts; выбор игрока исполни. Ходы не потеряны."}
+    # Optional independent dramaturgy, after canonical context and existing assistants.
+    from .deepseek_bridge import advice_for_pack as deepseek_advice_for_pack
+    dramaturgy = deepseek_advice_for_pack(state_dir, pack)
+    if dramaturgy and _size(pack) < TARGET_BYTES:
+        pack["deepseek_advice"] = dramaturgy
+        if _size(pack) > TARGET_BYTES:
+            pack.pop("deepseek_advice", None)
     _write(state_dir, pack)
     return pack
