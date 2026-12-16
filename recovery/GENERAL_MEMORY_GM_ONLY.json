@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.010",
+  "cursor": "s47.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2856,18 +2856,13 @@
       "projections": [
         {
           "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
-          "seen": "s47.text.010",
-          "state": "Вернулся в кабинет с ответом хозяйственной службы и копией с пометами. Просит определить специалиста для санитарной проверки."
-        },
-        {
-          "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
-          "state": "Вернулся в кабинет с ответом хозяйственной службы и копией с пометами. Просит определить специалиста для санитарной проверки."
+          "seen": "s47.text.011",
+          "state": "Ушёл связаться с Карин по вопросу санитарной оценки жилья."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_secretary.json",
-        "recovery/HOT.json",
-        "s47.text.010"
+        "s47.text.011"
       ]
     },
     "fuchi_treasurer": {
@@ -14045,7 +14040,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.010",
+        "s47.text.011",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -43924,5 +43919,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4614
+  "source_turns_indexed": 4615
 }
