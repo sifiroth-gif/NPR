@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.005",
+  "cursor": "s47.text.006",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 516,
+      "mention_count": 517,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T15:21:00",
-          "excerpt": "Можете использовать любое понравившиеся место. А я пока позвони Итачи #по комсуникатору# Итачи можешь зайти? Мастеру: лучше, но как-то суховато что ли может нужно немного разгрузить навыки литературы и дать дипсику больше свобод в просмотре ист",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.002"
         },
         {
           "at": "0028-09-16T15:25:00",
@@ -5387,6 +5380,13 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.004"
+        },
+        {
+          "at": "0028-09-16T16:00:00",
+          "excerpt": "магу на середине строки. Коммуникатор лежал на подоконнике, там, где он его оставил после разговора с Итачи, — плоская тёмная пластина на фоне речного блеска. Он взял аппарат; металл под пальцами был тёплым от солнца. В кабинете стояла та послеобеденная тишина",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.006"
         }
       ],
       "projections": [
@@ -14038,7 +14038,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.005",
+        "s47.text.006",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -43917,5 +43917,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4609
+  "source_turns_indexed": 4610
 }
