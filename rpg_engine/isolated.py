@@ -147,7 +147,8 @@ class Context:
             self.nxt["lag"]["dice_for"] = self.nxt["next_id"]
             resource = (self.world.get("shiki") or {}).get("chakra")
             if isinstance(resource, dict) and resource.get("at"):
-                self.nxt["chakra"] = resource
+                details = fight.brief(self.world).get("chakra") or {}
+                self.nxt["chakra"] = {**resource, **details}
                 self.nxt["lag"]["chakra_at"] = resource["at"]
             window = ((self.world.get("_fight") or {}).get("active") or {}).get("reaction_window")
             if window:

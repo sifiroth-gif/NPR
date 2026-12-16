@@ -13,6 +13,9 @@ from .episode import ACTOR, ID, public_text
 REVIEW_PATCH = {"scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
                 "threads", "obligations", "canon+", "cognition"}
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
+REVIEW_SCOPES = {"player_will", "mechanics", "canon", "knowledge", "reaction"}
+MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
+                     "world_reviewed", "truth", "must_done", "news_delivered"}
 LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
 
 
@@ -310,9 +313,11 @@ class Turn:
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
                    "sources": self.data["sources"], "recent_memory": self.memory,
                    "actors": turn["d"]["scene"]["present"]}
+        confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         review_data = {**payload, "units": player_gate.units(self.player),
-                       "outcome": self.outcome, "rules": self.data["rules"], "world": self.data["world"],
-                       "available_evidence": dst}
+                       "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
+                                     "chapter": self.locked["receipt"]},
+                       "rules": self.data["rules"], "world": self.data["world"], "available_evidence": dst}
         with ThreadPoolExecutor(max_workers=2) as pool:
             keeper = pool.submit(self.models.call, "keeper", "extract", prompts.EXTRACT, payload)
             review = self.models.call("arbiter", "submit_review", prompts.REVIEW, review_data)
@@ -381,6 +386,13 @@ class Turn:
         turn = copy.deepcopy(base)
         gm = turn["gm"]
         if review.get("status") == "author":
+            scope = review.get("scope")
+            require(scope in REVIEW_SCOPES, "Recheck: an author objection needs a factual scope")
+            require(scope != "player_will" or review.get("actor") == "shiki",
+                    "Recheck: NPC initiative is not a player action")
+            quote = review.get("quote")
+            require(isinstance(quote, str) and quote.strip() and quote in gm,
+                    "Recheck: quote the concrete factual conflict in the scene")
             raise AuthorRevision(_text(review["issue"], "issue", 800))
         require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
         review = {"evidence": {}, "delta": {}, "units": [], **review}
