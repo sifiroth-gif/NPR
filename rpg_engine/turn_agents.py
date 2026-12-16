@@ -275,7 +275,7 @@ class Turn:
                         "acts": [public_text(value) for value in decision["acts"]],
                         "suggestion": {"actor": suggestion["actor"],
                                        "initiative": public_text(suggestion["initiative"])}
-                        if isinstance(suggestion, dict) and suggestion.get("actor")
+                        if isinstance(suggestion, dict) and suggestion.get("actor") not in (None, "", "shiki", "player")
                         and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
         opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
