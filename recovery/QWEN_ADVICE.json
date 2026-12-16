@@ -1,25 +1,25 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.017",
-  "anchor": "s47.text.017",
+  "checkpoint": "s47.text.018",
+  "anchor": "s47.text.018",
   "source_hashes": {
+    "s47.text.018": "89b99918557e56fc915f5561178bac0be04ec8b5680221b1a080f4495bf89925",
     "s47.text.017": "437ab1e281f0128baee8a8c4769624ad1cf0e048d22c789d5a18492e042faf46",
-    "s47.text.016": "e277637a2989753d0176c68de60858f7ede2e0f611916c97d070f1d5d02827e7",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
     "s47.text.015": "154f1a5d42379b3c8a93c2b4b9acdea15b42d359d235b67b4478a76cea591f07",
     "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880"
   },
   "ranges": {
-    "s47.text.017": [
-      7346,
-      7710
+    "s47.text.018": [
+      17057,
+      17450
     ],
-    "s47.text.016": [
-      3421,
-      3948
+    "s47.text.017": [
+      6177,
+      6746
     ],
     "s20.text.049": [
-      264,
+      382,
       622
     ],
     "s47.text.015": [
@@ -32,28 +32,23 @@
     ]
   },
   "selection": {
+    "s47.text.018": "recent",
     "s47.text.017": "recent",
-    "s47.text.016": "recent",
     "s20.text.049": "route",
     "s47.text.015": "e5",
     "s47.text.014": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.017",
-    "request_sha256": "1f8ccc7485e07e16e09d5d3f1604fe0994fad248218409f41fcd480df71eefe4",
+    "cursor": "s47.text.018",
+    "request_sha256": "b86d910a17747d4742f80d9ccbaf54e1438a9b4e3ffcf5ab437c5c90847fdbc8",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.017",
-        "quote": "Я готов под ним подписаться."
-      },
-      {
-        "kind": "npc",
-        "source": "s47.text.016",
-        "quote": "Но есть разница между человеком, который убил по решению, и человеком, который решил убивать, потому что не видел другого выхода, а потом всю жизнь отвечает за то, что не нашёл."
+        "source": "s47.text.018",
+        "quote": "— И ещё. Ты продиктовал двенадцать пунктов, не заглянув ни в одну бумагу."
       }
     ]
   }
