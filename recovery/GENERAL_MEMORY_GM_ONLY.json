@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.069",
+  "cursor": "s46.text.070",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2943,7 +2943,8 @@
         }
       ],
       "sources": [
-        "s46.text.019"
+        "s46.text.019",
+        "s46.text.070"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -10691,8 +10692,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s46.text.069"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -11123,7 +11123,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 422,
+      "mention_count": 423,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -11131,13 +11131,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-09-14T08:20:00",
-          "excerpt": "ервый сэнкагэ и основатель. Мы как раз специализируемся на медицине, а я ещё не забыл опыт работы с Орочимару, у меня хорошая фантазия и достаточно знаний хмммм что бы сделать из тебя.....ну не знаю....моржа **Четверг, 14 сентября 1305 года · 08:19–08:20** *Ос",
-          "source": "archive/session-045-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s45.text.010"
         },
         {
           "at": "0028-09-16T14:20:00",
@@ -11152,6 +11145,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.069"
+        },
+        {
+          "at": "0028-09-16T14:53:00",
+          "excerpt": "совсем молодую, ещё не исписанную прожитыми годами, когда Тобирама впервые склонился над его формулой в лаборатории Орочимару. Как непривычно было теперь замечать время на лице человека, которому он когда-то вернул жизнь. И вместе с тем как обыкновенно, как ес",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.070"
         }
       ],
       "projections": [
@@ -27076,6 +27076,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s46.text.070",
         "s46.text.069"
       ]
     },
@@ -42379,20 +42380,20 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.069",
-          "state": "В библиотеке академии, закончил объяснять преподавателю опечатку в формуле, узнал Шики, удивился неожиданной встрече, встал и поприветствовал.",
+          "seen": "s46.text.070",
+          "state": "Рад неожиданной встрече, заметил шляпу с иероглифом Рек, спросил о деревне и Карин; предложил Шики сесть.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "В библиотеке академии, закончил объяснять преподавателю опечатку в формуле, узнал Шики, удивился неожиданной встрече, встал и поприветствовал.",
+          "state": "Рад неожиданной встрече, заметил шляпу с иероглифом Рек, спросил о деревне и Карин; предложил Шики сесть.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s46.text.069"
+        "s46.text.070"
       ]
     },
     "torgovka": {
@@ -43304,7 +43305,7 @@
       "id": "yig_vault_collective",
       "kind": "npc",
       "label": "Хранилище",
-      "mention_count": 80,
+      "mention_count": 81,
       "mentions": [
         {
           "at": "0006-09-22T21:36:22",
@@ -43312,13 +43313,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.117"
-        },
-        {
-          "at": "0028-04-11T10:59:00",
-          "excerpt": "пол и поднялась. — Всё. Давай дальше. Только эти я сама потом уберу. Вскоре из шкафа показалось его старое деревянное хранилище для инструментов, а за ним, между стенкой шкафа и свёрнутым одеялом, обнаружился тонкий альбом в потёртом матерчатом переплёте. Нао ",
-          "source": "archive/session-039-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s39.text.020"
         },
         {
           "at": "0028-09-12T13:09:00",
@@ -43333,6 +43327,13 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.085"
+        },
+        {
+          "at": "0028-09-16T14:53:00",
+          "excerpt": "кновенно, как естественно выглядели эти морщины, эти чернила, эта книга, которую Второй Хокагэ не хотел возвращать в хранилище, пока не закончит работу. — А Карин как поживает? — *спросил Тобирама, придвигая стул.* — Давно её не видел. Кажется, с вашей свадьбы",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.070"
         }
       ],
       "projections": [
@@ -43910,5 +43911,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4598
+  "source_turns_indexed": 4599
 }
