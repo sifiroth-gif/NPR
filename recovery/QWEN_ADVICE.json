@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.013",
-  "anchor": "s47.text.013",
+  "checkpoint": "s47.text.014",
+  "anchor": "s47.text.014",
   "source_hashes": {
+    "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880",
     "s47.text.013": "d39eb5080e2e93244fb11fc1d0490b3992c25c51ce34b15c92da22924a828d59",
+    "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
     "s47.text.012": "662038a0b21375295bb3c75419163099ec3668c3db34f246c175c60fe8bad273",
-    "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
-    "s47.text.010": "aadf961ef6a1501ba91bd8bed44700f2ec30268c37114eb7373912e443ce0e67",
-    "s47.text.005": "5d9af8f026c3bdd6509e44789a97317bc35af58a66da792b5433bfbaba0be35f"
+    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88"
   },
   "ranges": {
+    "s47.text.014": [
+      6714,
+      7278
+    ],
     "s47.text.013": [
-      3478,
-      3859
+      1774,
+      2340
+    ],
+    "s20.text.049": [
+      264,
+      622
     ],
     "s47.text.012": [
       4126,
       4526
     ],
-    "s46.text.069": [
-      5056,
-      5504
-    ],
-    "s47.text.010": [
-      1347,
-      1817
-    ],
-    "s47.text.005": [
-      2529,
-      2923
+    "s47.text.002": [
+      1731,
+      2281
     ]
   },
   "selection": {
+    "s47.text.014": "recent",
     "s47.text.013": "recent",
-    "s47.text.012": "recent",
-    "s46.text.069": "route",
-    "s47.text.010": "e5",
-    "s47.text.005": "e5"
+    "s20.text.049": "route",
+    "s47.text.012": "e5",
+    "s47.text.002": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.013",
-    "request_sha256": "760235b8acc6fb565bec1f5f3cba8ff2741fa4e486a10280f789f02b358bacd4",
+    "cursor": "s47.text.014",
+    "request_sha256": "f6767f6a15a958e4921c729d43956aeb41c24bbb179954a45b551e14a669f7db",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.013",
-        "quote": "Шики чувствовал, как в нём медленно нарастает знакомое раздражение — с этими людьми он столько прошёл на войне, а теперь они, казалось, готовы были поссориться из-за бумаг."
+        "source": "s47.text.014",
+        "quote": "— Он ушёл нарочно, — ***сказал он негромко, без всякого удивления.***"
+      },
+      {
+        "kind": "npc",
+        "source": "s47.text.002",
+        "quote": "Он перевёл взгляд с белых волос на морщины у глаз, на тёмное косодэ без доспехов, потом на Шики, и в его лице не было ни испуга, ни удивления человека, застигнутого врасплох, — лишь быстрое, собранное внимание."
       }
     ]
   }
