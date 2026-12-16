@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.059",
+  "cursor": "s46.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7543,17 +7543,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.059",
-          "state": "Осмотрел дно, выбрал мелкий пологий участок для новичков и более сложный для остальных; вернулся к Шики, увидел прогресс, продемонстрировал Взрывную водяную волну."
+          "seen": "s46.text.060",
+          "state": "Услышал о трудностях Шики в Аду с созданием воды; заинтересован новой мыслью, уточняет, безопасно ли оставаться рядом."
         },
         {
-          "state": "Осмотрел дно, выбрал мелкий пологий участок для новичков и более сложный для остальных; вернулся к Шики, увидел прогресс, продемонстрировал Взрывную водяную волну."
+          "state": "Услышал о трудностях Шики в Аду с созданием воды; заинтересован новой мыслью, уточняет, безопасно ли оставаться рядом."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s46.text.059"
+        "s46.text.060"
       ]
     },
     "konan": {
@@ -10997,7 +10997,7 @@
       "id": "onoki",
       "kind": "npc",
       "label": "Ооноки",
-      "mention_count": 48,
+      "mention_count": 49,
       "mentions": [
         {
           "at": "0010-04-23T14:09:00",
@@ -11005,13 +11005,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.132"
-        },
-        {
-          "at": "0013-03-04T20:19:00",
-          "excerpt": "огибшим?! Договорённости в силе. И никаких претензий к тебе со стороны Кумогакурэ нет. Последним из пяти ответил Ооноки. **Ооноки:** — Бумаги он утопил… Хорошо хоть сам не утонул. Ивагакуре признаёт прежнее соглашение с Кагэро. Война закончилась, так что военн",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.120"
         },
         {
           "at": "0013-03-11T20:08:00",
@@ -11026,6 +11019,13 @@
           "source": "archive/session-029-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s29.text.064"
+        },
+        {
+          "at": "0028-09-16T14:20:00",
+          "excerpt": "коре задумался. — Помню, как ты тогда в Стране Железа рассказывал нам, откуда у тебя взялись глаза. Старик Ооноки так и сел, а я всё думал об Орочимару. Столько возни с Учиха — и ведь, по твоим словам, хватило одного волоса. Кисамэ поднял голову. Вода уже отст",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.060"
         }
       ],
       "projections": [
@@ -11127,7 +11127,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 420,
+      "mention_count": 421,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -11135,13 +11135,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-04-16T20:43:00",
-          "excerpt": "сторону решётки, а он просил у меня воды. Карин медленно села. Она знала, сколько лет Суйгецу провёл в лабораториях Орочимару. Когда-то ей самой приходилось проверять состояние людей, которых держали там против их воли. — Хорошо, что ты остался, — *сказала она",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.012"
         },
         {
           "at": "0028-08-19T15:20:00",
@@ -11156,6 +11149,13 @@
           "source": "archive/session-045-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s45.text.010"
+        },
+        {
+          "at": "0028-09-16T14:20:00",
+          "excerpt": "гда в Стране Железа рассказывал нам, откуда у тебя взялись глаза. Старик Ооноки так и сел, а я всё думал об Орочимару. Столько возни с Учиха — и ведь, по твоим словам, хватило одного волоса. Кисамэ поднял голову. Вода уже отступила с песчаного склона, оставив ",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.060"
         }
       ],
       "projections": [
@@ -17526,11 +17526,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.059",
+        "s46.text.060",
         "s46.text.055",
         "s46.text.056",
         "s46.text.057",
-        "s46.text.058"
+        "s46.text.058",
+        "s46.text.059"
       ]
     },
     "place:3d90ac1610db8e30": {
@@ -43886,5 +43887,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4588
+  "source_turns_indexed": 4589
 }
