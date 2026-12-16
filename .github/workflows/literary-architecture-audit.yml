@@ -67,7 +67,7 @@ jobs:
           if len(data.encode())>400000: raise SystemExit("Audit context exceeded bounded 400 KB")
           key=os.environ.get("DEEPSEEK_API_KEY")
           if not key: raise SystemExit("Missing DeepSeek API key")
-          payload={"model":"deepseek-flash","messages":[{"role":"system","content":prompt},{"role":"user","content":data}],"max_tokens":5000,"stream":False,"thinking":{"type":"enabled"}}
+          payload={"model":"deepseek-flash","messages":[{"role":"system","content":prompt},{"role":"user","content":data}],"max_tokens":6000,"stream":False,"thinking":{"type":"disabled"}}
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self,*a,**k): return None
           req=urllib.request.Request("https://api.deepseek.com/chat/completions",data=json.dumps(payload,ensure_ascii=False).encode(),headers={"Content-Type":"application/json","Authorization":"Bearer "+key},method="POST")
@@ -75,7 +75,9 @@ jobs:
               with urllib.request.build_opener(NoRedirect()).open(req,timeout=300) as res: result=json.loads(res.read(1024*1024))
           except urllib.error.HTTPError as e: raise SystemExit("DeepSeek HTTP "+str(e.code))
           msg=result["choices"][0]["message"]["content"]
-          if not isinstance(msg,str) or not msg.strip(): raise SystemExit("Empty audit")
+          if not isinstance(msg,str) or not msg.strip():
+              print("EMPTY_AUDIT_USAGE",json.dumps(result.get("usage",{})),"FINISH",result["choices"][0].get("finish_reason"))
+              raise SystemExit("Empty audit")
           out=pathlib.Path("audit-result.md")
           out.write_text("# Independent DeepSeek audit\n\n"+msg+"\n\nUsage: "+json.dumps(result.get("usage",{}))+"\n",encoding="utf-8")
           print("AUDIT_SOURCE_COUNT",len(sources),"INPUT_BYTES",len(data.encode()),"USAGE",json.dumps(result.get("usage",{})))
