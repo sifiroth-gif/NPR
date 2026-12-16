@@ -76,6 +76,7 @@ jobs:
           original=w.model_payload(packet,context)
           messages=original["messages"]
           serialized=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
+          assert hashlib.sha256(serialized).hexdigest()=="8273df18c2f1fab625f7d18803506022e1e2774318c7a54ee8ecc28fef27b854", "input drift"
           print("INPUT_SHA256",hashlib.sha256(serialized).hexdigest(),"bytes",len(serialized),flush=True)
           print("EPISODE_SCENES",len(context["visible"]["episode"]),"HISTORY_SCENES",len(context["visible"]["history"]),flush=True)
           key=os.environ["OPENROUTER_API_KEY"]
@@ -92,7 +93,7 @@ jobs:
                   md=obj.get("metadata") or {}
                   print("HTTP",e.code,"provider",md.get("provider_name"),"limit_source",md.get("limit_source"),"retry_after",e.headers.get("Retry-After"),flush=True)
                   raise SystemExit(1)
-          model="google/gemma-4-31b-it:free"
+          model="google/gemma-4-26b-a4b-it:free"
           models=call("models")["data"]
           item=next((x for x in models if x.get("id")==model),None)
           print("GEMMA_FREE_IDS",[x["id"] for x in models if "gemma" in x["id"] and x["id"].endswith(":free")],flush=True)
