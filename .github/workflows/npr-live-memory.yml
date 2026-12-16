@@ -20,6 +20,9 @@ on:
       - "recovery/SESSION_CLOSE.json"
       - "recovery/MEMORY_TRIM.json"
       - "recovery/RECALL.json"
+      - "recovery/NARRATIVE.json"
+      - "memory/_curated/will.GM_ONLY.json"
+      - "memory/_curated/keeper.GM_ONLY.json"
   workflow_dispatch:
     inputs:
       meaning_budget:

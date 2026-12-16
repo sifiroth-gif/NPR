@@ -150,6 +150,22 @@ class WorldDeliveryTest(unittest.TestCase):
         self.assertEqual(st["current"]["id"], e["id"])
         self.assertEqual(st["missed"], 0)
 
+    def test_recent_consequence_precedes_old_high_weight_without_losing_history(self):
+        h = state()
+        old = dict(event(1), at="0009-04-10T10:00:00", canon=True)
+        fresh = dict(event(2), at="0010-04-11T20:00:00")
+        h["_will"]["happened"] = [old, fresh]
+        st = news.migrate(h)
+        self.assertEqual(news.pending(h)[0]["id"], fresh["id"])
+        old["news"] = "offered"
+        st["current"] = dict(old, text="Историческое событие",
+                             set=aging._ordinal("s14.text.023"), set_at=h["cursor"]["at"])
+        h["cursor"].update(id="s14.text.024", at="0010-04-11T21:31:00")
+        news.step(h, [{"id": "s14.text.024", "gm": "Следующая реплика."}])
+        self.assertIn(old["id"], st["deferred"])
+        self.assertEqual(st["current"]["id"], fresh["id"])
+        self.assertEqual(st["delivered"], 0)
+
     def test_same_cursor_queue_selection_is_idempotent(self):
         h = state()
         items = [("scene", str(i), None) for i in range(7)]

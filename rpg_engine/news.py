@@ -34,6 +34,7 @@ HOLD_MAX = 12        # но не дольше стольких ходов
 LONG = 12            # исторический порог; длина сцены не управляет темпом
 TOP = 5              # весомых событий за кадром в NEXT.offscreen
 MIN_WEIGHT = 1
+RECENT_DAYS = 7  # приоритет текущих последствий, не срок удаления исторических вестей
 PATH = "recovery/PACE.json"
 BUREAU = re.compile(r"перечен|списо?к|хронолог|сверк|протокол|журнал|расхожден|копи[юяийе]|подтвержден|"
                     r"оценк|запис|реестр|отчёт|отчет|документальн", re.I)
@@ -229,6 +230,11 @@ def accept(hot, turn):
         state["last"], state["last_at"] = aging._ordinal(turn["id"]), turn["at"]
 
 
+def _recent(event, now):
+    at = _parse(event.get("at"))
+    return bool(now and at and 0 <= (now - at).total_seconds() <= RECENT_DAYS * 86400)
+
+
 def pending(hot):
     """Свежие события за кадром, ещё не ставшие вестью: весомые, новые — раньше."""
     from . import will
@@ -245,6 +251,8 @@ def pending(hot):
             events.append(event)
     events.sort(key=lambda e: str(e.get("at") or ""), reverse=True)
     events.sort(key=lambda e: -weight(hot, e))
+    if modern(hot):
+        events.sort(key=lambda e: not _recent(e, now))
     return events
 
 
@@ -273,7 +281,9 @@ def step(hot, applied):
         state["stepped"] = played[-1].get("id")
     current = state.get("current")
     rotated = False
-    if strict and current and _expired(current, now, at):
+    fresher = bool(strict and current and not _recent(current, at)
+                   and any(_recent(row, at) for row in pending(hot)))
+    if strict and current and (_expired(current, now, at) or fresher):
         # Rotate an inaccessible offer, without marking delivery or losing it.
         state.setdefault("deferred", {})[current["id"]] = dict(current, deferred_at=cursor.get("at"), deferred_turn=now)
         for event in will._state(hot).get("happened") or []:
@@ -377,7 +387,9 @@ def _view(state):
     if not current:
         return None
     if current.get("id"):
-        return {"id": current["id"], "must": "Весть " + current["id"] + " — " + current["text"] +
+        historic = ("Историческая весть; не текущая угроза. "
+                    if not _recent(current, _parse(state.get("at"))) and state.get("at") else "")
+        return {"id": current["id"], "must": historic + "Весть " + current["id"] + " — " + current["text"] +
                 " Это исход на указанную дату. Перед передачей сверь последующие события и доступный Шики канал. " +
                 "Устаревшее уместно лишь как часть прошлого. " +
                 "Доставка: d.news_delivered [{id,channel,quote}].", "why": current.get("why")}
