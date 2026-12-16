@@ -209,7 +209,7 @@ class Turn:
         nxt, world = self.ctx.nxt, self.ctx.world
         start, end = hot.parse_at(nxt["lag"]["at"]), hot.parse_at(at)
         present = list((world.get("scene") or {}).get("present") or [])
-        if (end < start or (end - start).total_seconds() > 300
+        if (end < start
                 or nxt.get("must") or nxt.get("must_pending")
                 or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active")):
             raise NeedsArbitration("Use prepare for mechanical or scheduled events")
