@@ -32,8 +32,10 @@ class LiteraryAgent(unittest.TestCase):
             self.assertEqual(context["visible"]["history"][PAST], HISTORY)
             self.assertIn("Автор интерактивной полифонической драмы", context["literary_material"]["literary_skill"])
             self.assertIn("# Literary GM", context["literary_material"]["literary_gm_skill"])
-            self.assertIn("Утверждённые пользователем образцы",
-                          context["literary_material"]["literary_gm_scene_library"])
+            baseline = context["literary_material"]["approved_scene_baseline"]
+            self.assertIn("Шики пошёл в резиденцию главы Кусы.", baseline)
+            self.assertIn("нам с тобой вдвоём поговорить или мне кого-нибудь позвать?", baseline)
+            self.assertNotIn("literary_gm_scene_library", context["literary_material"])
             material = context["literary_material"]
             self.assertIn("selected_classical_reference", material)
             self.assertIn("selected_player_reference", material)
