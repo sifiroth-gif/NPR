@@ -93,6 +93,21 @@ class ProviderTest(unittest.TestCase):
         self.assertTrue(request["tools"][0]["function"]["strict"])
         self.assertEqual(request["tool_choice"]["function"]["name"], "record_review")
 
+    def test_review_repairs_malformed_provider_json_with_identical_scene(self):
+        valid = {"status": "accept", "units": [], "evidence": [], "patch": [], "memory": [],
+                 "scope": "none", "actor": "", "quote": "", "issue": ""}
+        broken = tool_answer("record_review", valid)
+        broken["choices"][0]["message"]["tool_calls"][0]["function"]["arguments"] = '{"bad":'
+        transport = Transport([broken, tool_answer("record_review", valid)])
+        data = {"scene": 'Дословная сцена и "реплика".'}
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            review = agent_api.Models(opener=transport).call("arbiter", "submit_review", "Review", data)
+        self.assertEqual(review["memory"], [])
+        self.assertEqual(len(transport.requests), 2)
+        retry = json.loads(transport.requests[1][1]["messages"][1]["content"])
+        self.assertEqual(retry["scene"], data["scene"])
+        self.assertNotIn("prior_arguments", retry)
+
     def test_keeper_invalid_output_cannot_trigger_a_paid_retry(self):
         transport = Transport([answer('{"facts":[]}', usage={"cost": 0.1})])
         client = agent_api.Models(opener=transport)
