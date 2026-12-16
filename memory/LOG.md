@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.042: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 2
+- s46.text.041: Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
 - s46.text.040: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Куроцучи (`npc/kurotsuchi`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
 - s46.text.039: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), поправки игрока: 2
 - s46.text.038: Итачи Учиха (`npc/itachi`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
@@ -59,5 +61,3 @@
 - s45.text.028: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.027: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
 - s45.text.026: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), Тёдзюро (`npc/chojuro`)
-- s45.text.025: Тёдзюро (`npc/chojuro`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
-- s45.text.024: Тёдзюро (`npc/chojuro`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)

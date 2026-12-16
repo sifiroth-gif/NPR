@@ -1,12 +1,22 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s46.text.040",
+ "cursor": "s46.text.042",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s46.text.040",
-   "kind": "will",
-   "text": "«Служащий секретариата Футигакурэ» появляется уже 4 раз, а воли у него нет: задай d.cast.fuchi_secretary.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
+   "turn": "s46.text.042",
+   "kind": "drift",
+   "text": "fuchi_secretary: psyche.decides переписана без why"
+  },
+  {
+   "turn": "s46.text.042",
+   "kind": "drift",
+   "text": "fuchi_secretary: psyche.deep_fear переписана без why"
+  },
+  {
+   "turn": "s46.text.042",
+   "kind": "drift",
+   "text": "fuchi_secretary: psyche.boundary переписана без why"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
