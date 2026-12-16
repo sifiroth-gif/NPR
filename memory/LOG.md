@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.050: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.049: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.048: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.047: Сэкино Рёхэй (`npc/sekino_ryohei`)
@@ -60,4 +61,3 @@
 - s45.text.037: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), вещь `shiki_hiraishin_sakura_coin_s43`
 - s45.text.036: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), Тору (`npc/shige_patient_toru`), план сюжета
 - s45.text.034: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
-- s45.text.033: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
