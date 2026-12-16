@@ -346,11 +346,19 @@ class Turn:
         require(isinstance(extracted, dict) and set(extracted) == {
             "line", "situation", "states", "facts"}, "Invalid memory extraction")
         allowed = set(turn["d"]["scene"]["present"])
+        proposed = set(self.outcome["d"]["scene"]["present"])
         states = extracted["states"]
-        require(isinstance(states, dict) and set(states) <= allowed, "Unknown actor in memory extraction")
+        require(isinstance(states, dict) and set(states) <= allowed | proposed,
+                "Unknown actor in memory extraction")
         turn["line"] = _text(extracted["line"], "chronicle", hot.LINE_LIMIT)
         facts = []
+        require(isinstance(extracted["facts"], list), "Invalid extracted facts")
         for row in extracted["facts"]:
+            require(isinstance(row, dict), "Invalid extracted fact")
+            # A primary source from an earlier scene alone is recall. Preserve
+            # it in the original archive instead of recording a new change here.
+            if turn["id"] not in (row.get("sources") or []):
+                continue
             if row.get("kind") == "belief" and row.get("holder") is None:
                 # Preserve the uncertainty without attaching it to a guessed character.
                 row = {**row, "kind": "contradiction", "status": "uncertain",
@@ -359,7 +367,7 @@ class Turn:
         turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
         turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)
         for actor, state in states.items():
-            if state is None:
+            if state is None or actor not in allowed:
                 continue
             cards = turn["d"].setdefault("cast", {})
             if actor not in cards:
@@ -396,7 +404,8 @@ class Turn:
             raise AuthorRevision(_text(review["issue"], "issue", 800))
         require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
         review = {"evidence": {}, "delta": {}, "units": [], **review}
-        turn["review"]["agency"] = {"units": review["units"], "player_sha": sha_text(self.player),
+        units = review["units"] if player_gate.units(self.player) else []
+        turn["review"]["agency"] = {"units": units, "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
         turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], review["delta"])
