@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.015",
-  "anchor": "s47.text.015",
+  "checkpoint": "s47.text.016",
+  "anchor": "s47.text.016",
   "source_hashes": {
+    "s47.text.016": "e277637a2989753d0176c68de60858f7ede2e0f611916c97d070f1d5d02827e7",
     "s47.text.015": "154f1a5d42379b3c8a93c2b4b9acdea15b42d359d235b67b4478a76cea591f07",
-    "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
-    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88",
-    "s47.text.012": "662038a0b21375295bb3c75419163099ec3668c3db34f246c175c60fe8bad273"
+    "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880",
+    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88"
   },
   "ranges": {
+    "s47.text.016": [
+      4835,
+      5243
+    ],
     "s47.text.015": [
-      3778,
-      4327
+      3152,
+      3706
+    ],
+    "s20.text.049": [
+      382,
+      622
     ],
     "s47.text.014": [
       6714,
       7278
     ],
-    "s20.text.049": [
-      154,
-      622
-    ],
     "s47.text.002": [
       1731,
       2281
-    ],
-    "s47.text.012": [
-      4126,
-      4526
     ]
   },
   "selection": {
+    "s47.text.016": "recent",
     "s47.text.015": "recent",
-    "s47.text.014": "recent",
     "s20.text.049": "route",
-    "s47.text.002": "e5",
-    "s47.text.012": "e5"
+    "s47.text.014": "e5",
+    "s47.text.002": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.015",
-    "request_sha256": "62a5f9e7dd188a8706c865d49ced0cbb6f38803aed944b97fefe0d8b07be055f",
+    "cursor": "s47.text.016",
+    "request_sha256": "7dd5fcb337fd37e582ec89fd88044667b1f7da1f406f750759e159d5f9f51d98",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.015",
-        "quote": "Я не хочу оказаться этим человеком ни для тебя, ни рядом с тобой."
+        "source": "s47.text.016",
+        "quote": "— Вот бумага. Когда он войдёт, я хочу услышать от тебя то, что ты мне сейчас сказал, но без злости на себя. Медленнее. Его это касается больше, чем меня."
       },
       {
         "kind": "npc",
-        "source": "s47.text.014",
-        "quote": "Если ты исчезнешь — это одна беда. Если ты исчезнешь и мы с ним по разные стороны одного решения — это будет конец деревни, а не спор двух советников."
+        "source": "s47.text.015",
+        "quote": "— Пока ты не определил, кто принимает решение в твоё отсутствие. И, пока Тобирамы нет в комнате, я его себе не возьму."
       }
     ]
   }
