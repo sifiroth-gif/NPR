@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - name: Check exact GLM 5.3 Flash free literary generation
+      - name: Recheck exact GLM 5.3 free literary generation
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
@@ -39,7 +39,7 @@ jobs:
           info = request("key").get("data", {})
           print("Key limit remaining:", info.get("limit_remaining"), flush=True)
           models = request("models").get("data", [])
-          target = "z-ai/glm-5.3-flash:free"
+          target = "z-ai/glm-5.3:free"
           print("GLM catalog:", [(m.get("id"),m.get("pricing",{}).get("prompt"),m.get("pricing",{}).get("completion")) for m in models if "glm-5.3" in m.get("id","")], flush=True)
           chosen = next((m for m in models if m.get("id") == target), None)
           if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
