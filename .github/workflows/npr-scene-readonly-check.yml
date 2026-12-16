@@ -1,0 +1,54 @@
+name: NPR isolated transport and recovery check
+on:
+  push:
+    branches: ["tech/isolated-scenes-2026-12-16"]
+    paths: [".github/workflows/npr-scene-readonly-check.yml"]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.head_commit.message == 'Isolate scene requests, gate publication and verify read-only recovery'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: c7d8a92d1bc81dc93e5271752cf69ed45c4ed34f
+          path: state
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - uses: actions/cache/restore@v4
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
+      - name: Check pinned E5 and memory on an immutable revision
+        working-directory: engine
+        env:
+          NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
+        run: |
+          set -euo pipefail
+          python -m pip install -q -r requirements-meaning.txt
+          python -m rpg_engine meaning-fetch --dir "$NPR_MEANING_MODEL"
+          python -m rpg_engine.scene_host --state ../state --check
+          python - <<'PY'
+          from rpg_engine.isolated import Context
+          ctx = Context("../state")
+          p = ctx.payload("Шики")
+          assert p['recall']['mode'] == 'слова+смысл' and p['recall']['hits']
+          assert ctx.nxt["turn_file"] == "39a2e633b88d081fe01aa8ba67fb5c1ab500ef10"
+          assert ctx.story["outline"] and len(ctx.episode.recent) == 5
+          print("Word + semantic search, story pins and read-only episode OK")
+          PY
+          test -z "$(git -C ../state status --short)"
+      - name: Run existing technical regressions with local fixtures
+        working-directory: engine
+        run: python -m unittest discover -s tests -q
