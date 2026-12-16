@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.005",
-  "anchor": "s47.text.005",
+  "checkpoint": "s47.text.009",
+  "anchor": "s47.text.009",
   "source_hashes": {
-    "s47.text.005": "5d9af8f026c3bdd6509e44789a97317bc35af58a66da792b5433bfbaba0be35f",
-    "s47.text.004": "fa11e63b0d687bc56d744b0394128062e48e7087770a0e595b2457b8de9079d5",
+    "s47.text.009": "b8f982b5b588b2687f70afdf1fcbb2eec18b84c6c8db07002899cc8b1472c8b8",
+    "s47.text.008": "ea2696a6bd68af2896b74c6f09a68ede3f61c412c9a7e02b083ab23acee19aea",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
     "s47.text.003": "639e74b01047514acdb92ea3477224e52813b7920ae47604f7d856cee0a918de",
-    "s44.text.030": "80b67e0c204e2350e7402e9fc5f9d25834fad8367f0b2323e1c4ff9bfa08035e"
+    "s43.text.069": "58e5d2917d7573a213356f03dc916eb853a77a4cc5eb48a071738ad1a708a00e"
   },
   "ranges": {
-    "s47.text.005": [
-      2924,
-      3332
+    "s47.text.009": [
+      612,
+      1099
     ],
-    "s47.text.004": [
-      3014,
-      3569
+    "s47.text.008": [
+      1826,
+      2253
     ],
     "s20.text.049": [
       154,
       622
     ],
     "s47.text.003": [
-      3806,
-      4315
+      374,
+      872
     ],
-    "s44.text.030": [
-      1290,
-      1793
+    "s43.text.069": [
+      792,
+      1311
     ]
   },
   "selection": {
-    "s47.text.005": "recent",
-    "s47.text.004": "recent",
+    "s47.text.009": "recent",
+    "s47.text.008": "recent",
     "s20.text.049": "route",
     "s47.text.003": "e5",
-    "s44.text.030": "e5"
+    "s43.text.069": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.005",
-    "request_sha256": "52f7eef628ab144c38941870b708863513d49291f8645a1c6acffad0703e906d",
+    "cursor": "s47.text.009",
+    "request_sha256": "beb8d913c9b179163a62828bacb9dc5c665e9081c4b0f54515cbd31b17ba034d",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.005",
-        "quote": "Лист с перечнем домов остался лежать у него под рукой, и Шики ещё раз провёл взглядом по строкам — барак у причала, дом красильщика, комната над лавкой, — прежде чем придвинуть к себе следующую бумагу и взять перо."
+        "source": "s47.text.009",
+        "quote": "…да пусть подождут до утра, всё равно до утра ничего не решим"
+      },
+      {
+        "kind": "npc",
+        "source": "s47.text.008",
+        "quote": "Ты уж постарайся, чтобы он не передумал раньше, чем я успею посмотреть на это своими глазами."
       }
     ]
   }
