@@ -1,64 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.011",
-  "anchor": "s47.text.011",
+  "checkpoint": "s47.text.012",
+  "anchor": "s47.text.012",
   "source_hashes": {
+    "s47.text.012": "b5e3defb250c868e19d2218cce890eb419fefc988f61ac2c8a93b01bb8043863",
     "s47.text.011": "d4602765e1e1af50d272fa92e4ae9a9f039a6749667eea0ba5ecafe968befdc1",
+    "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
     "s47.text.010": "aadf961ef6a1501ba91bd8bed44700f2ec30268c37114eb7373912e443ce0e67",
-    "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
-    "s47.text.009": "b8f982b5b588b2687f70afdf1fcbb2eec18b84c6c8db07002899cc8b1472c8b8",
-    "s47.text.004": "fa11e63b0d687bc56d744b0394128062e48e7087770a0e595b2457b8de9079d5"
+    "s47.text.009": "b8f982b5b588b2687f70afdf1fcbb2eec18b84c6c8db07002899cc8b1472c8b8"
   },
   "ranges": {
+    "s47.text.012": [
+      3109,
+      3667
+    ],
     "s47.text.011": [
-      604,
-      1159
+      275,
+      788
+    ],
+    "s46.text.069": [
+      5056,
+      5504
     ],
     "s47.text.010": [
       1347,
       1817
     ],
-    "s20.text.049": [
-      154,
-      622
-    ],
     "s47.text.009": [
       612,
       1099
-    ],
-    "s47.text.004": [
-      3014,
-      3569
     ]
   },
   "selection": {
+    "s47.text.012": "recent",
     "s47.text.011": "recent",
-    "s47.text.010": "recent",
-    "s20.text.049": "route",
-    "s47.text.009": "e5",
-    "s47.text.004": "e5"
+    "s46.text.069": "route",
+    "s47.text.010": "e5",
+    "s47.text.009": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.011",
-    "request_sha256": "33a4fa0e51bef34b266f62ba2945e2e2d40a29391bfbf6c41522e219d424ad6f",
+    "cursor": "s47.text.012",
+    "request_sha256": "8978094a32888583e4d4886a52e59e46e65b79a24fb394f89eae92359d9e1f80",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "followup",
-        "source": "s47.text.011",
-        "quote": "— Свяжусь с ней. Передам ваши слова как есть, без своих добавлений."
+        "source": "s47.text.012",
+        "quote": "Если меня оставляют первым советником при том, что первый заместитель — он, то до письма я хочу видеть не формулу, а случаи."
       },
       {
         "kind": "npc",
         "source": "s47.text.010",
-        "quote": "«Отказываться не стану, но подписывать не стану»"
-      },
-      {
-        "kind": "change",
-        "source": "s47.text.009",
-        "quote": "Шики ещё с секунду держал аппарат у уха, слушая мягкое шипение пустой линии, потом отвёл руку."
+        "quote": "Он так и сказал: «Отказываться не стану, но подписывать не стану»."
       }
     ]
   }
