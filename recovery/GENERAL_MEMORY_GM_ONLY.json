@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.043",
+  "cursor": "s46.text.044",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -971,22 +971,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s46.text.043:0": {
-      "aliases": [
-        "canon:s46.text.043:0",
-        "s46.text.043: следователь по делу старой переправы — Сэкино Рёхэй из судебной службы Страны Рек; прибыл 15 сентября, предъявил поручение. Начал опрос Шики."
-      ],
-      "facts": [],
-      "id": "canon:s46.text.043:0",
-      "kind": "canon",
-      "label": "s46.text.043: следователь по делу старой переправы — Сэкино Рёхэй из судебной службы Страны Рек; прибыл 15 сентября, предъявил поручение. Начал опрос Шики.",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s46.text.043"
       ]
     },
     "captain_x": {
@@ -2860,8 +2844,7 @@
     "fuchi_secretary": {
       "aliases": [
         "fuchi secretary",
-        "Служащий секретариата Футигакурэ",
-        "fuchi_secretary"
+        "Служащий секретариата Футигакурэ"
       ],
       "facts": [],
       "id": "fuchi_secretary",
@@ -2877,8 +2860,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/fuchi_secretary.json",
-        "s46.text.043"
+        "recovery/cast/fuchi_secretary.json"
       ]
     },
     "fuchi_treasurer": {
@@ -14076,7 +14058,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.043",
+        "s46.text.044",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14094,7 +14076,8 @@
         "s46.text.039",
         "s46.text.040",
         "s46.text.041",
-        "s46.text.042"
+        "s46.text.042",
+        "s46.text.043"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -39400,7 +39383,8 @@
     "sekino_ryohei": {
       "aliases": [
         "sekino ryohei",
-        "Сэкино Рёхэй"
+        "Сэкино Рёхэй",
+        "sekino_ryohei"
       ],
       "facts": [],
       "id": "sekino_ryohei",
@@ -39419,19 +39403,19 @@
       "projections": [
         {
           "role": "Следователь судебной службы Страны Рек, ведёт дело о старой переправе.",
-          "seen": "s46.text.043",
-          "state": "Прибыл в Футигакурэ вчера, опросил лодочника, начал опрос Шики.",
+          "seen": "s46.text.044",
+          "state": "Записал первоначальные показания, спрашивает о наблюдении через стены и установлении смерти Мориты.",
           "voice": "Низкий, слегка сиплый голос; неторопливо заканчивает мысль, отделяет наблюдение от выводов."
         },
         {
           "role": "Следователь судебной службы Страны Рек, ведёт дело о старой переправе.",
-          "state": "Прибыл в Футигакурэ вчера, опросил лодочника, начал опрос Шики."
+          "state": "Записал первоначальные показания, спрашивает о наблюдении через стены и установлении смерти Мориты."
         }
       ],
       "sources": [
         "recovery/cast/sekino_ryohei.json",
         "recovery/HOT.json",
-        "s46.text.043"
+        "s46.text.044"
       ]
     },
     "senior_orderly": {
@@ -43859,5 +43843,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4572
+  "source_turns_indexed": 4573
 }
