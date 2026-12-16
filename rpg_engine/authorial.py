@@ -130,6 +130,20 @@ SCENE_PROSE_CHARS = 1400
 SHIKI_SCENE_FIELDS = ("body", "equipment")
 
 
+# Several generations of published headings coexist in the archive.
+HEADING = re.compile(r"(?im)^(?:\*\*[^\n]*\d{4}[^\n]*\*\*|"
+                     r"(?:понедельник|вторник|среда|четверг|пятница|суббота|воскресенье)\b[^\n]*\d{4}[^\n]*|"
+                     r"<(?P<tag>caption|text)\b[^>]*>[^\n]*\d{4}[^\n]*</(?P=tag)>)[ \t]*$")
+
+
+def published_scene(gm):
+    """Only the public dated scene. Never caller, leading OOC or a partial tail."""
+    if not isinstance(gm, str) or not gm.rstrip().endswith("**Ход Шики.**"):
+        return None
+    match = HEADING.search(gm)
+    return gm[match.start():].rstrip() if match else None
+
+
 def scene_prose(turn):
     """A verbatim tail of the published scene, without player or arbiter data."""
     ident, gm = turn.get("id"), turn.get("gm")
@@ -147,19 +161,23 @@ def scene_prose(turn):
     return {"turn": ident, "quote": prose} if prose else None
 
 
-def reference_material(pack, *, combat=False):
+def reference_material(pack, *, combat=False, focus=None, classic_id=None):
     """Select an excerpt by the situation before sending any model request."""
     scene = pack.get("scene_context") or {}
     routes = ((pack.get("capabilities") or {}).get("scene_hint") or {}).get("routes") or []
-    if combat or pack.get("reaction_window") or (pack.get("fight") or {}).get("active"):
+    if combat or focus == "combat" or pack.get("reaction_window") or (pack.get("fight") or {}).get("active"):
         classic, sample = "L2", "combat-player-reference.md"
-    elif "medical" in routes:
+    elif focus == "embodied" or (not focus and "medical" in routes):
         classic, sample = "L4", "embodied-drama-reference.md"
-    elif re.search(r"\b(?:на связи|по связи|в трубке|коммуникатор)\b",
+    elif focus == "ensemble" or re.search(r"\b(?:на связи|по связи|в трубке|коммуникатор)\b",
                    str(scene.get("positions") or ""), re.I):
         classic, sample = "L1", "ward19-player-reference.md"
     else:
         classic, sample = "L1", "arkham-player-reference.md"
+    if classic_id:
+        if classic_id not in {"L1", "L2", "L3", "L4", "L5"}:
+            raise ValueError("unknown literary source")
+        classic = classic_id
     root = SKILL_DIR / "references"
     library = (root / "horror-masters.md").read_text(encoding="utf-8")
     excerpt = re.search(rf"(?ms)^## {classic} — .*?(?=^## |\Z)", library)

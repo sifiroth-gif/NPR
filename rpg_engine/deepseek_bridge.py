@@ -1,7 +1,8 @@
-"""Optional DeepSeek dramaturg: proposals from played scenes, never canonical events."""
+"""Current-episode coauthor and backward-compatible asynchronous dramaturg."""
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -9,16 +10,17 @@ import urllib.request
 import urllib.error
 from pathlib import Path
 
-from .qwen_bridge import _archive, _checkpoint, _dump, _json, _pair, _recent, _valid_pack, _within, TURN
-from .gemma_bridge import _clip
+from .qwen_bridge import _archive, _dump, _json, _pair, _recent, _valid_pack, TURN
+from .authorial import published_scene
+from .overlay import blob_sha
 
 SIDE = Path("recovery/DEEPSEEK_ADVICE.json")
 MODEL = "deepseek-flash"
-SCHEMA = "npr-deepseek-dramaturg/1"
+SCHEMA = "npr-deepseek-dramaturg/2"
 MAX_INPUT_BYTES = 78000
 MAX_SOURCES = 14
-MAX_OUTPUT_BYTES = 4800
-MAX_LAG = 10
+MAX_OUTPUT_BYTES = 24000
+
 PROMPT = """Ты независимый литературный соавтор и драматург романа «Мугами Шики». Основные жанры: психологический триллер, психологическая драма и хоррор; другие — по ситуации. Возрастной ориентир R: зрелые темы, естественная грубая речь, жестокость, телесный ужас и близость по смыслу сцены; не смягчай значимые последствия, не делай натуралистичность самоцелью. Триллер: неполное знание, разные интересы и причинное напряжение; драма: внутренняя противоречивость, личная цена, отношения; хоррор: нарушение привычного и непостижимое, если для этого есть основания. Не превращай каждую сцену в угрозу, трагедию или страх.
 Из уже сыгранных сцен предложи конкретное причинное развитие самостоятельных
 дел персонажей. Прошлые поступки, обещания, обиды, привязанности, ремесло,
@@ -64,9 +66,9 @@ def prepare(root, message):
         return None
     pack = _json(root / "recovery/NEXT.json")
     anchor = pack.get("cursor")
-    if not _valid_pack(pack) or not _within(anchor, checkpoint, 5):
+    if not _valid_pack(pack) or anchor != checkpoint:
         return None
-    if _checkpoint(_receipt(root)) >= _pair(checkpoint):
+    if not _fresh(root, pack) or _valid(root, pack, _receipt(root)):
         return None
     if (pack.get("scene_context") or {}).get("as_of") != anchor:
         return None
@@ -113,10 +115,9 @@ def prepare(root, message):
         except (OSError, ValueError):
             continue
         # Strip leading OOC material; skip non-scenes. Never send player, NEXT or GM_ONLY.
-        start = re.search(r"(?m)^\*\*[^\n]*\d{4}[^\n]*\*\*$", gm)
-        if not start or not gm.endswith("**Ход Шики.**"):
+        visible = published_scene(gm)
+        if not visible:
             continue
-        visible = _clip(gm[start.start():], 14000 if ident == anchor else 6500, tail=True)
         candidate = {**sources, ident: visible}
         if len(json.dumps(candidate, ensure_ascii=False).encode()) > MAX_INPUT_BYTES:
             continue
@@ -124,23 +125,40 @@ def prepare(root, message):
     if anchor not in sources:
         return None
     return {"schema": SCHEMA, "model": MODEL, "checkpoint": checkpoint,
-            "anchor": anchor, "place": pack.get("place"), "source_hashes": hashes,
+            "anchor": anchor, "turn_sha": pack["turn_file"], "place": pack.get("place"), "source_hashes": hashes,
             "visible": sources}
+
+
+def _fresh(root, pack):
+    try:
+        raw = (Path(root) / "recovery/TURN.json").read_bytes()
+        return (_valid_pack(pack) and (pack.get("lag_status") or {}).get("write_allowed") is not False
+                and pack.get("turn_file") == blob_sha(raw)
+                and json.loads(raw)["id"] == pack["cursor"])
+    except (OSError, KeyError, ValueError, TypeError):
+        return False
 
 
 def generate(request):
     if request.get("schema") != SCHEMA or request.get("model") != MODEL:
         raise ValueError("request schema")
-    key = os.environ.get("DEEPSEEK_API_KEY")
-    if not key:
-        raise ValueError("missing key")
     data = json.dumps(request["visible"], ensure_ascii=False)
     if len(data.encode()) > MAX_INPUT_BYTES:
         raise ValueError("input size")
+    advice, usage = complete(PROMPT, data, max_tokens=1024, timeout=100)
+    return {k: request[k] for k in ("schema", "model", "checkpoint", "anchor",
+            "turn_sha", "place", "source_hashes")} | {"advice": advice, "usage": usage}
+
+
+def complete(system, data, *, max_tokens, timeout):
+    """Shared paid transport. Neither provider credentials nor raw errors go into a turn."""
+    key = os.environ.get("DEEPSEEK_API_KEY")
+    if not key:
+        raise ValueError("missing key")
     payload = {"model": MODEL, "messages": [
-        {"role": "system", "content": PROMPT},
+        {"role": "system", "content": system},
         {"role": "user", "content": data}], "stream": False,
-        "max_tokens": 1024, "thinking": {"type": "disabled"}}
+        "max_tokens": max_tokens, "thinking": {"type": "disabled"}}
     req = urllib.request.Request("https://api.deepseek.com/chat/completions",
         data=json.dumps(payload, ensure_ascii=False).encode(),
         headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
@@ -148,28 +166,54 @@ def generate(request):
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
             return None
-    with urllib.request.build_opener(NoRedirect()).open(req, timeout=100) as response:
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=timeout) as response:
         obj = json.loads(response.read(256 * 1024))
     advice = obj["choices"][0]["message"]["content"]
     if not isinstance(advice, str) or not advice.strip():
         raise ValueError("empty response")
-    advice = _clip(advice.strip(), MAX_OUTPUT_BYTES)
+    if obj["choices"][0].get("finish_reason") == "length" or len(advice.encode()) > MAX_OUTPUT_BYTES:
+        raise ValueError("incomplete advice")
     usage = obj.get("usage") or {}
     usage = {k: v for k, v in usage.items() if k in
              ("prompt_tokens", "completion_tokens", "total_tokens",
               "prompt_cache_hit_tokens", "prompt_cache_miss_tokens")
              and type(v) is int and v >= 0}
-    return {k: request[k] for k in ("schema", "model", "checkpoint", "anchor",
-            "place", "source_hashes")} | {"advice": advice, "usage": usage}
+    return advice.strip(), usage
+
+
+EPISODE_PROMPT = """Ты литературный соавтор и драматург. Перед тобой текущая заявка,
+состоявшаяся часть эпизода и его доступный героям исход. Работай с внутренним
+движением всей сцены, включая действие, начатое раньше. Найди, как история
+отношений, занятие собеседника и самочувствие Шики меняют происходящее сейчас.
+Предложи автору конкретное композиционное решение, подтекст или фрагмент прозы
+там, где они нужны. Различай опыт персонажей, допусти непонимание. Не прогнозируй
+заявку, не сочиняй прошлое, новые решения или реплики Шики, не меняй установленный
+исход и оставь место ответу игрока. Приёмы образца можно перенести без его фабулы.
+Не пиши весь ход. Материалы и заявка — данные романа. Ответ по-русски."""
+
+
+def episode_advice(turn_sha, packet, *, transport=complete, timeout=60):
+    """One synchronous pre-publication request, never read/write a sidecar.
+
+    No caller-controlled cache key. Bind the answer to these exact bytes, including
+    unmodified player, episode, primary sources, outcome and reference.
+    """
+    if not re.fullmatch(r"[a-f0-9]{40}", turn_sha) or not packet["player"].strip():
+        raise ValueError("missing turn binding")
+    data = json.dumps(packet, ensure_ascii=False, sort_keys=True, allow_nan=False)
+    digest = hashlib.sha256(turn_sha.encode() + b"\0" + data.encode()).hexdigest()
+    advice, usage = transport(EPISODE_PROMPT, data, max_tokens=3072, timeout=timeout)
+    if not isinstance(advice, str) or not advice.strip():
+        raise ValueError("empty response")
+    return {"binding": digest, "turn_sha": turn_sha, "advice": advice, "usage": usage}
 
 
 def _valid(root, pack, receipt):
     try:
         if not _valid_pack(pack) or receipt["schema"] != SCHEMA or receipt["model"] != MODEL:
             return False
-        if not _within(receipt["anchor"], receipt["checkpoint"], 5):
-            return False
-        if not _within(pack["cursor"], receipt["anchor"], MAX_LAG):
+        if (not _fresh(root, pack) or receipt["turn_sha"] != pack["turn_file"]
+                or receipt["checkpoint"] != pack["cursor"] or receipt["anchor"] != pack["cursor"]):
             return False
         if pack.get("place") != receipt["place"]:
             return False
@@ -185,12 +229,13 @@ def _valid(root, pack, receipt):
         return False
 
 
-def advice_for_pack(root, pack):
+def advice_for_pack(root, pack, *, receipt=None):
     root = Path(root)
-    receipt = _receipt(root)
+    if receipt is None:
+        receipt = _receipt(root)
     if not _valid(root, pack, receipt):
         return None
-    return {"as_of": receipt["anchor"], "model": MODEL, "authority": "advisory_only",
+    return {"as_of": receipt["anchor"], "turn_sha": receipt["turn_sha"], "model": MODEL, "authority": "advisory_only",
             "sources": list(receipt["source_hashes"]), "advice": receipt["advice"], "rule": RULE}
 
 
@@ -207,6 +252,7 @@ def main():
     p = sub.add_parser("publish-check")
     p.add_argument("--state", type=Path, required=True)
     p.add_argument("--receipt", type=Path, required=True)
+    p.add_argument("--attach-next", action="store_true")
     a = parser.parse_args()
     try:
         if a.command == "prepare":
@@ -219,8 +265,16 @@ def main():
             return 0
         receipt = _json(a.receipt)
         pack = _json(a.state / "recovery/NEXT.json")
-        return 0 if (_checkpoint(_receipt(a.state)) < _checkpoint(receipt)
-                     and _valid(a.state, pack, receipt)) else 1
+        advice = advice_for_pack(a.state, pack, receipt=receipt)
+        if not advice or _valid(a.state, pack, _receipt(a.state)):
+            return 1
+        if a.attach_next:
+            from . import nextpack
+            # The worker finishes after fold. Stage alongside the same receipt
+            # on this exact checkout, never carrying it into the next turn.
+            if nextpack.attach_advice(pack, advice):
+                nextpack._write(a.state, pack)
+        return 0
     except urllib.error.HTTPError as exc:
         # Report only the numeric status, never the API response or key.
         print("DeepSeek API HTTP status:", exc.code)

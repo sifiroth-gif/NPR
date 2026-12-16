@@ -628,11 +628,66 @@ def _attach_source_routes(state_dir, pack):
         pack.pop("source_routes", None)
 
 
+def _attach_episode_sources(state_dir, pack, last_played):
+    """Optional chronological pointers, never duplicate prose or displace required data."""
+    context = pack.get("scene_context")
+    if (not context or pack.get("fold_errors") or pack.get("state_errors")
+            or (pack.get("lag_status") or {}).get("write_allowed") is False
+            or context.get("as_of") != pack.get("cursor")
+            or not last_played or last_played.get("id") != pack.get("cursor")
+            or last_played.get("place") != pack.get("place")
+            or _size(pack) >= TARGET_BYTES):
+        return
+    root = Path(state_dir)
+    try:
+        from .episode import Episode
+        episode = Episode(root, pack, {last_played["id"]: last_played})
+        rows = []
+        for ident in episode.recent:
+            session = int(ident.split(".")[0][1:])
+            direct = f"archive/turns/s{session:02}/{ident}.md"
+            journal = f"archive/session-{session:03}-turns.jsonl"
+            if (root / direct).is_file():
+                path = direct
+            elif (root / journal).is_file() and ident != last_played["id"]:
+                path = f"{journal}#{ident}"
+            elif ident == pack.get("cursor"):
+                from .overlay import blob_sha
+                raw = (root / "recovery/TURN.json").read_bytes()
+                if blob_sha(raw) != pack.get("turn_file") or json.loads(raw).get("id") != ident:
+                    continue
+                path = "recovery/TURN.json"
+            else:
+                continue
+            rows.append({"id": ident, "path": path})
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return  # optional pointer cannot block fold
+    if not rows:
+        return
+    context["episode_sources"] = rows
+    while rows and _size(pack) > TARGET_BYTES:
+        rows.pop(0)
+    if not rows:
+        context.pop("episode_sources", None)
+
+
 def attach_narrative(pack, chapter):
     if chapter is not None:
         from .preflight import NARRATIVE_RULE, ADAPTIVE_NARRATIVE_RULE
         pack["narrative"] = chapter
         pack["preflight"] = ADAPTIVE_NARRATIVE_RULE if authorial.enabled(pack.get("next_id")) else NARRATIVE_RULE
+
+
+def attach_advice(pack, advice):
+    """Advisory text never squeezes out facts, deadlines or a playable scene."""
+    pack.pop("deepseek_advice", None)
+    if (advice and not pack.get("fold_errors") and not pack.get("state_errors")
+            and advice["as_of"] == pack.get("cursor") and advice["turn_sha"] == pack.get("turn_file")):
+        pack["deepseek_advice"] = advice
+        if _size(pack) <= TARGET_BYTES:
+            return True
+        pack.pop("deepseek_advice")
+    return False
 
 
 def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoed=None, near=None, recall=None,
@@ -642,13 +697,6 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                  happened=happened, echoed=echoed, near=near, recall=recall, news=news,
                  extra={**(extra or {}), "narrative": chapter})
     _attach_source_routes(state_dir, pack)
-    # Optional Qwen advice is source-bound, expires, and cannot displace memory or rules.
-    from .qwen_bridge import advice_for_pack
-    advice = advice_for_pack(state_dir, pack)
-    if advice and _size(pack) < TARGET_BYTES:
-        pack["qwen_advice"] = advice
-        if _size(pack) > TARGET_BYTES:
-            pack.pop("qwen_advice", None)
     # Continue from the confirmed scene, within the existing context budget.
     # Neither a scene summary nor a draft from Gemma is its source.
     context = pack.get("scene_context")
@@ -667,6 +715,16 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                 context["prose"] = prose
                 if _size(pack) > TARGET_BYTES:
                     context.pop("prose")
+    # Optional Qwen advice is source-bound, expires, and cannot displace memory or rules.
+    from .qwen_bridge import advice_for_pack
+    advice = advice_for_pack(state_dir, pack)
+    if advice and _size(pack) < TARGET_BYTES:
+        pack["qwen_advice"] = advice
+        if _size(pack) > TARGET_BYTES:
+            pack.pop("qwen_advice", None)
+    # Optional independent dramaturgy, after canonical context and Qwen.
+    from .deepseek_bridge import advice_for_pack as deepseek_advice_for_pack
+    attach_advice(pack, deepseek_advice_for_pack(state_dir, pack))
     # Optional literary proposal: cannot evict canon or Qwen evidence.
     from .gemma_bridge import draft_for_pack
     literary = draft_for_pack(state_dir, pack)
@@ -674,6 +732,7 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
         pack["gemma_draft"] = literary
         if _size(pack) > TARGET_BYTES:
             pack.pop("gemma_draft", None)
+    _attach_episode_sources(state_dir, pack, last_played)
     _write(state_dir, pack)
     return pack
 
@@ -690,6 +749,7 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
     if pack.get("scene_context"):
         pack["scene_context"].pop("prose", None)
         pack["scene_context"].pop("shiki", None)
+        pack["scene_context"].pop("episode_sources", None)
     pack["blocked_rule"] = rule
     if any("разросся" in str(e) for e in errors):   # предел памяти: игрок должен знать сразу
         from . import limits
@@ -699,12 +759,6 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
                           "tell": True,
                           "rule": "Скажи игроку сейчас одной строкой вне игры: память не обновляется из-за предела, "
                                   "и предложи варианты из acts; выбор игрока исполни. Ходы не потеряны."}
-    # Optional independent dramaturgy, after canonical context and existing assistants.
-    from .deepseek_bridge import advice_for_pack as deepseek_advice_for_pack
-    dramaturgy = deepseek_advice_for_pack(state_dir, pack)
-    if dramaturgy and _size(pack) < TARGET_BYTES:
-        pack["deepseek_advice"] = dramaturgy
-        if _size(pack) > TARGET_BYTES:
-            pack.pop("deepseek_advice", None)
+    pack.pop("deepseek_advice", None)
     _write(state_dir, pack)
     return pack

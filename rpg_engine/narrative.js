@@ -174,7 +174,7 @@
     result.cursor = cursor;
     result.next_id = expected;
     result.lag = {at, recorded_turn: cursor};
-    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "medical", "fight", "gemma_draft", "reaction_window"])
+    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "medical", "fight", "gemma_draft", "deepseek_advice", "qwen_advice", "reaction_window"])
       delete result[field];
     if (reactionWindow) result.reaction_window = copy(reactionWindow);
     if (progress.closed) delete result.narrative;
