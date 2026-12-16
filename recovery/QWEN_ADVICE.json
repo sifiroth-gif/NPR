@@ -1,59 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.016",
-  "anchor": "s47.text.016",
+  "checkpoint": "s47.text.017",
+  "anchor": "s47.text.017",
   "source_hashes": {
+    "s47.text.017": "437ab1e281f0128baee8a8c4769624ad1cf0e048d22c789d5a18492e042faf46",
     "s47.text.016": "e277637a2989753d0176c68de60858f7ede2e0f611916c97d070f1d5d02827e7",
-    "s47.text.015": "154f1a5d42379b3c8a93c2b4b9acdea15b42d359d235b67b4478a76cea591f07",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
-    "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880",
-    "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88"
+    "s47.text.015": "154f1a5d42379b3c8a93c2b4b9acdea15b42d359d235b67b4478a76cea591f07",
+    "s47.text.014": "4be4bfa6c3a7a4dd9fc6a9a4a503518636d5651a12093c8493ee24873e52f880"
   },
   "ranges": {
+    "s47.text.017": [
+      7346,
+      7710
+    ],
     "s47.text.016": [
-      4835,
-      5243
+      3421,
+      3948
+    ],
+    "s20.text.049": [
+      264,
+      622
     ],
     "s47.text.015": [
       3152,
       3706
     ],
-    "s20.text.049": [
-      382,
-      622
-    ],
     "s47.text.014": [
       6714,
       7278
-    ],
-    "s47.text.002": [
-      1731,
-      2281
     ]
   },
   "selection": {
+    "s47.text.017": "recent",
     "s47.text.016": "recent",
-    "s47.text.015": "recent",
     "s20.text.049": "route",
-    "s47.text.014": "e5",
-    "s47.text.002": "e5"
+    "s47.text.015": "e5",
+    "s47.text.014": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.016",
-    "request_sha256": "7dd5fcb337fd37e582ec89fd88044667b1f7da1f406f750759e159d5f9f51d98",
+    "cursor": "s47.text.017",
+    "request_sha256": "1f8ccc7485e07e16e09d5d3f1604fe0994fad248218409f41fcd480df71eefe4",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s47.text.016",
-        "quote": "— Вот бумага. Когда он войдёт, я хочу услышать от тебя то, что ты мне сейчас сказал, но без злости на себя. Медленнее. Его это касается больше, чем меня."
+        "source": "s47.text.017",
+        "quote": "Я готов под ним подписаться."
       },
       {
         "kind": "npc",
-        "source": "s47.text.015",
-        "quote": "— Пока ты не определил, кто принимает решение в твоё отсутствие. И, пока Тобирамы нет в комнате, я его себе не возьму."
+        "source": "s47.text.016",
+        "quote": "Но есть разница между человеком, который убил по решению, и человеком, который решил убивать, потому что не видел другого выхода, а потом всю жизнь отвечает за то, что не нашёл."
       }
     ]
   }
