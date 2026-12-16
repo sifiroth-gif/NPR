@@ -628,6 +628,49 @@ def _attach_source_routes(state_dir, pack):
         pack.pop("source_routes", None)
 
 
+def _attach_episode_sources(state_dir, pack, last_played):
+    """Optional chronological pointers, never duplicate prose or displace required data."""
+    context = pack.get("scene_context")
+    if (not context or pack.get("fold_errors") or pack.get("state_errors")
+            or (pack.get("lag_status") or {}).get("write_allowed") is False
+            or context.get("as_of") != pack.get("cursor")
+            or not last_played or last_played.get("id") != pack.get("cursor")
+            or last_played.get("place") != pack.get("place")
+            or _size(pack) >= TARGET_BYTES):
+        return
+    root = Path(state_dir)
+    try:
+        from .episode import Episode
+        episode = Episode(root, pack, {last_played["id"]: last_played})
+        rows = []
+        for ident in episode.recent:
+            session = int(ident.split(".")[0][1:])
+            direct = f"archive/turns/s{session:02}/{ident}.md"
+            journal = f"archive/session-{session:03}-turns.jsonl"
+            if (root / direct).is_file():
+                path = direct
+            elif (root / journal).is_file() and ident != last_played["id"]:
+                path = f"{journal}#{ident}"
+            elif ident == pack.get("cursor"):
+                from .overlay import blob_sha
+                raw = (root / "recovery/TURN.json").read_bytes()
+                if blob_sha(raw) != pack.get("turn_file") or json.loads(raw).get("id") != ident:
+                    continue
+                path = "recovery/TURN.json"
+            else:
+                continue
+            rows.append({"id": ident, "path": path})
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return  # optional pointer cannot block fold
+    if not rows:
+        return
+    context["episode_sources"] = rows
+    while rows and _size(pack) > TARGET_BYTES:
+        rows.pop(0)
+    if not rows:
+        context.pop("episode_sources", None)
+
+
 def attach_narrative(pack, chapter):
     if chapter is not None:
         from .preflight import NARRATIVE_RULE, ADAPTIVE_NARRATIVE_RULE
@@ -689,6 +732,7 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
         pack["gemma_draft"] = literary
         if _size(pack) > TARGET_BYTES:
             pack.pop("gemma_draft", None)
+    _attach_episode_sources(state_dir, pack, last_played)
     _write(state_dir, pack)
     return pack
 
@@ -705,6 +749,7 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
     if pack.get("scene_context"):
         pack["scene_context"].pop("prose", None)
         pack["scene_context"].pop("shiki", None)
+        pack["scene_context"].pop("episode_sources", None)
     pack["blocked_rule"] = rule
     if any("разросся" in str(e) for e in errors):   # предел памяти: игрок должен знать сразу
         from . import limits
