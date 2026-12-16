@@ -47,7 +47,7 @@ jobs:
           if any(float(price.get(k, "-1")) != 0 for k in ("prompt", "completion")):
               raise SystemExit("Refusing nonzero or unknown token pricing")
           print("Listed model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "supported parameters:", chosen.get("supported_parameters"))
-          response = request("chat/completions", {"model": target, "messages": [{"role":"user","content":"Reply with OK only."}], "max_tokens": 1024, "reasoning":{"enabled":False}, "provider":{"allow_fallbacks":True,"max_price":{"prompt":0,"completion":0}}})
+          response = request("chat/completions", {"model": target, "messages": [{"role":"user","content":"Reply with OK only."}], "max_tokens": 2048, "reasoning":{"effort":"low"}, "provider":{"allow_fallbacks":True,"max_price":{"prompt":0,"completion":0}}})
           choice = response.get("choices", [])
           if not choice or not choice[0].get("message", {}).get("content"):
               raise SystemExit("FAIL: no completion content")
