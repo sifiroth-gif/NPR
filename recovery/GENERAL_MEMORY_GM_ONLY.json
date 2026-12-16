@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.001",
+  "cursor": "s47.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 513,
+      "mention_count": 514,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T14:59:00",
-          "excerpt": "вам работу. Ещё четверть часа назад, в палате Наруто, Шики с трудом удерживался от смеха, представляя Итачи и Тобираму за одним столом. Теперь, глядя на исписанную тетрадь Сенджу, он уже не находил в этой мысли прежнего беззаботного веселья. Столько лет челове",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.072"
         },
         {
           "at": "0028-09-16T15:08:00",
@@ -5387,18 +5380,30 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.075"
+        },
+        {
+          "at": "0028-09-16T15:21:00",
+          "excerpt": "Можете использовать любое понравившиеся место. А я пока позвони Итачи #по комсуникатору# Итачи можешь зайти? Мастеру: лучше, но как-то суховато что ли может нужно немного разгрузить навыки литературы и дать дипсику больше свобод в просмотре ист",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s46.text.042",
-          "state": "Ушёл в канцелярию заниматься согласованием режима и переселением."
+          "seen": "s47.text.002",
+          "state": "В кабинете Сэнкагэ по вызову Шики, узнал Тобираму; ожидает объяснения встречи."
+        },
+        {
+          "state": "В кабинете Сэнкагэ по вызову Шики, узнал Тобираму; ожидает объяснения встречи."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s47.text.002"
       ]
     },
     "itachi_puppet": {
@@ -14038,7 +14043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.001",
+        "s47.text.002",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42364,20 +42369,36 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.001",
-          "state": "Гость в кабинете Сэнкагэ; прибыл добровольно, рассматривает возможность собственной метки в согласованном месте, не хочет появляться без предупреждения в рабочем пространстве.",
+          "seen": "s47.text.002",
+          "state": "Гость; оставил личную метку в разрешённом месте кабинета, поздоровался с Итачи.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Гость в кабинете Сэнкагэ; прибыл добровольно, рассматривает возможность собственной метки в согласованном месте, не хочет появляться без предупреждения в рабочем пространстве.",
+          "state": "Гость; оставил личную метку в разрешённом месте кабинета, поздоровался с Итачи.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s47.text.001"
+        "s47.text.002"
+      ]
+    },
+    "tobirama_fuchikage_office_hiraishin": {
+      "aliases": [
+        "tobirama fuchikage office hiraishin",
+        "Личная метка Хирайшина Тобирамы"
+      ],
+      "facts": [],
+      "id": "tobirama_fuchikage_office_hiraishin",
+      "kind": "item",
+      "label": "Личная метка Хирайшина Тобирамы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s47.text.002"
       ]
     },
     "torgovka": {
@@ -43895,5 +43916,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4605
+  "source_turns_indexed": 4606
 }

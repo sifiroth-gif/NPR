@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s47.text.001`
+# Карта мира NPR · на ходе `s47.text.002`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,12 +6,12 @@
 - места · `places/INDEX` (604) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (450)
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi` · в сцене
 - Тобирама Сенджу (Тобирама) — Белые волосы, несколько поредевшие на висках, красные глаза… · `npc/tobirama` · в сцене
 - Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary`
 - Сэкино Рёхэй (Сэкино, Рёхэй) — Следователь судебной службы Страны Рек, ведёт дело о старой переправе. · `npc/sekino_ryohei`
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida`
 - Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
 - Курода Син — Шиноби Киригакурэ, 19 лет по словам Кисамэ; ученик Кисамэ, не утверждённый насл… · `npc/kuroda_shin`
@@ -460,7 +460,7 @@
 ## Давние линии (43, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (318)
+## Вещи (319)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -767,6 +767,7 @@
 - `tika_study_books_s36` · `items/tika_study_books_s36`
 - `tika_throwing_weapons_s35` · `items/tika_throwing_weapons_s35`
 - `toad_letter_case_s17` · `items/toad_letter_case_s17`
+- `tobirama_fuchikage_office_hiraishin` · `items/tobirama_fuchikage_office_hiraishin`
 - `traveller_cloak` · `items/traveller_cloak`
 - `treprostinil_order_s20` · `items/treprostinil_order_s20`
 - `tsunade_hiraishin_plate_s17` · `items/tsunade_hiraishin_plate_s17`
