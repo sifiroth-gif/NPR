@@ -1,5 +1,9 @@
 name: Shiki optional DeepSeek dramaturg
 on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths: [".github/workflows/deepseek-dramaturg-live.yml"]
   workflow_run:
     workflows: ["Shiki live memory fold"]
     types: [completed]
@@ -16,8 +20,12 @@ jobs:
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       vars.NPR_DEEPSEEK_ENABLED == 'true' &&
-      github.event.workflow_run.conclusion == 'success' &&
-      startsWith(github.event.workflow_run.head_commit.message, 'shiki: s')
+      ((github.event_name == 'workflow_run' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        startsWith(github.event.workflow_run.head_commit.message, 'shiki: s')) ||
+       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+       (github.event_name == 'push' &&
+        github.event.head_commit.message == 'Activate DeepSeek one-shot live connection check'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -42,6 +50,9 @@ jobs:
           TRIGGER_MESSAGE: ${{ github.event.workflow_run.head_commit.message }}
         run: |
           set -euo pipefail
+          if [ "$GITHUB_EVENT_NAME" != "workflow_run" ]; then
+            TRIGGER_MESSAGE="shiki: $(python -c 'import json; print(json.load(open("_state/recovery/NEXT.json"))["cursor"])')"
+          fi
           python -m rpg_engine.deepseek_bridge prepare --state _state --message "$TRIGGER_MESSAGE" --out "$RUNNER_TEMP/deepseek-request.json"
           if [ -f "$RUNNER_TEMP/deepseek-request.json" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; else echo "ready=false" >> "$GITHUB_OUTPUT"; fi
       - name: Generate optional paid dramaturgy
