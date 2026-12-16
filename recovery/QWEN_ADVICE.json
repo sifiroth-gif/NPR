@@ -1,59 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.067",
-  "anchor": "s46.text.067",
+  "checkpoint": "s46.text.069",
+  "anchor": "s46.text.069",
   "source_hashes": {
+    "s46.text.069": "086081b711155aa6ce00b1a32cdee91d5b31a4203b0e6cb6927834473bcc0c9a",
+    "s46.text.068": "7f624292fc97e1d2bc5bf4c1d7fe80ce40cf62930d754d54b13f65359ee63340",
+    "s24.text.010": "f35aeca520a8d86cc13abea8eca7172fdaf71c716c00c6a3d8a812b4fb1ef11f",
     "s46.text.067": "93152a2429d5139080ce24543d4643eff2c623ade24c15ad0efbcdcd59b917fe",
-    "s46.text.066": "dcf6d5d1283953db1b42ace27ea571d750f0b434fe510dea9d032c9ee02a427b",
-    "s26.text.007": "e9b8b0454716879baeacbdab47e33877852c4e71bd6879222eae0a6ec2da5fe9",
-    "s46.text.012": "aff356bf158bb3c6292f30c05797aef7bc6d41cffb56ea9ca03a5b94a238a4e6",
-    "s46.text.010": "a7f4abeff424f8ac11d54941eddb2fd2fd962dfcec3f0fe17a4f56147e7b8da5"
+    "s46.text.063": "5464be961efc8e182eb0d4356cbb041d3e8b36896c21097683dcf9b39c72e11f"
   },
   "ranges": {
+    "s46.text.069": [
+      1937,
+      2280
+    ],
+    "s46.text.068": [
+      1017,
+      1552
+    ],
+    "s24.text.010": [
+      1429,
+      1934
+    ],
     "s46.text.067": [
       980,
       1446
     ],
-    "s46.text.066": [
-      690,
-      1186
-    ],
-    "s26.text.007": [
-      5108,
-      5402
-    ],
-    "s46.text.012": [
-      932,
-      1231
-    ],
-    "s46.text.010": [
-      741,
-      1224
+    "s46.text.063": [
+      1497,
+      2047
     ]
   },
   "selection": {
-    "s46.text.067": "recent",
-    "s46.text.066": "recent",
-    "s26.text.007": "route",
-    "s46.text.012": "e5",
-    "s46.text.010": "e5"
+    "s46.text.069": "recent",
+    "s46.text.068": "recent",
+    "s24.text.010": "route",
+    "s46.text.067": "e5",
+    "s46.text.063": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.067",
-    "request_sha256": "223eb5842719a39cef18626f190bf35aec6eaafecae4b4b219f1cffac62492c5",
+    "cursor": "s46.text.069",
+    "request_sha256": "9cef1bd1fbb7dad1789eb84b67dade988291470f0b6020a8326974ee25c16699",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
-        "source": "s46.text.067",
-        "quote": "Мысль, столь неожиданно пришедшая там, у реки, здесь приобретала всё более конкретные очертания."
-      },
-      {
-        "kind": "npc",
-        "source": "s46.text.066",
-        "quote": "И ведь утром Итачи сидел у него в кабинете с новым протектором Футигакурэ на лбу."
+        "kind": "change",
+        "source": "s46.text.069",
+        "quote": "— Давненько не виделись."
       }
     ]
   }
