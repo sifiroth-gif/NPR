@@ -184,7 +184,7 @@
     }
   }
   const raw=turn.gm,errors=[],units=[];
-  const sceneDelegation=/^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$/i.test(source.trim());
+  const sceneDelegation=/^(?:дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики|дальше[ ,.!…]+можешь использовать право управлять речью шики)[.!…\s]*$/i.test(source.trim());
   // Exclude non-narrative UI, fenced code and hidden/checklist material.
   // Preserve offsets so evidence must be literal visible text.
   const mask=s=>s.replace(/[^\r\n]/g," ");
@@ -261,7 +261,7 @@
       }
       last=p;
     }
-    if((embodied||!sceneDelegation)&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
+    if(!sceneDelegation&&lines.some(l=>l.speech&&!claimed.has(l.start)))errs.push("semantic-v1: есть неохваченная реплика Шики");
     return result();
   }
   if(turn.coverage?.mode==="semantic-v1")return semantic();

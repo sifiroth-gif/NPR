@@ -16,7 +16,7 @@ from pathlib import Path
 CUTOVER = (34, 53)
 EXEMPT = {"ooc", "technical", "void"}
 WORD = re.compile(r"[а-яёa-z0-9]+", re.I)
-SCENE_DELEGATION = re.compile(r"^дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики[.!…\s]*$", re.I)
+SCENE_DELEGATION = re.compile(r"^(?:дальше по игре[ ,.!…]+пропиши эту сцену[ ,.!…]+можешь говорить за шики|дальше[ ,.!…]+можешь использовать право управлять речью шики)[.!…\s]*$", re.I)
 PACING = re.compile(r"^(?:ну\s+)?(?:дальше(?:\s+по\s+(?:игре|сцене))?\s+до\s+(?:следующего\s+)?события(?:[,\s]+не\s*обязательно\s+сюжетного)?(?:[.!…]\s*ничего(?:\s+же)?\s+не\s+происходит(?:\s+как\s+такового)?)?|дальше(?: по (?:игре|сцене))?|далее|продолжай|продолжить|продолжи(?: игру)?|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$", re.I)
 META = re.compile(r"^(?:мастеру?|ooc|вне игры|режиссура|технически)(?:\s|:|$)", re.I)
 META_TAIL = re.compile(r"(?:[,;]\s*|\s+)(?:мастеру?\s*:|а ты (?:видимо|снова|опять|забыл)|и тут ты не догада(?:ешься|ется)|в общем обыграй|не забывай(?: про| что)|но не в лоб)", re.I)
@@ -187,7 +187,7 @@ def _semantic(turn, gm, parts, errors, scene_delegation):
             if DELEGATE.search(src):
                 claimed.update(l[0] for l in full_speech)
         last = p
-    if (embodied or not scene_delegation) and any(l[3] and l[0] not in claimed for l in lines):
+    if not scene_delegation and any(l[3] and l[0] not in claimed for l in lines):
         errors.append("semantic-v1: есть неохваченная реплика Шики")
     return result()
 

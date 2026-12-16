@@ -60,6 +60,22 @@ class PlayerGateTest(unittest.TestCase):
         turn["player"] = "Дальше до события мы не успеем."
         self.assertFalse(player_gate.inspect(turn)["ok"])
 
+    def test_explicit_speech_delegation_does_not_create_player_dialogue(self):
+        turn = {"id": "s47.text.017",
+                "player": "Дальше можешь использовать право управлять речью шики",
+                "gm": "— Мне нужна помощь, — ***сказал Шики.***",
+                "coverage": {"mode": "semantic-v1", "review": {
+                    "faithful": True, "no_new_choices": True, "reason": "Речь делегирована"},
+                    "units": []}}
+        self.assertTrue(player_gate.inspect(turn)["ok"])
+        if shutil.which("node"):
+            runner = "const fs=require('fs');const gate=eval(fs.readFileSync(process.argv[1],'utf8'));console.log(JSON.stringify(gate(JSON.parse(process.argv[2])).ok));"
+            out = subprocess.check_output(["node", "-e", runner,
+                str(ROOT/"rpg_engine"/"player_gate.js"), json.dumps(turn)], text=True)
+            self.assertTrue(json.loads(out))
+        turn["coverage"]["review"]["no_new_choices"] = False
+        self.assertFalse(player_gate.inspect(turn)["ok"])
+
     def test_missing_action_evidence_blocks_admission(self):
         t = {"schema": "npr-turn/2", "id": "s34.text.053",
              "at": "0023-04-01T22:47:08", "place": "XIII", "player": "#смешок#",
