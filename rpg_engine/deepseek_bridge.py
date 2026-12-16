@@ -6,6 +6,7 @@ import json
 import os
 import re
 import urllib.request
+import urllib.error
 from pathlib import Path
 
 from .qwen_bridge import _archive, _checkpoint, _dump, _json, _pair, _recent, _valid_pack, _within, TURN
@@ -185,6 +186,10 @@ def main():
         pack = _json(a.state / "recovery/NEXT.json")
         return 0 if (_checkpoint(_receipt(a.state)) < _checkpoint(receipt)
                      and _valid(a.state, pack, receipt)) else 1
+    except urllib.error.HTTPError as exc:
+        # Report only the numeric status, never the API response or key.
+        print("DeepSeek API HTTP status:", exc.code)
+        return 1
     except Exception as exc:
         # Never log credentials, request payload or provider response.
         print("DeepSeek optional dramaturg skipped:", type(exc).__name__)
