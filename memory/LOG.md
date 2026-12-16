@@ -58,4 +58,3 @@
 - s46.text.027: riku (`npc/riku`), Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `shiki_carried_gear_s35`
 - s46.text.026: Мугами Карин (`npc/karin`), riku (`npc/riku`)
 - s46.text.025: Мугами Карин (`npc/karin`), поправки игрока: 1
-- s46.text.024: Мугами Карин (`npc/karin`)
