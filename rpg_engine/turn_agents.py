@@ -362,6 +362,20 @@ class Turn:
             if isinstance(cards[actor], dict):
                 cards[actor].setdefault("state", _text(state, "NPC state", 1800))
 
+    def _played_delta(self, proposed):
+        """Keep simulated world changes; derive present people's conduct from the actual prose."""
+        recorded = copy.deepcopy(proposed)
+        present = set(recorded["scene"]["present"]) | set(
+            (self.ctx.world.get("scene") or {}).get("present") or [])
+        cast = recorded.get("cast") or {}
+        recorded["cast"] = {actor: patch for actor, patch in cast.items() if actor not in present}
+        if "knowledge_events" in recorded:
+            recorded["knowledge_events"] = [
+                event for event in recorded["knowledge_events"] if event.get("actor") not in present]
+        for field in ("shiki", "entity_facts", "cognition", "canon+", "obligations"):
+            recorded.pop(field, None)
+        return recorded
+
     def _finalize(self, base, extracted, review):
         start = monotonic()
         turn = copy.deepcopy(base)
@@ -372,6 +386,7 @@ class Turn:
         review = {"evidence": {}, "delta": {}, "units": [], **review}
         turn["review"]["agency"] = {"units": review["units"], "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
+        turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], review["delta"])
         self._extract(turn, extracted)
         for key, _, row, field in _evidence_slots(turn, self.locked):
