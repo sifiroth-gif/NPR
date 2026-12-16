@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.016",
+  "cursor": "s47.text.017",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 526,
+      "mention_count": 527,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T18:24:00",
-          "excerpt": "й советник. Вы замечательно сможете проанализировать и найти проблему в огромном количестве данных. Итачи, ты тоже вьедлив, но сохраняешь над системность и неочевидность в рамках суждений относительно человеческого мира. Ты более гибок в вынесении суждений и с",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.014"
         },
         {
           "at": "0028-09-16T18:28:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.016"
+        },
+        {
+          "at": "0028-09-16T18:40:00",
+          "excerpt": "ился, чуть запоздав с шагом, как останавливаются, когда замечают, что вошли не в ту комнату, куда шли. Итачи стоял у стола, рядом с чистым листом. Шики сидел на полу, у стены. Сумка ещё была в руке Сенджу, и он держал её на весу лишнюю секунду, будто решая, не",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.017"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.016",
-          "state": "Ответил, что не считает Шики склонным искать виноватых; признал неудачную формулировку, предлагает обсуждать порядок решений вместе с Тобирамой."
+          "seen": "s47.text.017",
+          "state": "Предпочитает сначала возражать Шики в присутствии Тобирамы, против тайных советов и унижения при свидетелях."
         },
         {
-          "state": "Ответил, что не считает Шики склонным искать виноватых; признал неудачную формулировку, предлагает обсуждать порядок решений вместе с Тобирамой."
+          "state": "Предпочитает сначала возражать Шики в присутствии Тобирамы, против тайных советов и унижения при свидетелях."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.016"
+        "s47.text.017"
       ]
     },
     "itachi_puppet": {
@@ -14043,7 +14043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.016",
+        "s47.text.017",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -39441,8 +39441,7 @@
     "sekino_ryohei": {
       "aliases": [
         "sekino ryohei",
-        "Сэкино Рёхэй",
-        "sekino_ryohei"
+        "Сэкино Рёхэй"
       ],
       "facts": [],
       "id": "sekino_ryohei",
@@ -39467,8 +39466,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sekino_ryohei.json",
-        "s47.text.016"
+        "recovery/cast/sekino_ryohei.json"
       ]
     },
     "senior_orderly": {
@@ -42371,15 +42369,20 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.016",
-          "state": "Вернулся от реки к двери кабинета.",
+          "seen": "s47.text.017",
+          "state": "Предложил совместное принятие решений в отсутствие Шики и распределение сфер при разногласиях, готов подписаться под порядком.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Предложил совместное принятие решений в отсутствие Шики и распределение сфер при разногласиях, готов подписаться под порядком.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "s47.text.016"
+        "recovery/HOT.json",
+        "s47.text.017"
       ]
     },
     "tobirama_fuchikage_office_hiraishin": {
@@ -43925,5 +43928,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4620
+  "source_turns_indexed": 4621
 }
