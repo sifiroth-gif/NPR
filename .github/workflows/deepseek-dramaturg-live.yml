@@ -20,7 +20,6 @@ jobs:
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       vars.NPR_DEEPSEEK_ENABLED == 'true' &&
-      vars.NPR_DEEPSEEK_DRAMATURG_ENABLED == 'true' &&
       ((github.event_name == 'workflow_run' &&
         github.event.workflow_run.conclusion == 'success' &&
         startsWith(github.event.workflow_run.head_commit.message, 'shiki: s')) ||
