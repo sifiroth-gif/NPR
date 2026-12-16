@@ -59,6 +59,28 @@ class CanonTest(unittest.TestCase):
         self.assertIn("перечитай memory/CANON.md", canon.review(state, {"cursor": {"id": "s11.text.020"}}))
         self.assertIsNone(canon.review(state, {"cursor": {"id": "s11.text.021"}}))
 
+    def test_review_due_survives_session_change_and_ignores_ooc(self):
+        state = _state()
+        def journal(session, rows):
+            (state / f"archive/session-{session:03d}-turns.jsonl").write_text(
+                "".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+        def row(session, i, kind="scene"):
+            return {"id": f"s{session:02d}.text.{i:03d}", "gm": "scene", "kind": kind}
+        journal(11, [row(11, i) for i in range(1, 16)])
+        journal(12, [row(12, i) for i in range(1, 5)] + [row(12, 5, "ooc")])
+        self.assertFalse(canon.review_due(state, "s12.text.005"))
+        journal(12, [row(12, i) for i in range(1, 5)] +
+                [row(12, 5, "ooc"), row(12, 6), row(12, 6)])
+        self.assertTrue(canon.review_due(state, "s12.text.006"))
+        receipt = {"reviewed_through": "s12.text.006", "state_commit": "a" * 40,
+                   "graph_blob": "b" * 40, "sources": ["s11.text.015", "s12.text.006"],
+                   "scope": "Changed facts", "findings": [], "unresolved": []}
+        (state / canon.REVIEW_RECEIPT).write_text(json.dumps(receipt), encoding="utf-8")
+        self.assertFalse(canon.review_due(state, "s12.text.006"))
+        receipt["reviewed_through"] = "s13.text.001"
+        (state / canon.REVIEW_RECEIPT).write_text(json.dumps(receipt), encoding="utf-8")
+        self.assertTrue(canon.review_due(state, "s12.text.006"))
+
 
 class LookTest(unittest.TestCase):
     LOOKS = [{"who": "Мугами Шики", "names": "Шики|Мугами", "nouns": "подрост\\w*|юнош\\w*",

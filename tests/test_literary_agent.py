@@ -153,6 +153,24 @@ class LiteraryAgent(unittest.TestCase):
             with self.assertRaises(ValueError):
                 writer.final_prose({"finish_reason": "stop", "message": {"content": text}})
 
+    def test_optional_author_facts_are_separated_from_prose(self):
+        scene = "**16 сентября 1305 года · 16:00**\n\n*Кабинет.*\n\nШики слушал."
+        footer = "\n\n**Ход Шики.**"
+        note = "- + Итачи вошёл.\n- ~ Итачи обеспокоен.\n- ? Вопрос открыт.\n- - Разговор закончился."
+        for prose in (scene, "[СЦЕНА]:\n" + scene, scene + footer):
+            choice = {"finish_reason": "stop",
+                      "message": {"content": prose + "\n\n[ФАКТЫ]:\n" + note}}
+            self.assertEqual(writer.final_output(choice), (scene + footer, note))
+            self.assertNotIn("[ФАКТЫ]", writer.final_prose(choice))
+        self.assertEqual(writer.final_output({"finish_reason": "stop",
+                         "message": {"content": scene}}), (scene + footer, ""))
+        self.assertEqual(writer.final_output({"finish_reason": "stop",
+                         "message": {"content": scene + "\n[ФАКТЫ]:\n"}}),
+                         (scene + footer, ""))
+        with self.assertRaises(ValueError):
+            writer.final_output({"finish_reason": "stop",
+                                 "message": {"content": "[ФАКТЫ]:\n" + note}})
+
     def test_failure_diagnostic_discloses_check_not_raw_data(self):
         try:
             writer.require(False, "stale arbitration")

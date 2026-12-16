@@ -44,7 +44,9 @@ REFERENCES = {
 }
 PROMPT = """Ты самостоятельный писатель и драматург. Напиши продолжение «Мугами Шики» так, чтобы читателю хотелось жить в этой истории и читать дальше. Твой художественный вектор — психологический реализм, многоголосая драма, мрачное фэнтези. Примеры и литературные вкусы читателя — вдохновение, а не шаблон. Свободно выбирай голос, композицию, объём, подробность и эмоциональную тональность.
 
-Перед тобой характер героя, прожитая история, заявка, обстоятельства и неизменные исходы. Развивай взаимодействие людей самостоятельно: их инициативы, разговоры и переживания принадлежат тебе. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***."""
+Перед тобой характер героя, прожитая история, заявка, обстоятельства и неизменные исходы. Развивай взаимодействие людей самостоятельно: их инициативы, разговоры и переживания принадлежат тебе. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***.
+
+По желанию после прозы добавь [ФАКТЫ]: и короткие записи естественным языком: + новое, ~ изменившееся, ? открытый вопрос, - завершённое. Отмечай произошедшее и авторский замысел без числовой механики и без отбора по важности; полный текст остаётся источником. Это помощь памяти, не обязательный отчёт."""
 
 VISIBLE_KEYS = {"previous_scene", "setting", "people", "senses", "known_facts",
                 "boundary", "recent_scenes", "literary_gm"}
@@ -261,7 +263,14 @@ def model_payload(packet, context):
     return payload
 
 
-def final_prose(choice):
+def split_author_text(text):
+    """The optional author note is an untrusted candidate, never canonical gm."""
+    text = re.sub(r"\A[ \t]*\[СЦЕНА\][ \t]*:[ \t]*", "", text.strip()).lstrip()
+    parts = re.split(r"(?m)^[ \t]*\[ФАКТЫ\][ \t]*:[ \t]*", text, maxsplit=1)
+    return parts[0].rstrip(), parts[1].strip() if len(parts) == 2 else ""
+
+
+def final_output(choice):
     """Normalize the chat footer, not the author's prose or the adjudication.
 
     A normal provider stop is required. A missing/variant display footer alone
@@ -272,14 +281,20 @@ def final_prose(choice):
     require(choice.get("finish_reason") != "length", "truncated prose")
     require(choice.get("finish_reason") == "stop", "non-normal completion")
     require(isinstance(gm, str) and gm.strip(), "empty prose")
-    gm = gm.strip()
+    gm, facts = split_author_text(gm)
+    require(bool(gm), "empty prose")
     if not gm.endswith("**Ход Шики.**"):
         gm = re.sub(r"(?m)^[ \t]*\*{0,3}Ход Шики[.!]?\*{0,3}[ \t]*\Z",
                     "", gm).rstrip()
         require(bool(gm), "empty prose")
         gm += "\n\n**Ход Шики.**"
     require(authorial.published_scene(gm) is not None, "missing dated scene")
-    return gm
+    return gm, facts
+
+
+def final_prose(choice):
+    """Compatibility: callers interested only in publishable prose."""
+    return final_output(choice)[0]
 
 
 def generate(root):
@@ -301,7 +316,7 @@ def generate(root):
     with urllib.request.build_opener(NoRedirect()).open(req, timeout=300) as response:
         obj = json.loads(response.read())
     choice = obj["choices"][0]
-    gm = final_prose(choice)
+    gm, facts = final_output(choice)
     usage = {k: v for k, v in (obj.get("usage") or {}).items() if k in
              ("prompt_tokens", "completion_tokens", "total_tokens",
               "prompt_cache_hit_tokens", "prompt_cache_miss_tokens")
@@ -309,7 +324,7 @@ def generate(root):
     return {"schema": SCHEMA, "model": MODEL, "id": packet["id"],
             "predecessor": packet["predecessor"], "turn_sha": packet["turn_sha"],
             "request_blob": request_blob, "request_sha256": request_digest(packet),
-            "gm": gm, "usage": usage}
+            "gm": gm, "usage": usage, **({"facts": facts} if facts else {})}
 
 
 def can_publish(root, receipt):

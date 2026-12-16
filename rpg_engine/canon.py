@@ -35,7 +35,8 @@ SOURCE = "archive/shiki-canon.jsonl"
 CURATED = "memory/_curated/canon.json"
 DIGEST = "memory/CANON.md"
 TECHNIQUES = "campaigns/shiki/ref/TECHNIQUES.md"
-REVIEW = 20          # ходов между сверками канона
+REVIEW = 20          # принятых игровых сцен между сверками канона
+REVIEW_RECEIPT = "memory/_curated/canon_review.GM_ONLY.json"
 LOOK_NEAR = 400      # знаков вокруг предложения, где ищется имя для родового слова («подросток»)
 REPEAT = 10          # строка канона к сцене не чаще раза в столько ходов
 ITEMS, ITEM_CHARS = 3, 180
@@ -48,8 +49,11 @@ TOPICS = (
 )
 RULE = ("Канон к сцене — держи эти строки; при расхождении с памятью чата прав канон. Полный свод — "
         "memory/CANON.md.")
-REVIEW_RULE = ("Сверка канона (раз в {n} ходов): перечитай memory/CANON.md — тождества, отменённое и поправки "
-               "после сведения ({k} шт.) — и веди сцену в согласии с ними.")
+REVIEW_RULE = ("Сверка памяти (каждые {n} сцен): перечитай memory/CANON.md ({k} новых поправок). "
+               "Сопоставь изменившиеся узлы и связи GENERAL_MEMORY_GM_ONLY.json, состояния и знания "
+               "с исходным и последним меняющим ходом. Исправь только подтверждённое; "
+               "зафиксируй проверенный срез и нерешённое в " + REVIEW_RECEIPT +
+               " по docs/GENERAL_MEMORY.md. Граф сам по себе не канон.")
 
 
 def load(state_dir):
@@ -378,11 +382,65 @@ def guard(state_dir, turn):
     return notes[:3]
 
 
+def _review_order(ident):
+    match = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(ident or ""))
+    return tuple(map(int, match.groups())) if match else None
+
+
+def review_checkpoint(state_dir, cursor):
+    """A reviewer-pinned receipt, not a new source of world facts."""
+    try:
+        receipt = json.loads((Path(state_dir) / REVIEW_RECEIPT).read_text(encoding="utf-8"))
+        order = _review_order(receipt.get("reviewed_through"))
+        now = _review_order(cursor)
+        sources = receipt.get("sources")
+        if (order and now and order <= now
+                and all(re.fullmatch(r"[a-f0-9]{40}", str(receipt.get(k, "")))
+                        for k in ("state_commit", "graph_blob"))
+                and isinstance(sources, list) and sources
+                and all(isinstance(s, str) and s.strip() for s in sources)
+                and isinstance(receipt.get("scope"), str) and receipt["scope"].strip()
+                and isinstance(receipt.get("findings"), list)
+                and isinstance(receipt.get("unresolved"), list)):
+            return order
+    except (OSError, ValueError, AttributeError, TypeError):
+        pass
+    return None
+
+
+def review_due(state_dir, cursor):
+    """Count accepted scenes since the last reviewed cursor, across sessions.
+    Read only until REVIEW distinct scenes; amendments do not count twice."""
+    now = _review_order(cursor)
+    if not now:
+        return False
+    checked = review_checkpoint(state_dir, cursor)
+    paths = sorted((Path(state_dir) / "archive").glob("session-*-turns.jsonl"), reverse=True)
+    if not paths:
+        return now[1] > 0 and now[1] % REVIEW == 0  # legacy/no-journal fixture
+    seen = set()
+    for path in paths:
+        for line in reversed(path.read_text(encoding="utf-8").splitlines()):
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            order = _review_order(row.get("id"))
+            if not order or order > now:
+                continue
+            if checked and order <= checked:
+                return False
+            if row.get("kind") in ("ooc", "technical", "void") or not row.get("gm"):
+                continue
+            seen.add(order)
+            if len(seen) >= REVIEW:
+                return True
+    return False
+
+
 def review(state_dir, hot):
-    """Раз в REVIEW ходов — сверка со сводом (строка для NEXT или None)."""
+    """Persistent periodic reminder; the host does the source-based review."""
     cursor = (hot.get("cursor") or {}).get("id") or ""
-    seq = int(cursor.rsplit(".", 1)[-1]) if cursor[-3:].isdigit() else 0
-    if not seq or seq % REVIEW:
+    if not review_due(state_dir, cursor):
         return None
     rows, cur = load(state_dir), curated(state_dir)
     gone = superseded(rows, cur)
