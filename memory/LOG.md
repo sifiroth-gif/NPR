@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.035: Кисамэ Хошигаки (`npc/kisame`), Курода Син (`npc/kuroda_shin`), поправки игрока: 1
+- s46.text.034: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.033: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.032: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.031: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), ishida (`npc/ishida`), поправки игрока: 1
@@ -59,5 +61,3 @@
 - s45.text.021: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
 - s45.text.020: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`), Тору (`npc/shige_patient_toru`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), линия `shige_archive`
 - s45.text.019: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), линия `shige_archive`, бой
-- s45.text.018: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), бой
-- s45.text.017: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), поправки игрока: 1
