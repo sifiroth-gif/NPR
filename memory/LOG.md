@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.048: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.047: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.046: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.045: Сэкино Рёхэй (`npc/sekino_ryohei`)
@@ -60,4 +61,3 @@
 - s45.text.034: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.033: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кэнто (`npc/sekiguchi_kento`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
 - s45.text.032: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
-- s45.text.031: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`)
