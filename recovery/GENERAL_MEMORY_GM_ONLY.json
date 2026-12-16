@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.058",
+  "cursor": "s46.text.059",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7228,7 +7228,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -7236,13 +7236,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0010-10-30T19:38:00",
-          "excerpt": "подобную реакцию у обычного человека. **Орочимару:** — Целиком? **Кисамэ:** — Я не оставался смотреть. Бывший шиноби Тумана потянулся к чашке, но, заметив плавающий на поверхности чая кусочек чайного листа, отставил её. Он некоторое время рассматривал рисунок ",
-          "source": "archive/session-023-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s23.text.179"
         },
         {
           "at": "0011-03-01T15:35:00",
@@ -7257,6 +7250,13 @@
           "source": "archive/session-042-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s42.text.030"
+        },
+        {
+          "at": "0028-09-16T14:18:00",
+          "excerpt": "ршенно сухой местности. Он улыбнулся. — Представь себе лица тех, кто думал, что отсутствие воды даёт им преимущество перед шиноби Тумана. **Ход Шики.** За 46 минут Шики воспроизвёл создание воды без внешнего источника, успешно применил водяные иглы и тюрьму. К",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.059"
         }
       ],
       "projections": [
@@ -7543,17 +7543,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.058",
-          "state": "Увидел успешную малую пробу, рекомендует сначала воспроизвести её; пошёл осматривать более пологий берег ниже по течению."
+          "seen": "s46.text.059",
+          "state": "Осмотрел дно, выбрал мелкий пологий участок для новичков и более сложный для остальных; вернулся к Шики, увидел прогресс, продемонстрировал Взрывную водяную волну."
         },
         {
-          "state": "Увидел успешную малую пробу, рекомендует сначала воспроизвести её; пошёл осматривать более пологий берег ниже по течению."
+          "state": "Осмотрел дно, выбрал мелкий пологий участок для новичков и более сложный для остальных; вернулся к Шики, увидел прогресс, продемонстрировал Взрывную водяную волну."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s46.text.058"
+        "s46.text.059"
       ]
     },
     "konan": {
@@ -17526,10 +17526,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.058",
+        "s46.text.059",
         "s46.text.055",
         "s46.text.056",
-        "s46.text.057"
+        "s46.text.057",
+        "s46.text.058"
       ]
     },
     "place:3d90ac1610db8e30": {
@@ -43885,5 +43886,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4587
+  "source_turns_indexed": 4588
 }
