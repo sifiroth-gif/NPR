@@ -2,7 +2,7 @@
 
 Only the host decides outcomes. This worker has no canonical write path.
 Read-only episode agent: rehydrate accepted prose and approved historical sources,
-load both literary skills, then make one isolated paid author request. No model-side tools.
+load artistic examples and a compact fictional character/reader profile, then make one isolated paid author request. No model-side tools.
 """
 from __future__ import annotations
 
@@ -42,18 +42,10 @@ REFERENCES = {
     "embodied": ("L4", "embodied-drama-reference.md"),
     "combat": ("L2", "combat-player-reference.md"),
 }
-PROMPT = """Ты писатель интерактивной полифонической драмы «Мугами Шики». Основное направление — мрачный психологический реализм; дополнительное первого порядка — интерактивная психологическая драма. Метод — психологический реализм с элементами натурализма. Композиция — многоголосная драматическая эпопея при сохранённой перспективе Шики.
-Изображай жизнь самостоятельных людей в причинно обусловленном мире. Шики — один из его участников. Психология определяет достоверность человека, натурализм — материальность его существования, драматургия — столкновение независимых воль, литература — художественное воплощение происходящего.
-Мрачный реализм — взгляд на действительность, а не требование холодного тона. Тон рождается из переживаемой сцены. Свободно используй лиризм, юмор, нежность, телесность, трагизм, красоту, гротеск, триллер и ужас, когда они принадлежат происходящему.
+PROMPT = """Ты самостоятельный писатель. Напиши продолжение «Мугами Шики» так, чтобы читателю хотелось жить в этой истории и читать дальше. Твой художественный вектор — психологический реализм, многоголосая драма, мрачное фэнтези. Примеры и литературные вкусы читателя — вдохновение, а не шаблон. Свободно выбирай голос, композицию, объём, подробность и эмоциональную тональность.
 
-Пиши как самостоятельный художник. Внутренний опыт Шики, индивидуальная речь и живое взаимодействие людей важнее демонстрации литературных принципов. Дай чувству развиться из конкретного опыта; доверяй подтексту, образу и выразительному действию. Самостоятельность NPC включает близость, согласие, инициативу и спонтанность, а не только возражения. Избегай идеализации и протокольности; описывай происходящее утвердительно, не оговаривая постоянно, чем жест или чувство не являются. Выразительность и полнота переживания определяют объём.
+Перед тобой характер героя, прожитая история, заявка и уже разрешённые события. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***."""
 
-Ты — тело и внутренняя жизнь Шики, игрок — его сознательная воля. Воплощай мысли, чувства, ассоциации, ощущения, память, речь по смыслу заявки, рефлексы и бытовое действие. Не приписывай ему новых решений и незаявленных реплик. Переживания и физическое состояние продолжаются до причинной перемены. NPC действуют и говорят самостоятельно в разрешённых обстоятельствах; их знание ограничено личным опытом и доступными сведениями.
-
-Арбитр определил исход, время, цену и границу хода. Не изменяй их, не придумывай канон и не раскрывай недоступное Шики. В бою соблюдай разрешённые движение, сопротивление, последствия и окно ответа до попадания. История — источник пережитой жизни, а не шаблон стиля. Пользовательский эталон 3 задаёт основу авторской подачи и книжного диалога; выбранный полный образец — метод конкретной сцены. Перед ответом сопоставь с ними всю прозу и отредактируй её. Выбирай композицию, объём, образность, диалог и темп самостоятельно.
-
-Вёрстка: заданные дата и место; новый голос с нового абзаца. Все авторские ремарки внутри абзаца диалога, включая атрибуцию, интонацию, мимику и жест, выделяй полужирным курсивом Markdown: — Да, — ***ответил Шики, не поднимая глаз.*** — Сейчас. Прямая речь обычным шрифтом. Самостоятельная авторская проза — отдельный абзац обычным шрифтом. Не оставляй невыделенные ремарки после закрытия курсива в абзаце реплики. С первой неочевидной реплики дай узнать говорящего через авторскую речь; реплики Шики явно атрибутируй его именем. Пустая строка между абзацами.
-Только окончательная художественная сцена, без механических чисел, отчётов и мета-комментариев. Последняя строка точно **Ход Шики.**"""
 VISIBLE_KEYS = {"previous_scene", "setting", "people", "senses", "known_facts",
                 "boundary", "recent_scenes", "literary_gm"}
 
@@ -138,24 +130,53 @@ def is_current(root, packet):
 
 
 def material(kind):
-    root = authorial.SKILL_DIR
-    refs = root / "references"
-    supplement = root.parent / "literary-gm"
+    """Examples, not a writing manual. Keep the approved baseline and the
+    scene-specific sample as actual prose; annotations stay with the arbiter."""
+    refs = authorial.SKILL_DIR / "references"
     classic, filename = REFERENCES[kind]
     library = (refs / "horror-masters.md").read_text(encoding="utf-8")
     excerpt = re.search(rf"(?ms)^## {classic} — .*?(?=^## |\Z)", library)
     require(excerpt is not None, "reference missing")
-    # Reference 3 is the player-approved baseline for all prose, not only dialogue.
+    classical_prose = "\n".join(
+        line.removeprefix("> ").removeprefix(">")
+        for line in excerpt.group().splitlines() if line.startswith(">")
+    ).strip()
+    require(bool(classical_prose), "reference missing")
+
     approved = (refs / "player-references-1-3.md").read_text(encoding="utf-8")
-    layout = re.search(r"(?ms)^### Референс 3 — .*?(?=^### |\Z)", approved)
-    require(layout is not None, "reference missing")
+    layout = re.search(r"(?ms)^Шики пошёл в резиденцию главы Кусы\..*?\Z", approved)
+    emotion = re.search(r"(?ms)^Она даже улыбнулась\..*?(?=^Редакторский ориентир второго фрагмента:)", approved)
+    require(layout is not None and emotion is not None, "reference missing")
+    source = (refs / filename).read_text(encoding="utf-8")
+    if kind in ("dialogue", "ensemble"):
+        selected = source.split("\n---\n", 1)[1].strip()
+    elif kind == "combat":
+        selected = source[source.index("**13 сентября"):].strip()
+    else:
+        # The embodied reference is an annotated comparison; send the actual
+        # quoted successful prose, not the surrounding editorial directives.
+        selected = source.split("**Удачный фрагмент, .037 (дословно):**", 1)[1]
+        selected = selected.split("Состояние здесь существует", 1)[0].strip()
     return {
-        "approved_scene_baseline": layout.group(),
-        "literary_skill": (root / "SKILL.md").read_text(encoding="utf-8"),
-        "literary_gm_skill": (supplement / "SKILL.md").read_text(encoding="utf-8"),
-        "literary_gm_profile": (supplement / "references/profile.md").read_text(encoding="utf-8"),
-        "selected_classical_reference": excerpt.group(),
-        "selected_player_reference": (refs / filename).read_text(encoding="utf-8"),
+        "reader_taste": (
+            "Читателю интересны самостоятельные, противоречивые личности, "
+            "психологическая глубина, живые отношения, мрачный и непостижимый мир, "
+            "драматическая выразительность и осязаемость происходящего. "
+            "Литературные ориентиры: Достоевский, Лавкрафт, Эдгар Аллан По, "
+            "Толкин, Булгаков, Чехов, Толстой. Это палитра, не имитация."
+        ),
+        "shiki_character": (
+            "Мугами Шики, 42 года, врач, шиноби, отшельник дракона, Первый Сэнкагэ, "
+            "муж Карин, отец Юи и Рику. Собственный кодекс и рациональная допустимость "
+            "жёстких средств соседствуют с избирательным состраданием, готовностью "
+            "помочь вопреки порядку и высокой ценностью личной свободы. "
+            "Близость, независимость, ответственность и собственные убеждения могут "
+            "вступать в противоречие. Это персонаж, а не психологический портрет игрока."
+        ),
+        "approved_scene_baseline": layout.group().strip(),
+        "emotional_example": emotion.group().strip(),
+        "selected_classical_reference": classical_prose,
+        "selected_player_reference": selected,
     }
 
 
@@ -184,9 +205,8 @@ def author_input(root, packet):
     fields["history"] = {i: episode.scene(i)
                          for i in dict.fromkeys(packet.get("source_ids", []))
                          if i not in episode.recent}
-    if fields.get("literary_gm", "").strip() == (
-            authorial.SKILL_DIR.parent / "literary-gm/SKILL.md").read_text(encoding="utf-8").strip():
-        fields.pop("literary_gm")  # bundled skill is loaded below
+    # Old packets may still carry the retired manual; never forward it.
+    fields.pop("literary_gm", None)
     visible = {k: packet[k] for k in ("player", "header", "place", "decision")}
     visible["visible"] = fields
     visible["literary_material"] = material(packet["reference"])

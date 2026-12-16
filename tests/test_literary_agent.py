@@ -16,7 +16,7 @@ class LiteraryAgent(unittest.TestCase):
                 "visible": {"previous_scene": "old tail", "setting": "place",
                             "people": "people", "boundary": "stop"}}
 
-    def test_both_skills_and_whole_visible_archive(self):
+    def test_examples_without_manuals_and_whole_visible_archive(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             nxt = fixture(root)
@@ -26,12 +26,15 @@ class LiteraryAgent(unittest.TestCase):
                 json.dumps({"id": previous, "gm": GM, "place": "Место"},
                            ensure_ascii=False) + "\n", encoding="utf-8")
             packet = self.packet(nxt)
+            packet["visible"]["literary_gm"] = "RETIRED_MANUAL"
             context = writer.author_input(root, packet)
+            self.assertNotIn("RETIRED_MANUAL", json.dumps(context, ensure_ascii=False))
             self.assertEqual(context["visible"]["previous_scene"], PREV)
             self.assertEqual(context["visible"]["episode"][previous], GM)
             self.assertEqual(context["visible"]["history"][PAST], HISTORY)
-            self.assertIn("Автор интерактивной полифонической драмы", context["literary_material"]["literary_skill"])
-            self.assertIn("# Literary GM", context["literary_material"]["literary_gm_skill"])
+            self.assertIn("Мугами Шики", context["literary_material"]["shiki_character"])
+            self.assertIn("Достоевский", context["literary_material"]["reader_taste"])
+            self.assertIn("Я ведь на твою могилу ходила.", context["literary_material"]["emotional_example"])
             baseline = context["literary_material"]["approved_scene_baseline"]
             self.assertIn("Шики пошёл в резиденцию главы Кусы.", baseline)
             self.assertIn("нам с тобой вдвоём поговорить или мне кого-нибудь позвать?", baseline)
@@ -40,7 +43,8 @@ class LiteraryAgent(unittest.TestCase):
             self.assertIn("selected_classical_reference", material)
             self.assertIn("selected_player_reference", material)
             for redundant in ("classical_library", "literary_gm_craft", "psychology",
-                              "dramaturgy", "npc_pressure"):
+                              "dramaturgy", "npc_pressure", "literary_skill",
+                              "literary_gm_skill", "literary_gm_profile"):
                 self.assertNotIn(redundant, material)
             raw = json.dumps(context, ensure_ascii=False)
             for hidden in ("PRIVATE_PLAYER", "PRIVATE_OOC", "TRUTH_ONLY", "NEXT_ONLY",
