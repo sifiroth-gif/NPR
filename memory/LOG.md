@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.058: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.057: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.056: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.055: Кисамэ Хошигаки (`npc/kisame`)
@@ -61,4 +62,3 @@
 - s46.text.001: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Мугами Карин (`npc/karin`)
 - s45.text.043: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s45.text.042: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Боруто Узумаки (`npc/boruto`)
-- s45.text.041: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`)
