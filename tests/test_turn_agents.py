@@ -92,7 +92,9 @@ class Models:
                     "quote": "Шики кивнул.", "issue": "Изменилось решение Шики."}
         if self.malformed and stage == "submit_review":
             return {"status": "accept", "units": [], "evidence": {}, "delta": {}}
-        return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {}}
+        return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {},
+                "memory": [{"index": index, "decision": "keep"}
+                           for index in range(len(data["memory_candidates"]))]}
 
 
 class TurnTests(unittest.TestCase):
@@ -225,6 +227,27 @@ class TurnTests(unittest.TestCase):
         self.assertEqual([row["kind"] for row in facts], ["action", "belief"])
         self.assertEqual(facts[1]["status"], "uncertain")
         self.assertIsNone(facts[1]["holder"])
+
+    def test_memory_review_corrects_modality_and_rejects_replayed_action(self):
+        class Reviewer(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["facts"].append(fact("action", "Шики уже передал папку", NEW))
+                if stage == "submit_review":
+                    assert data["memory_candidates"][1]["text"] == "Шики уже передал папку"
+                    answer["memory"] = [
+                        {"index": 0, "decision": "clarify", "kind": "condition",
+                         "status": "current", "text": "Папка у Нори"},
+                        {"index": 1, "decision": "omit"},
+                    ]
+                return answer
+
+        flow = Turn(isolated.Context(self.root), Reviewer(), PLAYER)
+        flow.prepare()
+        turn = flow.finish(GM)
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(turn["agent_memory"]["facts"], [fact("condition", "Папка у Нори", NEW)])
 
     def test_unavailable_model_and_author_revision_are_not_saved(self):
         flow = self.flow()

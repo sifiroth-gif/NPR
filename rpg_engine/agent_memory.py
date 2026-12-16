@@ -4,14 +4,31 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .agent_api import dumps, require, sha_text
+from .agent_api import MEMORY_KINDS, MEMORY_STATES, dumps, require, sha_text
 from .episode import ACTOR, ID
 
 DIRECTORY = "archive/agent-memory"
-KINDS = {"action", "intent", "proposal", "agreement", "obligation", "relationship", "trait",
-         "condition", "belief", "fact", "world_line", "contradiction"}
-STATES = {"current", "historical", "open", "closed", "uncertain"}
+KINDS = set(MEMORY_KINDS)
+STATES = set(MEMORY_STATES)
 FIELDS = {"kind", "status", "text", "actors", "holder", "sources"}
+
+
+def reviewed(rows, decisions):
+    """The technical reviewer can discard or clarify a candidate, keeping its provenance."""
+    require(isinstance(decisions, list) and len(decisions) == len(rows), "Review every memory candidate")
+    result = []
+    for index, (fact, decision) in enumerate(zip(rows, decisions)):
+        require(isinstance(decision, dict) and type(decision.get("index")) is int
+                and decision["index"] == index, "Memory review must preserve candidate order")
+        verdict = decision.get("decision")
+        if verdict == "omit":
+            continue
+        if verdict == "clarify":
+            fact = {**fact, **{key: decision[key] for key in ("kind", "status", "text")}}
+        else:
+            require(verdict == "keep", "Unknown memory decision")
+        result.append(fact)
+    return result
 
 
 def validate_rows(rows, allowed):

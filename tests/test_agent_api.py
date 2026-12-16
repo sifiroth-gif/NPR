@@ -80,11 +80,13 @@ class ProviderTest(unittest.TestCase):
     def test_scene_review_uses_a_single_non_executable_envelope(self):
         arguments = {"status": "accept", "units": [], "evidence": [],
                      "patch": [{"field": "cast", "value_json": '{"nori":{"state":"У стола."}}'}],
+                     "memory": [{"index": 0, "decision": "omit", "kind": "", "status": "", "text": ""}],
                      "scope": "none", "actor": "", "quote": "", "issue": ""}
         transport = Transport([tool_answer("record_review", arguments)])
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
             result = agent_api.Models(opener=transport).call("arbiter", "submit_review", "Review", {})
         self.assertEqual(result["delta"]["cast"]["nori"]["state"], "У стола.")
+        self.assertEqual(result["memory"][0]["decision"], "omit")
         self.assertEqual(len(transport.requests), 1)
         url, request, _ = transport.requests[0]
         self.assertEqual(url, "https://api.deepseek.com/beta/chat/completions")
