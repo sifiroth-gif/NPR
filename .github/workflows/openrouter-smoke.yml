@@ -39,7 +39,7 @@ jobs:
           info = request("key").get("data", {})
           print("Authentication OK; key limit:", info.get("limit"), "remaining:", info.get("limit_remaining"))
           models = request("models").get("data", [])
-          target = "z-ai/glm-5.3:free"
+          target = "~z-ai/glm-latest:free"
           chosen = next((m for m in models if m.get("id") == target), None)
           if not chosen:
               raise SystemExit("Authentication OK; requested free model not listed")
