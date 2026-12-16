@@ -9,14 +9,16 @@ permissions: {}
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: Check authentication and free completion
+      - name: Check exact GLM free endpoint with bounded backoff
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
           python - <<'PY'
-          import json, os, urllib.request, urllib.error
+          import json, os, time, urllib.request, urllib.error
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
           key = os.environ.get("OPENROUTER_API_KEY")
           if not key:
               raise SystemExit("FAIL: secret unavailable")
@@ -24,32 +26,56 @@ jobs:
               req = urllib.request.Request("https://openrouter.ai/api/v1/" + path,
                   data=json.dumps(payload).encode() if payload is not None else None,
                   headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print(path, "HTTP", r.status, flush=True)
+                  return json.load(r)
+          info = request("key").get("data", {})
+          print("Key limit remaining:", info.get("limit_remaining"), flush=True)
+          target = "z-ai/glm-5.3:free"
+          models = request("models").get("data", [])
+          chosen = next((m for m in models if m.get("id") == target), None)
+          if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
+              raise SystemExit("Refusing unavailable or nonzero-price model")
+          payload = {"model": target, "messages": [{"role":"user","content":"Reply with OK only."}], "max_tokens": 2048, "reasoning":{"effort":"low"}, "provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
+          for attempt in range(1,4):
+              print("GLM attempt:", attempt, flush=True)
               try:
-                  with urllib.request.urlopen(req, timeout=45) as r:
-                      print(path, "HTTP", r.status, flush=True)
-                      return json.load(r)
+                  result = request("chat/completions", payload)
+                  choice = result.get("choices", [])
+                  if not choice or not choice[0].get("message", {}).get("content"):
+                      raise SystemExit("FAIL: no completion content")
+                  cost = result.get("usage", {}).get("cost")
+                  print("Free completion OK; model:", result.get("model"), "usage cost:", cost, flush=True)
+                  if cost != 0:
+                      raise SystemExit("FAIL: zero cost not confirmed")
+                  break
               except urllib.error.HTTPError as e:
-                  print(path, "HTTP", e.code, flush=True)
                   try:
                       err = json.load(e).get("error", {})
-                      print("Error:", str(err.get("message", ""))[:400], "provider:", (err.get("metadata") or {}).get("provider_name"))
                   except (ValueError, AttributeError):
-                      pass
-                  raise SystemExit(1)
-          info = request("key").get("data", {})
-          print("Authentication OK; key limit:", info.get("limit"), "remaining:", info.get("limit_remaining"))
-          models = request("models").get("data", [])
-          target = "~z-ai/glm-latest:free"
-          chosen = next((m for m in models if m.get("id") == target), None)
-          if not chosen:
-              raise SystemExit("Authentication OK; requested free model not listed")
-          price = chosen.get("pricing", {})
-          if any(float(price.get(k, "-1")) != 0 for k in ("prompt", "completion")):
-              raise SystemExit("Refusing nonzero or unknown token pricing")
-          print("Listed model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "supported parameters:", chosen.get("supported_parameters"))
-          response = request("chat/completions", {"model": target, "messages": [{"role":"user","content":"Reply with OK only."}], "max_tokens": 2048, "reasoning":{"effort":"low"}, "provider":{"allow_fallbacks":True,"max_price":{"prompt":0,"completion":0}}})
-          choice = response.get("choices", [])
-          if not choice or not choice[0].get("message", {}).get("content"):
-              raise SystemExit("FAIL: no completion content")
-          print("Free completion OK; model:", response.get("model"), "usage cost:", response.get("usage", {}).get("cost"))
+                      err = {}
+                  md = err.get("metadata") or {}
+                  retry = e.headers.get("Retry-After")
+                  reset = e.headers.get("X-RateLimit-Reset")
+                  print("HTTP", e.code, "provider:", md.get("provider_name"), "limit_source:", md.get("limit_source"), "retry_after:", retry, "reset:", reset, flush=True)
+                  if e.code != 429 or attempt == 3:
+                      raise SystemExit("GLM endpoint unavailable")
+                  delay = 5 * 2 ** (attempt-1)
+                  if retry:
+                      try:
+                          delay = max(delay, float(retry))
+                      except ValueError:
+                          try:
+                              delay = max(delay, (parsedate_to_datetime(retry)-datetime.now(timezone.utc)).total_seconds())
+                          except (ValueError, TypeError):
+                              raise SystemExit("Unrecognized Retry-After; no retry")
+                  if reset:
+                      try:
+                          stamp = float(reset)
+                          delay = max(delay, (stamp/1000 if stamp > 1e12 else stamp) - time.time())
+                      except ValueError:
+                          raise SystemExit("Unrecognized rate reset; no retry")
+                  if delay > 25:
+                      raise SystemExit("Rate-limit window exceeds test budget; no retry")
+                  time.sleep(delay)
           PY
