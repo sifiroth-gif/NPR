@@ -116,7 +116,8 @@ def validate(packet):
         require(isinstance(packet[key], str) and packet[key].strip(), key)
     v = packet["visible"]
     require(isinstance(v, dict) and set(v) <= VISIBLE_KEYS, "visible allowlist")
-    require({"previous_scene", "setting", "people", "boundary"} <= set(v), "visible required")
+    # previous_scene is restored from accepted history by author_input.
+    require({"setting", "people", "boundary"} <= set(v), "visible required")
     require(all(isinstance(x, str) for x in v.values()), "visible text only")
     require(len(json.dumps(packet, ensure_ascii=False).encode()) <= MAX_REQUEST_BYTES, "request size")
 

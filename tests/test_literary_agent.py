@@ -39,6 +39,21 @@ class LiteraryAgent(unittest.TestCase):
                            "PSYCHE_ONLY", "WILL_ONLY", "RULE_ONLY", "old tail"):
                 self.assertNotIn(hidden, raw)
 
+    def test_previous_scene_is_optional_and_restored_from_accepted_history(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            packet = self.packet(fixture(root))
+            del packet["visible"]["previous_scene"]
+            writer.validate(packet)
+            context = writer.author_input(root, packet)
+            self.assertEqual(context["visible"]["previous_scene"], PREV)
+            self.assertEqual(context["visible"]["history"][PAST], HISTORY)
+            for key in ("setting", "people", "boundary"):
+                incomplete = dict(packet, visible=dict(packet["visible"]))
+                del incomplete["visible"][key]
+                with self.assertRaisesRegex(ValueError, "visible required"):
+                    writer.validate(incomplete)
+
     def test_future_sources_and_stale_arbitration_stop_before_generation(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
