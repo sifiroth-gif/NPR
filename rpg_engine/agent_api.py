@@ -51,33 +51,19 @@ def _keeper_format(stage, data):
     if stage != "recall":
         # Explicit keys keep the grammar closed, with null meaning no new state.
         states = {actor: {"type": ["string", "null"]} for actor in data.get("actors") or []}
-        properties.update({"line": _STRING, "situation": _STRING, "states": _object(states)})
+        properties.update({"line": _STRING, "situation": _STRING, "states": _object(states),
+                           "units": _array({"type": "string", "enum": [
+                               "spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"]}),
+                           "evidence": _array(_object({"id": _STRING, "quote": _STRING})),
+                           "patch": _array(_object({"field": {"type": "string", "enum": list(PROJECTION_FIELDS)},
+                                                    "value_json": _STRING}))})
     return {"type": "json_schema", "json_schema": {"name": "npr_memory", "strict": True,
                                                      "schema": _object(properties)}}
 
 
-REVIEW_TOOL = "record_review"
 _DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
-REVIEW_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
-                 "threads", "obligations", "canon+", "cognition")
-REVIEW_SCHEMA = _object({
-    "status": {"type": "string", "enum": ["accept", "author"]},
-    "units": {"type": "array", "items": {"type": "string", "enum": [
-        "spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"]}},
-    "evidence": {"type": "array", "items": _object({"id": _STRING, "quote": _STRING})},
-    "patch": _array(_object({"field": {"type": "string", "enum": list(REVIEW_FIELDS)},
-                             "value_json": _STRING})),
-    "memory": _array(_object({
-        "index": {"type": "integer"}, "decision": {"type": "string", "enum": ["omit", "clarify"]},
-        "kind": {"type": "string", "enum": ["", *MEMORY_KINDS]},
-        "status": {"type": "string", "enum": ["", *MEMORY_STATES]},
-        "text": _STRING,
-    })),
-    "scope": {"type": "string", "enum": ["none", "player_will", "mechanics", "canon", "knowledge", "reaction"]},
-    "actor": _STRING,
-    "quote": _STRING,
-    "issue": _STRING,
-})
+PROJECTION_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
+                     "threads", "obligations", "canon+", "cognition")
 
 ARBITRATION_TOOL = "record_arbitration"
 ARBITRATION_SCHEMA = _object({
@@ -138,19 +124,8 @@ def _arbitration_data(row):
             "decision": decision, "visible": row["visible"], "suggestion": row["suggestion"]}
 
 
-def _review_data(row):
-    if row["status"] == "author":
-        return {key: row[key] for key in ("status", "scope", "actor", "quote", "issue")}
-    require(row["status"] == "accept", "Unknown review status")
-    evidence = {entry["id"]: entry["quote"] for entry in row["evidence"]}
-    require(len(evidence) == len(row["evidence"]), "Duplicate evidence slot")
-    return {"status": "accept", "units": row["units"], "evidence": evidence,
-            "delta": _delta(row["patch"]), "memory": row["memory"]}
-
-
 ARBITRATION = (ARBITRATION_TOOL, "Return grounded possibilities, mechanics, or a source lookup.",
                ARBITRATION_SCHEMA, _arbitration_data)
-REVIEW = (REVIEW_TOOL, "Return a semantic, source-bound technical review.", REVIEW_SCHEMA, _review_data)
 REQUIRED_ARGUMENTS = {
     "resolved": {"status", "at", "place", "scene", "decision", "visible"},
     "lookup": {"status", "lookup"},
@@ -206,6 +181,8 @@ class Models:
         self.timeout = timeout
 
     def call(self, role, stage, prompt, data, *, deliberate=False):
+        if role == "arbiter":
+            require(stage in {"arbitrate", "revise", "resolve_sources"}, "DeepSeek is mechanical arbiter only")
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None
@@ -229,7 +206,7 @@ class Models:
             body["thinking"] = {"type": "enabled" if deliberate else "disabled"}
             if deliberate:
                 body["reasoning_effort"] = "high"
-            tool = REVIEW if stage in ("submit_review", "repair_review") else ARBITRATION
+            tool = ARBITRATION
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
             url = "https://api.deepseek.com/beta/chat/completions"

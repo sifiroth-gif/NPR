@@ -77,36 +77,24 @@ class ProviderTest(unittest.TestCase):
                 agent_api.Models(opener=transport).call("arbiter", "arbitrate", "Arbitrate", {})
         self.assertEqual(len(transport.requests), 2)
 
-    def test_scene_review_uses_a_single_non_executable_envelope(self):
-        arguments = {"status": "accept", "units": [], "evidence": [],
-                     "patch": [{"field": "cast", "value_json": '{"nori":{"state":"У стола."}}'}],
-                     "memory": [{"index": 0, "decision": "omit", "kind": "", "status": "", "text": ""}],
-                     "scope": "none", "actor": "", "quote": "", "issue": ""}
-        transport = Transport([tool_answer("record_review", arguments)])
-        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
-            result = agent_api.Models(opener=transport).call("arbiter", "submit_review", "Review", {})
-        self.assertEqual(result["delta"]["cast"]["nori"]["state"], "У стола.")
-        self.assertEqual(result["memory"][0]["decision"], "omit")
+    def test_finished_prose_goes_to_keeper_not_arbiter(self):
+        projection = {"line": "Сцена", "situation": "У стола.", "states": {"nori": None},
+                      "facts": [], "units": [], "evidence": [], "patch": []}
+        transport = Transport([answer(json.dumps(projection))])
+        with patch.dict("os.environ", {"OPENROUTER_API_KEY": "test-key", "DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            client = agent_api.Models(opener=transport)
+            result = client.call("keeper", "extract", "Extract", {"scene": "Готовая сцена.", "actors": ["nori"],
+                                                               "turn_id": "s47.text.019"})
+            with self.assertRaisesRegex(ValueError, "mechanical arbiter only"):
+                client.call("arbiter", "submit_review", "No", {"scene": "Готовая сцена."})
+        self.assertEqual(result, projection)
         self.assertEqual(len(transport.requests), 1)
         url, request, _ = transport.requests[0]
-        self.assertEqual(url, "https://api.deepseek.com/beta/chat/completions")
-        self.assertTrue(request["tools"][0]["function"]["strict"])
-        self.assertEqual(request["tool_choice"]["function"]["name"], "record_review")
-
-    def test_review_repairs_malformed_provider_json_with_identical_scene(self):
-        valid = {"status": "accept", "units": [], "evidence": [], "patch": [], "memory": [],
-                 "scope": "none", "actor": "", "quote": "", "issue": ""}
-        broken = tool_answer("record_review", valid)
-        broken["choices"][0]["message"]["tool_calls"][0]["function"]["arguments"] = '{"bad":'
-        transport = Transport([broken, tool_answer("record_review", valid)])
-        data = {"scene": 'Дословная сцена и "реплика".'}
-        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
-            review = agent_api.Models(opener=transport).call("arbiter", "submit_review", "Review", data)
-        self.assertEqual(review["memory"], [])
-        self.assertEqual(len(transport.requests), 2)
-        retry = json.loads(transport.requests[1][1]["messages"][1]["content"])
-        self.assertEqual(retry["scene"], data["scene"])
-        self.assertNotIn("prior_arguments", retry)
+        self.assertEqual(url, "https://openrouter.ai/api/v1/chat/completions")
+        props = request["response_format"]["json_schema"]["schema"]["properties"]
+        self.assertEqual(set(props), set(projection))
+        self.assertNotIn("status", props)
+        self.assertNotIn("tools", request)
 
     def test_keeper_invalid_output_cannot_trigger_a_paid_retry(self):
         transport = Transport([answer('{"facts":[]}', usage={"cost": 0.1})])

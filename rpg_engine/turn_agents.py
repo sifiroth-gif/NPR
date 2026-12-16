@@ -1,4 +1,4 @@
-"""One split-phase turn: recall, arbitration, GPT, then sourced extraction and review."""
+"""One split-phase turn: recall, mechanical arbitration, GPT, then technical extraction."""
 from __future__ import annotations
 
 import copy
@@ -6,18 +6,13 @@ from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions)
-from .agent_api import REVIEW_FIELDS, require, sha_text
+from .agent_api import PROJECTION_FIELDS, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
-REVIEW_SCOPES = {"player_will", "mechanics", "canon", "knowledge", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
                      "world_reviewed", "truth", "must_done", "news_delivered"}
 LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
-
-
-class AuthorRevision(ValueError):
-    """The actual scene conflicts with an agreed mechanical fact or the player's agency."""
 
 
 def _text(value, label, maximum=None):
@@ -71,14 +66,14 @@ def _evidence_slots(turn, locked):
 
 
 def _patch(d, patch):
-    require(isinstance(patch, dict), "Invalid technical review delta")
-    # The review may restate fixed outcomes, but this projection cannot write them.
-    for key in REVIEW_FIELDS:
+    require(isinstance(patch, dict), "Invalid technical extraction delta")
+    # A memory projection cannot rewrite fixed mechanical outcomes.
+    for key in PROJECTION_FIELDS:
         if key not in patch:
             continue
         value = patch[key]
         if key == "cast" and isinstance(value, dict):
-            # The review writes new knowledge through source-bound events.
+            # New knowledge is written through source-bound events.
             value = {actor: {k: v for k, v in card.items() if k != "knows+"}
                      if isinstance(card, dict) else card for actor, card in value.items()}
         if isinstance(value, dict) and isinstance(d.get(key), dict):
@@ -269,6 +264,8 @@ class Turn:
                 "Invalid decisions")
         _pool(d, nxt, self.ctx.world)
         turn = self._base_turn(answer)
+        decision = chapter_bridge.clean_proposal(self.ctx.plan, nxt, decision)
+        answer["decision"] = decision
         locked = chapter_bridge.lock(self.ctx.plan, nxt, turn, decision)
         # Verify a proposed reaction before giving the writer an attack outcome.
         self._preview_reaction(turn)
@@ -307,48 +304,32 @@ class Turn:
         reactions.transition(self.ctx.nxt.get("reaction_window"), preview)
 
     def finish(self, gm):
+        """GPT has already reviewed and edited the prose. The keeper only projects state."""
         require(self.outcome is not None, "No confirmed proposal")
         gm = _text(gm, "scene")
         turn = self._base_turn(self.outcome)
         turn["gm"] = gm
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
+        confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
                    "pre_scene_turn": self.ctx.nxt["cursor"],
                    "sources": self.data["sources"], "recent_memory": self.memory,
-                   "actors": turn["d"]["scene"]["present"]}
+                   "actors": turn["d"]["scene"]["present"],
+                   "units": player_gate.units(self.player),
+                   "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed},
+                   "available_evidence": dst, "editable_fields": PROJECTION_FIELDS}
         extracted = self.models.call("keeper", "extract", prompts.EXTRACT, payload)
         try:
-            extracted = self._normalize_extraction(turn, extracted)
+            return self._finalize(turn, self._normalize_extraction(turn, extracted))
         except (ValueError, KeyError, TypeError, AttributeError) as error:
+            # One correction of bookkeeping, never a request to judge or rewrite the prose.
             extracted = self.models.call("keeper", "repair_memory", prompts.EXTRACT, {
                 **payload, "error": str(error)[:350], "prior_answer": extracted})
-            extracted = self._normalize_extraction(turn, extracted)
-        confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
-        review_data = {"memory_candidates": [{"index": index, **row}
-                       for index, row in enumerate(extracted["facts"])],
-                       **payload, "units": player_gate.units(self.player),
-                       "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
-                                     "chapter": self.locked["receipt"]},
-                       "rules": self.data["rules"], "world": self.data["world"],
-                       "editable_fields": REVIEW_FIELDS,
-                       "established": {key: self.data["next"][key] for key in
-                                       ("canon", "fences", "scene_facts") if key in self.data["next"]},
-                       "available_evidence": dst}
-        review = self.models.call("arbiter", "submit_review", prompts.REVIEW, review_data)
-        try:
-            return self._finalize(turn, extracted, review)
-        except AuthorRevision:
-            raise
-        except (ValueError, KeyError, TypeError, AttributeError) as error:
-            # One repair round addresses technical metadata only. The accepted bytes of the
-            # author's draft and locked arbitration are supplied again and cannot be changed.
-            review = self.models.call("arbiter", "repair_review", prompts.REVIEW, {
-                **review_data, "error": str(error)[:350], "prior_answer": review})
-            return self._finalize(turn, extracted, review)
+            return self._finalize(turn, self._normalize_extraction(turn, extracted))
 
     def _normalize_extraction(self, turn, extracted):
         require(isinstance(extracted, dict) and set(extracted) == {
-            "line", "situation", "states", "facts"}, "Invalid memory extraction")
+            "line", "situation", "states", "facts", "units", "evidence", "patch"}, "Invalid technical extraction")
         allowed = set(turn["d"]["scene"]["present"])
         states = extracted["states"]
         require(isinstance(states, dict) and set(states) <= allowed,
@@ -372,12 +353,22 @@ class Turn:
             if row.get("kind") == "contradiction" and len(set(row["sources"])) < 2:
                 continue
             facts.append(row)
-        verified = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
-        return {**extracted, "facts": verified["facts"]}
+        # Drop unsupported semantic rows, not the author's scene. The verbatim archive
+        # remains authoritative and a later recall can recover a missed interpretation.
+        verified = []
+        hashes = _scene_hashes(self.ctx, self.sources)
+        for row in facts:
+            try:
+                verified.extend(agent_memory.pack(turn, [row], hashes)["facts"])
+            except (ValueError, KeyError, TypeError, AttributeError):
+                continue
+        evidence = {row["id"]: row["quote"] for row in extracted["evidence"]}
+        require(len(evidence) == len(extracted["evidence"]), "Duplicate evidence slot")
+        return {**extracted, "facts": verified, "evidence": evidence,
+                "delta": _delta(extracted["patch"])}
 
-    def _extract(self, turn, extracted, decisions):
-        facts = agent_memory.reviewed(extracted["facts"], decisions)
-        turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
+    def _extract(self, turn, extracted):
+        turn["agent_memory"] = agent_memory.pack(turn, extracted["facts"], _scene_hashes(self.ctx, self.sources))
         turn["line"] = extracted["line"]
         turn["d"]["scene"].setdefault("situation", extracted["situation"])
         allowed = set(turn["d"]["scene"]["present"])
@@ -405,29 +396,20 @@ class Turn:
             recorded.pop(field, None)
         return recorded
 
-    def _finalize(self, base, extracted, review):
+    def _finalize(self, base, extracted):
         start = monotonic()
         turn = copy.deepcopy(base)
         gm = turn["gm"]
-        if review.get("status") == "author":
-            scope = review.get("scope")
-            require(scope in REVIEW_SCOPES, "Recheck: an author objection needs a factual scope")
-            require(scope != "player_will" or review.get("actor") == "shiki",
-                    "Recheck: NPC initiative is not a player action")
-            quote = review.get("quote")
-            require(isinstance(quote, str) and quote.strip() and quote in gm,
-                    "Recheck: quote the concrete factual conflict in the scene")
-            raise AuthorRevision(_text(review["issue"], "issue", 800))
-        require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
-        review = {"evidence": {}, "delta": {}, "units": [], "memory": [], **review}
-        units = review["units"] if player_gate.units(self.player) else []
+        # The dispositions are transcription of the already written player action,
+        # not a second model's judgement of the author. Retain the old receipt shape.
+        units = extracted["units"] if player_gate.units(self.player) else []
         turn["review"]["agency"] = {"units": units, "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
         turn["d"] = self._played_delta(turn["d"])
-        _patch(turn["d"], review["delta"])
-        self._extract(turn, extracted, review["memory"])
+        _patch(turn["d"], extracted["delta"])
+        self._extract(turn, extracted)
         for key, _, row, field in _evidence_slots(turn, self.locked):
-            evidence = review["evidence"].get(key)
+            evidence = extracted["evidence"].get(key)
             require(isinstance(evidence, str) and evidence.strip() and evidence in gm,
                     "No actual scene evidence for " + key)
             if row is not None:

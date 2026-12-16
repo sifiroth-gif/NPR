@@ -49,7 +49,7 @@ def _arbiter_rules(nxt):
     """Deduplicate by ID without changing original text, order or archive."""
     technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
                  "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical",
-                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc")
+                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc", "narrative")
     rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
     directives = rules.get("directives") or {}
     ids, values = directives.get("standing_ids", []), directives.get("standing", [])

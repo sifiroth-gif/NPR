@@ -21,7 +21,7 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from . import player_gate, scene_host as gitio
 from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
 from .isolated import Context
-from .turn_agents import AuthorRevision, Turn
+from .turn_agents import Turn
 
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
@@ -300,8 +300,6 @@ def worker(chat, state):
                                  emit=lambda event: print(dumps(event), flush=True))
     except ProviderUnavailable as error:
         result = {"status": "unavailable", "role": error.role, "reason": error.reason}
-    except AuthorRevision as error:
-        result = {"status": "author", "issue": str(error)}
     except gitio.Conflict:
         result = {"status": "conflict"}
     except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
