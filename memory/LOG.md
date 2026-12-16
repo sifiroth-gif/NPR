@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.045: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.044: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.043: Сэкино Рёхэй (`npc/sekino_ryohei`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
 - s46.text.042: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 2
@@ -60,4 +61,3 @@
 - s45.text.031: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.030: Тору (`npc/shige_patient_toru`), Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`)
 - s45.text.029: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)
-- s45.text.028: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`)

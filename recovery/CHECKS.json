@@ -1,27 +1,17 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s46.text.044",
+ "cursor": "s46.text.045",
  "fold_errors": [],
  "checks": [
-  {
-   "turn": "s46.text.042",
-   "kind": "drift",
-   "text": "fuchi_secretary: psyche.decides переписана без why"
-  },
-  {
-   "turn": "s46.text.042",
-   "kind": "drift",
-   "text": "fuchi_secretary: psyche.deep_fear переписана без why"
-  },
-  {
-   "turn": "s46.text.042",
-   "kind": "drift",
-   "text": "fuchi_secretary: psyche.boundary переписана без why"
-  },
   {
    "turn": "s46.text.043",
    "kind": "name",
    "text": "sekino_ryohei: примета «старый белёсый рубец между большим и указательным пальцами правой руки» уже есть у Тамура Рэйка (tamura_reika). Один человек — веди как tamura_reika; другой — дай ему свои приметы."
+  },
+  {
+   "turn": "s46.text.045",
+   "kind": "write",
+   "text": "Запись хода: повторно открыты archive/turns/s43/s43.text.064.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
