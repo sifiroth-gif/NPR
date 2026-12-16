@@ -87,6 +87,36 @@ def keeper():
                                     "evidence": "Шики кивнул.", "outcome": "done"}]}}
 
 
+class HybridEpisodePointers(unittest.TestCase):
+    def test_confirmed_whole_episode_routes_and_budget(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            nxt = fixture(root)
+            previous = "s46.text.072"
+            archive(root, previous, GM)
+            (root / "archive").mkdir(exist_ok=True)
+            (root / "archive/session-046-turns.jsonl").write_text(
+                json.dumps({"id": previous, "gm": GM, "place": "Место"}, ensure_ascii=False) + "\n",
+                encoding="utf-8")
+            last = {"id": OLD, "gm": PREV, "place": "Место"}
+            nxt["fold_errors"] = []
+            nextpack._attach_episode_sources(root, nxt, last)
+            rows = nxt["scene_context"]["episode_sources"]
+            self.assertEqual([r["id"] for r in rows], [previous, OLD])
+            self.assertTrue(all((root / r["path"]).is_file() for r in rows))
+            self.assertNotIn("BEGIN", json.dumps(rows, ensure_ascii=False))
+            blocked = copy.deepcopy(nxt)
+            blocked["scene_context"].pop("episode_sources")
+            blocked["fold_errors"] = ["blocked"]
+            nextpack._attach_episode_sources(root, blocked, last)
+            self.assertNotIn("episode_sources", blocked["scene_context"])
+            crowded = copy.deepcopy(nxt)
+            crowded["scene_context"].pop("episode_sources")
+            crowded["padding"] = "x" * nextpack.TARGET_BYTES
+            nextpack._attach_episode_sources(root, crowded, last)
+            self.assertNotIn("episode_sources", crowded["scene_context"])
+
+
 class Models:
     def __init__(self):
         self.calls = []
