@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.075",
+  "cursor": "s47.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2939,11 +2939,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s46.text.071"
+          "turn": "s47.text.001"
         }
       ],
       "sources": [
-        "s46.text.071"
+        "s47.text.001"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -14038,6 +14038,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s47.text.001",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14060,8 +14061,7 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047",
-        "s46.text.048"
+        "s46.text.047"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -27055,13 +27055,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.075",
         "s46.text.069",
         "s46.text.070",
         "s46.text.071",
         "s46.text.072",
         "s46.text.073",
-        "s46.text.074"
+        "s46.text.074",
+        "s46.text.075"
       ]
     },
     "place:9b05026042b20373": {
@@ -42364,20 +42364,20 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.075",
-          "state": "Готов осмотреть Футигакурэ и познакомиться с её работой и Итачи без церемоний, пока как гость. Предпочитает отправиться сегодня; решение о должности не принято.",
+          "seen": "s47.text.001",
+          "state": "Гость в кабинете Сэнкагэ; прибыл добровольно, рассматривает возможность собственной метки в согласованном месте, не хочет появляться без предупреждения в рабочем пространстве.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Готов осмотреть Футигакурэ и познакомиться с её работой и Итачи без церемоний, пока как гость. Предпочитает отправиться сегодня; решение о должности не принято.",
+          "state": "Гость в кабинете Сэнкагэ; прибыл добровольно, рассматривает возможность собственной метки в согласованном месте, не хочет появляться без предупреждения в рабочем пространстве.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s46.text.075"
+        "s47.text.001"
       ]
     },
     "torgovka": {
@@ -43776,7 +43776,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s46.text.071",
+      "source": "s47.text.001",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43895,5 +43895,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4604
+  "source_turns_indexed": 4605
 }
