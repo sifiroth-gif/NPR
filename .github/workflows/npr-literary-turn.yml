@@ -58,7 +58,7 @@ jobs:
       - name: Install inference and transport dependencies
         run: pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
       - name: Install E5 runtime
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
         run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
       - name: Cached E5 model
         id: meaning-cache
