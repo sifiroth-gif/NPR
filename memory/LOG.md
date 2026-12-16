@@ -61,4 +61,3 @@
 - s46.text.023: Мугами Карин (`npc/karin`)
 - s46.text.022: Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `shiki_carried_gear_s35`
 - s46.text.021: Мугами Карин (`npc/karin`)
-- s46.text.020: Мугами Карин (`npc/karin`)

@@ -1,28 +1,12 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s47.text.004",
+ "cursor": "s47.text.005",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s47.text.002",
-   "kind": "cognition",
-   "text": "itachi: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию"
-  },
-  {
-   "turn": "s47.text.002",
-   "kind": "cognition",
-   "text": "tobirama: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию",
-   "since": "s47.text.001"
-  },
-  {
-   "turn": "s47.text.002",
-   "kind": "things",
-   "text": "tobirama_fuchikage_office_hiraishin: неизвестные поля count, holder, name, since, state, where; используй was/now или new/gone"
-  },
-  {
-   "turn": "s47.text.002",
-   "kind": "write",
-   "text": "Запись хода: повторно открыты memory/npc/tobirama.md: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+   "turn": "s47.text.005",
+   "kind": "style",
+   "text": "Манера ушла от образцов (чистые ходы s10.text.060–092 до сбоя подписей): фразы 11.9 (слов; у образцов 5.6–10.6); абзацы-строчки 0.13 (доля; у образцов 0.31–0.76); абзацы 35.2 (слов; у образцов 8.3–17.5). Верни голос утверждённых сцен."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
