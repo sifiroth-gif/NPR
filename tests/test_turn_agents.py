@@ -124,6 +124,8 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(before, (self.root / hot.TURN_PATH).read_bytes())
 
         git(self.root, "init", "-b", "game-state/shiki")
+        git(self.root, "config", "user.email", "npr-test@example.invalid")
+        git(self.root, "config", "user.name", "NPR test")
         git(self.root, "add", ".")
         git(self.root, "commit", "-m", "fixture")
         remote = self.root.parent / "remote"
