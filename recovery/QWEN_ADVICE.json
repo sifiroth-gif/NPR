@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.038",
-  "anchor": "s46.text.038",
+  "checkpoint": "s46.text.039",
+  "anchor": "s46.text.039",
   "source_hashes": {
+    "s46.text.039": "40ae2ee32c304adaaaf9a1ff6324706478e769f2bf788583fd0e2098f330bd84",
     "s46.text.038": "e1e87a995faae6f24a1bac4f6850d5d875eea581dbd756bc0c007800eb6bd605",
-    "s46.text.037": "7de29839df88a24e046a9d893440a1836de709f0b7c57262dbb222cfb03b0d40",
     "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
-    "s46.text.035": "90cc9d39151d5d03595fae3e0a4388aada1b176299c7932f1b625d393069b329",
-    "s46.text.036": "4d756bf1de99a59324a8a8c682fdddc0ace0fb87e7e349f2af9d94ade0117214"
+    "s44.text.076": "a1d30f07403030401ccfa817e02989d1d3991d049dceb7c565f437043f12b95f",
+    "s46.text.032": "ae07a98a70c255502a7e8941a3958b963e37dd406a7a198b3d247169fb01dd38"
   },
   "ranges": {
-    "s46.text.038": [
-      1077,
-      1599
+    "s46.text.039": [
+      3927,
+      4407
     ],
-    "s46.text.037": [
-      1854,
-      2354
+    "s46.text.038": [
+      1341,
+      1846
     ],
     "s20.text.049": [
       264,
       622
     ],
-    "s46.text.035": [
-      997,
-      1541
+    "s44.text.076": [
+      1371,
+      1849
     ],
-    "s46.text.036": [
-      1175,
-      1680
+    "s46.text.032": [
+      2492,
+      3005
     ]
   },
   "selection": {
+    "s46.text.039": "recent",
     "s46.text.038": "recent",
-    "s46.text.037": "recent",
     "s20.text.049": "route",
-    "s46.text.035": "e5",
-    "s46.text.036": "e5"
+    "s44.text.076": "e5",
+    "s46.text.032": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.038",
-    "request_sha256": "3b7598fec8ba95d45aa703ed828868e266e136786bf432d65f80dece318585f3",
+    "cursor": "s46.text.039",
+    "request_sha256": "dd5871433bef0d16096b27a13b6bad9d56060fb41caf3e230ecaefe262d350b0",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
+        "kind": "change",
+        "source": "s46.text.039",
+        "quote": "Мы можем обеспечить ему сопровождение. Но разрешение работать за пределами места содержания — это уже изменение режима."
+      },
+      {
+        "kind": "npc",
         "source": "s46.text.038",
-        "quote": "— Вот там, за пристанью, неплохо было бы заниматься со старшими. Мелководье им уже ни к чему."
+        "quote": "Под строкой для имени оставалось незаполненным поле прежней принадлежности к скрытой деревне."
       }
     ]
   }
