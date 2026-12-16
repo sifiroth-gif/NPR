@@ -7,7 +7,7 @@ import sqlite3
 import sys
 from subprocess import TimeoutExpired
 
-from . import (autonomy, continuity, git_state, hot, preparation, scene_memory, sessions, setting,
+from . import (autonomy, continuity, git_state, hot, sessions, setting,
                verification, world)
 from .engine import Campaign, limit_value, state
 from .history import recall
@@ -30,9 +30,9 @@ def parser():
     audiences(context)
     context.add_argument("--recent", type=int, default=3)
 
-    packet = sub.add_parser("gm-packet", help="prepare private, revision-bound scene context")
+    packet = sub.add_parser("gm-packet", help="inspect a private SQLite snapshot for maintenance")
     packet.add_argument("--pack", type=Path)
-    packet.add_argument("--mode", choices=preparation.MODES, default="focus")
+    packet.add_argument("--mode", default="focus")
     packet.add_argument("--actor", action="append", default=[])
     packet.add_argument("--target")
     packet.add_argument("--query", action="append", default=[])
@@ -243,10 +243,12 @@ def run(args):
         case "context":
             return game.context(audience=args.audience, recent=args.recent)
         case "gm-packet":
+            from . import preparation
             return preparation.packet(game, mode=args.mode, actors=args.actor, target=args.target,
                                       queries=args.query, recent=args.recent, pack_path=args.pack,
                                       player_action=args.player_action)
         case "scene-memory":
+            from . import scene_memory
             limit_value(args.limit, 1, 20)
             return scene_memory.fast_packet_from_files(
                 args.source_root, args.state_dir, action=args.player_action, limit=args.limit)
@@ -328,6 +330,7 @@ def run(args):
                 raise ValueError("Scene-gate review incomplete: " + "; ".join(report["review"]["errors"]))
             return report
         case "scene-memory-build":
+            from . import scene_memory
             return scene_memory.write_live_index(args.source_root, args.state_dir, args.output)
         case "history-heuristic":
             from . import heuristic_history
