@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.003",
+  "cursor": "s47.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2939,11 +2939,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s47.text.001"
+          "turn": "s47.text.004"
         }
       ],
       "sources": [
-        "s47.text.001"
+        "s47.text.004"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 515,
+      "mention_count": 516,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T15:12:00",
-          "excerpt": "о бы убрало кучу бюрократических вопросов и моя голова болела бы меньше. Но это не принципиально. А итачи ещё не знает об этом разговоре. Но устроить вам встречу и дать возможность осмотреть деревню вполне в моих силах **Суббота, 16 сентября 1305 года · 15:08–",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.075"
         },
         {
           "at": "0028-09-16T15:21:00",
@@ -5387,23 +5380,26 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.003"
+        },
+        {
+          "at": "0028-09-16T15:55:00",
+          "excerpt": "ота, 16 сентября 1305 года · 15:25–15:55** *Футигакурэ. Кабинет Сэнкагэ.* Дверь закрылась не сразу. Итачи придержал её, пропуская Тобираму, и тот на пороге обернулся — не к Шики, к стеллажу, — коротко провёл пальцами по внутренней стороне деревянной стойки, бу",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.004"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.003",
-          "state": "Удивлён предложением Шики Тобираме, заинтересован в практическом знакомстве, предложил показать канцелярию."
-        },
-        {
-          "state": "Удивлён предложением Шики Тобираме, заинтересован в практическом знакомстве, предложил показать канцелярию."
+          "seen": "s47.text.004",
+          "state": "В канцелярии, занимается документацией переселенцев, показывает работу Тобираме."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s47.text.003"
+        "s47.text.004"
       ]
     },
     "itachi_puppet": {
@@ -14043,7 +14039,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.003",
+        "s47.text.004",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42369,20 +42365,15 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.003",
-          "state": "Подтвердил визит без назначения, согласился осмотреть канцелярию с Итачи, хочет затем пройтись по деревне без провожатых.",
+          "seen": "s47.text.004",
+          "state": "Гость; отправился с Итачи в канцелярию, знакомится с работой. Решение о должности не принято.",
           "voice": "Сдержанный, прямой.",
-          "wants": "Установить обстоятельства возвращения и угрозы."
-        },
-        {
-          "state": "Подтвердил визит без назначения, согласился осмотреть канцелярию с Итачи, хочет затем пройтись по деревне без провожатых.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s47.text.003"
+        "s47.text.004"
       ]
     },
     "tobirama_fuchikage_office_hiraishin": {
@@ -43802,7 +43793,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s47.text.001",
+      "source": "s47.text.004",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43928,5 +43919,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4607
+  "source_turns_indexed": 4608
 }
