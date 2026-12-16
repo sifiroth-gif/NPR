@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.062",
+  "cursor": "s46.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -7543,17 +7543,13 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.062",
-          "state": "Искренне удивлён кандидатурой Тобирамы, смеётся, затем серьёзно спрашивает, как Шики намерен предложить ему должность."
-        },
-        {
-          "state": "Искренне удивлён кандидатурой Тобирамы, смеётся, затем серьёзно спрашивает, как Шики намерен предложить ему должность."
+          "seen": "s46.text.063",
+          "state": "Остался на берегу, занялся мокрой обмоткой Самэхады, знает порядок предполагаемых визитов Шики."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
-        "recovery/HOT.json",
-        "s46.text.062"
+        "s46.text.063"
       ]
     },
     "konan": {
@@ -10691,12 +10687,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.018",
-          "state": "Попрощался с Шики, остался в госпитале с бумагами."
+          "seen": "s46.text.063",
+          "state": "В палате госпиталя, самостоятельно встаёт и ходит, дыхание осторожное, читает служебные бумаги, до вечернего осмотра остаётся в отделении. Встретил Шики."
+        },
+        {
+          "state": "В палате госпиталя, самостоятельно встаёт и ходит, дыхание осторожное, читает служебные бумаги, до вечернего осмотра остаётся в отделении. Встретил Шики."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s46.text.063"
       ]
     },
     "neji": {
@@ -13101,6 +13102,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s46.text.063",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -13123,8 +13125,7 @@
         "s46.text.013",
         "s46.text.014",
         "s46.text.015",
-        "s46.text.016",
-        "s46.text.017"
+        "s46.text.016"
       ]
     },
     "place:11014cbdb7475554": {
@@ -17526,14 +17527,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.062",
         "s46.text.055",
         "s46.text.056",
         "s46.text.057",
         "s46.text.058",
         "s46.text.059",
         "s46.text.060",
-        "s46.text.061"
+        "s46.text.061",
+        "s46.text.062"
       ]
     },
     "place:3d90ac1610db8e30": {
@@ -43889,5 +43890,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4591
+  "source_turns_indexed": 4592
 }
