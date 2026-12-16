@@ -79,6 +79,7 @@ ARBITRATION_SCHEMA = _object({
                        "state": _STRINGS, "query": _STRING}),
     "at": _STRING,
     "place": _STRING,
+    "scene": _object({"present": _STRINGS, "positions": _STRING}),
     "patch": _DELTA,
     "decision": _object({
         "result": _STRING, "change": _STRING, "acts": _STRINGS, "cause": _STRING,
@@ -116,11 +117,13 @@ def _arbitration_data(row):
         return {"blocked": True, "reason": row["reason"]}
     require(row["status"] == "resolved", "Unknown arbitration status")
     decision = row["decision"]
-    for item in decision["interventions"]:
+    for item in decision.get("interventions", []):
         roll = item.pop("roll_json")
         if roll:
             item["roll"] = _value(roll)
-    return {"at": row["at"], "place": row["place"], "d": _delta(row["patch"]),
+    delta = _delta(row.get("patch", []))
+    delta["scene"] = row["scene"]
+    return {"at": row["at"], "place": row["place"], "d": delta,
             "decision": decision, "visible": row["visible"], "suggestion": row["suggestion"]}
 
 
@@ -136,6 +139,11 @@ def _review_data(row):
 ARBITRATION = (ARBITRATION_TOOL, "Return grounded possibilities, mechanics, or a source lookup.",
                ARBITRATION_SCHEMA, _arbitration_data)
 REVIEW = (REVIEW_TOOL, "Return a semantic, source-bound technical review.", REVIEW_SCHEMA, _review_data)
+REQUIRED_ARGUMENTS = {
+    "resolved": {"status", "at", "place", "scene", "decision", "visible"},
+    "lookup": {"status", "lookup"},
+    "blocked": {"status", "reason"},
+}
 
 
 class ProviderUnavailable(RuntimeError):
@@ -230,7 +238,25 @@ class Models:
             require(isinstance(usage, dict), "invalid usage")
             if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
-            return self._tool_content(response, role, tool) if tool else self._content(response, role)
+            if not tool:
+                return self._content(response, role)
+            try:
+                return self._tool_content(response, role, tool)
+            except ProviderUnavailable as error:
+                if tool is not ARBITRATION or not error.reason.startswith("malformed structured arguments"):
+                    raise
+                # One format repair. Feed the previous structured answer, when readable, as data.
+                self._emit(stage + "_format_failure", role, model, deliberate, start, usage, error.reason)
+                call = response["choices"][0]["message"]["tool_calls"][0]["function"]
+                body["messages"][1]["content"] = dumps({**data, "format_repair": error.reason,
+                    "prior_arguments": call.get("arguments", "")})
+                body["messages"][0]["content"] = (prompt + "\nИсправь только структуру вызова. "
+                                                  "Сохрани исход, данные, кости и причинные основания.")
+                retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
+                start = time.monotonic()
+                response = self._send(retry, role)
+                usage = response.get("usage") or {}
+                return self._tool_content(response, role, tool)
         except (ValueError, KeyError, TypeError, IndexError, AttributeError):
             status = "invalid provider envelope"
             raise ProviderUnavailable(role, status) from None
@@ -263,10 +289,24 @@ class Models:
             raise ProviderUnavailable(role, "unexpected structured response envelope")
         try:
             arguments = object_response(function["arguments"])
-            require(set(arguments) == set(schema["properties"]), "Unexpected arguments")
+            required = REQUIRED_ARGUMENTS.get(arguments.get("status"), set(schema["properties"])) \
+                if tool is ARBITRATION else set(schema["properties"])
+            missing = required - arguments.keys()
+            require(not missing, "missing " + ", ".join(sorted(missing)))
+            if tool is ARBITRATION:
+                arguments.setdefault("suggestion", {})
             return decode(arguments)
-        except (ValueError, KeyError, TypeError):
-            raise ProviderUnavailable(role, "malformed structured arguments for " + name) from None
+        except (ValueError, KeyError, TypeError, AttributeError) as error:
+            if isinstance(error, json.JSONDecodeError):
+                issue = "invalid JSON at " + str(error.pos)
+            elif isinstance(error, KeyError) and error.args[0] in {
+                    "field", "value_json", "roll_json", "status", "patch", "scene", "suggestion"}:
+                issue = "missing " + error.args[0]
+            elif isinstance(error, ValueError) and str(error).startswith(("missing ", "Duplicate delta field")):
+                issue = str(error)
+            else:
+                issue = "invalid value"
+            raise ProviderUnavailable(role, "malformed structured arguments for " + name + " (" + issue + ")") from None
 
 
     @staticmethod

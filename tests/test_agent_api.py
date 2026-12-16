@@ -47,7 +47,8 @@ class ProviderTest(unittest.TestCase):
     def test_arbitration_uses_a_typed_outcome_with_structured_world_delta(self):
         arguments = {"status": "resolved", "reason": "", "lookup": {},
                      "at": "1305-09-16T18:59:00", "place": "Кабинет",
-                     "patch": [{"field": "scene", "value_json": '{"present":["shiki"]}'}],
+                     "scene": {"present": ["shiki"], "positions": "У стола"},
+                     "patch": [{"field": "heal", "value_json": '{"actor":"shiki"}'}],
                      "decision": {"result": "Угроза замечена", "interventions": [
                          {"id": "offer", "at": "1305-09-16T18:59:00", "mode": "delay",
                           "basis": "препятствие", "roll_json": '{"value":2}'}]},
@@ -57,7 +58,8 @@ class ProviderTest(unittest.TestCase):
         facts = {"dice": [2, 19], "player": "x"}
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
             result = client.call("arbiter", "revise", "Arbitrate", facts, deliberate=True)
-        self.assertEqual(result["d"], {"scene": {"present": ["shiki"]}})
+        self.assertEqual(result["d"], {"scene": {"present": ["shiki"], "positions": "У стола"},
+                                       "heal": {"actor": "shiki"}})
         self.assertEqual(result["decision"]["interventions"][0]["roll"], {"value": 2})
         self.assertEqual(result["visible"]["boundary"], "Начало реакции")
         self.assertEqual(len(transport.requests), 1)
@@ -68,11 +70,12 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(request["tool_choice"]["function"]["name"], "record_arbitration")
 
     def test_incomplete_arbitration_is_rejected_before_state_changes(self):
-        transport = Transport([tool_answer("record_arbitration", {"status": "resolved"})])
+        incomplete = tool_answer("record_arbitration", {"status": "resolved"})
+        transport = Transport([incomplete, incomplete])
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
             with self.assertRaisesRegex(agent_api.ProviderUnavailable, "malformed structured arguments"):
                 agent_api.Models(opener=transport).call("arbiter", "arbitrate", "Arbitrate", {})
-        self.assertEqual(len(transport.requests), 1)
+        self.assertEqual(len(transport.requests), 2)
 
     def test_scene_review_uses_a_single_non_executable_envelope(self):
         arguments = {"status": "accept", "units": [], "evidence": [],

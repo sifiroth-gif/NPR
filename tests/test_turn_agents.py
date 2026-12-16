@@ -202,6 +202,28 @@ class TurnTests(unittest.TestCase):
         flow.prepare()
         self.assertEqual(flow.finish(GM)["gm"], GM)
 
+    def test_contradiction_requires_two_sources_and_review_cannot_rewrite_clock(self):
+        class NoisyProviders(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["facts"].extend([
+                        fact("belief", "Кто-то считает, что письмо уже отправлено.", NEW),
+                        fact("contradiction", "Нет отдельного подтверждения отправки.", NEW),
+                    ])
+                if stage == "submit_review":
+                    answer["delta"]["clocks"] = {"courier": {"done": "Переписанный исход"}}
+                return answer
+
+        flow = Turn(isolated.Context(self.root), NoisyProviders(), PLAYER)
+        flow.prepare()
+        turn = flow.finish(GM)
+        self.assertEqual(turn["d"]["clocks"]["courier"]["done"], "Курьер независимо отправил письмо.")
+        facts = turn["agent_memory"]["facts"]
+        self.assertEqual([row["kind"] for row in facts], ["action", "belief"])
+        self.assertEqual(facts[1]["status"], "uncertain")
+        self.assertIsNone(facts[1]["holder"])
+
     def test_unavailable_model_and_author_revision_are_not_saved(self):
         flow = self.flow()
         self.models.failure = "recall"

@@ -171,6 +171,8 @@ class Turn:
         unresolved = []
         for row in answer["facts"]:
             try:
+                if row["kind"] == "contradiction":
+                    require(len(set(row["sources"])) >= 2, "A contradiction needs both source IDs")
                 self.memory.extend(agent_memory.validate_rows([row], self.sources))
             except (ValueError, KeyError, TypeError) as error:
                 # The unconfirmed reading can help the arbiter locate evidence,
@@ -362,8 +364,9 @@ class Turn:
                 continue
             if row.get("kind") == "belief" and row.get("holder") is None:
                 # Preserve the uncertainty without attaching it to a guessed character.
-                row = {**row, "kind": "contradiction", "status": "uncertain",
-                       "text": "Носитель убеждения не установлен. " + row["text"]}
+                row = {**row, "status": "uncertain"}
+            if row.get("kind") == "contradiction" and len(set(row["sources"])) < 2:
+                continue
             facts.append(row)
         turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
         turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)

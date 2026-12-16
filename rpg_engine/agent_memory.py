@@ -26,7 +26,8 @@ def validate_rows(rows, allowed):
                 and all(isinstance(a, str) and ACTOR.fullmatch(a) for a in actors), "Invalid memory actors")
         require(holder is None or isinstance(holder, str) and ACTOR.fullmatch(holder),
                 "Memory holder must be a character ID")
-        require(row["kind"] != "belief" or holder is not None, "Belief requires its holder")
+        require(row["kind"] != "belief" or holder is not None or row["status"] == "uncertain",
+                "A confirmed belief requires its holder")
         require(isinstance(refs, list) and 1 <= len(refs) <= 12
                 and all(isinstance(ref, str) and ref in allowed for ref in refs), "Unverified memory source")
         # A stated holder is also a participant, even when the provider left it out of actors.
@@ -104,6 +105,8 @@ def candidates(state, actors, source_ids, local, *, cursor):
             continue
         row = records[key]
         for fact in row["facts"]:
+            if fact["kind"] == "contradiction" and len(set(fact["sources"])) < 2:
+                continue
             if set(fact["sources"]) & source_ids or (set(fact["actors"]) - {"shiki"}) & actors or (
                     fact["status"] == "open" and not fact["actors"]):
                 relevant.append({"turn": key, "at": row["at"], **fact, "hashes": row["hashes"]})
