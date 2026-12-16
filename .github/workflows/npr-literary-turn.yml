@@ -33,11 +33,11 @@ jobs:
             op=$(jq -er '.op' _chat/NPR_REQUEST.json)
           fi
           case "$op" in
-            bootstrap|configure|prepare|revise|finish) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            bootstrap|configure|prepare|revise|finish|play) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
       - uses: actions/checkout@v4
-        if: steps.phase.outputs.op != 'bootstrap'
+        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play'
         with:
           ref: game-state/shiki
           path: _state
@@ -48,6 +48,19 @@ jobs:
             !/campaign.sqlite
             !/recovery/sqlite/
           sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: steps.phase.outputs.op == 'play'
+        with:
+          ref: game-state/shiki
+          path: _state
+          fetch-depth: 24
+          sparse-checkout: |
+            /recovery/
+            !/recovery/sqlite/
+            /memory/
+            /campaigns/shiki/plans/
+            /archive/session-*-turns.jsonl
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -55,8 +68,8 @@ jobs:
           cache-dependency-path: |
             _engine/requirements-chat.txt
             _engine/requirements-meaning.txt
-      - name: Install inference and transport dependencies
-        run: pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+      - name: Ensure server-side cache dependency
+        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
       - name: Install E5 runtime
         if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
         run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
@@ -72,7 +85,7 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
-      - name: Execute the authenticated chat command
+      - name: Execute the chat command
         id: exchange
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
