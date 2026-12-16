@@ -59,7 +59,7 @@ jobs:
           ref: ${{ steps.source.outputs.engine_sha }}
           path: engine
           persist-credentials: false
-      - name: Rebuild original author input and test Gemma
+      - name: Rebuild original author input and test Nemotron Ultra
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           PYTHONPATH: ${{ github.workspace }}/engine
@@ -93,15 +93,15 @@ jobs:
                   md=obj.get("metadata") or {}
                   print("HTTP",e.code,"provider",md.get("provider_name"),"limit_source",md.get("limit_source"),"retry_after",e.headers.get("Retry-After"),flush=True)
                   raise SystemExit(1)
-          model="google/gemma-4-26b-a4b-it:free"
+          model="nvidia/nemotron-3-ultra-550b-a55b:free"
           models=call("models")["data"]
           item=next((x for x in models if x.get("id")==model),None)
-          print("GEMMA_FREE_IDS",[x["id"] for x in models if "gemma" in x["id"] and x["id"].endswith(":free")],flush=True)
+          print("NEMOTRON_FREE_IDS",[x["id"] for x in models if "nemotron" in x["id"] and x["id"].endswith(":free")],flush=True)
           if not item or any(float(item.get("pricing",{}).get(k,-1))!=0 for k in ("prompt","completion")):
               raise SystemExit("FAIL: exact zero-price model unavailable")
           print("MODEL",model,"CONTEXT",item.get("context_length"),"MAX_OUTPUT",item.get("top_provider",{}).get("max_completion_tokens"),flush=True)
           payload={"model":model,"messages":messages,"max_tokens":min(original.get("max_tokens",8192),item.get("top_provider",{}).get("max_completion_tokens") or 8192),"provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
-          if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"enabled":False}
+          if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"effort":"low"}
           t=time.monotonic()
           result=call("chat/completions",payload)
           print("GENERATION_SECONDS",round(time.monotonic()-t,2),flush=True)
