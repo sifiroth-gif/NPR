@@ -1,30 +1,30 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.057",
-  "anchor": "s46.text.057",
+  "checkpoint": "s46.text.058",
+  "anchor": "s46.text.058",
   "source_hashes": {
+    "s46.text.058": "f56beee04309b85765c9ffe9f3874cd38b60170f6e05af0bdc422a5737ef57fb",
     "s46.text.057": "57faaede2f5cd07db0c0a7a5b7a4bae601dd80a5dc7758e9d4d3f0950899928c",
-    "s46.text.056": "2fca8ee57fd2373ebfe8d4e5fc4994cfb7ebab76e19c40f105c15e804253e97b",
     "s22.text.060": "c566fd455c43c95c0be828cad5916f5c4e0d1bfb33e9fdc62f8078ed300216d8",
-    "s43.text.034": "956bca01dff0c7d82c07a9fbd87ed996366ae8462bc550bb9b25e4dddf589ad9",
+    "s46.text.056": "2fca8ee57fd2373ebfe8d4e5fc4994cfb7ebab76e19c40f105c15e804253e97b",
     "s46.text.055": "93ac6ff81b9b0c8110880b034c7b70cba6d2233f5daaf3a2cfaebf022379e1c1"
   },
   "ranges": {
+    "s46.text.058": [
+      1369,
+      1891
+    ],
     "s46.text.057": [
       1401,
       1854
-    ],
-    "s46.text.056": [
-      1692,
-      2195
     ],
     "s22.text.060": [
       1567,
       2078
     ],
-    "s43.text.034": [
-      2266,
-      2615
+    "s46.text.056": [
+      1692,
+      2195
     ],
     "s46.text.055": [
       2600,
@@ -32,23 +32,23 @@
     ]
   },
   "selection": {
+    "s46.text.058": "recent",
     "s46.text.057": "recent",
-    "s46.text.056": "recent",
     "s22.text.060": "route",
-    "s43.text.034": "e5",
+    "s46.text.056": "e5",
     "s46.text.055": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.057",
-    "request_sha256": "7f56f10221e8596bb42a8388658809a8bfd7992bf6b87c525b44f98db352ee78",
+    "cursor": "s46.text.058",
+    "request_sha256": "3d4e1f897cc4aec0f3556aa5f69617b92b9f541d6de7b92049b4fee7cddd60d7",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s46.text.057",
-        "quote": "Я не меняю форму. И не увеличиваю силу потока."
+        "kind": "followup",
+        "source": "s46.text.058",
+        "quote": "— Запомни, что ты сейчас делал, — *Кисамэ указал на его руки.* — Только не пытайся в следующий раз сразу затопить деревню."
       }
     ]
   }
