@@ -2,7 +2,7 @@
 
 Only the host decides outcomes. This worker has no canonical write path.
 Read-only episode agent: rehydrate accepted prose and approved historical sources,
-load both literary skills, then make one isolated paid author request. No model-side tools.
+load both literary skills, then make one isolated author request. No model-side tools.
 """
 from __future__ import annotations
 
@@ -23,6 +23,19 @@ REQUEST = Path("recovery/DEEPSEEK_WRITE_REQUEST.json")
 RESULT = Path("recovery/DEEPSEEK_WRITE_RESULT.json")
 SCHEMA = "npr-deepseek-writer/1"
 MODEL = "deepseek-flash"
+GLM_MODEL = "z-ai/glm-5.3:free"
+PROVIDERS = {
+    "deepseek": (MODEL, "https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY"),
+    "openrouter": (GLM_MODEL, "https://openrouter.ai/api/v1/chat/completions",
+                   "OPENROUTER_API_KEY"),
+}
+
+def writer_provider():
+    name = os.environ.get("NPR_WRITER_PROVIDER", "deepseek")
+    if name not in PROVIDERS:
+        raise ValueError("unknown writer provider")
+    return name, PROVIDERS[name]
+
 MAX_REQUEST_BYTES = 160000
 # Official DeepSeek Flash limits (2026-12-16):
 # https://api-docs.deepseek.com/quick_start/pricing/
@@ -191,14 +204,22 @@ def model_payload(packet, context):
     validate(packet)
     mode = packet.get("writing_mode", "standard")
     default_limit, thinking = WRITING_MODES[mode]
-    payload = {"model": MODEL, "messages": [
+    provider, (model, _, _) = writer_provider()
+    payload = {"model": model, "messages": [
         {"role": "system", "content": PROMPT},
         {"role": "user", "content": json.dumps(context, ensure_ascii=False)}],
         "stream": False,
-        "max_tokens": packet.get("max_output_tokens", default_limit),
-        "thinking": {"type": "enabled" if thinking else "disabled"}}
-    if thinking:
-        payload["reasoning_effort"] = "low"
+        "max_tokens": packet.get("max_output_tokens", default_limit)}
+    if provider == "openrouter":
+        # GLM 5.3 requires reasoning. Never select a paid model or fallback.
+        payload["reasoning"] = {"effort": "medium" if thinking else "low"}
+        payload["provider"] = {"allow_fallbacks": False,
+                               "max_price": {"prompt": 0, "completion": 0,
+                                             "request": 0}}
+    else:
+        payload["thinking"] = {"type": "enabled" if thinking else "disabled"}
+        if thinking:
+            payload["reasoning_effort"] = "low"
     return payload
 
 
@@ -209,9 +230,11 @@ def generate(root):
     require(is_current(root, packet), "stale arbitration")
     request_blob = blob(root, str(REQUEST))
     payload = model_payload(packet, author_input(root, packet))
-    key = os.environ.get("DEEPSEEK_API_KEY")
+    provider, (model, endpoint, secret) = writer_provider()
+    require(payload["model"] == model, "writer provider changed")
+    key = os.environ.get(secret)
     require(key, "missing API key")
-    req = urllib.request.Request("https://api.deepseek.com/chat/completions",
+    req = urllib.request.Request(endpoint,
         data=json.dumps(payload, ensure_ascii=False).encode(),
         headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
         method="POST")
@@ -220,6 +243,11 @@ def generate(root):
             return None
     with urllib.request.build_opener(NoRedirect()).open(req, timeout=300) as response:
         obj = json.loads(response.read())
+    if provider == "openrouter":
+        require(obj.get("model") in (GLM_MODEL, GLM_MODEL.removesuffix(":free")),
+                "unexpected OpenRouter model")
+        require((obj.get("usage") or {}).get("cost", 0) == 0,
+                "unexpected OpenRouter charge")
     choice = obj["choices"][0]
     gm = choice["message"]["content"]
     require(isinstance(gm, str) and gm.strip(), "empty prose")
@@ -231,7 +259,7 @@ def generate(root):
              ("prompt_tokens", "completion_tokens", "total_tokens",
               "prompt_cache_hit_tokens", "prompt_cache_miss_tokens")
              and type(v) is int and v >= 0}
-    return {"schema": SCHEMA, "model": MODEL, "id": packet["id"],
+    return {"schema": SCHEMA, "model": model, "id": packet["id"],
             "predecessor": packet["predecessor"], "turn_sha": packet["turn_sha"],
             "request_blob": request_blob, "request_sha256": request_digest(packet),
             "gm": gm, "usage": usage}
@@ -241,7 +269,7 @@ def can_publish(root, receipt):
     packet = _json(root / REQUEST)
     validate(packet)
     if not (is_current(root, packet) and receipt["schema"] == SCHEMA
-            and receipt["model"] == MODEL and receipt["id"] == packet["id"]
+            and receipt["model"] == writer_provider()[1][0] and receipt["id"] == packet["id"]
             and receipt["request_blob"] == blob(root, str(REQUEST))
             and receipt["request_sha256"] == request_digest(packet)):
         return False
@@ -271,14 +299,14 @@ def main():
                 print("Writer response already exists")
                 return 0
             _dump(a.receipt, generate(a.state))
-            print("DeepSeek literary response generated")
+            print("Literary response generated")
             return 0
         return 0 if can_publish(a.state, _json(a.receipt)) else 1
     except urllib.error.HTTPError as exc:
-        print("DeepSeek writer HTTP status:", exc.code)
+        print("Literary writer HTTP status:", exc.code)
         return 1
     except Exception as exc:
-        print("DeepSeek writer failed:", type(exc).__name__)
+        print("Literary writer failed:", type(exc).__name__)
         return 1
 
 
