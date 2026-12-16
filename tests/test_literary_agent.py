@@ -30,7 +30,7 @@ class LiteraryAgent(unittest.TestCase):
             self.assertEqual(context["visible"]["previous_scene"], PREV)
             self.assertEqual(context["visible"]["episode"][previous], GM)
             self.assertEqual(context["visible"]["history"][PAST], HISTORY)
-            self.assertIn("Автор интерактивного романа", context["literary_material"]["literary_skill"])
+            self.assertIn("Автор интерактивной полифонической драмы", context["literary_material"]["literary_skill"])
             self.assertIn("# Literary GM", context["literary_material"]["literary_gm_skill"])
             self.assertIn("Утверждённые пользователем образцы",
                           context["literary_material"]["literary_gm_scene_library"])
