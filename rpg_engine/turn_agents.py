@@ -222,15 +222,9 @@ class Turn:
                                       "\nЗапрос источника уже выполнен. Верни решение или blocked.",
                                       {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
         mandatory = {"at", "place", "d", "visible"}
-        if not mandatory <= answer.keys():
-            nested = [answer.get(field) for field in ("arbitration", "outcome", "result")]
-            if matching := next((row for row in nested if isinstance(row, dict) and mandatory <= row.keys()), None):
-                answer = matching
         if answer.get("blocked") is True:
             raise ValueError("Arbitration found no grounded outcome: " + str(answer.get("reason", ""))[:180])
-        require(mandatory <= answer.keys(),
-                "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())) +
-                "; returned fields: " + ",".join(str(key)[:32] for key in list(answer)[:12]))
+        require(mandatory <= answer.keys(), "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())))
         answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion", "decision", "interventions", "disclosures"}}
         answer.setdefault("suggestion", "")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
@@ -311,6 +305,7 @@ class Turn:
         turn["gm"] = gm
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
+                   "pre_scene_turn": self.ctx.nxt["cursor"],
                    "sources": self.data["sources"], "recent_memory": self.memory,
                    "actors": turn["d"]["scene"]["present"]}
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
