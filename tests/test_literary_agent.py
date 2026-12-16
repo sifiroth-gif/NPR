@@ -171,6 +171,34 @@ class LiteraryAgent(unittest.TestCase):
             writer.final_output({"finish_reason": "stop",
                                  "message": {"content": "[ФАКТЫ]:\n" + note}})
 
+
+    def test_sparse_scope_preserves_full_episode_and_source_fallback(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            packet = self.packet(fixture(root))
+            packet["episode_start"] = "s44.text.001"
+            packet["voice_sources"] = {"Нори": ["s22.text.003"]}
+            paths = writer.checkout_paths(root, packet)
+            for i in (44, 45, 46):
+                self.assertIn(f"/archive/session-{i:03d}-turns.jsonl", paths)
+                self.assertIn(f"/archive/turns/s{i:02d}/", paths)
+            self.assertIn("/archive/session-022-turns.jsonl", paths)
+            self.assertIn("/archive/turns/s22/s22.text.003.md", paths)
+            self.assertIn("/archive/turns/s" + PAST.split(".")[0][1:] + "/" + PAST + ".md", paths)
+            self.assertIn("/recovery/TURN.json", paths)
+            self.assertNotIn("/archive/meaning/", paths)
+            packet["source_ids"] = [NEW]
+            with self.assertRaises(ValueError):
+                writer.checkout_paths(root, packet)
+
+    def test_fact_marker_without_colon_is_not_prose(self):
+        scene = "**16 сентября 1305 года · 16:00**\n\nШики слушал.\n\n**Ход Шики.**"
+        text = scene + "\n\n[ФАКТЫ]\n+ Новая деталь.\n\n**Ход Шики.**"
+        gm, facts = writer.final_output({"finish_reason": "stop",
+                                         "message": {"content": text}})
+        self.assertEqual(gm, scene)
+        self.assertTrue(facts.startswith("+ Новая деталь."))
+
     def test_failure_diagnostic_discloses_check_not_raw_data(self):
         try:
             writer.require(False, "stale arbitration")

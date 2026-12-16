@@ -44,7 +44,7 @@ REFERENCES = {
 }
 PROMPT = """Ты самостоятельный писатель и драматург. Напиши продолжение «Мугами Шики» так, чтобы читателю хотелось жить в этой истории и читать дальше. Твой художественный вектор — психологический реализм, многоголосая драма, мрачное фэнтези. Примеры и литературные вкусы читателя — вдохновение, а не шаблон. Свободно выбирай голос, композицию, объём, подробность и эмоциональную тональность.
 
-Перед тобой характер героя, прожитая история, заявка, обстоятельства и неизменные исходы. Развивай взаимодействие людей самостоятельно: их инициативы, разговоры и переживания принадлежат тебе. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***.
+Перед тобой характер героя, прожитая история, заявка, обстоятельства и неизменные исходы. Развивай взаимодействие людей самостоятельно: их инициативы, разговоры и переживания принадлежат тебе. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Поля player и decision относятся к новому ходу: прошлый эпизод заканчивается непосредственно перед ним. Воплоти всю новую заявку в сценическом времени — не начинай после её исполнения и не оставляй реплики Шики за кадром. Редактируй его речь по смыслу, не добавляй сознательных решений. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***.
 
 По желанию после прозы добавь [ФАКТЫ]: и короткие записи естественным языком: + новое, ~ изменившееся, ? открытый вопрос, - завершённое. Отмечай произошедшее и авторский замысел без числовой механики и без отбора по важности; полный текст остаётся источником. Это помощь памяти, не обязательный отчёт."""
 
@@ -139,6 +139,40 @@ def validate(packet):
 def is_current(root, packet):
     return (_json(root / "recovery/TURN.json")["id"] == packet["predecessor"]
             and blob(root, "recovery/TURN.json") == packet["turn_sha"])
+
+
+def checkout_paths(root, packet):
+    """Exact sparse-checkout scope, including all journals and published scenes
+    Episode may consult. Never substitute a partial narrative for full history."""
+    from .hot import turn_number
+
+    root = Path(root)
+    validate(packet)
+    require(is_current(root, packet), "stale arbitration")
+    cursor = packet["predecessor"]
+    if packet.get("revision"):
+        cursor = _json(root / "recovery/TURN.json").get("review", {}).get("predecessor")
+        require(isinstance(cursor, str) and TURN.fullmatch(cursor)
+                and turn_number(cursor) < turn_number(packet["predecessor"]),
+                "revision predecessor")
+    session = turn_number(cursor)[0]
+    start = packet.get("episode_start")
+    if start:
+        require(turn_number(start) <= turn_number(cursor), "Invalid episode start")
+    first = min(session - 1, turn_number(start)[0]) if start else session - 1
+    paths = {"/recovery/TURN.json", "/" + str(REQUEST), "/" + str(RESULT)}
+    for number in range(max(0, first), session + 1):
+        paths.add(f"/archive/session-{number:03d}-turns.jsonl")
+        paths.add(f"/archive/turns/s{number:02d}/")
+    sources = list(packet.get("source_ids", []))
+    for ids in packet.get("voice_sources", {}).values():
+        sources.extend(ids)
+    for ident in sources:
+        require(turn_number(ident) <= turn_number(cursor), "Invalid source ID")
+        number = turn_number(ident)[0]
+        paths.add(f"/archive/session-{number:03d}-turns.jsonl")
+        paths.add(f"/archive/turns/s{number:02d}/{ident}.md")
+    return sorted(paths)
 
 
 def material(kind):
@@ -265,8 +299,8 @@ def model_payload(packet, context):
 
 def split_author_text(text):
     """The optional author note is an untrusted candidate, never canonical gm."""
-    text = re.sub(r"\A[ \t]*\[СЦЕНА\][ \t]*:[ \t]*", "", text.strip()).lstrip()
-    parts = re.split(r"(?m)^[ \t]*\[ФАКТЫ\][ \t]*:[ \t]*", text, maxsplit=1)
+    text = re.sub(r"\A[ \t]*\[СЦЕНА\][ \t]*:?[ \t]*", "", text.strip()).lstrip()
+    parts = re.split(r"(?m)^[ \t]*\[ФАКТЫ\][ \t]*:?[ \t]*(?=\r?$|\S)", text, maxsplit=1)
     return parts[0].rstrip(), parts[1].strip() if len(parts) == 2 else ""
 
 
@@ -346,11 +380,16 @@ def can_publish(root, receipt):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["run", "publish-check"])
+    parser.add_argument("command", choices=["run", "publish-check", "checkout-paths"])
     parser.add_argument("--state", type=Path, required=True)
-    parser.add_argument("--receipt", type=Path, required=True)
+    parser.add_argument("--receipt", type=Path)
     a = parser.parse_args()
+    if a.command != "checkout-paths" and a.receipt is None:
+        parser.error("--receipt is required")
     try:
+        if a.command == "checkout-paths":
+            print("\n".join(checkout_paths(a.state, _json(a.state / REQUEST))))
+            return 0
         if a.command == "run":
             # Reruns after a published answer must not bill another completion.
             try:
