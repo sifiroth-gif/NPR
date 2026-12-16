@@ -51,6 +51,21 @@ class LiteraryAgent(unittest.TestCase):
                            "PSYCHE_ONLY", "WILL_ONLY", "RULE_ONLY", "old tail"):
                 self.assertNotIn(hidden, raw)
 
+    def test_voice_sources_and_explicit_fact_continuity(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            packet = self.packet(fixture(root))
+            packet["voice_sources"] = {"Нори": [PAST]}
+            packet["episode_facts"] = "Нори находится в комнате."
+            context = writer.author_input(root, packet)["visible"]
+            self.assertEqual(context["character_examples"]["Нори"][PAST], HISTORY)
+            self.assertEqual(context["episode_facts"], packet["episode_facts"])
+            self.assertNotIn("previous_scene", context)
+            self.assertNotIn("episode", context)
+            packet["voice_sources"] = {"Нори": [NEW]}
+            with self.assertRaises(ValueError):
+                writer.author_input(root, packet)
+
     def test_revision_reads_earlier_episode_not_rejected_prose(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -42,9 +42,9 @@ REFERENCES = {
     "embodied": ("L4", "embodied-drama-reference.md"),
     "combat": ("L2", "combat-player-reference.md"),
 }
-PROMPT = """Ты самостоятельный писатель. Напиши продолжение «Мугами Шики» так, чтобы читателю хотелось жить в этой истории и читать дальше. Твой художественный вектор — психологический реализм, многоголосая драма, мрачное фэнтези. Примеры и литературные вкусы читателя — вдохновение, а не шаблон. Свободно выбирай голос, композицию, объём, подробность и эмоциональную тональность.
+PROMPT = """Ты самостоятельный писатель и драматург. Напиши продолжение «Мугами Шики» так, чтобы читателю хотелось жить в этой истории и читать дальше. Твой художественный вектор — психологический реализм, многоголосая драма, мрачное фэнтези. Примеры и литературные вкусы читателя — вдохновение, а не шаблон. Свободно выбирай голос, композицию, объём, подробность и эмоциональную тональность.
 
-Перед тобой характер героя, прожитая история, заявка и уже разрешённые события. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***."""
+Перед тобой характер героя, прожитая история, заявка, обстоятельства и неизменные исходы. Развивай взаимодействие людей самостоятельно: их инициативы, разговоры и переживания принадлежат тебе. Игрок — сознательная воля Шики; ты воплощаешь его тело и внутреннюю жизнь, остальных людей и саму сцену. Сохрани состоявшиеся факты и оставь следующий сознательный выбор Шики игроку. Пиши художественную прозу на русском. Дата, место, книжный диалог с ясным говорящим; ремарки внутри реплик — ***полужирный курсив***."""
 
 VISIBLE_KEYS = {"previous_scene", "setting", "people", "senses", "known_facts",
                 "boundary", "recent_scenes", "literary_gm"}
@@ -96,10 +96,18 @@ def validate(packet):
                 "place", "decision", "visible", "reference"}
     require(isinstance(packet, dict) and required <= set(packet)
             and set(packet) <= required | {"source_ids", "episode_start", "writing_mode",
-                                           "max_output_tokens", "revision"}, "request envelope")
+                                           "max_output_tokens", "revision", "voice_sources",
+                                           "episode_facts"}, "request envelope")
     ids = packet.get("source_ids", [])
     require(isinstance(ids, list) and all(isinstance(i, str) and TURN.fullmatch(i)
             for i in ids), "historical source IDs")
+    voices = packet.get("voice_sources", {})
+    require(isinstance(voices, dict) and all(
+        isinstance(name, str) and name.strip() and isinstance(items, list)
+        and all(isinstance(i, str) and TURN.fullmatch(i) for i in items)
+        for name, items in voices.items()), "voice source IDs")
+    facts = packet.get("episode_facts")
+    require(facts is None or (isinstance(facts, str) and facts.strip()), "episode facts")
     require(packet["schema"] == SCHEMA, "schema")
     for key in ("id", "predecessor"):
         require(isinstance(packet[key], str) and TURN.fullmatch(packet[key]), key)
@@ -212,7 +220,19 @@ def author_input(root, packet):
     fields["episode"] = {i: gm for i, gm in episode.recent.items() if i != latest}
     fields["history"] = {i: episode.scene(i)
                          for i in dict.fromkeys(packet.get("source_ids", []))
-                         if i not in episode.recent}
+                         if i not in episode.recent or packet.get("episode_facts")}
+    if packet.get("episode_facts"):
+        # Explicit arbiter continuity digest is a literary alternative, never
+        # a change to the canonical archive or an automatic truncation.
+        fields["episode_facts"] = public_text(packet["episode_facts"])
+        fields.pop("episode")
+        fields.pop("previous_scene")
+        fields.pop("recent_scenes", None)
+    if packet.get("voice_sources"):
+        fields["character_examples"] = {
+            public_text(name): {i: episode.scene(i) for i in dict.fromkeys(ids)}
+            for name, ids in packet["voice_sources"].items()
+        }
     # Old packets may still carry the retired manual; never forward it.
     fields.pop("literary_gm", None)
     visible = {k: packet[k] for k in ("player", "header", "place", "decision")}
