@@ -92,9 +92,7 @@ class Models:
                     "quote": "Шики кивнул.", "issue": "Изменилось решение Шики."}
         if self.malformed and stage == "submit_review":
             return {"status": "accept", "units": [], "evidence": {}, "delta": {}}
-        return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {},
-                "memory": [{"index": index, "decision": "keep"}
-                           for index in range(len(data["memory_candidates"]))]}
+        return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {}, "memory": []}
 
 
 class TurnTests(unittest.TestCase):
