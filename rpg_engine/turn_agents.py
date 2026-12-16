@@ -217,7 +217,18 @@ class Turn:
             answer = self.models.call("arbiter", "resolve_sources", system +
                                       "\nЗапрос источника уже выполнен. Верни решение или blocked.",
                                       {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
-        require(set(answer) == {"at", "place", "d", "decision", "visible", "suggestion"}, "Arbitration blocked")
+        mandatory = {"at", "place", "d", "decision", "visible"}
+        if not mandatory <= answer.keys():
+            nested = [answer.get(field) for field in ("arbitration", "outcome", "result")]
+            if matching := next((row for row in nested if isinstance(row, dict) and mandatory <= row.keys()), None):
+                answer = matching
+        if answer.get("blocked") is True:
+            raise ValueError("Arbitration found no grounded outcome: " + str(answer.get("reason", ""))[:180])
+        require(mandatory <= answer.keys(),
+                "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())) +
+                "; returned fields: " + ",".join(str(key)[:32] for key in list(answer)[:12]))
+        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion"}}
+        answer.setdefault("suggestion", "")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
         d = answer["d"]
         require(isinstance(d, dict) and isinstance(d.get("scene"), dict)
@@ -225,8 +236,11 @@ class Turn:
         require(all(isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in
                     [*d["scene"]["present"], *(d.get("cast") or {})]), "Invalid actor ID")
         decision = answer["decision"]
-        require(isinstance(decision, dict) and set(decision) == {
-            "result", "change", "acts", "cause", "interventions", "disclosures"}, "Missing causal decision")
+        fields = {"result", "change", "acts", "cause"}
+        require(isinstance(decision, dict) and fields <= decision.keys(), "Missing causal decision")
+        decision = {key: decision[key] for key in fields} | {
+            key: decision.get(key, []) for key in ("interventions", "disclosures")}
+        answer["decision"] = decision
         require(all(isinstance(decision[key], list) for key in ("acts", "interventions", "disclosures")),
                 "Invalid decisions")
         _pool(d, nxt, self.ctx.world)

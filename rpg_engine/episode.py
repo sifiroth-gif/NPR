@@ -162,8 +162,8 @@ class Episode:
 
     def visible(self, fields):
         """Arbiter supplies perspective, not source text, file paths or context dumps."""
-        _require(isinstance(fields, dict) and set(fields) == {
-            "setting", "shiki", "senses", "people", "boundary", "history"}, "Invalid visible fields")
+        _require(isinstance(fields, dict) and {
+            "setting", "shiki", "senses", "people", "boundary", "history"} <= fields.keys(), "Invalid visible fields")
         out = {k: public_text(fields[k]) for k in ("setting", "shiki", "senses", "boundary")}
         out["people"] = []
         _require(isinstance(fields["people"], list), "Invalid people")
