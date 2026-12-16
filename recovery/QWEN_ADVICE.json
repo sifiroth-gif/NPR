@@ -1,47 +1,47 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.049",
-  "anchor": "s46.text.049",
+  "checkpoint": "s46.text.050",
+  "anchor": "s46.text.050",
   "source_hashes": {
+    "s46.text.050": "41cf053c2d672d775430c5357a4c6e66f1e70dd0c088c786bbcc4decd1cd7e76",
     "s46.text.049": "414155864d34895b9be8af72e8a1de0632ed3a2c50c41ac10b1ee9b35d90f70c",
-    "s46.text.048": "09a46677788c3b82e805c632b0ab095c5f6a76e80fc4cad53a0ea12077246539",
     "s46.text.043": "990e0f8cf40e3dd0af04a494b147af521ecf1ba904e3e3c96a59321c20981c39",
-    "s46.text.047": "1b34b72dda887545d89c4019b35070831c9229bd304344b7247c35ce7ce17866",
-    "s46.text.042": "cce0961800556eaf0d8abf37bb6398d5b7e23404575f2c2a67d220ee741dbccf"
+    "s46.text.048": "09a46677788c3b82e805c632b0ab095c5f6a76e80fc4cad53a0ea12077246539",
+    "s46.text.047": "1b34b72dda887545d89c4019b35070831c9229bd304344b7247c35ce7ce17866"
   },
   "ranges": {
+    "s46.text.050": [
+      2448,
+      2818
+    ],
     "s46.text.049": [
       1579,
       2032
+    ],
+    "s46.text.043": [
+      985,
+      1502
     ],
     "s46.text.048": [
       2614,
       3132
     ],
-    "s46.text.043": [
-      1503,
-      1978
-    ],
     "s46.text.047": [
       2481,
       2961
-    ],
-    "s46.text.042": [
-      2643,
-      3172
     ]
   },
   "selection": {
+    "s46.text.050": "recent",
     "s46.text.049": "recent",
-    "s46.text.048": "recent",
     "s46.text.043": "route",
-    "s46.text.047": "e5",
-    "s46.text.042": "e5"
+    "s46.text.048": "e5",
+    "s46.text.047": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.049",
-    "request_sha256": "fbc68015460ea4a2b5a4ee2767529aceeed330d756fcef99c77e766b8be398df",
+    "cursor": "s46.text.050",
+    "request_sha256": "72ecbeffa7da5b95329d247391209a9f37465c90847dd70ee4a5ed8594f07d5a",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
@@ -49,11 +49,6 @@
         "kind": "change",
         "source": "s46.text.049",
         "quote": "— Вы ведь могли убить и двенадцатого, — *сказал он чуть тише.* — Судя по вашим показаниям, возможность у вас была. Вместо этого вы оставили его живым, но лишили способности пользоваться чакрой."
-      },
-      {
-        "kind": "npc",
-        "source": "s46.text.048",
-        "quote": "— Я правильно вас понял, господин Мугами: медицинских показаний к этому вмешательству не имелось, согласия задержанного вы не получали, а решение о лишении его способности пользоваться чакрой приняли самостоятельно, до передачи дела суду?"
       }
     ]
   }
