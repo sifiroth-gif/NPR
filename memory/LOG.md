@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.073: Тобирама Сенджу (`npc/tobirama`)
 - s46.text.072: Тобирама Сенджу (`npc/tobirama`)
 - s46.text.071: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
 - s46.text.070: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
@@ -61,4 +62,3 @@
 - s46.text.016: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s46.text.015: Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`)
 - s46.text.014: Наруто Узумаки (`npc/naruto`)
-- s46.text.013: Наруто Узумаки (`npc/naruto`)
