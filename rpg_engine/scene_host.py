@@ -93,4 +93,3 @@ def publish(root, head, expected, turn, *, ref=REF):
             raise Conflict("Publication unconfirmed or concurrent edit") from exc
         oid = decision["sha"]
     return {"id": turn["id"], "content_sha": oid, "gm": turn["gm"]}
-

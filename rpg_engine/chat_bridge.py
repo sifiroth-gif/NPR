@@ -223,6 +223,14 @@ def _send(chat, ref, expected, files):
         gitio.git(chat, "push", "--force-with-lease=" + ref + ":" + head, "origin", "HEAD:" + ref)
 
 
+def _fold_output(saved):
+    output = os.getenv("GITHUB_OUTPUT")
+    if output and saved:
+        with Path(output).open("a", encoding="utf-8") as file:
+            file.write("saved=true\n")
+
+
+
 def worker(chat, state):
     ref = os.environ["NPR_CHAT_REF"]
     require(ref in {"refs/heads/npr/chat", "refs/heads/architecture/literary-orchestration"},
@@ -238,6 +246,8 @@ def worker(chat, state):
     key = _shared(server, request["client"])
     prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
     if prior.get("nonce") == request["nonce"]:
+        previous = _decrypt(key, prior["payload"], "result:" + request["nonce"])
+        _fold_output(previous.get("status") == "saved")
         return
     metadata = {k: v for k, v in request.items() if k != "payload"}
     body = _decrypt(key, request["payload"], dumps(metadata))
@@ -254,6 +264,7 @@ def worker(chat, state):
         result = {"status": "conflict"}
     except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
         result = {"status": "error", "reason": type(error).__name__, "detail": str(error)[:650]}
+    _fold_output(result.get("status") == "saved")
     _send(chat, ref, raw, {RESULT: {"nonce": request["nonce"],
                                    "payload": _encrypt(key, result, "result:" + request["nonce"])}})
 

@@ -18,6 +18,32 @@ ZERO_PRICE = {key: 0 for key in ("prompt", "completion", "request", "image", "au
 MAX_REPLY = 1024 * 1024
 
 
+def _object(properties):
+    return {"type": "object", "properties": properties, "required": list(properties),
+            "additionalProperties": False}
+
+
+_STRING = {"type": "string"}
+_STRINGS = {"type": "array", "items": _STRING}
+_FACT = _object({
+    "kind": {"type": "string", "enum": ["action", "intent", "proposal", "agreement", "obligation",
+        "relationship", "trait", "condition", "belief", "fact", "world_line", "contradiction"]},
+    "status": {"type": "string", "enum": ["current", "historical", "open", "closed", "uncertain"]},
+    "text": _STRING, "actors": _STRINGS, "holder": {"type": ["string", "null"]}, "sources": _STRINGS,
+})
+_FACTS = {"type": "array", "items": _FACT}
+
+
+def _keeper_format(stage, actors):
+    properties = {"facts": _FACTS}
+    if stage != "recall":
+        # Explicit keys keep the grammar closed, with null meaning no new state.
+        states = {actor: {"type": ["string", "null"]} for actor in actors}
+        properties.update({"line": _STRING, "situation": _STRING, "states": _object(states)})
+    return {"type": "json_schema", "json_schema": {"name": "npr_memory", "strict": True,
+                                                     "schema": _object(properties)}}
+
+
 class ProviderUnavailable(RuntimeError):
     def __init__(self, role, reason):
         self.role, self.reason = role, reason
@@ -81,7 +107,9 @@ class Models:
             "stream": False,
         }
         if role == "keeper":
-            body["provider"] = {"allow_fallbacks": False, "max_price": ZERO_PRICE}
+            body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
+                                "max_price": ZERO_PRICE, "require_parameters": True}
+            body["response_format"] = _keeper_format(stage, data.get("actors") or [])
             body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
         else:
             body["thinking"] = {"type": "enabled" if deliberate else "disabled"}
@@ -101,6 +129,7 @@ class Models:
             result = object_response(raw)
             choice = result["choices"][0]
             usage = result.get("usage") or {}
+            require(isinstance(usage, dict), "invalid usage")
             if role == "keeper":
                 # Some endpoints report an internal snapshot identifier. The free route
                 # is pinned on request; when billed usage is returned it must equal zero.

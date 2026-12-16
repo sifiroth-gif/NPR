@@ -116,6 +116,15 @@ def _remember(state, ident):
     return path.read_text(encoding="utf-8") if path.is_file() else None
 
 
+def _active_card(card):
+    """Supply complete current sections and source leads, leaving historical prose in the archive."""
+    sections = re.split(r"(?m)^(?=## )", card)
+    return "".join(part for part in sections if not part.startswith(
+        ("## Поправки игрока", "## Разговоры", "## История"))) + "".join(
+        part for part in sections if part.startswith("## История"))
+
+
+
 class Context:
     """One pinned snapshot. Private material goes only to the designated arbiter."""
     def __init__(self, state, *, pins=None, receipts=()):
@@ -215,7 +224,7 @@ class Context:
             key = "npc/" + actor
             card = _remember(self.state, key)
             if card:
-                self.cards[key] = card
+                self.cards[key] = _active_card(card)
             private[actor] = {k: world[k][actor] for k in ("_hides", "_psyche", "_npc_knowledge")
                               if actor in world.get(k, {})}
             person = (nxt.get("present") or {}).get(actor, {})
@@ -236,12 +245,18 @@ class Context:
             active["confirmed_cast"] = {a: world.get("cast", {}).get(a) for a in actors}
             active["confirmed_fight"] = (world.get("_fight") or {}).get("active")
             active["confirmed_scene"] = world.get("scene")
+        story = {key: value for key, value in self.story.items() if key != "dramaturgy"}
+        # Future outline stays available to an unresolved chapter, not every exchange.
+        if self.plan:
+            story.pop("outline", None)
+        truth = offscreen.get("truth") or {}
+        focus = set(routes) & {"knowledge", "investigation", "lore"}
+        truth_keys = list(truth) if focus else []
         return {"player": player, "next": active, "rules": rules, "routes": routes,
-                "story": self.story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
+                "story": story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
                 "world": {k: world.get(k) for k in ("_plot", "threads", "injuries", "shiki")},
-                "clocks": offscreen.get("clocks"), "truth_keys": list(offscreen.get("truth", {})),
+                "clocks": offscreen.get("clocks"), "truth_keys": truth_keys,
                 "actors": private, "cards": self.cards, "primary": self.primary,
                 "episode": self.episode.recent, "recall": recall,
                 "brief_at_base": {k: self.brief.get(k) for k in ("agendas", "plot", "world", "continuity")}
                 if not nxt.get("lag_status") else None}
-

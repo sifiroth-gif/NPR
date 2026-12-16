@@ -12,7 +12,7 @@ from .episode import ACTOR, ID, public_text
 
 REVIEW_PATCH = {"scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
                 "threads", "obligations", "canon+", "cognition"}
-TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "fight", "body", "reaction"}
+TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
 
 
@@ -86,22 +86,43 @@ def _patch_fields(target, patch):
             target[key] = value
 
 
-def _pool(d, nxt):
+def _pool(d, nxt, world):
     """Consume prepared dice in order and calculate the declared band outcome."""
     rows = (d.get("rolls") or []) + ((d.get("fight") or {}).get("rolls") or [])
     pool = nxt.get("dice") or []
     require(len(rows) <= len(pool) and (not rows or nxt.get("lag", {}).get("dice_for") == nxt["next_id"]),
             "Missing dice for this turn")
+    if not rows:
+        return
+    frame = copy.deepcopy(world)
+    changes = d.get("fight") or {}
+    active = frame.setdefault("_fight", {}).setdefault("active", {})
+    if changes.get("start"):
+        active.clear()
+    foes = active.setdefault("foes", {})
+    for ident, patch in (changes.get("foes") or {}).items():
+        card = foes.setdefault(ident, {"status": fight.ACTIVE})
+        card.update(patch)
+        fight._canonize(ident, card, nxt["next_id"], [])
     for row, value in zip(rows, pool):
+        supplied_value = row.get("value", value)
         row["value"] = value
-        band = fight._declared(row.get("band"))
-        if band:
-            row["cat"] = fight.from_band(band, value)
+        require(supplied_value == value, "Incorrect supplied die; recompute before prose")
         if row.get("kind") == "world":
-            # Keep the existing mechanic that verifies a declared world distribution.
-            world_result = fight.world_outcome(row, value)
-            if world_result is not None:
-                row["result"] = world_result
+            result = fight.world_outcome(row, value)
+            require(row.get("result", result) == result, "Wrong declared world outcome")
+            row["result"] = result
+            continue
+        resolved = fight.resolve(frame, row)
+        require(resolved is not None, "Unresolved combat participant")
+        legal = resolved["band"]
+        band = fight._declared(row.get("band")) or legal
+        margin = 1 if row.get("random") else 0
+        require(min(band) >= min(legal) - margin and max(band) <= max(legal) + margin, "Invalid combat band")
+        require(min(band) != 1 or row.get("risk"), "Severe risk must be determined before rolling")
+        result = fight.from_band(band, value)
+        require(row.get("cat", result) == result, "Wrong declared combat outcome")
+        row["cat"] = result
 
 
 class Turn:
@@ -134,14 +155,19 @@ class Turn:
             hashes.get(ref) == row["hashes"].get(ref) for ref in row["sources"])]
         self._time("retrieval", start, sources=len(self.sources),
                    semantic=any("смысл" in row.get("how", "") for row in data["recall"].get("hits", [])))
-        request = {"player": self.player, "current": data["next"], "cards": data["cards"],
+        memory_current = {k: v for k, v in data["next"].items() if k in
+                          ("cursor", "place", "lag", "ages", "canon", "scene_facts", "due")}
+        request = {"player": self.player, "current": memory_current, "cards": data["cards"],
                    "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
         answer = self.models.call("keeper", "recall", prompts.RECALL, request)
-        require(set(answer) == {"facts"}, "Keeper returned an invalid recall")
+        require("facts" in answer, "Keeper returned no sourced memory")
         self.memory = agent_memory.validate_rows(answer["facts"], self.sources)
         # Exact primary texts remain available to both technical agents. The arbiter also
         # gets hidden state, but only the writer's projection leaves this process.
-        self.data = {**data, "memory": self.memory, "sources": self.sources}
+        selected = {i for row in self.memory for i in row["sources"]}
+        selected.update(list(self.ctx.episode.recent)[-3:])
+        self.data = {**data, "memory": self.memory,
+                     "sources": {i: row for i, row in self.sources.items() if i in selected}}
         self.data.pop("episode", None)
         self.data.pop("primary", None)
 
@@ -162,8 +188,11 @@ class Turn:
                             nxt.get("reaction_window") or nxt.get("must") or correction)
         if correction:
             data = {**data, "author_correction": correction, "previous_proposal": self.outcome}
+        from .agent_api import dumps
+        system = prompts.ARBITRATE + "\nПравила мира:\n" + dumps(data["rules"])
+        request = {key: value for key, value in data.items() if key != "rules"}
         answer = self.models.call("arbiter", "revise" if correction else "arbitrate",
-                                  prompts.ARBITRATE, data, deliberate=complex_turn)
+                                  system, request, deliberate=complex_turn)
         if set(answer) == {"lookup"}:
             query = answer["lookup"]
             require(isinstance(query, dict) and set(query) <= LOOKUP_FIELDS, "Invalid source request")
@@ -173,9 +202,9 @@ class Turn:
                             and all(isinstance(item, str) for item in query[key]), "Invalid source list")
             more = self.ctx.lookup(query)
             self.sources.update(_memory_sources(self.ctx))
-            answer = self.models.call("arbiter", "resolve_sources", prompts.ARBITRATE +
+            answer = self.models.call("arbiter", "resolve_sources", system +
                                       "\nЗапрос источника уже выполнен. Верни решение или blocked.",
-                                      {**data, "additional": more}, deliberate=complex_turn)
+                                      {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
         require(set(answer) == {"at", "place", "d", "decision", "visible", "suggestion"}, "Arbitration blocked")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
         d = answer["d"]
@@ -188,7 +217,7 @@ class Turn:
             "result", "change", "acts", "cause", "interventions", "disclosures"}, "Missing causal decision")
         require(all(isinstance(decision[key], list) for key in ("acts", "interventions", "disclosures")),
                 "Invalid decisions")
-        _pool(d, nxt)
+        _pool(d, nxt, self.ctx.world)
         turn = self._base_turn(answer)
         locked = chapter_bridge.lock(self.ctx.plan, nxt, turn, decision)
         # Verify a proposed reaction before giving the writer an attack outcome.
@@ -230,7 +259,7 @@ class Turn:
         turn["gm"] = gm
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
-                   "sources": self.sources, "recent_memory": self.memory,
+                   "sources": self.data["sources"], "recent_memory": self.memory,
                    "actors": turn["d"]["scene"]["present"]}
         review_data = {**payload, "units": player_gate.units(self.player),
                        "outcome": self.outcome, "rules": self.data["rules"], "world": self.data["world"],
@@ -269,6 +298,8 @@ class Turn:
         turn["agent_memory"] = agent_memory.pack(turn, extracted["facts"], _scene_hashes(self.ctx, self.sources))
         turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)
         for actor, state in states.items():
+            if state is None:
+                continue
             cards = turn["d"].setdefault("cast", {})
             if actor not in cards:
                 cards[actor] = {}

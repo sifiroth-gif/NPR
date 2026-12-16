@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: npr-chat-${{ github.ref }}
   cancel-in-progress: false
@@ -50,6 +51,7 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
       - name: Execute the authenticated chat command
+        id: exchange
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
           NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
@@ -63,3 +65,9 @@ jobs:
           git -C _state config user.name "github-actions[bot]"
           git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -m rpg_engine.chat_bridge worker --chat _chat --state _state
+
+      - name: Dispatch the existing fold after a successful CAS
+        if: steps.exchange.outputs.saved == 'true' && github.ref_name == 'npr/chat'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run npr-live-memory.yml --repo sifiroth-gif/NPR --ref game-state/shiki
