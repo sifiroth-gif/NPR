@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.002",
+  "cursor": "s47.text.003",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 514,
+      "mention_count": 515,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T15:08:00",
-          "excerpt": "вы же не видели как я сражаюсь с помощью медицинского ниндзюцу...первый советник второй заместитель Учиха Итачи. Мне необходима помощь в организации бюрократических вопросов, принятии решений различного характера #мастеру: продолжи прямой речью разговор в этой",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.074"
         },
         {
           "at": "0028-09-16T15:12:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.002"
+        },
+        {
+          "at": "0028-09-16T15:25:00",
+          "excerpt": "етника и первого заместителя, — *сказал Шики.* — Он захотел познакомиться с тобой и осмотреть деревню. Итачи не пошевелился. Только взгляд его, до этого ровно державшийся на Шики, на мгновение застыл — как застывает рука над листом, когда в строке попадается с",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.003"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.002",
-          "state": "В кабинете Сэнкагэ по вызову Шики, узнал Тобираму; ожидает объяснения встречи."
+          "seen": "s47.text.003",
+          "state": "Удивлён предложением Шики Тобираме, заинтересован в практическом знакомстве, предложил показать канцелярию."
         },
         {
-          "state": "В кабинете Сэнкагэ по вызову Шики, узнал Тобираму; ожидает объяснения встречи."
+          "state": "Удивлён предложением Шики Тобираме, заинтересован в практическом знакомстве, предложил показать канцелярию."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.002"
+        "s47.text.003"
       ]
     },
     "itachi_puppet": {
@@ -14043,7 +14043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.002",
+        "s47.text.003",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42369,20 +42369,20 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.002",
-          "state": "Гость; оставил личную метку в разрешённом месте кабинета, поздоровался с Итачи.",
+          "seen": "s47.text.003",
+          "state": "Подтвердил визит без назначения, согласился осмотреть канцелярию с Итачи, хочет затем пройтись по деревне без провожатых.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Гость; оставил личную метку в разрешённом месте кабинета, поздоровался с Итачи.",
+          "state": "Подтвердил визит без назначения, согласился осмотреть канцелярию с Итачи, хочет затем пройтись по деревне без провожатых.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s47.text.002"
+        "s47.text.003"
       ]
     },
     "tobirama_fuchikage_office_hiraishin": {
@@ -42396,9 +42396,14 @@
       "label": "Личная метка Хирайшина Тобирамы",
       "mention_count": 0,
       "mentions": [],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "tobirama",
+          "since": "s47.text.003"
+        }
+      ],
       "sources": [
-        "s47.text.002"
+        "s47.text.003"
       ]
     },
     "torgovka": {
@@ -43913,8 +43918,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "tobirama_fuchikage_office_hiraishin",
+      "source": "s47.text.003",
+      "status": "projected",
+      "to": "tobirama",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4606
+  "source_turns_indexed": 4607
 }

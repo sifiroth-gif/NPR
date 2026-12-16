@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s47.text.003: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `tobirama_fuchikage_office_hiraishin`
 - s47.text.002: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), вещь `tobirama_fuchikage_office_hiraishin`
 - s47.text.001: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
 - s46.text.075: Тобирама Сенджу (`npc/tobirama`)
@@ -61,4 +62,3 @@
 - s46.text.021: Мугами Карин (`npc/karin`)
 - s46.text.020: Мугами Карин (`npc/karin`)
 - s46.text.019: Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `fuchikage_hat`
-- s46.text.018: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
