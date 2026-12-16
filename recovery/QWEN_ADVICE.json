@@ -1,54 +1,59 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.041",
-  "anchor": "s46.text.042",
+  "checkpoint": "s46.text.042",
+  "anchor": "s46.text.043",
   "source_hashes": {
+    "s46.text.043": "990e0f8cf40e3dd0af04a494b147af521ecf1ba904e3e3c96a59321c20981c39",
     "s46.text.042": "cce0961800556eaf0d8abf37bb6398d5b7e23404575f2c2a67d220ee741dbccf",
-    "s46.text.041": "9e126d638b225cb6798d51a59af23d00fabb0231c6a5cca8f3cee45b3ebf0726",
-    "s46.text.036": "4d756bf1de99a59324a8a8c682fdddc0ace0fb87e7e349f2af9d94ade0117214",
-    "s06.text.036": "2dca4be7dfe165ca1eed36439588b373e3c86168cf79b00a8368f29242758499",
-    "s15.text.104": "52266cd01bad5f41df1d22e5a8be7957c6fc0abeb1eca293db013456a77dedc3"
+    "s46.text.040": "1089d42134e00caee7800c27c0ac7b99f14a6103af7561f9447a9d18a8cf9fda",
+    "s13.text.064": "bab21345b416b3efa91620e111be8c174358cdafc2b97c8fe9c58df375dcf6a0",
+    "s46.text.041": "9e126d638b225cb6798d51a59af23d00fabb0231c6a5cca8f3cee45b3ebf0726"
   },
   "ranges": {
+    "s46.text.043": [
+      1872,
+      2330
+    ],
     "s46.text.042": [
       2643,
       3172
     ],
+    "s46.text.040": [
+      4676,
+      5163
+    ],
+    "s13.text.064": [
+      1022,
+      1519
+    ],
     "s46.text.041": [
-      1394,
-      1861
-    ],
-    "s46.text.036": [
-      1175,
-      1680
-    ],
-    "s06.text.036": [
-      1210,
-      1752
-    ],
-    "s15.text.104": [
-      408,
-      927
+      472,
+      1005
     ]
   },
   "selection": {
+    "s46.text.043": "recent",
     "s46.text.042": "recent",
-    "s46.text.041": "recent",
-    "s46.text.036": "route",
-    "s06.text.036": "e5",
-    "s15.text.104": "e5"
+    "s46.text.040": "e5",
+    "s13.text.064": "e5",
+    "s46.text.041": "recent_or_route"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.042",
-    "request_sha256": "0d4caf0af915793315366e0cc5b9342299091fb6ed31ee70efc4b53b0ef4bb0a",
+    "cursor": "s46.text.043",
+    "request_sha256": "2a04db52393668f37afdef3f0b2bc7d97ed8343129b23f43fed7ef4c81100eb4",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "followup",
+        "kind": "change",
+        "source": "s46.text.043",
+        "quote": "— Мне нужно отделить то, чему вы были свидетелем, от того, что узнали впоследствии."
+      },
+      {
+        "kind": "npc",
         "source": "s46.text.042",
-        "quote": "— будете ли вы давать собственные показания по делу о переправе. Он может прийти сюда. Или принять письменное изложение обстоятельств."
+        "quote": "— будете ли вы давать собственные показания по делу о переправе."
       }
     ]
   }
