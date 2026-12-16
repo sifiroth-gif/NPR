@@ -7,7 +7,7 @@ import json
 import re
 from pathlib import Path
 
-from . import (canon, capabilities, fight, hot, narrative, overlay, recall_request)
+from . import (canon, capabilities, fight, hot, narrative, overlay, recall_request, will)
 from .episode import ACTOR, ID, Episode, public_text, read_pin
 from .agent_api import dumps as _json, require as _require
 
@@ -47,7 +47,7 @@ def current(state, receipts=()):
 
 def _arbiter_rules(nxt):
     """Deduplicate by ID without changing original text, order or archive."""
-    technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer",
+    technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
                  "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical",
                  "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc")
     rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
@@ -252,10 +252,12 @@ class Context:
         truth = offscreen.get("truth") or {}
         focus = set(routes) & {"knowledge", "investigation", "lore"}
         truth_keys = list(truth) if focus else []
+        agendas = [{"npc": key, "plan": name, **{k: row[k] for k in will.AGENDA_FIELDS if k in row}}
+                   for key, name, row, _ in will.agendas(world)]
         return {"player": player, "next": active, "rules": rules, "routes": routes,
                 "story": story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
                 "world": {k: world.get(k) for k in ("_plot", "threads", "injuries", "shiki")},
-                "clocks": offscreen.get("clocks"), "truth_keys": truth_keys,
+                "clocks": offscreen.get("clocks"), "agendas": agendas, "truth_keys": truth_keys,
                 "actors": private, "cards": self.cards, "primary": self.primary,
                 "episode": self.episode.recent, "recall": recall,
                 "brief_at_base": {k: self.brief.get(k) for k in ("agendas", "plot", "world", "continuity")}

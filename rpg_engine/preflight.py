@@ -62,22 +62,26 @@ def _cost(packet, turn, errors, cues):
         total += raw * fight.TECHNIQUE_COST_SCALE
     if not total and "set" not in patch:
         return None
+    # Combat state publishes the current maximum; older packets used the default.
+    source = packet.get("chakra") or {}
+    maximum = source.get("max") or fight.MAX_CHAKRA
     if "set" in patch:
-        if not _number(patch["set"]) or not 0 <= patch["set"] <= fight.MAX_CHAKRA:
+        if not _number(patch["set"]) or not 0 <= patch["set"] <= maximum:
             errors.append("Установка чакры вне диапазона.")
             return None
         if not str(patch.get("why") or "").strip():
             errors.append("Установка чакры без источника/причины.")
         cues.append("Проверь основание d.chakra.set; это не способ обойти расход.")
-    source = packet.get("chakra") or {}
     stamp = (packet.get("lag") or {}).get("chakra_at")
     if not _number(source.get("value")) or not stamp:
         cues.append("Нет проверенного исходного запаса; не утверждай полную силу.")
         return {"spend": total, "available": None}
-    ledger = {"shiki": {"chakra": {"value": source["value"], "at": stamp,
-                                 **({"locked_until": source["locked_until"]} if source.get("locked_until") else {})}}}
-    fight._regen(ledger, turn["at"])
-    available = patch.get("set", ledger["shiki"]["chakra"]["value"])
+    current, start = hot.parse_at(turn["at"]), hot.parse_at(stamp)
+    if source.get("locked_until"):
+        start = max(start, hot.parse_at(source["locked_until"]))
+    elapsed_hours = max(0, (current - start).total_seconds() / 3600)
+    per_hour = source.get("regen_per_hour", fight.REGEN_PER_HOUR)
+    available = patch.get("set", min(maximum, source["value"] + elapsed_hours * per_hour))
     if total > available + 0.01:
         cues.append("Расход выше запаса: проверь срыв/ослабление, внешний источник и потерю сознания; полная сила не гарантирована.")
     if total > 0 and total >= available and not patch.get("collapse"):

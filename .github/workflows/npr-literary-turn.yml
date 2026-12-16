@@ -33,7 +33,7 @@ jobs:
             op=$(jq -er '.op' _chat/NPR_REQUEST.json)
           fi
           case "$op" in
-            bootstrap|prepare|revise|finish) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            bootstrap|configure|prepare|revise|finish) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
       - uses: actions/checkout@v4
@@ -86,7 +86,7 @@ jobs:
           python -m rpg_engine.chat_bridge worker --chat _chat --state _state
 
       - name: Dispatch the existing fold after a successful CAS
-        if: steps.exchange.outputs.saved == 'true' && github.ref_name == 'npr/chat'
+        if: always() && steps.exchange.outputs.saved == 'true' && github.ref_name == 'npr/chat'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run npr-live-memory.yml --repo sifiroth-gif/NPR --ref game-state/shiki

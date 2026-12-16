@@ -96,7 +96,8 @@ def _pool(d, nxt, world):
         return
     frame = copy.deepcopy(world)
     changes = d.get("fight") or {}
-    active = frame.setdefault("_fight", {}).setdefault("active", {})
+    battle = frame.setdefault("_fight", {})
+    active = battle["active"] = battle.get("active") or {}
     if changes.get("start"):
         active.clear()
     foes = active.setdefault("foes", {})
@@ -172,13 +173,13 @@ class Turn:
                 unresolved.append({"reading": row, "problem": str(error)})
         # Exact primary texts remain available to both technical agents. The arbiter also
         # gets hidden state, but only the writer's projection leaves this process.
-        selected = {i for row in self.memory for i in row["sources"]}
-        selected.update(list(self.ctx.episode.recent)[-3:])
-        selected.update(self.ctx.primary if not self.memory else [
-            i for row in unresolved if isinstance(row["reading"], dict)
-            for i in row["reading"].get("sources", []) if i in self.sources])
+        selected = list(dict.fromkeys(i for row in self.memory for i in row["sources"]))
+        recent = list(self.ctx.episode.recent)[-2:]
+        # Keep whole records, prioritizing the current exchange and changes selected
+        # by the keeper. The arbiter can dereference all additional source IDs.
+        selected = recent + [i for i in selected if i not in recent][:4]
         self.data = {**data, "memory": self.memory, "uncertain_readings": unresolved,
-                     "sources": {i: row for i, row in self.sources.items() if i in selected}}
+                     "sources": {i: self.sources[i] for i in selected if i in self.sources}}
         self.data.pop("episode", None)
         self.data.pop("primary", None)
 

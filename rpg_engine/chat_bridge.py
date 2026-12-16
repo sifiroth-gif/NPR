@@ -26,6 +26,7 @@ from .turn_agents import AuthorRevision, Turn
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
 PUBLIC = "NPR_PUBLIC.json"
+PINS = "NPR_PINS.json"
 SCHEMA = "npr-chat/1"
 LIMIT = 5 * 1024 * 1024
 HEX = re.compile(r"[0-9a-f]{40}")
@@ -252,10 +253,23 @@ def worker(chat, state):
     metadata = {k: v for k, v in request.items() if k != "payload"}
     body = _decrypt(key, request["payload"], dumps(metadata))
     live = ref == "refs/heads/npr/chat"
+    saved_files = {}
     try:
         with tempfile.TemporaryDirectory(prefix="npr-pins-") as folder:
-            result = execute(request["op"], body, state, Path(folder), seal, live=live,
-                             emit=lambda event: print(dumps(event), flush=True))
+            pins_dir = Path(folder)
+            available = {}
+            if (chat / PINS).is_file():
+                available = _decrypt(seal, _read(chat / PINS)["sealed"], "installed chapter sources")
+            if request["op"] == "configure":
+                pins = {**available, **body["pins"]}
+                context = _context(state, pins_dir, pins)
+                saved_files[PINS] = {"sealed": _encrypt(seal, pins, "installed chapter sources")}
+                result = {"status": "ready", "id": context.nxt["cursor"]}
+            else:
+                if request["op"] == "prepare":
+                    body["pins"] = {**available, **body.get("pins", {})}
+                result = execute(request["op"], body, state, pins_dir, seal, live=live,
+                                 emit=lambda event: print(dumps(event), flush=True))
     except ProviderUnavailable as error:
         result = {"status": "unavailable", "role": error.role, "reason": error.reason}
     except AuthorRevision as error:
@@ -265,8 +279,9 @@ def worker(chat, state):
     except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
         result = {"status": "error", "reason": type(error).__name__, "detail": str(error)[:650]}
     _fold_output(result.get("status") == "saved")
-    _send(chat, ref, raw, {RESULT: {"nonce": request["nonce"],
-                                   "payload": _encrypt(key, result, "result:" + request["nonce"])}})
+    saved_files[RESULT] = {"nonce": request["nonce"],
+                           "payload": _encrypt(key, result, "result:" + request["nonce"])}
+    _send(chat, ref, raw, saved_files)
 
 
 def main(argv=None):
@@ -280,7 +295,7 @@ def main(argv=None):
         parser.add_argument("--key", type=Path, required=True)
         parser.add_argument("--public", type=Path, required=True)
         if name == "request":
-            parser.add_argument("op", choices=("prepare", "revise", "finish"))
+            parser.add_argument("op", choices=("configure", "prepare", "revise", "finish"))
             parser.add_argument("--prepared", type=Path)
             parser.add_argument("--pins", type=Path)
             parser.add_argument("--new-chat", action="store_true")
@@ -296,8 +311,8 @@ def main(argv=None):
         return
     value = sys.stdin.buffer.read().decode("utf-8")
     previous = _read(args.prepared) if args.prepared else {}
-    if args.op == "prepare":
-        payload = {"player": value, "new_chat": args.new_chat}
+    if args.op in ("configure", "prepare"):
+        payload = {} if args.op == "configure" else {"player": value, "new_chat": args.new_chat}
         if args.pins:
             payload["pins"] = {p.name: p.read_text(encoding="utf-8") for p in args.pins.iterdir()
                                if p.is_file() and HEX.fullmatch(p.name)}

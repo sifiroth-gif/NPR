@@ -129,43 +129,75 @@ class Models:
         usage = {}
         status = "ok"
         try:
+            response = self._send(request, role)
+            usage = response.get("usage") or {}
+            require(isinstance(usage, dict), "invalid usage")
+            if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
+                raise ProviderUnavailable(role, "nonzero usage on the free route")
+            try:
+                return self._content(response, role)
+            except ProviderUnavailable as malformed:
+                if role != "arbiter" or malformed.reason not in ("empty JSON", "malformed JSON"):
+                    raise
+                # DeepSeek's JSON mode can return blank content on invalid JSON.
+                # A single format recovery can reuse the same mechanical input.
+                self._emit(stage + "_json_failure", role, model, deliberate, start, usage, malformed.reason)
+                body.pop("response_format")
+                body["messages"][0]["content"] = (
+                    "Respond with one syntactically valid JSON object, without Markdown.\n"
+                    + body["messages"][0]["content"])
+                retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
+                start = time.monotonic()
+                response = self._send(retry, role)
+                usage = response.get("usage") or {}
+                return self._content(response, role)
+        except (ValueError, KeyError, TypeError, IndexError, AttributeError):
+            status = "invalid provider envelope"
+            raise ProviderUnavailable(role, status) from None
+        except ProviderUnavailable as error:
+            status = error.reason
+            raise
+        finally:
+            self._emit(stage, role, model, deliberate, start, usage, status)
+
+    def _send(self, request, role):
+        try:
             with self.opener.open(request, timeout=self.timeout) as response:
                 raw = response.read(MAX_REPLY + 1)
             require(len(raw) <= MAX_REPLY, "oversize reply")
-            result = object_response(raw)
-            choice = result["choices"][0]
-            usage = result.get("usage") or {}
-            require(isinstance(usage, dict), "invalid usage")
-            if role == "keeper":
-                # Some endpoints report an internal snapshot identifier. The free route
-                # is pinned on request; when billed usage is returned it must equal zero.
-                if usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
-                    raise ProviderUnavailable(role, "nonzero usage on the free route")
-            require(choice.get("finish_reason") == "stop", "incomplete reply")
-            content = choice["message"]["content"].strip()
-            # Some OpenRouter providers accept json_object but still wrap one object.
-            if content.startswith("\x60\x60\x60json\n") and content.endswith("\n\x60\x60\x60"):
-                content = content[8:-4]
-            return object_response(content)
-        except urllib.error.HTTPError as exc:
-            status = f"http {exc.code}"
-            raise ProviderUnavailable(role, status) from None
+            return object_response(raw)
+        except urllib.error.HTTPError as error:
+            raise ProviderUnavailable(role, f"http {error.code}") from None
         except (urllib.error.URLError, TimeoutError, OSError):
-            status = "transport timeout or failure"
-            raise ProviderUnavailable(role, status) from None
-        except (ValueError, KeyError, TypeError, IndexError, AttributeError):
-            status = "invalid or incomplete response"
-            raise ProviderUnavailable(role, status) from None
-        except ProviderUnavailable:
-            status = "provider rejected"
-            raise
-        finally:
-            if self.emit:
-                counts = {k: v for k, v in usage.items() if k in {
-                    "prompt_tokens", "completion_tokens", "total_tokens",
-                    "prompt_cache_hit_tokens", "prompt_cache_miss_tokens",
-                } and type(v) is int and v >= 0}
-                if role == "keeper" and status == "ok" and usage.get("cost") == 0:
-                    counts["cost_usd_reported"] = 0
-                self.emit({"stage": stage, "model": model, "deliberate": deliberate,
-                           "seconds": round(time.monotonic() - start, 3), "status": status, **counts})
+            raise ProviderUnavailable(role, "transport timeout or failure") from None
+
+    @staticmethod
+    def _content(response, role):
+        import re
+        choice = response["choices"][0]
+        if choice.get("finish_reason") != "stop":
+            reason = choice.get("finish_reason")
+            label = reason if reason in {"length", "content_filter", "tool_calls"} else "unknown"
+            raise ProviderUnavailable(role, "finish " + label)
+        content = choice["message"]["content"]
+        if not isinstance(content, str) or not content.strip():
+            raise ProviderUnavailable(role, "empty JSON")
+        content = content.strip()
+        fenced = re.fullmatch(r"\x60{3}(?:json)?\s*(.*?)\s*\x60{3}", content, re.S | re.I)
+        try:
+            return object_response(fenced[1] if fenced else content)
+        except ValueError:
+            raise ProviderUnavailable(role, "malformed JSON") from None
+
+    def _emit(self, stage, role, model, deliberate, start, usage, status):
+        if not self.emit:
+            return
+        usage = usage if isinstance(usage, dict) else {}
+        counts = {k: v for k, v in usage.items() if k in {
+            "prompt_tokens", "completion_tokens", "total_tokens",
+            "prompt_cache_hit_tokens", "prompt_cache_miss_tokens",
+        } and type(v) is int and v >= 0}
+        if role == "keeper" and status == "ok" and usage.get("cost") == 0:
+            counts["cost_usd_reported"] = 0
+        self.emit({"stage": stage, "model": model, "deliberate": deliberate,
+                   "seconds": round(time.monotonic() - start, 3), "status": status, **counts})
