@@ -1,176 +1,103 @@
-name: NPR free-model role benchmark
+name: GLM Flash isolated replay of s47.text.018
 on:
   push:
     branches: [tech/openrouter-smoke-2026-12-16]
     paths: [.github/workflows/openrouter-smoke.yml]
 permissions:
   contents: read
+  actions: read
 jobs:
-  benchmark:
+  replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        model: [nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free]
-        role: [writer, keeper, arbiter]
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: game-state/shiki
+          ref: c87c71fbc29c1b0b9f6a49682872e5c499eb9a65
           fetch-depth: 0
           path: state
           persist-credentials: false
-      - name: Pin historical fixture without modifying campaign
+      - name: Recover original request and original engine
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           cd state
-          if [ "${{ matrix.role }}" != "writer" ]; then
-            python - <<'PY'
-          import json,os,subprocess
+          sha=$(git log --format=%H --fixed-strings --grep='shiki writer: s47.text.018' -1)
+          test -n "$sha"
+          test "$(git rev-parse "$sha:recovery/DEEPSEEK_WRITE_REQUEST.json")" = 5364e458daeba8085d0626fe41373d69e7c58dfd
+          test "$(git rev-parse "$sha:recovery/TURN.json")" = d4ee823211a0325cf45ea1e9e4e4abff8840b90a
+          git checkout --detach "$sha"
+          echo "REQUEST_COMMIT $sha"
+          run_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$sha&event=push&per_page=100" --jq '.workflow_runs[] | select(.path | contains("deepseek-writer-live.yml")) | .id' | head -1)
+          test -n "$run_id"
+          echo "ORIGINAL_RUN $run_id"
+          gh run view "$run_id" --repo "$GITHUB_REPOSITORY" --log > "$RUNNER_TEMP/original.log"
+          python - <<'PY'
+          import os,re
           from pathlib import Path
-          def git(*args):
-              return subprocess.check_output(["git",*args])
-          target="s47.text.002"
-          for sha in git("log","--first-parent","--format=%H","--","recovery/TURN.json").decode().splitlines():
-              raw=git("show",sha+":recovery/TURN.json")
-              data=json.loads(raw)
-              if data.get("id")==target:
-                  Path(os.environ["RUNNER_TEMP"],"gold.json").write_bytes(raw)
-                  print("GOLD_COMMIT",sha,flush=True)
-                  break
-          else:
-              raise SystemExit("FAIL: accepted historical turn unavailable")
+          s=Path(os.environ["RUNNER_TEMP"],"original.log").read_text()
+          lines=s.split("path: _engine",1)[-1].splitlines()
+          for i,line in enumerate(lines):
+              if "log -1" in line and "format=" in line:
+                  for follow in lines[i+1:i+5]:
+                      m=re.search(r"(?:^|\s)([0-9a-f]{40})\s*$",follow)
+                      if m:
+                          with open(os.environ["GITHUB_OUTPUT"],"a") as out: print("engine_sha="+m.group(1),file=out)
+                          print("ENGINE_SHA",m.group(1))
+                          raise SystemExit(0)
+          raise SystemExit("FAIL: original engine revision unknown")
           PY
-          fi
-          git checkout --detach 247c61a01cab9d2f49e33d0818b6d77bd5a2fb76
-          test "$(git rev-parse HEAD:recovery/DEEPSEEK_WRITE_REQUEST.json)" = 7311416a30efb8a939429642fa1cd4574ad9e707
-          test "$(git rev-parse HEAD:recovery/TURN.json)" = 277fa53421d154fef07a005fbd89684e08792f01
       - uses: actions/checkout@v4
         with:
-          ref: 3e4a149cf461103b1910e420303a92b7523ba595
+          ref: ${{ steps.source.outputs.engine_sha }}
           path: engine
           persist-credentials: false
-      - name: Run independent historical role test
+      - name: One paid literary replay, no canonical writes
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           PYTHONPATH: ${{ github.workspace }}/engine
-          TEST_MODEL: ${{ matrix.model }}
-          TEST_ROLE: ${{ matrix.role }}
         run: |
           python - <<'PY'
-          import copy,hashlib,json,os,time,urllib.request,urllib.error
+          import json,os,time,hashlib,urllib.request,urllib.error
           from pathlib import Path
-          from rpg_engine import deepseek_writer as w, scene_pipeline as p, isolated, player_gate, hot, preflight
+          from rpg_engine import deepseek_writer as w
           root=Path("state").resolve()
           packet=json.loads((root/w.REQUEST).read_text())
-          assert packet["id"]=="s47.text.002"
-          assert w.request_digest(packet)=="7ee165a461148704f46134ac222d9c19848432bc195209785abab48ae375e163"
-          model=os.environ["TEST_MODEL"]
-          role=os.environ["TEST_ROLE"]
-          assert model.endswith(":free")
+          assert packet["id"]=="s47.text.018" and packet["predecessor"]=="s47.text.017"
+          context=w.author_input(root,packet)
+          original=w.model_payload(packet,context)
+          messages=original["messages"]
+          serialized=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
+          print("INPUT_SHA256",hashlib.sha256(serialized).hexdigest(),"bytes",len(serialized),flush=True)
           key=os.environ["OPENROUTER_API_KEY"]
           def call(path,payload=None):
               req=urllib.request.Request("https://openrouter.ai/api/v1/"+path,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
               try:
-                  with urllib.request.urlopen(req,timeout=240) as r:
-                      return json.load(r)
+                  with urllib.request.urlopen(req,timeout=240) as r: return json.load(r)
               except urllib.error.HTTPError as e:
-                  try: md=json.load(e).get("error",{}).get("metadata") or {}
-                  except ValueError: md={}
-                  print("HTTP",e.code,"provider",md.get("provider_name"),"limit_source",md.get("limit_source"),"retry_after",e.headers.get("Retry-After"),flush=True)
+                  print("HTTP",e.code,flush=True)
                   raise SystemExit(1)
+          model="z-ai/glm-5.3-flash"
           item=next((x for x in call("models")["data"] if x.get("id")==model),None)
-          if not item or any(float(item.get("pricing",{}).get(k,-1))!=0 for k in ("prompt","completion")) or float(item.get("pricing",{}).get("request",0))!=0:
-              raise SystemExit("FAIL: exact free model unavailable")
-          print("MODEL",model,"ROLE",role,"CONTEXT",item.get("context_length"),flush=True)
-          def generate(messages,task,limit=8192):
-              raw=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
-              digest=hashlib.sha256(raw).hexdigest()
-              print("INPUT",task,digest,len(raw),flush=True)
-              if task=="writer":
-                  assert digest=="8273df18c2f1fab625f7d18803506022e1e2774318c7a54ee8ecc28fef27b854"
-              payload={"model":model,"messages":messages,"max_tokens":min(limit,item.get("top_provider",{}).get("max_completion_tokens") or limit),"provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
-              if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"enabled":False}
-              t=time.monotonic()
-              result=call("chat/completions",payload)
-              usage=result.get("usage") or {}
-              print("RESULT",task,"seconds",round(time.monotonic()-t,2),"model",result.get("model"),"provider",result.get("provider"),"usage",json.dumps(usage),flush=True)
-              if usage.get("cost")!=0 or result.get("model") not in (model,model.removesuffix(":free")):
-                  raise SystemExit("FAIL: zero-cost exact model not confirmed")
-              choice=result["choices"][0]
-              print("FINISH",task,choice.get("finish_reason"),flush=True)
-              content=choice["message"].get("content")
-              if not content: raise SystemExit("FAIL: empty model response")
-              return content
-          def ask_json(system,data,task):
-              return generate([{"role":"system","content":system},{"role":"user","content":p._json(data)}],task)
-          if role=="writer":
-              original=w.model_payload(packet,w.author_input(root,packet))
-              text=generate(original["messages"],"writer",min(original.get("max_tokens",8192),8192))
-              print("SAMPLE_START",flush=True)
-              print(text,flush=True)
-              print("SAMPLE_END",flush=True)
-              raise SystemExit(0)
-          gold=json.loads(Path(os.environ["RUNNER_TEMP"],"gold.json").read_text())
-          assert gold["id"]==packet["id"] and gold["review"]["predecessor"]==packet["predecessor"]
-          gm=gold["gm"]
-          nxt=json.loads((root/"recovery/NEXT.json").read_text())
-          allowed=[a for a in gold["d"]["scene"]["present"] if a!="shiki" and (gold["d"].get("cast") or {}).get(a,{}) is not None]
-          evidence={k:row.get(field) for k,row,field,_ in p._evidence_slots(gold)}
-          oracle={"line":gold.get("line"),"situation":gold["d"]["scene"].get("situation"),"pressure":gold["d"]["scene"].get("pressure"),"states":{a:row["state"] for a,row in (gold["d"].get("cast") or {}).items() if a in allowed and isinstance(row,dict) and "state" in row},"evidence":evidence,"coverage":gold["coverage"]}
-          if role=="keeper":
-              base=copy.deepcopy(gold)
-              for k in ("gm","coverage","line","narrative"): base.pop(k,None)
-              for k in ("situation","pressure"): base["d"]["scene"].pop(k,None)
-              for a,row in (base["d"].get("cast") or {}).items():
-                  if a in allowed and isinstance(row,dict): row.pop("state",None)
-              for _,row,field,_ in p._evidence_slots(base): row.pop(field,None)
-              resolved={"result":packet["decision"],"change":"Наблюдаемые последствия разрешённой заявки","acts":[],"observations":[]}
-              data=p._keeper_payload(base,{"resolved":resolved},{"writer":{"observations":[]}},gm,allowed)
-              report=json.loads(ask_json(p.KEEPER_SYSTEM+"\n"+p.SEMANTIC_COVERAGE,data,"keeper"))
-              print("SAMPLE_START",flush=True)
-              print(json.dumps(report,ensure_ascii=False,indent=2),flush=True)
-              print("SAMPLE_END",flush=True)
-              complete,draft,_=p._apply_keeper({"turn":base,"allowed_states":allowed},report,gm,historical=False)
-              print("KEEPER_STRUCTURE_AND_QUOTES PASS",flush=True)
-              candidate={**complete["turn"],"gm":gm,"coverage":draft["coverage"]}
-              gate=p._bridge("submit",{"next":nxt,"turn":complete["turn"],"decision":{"result":packet["decision"],"change":"Разрешённая перемена","acts":[]}},draft,None)
-              print("PLAYER_GATE PASS",flush=True)
-              verdict=preflight.inspect(nxt,candidate)
-              print("PREFLIGHT",bool(verdict.get("mechanical_ok")),flush=True)
-              if not verdict.get("mechanical_ok"): raise SystemExit("FAIL: keeper candidate rejected by preflight")
-          elif role=="arbiter":
-              ctx=isolated.Context(root)
-              seen=[]
-              def ask(task,system,data):
-                  if task=="arbiter":
-                      result=json.loads(ask_json(system,data,"arbiter"))
-                      seen.append(result)
-                      if "lookup" in result:
-                          req=result["lookup"]
-                          print("ARBITER_LOOKUP",list(req) if isinstance(req,dict) else "invalid",flush=True)
-                      else:
-                          public={"at":result.get("at"),"place":result.get("place"),"result":(result.get("decision") or {}).get("result"),"change":(result.get("decision") or {}).get("change"),"acts":(result.get("decision") or {}).get("acts"),"present":(result.get("d") or {}).get("scene",{}).get("present"),"focus":result.get("focus"),"boundary":(result.get("visible") or {}).get("boundary")}
-                          print("SAMPLE_START",flush=True)
-                          print(json.dumps(public,ensure_ascii=False,indent=2),flush=True)
-                          print("SAMPLE_END",flush=True)
-                      return json.dumps(result,ensure_ascii=False)
-                  if task=="writer":
-                      print("ARBITER_STRUCTURE_AND_WRITER_PACKET PASS",flush=True)
-                      return gm
-                  if task=="keeper":
-                      print("ORACLE_KEEPER_REPLAY",flush=True)
-                      return json.dumps(oracle,ensure_ascii=False)
-                  raise ValueError("unexpected pipeline role")
-              try:
-                  accepted=ctx.play(gold["player"],ask,new_chat=gold.get("chat")=="new",mode="off")
-                  print("ARBITER_ORACLE_REPLAY PASS",flush=True)
-                  print("WORLD_TRANSITION PASS",flush=True)
-              except Exception as e:
-                  print("ARBITER_REPLAY_REJECTED",type(e).__name__,flush=True)
-                  # Keep hidden plans and source data out of public logs.
-                  if seen: print("ARBITER_RESPONSE_KEYS",sorted(seen[-1]),flush=True)
-                  raise SystemExit("FAIL: historical oracle replay not accepted")
+          limits={"prompt":0.042,"completion":0.184,"request":0}
+          assert item and all(0<=float(item.get("pricing",{}).get(k,0 if k=="request" else -1))*1000000<=v+1e-10 for k,v in limits.items()),"price changed or unavailable"
+          print("MODEL_PRICING",item["pricing"],flush=True)
+          budget=original.get("max_tokens",16384)
+          assert budget<=65536
+          payload={"model":model,"messages":messages,"max_tokens":budget,"provider":{"allow_fallbacks":False,"max_price":limits}}
+          if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"effort":"low"}
+          t=time.monotonic()
+          result=call("chat/completions",payload)
+          usage=result.get("usage") or {}
+          print("RESULT",round(time.monotonic()-t,2),"seconds",result.get("model"),result.get("provider"),json.dumps(usage),flush=True)
+          assert result.get("model")==model and 0<=float(usage["cost"])<=0.06,"unexpected model or cost"
+          choice=result["choices"][0]
+          print("FINISH",choice.get("finish_reason"),flush=True)
+          if hasattr(w,"final_output"): gm,facts=w.final_output(choice)
+          else: gm=w.final_prose(choice)
+          print("SAMPLE_START",flush=True)
+          print(gm,flush=True)
+          print("SAMPLE_END",flush=True)
           PY
