@@ -14,7 +14,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from rpg_engine import (authorial, deepseek_bridge as ds, hot, isolated, narrative,
-                        nextpack, overlay, scene_host, scene_mcp, scene_pipeline)
+                        nextpack, overlay, scene_host, scene_inbox, scene_mcp, scene_pipeline)
 from rpg_engine.scene_host import git
 from test_hot import base
 from test_reactions import opening
@@ -395,6 +395,50 @@ class HostTests(StateCase):
         with self.assertRaises(ValueError):
             self.host.play(PLAYER, self.sha, False)
         self.assertEqual(self.host.cursor()["content_sha"], self.sha)
+
+    def test_inbox_atomic_publication_duplicate_stale_and_restart(self):
+        with tempfile.TemporaryDirectory() as folder:
+            box = scene_inbox.Inbox(self.host, folder)
+            def result():
+                return json.loads(box.result.read_text(encoding="utf-8"))
+            start = result()
+            self.assertEqual(start["status"], "ready")
+            req = {"ticket": start["ticket"], "player": PLAYER, "new_chat": True,
+                   "expected_sha": start["content_sha"]}
+            box.request.write_text("{", encoding="utf-8")
+            self.assertFalse(box.poll())
+            write(box.request, dict(req, endpoint="forbidden"))
+            self.assertFalse(box.poll())
+            self.assertFalse(self.model.calls)
+            write(box.request, req)
+            self.assertTrue(box.poll())
+            saved = result()
+            self.assertEqual((saved["status"], saved["reply_to"], saved["gm"]), ("saved", req["ticket"], GM))
+            self.assertEqual(self.host.cursor()["content_sha"], saved["content_sha"])
+            self.assertFalse(box.poll())
+            write(box.request, dict(req, ticket=saved["ticket"]))
+            self.assertTrue(box.poll())
+            self.assertEqual(result()["status"], "conflict")
+            self.assertNotIn("gm", result())
+            count = len(self.model.calls)
+            self.assertFalse(scene_inbox.Inbox(self.host, folder).poll())
+            self.assertEqual(len(self.model.calls), count)
+
+    def test_inbox_rejection_no_draft_or_state_write(self):
+        with self.assertRaises(ValueError):
+            scene_inbox.Inbox(self.host, self.root)
+        with tempfile.TemporaryDirectory() as folder:
+            box = scene_inbox.Inbox(self.host, folder)
+            self.model.k["states"] = {"enemy": "not present"}
+            write(box.request, {"ticket": box.ticket, "player": PLAYER,
+                                "new_chat": True, "expected_sha": self.sha})
+            self.assertTrue(box.poll())
+            out = json.loads(box.result.read_text(encoding="utf-8"))
+            self.assertEqual(out["status"], "failed")
+            self.assertNotIn("gm", out)
+            self.assertNotIn("PRIVATE", str(out))
+            self.assertFalse(box.poll())
+            self.assertEqual(self.host.cursor()["content_sha"], self.sha)
 
     def test_mcp_fresh_http_requests_to_git_including_idempotent_resubmit(self):
         model = self.model

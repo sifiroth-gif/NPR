@@ -162,7 +162,9 @@ def main(argv=None):
     cli.add_argument("--coauthor", choices=("episode", "always", "off"), default="episode")
     cli.add_argument("--allow-remote", action="store_true", help="Trust configured HTTPS model for private arbitration")
     cli.add_argument("--publish", action="store_true", help="Enable paid calls and TURN publication")
-    cli.add_argument("--mcp", action="store_true", help="Serve loopback MCP for a private tunnel")
+    interface = cli.add_mutually_exclusive_group()
+    interface.add_argument("--mcp", action="store_true", help="Serve loopback MCP for a private tunnel")
+    interface.add_argument("--inbox", type=Path, help="Single-owner private file exchange directory")
     cli.add_argument("--port", type=int, default=8765)
     cli.add_argument("--expected", help="Expected predecessor TURN blob SHA for a single submission")
     cli.add_argument("--new-chat", action="store_true")
@@ -171,6 +173,7 @@ def main(argv=None):
     try:
         _require(shutil.which("node"), "Node required")
         supplement = args.literary_gm.read_text(encoding="utf-8") if args.literary_gm else None
+        _require(args.inbox is None or args.publish or args.check, "--inbox needs --publish")
         if args.check or not (args.publish or args.mcp):
             ctx = Context(args.state, pins=args.pins, supplement=supplement,
                           receipts=lambda *a: _chain(args.state, "HEAD", *a))
@@ -185,12 +188,16 @@ def main(argv=None):
             for identity in ("GIT_AUTHOR_IDENT", "GIT_COMMITTER_IDENT"):
                 git(args.state, "var", identity)
         if args.publish and args.coauthor != "off":
-            _require(os.getenv("DEEPSEEK_API_KEY"), "DeepSeek key missing")
+            _require(args.allow_remote and os.getenv("DEEPSEEK_API_KEY"),
+                     "DeepSeek requires explicit remote access and a key")
         host = Host(args.state, pins=args.pins, supplement=supplement, mode=args.coauthor,
                     ask=_client(args.allow_remote) if args.publish else None, publish_enabled=args.publish)
         if args.mcp:
             from .scene_mcp import serve
             serve(host, args.port)
+        elif args.inbox is not None:
+            from .scene_inbox import serve
+            serve(host, args.inbox)
         else:
             _require(args.expected, "--expected required")
             result = host.play(sys.stdin.buffer.read().decode("utf-8"), args.expected, args.new_chat)
