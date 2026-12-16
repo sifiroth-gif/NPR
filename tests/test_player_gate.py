@@ -55,6 +55,8 @@ class PlayerGateTest(unittest.TestCase):
                     "faithful": True, "no_new_choices": True, "reason": "Команда темпа"},
                     "units": []}}
         self.assertTrue(player_gate.inspect(turn)["ok"])
+        turn["player"] = "Дальше по игре до события. Ничего же не происходит как такового"
+        self.assertTrue(player_gate.inspect(turn)["ok"])
         turn["player"] = "Дальше до события мы не успеем."
         self.assertFalse(player_gate.inspect(turn)["ok"])
 
