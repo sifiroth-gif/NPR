@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.052: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.051: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.050: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.049: Сэкино Рёхэй (`npc/sekino_ryohei`)
