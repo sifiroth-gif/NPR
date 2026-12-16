@@ -201,7 +201,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prior = json.loads(gitio._turn(state, "HEAD"))
         if ((prior.get("review") or {}).get("submission") == sha_text(payload["capsule"])
                 and prior.get("gm") == payload.get("scene")):
-            return {"status": "saved", "id": prior["id"],
+            return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
                     "content_sha": gitio.git(state, "rev-parse", "HEAD:" + gitio.TURN).decode().strip()}
     prior_rehearsal = None
     if capsule.get("replay"):
@@ -235,7 +235,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     else:
         saved = gitio.publish(state, head, capsule["basis"], accepted)
     emit({"stage": "cas", "seconds": round(monotonic() - start, 3)})
-    return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"]}
+    return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
 
 
 def _send(chat, ref, expected, files):

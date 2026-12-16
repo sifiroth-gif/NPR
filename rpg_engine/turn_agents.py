@@ -317,7 +317,10 @@ class Turn:
         review_data = {**payload, "units": player_gate.units(self.player),
                        "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
                                      "chapter": self.locked["receipt"]},
-                       "rules": self.data["rules"], "world": self.data["world"], "available_evidence": dst}
+                       "rules": self.data["rules"], "world": self.data["world"],
+                       "established": {key: self.data["next"][key] for key in
+                                       ("canon", "fences", "scene_facts") if key in self.data["next"]},
+                       "available_evidence": dst}
         with ThreadPoolExecutor(max_workers=2) as pool:
             keeper = pool.submit(self.models.call, "keeper", "extract", prompts.EXTRACT, payload)
             review = self.models.call("arbiter", "submit_review", prompts.REVIEW, review_data)

@@ -50,6 +50,36 @@ def _keeper_format(stage, data):
                                                      "schema": _object(properties)}}
 
 
+REVIEW_TOOL = "record_review"
+REVIEW_SCHEMA = _object({
+    "status": {"type": "string", "enum": ["accept", "author"]},
+    "units": {"type": "array", "items": {"type": "string", "enum": [
+        "spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"]}},
+    "evidence": {"type": "array", "items": _object({"id": _STRING, "quote": _STRING})},
+    "patch": {"type": "array", "items": _object({"field": _STRING, "value_json": _STRING})},
+    "scope": {"type": "string", "enum": ["none", "player_will", "mechanics", "canon", "knowledge", "reaction"]},
+    "actor": _STRING,
+    "quote": _STRING,
+    "issue": _STRING,
+})
+
+
+def _review_data(arguments):
+    row = object_response(arguments)
+    require(set(row) == set(REVIEW_SCHEMA["properties"]), "Unexpected review arguments")
+    if row["status"] == "author":
+        return {key: row[key] for key in ("status", "scope", "actor", "quote", "issue")}
+    require(row["status"] == "accept", "Unknown review status")
+    evidence = {entry["id"]: entry["quote"] for entry in row["evidence"]}
+    require(len(evidence) == len(row["evidence"]), "Duplicate evidence slot")
+    patch = {}
+    for entry in row["patch"]:
+        key = entry["field"]
+        require(key not in patch, "Duplicate delta field")
+        patch[key] = object_response('{"value":' + entry["value_json"] + "}")["value"]
+    return {"status": "accept", "units": row["units"], "evidence": evidence, "delta": patch}
+
+
 class ProviderUnavailable(RuntimeError):
     def __init__(self, role, reason):
         self.role, self.reason = role, reason
@@ -100,6 +130,7 @@ class Models:
     def call(self, role, stage, prompt, data, *, deliberate=False):
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
+        review = role == "arbiter" and stage in ("submit_review", "repair_review")
         if not key:
             raise ProviderUnavailable(role, "missing " + env)
         body = {
@@ -121,6 +152,14 @@ class Models:
             body["thinking"] = {"type": "enabled" if deliberate else "disabled"}
             if deliberate:
                 body["reasoning_effort"] = "high"
+        if review:
+            # The function is an output envelope; it cannot execute code or change state.
+            url = "https://api.deepseek.com/beta/chat/completions"
+            body.pop("response_format")
+            body["tools"] = [{"type": "function", "function": {
+                "name": REVIEW_TOOL, "description": "Return a semantic, source-bound technical review.",
+                "strict": True, "parameters": REVIEW_SCHEMA}}]
+            body["tool_choice"] = {"type": "function", "function": {"name": REVIEW_TOOL}}
         request = urllib.request.Request(
             url, dumps(body).encode("utf-8"),
             {"Content-Type": "application/json", "Authorization": "Bearer " + key},
@@ -134,6 +173,8 @@ class Models:
             require(isinstance(usage, dict), "invalid usage")
             if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
+            if review:
+                return self._review_content(response, role)
             try:
                 return self._content(response, role)
             except ProviderUnavailable as malformed:
@@ -170,6 +211,21 @@ class Models:
             raise ProviderUnavailable(role, f"http {error.code}") from None
         except (urllib.error.URLError, TimeoutError, OSError):
             raise ProviderUnavailable(role, "transport timeout or failure") from None
+
+    @staticmethod
+    def _review_content(response, role):
+        choice = response["choices"][0]
+        calls = choice["message"].get("tool_calls") or []
+        if choice.get("finish_reason") not in ("tool_calls", "stop") or len(calls) != 1:
+            raise ProviderUnavailable(role, "incomplete structured review")
+        function = calls[0]["function"]
+        if function.get("name") != REVIEW_TOOL:
+            raise ProviderUnavailable(role, "unexpected structured review envelope")
+        try:
+            return _review_data(function["arguments"])
+        except ValueError:
+            raise ProviderUnavailable(role, "malformed structured review arguments") from None
+
 
     @staticmethod
     def _content(response, role):
