@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s47.text.013",
+ "cursor": "s47.text.014",
  "fold_errors": [],
  "checks": [
   {
@@ -28,6 +28,11 @@
    "turn": "s47.text.012",
    "kind": "write",
    "text": "Запись хода: вся запись сверх сцены 4562 знаков (норма до 4000); крупнее всего: cast 1491, scene 713, knowledge_events 511."
+  },
+  {
+   "turn": "s47.text.014",
+   "kind": "write",
+   "text": "Запись хода: вся запись сверх сцены 9088 знаков (норма до 4000); крупнее всего: scene 786, cast 730, world_reviewed 98; повторно открыты recovery/NEXT.json, recovery/TURN.json: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
