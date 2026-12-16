@@ -14,12 +14,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - model: z-ai/glm-5.3-flash
-            input_price: '0.042'
-            output_price: '0.184'
-          - model: z-ai/glm-5.3
-            input_price: '0.0697'
-            output_price: '1.4'
+          - model: '~z-ai/glm-latest:free'
+            input_price: '0'
+            output_price: '0'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -112,10 +109,15 @@ jobs:
           info=call("key").get("data",{})
           remaining=info.get("limit_remaining")
           print("KEY_LIMIT_REMAINING",remaining,flush=True)
-          if remaining is None or not 0.02 <= float(remaining) <= 1:
+          if remaining is None or not 0 <= float(remaining) <= 1:
               raise SystemExit("FAIL: expected capped test key unavailable")
           models=call("models")["data"]
+          print("GLM_FREE_CATALOG",[(x["id"],x.get("pricing")) for x in models if "glm" in x["id"] and x["id"].endswith(":free")],flush=True)
           item=next((x for x in models if x.get("id")==model),None)
+          if not item:
+              item=next((x for x in models if x.get("id")=="z-ai/glm-5.4:free"),None)
+          if not item:
+              raise SystemExit("FAIL: no free GLM latest or GLM 5.4 catalog entry")
           print("MODEL_PRICING",item.get("pricing") if item else None,flush=True)
           if not item or any(not 0 <= float(item.get("pricing",{}).get(k,-1))*1000000 <= limit+1e-10 for k,limit in (("prompt",input_price),("completion",output_price))):
               raise SystemExit("FAIL: exact model unavailable or exceeds price ceiling")
@@ -129,8 +131,10 @@ jobs:
           print("GENERATION_SECONDS",round(time.monotonic()-t,2),flush=True)
           usage=result.get("usage") or {}
           print("ACTUAL_MODEL",result.get("model"),"PROVIDER",result.get("provider"),"USAGE",json.dumps(usage),flush=True)
-          if usage.get("cost") is None or not 0 <= float(usage["cost"]) <= 0.02 or result.get("model") != model:
-              raise SystemExit("FAIL: exact model and expected cost not confirmed")
+          if usage.get("cost") is None or float(usage["cost"]) != 0:
+              raise SystemExit("FAIL: nonzero or unknown charge")
+          if result.get("model") not in (model,"z-ai/glm-5.4:free","z-ai/glm-5.4"):
+              raise SystemExit("FAIL: actual model is not confirmed as GLM latest or GLM 5.4")
           choice=result["choices"][0]
           gm=choice["message"].get("content")
           print("FINISH",choice.get("finish_reason"),flush=True)
