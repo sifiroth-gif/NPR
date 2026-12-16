@@ -1,54 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.061",
-  "anchor": "s46.text.061",
+  "checkpoint": "s46.text.062",
+  "anchor": "s46.text.062",
   "source_hashes": {
+    "s46.text.062": "cee1dfb3ab5ce6a3daff30df2de9357f38d94ef84f18dd83466abdc176fcec73",
     "s46.text.061": "c94b972d5bb8fad82ab0b6a4c0d640112a3e23773638f22e21b08539c56b48d5",
-    "s46.text.060": "9b824e0af3bf12db0a798fe7201f9ee90eda5bf15e8edf777b6a7fe78ced0072",
     "s22.text.060": "c566fd455c43c95c0be828cad5916f5c4e0d1bfb33e9fdc62f8078ed300216d8",
-    "s46.text.058": "f56beee04309b85765c9ffe9f3874cd38b60170f6e05af0bdc422a5737ef57fb",
-    "s37.text.045": "ac3e013b7203d7c91aa66ebbdc2b3c23a59742572e80a007b63420d4b7c4348d"
+    "s46.text.060": "9b824e0af3bf12db0a798fe7201f9ee90eda5bf15e8edf777b6a7fe78ced0072",
+    "s46.text.054": "2e9e1fa01396a118b0fbc6f77957b01ccd5c537f7a1003f788f1acdd16e04c01"
   },
   "ranges": {
-    "s46.text.061": [
-      619,
-      1078
+    "s46.text.062": [
+      2375,
+      2821
     ],
-    "s46.text.060": [
-      765,
-      1204
+    "s46.text.061": [
+      0,
+      484
     ],
     "s22.text.060": [
-      1567,
-      2078
+      1401,
+      1831
     ],
-    "s46.text.058": [
-      982,
-      1518
+    "s46.text.060": [
+      887,
+      1353
     ],
-    "s37.text.045": [
-      243,
-      720
+    "s46.text.054": [
+      1703,
+      2055
     ]
   },
   "selection": {
+    "s46.text.062": "recent",
     "s46.text.061": "recent",
-    "s46.text.060": "recent",
     "s22.text.060": "route",
-    "s46.text.058": "e5",
-    "s37.text.045": "e5"
+    "s46.text.060": "e5",
+    "s46.text.054": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.061",
-    "request_sha256": "018f78aa620dc0ac94b5eee4c753bef031ff94a2b69a45c13cb0b7fea89c8224",
+    "cursor": "s46.text.062",
+    "request_sha256": "8057632b13a4372be79f3954d376b9ccefa1f106d56a1c09a4193a18d431e5b3",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s46.text.061",
-        "quote": "Теперь мне даже любопытно, какую графу не сумеет заполнить твой второй советник."
+        "kind": "followup",
+        "source": "s46.text.062",
+        "quote": "— Как ты намерен ему это предложить. С глазу на глаз, в кабинете, за бумагой? Или так, как ты это сейчас сделал — с хохотом и при друзьях? Потому что если хохотом, то он тебе это припомнит."
       }
     ]
   }
