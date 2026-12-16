@@ -123,6 +123,8 @@ assert.equal(lagged.narrative, undefined);
 assert.equal(runtime.pace('Дальше.', 0, 's44.text.027').skip, true);
 assert.equal(runtime.pace('Дальше.', 0, 's46.text.011').skip, false);
 assert.equal(runtime.pace('Перемотай до утра.', 0, 's46.text.011').skip, true);
+assert.equal(runtime.pace('Дальше до события не обязательно сюжетного', 0, 's47.text.010').skip, true);
+assert.equal(runtime.pace('Дальше до события мы не успеем.', 0, 's47.text.010').skip, false);
 
 const modern = JSON.parse(JSON.stringify(packet));
 modern.cursor = modern.lag.recorded_turn = 's46.text.010';

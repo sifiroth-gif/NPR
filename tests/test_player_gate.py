@@ -47,6 +47,17 @@ class PlayerGateTest(unittest.TestCase):
         self.assertFalse(player_gate.required(t))
         hot.validate_turn(t)
 
+    def test_continue_until_event_is_pacing_not_character_speech(self):
+        turn = {"id": "s47.text.010",
+                "player": "Дальше до события не обязательно сюжетного",
+                "gm": "Секретарь вернулся с ответом.",
+                "coverage": {"mode": "semantic-v1", "review": {
+                    "faithful": True, "no_new_choices": True, "reason": "Команда темпа"},
+                    "units": []}}
+        self.assertTrue(player_gate.inspect(turn)["ok"])
+        turn["player"] = "Дальше до события мы не успеем."
+        self.assertFalse(player_gate.inspect(turn)["ok"])
+
     def test_missing_action_evidence_blocks_admission(self):
         t = {"schema": "npr-turn/2", "id": "s34.text.053",
              "at": "0023-04-01T22:47:08", "place": "XIII", "player": "#смешок#",

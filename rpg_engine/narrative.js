@@ -7,7 +7,7 @@
   const CHANNELS = ["witness", "message", "document", "trace"];
   const CRITERIA = ["agency", "causality", "perspective", "prose"];
   const PACING = /^(?:ну\s+)?(?:дальше(?: по игре)?|далее|продолжай|продолжи(?: игру)?|продолжить|по игре|двигай (?:игру|сюжет)|ускорь(?: время)?|перемотай(?: время)?)[.!…\s]*$/i;
-  const TIME_SKIP = /^(?:ну\s+)?(?:(?:перемотай|пропусти)(?:[.!…\s]|$)|ускорь(?:\s+время(?:[.!…,\s]|$)|[.!…\s]*$))/i;
+  const TIME_SKIP = /^(?:ну\s+)?(?:дальше\s+до\s+(?:следующего\s+)?события(?:[,\s]+не\s*обязательно\s+сюжетного)?[.!…\s]*$|(?:перемотай|пропусти)(?:[.!…\s]|$)|ускорь(?:\s+время(?:[.!…,\s]|$)|[.!…\s]*$))/i;
   const isText = value => typeof value === "string" && Boolean(value.trim());
   const copy = value => JSON.parse(JSON.stringify(value));
 
