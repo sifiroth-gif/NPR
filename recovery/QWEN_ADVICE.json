@@ -1,54 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.075",
-  "anchor": "s46.text.075",
+  "checkpoint": "s47.text.001",
+  "anchor": "s47.text.001",
   "source_hashes": {
-    "s46.text.075": "611ac2a851d356479f16122589dfdb31bb2933769a6187bccda719b90fe2f896",
-    "s46.text.074": "87f3c11366061f3b0b51d68abb082555e9987bcaf19ffe7c44664f1af80000f5",
+    "s47.text.001": "ea6604af286e0fe8e1c1e77add45daa2aaebb2848dd207e3ee503b0b47cf2dbf",
     "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
-    "s46.text.073": "bf6e2eca38a2abe69fae77b67b15a14e4ba9fff70aa9f4fed8a0e928cdeb0a2d",
-    "s46.text.072": "a1e729f634d3212298c2916784e3bbfba16fd7e19e48abfd9fdcd26e3ef8a802"
+    "s07.text.016": "d8a2624cb160f8818cec05c30472d85a50524a54f09ce04f8c4d102865c81889",
+    "s09.text.062": "e0b40e5fb2150ea3253d39536bce2d45ad95d22eec9b16976f56f0ccdcd7adc2",
+    "s24.text.010": "f35aeca520a8d86cc13abea8eca7172fdaf71c716c00c6a3d8a812b4fb1ef11f"
   },
   "ranges": {
-    "s46.text.075": [
-      2314,
-      2732
-    ],
-    "s46.text.074": [
-      1778,
-      2172
+    "s47.text.001": [
+      3465,
+      3958
     ],
     "s46.text.069": [
-      5056,
-      5504
+      1621,
+      2140
     ],
-    "s46.text.073": [
-      923,
-      1470
+    "s07.text.016": [
+      120,
+      546
     ],
-    "s46.text.072": [
-      1587,
-      1998
+    "s09.text.062": [
+      7032,
+      7466
+    ],
+    "s24.text.010": [
+      2121,
+      2466
     ]
   },
   "selection": {
-    "s46.text.075": "recent",
-    "s46.text.074": "recent",
+    "s47.text.001": "recent",
     "s46.text.069": "route",
-    "s46.text.073": "e5",
-    "s46.text.072": "e5"
+    "s07.text.016": "e5",
+    "s09.text.062": "e5",
+    "s24.text.010": "recent_or_route"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.075",
-    "request_sha256": "5def573d837ed686f38d9ced1fb28d1988c0f65138a3a688180bbe85d27f8a4e",
+    "cursor": "s47.text.001",
+    "request_sha256": "dedab155111f9ed4137e16570fdbc91209876914d9d7499273816f0791a7f6c6",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s46.text.075",
-        "quote": "Впервые за весь разговор о должности Тобирама сам предложил переменить свои планы."
+        "source": "s47.text.001",
+        "quote": "Почти восемнадцать лет спустя он всё ещё умел смотреть на чужую формулу так, точно перед ним лежала живая задача."
       }
     ]
   }
