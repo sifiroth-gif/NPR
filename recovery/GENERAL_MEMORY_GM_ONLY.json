@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.061",
+  "cursor": "s46.text.062",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5378,7 +5378,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 507,
+      "mention_count": 508,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5386,13 +5386,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T11:39:00",
-          "excerpt": "еревень. Какаши, Гэнма, Райдо и Иваши ещё в 1287 году получили методику физической формы, а Карин и Итачи неоднократно видели её применение. Однако всеобщая известность техники Шики не установлена. Сэкино теперь услышал её название непосредственно от него.* **",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.046"
         },
         {
           "at": "0028-09-16T11:48:00",
@@ -5407,6 +5400,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.061"
+        },
+        {
+          "at": "0028-09-16T14:23:00",
+          "excerpt": "Второй Хокагэ, — *проговорил он сквозь смех.* — Второй Хокагэ в заместителях у Первого Сэнкагэ. Да ещё при Итачи, который сегодня утром копии бумаг себе заказывал. Он прикрыл глаза ладонью, потом убрал её, и на лице обозначилась улыбка — такая, какая бывает, к",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.062"
         }
       ],
       "projections": [
@@ -7543,17 +7543,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.061",
-          "state": "Сел на камень, заинтересован кандидатом Шики, спрашивает имя."
+          "seen": "s46.text.062",
+          "state": "Искренне удивлён кандидатурой Тобирамы, смеётся, затем серьёзно спрашивает, как Шики намерен предложить ему должность."
         },
         {
-          "state": "Сел на камень, заинтересован кандидатом Шики, спрашивает имя."
+          "state": "Искренне удивлён кандидатурой Тобирамы, смеётся, затем серьёзно спрашивает, как Шики намерен предложить ему должность."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s46.text.061"
+        "s46.text.062"
       ]
     },
     "konan": {
@@ -17526,13 +17526,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.061",
+        "s46.text.062",
         "s46.text.055",
         "s46.text.056",
         "s46.text.057",
         "s46.text.058",
         "s46.text.059",
-        "s46.text.060"
+        "s46.text.060",
+        "s46.text.061"
       ]
     },
     "place:3d90ac1610db8e30": {
@@ -42330,7 +42331,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -42338,13 +42339,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0010-12-09T16:12:00",
-          "excerpt": "я с ними. Второй Хокагэ некоторое время изучал формулировки, сопоставляя даты и основания передачи власти. **Тобирама Сенджу:** — А окончательное утверждение кандидатуры дзёнинами? **Представитель даймё:** — В представленных нам материалах подтверждения такого",
-          "source": "archive/session-025-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s25.text.150"
         },
         {
           "at": "0010-12-23T16:05:00",
@@ -42359,6 +42353,13 @@
           "source": "archive/session-028-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s28.text.121"
+        },
+        {
+          "at": "0028-09-16T14:23:00",
+          "excerpt": "Тобирама Сенджу **Суббота, 16 сентября 1305 года · 14:21–14:23** *Футигакурэ. Берег реки.* — Тобирама Сенджу, — *сказал Шики.* Он произнёс это так, как произносят имена людей, о",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.062"
         }
       ],
       "projections": [
@@ -43888,5 +43889,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4590
+  "source_turns_indexed": 4591
 }

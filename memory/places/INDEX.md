@@ -116,6 +116,7 @@
 - Сунагакуре, северный водоём · `places/sunagakure-severnyy-vodoem` · 9 ход(ов), s18–s18
 - За границей проёма святилища Отца змей, нижний лес Матери · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-nizhniy-les-mat` · 9 ход(ов), s23–s23
 - Ад, развалины сооружения на седьмой удерживающей связи · `places/ad-razvaliny-sooruzheniya-na-sedmoy-uderzhivayushchey-svyazi` · 8 ход(ов), s34–s34
+- Футигакурэ, берег реки за дальним причалом · `places/futigakure-bereg-reki-za-dalnim-prichalom` · 8 ход(ов), s46–s46
 - Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 8 ход(ов), s43–s44
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
@@ -131,7 +132,6 @@
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 7 ход(ов), s35–s35
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
-- Футигакурэ, берег реки за дальним причалом · `places/futigakure-bereg-reki-za-dalnim-prichalom` · 7 ход(ов), s46–s46
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
 - Кусагакуре, частный врачебный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-vrachebnyy-kabinet-kirisavy-seyny` · 7 ход(ов), s08–s08
