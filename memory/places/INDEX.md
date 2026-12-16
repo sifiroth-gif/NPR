@@ -7,7 +7,7 @@
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 71 ход(ов), s15–s40
 - Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 66 ход(ов), s14–s19
-- Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 61 ход(ов), s01–s46
+- Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 62 ход(ов), s01–s46
 - Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 61 ход(ов), s08–s26
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 58 ход(ов), s09–s44
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01

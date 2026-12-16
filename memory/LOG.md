@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.067: Наруто Узумаки (`npc/naruto`)
 - s46.text.066: Наруто Узумаки (`npc/naruto`)
 - s46.text.065: Наруто Узумаки (`npc/naruto`)
 - s46.text.064: Наруто Узумаки (`npc/naruto`), Тобирама Сенджу (`npc/tobirama`)
@@ -61,4 +62,3 @@
 - s46.text.010: Наруто Узумаки (`npc/naruto`)
 - s46.text.009: Наруто Узумаки (`npc/naruto`)
 - s46.text.008: Наруто Узумаки (`npc/naruto`)
-- s46.text.007: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Боруто Узумаки (`npc/boruto`)

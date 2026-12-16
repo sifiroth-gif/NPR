@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.066",
+  "cursor": "s46.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5378,7 +5378,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 509,
+      "mention_count": 510,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5386,13 +5386,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T14:21:00",
-          "excerpt": "за ремень Самэхады и, придерживая меч, сел на выступавший из песка большой камень. — Утром наблюдал, как Итачи-сан заполнял бумаги. Там была графа о прежней принадлежности к деревне. Он довольно долго над ней сидел. Кисамэ потёр ладонью подбородок. — Теперь мн",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.061"
         },
         {
           "at": "0028-09-16T14:23:00",
@@ -5407,6 +5400,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.066"
+        },
+        {
+          "at": "0028-09-16T14:38:00",
+          "excerpt": "ься? Могу узнать, где он. **Ход Шики.** Шики объяснил возникновение идеи о Тобираме во время тренировки с Кисамэ; Итачи не знает. Наруто не понял термин, не возражает против добровольного перехода, предлагает узнать, где Тобирама.",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.067"
         }
       ],
       "projections": [
@@ -10686,17 +10686,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.066",
-          "state": "В госпитале; рассмеялся после сообщения об Итачи, ощутил болезненность груди при смехе, отдышался. Спрашивает, знает ли Итачи о кандидатуре Тобирамы."
+          "seen": "s46.text.067",
+          "state": "В госпитале; успокоился после смеха, предложил узнать местонахождение Тобирамы, не возражает против его добровольного перехода."
         },
         {
-          "state": "В госпитале; рассмеялся после сообщения об Итачи, ощутил болезненность груди при смехе, отдышался. Спрашивает, знает ли Итачи о кандидатуре Тобирамы."
+          "state": "В госпитале; успокоился после смеха, предложил узнать местонахождение Тобирамы, не возражает против его добровольного перехода."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s46.text.066"
+        "s46.text.067"
       ]
     },
     "neji": {
@@ -13101,7 +13101,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.066",
+        "s46.text.067",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -43889,5 +43889,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4595
+  "source_turns_indexed": 4596
 }
