@@ -1,15 +1,19 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.070",
-  "anchor": "s46.text.070",
+  "checkpoint": "s46.text.071",
+  "anchor": "s46.text.071",
   "source_hashes": {
+    "s46.text.071": "928a4c650f8b73d3b7aee4c1b5d2bdde3d55afbdb2ab8b5eb4293c61d2510dd6",
     "s46.text.070": "9575b82073501f08054eeaaf3efb22944904ae6241e14a035ca7c8d9f8ffd454",
     "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
-    "s24.text.010": "f35aeca520a8d86cc13abea8eca7172fdaf71c716c00c6a3d8a812b4fb1ef11f",
-    "s46.text.067": "93152a2429d5139080ce24543d4643eff2c623ade24c15ad0efbcdcd59b917fe",
+    "s24.text.019": "99b8f40813a64e71594c4efe0cd2f577796026f43d744f36ba878c26af8d9a11",
     "s46.text.068": "7f624292fc97e1d2bc5bf4c1d7fe80ce40cf62930d754d54b13f65359ee63340"
   },
   "ranges": {
+    "s46.text.071": [
+      1730,
+      2236
+    ],
     "s46.text.070": [
       1737,
       2278
@@ -18,13 +22,9 @@
       5056,
       5504
     ],
-    "s24.text.010": [
-      1738,
-      2120
-    ],
-    "s46.text.067": [
-      980,
-      1446
+    "s24.text.019": [
+      1371,
+      1807
     ],
     "s46.text.068": [
       1017,
@@ -32,23 +32,23 @@
     ]
   },
   "selection": {
+    "s46.text.071": "recent",
     "s46.text.070": "recent",
-    "s46.text.069": "recent",
-    "s24.text.010": "route",
-    "s46.text.067": "e5",
+    "s46.text.069": "route",
+    "s24.text.019": "e5",
     "s46.text.068": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.070",
-    "request_sha256": "05258b4c1951c0acb61d888996fc37e83c5c48c7c58ec634d86e039283ea9448",
+    "cursor": "s46.text.071",
+    "request_sha256": "8add3a99ffb86635ddfdde708ce2da6f1a85de781b405279444346fc31db482c",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s46.text.070",
-        "quote": "— А Карин как поживает? — *спросил Тобирама, придвигая стул.* — Давно её не видел. Кажется, с вашей свадьбы."
+        "source": "s46.text.071",
+        "quote": "— Правда, — *Тобирама вздохнул и прикрыл тетрадь,* — с издателями хлопот иногда больше, чем с самими техниками. Сегодня в очередной раз доказывал, что я не писал того, что они напечатали под моим именем."
       }
     ]
   }
