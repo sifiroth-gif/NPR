@@ -1,11 +1,10 @@
-name: GLM Flash isolated replay of s47.text.018
+name: GLM Flash fresh dry-run s47.text.018
 on:
   push:
     branches: [tech/openrouter-smoke-2026-12-16]
     paths: [.github/workflows/openrouter-smoke.yml]
 permissions:
   contents: read
-  actions: read
 jobs:
   replay:
     runs-on: ubuntu-latest
@@ -13,48 +12,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c87c71fbc29c1b0b9f6a49682872e5c499eb9a65
-          fetch-depth: 0
+          ref: ddaa344db0ba9cd3e17f22d97dbda29e82471726
+          fetch-depth: 1
           path: state
           persist-credentials: false
-      - name: Recover original request and original engine
-        id: source
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd state
-          sha=$(git log --format=%H --fixed-strings --grep='shiki writer: s47.text.018' -1)
-          test -n "$sha"
-          test "$(git rev-parse "$sha:recovery/DEEPSEEK_WRITE_REQUEST.json")" = 5364e458daeba8085d0626fe41373d69e7c58dfd
-          test "$(git rev-parse "$sha:recovery/TURN.json")" = d4ee823211a0325cf45ea1e9e4e4abff8840b90a
-          git checkout --detach "$sha"
-          echo "REQUEST_COMMIT $sha"
-          run_id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$sha&event=push&per_page=100" --jq '.workflow_runs[] | select(.path | contains("deepseek-writer-live.yml")) | .id' | head -1)
-          test -n "$run_id"
-          echo "ORIGINAL_RUN $run_id"
-          gh run view "$run_id" --repo "$GITHUB_REPOSITORY" --log > "$RUNNER_TEMP/original.log"
-          python - <<'PY'
-          import os,re
-          from pathlib import Path
-          s=Path(os.environ["RUNNER_TEMP"],"original.log").read_text()
-          lines=s.split("path: _engine",1)[-1].splitlines()
-          for i,line in enumerate(lines):
-              if "log -1" in line and "format=" in line:
-                  for follow in lines[i+1:i+5]:
-                      m=re.search(r"(?:^|\s)([0-9a-f]{40})\s*$",follow)
-                      if m:
-                          with open(os.environ["GITHUB_OUTPUT"],"a") as out: print("engine_sha="+m.group(1),file=out)
-                          print("ENGINE_SHA",m.group(1))
-                          raise SystemExit(0)
-          raise SystemExit("FAIL: original engine revision unknown")
-          PY
       - uses: actions/checkout@v4
         with:
-          ref: ${{ steps.source.outputs.engine_sha }}
+          ref: b43f4dc2e4aed102f2c858e9eb9da09a3f2dd3b5
           path: engine
           persist-credentials: false
-      - name: One paid literary replay, no canonical writes
+      - name: One new GLM Flash scene, no canonical writes
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           PYTHONPATH: ${{ github.workspace }}/engine
@@ -64,12 +31,15 @@ jobs:
           from pathlib import Path
           from rpg_engine import deepseek_writer as w
           root=Path("state").resolve()
-          packet=json.loads((root/w.REQUEST).read_text())
+          packet=json.loads("{\"schema\":\"npr-deepseek-writer/1\",\"id\":\"s47.text.018\",\"predecessor\":\"s47.text.017\",\"turn_sha\":\"d4ee823211a0325cf45ea1e9e4e4abff8840b90a\",\"player\":\"#встаю, сажусь за стол# составьте документ каким вы его видите и мы сядем разбираться. Ещё раз, документ, отразите условия, соображения на основании которых вы готовы развивать эту линию. Или.....#встаю ищу диктофон, если нужно выхожу и спрашиваю в концелярии, дальше прямой речью. Шики досконально знает все нормативно правовые акты работы исключительно формальным, бюрократическим языком проговаривает документ на котором будет основана деятельность советников и заместителей условиями, разграничением обязанностей, в общем весь документ, все это прямой речью с ссылками на документы, их можешь придумать, а ещё это должно быть удивительно для сидящих ведь Шики всегда говорил и говорит что не любит документы#\",\"header\":\"**Суббота, 16 сентября 1305 года · 18:40–19:00**\",\"place\":\"Футигакурэ. Кабинет Сэнкагэ.\",\"decision\":\"Шики свободно встаёт и садится за стол, предлагает собеседникам изложить условия документом; затем ищет диктофон, получает исправный служебный аппарат в канцелярии, возвращается и диктует полный рабочий проект. Прямая речь нормативного документа целиком делегирована писателю, включая правдоподобные ссылки на местные акты. Сохранить уже состоявшиеся условия и предложения: Тобирама условно готов на испытательный месяц одновременно вторым советником и первым заместителем, остаётся жителем Конохи, не вступает в шиноби Футигакурэ, сохраняет личное время и исследования; Итачи уже первый советник. Проект определяет полномочия, пределы, порядок управления, подотчётность, совместное решение и разногласия по предложению Тобирамы, неотложные случаи, условия назначения, пересмотр, порядок согласования. Действующий глава сохраняет последнее слово при дееспособном присутствии, клиническую самостоятельность Карин не менять. Никаких новых утверждённых назначений, международных договоров или учреждений: это рабочий проект. Воплоти документ в прямой речи, не сокращай до конспекта. Реакции и инициативы Итачи и Тобирамы самостоятельны, их удивление компетентности Шики должно быть ощутимо. Завершить после диктовки и естественной реакции собеседников, до нового сознательного решения Шики.\",\"reference\":\"ensemble\",\"episode_start\":\"s47.text.012\",\"writing_mode\":\"extended\",\"source_ids\":[\"s46.text.074\",\"s46.text.071\",\"s47.text.014\",\"s47.text.016\",\"s47.text.017\"],\"voice_sources\":{\"Итачи Учиха\":[\"s20.text.037\",\"s44.text.021\",\"s46.text.039\"],\"Тобирама Сенджу\":[\"s24.text.018\",\"s46.text.071\",\"s46.text.075\"]},\"visible\":{\"setting\":\"Шики сидит на полу у стены под открытым окном; Итачи и Тобирама на стульях у стола. Чистый лист на краю стола, чернильница, кисть, тетрадь Сенджу, сумка у его стула. Шляпа Шики на столе, коммуникатор на подоконнике. Вечер, первые огни над рекой. В канцелярии за стеной можно получить служебный диктофон.\",\"people\":\"Итачи Учиха, давний друг, бывший пациент, первый советник, длинные чёрные волосы, тонкие возрастные морщины, протектор Футигакурэ. Тобирама Сенджу, физически около 53 лет, белые волосы, красные глаза, морщины, тёмное косодэ, бывший Второй Хокагэ, системный ум, независимый исследователь печатей. Не превращать в хор восхищения.\",\"senses\":\"Шики без боли, свободные движения. Пережитая злость и усталость после трудного разговора не исчезают мгновенно; профессиональная компетентность и нелюбовь к бумажной работе существуют одновременно.\",\"boundary\":\"Проект продиктован целиком, не утверждён. Собеседники реагируют по собственному характеру. Следующая воля Шики — игроку.\",\"known_facts\":\"Тобирама согласен только условно. Итачи первый советник. Согласованные предложения и ещё не утверждённые условия — в принятых сценах 012–017. Деревня независимая, медицинской специализации, с госпиталем, отрядами, хозяйственной службой, канцелярией и казначейством.\"}}")
+          assert w.blob(root,"recovery/TURN.json")==packet["turn_sha"]
+          (root/w.REQUEST).write_text(json.dumps(packet,ensure_ascii=False),encoding="utf-8")
           assert packet["id"]=="s47.text.018" and packet["predecessor"]=="s47.text.017"
           context=w.author_input(root,packet)
           original=w.model_payload(packet,context)
           messages=original["messages"]
           serialized=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
+          print("EPISODE",len(context["visible"].get("episode",{})),"HISTORY",len(context["visible"].get("history",{})),flush=True)
           print("INPUT_SHA256",hashlib.sha256(serialized).hexdigest(),"bytes",len(serialized),flush=True)
           key=os.environ["OPENROUTER_API_KEY"]
           def call(path,payload=None):
@@ -100,4 +70,7 @@ jobs:
           print("SAMPLE_START",flush=True)
           print(gm,flush=True)
           print("SAMPLE_END",flush=True)
+          print("FACTS_START",flush=True)
+          print(facts,flush=True)
+          print("FACTS_END",flush=True)
           PY
