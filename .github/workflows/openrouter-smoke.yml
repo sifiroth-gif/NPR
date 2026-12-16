@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - name: Check exact Muse Ember 1.1 free literary generation
+      - name: Check exact Nemotron 3.5 Super VL free literary generation
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
@@ -39,18 +39,8 @@ jobs:
           info = request("key").get("data", {})
           print("Key limit remaining:", info.get("limit_remaining"), flush=True)
           models = request("models").get("data", [])
-          target = "meta/muse-ember-1.1:free"
-          print("Muse catalog IDs:", [m.get("id") for m in models if "muse" in m.get("id","").lower()], flush=True)
+          target = "nvidia/nemotron-3.5-super-vl:free"
           chosen = next((m for m in models if m.get("id") == target), None)
-          if not chosen:
-              endpoint = request("models/meta/muse-ember-1.1:free/endpoints").get("data", {})
-              entries = endpoint.get("endpoints", [])
-              print("Exact endpoint ID:", endpoint.get("id"), "provider count:", len(entries), flush=True)
-              for item in entries:
-                  print("Provider:", item.get("provider_name"), "pricing:", item.get("pricing"), flush=True)
-              if not entries or not all(all(float(item.get("pricing",{}).get(k,"-1")) == 0 for k in ("prompt","completion")) for item in entries):
-                  raise SystemExit("FAIL: no verified free endpoints")
-              chosen = {"id":target, "pricing":{"prompt":"0","completion":"0"}, "context_length":endpoint.get("context_length")}
           if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
               raise SystemExit("Refusing unavailable or nonzero-price model")
           print("Model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "parameters:", chosen.get("supported_parameters"), flush=True)
