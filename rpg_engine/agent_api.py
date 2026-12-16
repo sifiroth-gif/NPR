@@ -29,10 +29,12 @@ def _array(items):
 
 
 _STRINGS = _array(_STRING)
+MEMORY_KINDS = ("action", "intent", "proposal", "agreement", "obligation", "relationship",
+                "trait", "condition", "belief", "fact", "world_line", "contradiction")
+MEMORY_STATES = ("current", "historical", "open", "closed", "uncertain")
 _FACT = _object({
-    "kind": {"type": "string", "enum": ["action", "intent", "proposal", "agreement", "obligation",
-        "relationship", "trait", "condition", "belief", "fact", "world_line", "contradiction"]},
-    "status": {"type": "string", "enum": ["current", "historical", "open", "closed", "uncertain"]},
+    "kind": {"type": "string", "enum": list(MEMORY_KINDS)},
+    "status": {"type": "string", "enum": list(MEMORY_STATES)},
     "text": _STRING, "actors": _STRINGS, "holder": {"type": ["string", "null"]}, "sources": _STRINGS,
 })
 _FACTS = _array(_FACT)
@@ -65,6 +67,12 @@ REVIEW_SCHEMA = _object({
     "evidence": {"type": "array", "items": _object({"id": _STRING, "quote": _STRING})},
     "patch": _array(_object({"field": {"type": "string", "enum": list(REVIEW_FIELDS)},
                              "value_json": _STRING})),
+    "memory": _array(_object({
+        "index": {"type": "integer"}, "decision": {"type": "string", "enum": ["keep", "omit", "clarify"]},
+        "kind": {"type": "string", "enum": ["", *MEMORY_KINDS]},
+        "status": {"type": "string", "enum": ["", *MEMORY_STATES]},
+        "text": _STRING,
+    })),
     "scope": {"type": "string", "enum": ["none", "player_will", "mechanics", "canon", "knowledge", "reaction"]},
     "actor": _STRING,
     "quote": _STRING,
@@ -133,7 +141,8 @@ def _review_data(row):
     require(row["status"] == "accept", "Unknown review status")
     evidence = {entry["id"]: entry["quote"] for entry in row["evidence"]}
     require(len(evidence) == len(row["evidence"]), "Duplicate evidence slot")
-    return {"status": "accept", "units": row["units"], "evidence": evidence, "delta": _delta(row["patch"])}
+    return {"status": "accept", "units": row["units"], "evidence": evidence,
+            "delta": _delta(row["patch"]), "memory": row["memory"]}
 
 
 ARBITRATION = (ARBITRATION_TOOL, "Return grounded possibilities, mechanics, or a source lookup.",

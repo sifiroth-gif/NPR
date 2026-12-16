@@ -1,8 +1,7 @@
-"""One split-phase turn: memory → arbitration → GPT → parallel extraction and review."""
+"""One split-phase turn: recall, arbitration, GPT, then sourced extraction and review."""
 from __future__ import annotations
 
 import copy
-from concurrent.futures import ThreadPoolExecutor
 from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
@@ -312,19 +311,24 @@ class Turn:
                    "pre_scene_turn": self.ctx.nxt["cursor"],
                    "sources": self.data["sources"], "recent_memory": self.memory,
                    "actors": turn["d"]["scene"]["present"]}
+        extracted = self.models.call("keeper", "extract", prompts.EXTRACT, payload)
+        try:
+            extracted = self._normalize_extraction(turn, extracted)
+        except (ValueError, KeyError, TypeError, AttributeError) as error:
+            extracted = self.models.call("keeper", "repair_memory", prompts.EXTRACT, {
+                **payload, "error": str(error)[:350], "prior_answer": extracted})
+            extracted = self._normalize_extraction(turn, extracted)
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         review_data = {**payload, "units": player_gate.units(self.player),
                        "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
                                      "chapter": self.locked["receipt"]},
                        "rules": self.data["rules"], "world": self.data["world"],
                        "editable_fields": REVIEW_FIELDS,
+                       "memory_candidates": extracted["facts"],
                        "established": {key: self.data["next"][key] for key in
                                        ("canon", "fences", "scene_facts") if key in self.data["next"]},
                        "available_evidence": dst}
-        with ThreadPoolExecutor(max_workers=2) as pool:
-            keeper = pool.submit(self.models.call, "keeper", "extract", prompts.EXTRACT, payload)
-            review = self.models.call("arbiter", "submit_review", prompts.REVIEW, review_data)
-            extracted = keeper.result()
+        review = self.models.call("arbiter", "submit_review", prompts.REVIEW, review_data)
         try:
             return self._finalize(turn, extracted, review)
         except AuthorRevision:
@@ -332,28 +336,22 @@ class Turn:
         except (ValueError, KeyError, TypeError, AttributeError) as error:
             # One repair round addresses technical metadata only. The accepted bytes of the
             # author's draft and locked arbitration are supplied again and cannot be changed.
-            return self._repair(turn, payload, review_data, extracted, review, error)
-
-    def _repair(self, turn, payload, review_data, extracted, review, error):
-        try:
-            self._extract(copy.deepcopy(turn), extracted)
-        except (ValueError, KeyError, TypeError, AttributeError):
-            extracted = self.models.call("keeper", "repair_memory", prompts.EXTRACT, {
-                **payload, "error": str(error)[:350], "prior_answer": extracted})
-        else:
             review = self.models.call("arbiter", "repair_review", prompts.REVIEW, {
                 **review_data, "error": str(error)[:350], "prior_answer": review})
-        return self._finalize(turn, extracted, review)
+            return self._finalize(turn, extracted, review)
 
-    def _extract(self, turn, extracted):
+    def _normalize_extraction(self, turn, extracted):
         require(isinstance(extracted, dict) and set(extracted) == {
             "line", "situation", "states", "facts"}, "Invalid memory extraction")
         allowed = set(turn["d"]["scene"]["present"])
-        proposed = set(self.outcome["d"]["scene"]["present"])
         states = extracted["states"]
-        require(isinstance(states, dict) and set(states) <= allowed | proposed,
+        require(isinstance(states, dict) and set(states) <= allowed,
                 "Unknown actor in memory extraction")
-        turn["line"] = _text(extracted["line"], "chronicle", hot.LINE_LIMIT)
+        _text(extracted["line"], "chronicle", hot.LINE_LIMIT)
+        _text(extracted["situation"], "situation", 1800)
+        for state in states.values():
+            if state is not None:
+                _text(state, "NPC state", 1800)
         facts = []
         require(isinstance(extracted["facts"], list), "Invalid extracted facts")
         for row in extracted["facts"]:
@@ -368,20 +366,28 @@ class Turn:
             if row.get("kind") == "contradiction" and len(set(row["sources"])) < 2:
                 continue
             facts.append(row)
+        verified = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
+        return {**extracted, "facts": verified["facts"]}
+
+    def _extract(self, turn, extracted, decisions):
+        facts = agent_memory.reviewed(extracted["facts"], decisions)
         turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
-        turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)
-        for actor, state in states.items():
+        turn["line"] = extracted["line"]
+        turn["d"]["scene"].setdefault("situation", extracted["situation"])
+        allowed = set(turn["d"]["scene"]["present"])
+        for actor, state in extracted["states"].items():
             if state is None or actor not in allowed:
                 continue
             cards = turn["d"].setdefault("cast", {})
             if actor not in cards:
                 cards[actor] = {}
             if isinstance(cards[actor], dict):
-                cards[actor].setdefault("state", _text(state, "NPC state", 1800))
+                cards[actor].setdefault("state", state)
 
     def _played_delta(self, proposed):
         """Keep simulated world changes; derive present people's conduct from the actual prose."""
         recorded = copy.deepcopy(proposed)
+        recorded["scene"].pop("situation", None)
         present = set(recorded["scene"]["present"]) | set(
             (self.ctx.world.get("scene") or {}).get("present") or [])
         cast = recorded.get("cast") or {}
@@ -407,13 +413,13 @@ class Turn:
                     "Recheck: quote the concrete factual conflict in the scene")
             raise AuthorRevision(_text(review["issue"], "issue", 800))
         require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
-        review = {"evidence": {}, "delta": {}, "units": [], **review}
+        review = {"evidence": {}, "delta": {}, "units": [], "memory": [], **review}
         units = review["units"] if player_gate.units(self.player) else []
         turn["review"]["agency"] = {"units": units, "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
         turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], review["delta"])
-        self._extract(turn, extracted)
+        self._extract(turn, extracted, review["memory"])
         for key, _, row, field in _evidence_slots(turn, self.locked):
             evidence = review["evidence"].get(key)
             require(isinstance(evidence, str) and evidence.strip() and evidence in gm,
