@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.060",
+  "cursor": "s46.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5378,7 +5378,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 506,
+      "mention_count": 507,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5386,13 +5386,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T11:17:00",
-          "excerpt": "Мастеру: Да, я не заметил что Кисамэ вышел. Ладно. По игре: спасибо Итачи #принимаюсь дальше разбирать документы# *Вне игры: вопрос о воде оставляем до следующей встречи с Кисамэ. Записанный ранее разговор по коммуникатору считаем не состоявшимся.*",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.042"
         },
         {
           "at": "0028-09-16T11:39:00",
@@ -5407,6 +5400,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.047"
+        },
+        {
+          "at": "0028-09-16T14:21:00",
+          "excerpt": "за ремень Самэхады и, придерживая меч, сел на выступавший из песка большой камень. — Утром наблюдал, как Итачи-сан заполнял бумаги. Там была графа о прежней принадлежности к деревне. Он довольно долго над ней сидел. Кисамэ потёр ладонью подбородок. — Теперь мн",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.061"
         }
       ],
       "projections": [
@@ -7543,17 +7543,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.060",
-          "state": "Услышал о трудностях Шики в Аду с созданием воды; заинтересован новой мыслью, уточняет, безопасно ли оставаться рядом."
+          "seen": "s46.text.061",
+          "state": "Сел на камень, заинтересован кандидатом Шики, спрашивает имя."
         },
         {
-          "state": "Услышал о трудностях Шики в Аду с созданием воды; заинтересован новой мыслью, уточняет, безопасно ли оставаться рядом."
+          "state": "Сел на камень, заинтересован кандидатом Шики, спрашивает имя."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s46.text.060"
+        "s46.text.061"
       ]
     },
     "konan": {
@@ -17526,12 +17526,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.060",
+        "s46.text.061",
         "s46.text.055",
         "s46.text.056",
         "s46.text.057",
         "s46.text.058",
-        "s46.text.059"
+        "s46.text.059",
+        "s46.text.060"
       ]
     },
     "place:3d90ac1610db8e30": {
@@ -43887,5 +43888,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4589
+  "source_turns_indexed": 4590
 }
