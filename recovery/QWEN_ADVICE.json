@@ -1,22 +1,22 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.051",
-  "anchor": "s46.text.051",
+  "checkpoint": "s46.text.052",
+  "anchor": "s46.text.052",
   "source_hashes": {
+    "s46.text.052": "f3abf641996a379ebac4ececb2bae221ece1d91b419218f50acf28f6d37b9c0b",
     "s46.text.051": "2ad47d313d6d85c7c5bbff716ec6c197b678bdb58c4da1506b01c38ca1333c04",
-    "s46.text.050": "41cf053c2d672d775430c5357a4c6e66f1e70dd0c088c786bbcc4decd1cd7e76",
     "s46.text.043": "990e0f8cf40e3dd0af04a494b147af521ecf1ba904e3e3c96a59321c20981c39",
     "s46.text.048": "09a46677788c3b82e805c632b0ab095c5f6a76e80fc4cad53a0ea12077246539",
-    "s46.text.049": "414155864d34895b9be8af72e8a1de0632ed3a2c50c41ac10b1ee9b35d90f70c"
+    "s46.text.042": "cce0961800556eaf0d8abf37bb6398d5b7e23404575f2c2a67d220ee741dbccf"
   },
   "ranges": {
+    "s46.text.052": [
+      2738,
+      3251
+    ],
     "s46.text.051": [
       3264,
       3758
-    ],
-    "s46.text.050": [
-      2448,
-      2818
     ],
     "s46.text.043": [
       1364,
@@ -26,29 +26,29 @@
       2614,
       3132
     ],
-    "s46.text.049": [
-      1579,
-      2032
+    "s46.text.042": [
+      2643,
+      3172
     ]
   },
   "selection": {
+    "s46.text.052": "recent",
     "s46.text.051": "recent",
-    "s46.text.050": "recent",
     "s46.text.043": "route",
     "s46.text.048": "e5",
-    "s46.text.049": "e5"
+    "s46.text.042": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.051",
-    "request_sha256": "184752c671d879f507ab63e488f48faf73e38820db1c6409768d2715ff5d6292",
+    "cursor": "s46.text.052",
+    "request_sha256": "006de60e093a6cd6f7d391e2f54a2159be6a90a8c6e7aa5f45dbfae19b32e4cc",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "change",
-        "source": "s46.text.051",
-        "quote": "На полях последней страницы следователь отдельно отметил, что правовая оценка действий Сэнкагэ в предмет настоящего опроса не входит."
+        "source": "s46.text.052",
+        "quote": "Мне потребуется ещё одна копия протокола."
       }
     ]
   }
