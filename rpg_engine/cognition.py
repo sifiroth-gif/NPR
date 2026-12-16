@@ -8,6 +8,8 @@ from __future__ import annotations
 import hashlib
 import re
 
+from . import agency
+
 CUTOVER = (18, 102)
 LEVELS = ("received", "partial", "hypothesis", "understood")
 EVIDENCE = ("explicit", "signs", "opaque")
@@ -249,8 +251,12 @@ def review(hot, turn, *, packet=None):
     local = _local(hot, turn)
     prior = set((hot.get("scene") or {}).get("present") or [])
     data, errors = {}, []
-    for actor in sorted(triggers(hot, turn, local) - set(rows(turn))):
-        errors.append(f"{actor}: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию")
+    # Older turns retain their original admission rules on replay. The live
+    # reviewer judges acquisition from the scene and records its source;
+    # explicit cognition still uses the established dice and ceiling.
+    if (turn.get("review") or {}).get("agent_protocol") != agency.PROTOCOL:
+        for actor in sorted(triggers(hot, turn, local) - set(rows(turn))):
+            errors.append(f"{actor}: новая осведомлённость/трактовка без d.cognition; знание не равно пониманию")
     for actor, row in rows(turn).items():
         if actor not in local:
             errors.append(f"{actor}: d.cognition без присутствия или доступного наблюдения")

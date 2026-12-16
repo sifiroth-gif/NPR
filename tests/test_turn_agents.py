@@ -215,12 +215,14 @@ class TurnTests(unittest.TestCase):
                     ])
                 if stage == "submit_review":
                     answer["delta"]["clocks"] = {"courier": {"done": "Переписанный исход"}}
+                    answer["delta"]["cast"] = {"nori": {"knows+": ["Письмо отправилось."]}}
                 return answer
 
         flow = Turn(isolated.Context(self.root), NoisyProviders(), PLAYER)
         flow.prepare()
         turn = flow.finish(GM)
         self.assertEqual(turn["d"]["clocks"]["courier"]["done"], "Курьер независимо отправил письмо.")
+        self.assertNotIn("knows+", turn["d"]["cast"]["nori"])
         facts = turn["agent_memory"]["facts"]
         self.assertEqual([row["kind"] for row in facts], ["action", "belief"])
         self.assertEqual(facts[1]["status"], "uncertain")

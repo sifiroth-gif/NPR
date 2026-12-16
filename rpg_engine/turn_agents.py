@@ -20,8 +20,9 @@ class AuthorRevision(ValueError):
     """The actual scene conflicts with an agreed mechanical fact or the player's agency."""
 
 
-def _text(value, label, maximum=40000):
-    require(isinstance(value, str) and value.strip() and len(value) <= maximum, "Invalid " + label)
+def _text(value, label, maximum=None):
+    require(isinstance(value, str) and value.strip()
+            and (maximum is None or len(value) <= maximum), "Invalid " + label)
     return value
 
 
@@ -76,6 +77,10 @@ def _patch(d, patch):
         if key not in patch:
             continue
         value = patch[key]
+        if key == "cast" and isinstance(value, dict):
+            # The review writes new knowledge through source-bound events.
+            value = {actor: {k: v for k, v in card.items() if k != "knows+"}
+                     if isinstance(card, dict) else card for actor, card in value.items()}
         if isinstance(value, dict) and isinstance(d.get(key), dict):
             _patch_fields(d[key], value)
         else:
