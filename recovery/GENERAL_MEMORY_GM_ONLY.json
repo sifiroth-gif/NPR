@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.009",
+  "cursor": "s47.text.010",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2844,7 +2844,8 @@
     "fuchi_secretary": {
       "aliases": [
         "fuchi secretary",
-        "Служащий секретариата Футигакурэ"
+        "Служащий секретариата Футигакурэ",
+        "fuchi_secretary"
       ],
       "facts": [],
       "id": "fuchi_secretary",
@@ -2855,12 +2856,18 @@
       "projections": [
         {
           "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
-          "seen": "s46.text.053",
-          "state": "Ожидает решения о подаче обеда."
+          "seen": "s47.text.010",
+          "state": "Вернулся в кабинет с ответом хозяйственной службы и копией с пометами. Просит определить специалиста для санитарной проверки."
+        },
+        {
+          "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
+          "state": "Вернулся в кабинет с ответом хозяйственной службы и копией с пометами. Просит определить специалиста для санитарной проверки."
         }
       ],
       "sources": [
-        "recovery/cast/fuchi_secretary.json"
+        "recovery/cast/fuchi_secretary.json",
+        "recovery/HOT.json",
+        "s47.text.010"
       ]
     },
     "fuchi_treasurer": {
@@ -5358,7 +5365,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 520,
+      "mention_count": 521,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5373,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T16:00:00",
-          "excerpt": "о трудно смотреть на дальний берег. За спиной, в стене, глухо молчал кабинет, оставленный после ухода Итачи и Тобирамы. — Ну, мантия кагэ — такое себе удовольствие, но нормально, — ***сказал Шики, глядя на воду.*** — Я по другому поводу. Тут происходит нечто. ",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.007"
         },
         {
           "at": "0028-09-16T16:02:00",
@@ -5387,6 +5387,13 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.009"
+        },
+        {
+          "at": "0028-09-16T16:24:00",
+          "excerpt": "ерью было слышно, как в канцелярии перекладывают папки и кто-то, не разбирая слов, диктует номер. Голос Итачи не появился. Шики поймал себя на том, что слушает именно отсутствие этого голоса. В двадцать четыре минуты пятого дверь отворилась без стука. Секретар",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.010"
         }
       ],
       "projections": [
@@ -14038,7 +14045,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.009",
+        "s47.text.010",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -43917,5 +43924,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4613
+  "source_turns_indexed": 4614
 }

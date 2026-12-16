@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s47.text.010: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), план сюжета
 - s47.text.008: Хаширама Сенджу (`npc/hashirama`)
 - s47.text.004: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
 - s47.text.003: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `tobirama_fuchikage_office_hiraishin`
@@ -57,4 +58,3 @@
 - s46.text.028: Сугияма Масато (`npc/fuchi_treasurer`)
 - s46.text.027: riku (`npc/riku`), Мугами Карин (`npc/karin`), вещь `fuchikage_haori`, вещь `shiki_carried_gear_s35`
 - s46.text.026: Мугами Карин (`npc/karin`), riku (`npc/riku`)
-- s46.text.025: Мугами Карин (`npc/karin`), поправки игрока: 1
