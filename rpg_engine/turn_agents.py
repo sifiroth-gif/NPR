@@ -197,9 +197,10 @@ class Turn:
         nxt = self.ctx.nxt
         data = self.data
         complex_turn = bool({"combat", "medical", "medicine"} & set(data.get("routes", [])) or
-                            nxt.get("reaction_window") or nxt.get("must") or correction)
+                            nxt.get("reaction_window") or nxt.get("must"))
         if correction:
-            data = {**data, "author_correction": correction, "previous_proposal": self.outcome}
+            data = {**data, "author_correction": correction, "previous_proposal": {
+                key: self.outcome[key] for key in ("at", "place", "d", "decision")}}
         from .agent_api import dumps
         system = prompts.ARBITRATE + "\nПравила мира:\n" + dumps(data["rules"])
         request = {key: value for key, value in data.items() if key != "rules"}

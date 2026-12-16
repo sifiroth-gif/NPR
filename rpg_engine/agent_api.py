@@ -109,7 +109,7 @@ class Models:
                 {"role": "user", "content": dumps(data)},
             ],
             "response_format": {"type": "json_object"},
-            "max_tokens": 5500 if deliberate else 3200,
+            "max_tokens": 9500 if deliberate else 3200,
             "stream": False,
         }
         if role == "keeper":
