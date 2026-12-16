@@ -1,12 +1,13 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s46.text.064",
+ "cursor": "s46.text.065",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s46.text.064",
+   "turn": "s46.text.065",
    "kind": "write",
-   "text": "Запись хода: повторно открыты recovery/DEEPSEEK_ADVICE.json: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json."
+   "text": "Запись хода: повторно открыты recovery/DEEPSEEK_ADVICE.json: страница уже в этом чате, перед ходом достаточно recovery/NEXT.json.",
+   "since": "s46.text.064"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
