@@ -36,7 +36,7 @@ _FACTS = {"type": "array", "items": _FACT}
 
 def _keeper_format(stage, actors):
     properties = {"facts": _FACTS}
-    if stage != "recall":
+    if stage not in ("recall", "repair_recall"):
         # Explicit keys keep the grammar closed, with null meaning no new state.
         states = {actor: {"type": ["string", "null"]} for actor in actors}
         properties.update({"line": _STRING, "situation": _STRING, "states": _object(states)})

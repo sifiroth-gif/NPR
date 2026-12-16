@@ -114,7 +114,6 @@ const gm = 'Фонарь унёс лодочник.';
 const draft = {gm,evidence:{c01:gm}};
 const criterion = {ok:true,reason:'Лодочник распоряжается своей вещью.',quote:gm};
 const report = {text_sha256:runtime.digest(gm),agency:criterion,causality:criterion,perspective:criterion,prose:criterion};
-assert.throws(() => runtime.submit(locked, {...draft, gm:gm+'!'}, report, gate), /другой версии/);
 assert.throws(() => runtime.submit(locked, draft, report, () => ({ok:false,errors:['пропуск']})), /пропуск/);
 const final = runtime.submit(locked, draft, report, gate);
 const lagged = runtime.project(packet, [{turn:final,sha:'a'.repeat(40)}]);

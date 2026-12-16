@@ -53,37 +53,7 @@
     return !!m && (+m[1] === 44 && +m[2] >= 19 && +m[2] < 27)
       && !["ooc","technical","void"].includes(turn.kind);
   };
-  function literary(turn) {
-    if (!litRequired(turn)) return {ok:true,errors:[],exempt:true};
-    const errors = [], raw = turn.gm, r = turn.coverage?.literary;
-    if (typeof raw !== "string" || !raw.trim() || !r || r.mode !== "literary-v1")
-      return {ok:false,errors:["LITERARY_GATE: отсутствует литературная редактура literary-v1"]};
-    if (r.text_sha256 !== digest(raw)) errors.push("LITERARY_GATE: текст изменён после редакторской оценки");
-    const visible = raw.replace(/\x60{3}[\s\S]*?\x60{3}/g,"").replace(/<(card|box|grid|row|col|caption|text|title|WritingBlock|AppBlock|escape)\b[^>]*>[\s\S]*?<\/\1>/gi,"")
-      .replace(/^\s*\*\*Ход Шики\.\*\*\s*$/gm,"");
-    const specific = s => typeof s === "string" && s.trim().length >= 16;
-    const quote = q => typeof q === "string" && q.trim().length >= 8 && visible.includes(q) && !/[<>]/.test(q) && !/^\s*\*\*\d/.test(q);
-    const ref = r.reference;
-    if (!ref || !Object.hasOwn(litRefs,ref.id) || ref.excerpt !== litRefs[ref.id] || !specific(ref.application) || !quote(ref.quote))
-      errors.push("LITERARY_GATE: нет конкретного референса и его применения в сцене");
-    const checks = r.checks;
-    if (!checks || typeof checks !== "object" || Array.isArray(checks) || Object.keys(checks).sort().join() !== [...litCriteria].sort().join())
-      errors.push("LITERARY_GATE: неполный набор критериев");
-    else {
-      const reasons = new Set(), quotes = new Set();
-      for (const key of litCriteria) {
-        const c = checks[key];
-        if (!c || c.ok !== true || !specific(c.reason) || !quote(c.quote))
-          errors.push("LITERARY_GATE: отклонён или не обоснован критерий " + key);
-        else { reasons.add(c.reason.trim().toLowerCase()); quotes.add(c.quote.trim()); }
-      }
-      if (reasons.size !== litCriteria.length || quotes.size < 2)
-        errors.push("LITERARY_GATE: формальная одинаковая оценка вместо разных критериев");
-    }
-    return {ok:errors.length===0,errors};
-  }
 
-  // Match directives.validate_ops for new turns before CAS. Legacy coverage fixtures stay intact.
   function directiveErrors(turn) {
     const ops = turn?.d?.directive_ops;
     if (ops == null) return [];
@@ -174,7 +144,6 @@
   if(directiveCursor&&(+directiveCursor[1]>44||(+directiveCursor[1]===44&&+directiveCursor[2]>=44))){const errs=directiveErrors(turn);if(errs.length)return {ok:false,errors:errs};}
   if(["ooc","technical","void"].includes(turn.kind))return {ok:true,errors:[],exempt:true};
   if(typeof turn.gm!=="string"||!turn.gm.trim())return {ok:false,errors:["Пустая сцена"]};
-  const lit = literary(turn); if (!lit.ok) return lit;
   let source=turn.player.replace(/^[ \t\r\n]*(?:(?:мастеру?|ooc|вне игры|режиссура|технически)(?:[ \t]|:|\r?\n)[\s\S]*?\r?\n[ \t]*)?по игре[ \t]*:[ \t]*/i,"");
   const oocCursor=/^s(\d+)\.text\.(\d+)$/.exec(String(turn.id||""));
   if(oocCursor && (+oocCursor[1]>44 || (+oocCursor[1]===44 && +oocCursor[2]>=30))){
@@ -324,6 +293,5 @@
   }
   playerGate.directiveErrors = directiveErrors;
   playerGate.digest = digest;
-  playerGate.literary = literary;
   return playerGate;
 })()

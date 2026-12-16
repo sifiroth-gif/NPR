@@ -160,8 +160,20 @@ class Turn:
         request = {"player": self.player, "current": memory_current, "cards": data["cards"],
                    "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
         answer = self.models.call("keeper", "recall", prompts.RECALL, request)
-        require("facts" in answer, "Keeper returned no sourced memory")
-        self.memory = agent_memory.validate_rows(answer["facts"], self.sources)
+        facts, invalid = [], []
+        for row in answer.get("facts") or []:
+            try:
+                facts.extend(agent_memory.validate_rows([row], self.sources))
+            except (ValueError, KeyError, TypeError) as error:
+                invalid.append({"entry": row, "validation": str(error)})
+        if invalid or "facts" not in answer:
+            repaired = self.models.call("keeper", "repair_recall", prompts.RECALL +
+                                       "\nИсправь только указанные записи. holder — ID носителя belief. "
+                                       "Если источник не устанавливает носителя, опиши неопределённость "
+                                       "как contradiction со статусом uncertain.",
+                                       {**request, "repair": invalid})
+            facts.extend(agent_memory.validate_rows(repaired.get("facts"), self.sources))
+        self.memory = facts
         # Exact primary texts remain available to both technical agents. The arbiter also
         # gets hidden state, but only the writer's projection leaves this process.
         selected = {i for row in self.memory for i in row["sources"]}

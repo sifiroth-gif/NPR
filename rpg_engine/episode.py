@@ -132,7 +132,7 @@ class Episode:
         if ident not in self.records and session not in self.loaded_sessions:
             self.loaded_sessions.add(session)
             for row in journal(self.state, session):
-                if hot.turn_number(row["id"]) <= hot.turn_number(self.nxt["cursor"]):
+                if ID.fullmatch(row["id"]) and hot.turn_number(row["id"]) <= hot.turn_number(self.nxt["cursor"]):
                     self.records.setdefault(row["id"], row)
         return self.records.get(ident)
 

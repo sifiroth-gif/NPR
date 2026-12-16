@@ -24,11 +24,14 @@ def validate_rows(rows, allowed):
         actors, holder, refs = row["actors"], row["holder"], row["sources"]
         require(isinstance(actors, list) and len(actors) <= 16
                 and all(isinstance(a, str) and ACTOR.fullmatch(a) for a in actors), "Invalid memory actors")
-        require((holder is None or holder in actors) and (row["kind"] != "belief" or holder is not None),
-                "Belief requires its holder")
+        require(holder is None or isinstance(holder, str) and ACTOR.fullmatch(holder),
+                "Memory holder must be a character ID")
+        require(row["kind"] != "belief" or holder is not None, "Belief requires its holder")
         require(isinstance(refs, list) and 1 <= len(refs) <= 12
                 and all(isinstance(ref, str) and ref in allowed for ref in refs), "Unverified memory source")
-        result.append({**row, "actors": list(dict.fromkeys(actors)), "sources": list(dict.fromkeys(refs))})
+        # A stated holder is also a participant, even when the provider left it out of actors.
+        cast = actors if holder is None else [*actors, holder]
+        result.append({**row, "actors": list(dict.fromkeys(cast)), "sources": list(dict.fromkeys(refs))})
     return result
 
 

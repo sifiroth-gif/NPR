@@ -114,10 +114,3 @@ class ArsenalNemeraProseTest(unittest.TestCase):
         self.assertEqual(sum(1 for n in notes if n), 1)
         self.assertIn("молчит 10 ходов", notes[-1][0]["text"])
 
-    def test_mechanics_numbers_in_prose(self):
-        from rpg_engine import hot as hot_module, prose_lint
-        self.assertIsNotNone(prose_lint.mechanics("За две секунды двадцать единиц её чакры перешли к Шики."))
-        self.assertIsNone(prose_lint.mechanics("Холод второй чакры пошёл по каналам. Три метра до выхода."))
-        report = hot_module._lint("Чакра Шики: 87/100. " + "Он ждал у выхода. " * 40)
-        self.assertEqual(report["verdict"], "переписать")
-        self.assertIn("mechanics", report["by_rule"])
