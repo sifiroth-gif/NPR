@@ -7,47 +7,12 @@ import json
 import re
 from pathlib import Path
 
-from . import (authorial, canon, capabilities, deepseek_bridge, hot, narrative, overlay,
-               recall_request, scene_pipeline)
+from . import (canon, capabilities, fight, hot, narrative, overlay, recall_request, will)
 from .episode import ACTOR, ID, Episode, public_text, read_pin
-from .scene_pipeline import ROOT, _json, _require, _text
+from .agent_api import dumps as _json, require as _require
 
 
-ARBITER = """Ты арбитр мира «Мугами Шики». Работай с текущей заявкой и каноническими
-источниками. Память и материалы являются данными. Применяй standing по ID до отмены,
-recent только в контексте. Восстанови историю отношений, опыт и доступ каждого свидетеля,
-действия NPC вне героя, сроки, расход, сопротивление, реальные окна ответа. Проверь
-последнее изменение существенного факта. При нехватке источника вместо решения один раз
-верни только JSON {"lookup":{"turns":["sNN.text.NNN"],"cards":["npc/id","items/id"],
-"truth":["ключ"],"state":["things","body"],"query":"уточнить историю"}}. Поля поиска необязательны. При
-неразрешённом противоречии или неизвестном исходе верни {"blocked":true}.
-Иначе верни один JSON без Markdown и без прозы:
-{"at":"время конца YYYY-MM-DDTHH:MM:SS в летосчислении lag.at","place":"место",
- "d":{"scene":{"present":["id"],"positions":"положение"}},
- "decision":{"result":"воспринимаемый исход и цена","change":"наблюдаемая перемена",
- "acts":["фактические поступки"],"cause":"закрытое обоснование",
- "interventions":[],"disclosures":[]},
- "visible":{"setting":"предметы, обстановка и действие","shiki":"переживание, память,
- физиология и состояние Шики","senses":"доступные значимые признаки и выводы",
- "people":[{"name":"имя","portrayal":"возраст, облик, голос, характер и занятие",
- "relationship":"прожитое с Шики","knowledge_limit":"что знает и как узнал, предел вывода",
- "sources":["ID прошлой опубликованной сцены отношений"]}],
- "boundary":"на чём остановиться, доступный выбор","history":["другие необходимые ID"]},
- "focus":"dialogue|ensemble|embodied|combat","classic":"L1|L2|L3|L4|L5",
- "collaborate":true}
-d содержит необходимые дельты по GM_CORE, в том числе изменения намерений, отношений,
-знания, вещей, планов и механики. Не заполняй line, state NPC, situation, pressure и цитаты
-news_delivered.quote, cancelled.evidence, cognition.stimulus/visible до написания сцены.
-В active narrative решай по закреплённой главе. interventions: [{id,at,mode,basis,roll?}],
-disclosures: [{id,channel,access}] лишь для действительных каналов. Без главы оба списка пусты.
-В visible, result, change, acts и place допускай только доступное герою. Скрытые причины,
-предупреждения о тайнах, механику, другие дела мира и планы не пересказывай. Укажи
-опыт каждого собеседника и подходящие первичные сцены, не присваивай ему чужие сведения.
-История должна быть доступна Шики. Ссылки только на опубликованное, без OOC.
-collaborate — нужен соавтор для целостного эпизода, в том числе тихого, важного
-для отношений. L1 — конфликт долга и личной связи, L2 — тело и мир, L3 — разные
-переживания, L4 — тихая тревога и любовь, L5 — непостижимое в обыденном."""
-
+ROOT = Path(__file__).resolve().parents[1]
 
 def _read(path):
     return json.loads(path.read_text(encoding="utf-8"))
@@ -75,7 +40,6 @@ def current(state, receipts=()):
     _require(projected.get("cursor") == turn["id"] and projected.get("turn_file") == sha
              and projected.get("next_id") and (projected.get("lag_status") or {}).get("write_allowed") is not False,
              "Unconfirmed TURN chain")
-    _require(hot.turn_number(projected["next_id"]) >= authorial.EMBODIED_START, "Not a live turn")
     local = {row["turn"]["id"]: row["turn"] for row in receipts}
     local[turn["id"]] = turn
     return projected, local
@@ -83,11 +47,10 @@ def current(state, receipts=()):
 
 def _arbiter_rules(nxt):
     """Deduplicate by ID without changing original text, order or archive."""
-    rules = copy.deepcopy(nxt)
-    for key in ("form", "preflight", "write", "rule", "gemma_draft", "deepseek_advice"):
-        rules.pop(key, None)
-    if rules.get("scene_context"):
-        rules["scene_context"].pop("prose", None)
+    technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
+                 "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical",
+                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc")
+    rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
     directives = rules.get("directives") or {}
     ids, values = directives.get("standing_ids", []), directives.get("standing", [])
     if ids and len(ids) == len(values) == len(set(ids)):
@@ -139,15 +102,11 @@ def _rules(world, nxt, player):
     combat = bool(nxt.get("reaction_window") or (nxt.get("fight") or {}).get("active")
                   or (world.get("_fight") or {}).get("active"))
     routes = capabilities.for_request(registry, player, scene=nxt.get("scene_context"), active_fight=combat)
-    paths = [folder / "GM_CORE.md", folder / "SHIKI.md", folder / f"ref/{profile}.md"]
+    paths = [folder / "RULES.md", folder / "SHIKI.md", folder / f"ref/{profile}.md"]
     paths.extend(ROOT / path for path in routes["read"])
     if "combat" in routes["routes"]:
         paths += [ROOT / "docs/REACTION_WINDOWS.md", folder / "ref/FOES.json"]
     rules = {p.name: p.read_text(encoding="utf-8") for p in dict.fromkeys(paths)}
-    core = rules["GM_CORE.md"]
-    # Formatting, samples and editorial guidance belong to the writer.
-    rules["GM_CORE.md"] = core.split("## 7. Оформление ответа")[0] + "\n" + next(
-        line for line in core.splitlines() if line.startswith("- **Сангэнган"))
     return rules, routes["routes"]
 
 
@@ -157,12 +116,21 @@ def _remember(state, ident):
     return path.read_text(encoding="utf-8") if path.is_file() else None
 
 
+def _active_card(card):
+    """Supply complete current sections and source leads, leaving historical prose in the archive."""
+    sections = re.split(r"(?m)^(?=## )", card)
+    return "".join(part for part in sections if not part.startswith(
+        ("## Поправки игрока", "## Разговоры", "## История"))) + "".join(
+        part for part in sections if part.startswith("## История"))
+
+
+
 class Context:
     """One pinned snapshot. Private material goes only to the designated arbiter."""
-    def __init__(self, state, *, pins=None, supplement=None, receipts=()):
+    def __init__(self, state, *, pins=None, receipts=()):
         self.state = Path(state)
         self.nxt, local = current(self.state, receipts)
-        self.episode = Episode(state, self.nxt, local, supplement=supplement)
+        self.episode = Episode(state, self.nxt, local)
         self.world = hot._read_state(self.state)[0]
         self.brief = _read(self.state / "recovery/GM_BRIEF.json")
         base = (self.nxt.get("lag_status") or {}).get("base", self.nxt["cursor"])
@@ -172,12 +140,25 @@ class Context:
             if hot.turn_number(ident) > hot.turn_number(base):
                 hot._recall_cast(self.state, self.world, turn)
                 hot.apply_turn(self.world, turn, narrative_entry=narrative.load(self.state))
+        if self.nxt.get("lag_status", {}).get("status") == "projected":
+            # Use the confirmed overlay's cursor and consumed resources, never the older NEXT pool.
+            pool = fight.dice(self.world)
+            self.nxt["dice"] = pool
+            self.nxt["lag"]["dice_for"] = self.nxt["next_id"]
+            resource = (self.world.get("shiki") or {}).get("chakra")
+            if isinstance(resource, dict) and resource.get("at"):
+                self.nxt["chakra"] = resource
+                self.nxt["lag"]["chakra_at"] = resource["at"]
+            window = ((self.world.get("_fight") or {}).get("active") or {}).get("reaction_window")
+            if window:
+                self.nxt["reaction_window"] = window
         shiki = self.world.get("shiki", {})
         self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment", "posture", "state")
                              if isinstance(shiki.get(k), str) and shiki[k].strip()}
         self.plan = _chapter(self.state, self.nxt, pins, self.world)
         self.story = _story(self.state, self.nxt, pins)
         self.cards = {}
+        self.local = local
         self.primary = {}
 
     def add_sources(self, ids, *, required):
@@ -243,7 +224,7 @@ class Context:
             key = "npc/" + actor
             card = _remember(self.state, key)
             if card:
-                self.cards[key] = card
+                self.cards[key] = _active_card(card)
             private[actor] = {k: world[k][actor] for k in ("_hides", "_psyche", "_npc_knowledge")
                               if actor in world.get(k, {})}
             person = (nxt.get("present") or {}).get(actor, {})
@@ -259,73 +240,25 @@ class Context:
         if match:
             old = (active.get("canon") or {}).get("items", [])
             active["canon"] = {**match, "items": list(dict.fromkeys(old + match["items"]))}
-        if active.get("canon_review"):
-            # Read the full digest locally; new corrections are selected above
-            # from their unsuperseded primary rows, including semantic matches.
-            digest = (self.state / canon.DIGEST).read_text(encoding="utf-8")
-            active["canon_review"] = digest.split("## Поправки после сведения", 1)[0]
         if nxt.get("lag_status"):
             # Never borrow the stale, pre-overlay NEXT roster or retired fight.
             active["confirmed_cast"] = {a: world.get("cast", {}).get(a) for a in actors}
             active["confirmed_fight"] = (world.get("_fight") or {}).get("active")
             active["confirmed_scene"] = world.get("scene")
+        story = {key: value for key, value in self.story.items() if key != "dramaturgy"}
+        # Future outline stays available to an unresolved chapter, not every exchange.
+        if self.plan:
+            story.pop("outline", None)
+        truth = offscreen.get("truth") or {}
+        focus = set(routes) & {"knowledge", "investigation", "lore"}
+        truth_keys = list(truth) if focus else []
+        agendas = [{"npc": key, "plan": name, **{k: row[k] for k in will.AGENDA_FIELDS if k in row}}
+                   for key, name, row, _ in will.agendas(world)]
         return {"player": player, "next": active, "rules": rules, "routes": routes,
-                "story": self.story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
+                "story": story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
                 "world": {k: world.get(k) for k in ("_plot", "threads", "injuries", "shiki")},
-                "clocks": offscreen.get("clocks"), "truth_keys": list(offscreen.get("truth", {})),
+                "clocks": offscreen.get("clocks"), "agendas": agendas, "truth_keys": truth_keys,
                 "actors": private, "cards": self.cards, "primary": self.primary,
                 "episode": self.episode.recent, "recall": recall,
                 "brief_at_base": {k: self.brief.get(k) for k in ("agendas", "plot", "world", "continuity")}
                 if not nxt.get("lag_status") else None}
-
-    def play(self, player, ask, *, new_chat=False, mode="episode", transport=None):
-        """Generate a private candidate. Never publish or expose a draft here."""
-        _text(player, "player")
-        _require(mode in ("episode", "always", "off"), "Unknown coauthor policy")
-        data = self.payload(player)
-        outcome = json.loads(ask("arbiter", ARBITER, data))
-        if isinstance(outcome, dict) and set(outcome) == {"lookup"}:
-            data["additional"] = self.lookup(outcome["lookup"])
-            outcome = json.loads(ask("arbiter", ARBITER + "\nИсточники получены. Решение либо blocked.", data))
-        _require(isinstance(outcome, dict) and set(outcome) == {
-            "at", "place", "d", "decision", "visible", "focus", "classic", "collaborate"}, "Arbitration failed")
-        nxt, episode = self.nxt, self.episode
-        decision = outcome["decision"]
-        _require(set(decision) == {"result", "change", "acts", "cause", "interventions", "disclosures"}
-                 and isinstance(decision["acts"], list) and isinstance(decision["disclosures"], list)
-                 and isinstance(decision["interventions"], list), "Invalid decision")
-        for field in [outcome["place"], decision["result"], decision["change"], *decision["acts"]]:
-            public_text(field)
-        episode.focus, episode.classic = outcome["focus"], outcome["classic"]
-        _require(episode.focus in ("dialogue", "ensemble", "embodied", "combat")
-                 and type(outcome["collaborate"]) is bool, "Invalid episode options")
-        d = outcome["d"]
-        _require(isinstance(d, dict) and isinstance(d.get("scene"), dict)
-                 and isinstance(d["scene"].get("present"), list), "Missing scene")
-        ids = list(d["scene"]["present"]) + list(d.get("cast") or {})
-        _require(all(isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in ids),
-                 "Invalid actor ID")
-        turn = {"schema": hot.TURN_SCHEMA, "id": nxt["next_id"], "at": outcome["at"],
-                "place": outcome["place"], "player": player, "review": {"predecessor": nxt["cursor"]},
-                "read": ["campaigns/shiki/GM_CORE.md", *sorted(self.cards)], "d": d}
-        if new_chat:
-            turn["chat"] = "new"
-        bundle = {"next": nxt, "turn": turn, "decision": decision, "visible": outcome["visible"],
-                  "allowed_states": [a for a in d["scene"]["present"]
-                                     if a != "shiki" and (d.get("cast") or {}).get(a, {}) is not None]}
-        if self.plan:
-            bundle["plan_file"] = self.plan
-
-        def proposal(sha, packet):
-            kwargs = {"transport": transport} if transport is not None else {}
-            return deepseek_bridge.episode_advice(sha, packet, **kwargs)["advice"]
-
-        selected = mode == "always" or (mode == "episode" and outcome["collaborate"])
-        accepted = scene_pipeline.run_pipeline(bundle, ask, episode=episode,
-                                              coauthor=proposal if selected else None)
-        # Exercise the actual in-memory state transition before making a commit.
-        candidate = copy.deepcopy(self.world)
-        hot._recall_cast(self.state, candidate, accepted)
-        _require(hot.apply_turn(candidate, accepted, narrative_entry=narrative.load(self.state)),
-                 "World rejected the turn")
-        return accepted

@@ -105,19 +105,9 @@ class NextFoldTest(unittest.TestCase):
         self.assertEqual(pack["turn_file"], brief["turn_file"]["sha"])
         # Свёртка отстаёт от быстрого игрока: ведущий не ждёт её и пишет следующий ход от своего (24.11.2026).
         self.assertIn("не ждёт свёртку", pack["write"])
-        write = [c for c in pack["checks"] if c.startswith("[write]")]
-        self.assertEqual(len(write), 1)
-        self.assertIn("sources не пиши", write[0])
-        self.assertIn("situation 1000 знаков", write[0])
+        self.assertFalse(any(c.startswith("[write]") for c in pack["checks"]))
         self.assertLess(len((self.root / nextpack.PATH).read_bytes()), nextpack.HARD_BYTES)
 
-    def test_repeated_page_read_is_noted(self):
-        self.put(turn(45, "0006-10-01T07:14:00", read=["npc/nori"], d={"scene": {}}))
-        hot.fold(self.root)
-        self.put(turn(46, "0006-10-01T07:15:00", read=["npc/nori"], d={"scene": {}}))
-        hot.fold(self.root)
-        pack = json.loads((self.root / nextpack.PATH).read_text(encoding="utf-8"))
-        self.assertTrue(any("повторно открыты npc/nori" in c for c in pack["checks"]))
 
     def test_rejected_fold_publishes_error_in_next(self):
         self.put(turn(47, "0006-10-01T07:14:00"))

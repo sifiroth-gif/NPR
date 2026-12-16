@@ -7,7 +7,7 @@ import sqlite3
 import sys
 from subprocess import TimeoutExpired
 
-from . import (autonomy, continuity, git_state, hot, preparation, prose_lint, scene_memory, sessions, setting,
+from . import (autonomy, continuity, git_state, hot, preparation, scene_memory, sessions, setting,
                verification, world)
 from .engine import Campaign, limit_value, state
 from .history import recall
@@ -121,8 +121,6 @@ def parser():
     boot = sub.add_parser("hot-bootstrap", help="one-off lossless migration from legacy FAST_SCENE history")
     boot.add_argument("--state-dir", type=Path, required=True)
     boot.add_argument("--seed", type=Path, required=True)
-    lint = sub.add_parser("prose-lint", help="report explained, deferential and therapeutic prose in a scene text")
-    lint.add_argument("file", type=Path)
     queue = sub.add_parser("world-queue", help="review upcoming NPC decisions through a target time")
     queue.add_argument("until")
 
@@ -397,8 +395,6 @@ def run(args):
             return npc_memory.backfill(args.state_dir)
         case "hot-bootstrap":
             return hot.bootstrap(args.state_dir, read_json(args.seed))
-        case "prose-lint":
-            return prose_lint.lint(args.file.read_text(encoding="utf-8"))
         case "world-queue":
             with game.connection() as con:
                 at = state(con)["at"]

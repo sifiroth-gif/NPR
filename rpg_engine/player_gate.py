@@ -200,10 +200,6 @@ def inspect(turn):
     raw = turn.get("gm")
     if not isinstance(raw, str) or not raw.strip():
         return {"ok": False, "errors": ["Пустая сцена"]}
-    from . import literary_gate
-    literary = literary_gate.inspect(turn)
-    if not literary["ok"]:
-        return literary
     source = _game_source(turn["player"])
     ooc_cursor = re.fullmatch(r"s(\d+)\.text\.(\d+)", str(turn.get("id", "")))
     if ooc_cursor and tuple(map(int, ooc_cursor.groups())) >= (44, 30):

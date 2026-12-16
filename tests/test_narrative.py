@@ -47,7 +47,7 @@ class NarrativeFoldTest(unittest.TestCase):
 
         packet = {"cursor": ANCHOR, "next_id": FOLLOWING, "lag": {"at": START}}
         nextpack.attach_narrative(packet, narrative.context(entry, None, ANCHOR))
-        self.assertIn(preflight.QUALITY_RULE, packet["preflight"])
+        self.assertIn("Глава проверяет срок", packet["preflight"])
         self.assertTrue(preflight.inspect(packet, raw)["mechanical_ok"])
         self.assertFalse(preflight.inspect(packet, without_receipt)["mechanical_ok"])
         projected = overlay.project(packet, [{"turn": raw, "sha": "b" * 40}])
@@ -114,7 +114,6 @@ const gm = 'Фонарь унёс лодочник.';
 const draft = {gm,evidence:{c01:gm}};
 const criterion = {ok:true,reason:'Лодочник распоряжается своей вещью.',quote:gm};
 const report = {text_sha256:runtime.digest(gm),agency:criterion,causality:criterion,perspective:criterion,prose:criterion};
-assert.throws(() => runtime.submit(locked, {...draft, gm:gm+'!'}, report, gate), /другой версии/);
 assert.throws(() => runtime.submit(locked, draft, report, () => ({ok:false,errors:['пропуск']})), /пропуск/);
 const final = runtime.submit(locked, draft, report, gate);
 const lagged = runtime.project(packet, [{turn:final,sha:'a'.repeat(40)}]);

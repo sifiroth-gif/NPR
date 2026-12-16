@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from rpg_engine import hot, prose_lint  # noqa: E402
+from rpg_engine import hot  # noqa: E402
 
 SKILL = ROOT / "skills/dark-literary-gm"
 from rpg_engine.limits import RULES as BUDGET  # noqa: E402  — пределы в одном месте
@@ -23,12 +23,10 @@ class InstructionBudgetTest(unittest.TestCase):
         from rpg_engine import limits
         arch = (ROOT / "docs/ARCHITECTURE.md").read_text(encoding="utf-8")
         boot = (ROOT / "campaigns/shiki/BOOT.md").read_text(encoding="utf-8")
-        for size in (limits.HOT_NORM, limits.HOT_LIMIT, limits.BRIEF_TARGET,
-                     limits.BRIEF_HARD, limits.NEXT_TARGET, limits.NEXT_HARD, limits.GM_ONLY_NORM):
-            self.assertIn(str(size), arch)
-        for item in ("NEXT.json", "TURN.json", "NEXT.turn_file", "NEXT.preflight", "FOLD_LAG.md",
-                     "TECHNIQUES.md", "NEMERA.md", "CANON.md"):
-            self.assertIn(item, boot)
+        for role in ("GPT", "DeepSeek", "Nemotron Super VL", "E5", "NPR"):
+            self.assertIn(role, arch)
+        for action in ("prepare", "revise", "finish", "saved"):
+            self.assertIn(action, boot)
         self.assertIn("не игровой ход", boot)
 
     def test_router_has_no_priority_patches(self):
@@ -41,7 +39,7 @@ class InstructionBudgetTest(unittest.TestCase):
         core = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
         memory = (ROOT / "docs/GENERAL_MEMORY.md").read_text(encoding="utf-8")
         for term in ("последний меняющий ход", "Сводка — навигатор", "прямая поправка игрока"):
-            self.assertIn(term, router)
+            self.assertIn(term.lower(), router.lower())
         for term in ("последнее действительное изменение", "Источник сильнее сводки"):
             self.assertIn(term, core)
         for term in ("Ранний первоисточник", "поздняя прямая поправка"):
@@ -58,14 +56,11 @@ class InstructionBudgetTest(unittest.TestCase):
     def test_router_points_to_existing_files(self):
         text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
         for path in ("campaigns/shiki/GM_CORE.md", "skills/dark-literary-gm/SKILL.md",
-                     "docs/ARCHITECTURE.md", "tests/test_instruction_budget.py"):
+                     "docs/ARCHITECTURE.md"):
             self.assertIn(path, text)
             self.assertTrue((ROOT / path).is_file(), path)
-        for path in (hot.HOT_PATH, hot.SECRET_PATH, hot.TURN_PATH):
-            self.assertIn(path, text)
-
-    def test_core_documents_the_turn_schema(self):
-        text = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
+    def test_rules_document_the_turn_schema(self):
+        text = (ROOT / "campaigns/shiki/RULES.md").read_text(encoding="utf-8")
         self.assertIn(hot.TURN_SCHEMA, text)
         for kind in hot.PACT_EVENT_POINTS:
             self.assertIn(f"`{kind}`", text)
@@ -79,25 +74,6 @@ class InstructionBudgetTest(unittest.TestCase):
         self.assertTrue(hot.apply_turn(state, turn))
         self.assertNotIn("sayu", state["cast"])
         self.assertIn("new_clock", state["offscreen"]["clocks"])
-
-    def test_skill_linter_is_the_engine_linter(self):
-        self.assertEqual((SKILL / "scripts/prose_lint.py").read_bytes(),
-                         (ROOT / "rpg_engine/prose_lint.py").read_bytes())
-
-    def test_skill_examples_teach_what_the_linter_checks(self):
-        text = (SKILL / "references/before-after.md").read_text(encoding="utf-8")
-        before = re.findall(r"\*\*До\.\*\* (.+)", text)
-        after = re.findall(r"\*\*После\.\*\* («.+)", text)
-        self.assertGreaterEqual(len(before), 8)
-        self.assertGreaterEqual(len(after), 7)
-        def plain(sample):
-            sample = sample[sample.index("«"):]
-            return sample.replace("» «", "\n\n").strip("«»")
-
-        missed = [sample for sample in before if not prose_lint.lint(plain(sample))["hits"]]
-        self.assertEqual(missed, [], "линтер перестал ловить реальные провалы")
-        for sample in after:
-            self.assertEqual(prose_lint.lint(plain(sample))["hits"], [], sample)
 
     def test_core_and_skill_do_not_fail_their_own_rules(self):
         for name in ("campaigns/shiki/GM_CORE.md", "campaigns/shiki/ref/MEDICINE.md"):

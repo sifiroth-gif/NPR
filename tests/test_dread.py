@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from rpg_engine import dread, prose_lint
+from rpg_engine import dread
 
 
 def fresh():
@@ -81,32 +81,6 @@ class ObligationTest(unittest.TestCase):
         for n in range(5):
             dread.after_turn(h, {"id": f"t{n}", "gm": "Ночь."}, {}, {})
         self.assertNotIn("due", h["_horror"])
-
-
-class MotifTest(unittest.TestCase):
-    def test_look_substitution_and_stock_reactions(self):
-        text = ("Взгляд офицера задержался на чёрном капюшоне. Под пелериной угадывались корневидные линии. "
-                "Шики стоял у стола, тёмные сосуды проступали на запястье.\n\n"
-                "Охранник сглотнул. Он замер, плечи напряглись, пальцы задрожали.")
-        found = prose_lint.motifs(text)
-        self.assertEqual(len(found["look"]), 3)
-        self.assertTrue(found["look"][0].startswith("взгляд-по-облику"))
-        self.assertGreaterEqual(len(found["soma"]), 3)
-        report = prose_lint.lint(text)
-        self.assertIn("look", report["by_rule"])
-        self.assertIn("soma", report["by_rule"])
-
-    def test_medical_and_scene_words_are_not_look(self):
-        text = ("Диагностическая чакра Шики вошла через предплечье Кагэ, распространяясь по сосудистым сплетениям. "
-                "На мокром камне остался короткий серебристый росчерк. Нори ждала у ворот.")
-        self.assertEqual(prose_lint.motifs(text)["look"], [])
-
-    def test_worn_motifs_across_turns(self):
-        h = fresh()
-        dread.after_turn(h, {"id": "t1", "gm": "Взгляд скользнул к капюшону."}, {}, {})
-        dread.after_turn(h, {"id": "t2", "gm": "Чёрный капюшон качнулся."}, {}, {})
-        self.assertIn("взгляд-по-облику", " ".join(m for x in h["_horror"]["motifs"] for m in x["look"]))
-        self.assertIn("капюшон", h["_horror"]["worn"])
 
 
 if __name__ == "__main__":

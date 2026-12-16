@@ -102,15 +102,12 @@ EMBODIED_FORM = (
 )
 
 def rule_for(ident):
-    from . import literary_gate
     if _pair(ident) >= EMBODIED_START:
         return EMBODIED_RULE
     if _pair(ident) >= PACING_START:
         return SHARED_RULE
     if _pair(ident) >= FREE_PROSE_START:
         return FREE_PROSE_RULE
-    if _pair(ident) >= literary_gate.CUTOVER:
-        return PSYCHOPHYSIOLOGY_RULE + " " + literary_gate.RULE
     if _pair(ident) >= PSYCHOPHYSIOLOGY_START:
         return PSYCHOPHYSIOLOGY_RULE
     if _pair(ident) >= LITERARY_START:

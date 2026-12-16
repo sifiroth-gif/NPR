@@ -1,0 +1,19 @@
+"""Validate the shape and binding of an arbiter's semantic player-agency review."""
+from .agent_api import require, sha_text
+from .player_gate import units
+
+PROTOCOL = "npr-agents/1"
+DISPOSITIONS = {"spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"}
+
+
+def validate(turn):
+    review = turn.get("review") or {}
+    record = review.get("agency")
+    require(isinstance(record, dict) and set(record) == {"units", "player_sha", "scene_sha"},
+            "Missing player-agency review")
+    require(record["player_sha"] == sha_text(turn["player"])
+            and record["scene_sha"] == sha_text(turn["gm"]), "Review belongs to other text")
+    dispositions = record["units"]
+    require(isinstance(dispositions, list) and len(dispositions) == len(units(turn["player"]))
+            and all(isinstance(row, str) and row in DISPOSITIONS for row in dispositions),
+            "Review did not account for each player declaration")

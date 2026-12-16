@@ -12,121 +12,26 @@ import math
 import re
 from pathlib import Path
 
-from . import authorial, cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard, narrative, player_gate
-
-# Player's binding instruction s17.text.110; do not retroactively judge old turns.
-DESCRIPTION_FROM = (17, 111)
-DESCRIPTION_180_FROM = (17, 114)
-SENSORY_PRIORITY_FROM = (19, 64)
-DESCRIPTION_RULE = (
-    "Описания: каждый игровой ход, даже диалог — предметная среда, доступная Шики "
-    "сенсорика, конкретное действие, видимые реакции NPC. Минимум 3 абзаца "
-    "повествования по ≥8 слов, всего ≥180 слов вне реплик и шапок; нижний порог, не цель. "
-    "Сангэнган: при людях приоритет их наблюдаемым физиологии, мимике, микродвижениям, "
-    "изменениям чакры и поступкам; предметы — по значимости, без утраты важных сенсорных данных. "
-    "Внешность и её изменения — по действующему SHIKI.md и последнему меняющему ходу; реакция по контексту. "
-    "Не набивай объём повторами или чужими мыслями. Если не выполнено, допиши весь "
-    "черновик до публикации даже первой строки. OOC/технические записи исключены."
-)
-
-
-def description_errors(turn):
-    """Structural floor only: meaningful detail still requires GM judgement."""
-    if turn.get("kind") in ("ooc", "technical", "void"):
-        return []
-    if turn.get("narrative") is not None:
-        try:
-            narrative.validate(turn)
-        except ValueError as exc:
-            return [str(exc)]
-        return []
-    if authorial.enabled(turn["id"]) or hot.turn_number(turn["id"]) < DESCRIPTION_FROM:
-        return []
-    text = turn.get("gm", "")
-    text = re.sub(r"<(?:box|svg|caption|text)\b[^>]*>.*?</(?:box|svg|caption|text)>", "", text, flags=re.S)
-    text = re.sub(r"\x60\x60\x60.*?\x60\x60\x60", "", text, flags=re.S)
-    lengths = []
-    for block in re.split(r"\n\s*\n", text):
-        lines = []
-        for raw in block.splitlines():
-            line = raw.strip()
-            if not line or line.startswith(("#", "**", "—", "–", "-", ">", "[", "<", "***")):
-                continue
-            lines.append(line)
-        words = re.findall(r"[А-Яа-яЁёA-Za-z]+(?:-[А-Яа-яЁёA-Za-z]+)*", " ".join(lines))
-        if len(words) >= 8:
-            lengths.append(len(words))
-    minimum = 180 if hot.turn_number(turn["id"]) >= DESCRIPTION_180_FROM else 60
-    if len(lengths) < 3 or sum(lengths) < minimum:
-        return [f"Описания: только {len(lengths)} содержательных абзацев, {sum(lengths)} слов; "
-                f"нужно ≥3 абзацев по ≥8 слов и ≥{minimum} слов повествования. Допиши сцену до публикации."]
-    return []
-
-
-# Conservative lexical review: flags omissions, not semantic proof or a word quota.
-# Accept diverse physical and behavioural evidence; no mandatory repeated motifs.
-REACTION_CUE = re.compile(
-    r"\b(?:взгляд\w*|зрач\w*|ве[кч]\w*|морг\w*|бров\w*|губ\w*|лиц[оаеу]\w*|мимик\w*|"
-    r"дыхани\w*|вдох\w*|выдох\w*|пульс\w*|сердц\w*|мышц\w*|напряг\w*|расслаб\w*|"
-    r"дрог\w*|замер\w*|отступ\w*|отшат\w*|отверн\w*|наклони\w*|улыб\w*|"
-    r"прерва\w*|замолч\w*|поклони\w*|сжал\w*|разжал\w*|опустил\w*|приподня\w*|"
-    r"пальц\w*|кист[ьи]\w*|плеч\w*|голос\w*|интонац\w*|чакр\w*|"
-    r"отложил\w*|придвин\w*|встал\w*|сел\w*|подош\w*|помедл\w*|"
-    r"пауза\w*|сглот\w*|побледн\w*|покрасн\w*|отд[её]рн\w*)\b", re.I
-)
-
-
-def sensory_review_notes(turn, present=None):
-    """Diagnostic prompts, not automatic claims about intent, quality or anatomy."""
-    if turn.get("kind") in ("ooc", "technical", "void"):
-        return []
-    if authorial.enabled(turn["id"]) or hot.turn_number(turn["id"]) < SENSORY_PRIORITY_FROM:
-        return []
-    scene = (turn.get("d") or {}).get("scene") or {}
-    actors = scene.get("present")
-    if actors is None:
-        actors = present or ()
-    if not (set(actors) - {"shiki", "nemera"}):
-        return []
-    gm = turn.get("gm", "")
-    prose = "\n".join(line for line in gm.splitlines()
-                      if line.strip() and not line.lstrip().startswith(
-                          ("#", "**", "—", "–", "-", ">", "<", "[")))
-    notes = []
-    if not REACTION_CUE.search(prose):
-        notes.append("Описания/Сангэнган: при людях не найден явный наблюдаемый "
-                     "человеческий сигнал в повествовании; проверь реакции, "
-                     "физиологию, микродвижения, чакру и поступки вместо перечня предметов.")
-    return notes
-
+from . import agency, authorial, cognition, continuity_guard, fight, hot, overlay, memory_guard, narrative, player_gate
 
 CHECKLIST = (
-    "Заявка: речь и решения игрока; авторские мысли, эмоции, быт и телесные реакции; причинные прерывания и исход. OOC отдельно. PLAYER_GATE semantic-v1 (docs/PLAYER_GATE.md): полный TURN, coverage.units, проверка и CAS до gm.",
-    "Источник: current_facts/последний переход важнее старого look/who. Не возвращай утраченное; проверяй отрицательные факты и оформляй новый переход.",
-    "Перспектива: доступ Шики и канал NPC; никаких скрытых мыслей/GM_ONLY.",
-    "Цена: время, ресурс, кости, техника, функция и остаточный дефицит; в бою сохрани окно реакции до попадания, NEXT.reaction_window → ответ/спасбросок (COMBAT.md).",
-    "Мир: независимое действие NPC, срок и доступная весть. Повседневность — полноценная сцена, "
-    "даже без нового выбора или перемены сюжета. Монтаж и скачок времени только по явной заявке игрока.",
-    "Дельта: только случившееся, точные ID, место/состав, цена; барьер → CAS → дословная сцена.",
-    DESCRIPTION_RULE,
+    "Воля игрока и дословный ввод связаны с утверждённой сценой.",
+    "Установленные изменяемые факты проверяются по последнему источнику.",
+    "Знание персонажа требует доступного канала.",
+    "Кости, ресурс, состояние и открытое окно реакции принадлежат текущему ходу.",
+    "Мир разрешает наступившие сроки и независимые дела.",
+    "В дельту входят только действительные изменения.",
+    "Запись связывается с предыдущим ходом через CAS.",
 )
-RULE = "До публикации: " + " ".join(CHECKLIST)
-QUALITY_RULE = (
-    "Narrative Engine: арбитр разрешает сроки и существенные исходы. Писатель получает только видимую "
-    "ситуацию, предыдущую сцену, людей, их голоса и границы заявки; пишет цельную прозу. Хранитель "
-    "извлекает дельту, lock, проверяет всю сцену, волю, причинность и перспективу. Для этой главы количественный "
-    "порог из s17.text.114 заменён содержательной редактурой. Допуск и одна CAS-запись по docs/NARRATIVE_ENGINE.md."
-)
-NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], QUALITY_RULE)
-NARRATIVE_RULE = "До публикации: " + " ".join(NARRATIVE_CHECKLIST)
-ADAPTIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE)
-ADAPTIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_CHECKLIST)
-ADAPTIVE_NARRATIVE_CHECKLIST = (*CHECKLIST[:-1], authorial.RULE, QUALITY_RULE.replace("Для этой главы", "Для новых сцен"))
-ADAPTIVE_NARRATIVE_RULE = "До публикации: " + " ".join(ADAPTIVE_NARRATIVE_CHECKLIST)
-LIVE_CHECKLIST = (*CHECKLIST[:4], "Мир: независимые действия NPC, сроки и доступные вести.", CHECKLIST[5])
-LIVE_NARRATIVE_CHECKLIST = (*LIVE_CHECKLIST, "Narrative Engine: lock, свидетельства, PLAYER_GATE и CAS; художественная квитанция не нужна.")
-LIVE_RULE = "До публикации: " + " ".join(LIVE_CHECKLIST)
-LIVE_NARRATIVE_RULE = "До публикации: " + " ".join(LIVE_NARRATIVE_CHECKLIST)
+LIVE_CHECKLIST = CHECKLIST
+LIVE_NARRATIVE_CHECKLIST = (*CHECKLIST, "Глава проверяет срок, событие и канал свидетельства.")
+NARRATIVE_CHECKLIST = LIVE_NARRATIVE_CHECKLIST
+ADAPTIVE_CHECKLIST = CHECKLIST
+ADAPTIVE_NARRATIVE_CHECKLIST = NARRATIVE_CHECKLIST
+RULE = LIVE_RULE = " ".join(CHECKLIST)
+NARRATIVE_RULE = LIVE_NARRATIVE_RULE = " ".join(NARRATIVE_CHECKLIST)
+ADAPTIVE_RULE = RULE + " " + authorial.RULE
+ADAPTIVE_NARRATIVE_RULE = NARRATIVE_RULE + " " + authorial.RULE
 LABEL = re.compile(r"^\*\*Мугами Шики:\*\*\s*[—–]\s*(.*)$", re.I | re.M)
 
 
@@ -157,22 +62,26 @@ def _cost(packet, turn, errors, cues):
         total += raw * fight.TECHNIQUE_COST_SCALE
     if not total and "set" not in patch:
         return None
+    # Combat state publishes the current maximum; older packets used the default.
+    source = packet.get("chakra") or {}
+    maximum = source.get("max") or fight.MAX_CHAKRA
     if "set" in patch:
-        if not _number(patch["set"]) or not 0 <= patch["set"] <= fight.MAX_CHAKRA:
+        if not _number(patch["set"]) or not 0 <= patch["set"] <= maximum:
             errors.append("Установка чакры вне диапазона.")
             return None
         if not str(patch.get("why") or "").strip():
             errors.append("Установка чакры без источника/причины.")
         cues.append("Проверь основание d.chakra.set; это не способ обойти расход.")
-    source = packet.get("chakra") or {}
     stamp = (packet.get("lag") or {}).get("chakra_at")
     if not _number(source.get("value")) or not stamp:
         cues.append("Нет проверенного исходного запаса; не утверждай полную силу.")
         return {"spend": total, "available": None}
-    ledger = {"shiki": {"chakra": {"value": source["value"], "at": stamp,
-                                 **({"locked_until": source["locked_until"]} if source.get("locked_until") else {})}}}
-    fight._regen(ledger, turn["at"])
-    available = patch.get("set", ledger["shiki"]["chakra"]["value"])
+    current, start = hot.parse_at(turn["at"]), hot.parse_at(stamp)
+    if source.get("locked_until"):
+        start = max(start, hot.parse_at(source["locked_until"]))
+    elapsed_hours = max(0, (current - start).total_seconds() / 3600)
+    per_hour = source.get("regen_per_hour", fight.REGEN_PER_HOUR)
+    available = patch.get("set", min(maximum, source["value"] + elapsed_hours * per_hour))
     if total > available + 0.01:
         cues.append("Расход выше запаса: проверь срыв/ослабление, внешний источник и потерю сознания; полная сила не гарантирована.")
     if total > 0 and total >= available and not patch.get("collapse"):
@@ -277,9 +186,7 @@ def inspect(packet, turn, *, receipts=(), used=()):
             narrative.advance(chapter["progress"], turn, packet.get("cursor"), start, chapter)
         except ValueError as exc:
             errors.append(str(exc))
-    errors.extend(description_errors(turn))
-    if not chapter:
-        cues.extend(sensory_review_notes(turn, packet.get("present")))
+    live_agent = isinstance(review, dict) and review.get("agent_protocol") == agency.PROTOCOL
     errors.extend(cognition.inspect(packet, turn))
     # A chat uses the same accepted facts already in NEXT; no extra connector call.
     views = {actor: person["current_facts"]
@@ -294,18 +201,11 @@ def inspect(packet, turn, *, receipts=(), used=()):
     cues.extend(memory_guard.transition_cues(turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
-    if not player_gate.required(turn) and speech and speech not in lines:
+    if not live_agent and not player_gate.required(turn) and speech and speech not in lines:
         cues.append("Сверь литературно отредактированную речь Шики с заявкой: смысл, намерение, интонация и атрибуция; дословность не требуется.")
     actions = re.findall(r"#([^#]+)#", turn["player"])
-    if actions:
+    if actions and not live_agent:
         cues.append("Сверь все %d намерений: исполнение, попытка или причинное прерывание; не добавляй реплик и осознанных решений." % len(actions))
-    for hit in (prose_lint.speakers(gm), prose_lint.mechanics(gm)):
-        if hit:
-            errors.append(hit["quote"])
-    names = [str(row.get("name") or key) for key, row in (d.get("cast") or {}).items() if isinstance(row, dict)]
-    for key, row in (packet.get("present") or {}).items():
-        if isinstance(row, dict):
-            names.append(str(row.get("name") or key))
     prior_present = set(packet.get("present") or {})
     after_present = set((d.get("scene") or {}).get("present") or [])
     local_present = prior_present | after_present | {"shiki", "nemera"}
@@ -322,9 +222,6 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if packet.get("news_id") in (d.get("must_done") or []) and not any(
             ev.get("id") == packet["news_id"] for ev in d.get("news_delivered") or []):
         errors.append("Весть нельзя закрыть только must_done: требуется news_delivered.")
-    interior = prose_lint.interior(gm, names)
-    if interior:
-        cues.append(interior["quote"])
     cap = packet.get("capabilities") or {}
     abilities = {row["id"]: row for field in ("items", "catalog")
                  for row in cap.get(field, [])}
@@ -361,11 +258,11 @@ def postcheck(turn):
     """Already published: report only, never reject a semantic discrepancy."""
     if turn.get("kind") in ("ooc", "technical", "void"):
         return []
+    if (turn.get("review") or {}).get("agent_protocol") == agency.PROTOCOL:
+        return []
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))
-    errors = description_errors(turn) + memory_guard.transition_cues(turn)
-    if not turn.get("narrative"):
-        errors.extend(sensory_review_notes(turn))
+    errors = memory_guard.transition_cues(turn)
     if not player_gate.required(turn) and speech and len(speech.split()) >= 4 and not lines:
         errors.append("Предпроверка: речь Шики не найдена под его подписью; сверить исходный текст.")
     return errors

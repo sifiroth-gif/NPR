@@ -267,15 +267,6 @@ class HotFoldTest(unittest.TestCase):
             with self.assertRaises(hot.TurnError):
                 hot.validate_turn(broken)
 
-    def test_lint_report_reaches_hot(self):
-        state = base()
-        hot.apply_turn(state, turn(45, "0006-10-01T07:14:00", gm=(
-            "— Без вашего согласия никто не войдёт. Я пришла не спорить.\n\n"
-            "Это не прозвучало упрёком. Кровь не вернулась чудесным образом.")))
-        recent = state["lint"]["recent"][-1]
-        self.assertEqual(recent["id"], "s04.text.045")
-        self.assertEqual(recent["verdict"], "переписать")
-        self.assertGreaterEqual(state["lint"]["session_totals"]["deference"], 2)
 
     def test_verified_scene_requires_fresh_positions_on_next_played_turn(self):
         state = base()
