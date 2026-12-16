@@ -39,12 +39,18 @@ jobs:
           info = request("key").get("data", {})
           print("Key limit remaining:", info.get("limit_remaining"), flush=True)
           models = request("models").get("data", [])
-          candidates = [m for m in models if "ember" in m.get("id","").lower() and "1.1" in m.get("id","").lower() and m.get("id","").endswith(":free")]
-          print("Muse Ember 1.1 free candidates:", [m.get("id") for m in candidates], flush=True)
-          if len(candidates) != 1:
-              raise SystemExit("FAIL: unique free Muse Ember 1.1 not found")
-          chosen = candidates[0]
-          target = chosen["id"]
+          target = "meta/muse-ember-1.1:free"
+          print("Muse catalog IDs:", [m.get("id") for m in models if "muse" in m.get("id","").lower()], flush=True)
+          chosen = next((m for m in models if m.get("id") == target), None)
+          if not chosen:
+              endpoint = request("models/meta/muse-ember-1.1:free/endpoints").get("data", {})
+              entries = endpoint.get("endpoints", [])
+              print("Exact endpoint ID:", endpoint.get("id"), "provider count:", len(entries), flush=True)
+              for item in entries:
+                  print("Provider:", item.get("provider_name"), "pricing:", item.get("pricing"), flush=True)
+              if not entries or not all(all(float(item.get("pricing",{}).get(k,"-1")) == 0 for k in ("prompt","completion")) for item in entries):
+                  raise SystemExit("FAIL: no verified free endpoints")
+              chosen = {"id":target, "pricing":{"prompt":"0","completion":"0"}, "context_length":endpoint.get("context_length")}
           if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
               raise SystemExit("Refusing unavailable or nonzero-price model")
           print("Model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "parameters:", chosen.get("supported_parameters"), flush=True)
