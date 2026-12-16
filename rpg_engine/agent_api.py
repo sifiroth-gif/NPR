@@ -68,7 +68,7 @@ REVIEW_SCHEMA = _object({
     "patch": _array(_object({"field": {"type": "string", "enum": list(REVIEW_FIELDS)},
                              "value_json": _STRING})),
     "memory": _array(_object({
-        "index": {"type": "integer"}, "decision": {"type": "string", "enum": ["keep", "omit", "clarify"]},
+        "index": {"type": "integer"}, "decision": {"type": "string", "enum": ["omit", "clarify"]},
         "kind": {"type": "string", "enum": ["", *MEMORY_KINDS]},
         "status": {"type": "string", "enum": ["", *MEMORY_STATES]},
         "text": _STRING,

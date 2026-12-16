@@ -15,20 +15,22 @@ FIELDS = {"kind", "status", "text", "actors", "holder", "sources"}
 
 def reviewed(rows, decisions):
     """The technical reviewer can discard or clarify a candidate, keeping its provenance."""
-    require(isinstance(decisions, list) and len(decisions) == len(rows), "Review every memory candidate")
-    result = []
-    for index, (fact, decision) in enumerate(zip(rows, decisions)):
-        require(isinstance(decision, dict) and type(decision.get("index")) is int
-                and decision["index"] == index, "Memory review must preserve candidate order")
+    require(isinstance(decisions, list), "Invalid memory review")
+    reviewed_rows = list(rows)
+    checked = set()
+    for decision in decisions:
+        require(isinstance(decision, dict) and type(decision.get("index")) is int,
+                "Missing candidate index")
+        index = decision["index"]
+        require(0 <= index < len(rows) and index not in checked, "Invalid memory candidate index")
+        checked.add(index)
         verdict = decision.get("decision")
         if verdict == "omit":
-            continue
-        if verdict == "clarify":
-            fact = {**fact, **{key: decision[key] for key in ("kind", "status", "text")}}
+            reviewed_rows[index] = None
         else:
-            require(verdict == "keep", "Unknown memory decision")
-        result.append(fact)
-    return result
+            require(verdict == "clarify", "Unknown memory decision")
+            reviewed_rows[index] = {**rows[index], **{key: decision[key] for key in ("kind", "status", "text")}}
+    return [row for row in reviewed_rows if row is not None]
 
 
 def validate_rows(rows, allowed):

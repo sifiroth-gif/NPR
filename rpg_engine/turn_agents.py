@@ -319,12 +319,13 @@ class Turn:
                 **payload, "error": str(error)[:350], "prior_answer": extracted})
             extracted = self._normalize_extraction(turn, extracted)
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
-        review_data = {**payload, "units": player_gate.units(self.player),
+        review_data = {"memory_candidates": [{"index": index, **row}
+                       for index, row in enumerate(extracted["facts"])],
+                       **payload, "units": player_gate.units(self.player),
                        "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
                                      "chapter": self.locked["receipt"]},
                        "rules": self.data["rules"], "world": self.data["world"],
                        "editable_fields": REVIEW_FIELDS,
-                       "memory_candidates": extracted["facts"],
                        "established": {key: self.data["next"][key] for key in
                                        ("canon", "fences", "scene_facts") if key in self.data["next"]},
                        "available_evidence": dst}
