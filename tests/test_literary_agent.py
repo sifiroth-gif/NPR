@@ -50,3 +50,45 @@ class LiteraryAgent(unittest.TestCase):
             packet["turn_sha"] = "0" * 40
             with self.assertRaises(ValueError):
                 writer.author_input(root, packet)
+
+    def test_complete_episode_crosses_places_and_old_byte_budget(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            nxt = fixture(root)
+            first, previous = "s46.text.071", "s46.text.072"
+            large = GM.replace("Шики кивнул.", "А" * 55000)
+            archive(root, first, large)
+            archive(root, previous, GM)
+            rows = [{"id": first, "gm": large, "place": "Earlier place"},
+                    {"id": previous, "gm": GM, "place": "Another place"}]
+            (root / "archive/session-046-turns.jsonl").write_text(
+                "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows),
+                encoding="utf-8")
+            packet = self.packet(nxt)
+            packet["episode_start"] = first
+            context = writer.author_input(root, packet)
+            self.assertEqual(list(context["visible"]["episode"]), [first, previous])
+            self.assertEqual(context["visible"]["episode"][first], large)
+            self.assertGreater(len(large.encode()), 96000)
+            packet["episode_start"] = previous
+            self.assertEqual(list(writer.author_input(root, packet)["visible"]["episode"]),
+                             [previous])
+
+    def test_adaptive_generation_parameters_without_api(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            packet = self.packet(fixture(Path(tmp)))
+            context = {"prose": "large context " * 60000}
+            for mode, budget, thinking in (("standard", 8192, "disabled"),
+                                           ("extended", 16384, "disabled"),
+                                           ("reflective", 65536, "enabled")):
+                packet["writing_mode"] = mode
+                payload = writer.model_payload(packet, context)
+                self.assertEqual(payload["max_tokens"], budget)
+                self.assertEqual(payload["thinking"]["type"], thinking)
+                self.assertEqual(json.loads(payload["messages"][1]["content"]), context)
+                self.assertNotIn("writing_mode", payload["messages"][1]["content"])
+            packet["max_output_tokens"] = 100000
+            self.assertEqual(writer.model_payload(packet, context)["max_tokens"], 100000)
+            packet["max_output_tokens"] = writer.MODEL_MAX_OUTPUT_TOKENS + 1
+            with self.assertRaises(ValueError):
+                writer.model_payload(packet, context)

@@ -12,7 +12,8 @@ from .scene_pipeline import _require, _text
 
 ID = re.compile(r"s\d{2,}\.text\.\d{3,4}\b")
 ACTOR = re.compile(r"[A-Za-z0-9_-]+")
-# Whole turns only. Older scenes can be selected explicitly even outside this window.
+# Compact navigation for legacy host/NEXT only. The literary agent requests
+# complete=True, without this display budget or a location boundary.
 RECENT_BYTES = 96000
 
 
@@ -51,11 +52,12 @@ def journal(state, number):
                 yield json.loads(line)
 
 
-def _records(state, cursor, local):
+def _records(state, cursor, local, start=None):
     """Latest revision wins. OOC advances the cursor, never replaces the last scene."""
     session, _ = hot.turn_number(cursor)
     records = {}
-    for number in (session - 1, session):
+    first = min(session - 1, hot.turn_number(start)[0]) if start else session - 1
+    for number in range(max(0, first), session + 1):
         for item in journal(state, number):
             if ID.fullmatch(item["id"]) and hot.turn_number(item["id"]) <= hot.turn_number(cursor):
                 records[item["id"]] = item
@@ -73,36 +75,58 @@ def public_text(value):
 
 
 class Episode:
-    def __init__(self, state, nxt, local, supplement=None):
+    def __init__(self, state, nxt, local, supplement=None, *,
+                 complete=False, episode_start=None):
         self.state, self.nxt = Path(state), nxt
         self.local, self.supplement = local, supplement
         self.focus = self.classic = None
         self.body = {}
-        self.records = _records(self.state, nxt["cursor"], local)
+        cursor = nxt["cursor"]
+        if episode_start is not None:
+            _require(complete and isinstance(episode_start, str)
+                     and ID.fullmatch(episode_start)
+                     and hot.turn_number(episode_start) <= hot.turn_number(cursor),
+                     "Invalid episode start")
+        self.records = _records(self.state, cursor, local, episode_start)
+        floor = None
+        if complete:
+            if episode_start:
+                floor = hot.turn_number(episode_start)
+            else:
+                # Compatibility fallback: all accepted scenes of the current
+                # session, or the preceding session if it has no published scene.
+                sessions = [hot.turn_number(i)[0] for i, row in self.records.items()
+                            if row.get("kind") not in ("ooc", "technical", "void")
+                            and authorial.published_scene(row.get("gm"))]
+                floor = (max(sessions, default=hot.turn_number(cursor)[0]), 0)
         self.recent = {}
         self.sources = {}
         total = 0
         place = None
         for ident in sorted(self.records, key=hot.turn_number, reverse=True):
+            if floor is not None and hot.turn_number(ident) < floor:
+                break
             row = self.records[ident]
             if row.get("kind") in ("ooc", "technical", "void") or not row.get("gm"):
                 continue
-            if place is not None and row.get("place") != place:
+            if not complete and place is not None and row.get("place") != place:
                 break
             # Older journals can contain technical entries without a kind.
             if ident not in local and not authorial.published_scene(row["gm"]):
                 continue
-            if self.recent and total + len(row["gm"].encode()) > RECENT_BYTES:
+            if not complete and self.recent and total + len(row["gm"].encode()) > RECENT_BYTES:
                 break
             gm = self.scene(ident)
             size = len(gm.encode())
-            if self.recent and total + size > RECENT_BYTES:
+            if not complete and self.recent and total + size > RECENT_BYTES:
                 break
             self.recent[ident] = gm
             place = row["place"]
             total += size
         self.recent = dict(reversed(self.recent.items()))
         _require(self.recent, "Missing published predecessor")
+        if episode_start:
+            _require(episode_start in self.recent, "Missing published episode start")
 
     def record(self, ident):
         if ident not in self.records:

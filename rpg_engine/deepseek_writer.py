@@ -24,7 +24,17 @@ RESULT = Path("recovery/DEEPSEEK_WRITE_RESULT.json")
 SCHEMA = "npr-deepseek-writer/1"
 MODEL = "deepseek-flash"
 MAX_REQUEST_BYTES = 160000
-MAX_INPUT_BYTES = 550000
+# Official DeepSeek Flash limits (2026-12-16):
+# https://api-docs.deepseek.com/quick_start/pricing/
+# https://api-docs.deepseek.com/api/create-chat-completion/
+MODEL_CONTEXT_TOKENS = 1000000
+MODEL_MAX_OUTPUT_TOKENS = 393216
+# Budgets are API ceilings, not required prose lengths. Thinking shares this budget.
+WRITING_MODES = {
+    "standard": (8192, False),
+    "extended": (16384, False),
+    "reflective": (65536, True),
+}
 REFERENCES = {
     "dialogue": ("L1", "arkham-player-reference.md"),
     "ensemble": ("L1", "ward19-player-reference.md"),
@@ -83,7 +93,8 @@ def validate(packet):
     required = {"schema", "id", "predecessor", "turn_sha", "player", "header",
                 "place", "decision", "visible", "reference"}
     require(isinstance(packet, dict) and required <= set(packet)
-            and set(packet) <= required | {"source_ids"}, "request envelope")
+            and set(packet) <= required | {"source_ids", "episode_start", "writing_mode",
+                                           "max_output_tokens"}, "request envelope")
     ids = packet.get("source_ids", [])
     require(isinstance(ids, list) and all(isinstance(i, str) and TURN.fullmatch(i)
             for i in ids), "historical source IDs")
@@ -91,6 +102,14 @@ def validate(packet):
     for key in ("id", "predecessor"):
         require(isinstance(packet[key], str) and TURN.fullmatch(packet[key]), key)
     require(packet["id"] != packet["predecessor"], "same turn")
+    start = packet.get("episode_start")
+    require(start is None or (isinstance(start, str) and TURN.fullmatch(start)),
+            "episode start")
+    mode = packet.get("writing_mode", "standard")
+    require(isinstance(mode, str) and mode in WRITING_MODES, "writing mode")
+    limit = packet.get("max_output_tokens", WRITING_MODES[mode][0])
+    require(type(limit) is int and 1 <= limit <= MODEL_MAX_OUTPUT_TOKENS,
+            "model output token limit")
     require(re.fullmatch(r"[a-f0-9]{40}", packet["turn_sha"]), "anchor sha")
     require(packet["reference"] in REFERENCES, "reference")
     for key in ("player", "header", "place", "decision"):
@@ -120,6 +139,7 @@ def material(kind):
         "literary_gm_skill": (supplement / "SKILL.md").read_text(encoding="utf-8"),
         "literary_gm_scene_library": (supplement / "references/scene-library.md").read_text(encoding="utf-8"),
         "literary_gm_craft": (supplement / "references/craft.md").read_text(encoding="utf-8"),
+        "literary_gm_profile": (supplement / "references/profile.md").read_text(encoding="utf-8"),
         "classical_library": library,
         "selected_classical_reference": excerpt.group(),
         "selected_player_reference": (refs / filename).read_text(encoding="utf-8"),
@@ -142,7 +162,8 @@ def author_input(root, packet):
     require(is_current(root, packet), "stale arbitration")
     previous = _json(root / "recovery/TURN.json")
     episode = Episode(root, {"cursor": packet["predecessor"]},
-                      {previous["id"]: previous})
+                      {previous["id"]: previous}, complete=True,
+                      episode_start=packet.get("episode_start"))
     fields = dict(packet["visible"])
     for key in ("setting", "people", "senses", "known_facts", "boundary"):
         if fields.get(key, "").strip():
@@ -162,20 +183,33 @@ def author_input(root, packet):
     return visible
 
 
+def model_payload(packet, context):
+    """Provider enforces the real token window; never discard complete scenes
+    based on an arbitrary byte estimate. No extra API call for token counting.
+    """
+    validate(packet)
+    mode = packet.get("writing_mode", "standard")
+    default_limit, thinking = WRITING_MODES[mode]
+    payload = {"model": MODEL, "messages": [
+        {"role": "system", "content": PROMPT},
+        {"role": "user", "content": json.dumps(context, ensure_ascii=False)}],
+        "stream": False,
+        "max_tokens": packet.get("max_output_tokens", default_limit),
+        "thinking": {"type": "enabled" if thinking else "disabled"}}
+    if thinking:
+        payload["reasoning_effort"] = "low"
+    return payload
+
+
 def generate(root):
     root = Path(root)
     packet = _json(root / REQUEST)
     validate(packet)
     require(is_current(root, packet), "stale arbitration")
     request_blob = blob(root, str(REQUEST))
-    data = json.dumps(author_input(root, packet), ensure_ascii=False)
-    require(len(data.encode()) <= MAX_INPUT_BYTES, "literary input size")
+    payload = model_payload(packet, author_input(root, packet))
     key = os.environ.get("DEEPSEEK_API_KEY")
     require(key, "missing API key")
-    payload = {"model": MODEL, "messages": [
-        {"role": "system", "content": PROMPT},
-        {"role": "user", "content": data}], "stream": False,
-        "max_tokens": 4096, "thinking": {"type": "disabled"}}
     req = urllib.request.Request("https://api.deepseek.com/chat/completions",
         data=json.dumps(payload, ensure_ascii=False).encode(),
         headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
@@ -183,8 +217,8 @@ def generate(root):
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
             return None
-    with urllib.request.build_opener(NoRedirect()).open(req, timeout=180) as response:
-        obj = json.loads(response.read(512 * 1024))
+    with urllib.request.build_opener(NoRedirect()).open(req, timeout=300) as response:
+        obj = json.loads(response.read())
     choice = obj["choices"][0]
     gm = choice["message"]["content"]
     require(isinstance(gm, str) and gm.strip(), "empty prose")
