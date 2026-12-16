@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.065",
+  "cursor": "s46.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5378,7 +5378,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 508,
+      "mention_count": 509,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5386,13 +5386,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T11:48:00",
-          "excerpt": "освобождённые ирьёнины. Новых повреждений у заложников за время моего вмешательства не возникло. Впоследствии Итачи подтвердил по связи, что все пятеро переданы нашим людям. Следователь перевернул исписанный лист. Шики заметил, что возле последнего абзаца он о",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.047"
         },
         {
           "at": "0028-09-16T14:21:00",
@@ -5407,6 +5400,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.062"
+        },
+        {
+          "at": "0028-09-16T14:35:00",
+          "excerpt": "И вот тут #тихий смех# самое черно комичное. Первый Учиха итачи **Суббота, 16 сентября 1305 года · 14:33–14:35** *Конохагакуре. Госпиталь.* — И вот тут, — *Шики тихо рассмеялся,* — самое чернокомичное. Первый — Учиха Итачи, — *ска",
+          "source": "archive/session-046-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s46.text.066"
         }
       ],
       "projections": [
@@ -10686,17 +10686,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.065",
-          "state": "В госпитале, сидит с папкой; удивлён предполагаемым назначением Тобирамы, спрашивает имя первого советника."
+          "seen": "s46.text.066",
+          "state": "В госпитале; рассмеялся после сообщения об Итачи, ощутил болезненность груди при смехе, отдышался. Спрашивает, знает ли Итачи о кандидатуре Тобирамы."
         },
         {
-          "state": "В госпитале, сидит с папкой; удивлён предполагаемым назначением Тобирамы, спрашивает имя первого советника."
+          "state": "В госпитале; рассмеялся после сообщения об Итачи, ощутил болезненность груди при смехе, отдышался. Спрашивает, знает ли Итачи о кандидатуре Тобирамы."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s46.text.065"
+        "s46.text.066"
       ]
     },
     "neji": {
@@ -13101,7 +13101,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.065",
+        "s46.text.066",
         "s45.text.037",
         "s45.text.038",
         "s45.text.039",
@@ -43889,5 +43889,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4594
+  "source_turns_indexed": 4595
 }
