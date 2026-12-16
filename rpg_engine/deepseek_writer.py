@@ -12,6 +12,7 @@ import json
 import os
 import re
 import subprocess
+import traceback
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -56,9 +57,34 @@ VISIBLE_KEYS = {"previous_scene", "setting", "people", "senses", "known_facts",
                 "boundary", "recent_scenes", "literary_gm"}
 
 
+class WriterValidationError(ValueError):
+    """Fixed, locally generated validation message; safe for diagnostics."""
+
+
 def require(test, message):
     if not test:
-        raise ValueError(message)
+        raise WriterValidationError(message)
+
+
+def failure_diagnostic(exc):
+    """Expose the actual failing check without logging a prompt, response or key."""
+    frames = traceback.extract_tb(exc.__traceback__)
+    location = " > ".join(f"{Path(f.filename).name}:{f.name}:{f.lineno}"
+                          for f in frames[-5:])
+    # All WriterValidationError labels originate in this module.
+    detail = str(exc) if isinstance(exc, WriterValidationError) else ""
+    if isinstance(exc, ValueError) and not detail:
+        # Legacy context checks use plain ValueError. Only allow fixed labels
+        # and a validated historical ID, never arbitrary exception contents.
+        message = str(exc)
+        if message in {
+            "Missing published predecessor", "Missing published episode start",
+            "Invalid episode start", "Invalid source ID", "Non-scene source",
+            "Private field in visible packet", "archive size", "archive identity",
+            "no visible scene",
+        } or re.fullmatch(r"No published scene for s\d{2,}\.text\.\d{3,4}", message):
+            detail = message
+    return ": ".join(part for part in (type(exc).__name__, detail, location) if part)
 
 
 def blob(root, path):
@@ -180,6 +206,27 @@ def model_payload(packet, context):
     return payload
 
 
+def final_prose(choice):
+    """Normalize the chat footer, not the author's prose or the adjudication.
+
+    A normal provider stop is required. A missing/variant display footer alone
+    is not evidence that the scene was truncated. The arbiter still checks the
+    complete text and the player's intent before accepting the canonical turn.
+    """
+    gm = choice["message"]["content"]
+    require(choice.get("finish_reason") != "length", "truncated prose")
+    require(choice.get("finish_reason") == "stop", "non-normal completion")
+    require(isinstance(gm, str) and gm.strip(), "empty prose")
+    gm = gm.strip()
+    if not gm.endswith("**Ход Шики.**"):
+        gm = re.sub(r"(?m)^[ \t]*\*{0,3}Ход Шики[.!]?\*{0,3}[ \t]*\Z",
+                    "", gm).rstrip()
+        require(bool(gm), "empty prose")
+        gm += "\n\n**Ход Шики.**"
+    require(authorial.published_scene(gm) is not None, "missing dated scene")
+    return gm
+
+
 def generate(root):
     root = Path(root)
     packet = _json(root / REQUEST)
@@ -199,12 +246,7 @@ def generate(root):
     with urllib.request.build_opener(NoRedirect()).open(req, timeout=300) as response:
         obj = json.loads(response.read())
     choice = obj["choices"][0]
-    gm = choice["message"]["content"]
-    require(isinstance(gm, str) and gm.strip(), "empty prose")
-    gm = gm.strip()
-    require(choice.get("finish_reason") != "length", "truncated prose")
-    # This is only transport validation, not a new literary quality gate.
-    require(gm.endswith("**Ход Шики.**"), "unfinished prose")
+    gm = final_prose(choice)
     usage = {k: v for k, v in (obj.get("usage") or {}).items() if k in
              ("prompt_tokens", "completion_tokens", "total_tokens",
               "prompt_cache_hit_tokens", "prompt_cache_miss_tokens")
@@ -256,7 +298,7 @@ def main():
         print("DeepSeek writer HTTP status:", exc.code)
         return 1
     except Exception as exc:
-        print("DeepSeek writer failed:", type(exc).__name__)
+        print("DeepSeek writer failed:", failure_diagnostic(exc))
         return 1
 
 

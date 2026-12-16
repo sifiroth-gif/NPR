@@ -95,6 +95,37 @@ class LiteraryAgent(unittest.TestCase):
             self.assertEqual(list(writer.author_input(root, packet)["visible"]["episode"]),
                              [previous])
 
+    def test_footer_is_formatting_not_a_second_paid_generation(self):
+        scene = "**Суббота, 16 сентября 1305 года · 16:00**\n\n*Кабинет.*\n\nШики слушал."
+        expected = scene + "\n\n**Ход Шики.**"
+        for text in (scene, expected, scene + "\n\nХод Шики.",
+                     scene + "\n\n***Ход Шики.***"):
+            self.assertEqual(writer.final_prose(
+                {"finish_reason": "stop", "message": {"content": text}}), expected)
+        for reason in ("length", "content_filter", None):
+            with self.assertRaises(ValueError):
+                writer.final_prose({"finish_reason": reason, "message": {"content": scene}})
+        for text in ("", "Ход Шики.", "Undated prose"):
+            with self.assertRaises(ValueError):
+                writer.final_prose({"finish_reason": "stop", "message": {"content": text}})
+
+    def test_failure_diagnostic_discloses_check_not_raw_data(self):
+        try:
+            writer.require(False, "stale arbitration")
+        except ValueError as exc:
+            self.assertIn("stale arbitration", writer.failure_diagnostic(exc))
+        try:
+            raise ValueError("private response body or secret")
+        except ValueError as exc:
+            message = writer.failure_diagnostic(exc)
+            self.assertIn("ValueError", message)
+            self.assertNotIn("private response body or secret", message)
+        try:
+            raise ValueError("No published scene for s47.text.006")
+        except ValueError as exc:
+            self.assertIn("No published scene for s47.text.006",
+                          writer.failure_diagnostic(exc))
+
     def test_adaptive_generation_parameters_without_api(self):
         with tempfile.TemporaryDirectory() as tmp:
             packet = self.packet(fixture(Path(tmp)))
