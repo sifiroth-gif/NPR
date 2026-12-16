@@ -106,7 +106,10 @@ ARBITRATION_SCHEMA = _object({
 
 
 def _value(text):
-    return object_response('{"value":' + text + "}")["value"]
+    try:
+        return object_response('{"value":' + text + "}")["value"]
+    except json.JSONDecodeError as error:
+        raise ValueError("invalid delta JSON at " + str(error.pos)) from None
 
 
 def _delta(rows):
@@ -252,15 +255,20 @@ class Models:
             try:
                 return self._tool_content(response, role, tool)
             except ProviderUnavailable as error:
-                if tool is not ARBITRATION or not error.reason.startswith("malformed structured arguments"):
+                if not error.reason.startswith("malformed structured arguments"):
                     raise
                 # One format repair. Feed the previous structured answer, when readable, as data.
                 self._emit(stage + "_format_failure", role, model, deliberate, start, usage, error.reason)
                 call = response["choices"][0]["message"]["tool_calls"][0]["function"]
-                body["messages"][1]["content"] = dumps({**data, "format_repair": error.reason,
-                    "prior_arguments": call.get("arguments", "")})
+                repair = {**data, "format_repair": error.reason}
+                try:
+                    repair["prior_arguments"] = object_response(call["arguments"])
+                except (ValueError, TypeError, KeyError):
+                    pass
+                body["messages"][1]["content"] = dumps(repair)
                 body["messages"][0]["content"] = (prompt + "\nИсправь только структуру вызова. "
-                                                  "Сохрани исход, данные, кости и причинные основания.")
+                    "Сохрани исход, данные, кости и причинные основания. "
+                    "Верни только обоснованные исправления, соблюдай JSON-экранирование строковых значений.")
                 retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                 start = time.monotonic()
                 response = self._send(retry, role)
@@ -311,7 +319,8 @@ class Models:
             elif isinstance(error, KeyError) and error.args[0] in {
                     "field", "value_json", "roll_json", "status", "patch", "scene", "suggestion"}:
                 issue = "missing " + error.args[0]
-            elif isinstance(error, ValueError) and str(error).startswith(("missing ", "Duplicate delta field")):
+            elif isinstance(error, ValueError) and str(error).startswith(
+                    ("missing ", "Duplicate delta field", "invalid delta JSON at ")):
                 issue = str(error)
             else:
                 issue = "invalid value"
