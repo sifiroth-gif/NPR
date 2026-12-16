@@ -109,8 +109,10 @@ jobs:
           info=call("key").get("data",{})
           remaining=info.get("limit_remaining")
           print("KEY_LIMIT_REMAINING",remaining,flush=True)
-          if remaining is None or not 0 <= float(remaining) <= 1:
-              raise SystemExit("FAIL: expected capped test key unavailable")
+          if input_price != 0 or output_price != 0:
+              raise SystemExit("FAIL: this test is free only")
+          if remaining is not None and float(remaining) < 0:
+              raise SystemExit("FAIL: key limit exhausted")
           models=call("models")["data"]
           print("GLM_FREE_CATALOG",[(x["id"],x.get("pricing")) for x in models if "glm" in x["id"] and x["id"].endswith(":free")],flush=True)
           item=next((x for x in models if x.get("id")==model),None)
