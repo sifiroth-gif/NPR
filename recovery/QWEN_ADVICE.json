@@ -1,64 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s47.text.002",
-  "anchor": "s47.text.002",
+  "checkpoint": "s47.text.004",
+  "anchor": "s47.text.004",
   "source_hashes": {
+    "s47.text.004": "fa11e63b0d687bc56d744b0394128062e48e7087770a0e595b2457b8de9079d5",
+    "s47.text.003": "639e74b01047514acdb92ea3477224e52813b7920ae47604f7d856cee0a918de",
+    "s20.text.049": "e730652c4dd44eda621200a6de96d7945cf137fa693b39cd7046a6c903e0fb9c",
     "s47.text.002": "8966cf3670dc590dd45309229f140b5d799bace0e0e52e77450bc0aa824cad88",
-    "s47.text.001": "ea6604af286e0fe8e1c1e77add45daa2aaebb2848dd207e3ee503b0b47cf2dbf",
-    "s46.text.069": "a669f6ccc76a3c585168b675bd085290768fd14fa9330ce6166184af17f888a8",
-    "s43.text.082": "d842004e126e2c61a13808ca702eb2ffbb08a6aeaf177955c061701066379bef",
     "s46.text.073": "bf6e2eca38a2abe69fae77b67b15a14e4ba9fff70aa9f4fed8a0e928cdeb0a2d"
   },
   "ranges": {
+    "s47.text.004": [
+      3628,
+      4131
+    ],
+    "s47.text.003": [
+      3806,
+      4315
+    ],
+    "s20.text.049": [
+      154,
+      622
+    ],
     "s47.text.002": [
-      3148,
-      3510
-    ],
-    "s47.text.001": [
-      2546,
-      3077
-    ],
-    "s46.text.069": [
-      5056,
-      5504
-    ],
-    "s43.text.082": [
-      1281,
-      1835
+      1731,
+      2281
     ],
     "s46.text.073": [
-      923,
-      1470
+      603,
+      922
     ]
   },
   "selection": {
-    "s47.text.002": "recent",
-    "s47.text.001": "recent",
-    "s46.text.069": "route",
-    "s43.text.082": "e5",
+    "s47.text.004": "recent",
+    "s47.text.003": "recent",
+    "s20.text.049": "route",
+    "s47.text.002": "e5",
     "s46.text.073": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s47.text.002",
-    "request_sha256": "d88957cc5fb18564b86fcf523332a745a4dfc31f2e30aff63c6dadc0b20409b8",
+    "cursor": "s47.text.004",
+    "request_sha256": "a3f1b16a6cf5682fc3b691193d4b13d5179a5f748d0a81adea034912b55fa59a",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
-        "kind": "change",
-        "source": "s47.text.002",
-        "quote": "— Пока не решу, что здесь стоит делать, — *ответил Тобирама.*"
-      },
-      {
-        "kind": "npc",
-        "source": "s46.text.069",
-        "quote": "— Вот уж кого не ожидал здесь встретить, — *произнёс он, и в привычно строгом голосе послышалось некоторое оживление.*"
-      },
-      {
-        "kind": "npc",
-        "source": "s46.text.073",
-        "quote": "— Ты ведь понимаешь, что я никогда прежде не служил другой деревне?"
+        "kind": "followup",
+        "source": "s47.text.004",
+        "quote": "— Господин Учиха уже просил копию. Я отложил."
       }
     ]
   }
