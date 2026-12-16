@@ -1,12 +1,12 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s46.text.039",
+ "cursor": "s46.text.040",
  "fold_errors": [],
  "checks": [
   {
-   "turn": "s46.text.037",
-   "kind": "write",
-   "text": "Запись хода: вся запись сверх сцены 4438 знаков (норма до 4000); крупнее всего: scene 717, cast 507."
+   "turn": "s46.text.040",
+   "kind": "will",
+   "text": "«Служащий секретариата Футигакурэ» появляется уже 4 раз, а воли у него нет: задай d.cast.fuchi_secretary.psyche (decides, deep_fear, boundary) и intent с next, due, flaw."
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
