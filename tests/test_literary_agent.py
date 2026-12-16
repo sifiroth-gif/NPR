@@ -34,6 +34,12 @@ class LiteraryAgent(unittest.TestCase):
             self.assertIn("# Literary GM", context["literary_material"]["literary_gm_skill"])
             self.assertIn("Утверждённые пользователем образцы",
                           context["literary_material"]["literary_gm_scene_library"])
+            material = context["literary_material"]
+            self.assertIn("selected_classical_reference", material)
+            self.assertIn("selected_player_reference", material)
+            for redundant in ("classical_library", "literary_gm_craft", "psychology",
+                              "dramaturgy", "npc_pressure"):
+                self.assertNotIn(redundant, material)
             raw = json.dumps(context, ensure_ascii=False)
             for hidden in ("PRIVATE_PLAYER", "PRIVATE_OOC", "TRUTH_ONLY", "NEXT_ONLY",
                            "PSYCHE_ONLY", "WILL_ONLY", "RULE_ONLY", "old tail"):
