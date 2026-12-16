@@ -56,12 +56,15 @@ def _keeper_format(stage, data):
 
 REVIEW_TOOL = "record_review"
 _DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
+REVIEW_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
+                 "threads", "obligations", "canon+", "cognition")
 REVIEW_SCHEMA = _object({
     "status": {"type": "string", "enum": ["accept", "author"]},
     "units": {"type": "array", "items": {"type": "string", "enum": [
         "spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"]}},
     "evidence": {"type": "array", "items": _object({"id": _STRING, "quote": _STRING})},
-    "patch": _DELTA,
+    "patch": _array(_object({"field": {"type": "string", "enum": list(REVIEW_FIELDS)},
+                             "value_json": _STRING})),
     "scope": {"type": "string", "enum": ["none", "player_will", "mechanics", "canon", "knowledge", "reaction"]},
     "actor": _STRING,
     "quote": _STRING,

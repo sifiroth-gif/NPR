@@ -7,11 +7,9 @@ from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions)
-from .agent_api import require, sha_text
+from .agent_api import REVIEW_FIELDS, require, sha_text
 from .episode import ACTOR, ID, public_text
 
-REVIEW_PATCH = {"scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
-                "threads", "obligations", "canon+", "cognition"}
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 REVIEW_SCOPES = {"player_will", "mechanics", "canon", "knowledge", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
@@ -73,8 +71,12 @@ def _evidence_slots(turn, locked):
 
 
 def _patch(d, patch):
-    require(isinstance(patch, dict) and set(patch) <= REVIEW_PATCH, "Review tried to change locked mechanics")
-    for key, value in patch.items():
+    require(isinstance(patch, dict), "Invalid technical review delta")
+    # The review may restate fixed outcomes, but this projection cannot write them.
+    for key in REVIEW_FIELDS:
+        if key not in patch:
+            continue
+        value = patch[key]
         if isinstance(value, dict) and isinstance(d.get(key), dict):
             _patch_fields(d[key], value)
         else:
@@ -313,6 +315,7 @@ class Turn:
                        "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
                                      "chapter": self.locked["receipt"]},
                        "rules": self.data["rules"], "world": self.data["world"],
+                       "editable_fields": REVIEW_FIELDS,
                        "established": {key: self.data["next"][key] for key in
                                        ("canon", "fences", "scene_facts") if key in self.data["next"]},
                        "available_evidence": dst}
