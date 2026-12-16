@@ -153,8 +153,11 @@ class Context:
             if window:
                 self.nxt["reaction_window"] = window
         shiki = self.world.get("shiki", {})
-        self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment", "posture", "state")
+        self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment")
                              if isinstance(shiki.get(k), str) and shiki[k].strip()}
+        positions = (self.world.get("scene") or {}).get("positions")
+        if isinstance(positions, str) and positions.strip():
+            self.episode.body["positions"] = public_text(positions)
         self.plan = _chapter(self.state, self.nxt, pins, self.world)
         self.story = _story(self.state, self.nxt, pins)
         self.cards = {}

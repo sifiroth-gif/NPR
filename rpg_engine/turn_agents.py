@@ -267,10 +267,14 @@ class Turn:
         # Verify a proposed reaction before giving the writer an attack outcome.
         self._preview_reaction(turn)
         visible = self.ctx.episode.visible(answer["visible"])
+        suggestion = answer["suggestion"]
         visible.update({"place": public_text(answer["place"]), "time": hot.heading(answer["at"]),
                         "outcome": public_text(decision["result"]), "change": public_text(decision["change"]),
                         "acts": [public_text(value) for value in decision["acts"]],
-                        "suggestion": public_text(answer["suggestion"]) if answer["suggestion"] else "",
+                        "suggestion": {"actor": suggestion["actor"],
+                                       "initiative": public_text(suggestion["initiative"])}
+                        if isinstance(suggestion, dict) and suggestion.get("actor")
+                        and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
         opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
         if opening:
@@ -390,10 +394,13 @@ class Turn:
         known = dict(self.sources)
         for event in turn["d"].get("knowledge_events") or []:
             ident = event["source"]
-            if ident != turn["id"] and ID.fullmatch(ident) and self.ctx.episode.record(ident):
-                known.setdefault(ident, {})
+            if ident != turn["id"] and ID.fullmatch(ident):
+                record = self.ctx.episode.record(ident)
+                if record:
+                    known.setdefault(ident, record)
         errors = live_scene.validate_admission(self.ctx.world, turn, policy=policy,
-                                               accepted=[{"id": ident} for ident in known])
+                                               accepted=[{"id": ident, "kind": record.get("kind")}
+                                                         for ident, record in known.items()])
         require(not errors, "; ".join(errors))
         if (turn["d"].get("entity_facts") or turn["d"].get("things") or turn["d"].get("body_status")):
             from .entity_memory import load
