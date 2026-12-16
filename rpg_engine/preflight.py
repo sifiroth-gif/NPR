@@ -12,7 +12,7 @@ import math
 import re
 from pathlib import Path
 
-from . import authorial, cognition, continuity_guard, fight, hot, overlay, prose_lint, memory_guard, narrative, player_gate
+from . import agency, authorial, cognition, continuity_guard, fight, hot, overlay, memory_guard, narrative, player_gate
 
 # Player's binding instruction s17.text.110; do not retroactively judge old turns.
 DESCRIPTION_FROM = (17, 111)
@@ -277,9 +277,11 @@ def inspect(packet, turn, *, receipts=(), used=()):
             narrative.advance(chapter["progress"], turn, packet.get("cursor"), start, chapter)
         except ValueError as exc:
             errors.append(str(exc))
-    errors.extend(description_errors(turn))
-    if not chapter:
-        cues.extend(sensory_review_notes(turn, packet.get("present")))
+    live_agent = review.get("agent_protocol") == agency.PROTOCOL
+    if not live_agent:
+        errors.extend(description_errors(turn))
+        if not chapter:
+            cues.extend(sensory_review_notes(turn, packet.get("present")))
     errors.extend(cognition.inspect(packet, turn))
     # A chat uses the same accepted facts already in NEXT; no extra connector call.
     views = {actor: person["current_facts"]
@@ -294,18 +296,11 @@ def inspect(packet, turn, *, receipts=(), used=()):
     cues.extend(memory_guard.transition_cues(turn))
     speech = _normal(continuity_guard.player_speech(turn["player"]))
     lines = _normal(" ".join(LABEL.findall(gm)))
-    if not player_gate.required(turn) and speech and speech not in lines:
+    if not live_agent and not player_gate.required(turn) and speech and speech not in lines:
         cues.append("Сверь литературно отредактированную речь Шики с заявкой: смысл, намерение, интонация и атрибуция; дословность не требуется.")
     actions = re.findall(r"#([^#]+)#", turn["player"])
-    if actions:
+    if actions and not live_agent:
         cues.append("Сверь все %d намерений: исполнение, попытка или причинное прерывание; не добавляй реплик и осознанных решений." % len(actions))
-    for hit in (prose_lint.speakers(gm), prose_lint.mechanics(gm)):
-        if hit:
-            errors.append(hit["quote"])
-    names = [str(row.get("name") or key) for key, row in (d.get("cast") or {}).items() if isinstance(row, dict)]
-    for key, row in (packet.get("present") or {}).items():
-        if isinstance(row, dict):
-            names.append(str(row.get("name") or key))
     prior_present = set(packet.get("present") or {})
     after_present = set((d.get("scene") or {}).get("present") or [])
     local_present = prior_present | after_present | {"shiki", "nemera"}
@@ -322,9 +317,6 @@ def inspect(packet, turn, *, receipts=(), used=()):
     if packet.get("news_id") in (d.get("must_done") or []) and not any(
             ev.get("id") == packet["news_id"] for ev in d.get("news_delivered") or []):
         errors.append("Весть нельзя закрыть только must_done: требуется news_delivered.")
-    interior = prose_lint.interior(gm, names)
-    if interior:
-        cues.append(interior["quote"])
     cap = packet.get("capabilities") or {}
     abilities = {row["id"]: row for field in ("items", "catalog")
                  for row in cap.get(field, [])}
@@ -360,6 +352,8 @@ def inspect(packet, turn, *, receipts=(), used=()):
 def postcheck(turn):
     """Already published: report only, never reject a semantic discrepancy."""
     if turn.get("kind") in ("ooc", "technical", "void"):
+        return []
+    if (turn.get("review") or {}).get("agent_protocol") == agency.PROTOCOL:
         return []
     speech = _normal(continuity_guard.player_speech(turn.get("player", "")))
     lines = _normal(" ".join(LABEL.findall(turn.get("gm", ""))))

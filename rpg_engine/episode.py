@@ -1,4 +1,4 @@
-"""Read-only episode projection. Only this module dereferences writer sources."""
+"""Read-only episode projection. Only accepted prose is returned."""
 from __future__ import annotations
 
 import json
@@ -7,8 +7,7 @@ import subprocess
 from pathlib import Path
 
 from . import authorial, hot, overlay
-from .qwen_bridge import _archive
-from .scene_pipeline import _require, _text
+from .agent_api import require as _require
 
 ID = re.compile(r"s\d{2,}\.text\.\d{3,4}\b")
 ACTOR = re.compile(r"[A-Za-z0-9_-]+")
@@ -67,19 +66,18 @@ def _records(state, cursor, local, start=None):
 
 def public_text(value):
     """Reject structural leaks. Semantics of natural-language facts remain the arbiter's job."""
-    value = _text(value, "perspective")
-    _require(not re.search(r"GM_ONLY|truth_zlib64|DEEPSEEK_ADVICE|QWEN_ADVICE|"
+    _require(isinstance(value, str) and 0 < len(value) <= 30000 and value.strip(), "Invalid perspective")
+    _require(not re.search(r"GM_ONLY|truth_zlib64|"
                            r'["\x27](?:hides|dice|offscreen|will|must|coverage|directives)["\x27]\s*:',
                            value, re.I), "Private field in visible packet")
     return value
 
 
 class Episode:
-    def __init__(self, state, nxt, local, supplement=None, *,
+    def __init__(self, state, nxt, local, *,
                  complete=False, episode_start=None):
         self.state, self.nxt = Path(state), nxt
-        self.local, self.supplement = local, supplement
-        self.focus = self.classic = None
+        self.local = local
         self.body = {}
         cursor = nxt["cursor"]
         if episode_start is not None:
@@ -88,6 +86,7 @@ class Episode:
                      and hot.turn_number(episode_start) <= hot.turn_number(cursor),
                      "Invalid episode start")
         self.records = _records(self.state, cursor, local, episode_start)
+        self.loaded_sessions = {hot.turn_number(i)[0] for i in self.records if i not in local}
         floor = None
         if complete:
             if episode_start:
@@ -129,10 +128,12 @@ class Episode:
             _require(episode_start in self.recent, "Missing published episode start")
 
     def record(self, ident):
-        if ident not in self.records:
-            for row in journal(self.state, hot.turn_number(ident)[0]):
-                if row.get("id") == ident:
-                    self.records[ident] = row
+        session, _ = hot.turn_number(ident)
+        if ident not in self.records and session not in self.loaded_sessions:
+            self.loaded_sessions.add(session)
+            for row in journal(self.state, session):
+                if hot.turn_number(row["id"]) <= hot.turn_number(self.nxt["cursor"]):
+                    self.records.setdefault(row["id"], row)
         return self.records.get(ident)
 
     def scene(self, ident):
@@ -144,13 +145,18 @@ class Episode:
             if ident in self.local:
                 gm = item.get("gm")
             else:
-                try:
-                    gm, _ = _archive(self.state, ident)
-                except FileNotFoundError:
-                    row = self.record(ident) or {}
-                    _require(row.get("kind") not in ("ooc", "technical", "void"), "Non-scene source")
-                    gm = row.get("gm")
+                gm = (self.record(ident) or {}).get("gm")
+                if not gm:
+                    path = self.state / "archive/turns" / ident.split(".")[0] / (ident + ".md")
+                    if path.is_file():
+                        raw = path.read_text(encoding="utf-8")
+                        _require(raw.startswith(f"# Ход `{ident}`\n"), "Archive ID mismatch")
+                        gm = raw.partition("\n## Ведущий\n")[2].strip()
             self.sources[ident] = authorial.published_scene(gm)
+            if not self.sources[ident] and isinstance(gm, str) and gm.strip():
+                if row := self.record(ident):
+                    if row.get("kind") == "play" or (row.get("review") or {}).get("agent_protocol") == "npr-agents/1":
+                        self.sources[ident] = gm
         _require(self.sources[ident], "No published scene for " + ident)
         return self.sources[ident]
 
@@ -170,9 +176,9 @@ class Episode:
                 self.scene(ident)
             out["people"].append({k: public_text(v) if k != "sources" else v for k, v in person.items()})
         _require(isinstance(fields["history"], list), "Invalid history")
-        out["episode"] = dict(self.recent)
+        out["episode"] = dict(list(self.recent.items())[-2:])
         past = fields["history"] + [i for p in out["people"] for i in p["sources"]]
-        out["history"] = {i: self.scene(i) for i in past if i not in self.recent}
+        out["history"] = {i: self.scene(i) for i in past if i not in out["episode"]}
         shiki = (self.nxt.get("scene_context") or {}).get("shiki") or {}
         # Prefer rehydrated fields when NEXT had no room for the snapshot.
         out["continuity"] = {k: public_text(shiki[k]) for k in authorial.SHIKI_SCENE_FIELDS

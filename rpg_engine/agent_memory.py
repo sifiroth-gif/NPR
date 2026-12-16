@@ -1,0 +1,109 @@
+"""Source-bound interpretations. The journal and HOT remain authoritative."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from .agent_api import dumps, require, sha_text
+from .episode import ACTOR, ID
+
+DIRECTORY = "archive/agent-memory"
+KINDS = {"action", "intent", "proposal", "agreement", "obligation", "relationship", "trait",
+         "condition", "belief", "fact", "world_line", "contradiction"}
+STATES = {"current", "historical", "open", "closed", "uncertain"}
+FIELDS = {"kind", "status", "text", "actors", "holder", "sources"}
+
+
+def validate_rows(rows, allowed):
+    require(isinstance(rows, list) and len(rows) <= 48, "Invalid semantic memory list")
+    result = []
+    for row in rows:
+        require(isinstance(row, dict) and set(row) == FIELDS, "Invalid semantic memory fields")
+        require(row["kind"] in KINDS and row["status"] in STATES, "Invalid memory modality")
+        require(isinstance(row["text"], str) and 0 < len(row["text"].strip()) <= 1800, "Empty memory")
+        actors, holder, refs = row["actors"], row["holder"], row["sources"]
+        require(isinstance(actors, list) and len(actors) <= 16
+                and all(isinstance(a, str) and ACTOR.fullmatch(a) for a in actors), "Invalid memory actors")
+        require((holder is None or holder in actors) and (row["kind"] != "belief" or holder is not None),
+                "Belief requires its holder")
+        require(isinstance(refs, list) and 1 <= len(refs) <= 12
+                and all(isinstance(ref, str) and ref in allowed for ref in refs), "Unverified memory source")
+        result.append({**row, "actors": list(dict.fromkeys(actors)), "sources": list(dict.fromkeys(refs))})
+    return result
+
+
+def pack(turn, rows, resolved):
+    """Use the accepted prose hash, even for an amendment to the same turn ID."""
+    ident = turn["id"]
+    refs = {ident: sha_text(turn["gm"]), **resolved}
+    accepted = validate_rows(rows, refs)
+    require(all(ident in row["sources"] for row in accepted), "No primary evidence from this scene")
+    hashes = {source: refs[source] for row in accepted for source in row["sources"]}
+    return {"schema": "npr-agent-memory/1", "hashes": hashes, "facts": accepted}
+
+
+def verify(turn):
+    layer = turn.get("agent_memory")
+    if layer is None:
+        return
+    require(isinstance(layer, dict) and set(layer) == {"schema", "hashes", "facts"}
+            and layer["schema"] == "npr-agent-memory/1", "Invalid memory projection")
+    hashes = layer["hashes"]
+    require(isinstance(hashes, dict) and all(
+        ID.fullmatch(key) and isinstance(value, str) and len(value) == 64
+        and all(c in "0123456789abcdef" for c in value) for key, value in hashes.items()),
+        "Invalid memory reference")
+    facts = validate_rows(layer["facts"], hashes)
+    require(set(hashes) == {s for row in facts for s in row["sources"]}, "Unreferenced source")
+    if facts:
+        require(hashes.get(turn["id"]) == sha_text(turn["gm"])
+                and all(turn["id"] in row["sources"] for row in facts), "Memory belongs to other prose")
+
+
+def record(state, session, turns):
+    """Replace a projection by its turn ID, including amendments; never touch verbatim sources."""
+    path = Path(state) / DIRECTORY / f"s{session:03}.jsonl"
+    changes = {turn["id"]: turn for turn in turns if turn.get("agent_memory") is not None or turn.get("amend")}
+    if not changes:
+        return
+    existing = {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line:
+                row = json.loads(line)
+                existing[row["turn"]] = row
+    for ident, turn in changes.items():
+        existing.pop(ident, None)
+        layer = turn.get("agent_memory")
+        if layer and layer["facts"]:
+            existing[ident] = {"turn": ident, "at": turn["at"], **layer}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    data = "".join(dumps(value) + "\n" for _, value in sorted(existing.items()))
+    if existing or path.exists():
+        path.write_text(data, encoding="utf-8")
+
+
+def candidates(state, actors, source_ids, local, *, cursor):
+    """A later interpretation never overwrites an earlier one; both are evidence candidates."""
+    from .hot import turn_number
+    root = Path(state) / DIRECTORY
+    ceiling = turn_number(cursor)
+    records = {turn["id"]: {"turn": turn["id"], "at": turn["at"], **turn["agent_memory"]}
+               for turn in local.values() if turn.get("agent_memory")}
+    for path in sorted(root.glob("s[0-9][0-9][0-9].jsonl"), reverse=True):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line:
+                row = json.loads(line)
+                records.setdefault(row["turn"], row)
+    relevant = []
+    for key in sorted(records, key=turn_number, reverse=True):
+        if turn_number(key) > ceiling:
+            continue
+        row = records[key]
+        for fact in row["facts"]:
+            if set(fact["sources"]) & source_ids or (set(fact["actors"]) - {"shiki"}) & actors or (
+                    fact["status"] == "open" and not fact["actors"]):
+                relevant.append({"turn": key, "at": row["at"], **fact, "hashes": row["hashes"]})
+    relevant.sort(key=lambda row: not bool(set(row["sources"]) & source_ids))
+    # Bound candidate count, preserve full original sources for every included interpretation.
+    return relevant[:24]
