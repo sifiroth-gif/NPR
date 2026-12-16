@@ -205,7 +205,7 @@ class Turn:
         request = {key: value for key, value in data.items() if key != "rules"}
         answer = self.models.call("arbiter", "revise" if correction else "arbitrate",
                                   system, request, deliberate=complex_turn)
-        if set(answer) == {"lookup"}:
+        if "lookup" in answer and "d" not in answer:
             query = answer["lookup"]
             require(isinstance(query, dict) and set(query) <= LOOKUP_FIELDS, "Invalid source request")
             for key in ("turns", "cards", "truth", "state"):
@@ -217,7 +217,7 @@ class Turn:
             answer = self.models.call("arbiter", "resolve_sources", system +
                                       "\nЗапрос источника уже выполнен. Верни решение или blocked.",
                                       {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
-        mandatory = {"at", "place", "d", "decision", "visible"}
+        mandatory = {"at", "place", "d", "visible"}
         if not mandatory <= answer.keys():
             nested = [answer.get(field) for field in ("arbitration", "outcome", "result")]
             if matching := next((row for row in nested if isinstance(row, dict) and mandatory <= row.keys()), None):
@@ -227,7 +227,7 @@ class Turn:
         require(mandatory <= answer.keys(),
                 "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())) +
                 "; returned fields: " + ",".join(str(key)[:32] for key in list(answer)[:12]))
-        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion"}}
+        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion", "decision", "interventions", "disclosures"}}
         answer.setdefault("suggestion", "")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
         d = answer["d"]
@@ -235,12 +235,30 @@ class Turn:
                 and isinstance(d["scene"].get("present"), list), "Missing scene roster")
         require(all(isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in
                     [*d["scene"]["present"], *(d.get("cast") or {})]), "Invalid actor ID")
-        decision = answer["decision"]
-        fields = {"result", "change", "acts", "cause"}
-        require(isinstance(decision, dict) and fields <= decision.keys(), "Missing causal decision")
-        decision = {key: decision[key] for key in fields} | {
-            key: decision.get(key, []) for key in ("interventions", "disclosures")}
+        raw_visible = answer["visible"]
+        require(isinstance(raw_visible, dict), "Missing perceivable context")
+        decision = answer.get("decision") or {}
+        require(isinstance(decision, dict), "Missing causal decision")
+        physical = bool(d.get("rolls") or d.get("chakra") or d.get("heal") or
+                        (d.get("fight") or {}).get("wounds") or (d.get("fight") or {}).get("rolls"))
+        outcome = decision.get("result") or raw_visible.get("outcome") or raw_visible.get("result")
+        require(outcome or not physical, "A mechanical proposal must state its observed outcome")
+        setting = raw_visible.get("setting") or answer["place"]
+        decision = {
+            "result": outcome or setting,
+            "change": decision.get("change") or raw_visible.get("change") or setting,
+            "acts": decision.get("acts") or raw_visible.get("acts") or [],
+            "cause": decision.get("cause") or "Текущая сцена и актуальные условия.",
+            "interventions": decision.get("interventions", answer.get("interventions", [])),
+            "disclosures": decision.get("disclosures", answer.get("disclosures", [])),
+        }
         answer["decision"] = decision
+        state_body = self.ctx.episode.body
+        answer["visible"] = {
+            "setting": setting, "shiki": " ".join(state_body.values()) or "Состояние продолжается.",
+            "senses": "Обстановка доступна восприятию Шики.", "people": [], "history": [],
+            "boundary": "Ближайшая естественная граница сцены.",
+        } | {key: value for key, value in raw_visible.items() if value}
         require(all(isinstance(decision[key], list) for key in ("acts", "interventions", "disclosures")),
                 "Invalid decisions")
         _pool(d, nxt, self.ctx.world)
@@ -345,8 +363,8 @@ class Turn:
         gm = turn["gm"]
         if review.get("status") == "author":
             raise AuthorRevision(_text(review["issue"], "issue", 800))
-        require(set(review) == {"status", "units", "evidence", "delta"} and review["status"] == "accept",
-                "Invalid technical review")
+        require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
+        review = {"evidence": {}, "delta": {}, "units": [], **review}
         turn["review"]["agency"] = {"units": review["units"], "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
         _patch(turn["d"], review["delta"])
