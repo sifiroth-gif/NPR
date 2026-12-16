@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s46.text.070",
+  "cursor": "s46.text.071",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2939,12 +2939,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s46.text.019"
+          "turn": "s46.text.071"
         }
       ],
       "sources": [
-        "s46.text.019",
-        "s46.text.070"
+        "s46.text.071"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -27076,8 +27075,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s46.text.070",
-        "s46.text.069"
+        "s46.text.071",
+        "s46.text.069",
+        "s46.text.070"
       ]
     },
     "place:9b05026042b20373": {
@@ -42380,20 +42380,20 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.070",
-          "state": "Рад неожиданной встрече, заметил шляпу с иероглифом Рек, спросил о деревне и Карин; предложил Шики сесть.",
+          "seen": "s46.text.071",
+          "state": "Сидит напротив Шики в библиотеке; получает удовольствие от самостоятельных исследований и развития науки, изучает устойчивость контуров печатей, исправляет ошибки изданий. Интересуется госпиталем.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Рад неожиданной встрече, заметил шляпу с иероглифом Рек, спросил о деревне и Карин; предложил Шики сесть.",
+          "state": "Сидит напротив Шики в библиотеке; получает удовольствие от самостоятельных исследований и развития науки, изучает устойчивость контуров печатей, исправляет ошибки изданий. Интересуется госпиталем.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s46.text.070"
+        "s46.text.071"
       ]
     },
     "torgovka": {
@@ -43792,7 +43792,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s46.text.019",
+      "source": "s46.text.071",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -43911,5 +43911,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4599
+  "source_turns_indexed": 4600
 }
