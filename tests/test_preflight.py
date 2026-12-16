@@ -103,5 +103,3 @@ class CompactCatalogueTest(unittest.TestCase):
                              "catalog_ref": "registry.json", "items": []}
         self.assertFalse(preflight.inspect(p, draft(), used=["restricted.unlearned"])["mechanical_ok"])
         self.assertTrue(preflight.inspect(p, draft(), used=["space.hiraishin"])["mechanical_ok"])
-
-

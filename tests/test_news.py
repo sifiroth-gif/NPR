@@ -112,13 +112,7 @@ class ScheduleTest(unittest.TestCase):
 
 
 class FormTest(unittest.TestCase):
-    def test_literary_dialogue_is_not_a_linter_violation_and_next_carries_the_form(self):
-        from rpg_engine import hot as hot_module
-        text = "**Морита Кай:** — Условия изменились.\n\nОн выходит.\n\n— Мугами.\n\n— Я вернусь за телом."
-        report = hot_module._lint(text)
-        self.assertNotIn("speaker", report["by_rule"])
-        self.assertNotIn("speaker", hot_module._lint("— А кровля? — *с досадой возразил рабочий*.")["by_rule"])
-        self.assertEqual(hot_module._lint("**Мугами Шики:** — Иди.\n\n**Ход Шики.**")["hits"], [])
+    def test_legacy_projection_carries_the_form(self):
         pack = nextpack.build(_hot(), {"cursor": {"id": "s10.text.010"}}, {}, [])
         self.assertIn("Книжная прямая речь", pack["form"])
         self.assertIn("ясные говорящие", pack["form"])

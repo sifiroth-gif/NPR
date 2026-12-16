@@ -7,13 +7,13 @@ RECALL = """Ты хранитель памяти романа «Мугами Ш�
 и что сейчас делает или испытывает герой. Выявляй конфликт источников; последняя прямая
 поправка игрока и позднейшее сыгранное изменение приоритетны. Различай сообщение персонажа
 от факта, предложение от принятого соглашения, намерение от результата, состояние от черты.
-Вспоминай важное даже при короткой заявке, особенно физическое положение и незавершённое
+Укажи кратко наиболее нужное для сцены. Вспоминай важное даже при короткой заявке, особенно физическое положение и незавершённое
 взаимодействие. Смысл можно точно переформулировать. Для каждой строки укажи первичный ID.
 JSON {"facts":[{"kind":"condition","status":"current","text":"...",
 "actors":["shiki"],"holder":null,"sources":["s47.text.018"]}]}. Допустимые kind:
 action, intent, proposal, agreement, obligation, relationship, trait, condition, belief, fact,
 world_line, contradiction; status: current, historical, open, closed, uncertain.
-Для belief holder обязателен. Пустой facts допустим при отсутствии оснований.
+Для belief holder — ID носителя. Если он не установлен, укажи contradiction со статусом uncertain. Пустой facts допустим при отсутствии оснований.
 Источник — только ключ источника из sources. Выдача поиска, карточки и прежняя интерпретация
 помогают сопоставить сцену, но не заменяют младший по времени первичный документ."""
 
@@ -69,7 +69,7 @@ EXTRACT = """Ты хранитель памяти. Дословная сцена
 JSON {"line":"короткая строка хроники","situation":"актуальное взаимодействие и положение",
 "states":{"npc_id":"значимое переживаемое или наблюдаемое состояние"},
 "facts":[{"kind":"proposal","status":"open","text":"...","actors":["id"],"holder":null,
-"sources":["ID текущего хода"]}]}. Для belief holder обязателен. Допустимые kind:
+"sources":["ID текущего хода"]}]}. Для belief holder — ID носителя. Если он не установлен, укажи contradiction со статусом uncertain. Допустимые kind:
 action, intent, proposal, agreement, obligation, relationship, trait, condition, belief, fact,
 world_line, contradiction; status: current, historical, open, closed, uncertain.
 states только для участвовавших персонажей, без новых фактов и выводов о сознательном выборе.

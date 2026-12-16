@@ -47,7 +47,7 @@ class NarrativeFoldTest(unittest.TestCase):
 
         packet = {"cursor": ANCHOR, "next_id": FOLLOWING, "lag": {"at": START}}
         nextpack.attach_narrative(packet, narrative.context(entry, None, ANCHOR))
-        self.assertIn(preflight.QUALITY_RULE, packet["preflight"])
+        self.assertIn("Глава проверяет срок", packet["preflight"])
         self.assertTrue(preflight.inspect(packet, raw)["mechanical_ok"])
         self.assertFalse(preflight.inspect(packet, without_receipt)["mechanical_ok"])
         projected = overlay.project(packet, [{"turn": raw, "sha": "b" * 40}])

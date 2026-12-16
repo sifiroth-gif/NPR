@@ -34,11 +34,17 @@ _FACT = _object({
 _FACTS = {"type": "array", "items": _FACT}
 
 
-def _keeper_format(stage, actors):
-    properties = {"facts": _FACTS}
-    if stage not in ("recall", "repair_recall"):
+def _keeper_format(stage, data):
+    allowed = list(data.get("sources") or {})
+    if data.get("turn_id"):
+        allowed.append(data["turn_id"])
+    fact = _object({**_FACT["properties"], "sources": {"type": "array", "minItems": 1,
+                                                       "items": {"type": "string", "enum": allowed}}})
+    facts = {**_FACTS, "items": fact, "maxItems": 9 if stage == "recall" else 16}
+    properties = {"facts": facts}
+    if stage != "recall":
         # Explicit keys keep the grammar closed, with null meaning no new state.
-        states = {actor: {"type": ["string", "null"]} for actor in actors}
+        states = {actor: {"type": ["string", "null"]} for actor in data.get("actors") or []}
         properties.update({"line": _STRING, "situation": _STRING, "states": _object(states)})
     return {"type": "json_schema", "json_schema": {"name": "npr_memory", "strict": True,
                                                      "schema": _object(properties)}}
@@ -109,7 +115,7 @@ class Models:
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
-            body["response_format"] = _keeper_format(stage, data.get("actors") or [])
+            body["response_format"] = _keeper_format(stage, data)
             body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
         else:
             body["thinking"] = {"type": "enabled" if deliberate else "disabled"}

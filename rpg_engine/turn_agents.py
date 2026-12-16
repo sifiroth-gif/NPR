@@ -160,25 +160,24 @@ class Turn:
         request = {"player": self.player, "current": memory_current, "cards": data["cards"],
                    "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
         answer = self.models.call("keeper", "recall", prompts.RECALL, request)
-        facts, invalid = [], []
-        for row in answer.get("facts") or []:
+        require(isinstance(answer.get("facts"), list), "Keeper did not return sourced facts")
+        self.memory = []
+        unresolved = []
+        for row in answer["facts"]:
             try:
-                facts.extend(agent_memory.validate_rows([row], self.sources))
+                self.memory.extend(agent_memory.validate_rows([row], self.sources))
             except (ValueError, KeyError, TypeError) as error:
-                invalid.append({"entry": row, "validation": str(error)})
-        if invalid or "facts" not in answer:
-            repaired = self.models.call("keeper", "repair_recall", prompts.RECALL +
-                                       "\nИсправь только указанные записи. holder — ID носителя belief. "
-                                       "Если источник не устанавливает носителя, опиши неопределённость "
-                                       "как contradiction со статусом uncertain.",
-                                       {**request, "repair": invalid})
-            facts.extend(agent_memory.validate_rows(repaired.get("facts"), self.sources))
-        self.memory = facts
+                # The unconfirmed reading can help the arbiter locate evidence,
+                # but it cannot be written back as established canon or as a known belief.
+                unresolved.append({"reading": row, "problem": str(error)})
         # Exact primary texts remain available to both technical agents. The arbiter also
         # gets hidden state, but only the writer's projection leaves this process.
         selected = {i for row in self.memory for i in row["sources"]}
         selected.update(list(self.ctx.episode.recent)[-3:])
-        self.data = {**data, "memory": self.memory,
+        selected.update(self.ctx.primary if not self.memory else [
+            i for row in unresolved if isinstance(row["reading"], dict)
+            for i in row["reading"].get("sources", []) if i in self.sources])
+        self.data = {**data, "memory": self.memory, "uncertain_readings": unresolved,
                      "sources": {i: row for i, row in self.sources.items() if i in selected}}
         self.data.pop("episode", None)
         self.data.pop("primary", None)
@@ -307,7 +306,14 @@ class Turn:
         states = extracted["states"]
         require(isinstance(states, dict) and set(states) <= allowed, "Unknown actor in memory extraction")
         turn["line"] = _text(extracted["line"], "chronicle", hot.LINE_LIMIT)
-        turn["agent_memory"] = agent_memory.pack(turn, extracted["facts"], _scene_hashes(self.ctx, self.sources))
+        facts = []
+        for row in extracted["facts"]:
+            if row.get("kind") == "belief" and row.get("holder") is None:
+                # Preserve the uncertainty without attaching it to a guessed character.
+                row = {**row, "kind": "contradiction", "status": "uncertain",
+                       "text": "Носитель убеждения не установлен. " + row["text"]}
+            facts.append(row)
+        turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
         turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)
         for actor, state in states.items():
             if state is None:

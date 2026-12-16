@@ -25,7 +25,19 @@ jobs:
           ref: ${{ github.ref_name == 'npr/chat' && 'main' || github.sha }}
           path: _engine
           persist-credentials: false
+      - name: Read command phase
+        id: phase
+        run: |
+          op=bootstrap
+          if test -f _chat/NPR_REQUEST.json; then
+            op=$(jq -er '.op' _chat/NPR_REQUEST.json)
+          fi
+          case "$op" in
+            bootstrap|prepare|revise|finish) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            *) exit 2 ;;
+          esac
       - uses: actions/checkout@v4
+        if: steps.phase.outputs.op != 'bootstrap'
         with:
           ref: ${{ github.ref_name == 'npr/chat' && 'game-state/shiki' || 'backup/shiki-before-literary-orchestration-2026-12-16' }}
           path: _state
@@ -40,13 +52,18 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install inference and transport dependencies
-        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt -r _engine/requirements-chat.txt
+        run: pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+      - name: Install E5 runtime
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
+        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
       - name: Cached E5 model
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
         uses: actions/cache@v4
         with:
           path: .npr-meaning
           key: npr-meaning-e5small-ffdcc22a
       - name: Prepare E5 if cold
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
@@ -62,8 +79,10 @@ jobs:
         run: |
           git -C _chat config user.name "github-actions[bot]"
           git -C _chat config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C _state config user.name "github-actions[bot]"
-          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if test -d _state; then
+            git -C _state config user.name "github-actions[bot]"
+            git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          fi
           python -m rpg_engine.chat_bridge worker --chat _chat --state _state
 
       - name: Dispatch the existing fold after a successful CAS

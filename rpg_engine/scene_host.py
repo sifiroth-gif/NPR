@@ -57,8 +57,14 @@ def snapshot(repo, head):
     """The user's index and worktree never serve as the publishing index."""
     with tempfile.TemporaryDirectory(prefix="npr-scene-") as folder:
         root = Path(folder) / "snapshot"
-        git(repo, "worktree", "add", "--detach", "--quiet", str(root), head)
+        git(repo, "worktree", "add", "--detach", "--no-checkout", "--quiet", str(root), head)
         try:
+            if git(repo, "config", "--get", "--default", "false", "core.sparseCheckout").strip() == b"true":
+                path = Path(git(repo, "rev-parse", "--path-format=absolute",
+                                "--git-path", "info/sparse-checkout").decode().strip())
+                if path.is_file():
+                    git(root, "sparse-checkout", "set", "--no-cone", "--stdin", data=path.read_bytes())
+            git(root, "reset", "--hard", head)
             if b"120000 " in git(root, "ls-files", "-s"):
                 raise ValueError("Symlinks not supported in state")
             yield root

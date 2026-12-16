@@ -7,8 +7,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from rpg_engine import agent_memory, fight, hot, isolated, overlay
-from rpg_engine.agent_api import ProviderUnavailable
+from rpg_engine import agent_memory, fight, hot, isolated, overlay, player_gate
+from rpg_engine.agent_api import ProviderUnavailable, sha_text
 from rpg_engine.scene_host import Conflict, git, publish, snapshot
 from rpg_engine.turn_agents import AuthorRevision, Turn
 from tests.test_hot import base
@@ -39,7 +39,12 @@ def fixture(root):
                                       "psyche": {"nori": {"motives": "Скрытый мотив"}}})
     write(recovery / "GM_BRIEF.json", {"cursor": {"id": OLD}})
     write(root / "memory/npc/nori.md", {"wants": "Ведёт своё дело"})
-    sha = write(recovery / "TURN.json", {"id": OLD, "gm": PREVIOUS, "place": "Кабинет", "at": AT})
+    previous_player = "дальше по игре"
+    sha = write(recovery / "TURN.json", {"schema": hot.TURN_SCHEMA, "id": OLD, "gm": PREVIOUS,
+                "place": "Кабинет", "at": AT, "player": previous_player,
+                "review": {"agent_protocol": "npr-agents/1", "agency": {
+                    "player_sha": sha_text(previous_player), "scene_sha": sha_text(PREVIOUS),
+                    "units": ["context" for _ in player_gate.units(previous_player)]}}})
     nxt = {"schema": "npr-next/1", "cursor": OLD, "next_id": NEW, "turn_file": sha,
            "place": "Кабинет", "present": {"nori": {"name": "Нори"}},
            "scene_context": {"as_of": OLD, "shiki": {"body": "Ноет плечо."}},

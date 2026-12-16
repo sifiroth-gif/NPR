@@ -113,4 +113,3 @@ class ArsenalNemeraProseTest(unittest.TestCase):
         notes = [fight.nemera_turn(calm, {"id": f"s11.text.{i:03d}", "gm": "Тишина."}) for i in range(1, 11)]
         self.assertEqual(sum(1 for n in notes if n), 1)
         self.assertIn("молчит 10 ходов", notes[-1][0]["text"])
-
