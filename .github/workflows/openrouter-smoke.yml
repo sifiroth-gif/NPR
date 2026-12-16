@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - name: Check exact Nemotron 3.5 Super VL free literary generation
+      - name: Check exact GLM 5.3 Flash free literary generation
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
@@ -39,12 +39,13 @@ jobs:
           info = request("key").get("data", {})
           print("Key limit remaining:", info.get("limit_remaining"), flush=True)
           models = request("models").get("data", [])
-          target = "nvidia/nemotron-3.5-super-vl:free"
+          target = "z-ai/glm-5.3-flash:free"
+          print("GLM catalog:", [(m.get("id"),m.get("pricing",{}).get("prompt"),m.get("pricing",{}).get("completion")) for m in models if "glm-5.3" in m.get("id","")], flush=True)
           chosen = next((m for m in models if m.get("id") == target), None)
           if not chosen or any(float(chosen.get("pricing", {}).get(k, "-1")) != 0 for k in ("prompt", "completion")):
               raise SystemExit("Refusing unavailable or nonzero-price model")
           print("Model:", target, "context:", chosen.get("context_length"), "top provider:", chosen.get("top_provider"), "parameters:", chosen.get("supported_parameters"), flush=True)
-          payload = {"model": target, "messages": [{"role":"system","content":"Ты русский писатель. Напиши цельную сцену, не пересказ. Живой книжный диалог, самостоятельные голоса, психологическая достоверность, подтекст, авторская проза. Игрок определяет сознательные поступки и реплики героя; ты изображаешь его чувства, мысли и тело. Не добавляй сознательного выбора героя. 250–400 слов. Не объясняй приёмы."},{"role":"user","content":"Вымышленная тестовая сцена вне игрового канона. Утром после ночного дежурства врач Павел возвращается в пустую ординаторскую, где его ждёт коллега Ирина, с которой он вчера поссорился. Павел не спал, болит плечо. Ирина хочет получить ключ от шкафа и не готова обсуждать вчерашний спор. Единственное сознательное действие игрока за Павла: он кладёт ключ на стол и говорит: «Я не хотел тебя подставлять». Дальше покажи реакцию Ирины, внутреннюю жизнь Павла и остановись до его следующего решения."}], "max_tokens": 8192, "reasoning":{"enabled":False}, "provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
+          payload = {"model": target, "messages": [{"role":"system","content":"Ты русский писатель. Напиши цельную сцену, не пересказ. Живой книжный диалог, самостоятельные голоса, психологическая достоверность, подтекст, авторская проза. Игрок определяет сознательные поступки и реплики героя; ты изображаешь его чувства, мысли и тело. Не добавляй сознательного выбора героя. 250–400 слов. Не объясняй приёмы."},{"role":"user","content":"Вымышленная тестовая сцена вне игрового канона. Утром после ночного дежурства врач Павел возвращается в пустую ординаторскую, где его ждёт коллега Ирина, с которой он вчера поссорился. Павел не спал, болит плечо. Ирина хочет получить ключ от шкафа и не готова обсуждать вчерашний спор. Единственное сознательное действие игрока за Павла: он кладёт ключ на стол и говорит: «Я не хотел тебя подставлять». Дальше покажи реакцию Ирины, внутреннюю жизнь Павла и остановись до его следующего решения."}], "max_tokens": 8192, "reasoning":{"effort":"low"}, "provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
           started = time.monotonic()
           result = request("chat/completions", payload)
           print("Generation seconds:", round(time.monotonic()-started,2), flush=True)
