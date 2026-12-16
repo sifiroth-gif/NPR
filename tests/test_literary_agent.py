@@ -51,6 +51,29 @@ class LiteraryAgent(unittest.TestCase):
                            "PSYCHE_ONLY", "WILL_ONLY", "RULE_ONLY", "old tail"):
                 self.assertNotIn(hidden, raw)
 
+    def test_revision_reads_earlier_episode_not_rejected_prose(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            nxt = fixture(root)
+            previous = "s46.text.072"
+            archive(root, previous, GM)
+            (root / "archive/session-046-turns.jsonl").write_text(
+                json.dumps({"id": previous, "gm": GM, "place": "Место"},
+                           ensure_ascii=False) + "\n", encoding="utf-8")
+            turn = json.loads((root / "recovery/TURN.json").read_text())
+            turn["review"] = {"predecessor": previous}
+            (root / "recovery/TURN.json").write_text(json.dumps(turn), encoding="utf-8")
+            packet = self.packet(nxt)
+            packet.update(id=OLD, revision=True, episode_start=previous,
+                          turn_sha=writer.blob(root, "recovery/TURN.json"))
+            context = writer.author_input(root, packet)
+            self.assertEqual(context["visible"]["previous_scene"], GM)
+            self.assertNotIn(PREV, json.dumps(context, ensure_ascii=False))
+            self.assertIn("task", context)
+            packet["source_ids"] = [OLD]
+            with self.assertRaises(ValueError):
+                writer.author_input(root, packet)
+
     def test_previous_scene_is_optional_and_restored_from_accepted_history(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

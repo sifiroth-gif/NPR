@@ -96,14 +96,16 @@ def validate(packet):
                 "place", "decision", "visible", "reference"}
     require(isinstance(packet, dict) and required <= set(packet)
             and set(packet) <= required | {"source_ids", "episode_start", "writing_mode",
-                                           "max_output_tokens"}, "request envelope")
+                                           "max_output_tokens", "revision"}, "request envelope")
     ids = packet.get("source_ids", [])
     require(isinstance(ids, list) and all(isinstance(i, str) and TURN.fullmatch(i)
             for i in ids), "historical source IDs")
     require(packet["schema"] == SCHEMA, "schema")
     for key in ("id", "predecessor"):
         require(isinstance(packet[key], str) and TURN.fullmatch(packet[key]), key)
-    require(packet["id"] != packet["predecessor"], "same turn")
+    revision = packet.get("revision", False)
+    require(type(revision) is bool, "revision flag")
+    require((packet["id"] == packet["predecessor"]) == revision, "revision identity")
     start = packet.get("episode_start")
     require(start is None or (isinstance(start, str) and TURN.fullmatch(start)),
             "episode start")
@@ -192,8 +194,14 @@ def author_input(root, packet):
     validate(packet)
     require(is_current(root, packet), "stale arbitration")
     previous = _json(root / "recovery/TURN.json")
-    episode = Episode(root, {"cursor": packet["predecessor"]},
-                      {previous["id"]: previous}, complete=True,
+    cursor, local = packet["predecessor"], {previous["id"]: previous}
+    if packet.get("revision"):
+        from .hot import turn_number
+        cursor = previous.get("review", {}).get("predecessor")
+        require(isinstance(cursor, str) and TURN.fullmatch(cursor)
+                and turn_number(cursor) < turn_number(previous["id"]), "revision predecessor")
+        local = {}  # exclude the rejected prose, keep only the earlier episode
+    episode = Episode(root, {"cursor": cursor}, local, complete=True,
                       episode_start=packet.get("episode_start"))
     fields = dict(packet["visible"])
     for key in ("setting", "people", "senses", "known_facts", "boundary"):
@@ -210,6 +218,8 @@ def author_input(root, packet):
     visible = {k: packet[k] for k in ("player", "header", "place", "decision")}
     visible["visible"] = fields
     visible["literary_material"] = material(packet["reference"])
+    if packet.get("revision"):
+        visible["task"] = "Новая художественная версия уже разрешённой сцены с теми же событиями."
     return visible
 
 
