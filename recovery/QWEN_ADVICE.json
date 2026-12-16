@@ -1,64 +1,54 @@
 {
   "schema": "npr-qwen-bridge/2",
-  "checkpoint": "s46.text.044",
-  "anchor": "s46.text.045",
+  "checkpoint": "s46.text.045",
+  "anchor": "s46.text.046",
   "source_hashes": {
+    "s46.text.046": "19ec1b430b6c31a4518448cc07f25a7b426bae8dd3995a5f8e25b7494ed5eaab",
     "s46.text.045": "c4efbe28b2c5e76d082fcb99d37d5ecaf3bdf511eced61c69496d5d942c3c345",
-    "s46.text.044": "64d8309d593cb5a83abc0a8172c198420a09886870d20096525d1972a81deb2d",
     "s46.text.043": "990e0f8cf40e3dd0af04a494b147af521ecf1ba904e3e3c96a59321c20981c39",
-    "s46.text.042": "cce0961800556eaf0d8abf37bb6398d5b7e23404575f2c2a67d220ee741dbccf",
-    "s43.text.076": "b0aed4ce75a9054b2bbc8ed5c2d0e6eb577d8ebfc6cb8b4b901c4bd051a693e5"
+    "s46.text.044": "64d8309d593cb5a83abc0a8172c198420a09886870d20096525d1972a81deb2d",
+    "s46.text.042": "cce0961800556eaf0d8abf37bb6398d5b7e23404575f2c2a67d220ee741dbccf"
   },
   "ranges": {
-    "s46.text.045": [
-      798,
-      1282
+    "s46.text.046": [
+      927,
+      1458
     ],
-    "s46.text.044": [
-      1207,
-      1686
+    "s46.text.045": [
+      1283,
+      1661
     ],
     "s46.text.043": [
       1364,
       1871
     ],
+    "s46.text.044": [
+      1207,
+      1686
+    ],
     "s46.text.042": [
       2643,
       3172
-    ],
-    "s43.text.076": [
-      2133,
-      2390
     ]
   },
   "selection": {
+    "s46.text.046": "recent",
     "s46.text.045": "recent",
-    "s46.text.044": "recent",
     "s46.text.043": "route",
-    "s46.text.042": "e5",
-    "s43.text.076": "e5"
+    "s46.text.044": "e5",
+    "s46.text.042": "e5"
   },
   "advice": {
     "schema": "npr-qwen-advice/2",
-    "cursor": "s46.text.045",
-    "request_sha256": "14e8e4fbf674f15941efa7a205e2418bc4a363fcc8092d5885dca09b9af5f9f3",
+    "cursor": "s46.text.046",
+    "request_sha256": "18ed4e786122f9b2838974c00bcf19f1f10daf98e77a3612a24ef7bd6807028e",
     "model": "Qwen3.5-4B-Q4_K_M",
     "authority": "advisory_only",
     "items": [
       {
         "kind": "followup",
-        "source": "s46.text.045",
-        "quote": "Сэкино перестал писать. На листе осталась недоконченная строка."
-      },
-      {
-        "kind": "change",
-        "source": "s46.text.044",
-        "quote": "Они обсуждали возвращение гонца и то, что делать, если мы не согласимся на их условия."
-      },
-      {
-        "kind": "npc",
-        "source": "s46.text.042",
-        "quote": "Способность сознательно формировать техники не восстановилась."
+        "source": "s46.text.046",
+        "quote": "— Кто-нибудь здесь принял у вас тело? Мне нужно будет подтвердить последовательность событий их показаниями."
       }
     ]
   }
