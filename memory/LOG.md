@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s46.text.037: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`)
 - s46.text.036: Кисамэ Хошигаки (`npc/kisame`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
 - s46.text.035: Кисамэ Хошигаки (`npc/kisame`), Курода Син (`npc/kuroda_shin`), поправки игрока: 1
 - s46.text.034: Кисамэ Хошигаки (`npc/kisame`)
@@ -60,4 +61,3 @@
 - s45.text.023: Тёдзюро (`npc/chojuro`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), линия `shige_archive`
 - s45.text.022: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`), вещь `fuchi_sekiguchi_receipt`, вещь `hayama_contract_route_1305_09_13`, вещь `hayama_high_risk_contracts_1305_09_13`, линия `shige_archive`
 - s45.text.021: Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Нао (`npc/shige_patient_nao`)
-- s45.text.020: Нао (`npc/shige_patient_nao`), Кавасэ Мидори (`npc/kirigakure_med_kawase_midori`), Кэнто (`npc/sekiguchi_kento`), Тору (`npc/shige_patient_toru`), Сэкигути Нобухиро (`npc/sekiguchi_nobuhiro`), линия `shige_archive`
