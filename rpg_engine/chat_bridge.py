@@ -137,11 +137,29 @@ def _player_input(player):
             not player_gate.META.match(player_gate._game_source(player).lstrip()), "Not an in-game action")
 
 
-def _capsule(flow, pins, fingerprint, rehearsal):
+def _apply_rehearsal(state, signed, seal, emit):
+    """Advance a disposable checkout only, with the same fold as the playing branch."""
+    from time import monotonic
+    from . import hot, overlay
+    start = monotonic()
+    prior = _decrypt(seal, signed, "rehearsal history")
+    confirmed = (state / gitio.TURN).read_bytes()
+    require(overlay.blob_sha(confirmed) == prior["base"], "Wrong rehearsal snapshot")
+    require(1 <= len(prior["turns"]) <= 3, "Rehearsal is limited to three turns")
+    for turn in prior["turns"]:
+        _write(state / gitio.TURN, turn)
+        output = hot.fold(state)
+        require(not output.get("errors") and output["cursor"] == turn["id"], "Rehearsal fold failed")
+    emit({"stage": "rehearsal_fold", "turns": len(prior["turns"]),
+          "seconds": round(monotonic() - start, 3)})
+    return prior
+
+
+def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
     return {"player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
             "data": flow.data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
             "revised": flow.revised, "basis": flow.ctx.nxt["turn_file"], "fingerprint": fingerprint,
-            "pins": pins, "rehearsal": rehearsal}
+            "pins": pins, "rehearsal": rehearsal, "replay": replay}
 
 
 def _restore(state, pins_dir, capsule, models, emit):
@@ -160,16 +178,19 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     models = models or Models(emit)
     rehearsal = not live
     if op == "prepare":
-        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache"}, "Invalid prepare request")
+        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay"}, "Invalid prepare request")
         player = payload["player"]
         _player_input(player)
         pins = payload.get("pins", {})
         if payload.get("pin_cache"):
             pins = {**_decrypt(capsule_key, payload["pin_cache"], "chapter cache"), **pins}
+        if replay := payload.get("replay"):
+            require(rehearsal, "Isolated replay is not a live action")
+            _apply_rehearsal(state, replay, capsule_key, emit)
         ctx = _context(state, pins_dir, pins)
         flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
         packet = flow.prepare()
-        prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal)
+        prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
                 "pin_cache": _encrypt(capsule_key, pins, "chapter cache") if pins else ""}
@@ -180,18 +201,25 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prior = json.loads(gitio._turn(state, "HEAD"))
         if ((prior.get("review") or {}).get("submission") == sha_text(payload["capsule"])
                 and prior.get("gm") == payload.get("scene")):
-            return {"status": "saved", "id": prior["id"],
+            return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
                     "content_sha": gitio.git(state, "rev-parse", "HEAD:" + gitio.TURN).decode().strip()}
+    prior_rehearsal = None
+    if capsule.get("replay"):
+        require(rehearsal, "Isolated replay is not a live action")
+        prior_rehearsal = _apply_rehearsal(state, capsule["replay"], capsule_key, emit)
     flow = _restore(state, pins_dir, capsule, models, emit)
     if op == "revise":
         packet = flow.revise(payload["correction"])
-        prepared = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal)
+        prepared = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
     accepted = flow.finish(payload["scene"])
     accepted["review"]["submission"] = sha_text(payload["capsule"])
     if rehearsal:
-        return {"status": "verified", "id": accepted["id"], "accepted": accepted}
+        prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
+        prior["turns"].append(accepted)
+        return {"status": "verified", "id": accepted["id"], "accepted": accepted,
+                "replay": _encrypt(capsule_key, prior, "rehearsal history")}
     from time import monotonic
     start = monotonic()
     head = gitio._fetch(state)
@@ -207,7 +235,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     else:
         saved = gitio.publish(state, head, capsule["basis"], accepted)
     emit({"stage": "cas", "seconds": round(monotonic() - start, 3)})
-    return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"]}
+    return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
 
 
 def _send(chat, ref, expected, files):
@@ -259,11 +287,11 @@ def worker(chat, state):
             pins_dir = Path(folder)
             available = {}
             if (chat / PINS).is_file():
-                available = _decrypt(seal, _read(chat / PINS)["sealed"], "installed chapter sources")
+                available = _decrypt(seal, _read(chat / PINS)["sealed"], "chapter cache")
             if request["op"] == "configure":
                 pins = {**available, **body["pins"]}
                 context = _context(state, pins_dir, pins)
-                saved_files[PINS] = {"sealed": _encrypt(seal, pins, "installed chapter sources")}
+                saved_files[PINS] = {"sealed": _encrypt(seal, pins, "chapter cache")}
                 result = {"status": "ready", "id": context.nxt["cursor"]}
             else:
                 if request["op"] == "prepare":
@@ -298,6 +326,7 @@ def main(argv=None):
             parser.add_argument("op", choices=("configure", "prepare", "revise", "finish"))
             parser.add_argument("--prepared", type=Path)
             parser.add_argument("--pins", type=Path)
+            parser.add_argument("--replay", type=Path)
             parser.add_argument("--new-chat", action="store_true")
         else:
             parser.add_argument("--request", type=Path, required=True)
@@ -318,6 +347,8 @@ def main(argv=None):
                                if p.is_file() and HEX.fullmatch(p.name)}
         if previous.get("pin_cache"):
             payload["pin_cache"] = previous["pin_cache"]
+        if args.replay:
+            payload["replay"] = _read(args.replay)["replay"]
     else:
         payload = {"capsule": previous["capsule"], "correction" if args.op == "revise" else "scene": value}
     print(dumps(make_request(args.op, payload, public, client)))

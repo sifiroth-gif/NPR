@@ -147,14 +147,18 @@ class Context:
             self.nxt["lag"]["dice_for"] = self.nxt["next_id"]
             resource = (self.world.get("shiki") or {}).get("chakra")
             if isinstance(resource, dict) and resource.get("at"):
-                self.nxt["chakra"] = resource
+                details = fight.brief(self.world).get("chakra") or {}
+                self.nxt["chakra"] = {**resource, **details}
                 self.nxt["lag"]["chakra_at"] = resource["at"]
             window = ((self.world.get("_fight") or {}).get("active") or {}).get("reaction_window")
             if window:
                 self.nxt["reaction_window"] = window
         shiki = self.world.get("shiki", {})
-        self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment", "posture", "state")
+        self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment")
                              if isinstance(shiki.get(k), str) and shiki[k].strip()}
+        positions = (self.world.get("scene") or {}).get("positions")
+        if isinstance(positions, str) and positions.strip():
+            self.episode.body["positions"] = public_text(positions)
         self.plan = _chapter(self.state, self.nxt, pins, self.world)
         self.story = _story(self.state, self.nxt, pins)
         self.cards = {}

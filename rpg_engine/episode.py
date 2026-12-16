@@ -160,10 +160,25 @@ class Episode:
         _require(self.sources[ident], "No published scene for " + ident)
         return self.sources[ident]
 
+    def _visible_refs(self, values):
+        _require(isinstance(values, list), "Invalid history pointers")
+        result = []
+        for value in values:
+            for ident in ID.findall(value) if isinstance(value, str) else ():
+                if ident in result:
+                    continue
+                try:
+                    self.scene(ident)
+                except (ValueError, KeyError):
+                    continue
+                result.append(ident)
+        return result
+
+
     def visible(self, fields):
         """Arbiter supplies perspective, not source text, file paths or context dumps."""
-        _require(isinstance(fields, dict) and set(fields) == {
-            "setting", "shiki", "senses", "people", "boundary", "history"}, "Invalid visible fields")
+        _require(isinstance(fields, dict) and {
+            "setting", "shiki", "senses", "people", "boundary", "history"} <= fields.keys(), "Invalid visible fields")
         out = {k: public_text(fields[k]) for k in ("setting", "shiki", "senses", "boundary")}
         out["people"] = []
         _require(isinstance(fields["people"], list), "Invalid people")
@@ -171,13 +186,13 @@ class Episode:
             _require(isinstance(person, dict) and set(person) ==
                      {"name", "portrayal", "relationship", "knowledge_limit", "sources"},
                      "Invalid person fields")
-            _require(isinstance(person["sources"], list), "Invalid access sources")
-            for ident in person["sources"]:
-                self.scene(ident)
+            sources = self._visible_refs(person["sources"])
+            person["sources"] = sources
+            if not sources:
+                person["relationship"] = "История отношений не подтверждена источником в этом пакете."
             out["people"].append({k: public_text(v) if k != "sources" else v for k, v in person.items()})
-        _require(isinstance(fields["history"], list), "Invalid history")
         out["episode"] = dict(list(self.recent.items())[-2:])
-        past = fields["history"] + [i for p in out["people"] for i in p["sources"]]
+        past = self._visible_refs(fields["history"]) + [i for p in out["people"] for i in p["sources"]]
         out["history"] = {i: self.scene(i) for i in past if i not in out["episode"]}
         shiki = (self.nxt.get("scene_context") or {}).get("shiki") or {}
         # Prefer rehydrated fields when NEXT had no room for the snapshot.

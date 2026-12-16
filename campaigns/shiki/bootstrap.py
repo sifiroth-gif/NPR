@@ -62,10 +62,9 @@ def compile_setup(lore: dict, roster: dict, session: dict, ontology: dict) -> di
                  "movement": ontology["movement"],
                  "excluded": ontology["exclusions"],
                  "open_questions": ontology["open_questions"]},
-             "narration": "Строгое следование campaigns/shiki/GM_PROTOCOL.md. "
-                          "Дата, время, день и место в начале каждой новой сцены. "
-                          "Все реплики подписаны. Слова и действия игрока литературно "
-                          "встраиваются без изменения смысла, мира и контроля над Шики.",
+             "narration": "Авторское ядро campaigns/shiki/GM_CORE.md. "
+                          "Дата, время, день и место в начале новой сцены. Книжный диалог. "
+                          "Слова и действия игрока литературно встраиваются с сохранением смысла и его воли.",
              "session_planning": "До каждой сессии создавать адресный сюжетный "
                                  "план/ситуации в campaigns/shiki/sessions/. "
                                  "Это намерения, а не подтверждённые игровые события.",

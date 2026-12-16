@@ -24,14 +24,18 @@ def _object(properties):
 
 
 _STRING = {"type": "string"}
-_STRINGS = {"type": "array", "items": _STRING}
+def _array(items):
+    return {"type": "array", "items": items}
+
+
+_STRINGS = _array(_STRING)
 _FACT = _object({
     "kind": {"type": "string", "enum": ["action", "intent", "proposal", "agreement", "obligation",
         "relationship", "trait", "condition", "belief", "fact", "world_line", "contradiction"]},
     "status": {"type": "string", "enum": ["current", "historical", "open", "closed", "uncertain"]},
     "text": _STRING, "actors": _STRINGS, "holder": {"type": ["string", "null"]}, "sources": _STRINGS,
 })
-_FACTS = {"type": "array", "items": _FACT}
+_FACTS = _array(_FACT)
 
 
 def _keeper_format(stage, data):
@@ -48,6 +52,98 @@ def _keeper_format(stage, data):
         properties.update({"line": _STRING, "situation": _STRING, "states": _object(states)})
     return {"type": "json_schema", "json_schema": {"name": "npr_memory", "strict": True,
                                                      "schema": _object(properties)}}
+
+
+REVIEW_TOOL = "record_review"
+_DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
+REVIEW_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
+                 "threads", "obligations", "canon+", "cognition")
+REVIEW_SCHEMA = _object({
+    "status": {"type": "string", "enum": ["accept", "author"]},
+    "units": {"type": "array", "items": {"type": "string", "enum": [
+        "spoken", "done", "attempt", "interrupted", "deferred", "delegated", "context"]}},
+    "evidence": {"type": "array", "items": _object({"id": _STRING, "quote": _STRING})},
+    "patch": _array(_object({"field": {"type": "string", "enum": list(REVIEW_FIELDS)},
+                             "value_json": _STRING})),
+    "scope": {"type": "string", "enum": ["none", "player_will", "mechanics", "canon", "knowledge", "reaction"]},
+    "actor": _STRING,
+    "quote": _STRING,
+    "issue": _STRING,
+})
+
+ARBITRATION_TOOL = "record_arbitration"
+ARBITRATION_SCHEMA = _object({
+    "status": {"type": "string", "enum": ["resolved", "lookup", "blocked"]},
+    "reason": _STRING,
+    "lookup": _object({"turns": _STRINGS, "cards": _STRINGS, "truth": _STRINGS,
+                       "state": _STRINGS, "query": _STRING}),
+    "at": _STRING,
+    "place": _STRING,
+    "scene": _object({"present": _STRINGS, "positions": _STRING}),
+    "patch": _DELTA,
+    "decision": _object({
+        "result": _STRING, "change": _STRING, "acts": _STRINGS, "cause": _STRING,
+        "interventions": _array(_object({"id": _STRING, "at": _STRING, "mode": _STRING,
+                                         "basis": _STRING, "roll_json": _STRING})),
+        "disclosures": _array(_object({"id": _STRING, "channel": _STRING, "access": _STRING})),
+    }),
+    "visible": _object({
+        "setting": _STRING, "shiki": _STRING, "senses": _STRING, "boundary": _STRING,
+        "history": _STRINGS,
+        "people": _array(_object({"name": _STRING, "portrayal": _STRING, "relationship": _STRING,
+                                   "knowledge_limit": _STRING, "sources": _STRINGS})),
+    }),
+    "suggestion": _object({"actor": _STRING, "initiative": _STRING}),
+})
+
+
+def _value(text):
+    return object_response('{"value":' + text + "}")["value"]
+
+
+def _delta(rows):
+    result = {}
+    for entry in rows:
+        key = entry["field"]
+        require(key not in result, "Duplicate delta field")
+        result[key] = _value(entry["value_json"])
+    return result
+
+
+def _arbitration_data(row):
+    if row["status"] == "lookup":
+        return {"lookup": row["lookup"]}
+    if row["status"] == "blocked":
+        return {"blocked": True, "reason": row["reason"]}
+    require(row["status"] == "resolved", "Unknown arbitration status")
+    decision = row["decision"]
+    for item in decision.get("interventions", []):
+        roll = item.pop("roll_json")
+        if roll:
+            item["roll"] = _value(roll)
+    delta = _delta(row.get("patch", []))
+    delta["scene"] = row["scene"]
+    return {"at": row["at"], "place": row["place"], "d": delta,
+            "decision": decision, "visible": row["visible"], "suggestion": row["suggestion"]}
+
+
+def _review_data(row):
+    if row["status"] == "author":
+        return {key: row[key] for key in ("status", "scope", "actor", "quote", "issue")}
+    require(row["status"] == "accept", "Unknown review status")
+    evidence = {entry["id"]: entry["quote"] for entry in row["evidence"]}
+    require(len(evidence) == len(row["evidence"]), "Duplicate evidence slot")
+    return {"status": "accept", "units": row["units"], "evidence": evidence, "delta": _delta(row["patch"])}
+
+
+ARBITRATION = (ARBITRATION_TOOL, "Return grounded possibilities, mechanics, or a source lookup.",
+               ARBITRATION_SCHEMA, _arbitration_data)
+REVIEW = (REVIEW_TOOL, "Return a semantic, source-bound technical review.", REVIEW_SCHEMA, _review_data)
+REQUIRED_ARGUMENTS = {
+    "resolved": {"status", "at", "place", "scene", "decision", "visible"},
+    "lookup": {"status", "lookup"},
+    "blocked": {"status", "reason"},
+}
 
 
 class ProviderUnavailable(RuntimeError):
@@ -100,6 +196,7 @@ class Models:
     def call(self, role, stage, prompt, data, *, deliberate=False):
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
+        tool = None
         if not key:
             raise ProviderUnavailable(role, "missing " + env)
         body = {
@@ -108,8 +205,7 @@ class Models:
                 {"role": "system", "content": prompt},
                 {"role": "user", "content": dumps(data)},
             ],
-            "response_format": {"type": "json_object"},
-            "max_tokens": 5500 if deliberate else 3200,
+            "max_tokens": 9500 if deliberate else 3200,
             "stream": False,
         }
         if role == "keeper":
@@ -121,6 +217,14 @@ class Models:
             body["thinking"] = {"type": "enabled" if deliberate else "disabled"}
             if deliberate:
                 body["reasoning_effort"] = "high"
+            tool = REVIEW if stage in ("submit_review", "repair_review") else ARBITRATION
+        if tool:
+            # The function is an output envelope; it cannot execute code or change state.
+            url = "https://api.deepseek.com/beta/chat/completions"
+            name, description, schema, _ = tool
+            body["tools"] = [{"type": "function", "function": {
+                "name": name, "description": description, "strict": True, "parameters": schema}}]
+            body["tool_choice"] = {"type": "function", "function": {"name": name}}
         request = urllib.request.Request(
             url, dumps(body).encode("utf-8"),
             {"Content-Type": "application/json", "Authorization": "Bearer " + key},
@@ -134,23 +238,25 @@ class Models:
             require(isinstance(usage, dict), "invalid usage")
             if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
-            try:
+            if not tool:
                 return self._content(response, role)
-            except ProviderUnavailable as malformed:
-                if role != "arbiter" or malformed.reason not in ("empty JSON", "malformed JSON"):
+            try:
+                return self._tool_content(response, role, tool)
+            except ProviderUnavailable as error:
+                if tool is not ARBITRATION or not error.reason.startswith("malformed structured arguments"):
                     raise
-                # DeepSeek's JSON mode can return blank content on invalid JSON.
-                # A single format recovery can reuse the same mechanical input.
-                self._emit(stage + "_json_failure", role, model, deliberate, start, usage, malformed.reason)
-                body.pop("response_format")
-                body["messages"][0]["content"] = (
-                    "Respond with one syntactically valid JSON object, without Markdown.\n"
-                    + body["messages"][0]["content"])
+                # One format repair. Feed the previous structured answer, when readable, as data.
+                self._emit(stage + "_format_failure", role, model, deliberate, start, usage, error.reason)
+                call = response["choices"][0]["message"]["tool_calls"][0]["function"]
+                body["messages"][1]["content"] = dumps({**data, "format_repair": error.reason,
+                    "prior_arguments": call.get("arguments", "")})
+                body["messages"][0]["content"] = (prompt + "\nИсправь только структуру вызова. "
+                                                  "Сохрани исход, данные, кости и причинные основания.")
                 retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                 start = time.monotonic()
                 response = self._send(retry, role)
                 usage = response.get("usage") or {}
-                return self._content(response, role)
+                return self._tool_content(response, role, tool)
         except (ValueError, KeyError, TypeError, IndexError, AttributeError):
             status = "invalid provider envelope"
             raise ProviderUnavailable(role, status) from None
@@ -170,6 +276,38 @@ class Models:
             raise ProviderUnavailable(role, f"http {error.code}") from None
         except (urllib.error.URLError, TimeoutError, OSError):
             raise ProviderUnavailable(role, "transport timeout or failure") from None
+
+    @staticmethod
+    def _tool_content(response, role, tool):
+        name, _, schema, decode = tool
+        choice = response["choices"][0]
+        calls = choice["message"].get("tool_calls") or []
+        if choice.get("finish_reason") not in ("tool_calls", "stop") or len(calls) != 1:
+            raise ProviderUnavailable(role, "incomplete structured " + name)
+        function = calls[0]["function"]
+        if function.get("name") != name:
+            raise ProviderUnavailable(role, "unexpected structured response envelope")
+        try:
+            arguments = object_response(function["arguments"])
+            required = REQUIRED_ARGUMENTS.get(arguments.get("status"), set(schema["properties"])) \
+                if tool is ARBITRATION else set(schema["properties"])
+            missing = required - arguments.keys()
+            require(not missing, "missing " + ", ".join(sorted(missing)))
+            if tool is ARBITRATION:
+                arguments.setdefault("suggestion", {})
+            return decode(arguments)
+        except (ValueError, KeyError, TypeError, AttributeError) as error:
+            if isinstance(error, json.JSONDecodeError):
+                issue = "invalid JSON at " + str(error.pos)
+            elif isinstance(error, KeyError) and error.args[0] in {
+                    "field", "value_json", "roll_json", "status", "patch", "scene", "suggestion"}:
+                issue = "missing " + error.args[0]
+            elif isinstance(error, ValueError) and str(error).startswith(("missing ", "Duplicate delta field")):
+                issue = str(error)
+            else:
+                issue = "invalid value"
+            raise ProviderUnavailable(role, "malformed structured arguments for " + name + " (" + issue + ")") from None
+
 
     @staticmethod
     def _content(response, role):

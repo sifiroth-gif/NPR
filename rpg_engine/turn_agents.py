@@ -7,12 +7,13 @@ from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions)
-from .agent_api import require, sha_text
+from .agent_api import REVIEW_FIELDS, require, sha_text
 from .episode import ACTOR, ID, public_text
 
-REVIEW_PATCH = {"scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
-                "threads", "obligations", "canon+", "cognition"}
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
+REVIEW_SCOPES = {"player_will", "mechanics", "canon", "knowledge", "reaction"}
+MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
+                     "world_reviewed", "truth", "must_done", "news_delivered"}
 LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
 
 
@@ -70,8 +71,12 @@ def _evidence_slots(turn, locked):
 
 
 def _patch(d, patch):
-    require(isinstance(patch, dict) and set(patch) <= REVIEW_PATCH, "Review tried to change locked mechanics")
-    for key, value in patch.items():
+    require(isinstance(patch, dict), "Invalid technical review delta")
+    # The review may restate fixed outcomes, but this projection cannot write them.
+    for key in REVIEW_FIELDS:
+        if key not in patch:
+            continue
+        value = patch[key]
         if isinstance(value, dict) and isinstance(d.get(key), dict):
             _patch_fields(d[key], value)
         else:
@@ -166,6 +171,8 @@ class Turn:
         unresolved = []
         for row in answer["facts"]:
             try:
+                if row["kind"] == "contradiction":
+                    require(len(set(row["sources"])) >= 2, "A contradiction needs both source IDs")
                 self.memory.extend(agent_memory.validate_rows([row], self.sources))
             except (ValueError, KeyError, TypeError) as error:
                 # The unconfirmed reading can help the arbiter locate evidence,
@@ -197,15 +204,16 @@ class Turn:
         nxt = self.ctx.nxt
         data = self.data
         complex_turn = bool({"combat", "medical", "medicine"} & set(data.get("routes", [])) or
-                            nxt.get("reaction_window") or nxt.get("must") or correction)
+                            nxt.get("reaction_window") or nxt.get("must"))
         if correction:
-            data = {**data, "author_correction": correction, "previous_proposal": self.outcome}
+            data = {**data, "author_correction": correction, "previous_proposal": {
+                key: self.outcome[key] for key in ("at", "place", "d", "decision")}}
         from .agent_api import dumps
         system = prompts.ARBITRATE + "\nПравила мира:\n" + dumps(data["rules"])
         request = {key: value for key, value in data.items() if key != "rules"}
         answer = self.models.call("arbiter", "revise" if correction else "arbitrate",
                                   system, request, deliberate=complex_turn)
-        if set(answer) == {"lookup"}:
+        if "lookup" in answer and "d" not in answer:
             query = answer["lookup"]
             require(isinstance(query, dict) and set(query) <= LOOKUP_FIELDS, "Invalid source request")
             for key in ("turns", "cards", "truth", "state"):
@@ -217,16 +225,42 @@ class Turn:
             answer = self.models.call("arbiter", "resolve_sources", system +
                                       "\nЗапрос источника уже выполнен. Верни решение или blocked.",
                                       {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
-        require(set(answer) == {"at", "place", "d", "decision", "visible", "suggestion"}, "Arbitration blocked")
+        mandatory = {"at", "place", "d", "visible"}
+        if answer.get("blocked") is True:
+            raise ValueError("Arbitration found no grounded outcome: " + str(answer.get("reason", ""))[:180])
+        require(mandatory <= answer.keys(), "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())))
+        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion", "decision", "interventions", "disclosures"}}
+        answer.setdefault("suggestion", "")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
         d = answer["d"]
         require(isinstance(d, dict) and isinstance(d.get("scene"), dict)
                 and isinstance(d["scene"].get("present"), list), "Missing scene roster")
         require(all(isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in
                     [*d["scene"]["present"], *(d.get("cast") or {})]), "Invalid actor ID")
-        decision = answer["decision"]
-        require(isinstance(decision, dict) and set(decision) == {
-            "result", "change", "acts", "cause", "interventions", "disclosures"}, "Missing causal decision")
+        raw_visible = answer["visible"]
+        require(isinstance(raw_visible, dict), "Missing perceivable context")
+        decision = answer.get("decision") or {}
+        require(isinstance(decision, dict), "Missing causal decision")
+        physical = bool(d.get("rolls") or d.get("chakra") or d.get("heal") or
+                        (d.get("fight") or {}).get("wounds") or (d.get("fight") or {}).get("rolls"))
+        outcome = decision.get("result") or raw_visible.get("outcome") or raw_visible.get("result")
+        require(outcome or not physical, "A mechanical proposal must state its observed outcome")
+        setting = raw_visible.get("setting") or answer["place"]
+        decision = {
+            "result": outcome or setting,
+            "change": decision.get("change") or raw_visible.get("change") or setting,
+            "acts": decision.get("acts") or raw_visible.get("acts") or [],
+            "cause": decision.get("cause") or "Текущая сцена и актуальные условия.",
+            "interventions": decision.get("interventions", answer.get("interventions", [])),
+            "disclosures": decision.get("disclosures", answer.get("disclosures", [])),
+        }
+        answer["decision"] = decision
+        state_body = self.ctx.episode.body
+        answer["visible"] = {
+            "setting": setting, "shiki": " ".join(state_body.values()) or "Состояние продолжается.",
+            "senses": "Обстановка доступна восприятию Шики.", "people": [], "history": [],
+            "boundary": "Ближайшая естественная граница сцены.",
+        } | {key: value for key, value in raw_visible.items() if value}
         require(all(isinstance(decision[key], list) for key in ("acts", "interventions", "disclosures")),
                 "Invalid decisions")
         _pool(d, nxt, self.ctx.world)
@@ -235,10 +269,14 @@ class Turn:
         # Verify a proposed reaction before giving the writer an attack outcome.
         self._preview_reaction(turn)
         visible = self.ctx.episode.visible(answer["visible"])
+        suggestion = answer["suggestion"]
         visible.update({"place": public_text(answer["place"]), "time": hot.heading(answer["at"]),
                         "outcome": public_text(decision["result"]), "change": public_text(decision["change"]),
                         "acts": [public_text(value) for value in decision["acts"]],
-                        "suggestion": public_text(answer["suggestion"]) if answer["suggestion"] else "",
+                        "suggestion": {"actor": suggestion["actor"],
+                                       "initiative": public_text(suggestion["initiative"])}
+                        if isinstance(suggestion, dict) and suggestion.get("actor")
+                        and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
         opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
         if opening:
@@ -271,10 +309,17 @@ class Turn:
         turn["gm"] = gm
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
+                   "pre_scene_turn": self.ctx.nxt["cursor"],
                    "sources": self.data["sources"], "recent_memory": self.memory,
                    "actors": turn["d"]["scene"]["present"]}
+        confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         review_data = {**payload, "units": player_gate.units(self.player),
-                       "outcome": self.outcome, "rules": self.data["rules"], "world": self.data["world"],
+                       "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed,
+                                     "chapter": self.locked["receipt"]},
+                       "rules": self.data["rules"], "world": self.data["world"],
+                       "editable_fields": REVIEW_FIELDS,
+                       "established": {key: self.data["next"][key] for key in
+                                       ("canon", "fences", "scene_facts") if key in self.data["next"]},
                        "available_evidence": dst}
         with ThreadPoolExecutor(max_workers=2) as pool:
             keeper = pool.submit(self.models.call, "keeper", "extract", prompts.EXTRACT, payload)
@@ -304,20 +349,29 @@ class Turn:
         require(isinstance(extracted, dict) and set(extracted) == {
             "line", "situation", "states", "facts"}, "Invalid memory extraction")
         allowed = set(turn["d"]["scene"]["present"])
+        proposed = set(self.outcome["d"]["scene"]["present"])
         states = extracted["states"]
-        require(isinstance(states, dict) and set(states) <= allowed, "Unknown actor in memory extraction")
+        require(isinstance(states, dict) and set(states) <= allowed | proposed,
+                "Unknown actor in memory extraction")
         turn["line"] = _text(extracted["line"], "chronicle", hot.LINE_LIMIT)
         facts = []
+        require(isinstance(extracted["facts"], list), "Invalid extracted facts")
         for row in extracted["facts"]:
+            require(isinstance(row, dict), "Invalid extracted fact")
+            # A primary source from an earlier scene alone is recall. Preserve
+            # it in the original archive instead of recording a new change here.
+            if turn["id"] not in (row.get("sources") or []):
+                continue
             if row.get("kind") == "belief" and row.get("holder") is None:
                 # Preserve the uncertainty without attaching it to a guessed character.
-                row = {**row, "kind": "contradiction", "status": "uncertain",
-                       "text": "Носитель убеждения не установлен. " + row["text"]}
+                row = {**row, "status": "uncertain"}
+            if row.get("kind") == "contradiction" and len(set(row["sources"])) < 2:
+                continue
             facts.append(row)
         turn["agent_memory"] = agent_memory.pack(turn, facts, _scene_hashes(self.ctx, self.sources))
         turn["d"]["scene"]["situation"] = _text(extracted["situation"], "situation", 1800)
         for actor, state in states.items():
-            if state is None:
+            if state is None or actor not in allowed:
                 continue
             cards = turn["d"].setdefault("cast", {})
             if actor not in cards:
@@ -325,16 +379,39 @@ class Turn:
             if isinstance(cards[actor], dict):
                 cards[actor].setdefault("state", _text(state, "NPC state", 1800))
 
+    def _played_delta(self, proposed):
+        """Keep simulated world changes; derive present people's conduct from the actual prose."""
+        recorded = copy.deepcopy(proposed)
+        present = set(recorded["scene"]["present"]) | set(
+            (self.ctx.world.get("scene") or {}).get("present") or [])
+        cast = recorded.get("cast") or {}
+        recorded["cast"] = {actor: patch for actor, patch in cast.items() if actor not in present}
+        if "knowledge_events" in recorded:
+            recorded["knowledge_events"] = [
+                event for event in recorded["knowledge_events"] if event.get("actor") not in present]
+        for field in ("shiki", "entity_facts", "cognition", "canon+", "obligations"):
+            recorded.pop(field, None)
+        return recorded
+
     def _finalize(self, base, extracted, review):
         start = monotonic()
         turn = copy.deepcopy(base)
         gm = turn["gm"]
         if review.get("status") == "author":
+            scope = review.get("scope")
+            require(scope in REVIEW_SCOPES, "Recheck: an author objection needs a factual scope")
+            require(scope != "player_will" or review.get("actor") == "shiki",
+                    "Recheck: NPC initiative is not a player action")
+            quote = review.get("quote")
+            require(isinstance(quote, str) and quote.strip() and quote in gm,
+                    "Recheck: quote the concrete factual conflict in the scene")
             raise AuthorRevision(_text(review["issue"], "issue", 800))
-        require(set(review) == {"status", "units", "evidence", "delta"} and review["status"] == "accept",
-                "Invalid technical review")
-        turn["review"]["agency"] = {"units": review["units"], "player_sha": sha_text(self.player),
+        require(review.get("status") in ("accept", "accepted"), "Invalid technical review")
+        review = {"evidence": {}, "delta": {}, "units": [], **review}
+        units = review["units"] if player_gate.units(self.player) else []
+        turn["review"]["agency"] = {"units": units, "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
+        turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], review["delta"])
         self._extract(turn, extracted)
         for key, _, row, field in _evidence_slots(turn, self.locked):
@@ -358,10 +435,13 @@ class Turn:
         known = dict(self.sources)
         for event in turn["d"].get("knowledge_events") or []:
             ident = event["source"]
-            if ident != turn["id"] and ID.fullmatch(ident) and self.ctx.episode.record(ident):
-                known.setdefault(ident, {})
+            if ident != turn["id"] and ID.fullmatch(ident):
+                record = self.ctx.episode.record(ident)
+                if record:
+                    known.setdefault(ident, record)
         errors = live_scene.validate_admission(self.ctx.world, turn, policy=policy,
-                                               accepted=[{"id": ident} for ident in known])
+                                               accepted=[{"id": ident, "kind": record.get("kind")}
+                                                         for ident, record in known.items()])
         require(not errors, "; ".join(errors))
         if (turn["d"].get("entity_facts") or turn["d"].get("things") or turn["d"].get("body_status")):
             from .entity_memory import load

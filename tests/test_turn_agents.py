@@ -88,7 +88,8 @@ class Models:
                     "states": {"nori": "Папка на коленях."},
                     "facts": [fact("action", "Экземпляр остаётся у Нори", NEW)]}
         if self.author:
-            return {"status": "author", "issue": "Изменилось решение Шики."}
+            return {"status": "author", "scope": "player_will", "actor": "shiki",
+                    "quote": "Шики кивнул.", "issue": "Изменилось решение Шики."}
         if self.malformed and stage == "submit_review":
             return {"status": "accept", "units": [], "evidence": {}, "delta": {}}
         return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {}}
@@ -159,6 +160,69 @@ class TurnTests(unittest.TestCase):
             hot.validate_turn(broken)
         with self.assertRaises(ValueError):
             agent_memory.pack(accepted, [fact("belief", "Ошибочно", "s01.text.001")], {})
+
+    def test_author_packet_has_an_open_reaction_and_no_premature_wound(self):
+        class Battle(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "arbitrate":
+                    answer["d"]["fight"] = {
+                        "start": {"id": "yard"},
+                        "foes": {"enemy": {"name": "Противник", "rank": "jonin"}},
+                        "reaction": {"open": {"id": NEW, "perception": "Движение в дверях",
+                            "position": "Шики возле стола", "window": "Шики успевает ответить",
+                            "attacks": [{"key": "a", "by": "enemy", "skill": "taijutsu",
+                                         "threat": "противник начал движение", "risk": "рана"}]}},
+                    }
+                    answer["d"]["cast"] = {"nori": {"state": "Предложенная реакция арбитра"},
+                                           "courier": {"state": "Независимо отправил письмо"}}
+                return answer
+
+        flow = Turn(isolated.Context(self.root), Battle(), PLAYER)
+        visible = flow.prepare()
+        self.assertIn("успевает ответить", visible["reaction"]["window"])
+        self.assertNotIn("wounds", flow.outcome["d"]["fight"])
+        turn = flow.finish(GM)
+        self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
+        self.assertEqual(turn["d"]["cast"]["courier"]["state"], "Независимо отправил письмо")
+        self.assertNotIn("wounds", turn["d"]["fight"])
+
+    def test_editor_never_receives_optional_npc_direction(self):
+        class Editor(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                if stage.startswith("submit_review"):
+                    self.stages.append(stage)
+                    if "outcome" in data or "suggestion" in data:
+                        raise AssertionError("The writer's creative directions reached the technical gate")
+                    return {"status": "author", "scope": "player_will", "actor": "nori",
+                            "quote": "Экземпляр пока остался у Нори.", "issue": "Инициатива Нори."}
+                return super().call(role, stage, prompt, data, **kwargs)
+
+        flow = Turn(isolated.Context(self.root), Editor(), PLAYER)
+        flow.prepare()
+        self.assertEqual(flow.finish(GM)["gm"], GM)
+
+    def test_contradiction_requires_two_sources_and_review_cannot_rewrite_clock(self):
+        class NoisyProviders(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["facts"].extend([
+                        fact("belief", "Кто-то считает, что письмо уже отправлено.", NEW),
+                        fact("contradiction", "Нет отдельного подтверждения отправки.", NEW),
+                    ])
+                if stage == "submit_review":
+                    answer["delta"]["clocks"] = {"courier": {"done": "Переписанный исход"}}
+                return answer
+
+        flow = Turn(isolated.Context(self.root), NoisyProviders(), PLAYER)
+        flow.prepare()
+        turn = flow.finish(GM)
+        self.assertEqual(turn["d"]["clocks"]["courier"]["done"], "Курьер независимо отправил письмо.")
+        facts = turn["agent_memory"]["facts"]
+        self.assertEqual([row["kind"] for row in facts], ["action", "belief"])
+        self.assertEqual(facts[1]["status"], "uncertain")
+        self.assertIsNone(facts[1]["holder"])
 
     def test_unavailable_model_and_author_revision_are_not_saved(self):
         flow = self.flow()
