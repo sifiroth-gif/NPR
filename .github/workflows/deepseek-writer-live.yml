@@ -15,6 +15,7 @@ jobs:
       github.repository == 'sifiroth-gif/NPR' &&
       github.event.repository.private == false &&
       vars.NPR_DEEPSEEK_ENABLED == 'true' &&
+      vars.NPR_DEEPSEEK_SOLE_WRITER_ENABLED == 'true' &&
       github.ref == 'refs/heads/game-state/shiki' &&
       (github.event_name == 'workflow_dispatch' ||
        startsWith(github.event.head_commit.message, 'shiki writer: s'))
