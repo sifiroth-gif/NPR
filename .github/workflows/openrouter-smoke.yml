@@ -1,0 +1,50 @@
+name: OpenRouter isolated smoke test
+on:
+  push:
+    branches:
+      - tech/openrouter-smoke-2026-12-16
+    paths:
+      - .github/workflows/openrouter-smoke.yml
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check authentication and free completion
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.error
+          key = os.environ.get("OPENROUTER_API_KEY")
+          if not key:
+              raise SystemExit("FAIL: secret unavailable")
+          def request(path, payload=None):
+              req = urllib.request.Request("https://openrouter.ai/api/v1/" + path,
+                  data=json.dumps(payload).encode() if payload is not None else None,
+                  headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=45) as r:
+                      print(path, "HTTP", r.status, flush=True)
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  print(path, "HTTP", e.code, flush=True)
+                  raise SystemExit(1)
+          info = request("key").get("data", {})
+          print("Authentication OK; key limit:", info.get("limit"))
+          models = request("models").get("data", [])
+          target = "z-ai/glm-5.3:free"
+          chosen = next((m for m in models if m.get("id") == target), None)
+          if not chosen:
+              raise SystemExit("Authentication OK; requested free model not listed")
+          price = chosen.get("pricing", {})
+          if any(float(price.get(k, "-1")) != 0 for k in ("prompt", "completion")):
+              raise SystemExit("Refusing nonzero or unknown token pricing")
+          print("Listed model:", target, "context:", chosen.get("context_length"))
+          response = request("chat/completions", {"model": target, "messages": [{"role":"user","content":"Reply with OK only."}], "max_tokens": 64, "provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0}}})
+          choice = response.get("choices", [])
+          if not choice or not choice[0].get("message", {}).get("content"):
+              raise SystemExit("FAIL: no completion content")
+          print("Free completion OK; usage cost:", response.get("usage", {}).get("cost"))
+          PY
