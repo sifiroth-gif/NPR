@@ -1,4 +1,4 @@
-name: GLM Flash complete-cycle trial s47.text.018
+name: Nemotron versus Qwen real memory evidence selection
 on:
   push:
     branches: [tech/openrouter-smoke-2026-12-16]
@@ -6,14 +6,18 @@ on:
 permissions:
   contents: read
 jobs:
-  replay:
+  compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free]
+        state: [8934509926287dc99d41636bc9a0387cbbbf351f, 906e69725c0e30ac7e4d8d3f67dcd30337f056d1, 544281316386138372337358483ccd7698131017]
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ddaa344db0ba9cd3e17f22d97dbda29e82471726
-          fetch-depth: 1
+          ref: ${{ matrix.state }}
           path: state
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -21,56 +25,59 @@ jobs:
           ref: b43f4dc2e4aed102f2c858e9eb9da09a3f2dd3b5
           path: engine
           persist-credentials: false
-      - name: One new GLM Flash scene, no canonical writes
+      - name: Compare exact historical Qwen inputs and validated answers
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MODEL: ${{ matrix.model }}
           PYTHONPATH: ${{ github.workspace }}/engine
         run: |
           python - <<'PY'
-          import json,os,time,hashlib,urllib.request,urllib.error
+          import json,os,time,urllib.request,urllib.error
           from pathlib import Path
-          from rpg_engine import deepseek_writer as w
-          root=Path("state").resolve()
-          packet=json.loads("{\"schema\":\"npr-deepseek-writer/1\",\"id\":\"s47.text.018\",\"predecessor\":\"s47.text.017\",\"turn_sha\":\"d4ee823211a0325cf45ea1e9e4e4abff8840b90a\",\"player\":\"#встаю, сажусь за стол# составьте документ каким вы его видите и мы сядем разбираться. Ещё раз, документ, отразите условия, соображения на основании которых вы готовы развивать эту линию. Или.....#встаю ищу диктофон, если нужно выхожу и спрашиваю в концелярии, дальше прямой речью. Шики досконально знает все нормативно правовые акты работы исключительно формальным, бюрократическим языком проговаривает документ на котором будет основана деятельность советников и заместителей условиями, разграничением обязанностей, в общем весь документ, все это прямой речью с ссылками на документы, их можешь придумать, а ещё это должно быть удивительно для сидящих ведь Шики всегда говорил и говорит что не любит документы#\",\"header\":\"**Суббота, 16 сентября 1305 года · 18:40–19:00**\",\"place\":\"Футигакурэ. Кабинет Сэнкагэ.\",\"decision\":\"Встаёт с пола, садится за стол и произносит всю заданную реплику вплоть до «Или…». Встаёт, ищет диктофон; в кабинете его нет, в канцелярии получает исправный служебный аппарат, возвращается. Диктует полный рабочий проект нормативного положения на основании известных ему актов; игрок делегировал речь при поиске аппарата и весь юридический документ с вымышленными местными ссылками. В остальном новые осознанные реплики и решения Шики не делегированы. Проект должен сохранять предложенные условия: Тобирама условно готов одновременно стать вторым советником и первым заместителем на испытательный месяц, остаётся жителем Конохи, не вступает в шиноби Футигакурэ, сохраняет своё время и исследования; Итачи уже первый советник. У главы последнее слово при дееспособности; при отсутствии главы совместное решение, при разногласии сначала поиск альтернативы, затем в своей сфере решает Тобирама (организация и безопасность) или Итачи (отношения и условия жизни людей), в смешанном вопросе — менее лично заинтересованный с открытым обоснованием. Общее управление обсуждают втроём; клиническая самостоятельность Карин сохраняется. Полноценный проект с конкретными правилами полномочий, подотчётности, замещения, неотложных действий, пересмотра, назначения и вступления в силу только после согласования и утверждения. Не создавать новых органов, внешних договоров и состоявшихся назначений. Диктовка целиком в прямой речи. Итачи и Тобирама реагируют самостоятельно; знают, что Шики не любит документы, но сталкиваются с неожиданной профессиональной компетентностью. 18:40–19:00. Закончить после диктовки и реакций, перед следующим решением Шики.\",\"reference\":\"ensemble\",\"episode_start\":\"s47.text.012\",\"writing_mode\":\"extended\",\"source_ids\":[\"s46.text.074\",\"s46.text.071\",\"s47.text.014\",\"s47.text.016\",\"s47.text.017\"],\"voice_sources\":{\"Итачи Учиха\":[\"s20.text.037\",\"s44.text.021\",\"s46.text.039\"],\"Тобирама Сенджу\":[\"s24.text.018\",\"s46.text.071\",\"s46.text.075\"]},\"visible\":{\"setting\":\"Шики сидит на полу у стены под открытым окном; Итачи и Тобирама на стульях у стола. Чистый лист на краю стола, чернильница, кисть, тетрадь Сенджу, сумка у его стула. Шляпа Шики на столе, коммуникатор на подоконнике. Вечер, первые огни над рекой. В канцелярии за стеной можно получить служебный диктофон.\",\"people\":\"Итачи Учиха, давний друг, бывший пациент, первый советник, длинные чёрные волосы, тонкие возрастные морщины, протектор Футигакурэ. Тобирама Сенджу, физически около 53 лет, белые волосы, красные глаза, морщины, тёмное косодэ, бывший Второй Хокагэ, системный ум, независимый исследователь печатей. Не превращать в хор восхищения.\",\"senses\":\"Шики без боли, свободные движения. Пережитая злость и усталость после трудного разговора не исчезают мгновенно; профессиональная компетентность и нелюбовь к бумажной работе существуют одновременно.\",\"boundary\":\"Полный проект продиктован, не подписан и не утверждён. NPC реагируют, следующий сознательный выбор Шики остаётся игроку.\",\"known_facts\":\"Тобирама согласен только условно. Итачи первый советник. Согласованные предложения и ещё не утверждённые условия — в принятых сценах 012–017. Деревня независимая, медицинской специализации, с госпиталем, отрядами, хозяйственной службой, канцелярией и казначейством.\"}}")
-          assert w.blob(root,"recovery/TURN.json")==packet["turn_sha"]
-          (root/w.REQUEST).write_text(json.dumps(packet,ensure_ascii=False),encoding="utf-8")
-          assert packet["id"]=="s47.text.018" and packet["predecessor"]=="s47.text.017"
-          context=w.author_input(root,packet)
-          original=w.model_payload(packet,context)
-          messages=original["messages"]
-          serialized=json.dumps(messages,ensure_ascii=False,separators=(",",":")).encode()
-          print("EPISODE",len(context["visible"].get("episode",{})),"HISTORY",len(context["visible"].get("history",{})),flush=True)
-          print("INPUT_SHA256",hashlib.sha256(serialized).hexdigest(),"bytes",len(serialized),flush=True)
+          from rpg_engine import qwen_assist as q, qwen_bridge as b
+          root=Path("state")
+          receipt=json.loads((root/b.SIDE).read_text())
+          sources={}
+          for ident,(start,end) in receipt["ranges"].items():
+              gm,sha=b._archive(root,ident)
+              assert sha==receipt["source_hashes"][ident]
+              sources[ident]=gm[start:end]
+          req=q.packet(receipt["anchor"],sources,task="prepare")
+          baseline=receipt["advice"]
+          assert q.validate(req,{"items":baseline["items"]})==baseline
+          print("CASE",req["cursor"],"REQUEST_SHA256",q.digest(req),flush=True)
+          print("SOURCES",json.dumps(sources,ensure_ascii=False),flush=True)
+          print("QWEN",json.dumps(baseline["items"],ensure_ascii=False),flush=True)
           key=os.environ["OPENROUTER_API_KEY"]
+          model=os.environ["MODEL"]
           def call(path,payload=None):
               req=urllib.request.Request("https://openrouter.ai/api/v1/"+path,data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode(),headers={"Authorization":"Bearer "+key,"Content-Type":"application/json"})
               try:
-                  with urllib.request.urlopen(req,timeout=240) as r: return json.load(r)
+                  with urllib.request.urlopen(req,timeout=90) as r: return json.load(r)
               except urllib.error.HTTPError as e:
-                  print("HTTP",e.code,flush=True)
+                  print("HTTP",e.code,"retry_after",e.headers.get("Retry-After"),flush=True)
                   raise SystemExit(1)
-          model="z-ai/glm-5.3-flash"
           item=next((x for x in call("models")["data"] if x.get("id")==model),None)
-          limits={"prompt":0.042,"completion":0.184,"request":0}
-          assert item and all(0<=float(item.get("pricing",{}).get(k,0 if k=="request" else -1))*1000000<=v+1e-10 for k,v in limits.items()),"price changed or unavailable"
-          print("MODEL_PRICING",item["pricing"],flush=True)
-          budget=original.get("max_tokens",16384)
-          assert budget<=65536
-          payload={"model":model,"messages":messages,"max_tokens":budget,"provider":{"allow_fallbacks":False,"max_price":limits}}
-          if "reasoning" in item.get("supported_parameters",[]): payload["reasoning"]={"effort":"low"}
+          assert item and all(float(item.get("pricing",{}).get(k,0 if k=="request" else -1))==0 for k in ("prompt","completion","request")), "not free"
+          payload={"model":model,"messages":[{"role":"system","content":q.PREP_PROMPT},{"role":"user","content":json.dumps(req,ensure_ascii=False)}],"max_tokens":384,"temperature":0.1,"provider":{"allow_fallbacks":False,"max_price":{"prompt":0,"completion":0,"request":0}}}
+          supported=item.get("supported_parameters",[])
+          if "reasoning" in supported: payload["reasoning"]={"enabled":False}
+          if "response_format" in supported: payload["response_format"]={"type":"json_object"}
+          if "seed" in supported: payload["seed"]=42
+          print("PARAMETERS",json.dumps({k:v for k,v in payload.items() if k!="messages"}),flush=True)
           t=time.monotonic()
           result=call("chat/completions",payload)
           usage=result.get("usage") or {}
-          print("RESULT",round(time.monotonic()-t,2),"seconds",result.get("model"),result.get("provider"),json.dumps(usage),flush=True)
-          assert result.get("model")==model and 0<=float(usage["cost"])<=0.06,"unexpected model or cost"
+          print("RESULT",round(time.monotonic()-t,3),"seconds",result.get("model"),result.get("provider"),json.dumps(usage),flush=True)
+          assert result.get("model")==model and float(usage["cost"])==0,"unexpected model or cost"
           choice=result["choices"][0]
+          raw=choice["message"].get("content") or ""
           print("FINISH",choice.get("finish_reason"),flush=True)
-          if hasattr(w,"final_output"): gm,facts=w.final_output(choice)
-          else: gm=w.final_prose(choice)
-          print("SAMPLE_START",flush=True)
-          print(gm,flush=True)
-          print("SAMPLE_END",flush=True)
-          print("FACTS_START",flush=True)
-          print(facts,flush=True)
-          print("FACTS_END",flush=True)
+          print("ANSWER",json.dumps(raw,ensure_ascii=False),flush=True)
+          try:
+              assert choice["finish_reason"]=="stop","incomplete"
+              validated=q.validate(req,json.loads(raw))
+              print("VALID",json.dumps(validated["items"],ensure_ascii=False),flush=True)
+          except Exception as e:
+              print("INVALID",type(e).__name__,str(e),flush=True)
           PY
