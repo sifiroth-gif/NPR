@@ -1,0 +1,65 @@
+name: NPR literary turn
+on:
+  push:
+    branches: [npr/chat, architecture/literary-orchestration]
+    paths: [NPR_REQUEST.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: npr-chat-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  turn:
+    if: github.repository == 'sifiroth-gif/NPR' && (github.ref == 'refs/heads/npr/chat' || github.ref == 'refs/heads/architecture/literary-orchestration')
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: _chat
+          fetch-depth: 2
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name == 'npr/chat' && 'main' || github.sha }}
+          path: _engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name == 'npr/chat' && 'game-state/shiki' || 'backup/shiki-before-literary-orchestration-2026-12-16' }}
+          path: _state
+          fetch-depth: 24
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/campaign.sqlite
+            !/recovery/sqlite/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install inference and transport dependencies
+        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt -r _engine/requirements-chat.txt
+      - name: Cached E5 model
+        uses: actions/cache@v4
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
+      - name: Prepare E5 if cold
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+        run: python -m rpg_engine meaning-fetch --dir .npr-meaning
+      - name: Execute the authenticated chat command
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+          NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NPR_BRIDGE_KEY: ${{ secrets.NPR_BRIDGE_KEY }}
+          NPR_CHAT_REF: refs/heads/${{ github.ref_name }}
+        run: |
+          git -C _chat config user.name "github-actions[bot]"
+          git -C _chat config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C _state config user.name "github-actions[bot]"
+          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m rpg_engine.chat_bridge worker --chat _chat --state _state
