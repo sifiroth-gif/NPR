@@ -10,7 +10,7 @@ from pathlib import Path
 from rpg_engine import agent_memory, fight, hot, isolated, overlay, player_gate
 from rpg_engine.agent_api import ProviderUnavailable, sha_text
 from rpg_engine.scene_host import Conflict, git, publish, snapshot
-from rpg_engine.turn_agents import Turn
+from rpg_engine.turn_agents import NeedsArbitration, Turn
 from tests.test_hot import base
 
 AT, END = "0028-09-16T15:02:00", "0028-09-16T15:02:01"
@@ -102,6 +102,43 @@ class TurnTests(unittest.TestCase):
 
     def flow(self):
         return Turn(isolated.Context(self.root), self.models, PLAYER, new_chat=True)
+
+    def test_dialogue_without_models(self):
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        turn = flow.finish(GM, projection={"line": "Шики кивнул.",
+                                          "situation": "Экземпляр остался у Нори.",
+                                          "states": {"nori": "Папка на коленях."}})
+        self.assertEqual(self.models.stages, [])
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(turn["review"]["agency"]["units"], ["done"])
+        self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
+        self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+
+    def test_dialogue_cannot_cross_clock_or_open_reaction(self):
+        flow = self.flow()
+        flow.ctx.world.setdefault("offscreen", {}).setdefault("clocks", {})["deadline"] = {
+            "what": "Отправить письмо", "due": END}
+        with self.assertRaises(NeedsArbitration):
+            flow.prepare_dialogue(END)
+        flow.ctx.nxt["reaction_window"] = {"id": OLD}
+        with self.assertRaises(NeedsArbitration):
+            flow.prepare_dialogue(AT)
+        self.assertEqual(self.models.stages, [])
+
+    def test_duplicate_unrequested_evidence_does_not_block_prose(self):
+        class Keeper(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["evidence"] = [{"id": "noise", "quote": "Шики кивнул."}] * 2
+                return answer
+
+        models = Keeper()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        flow.prepare()
+        self.assertEqual(flow.finish(GM)["gm"], GM)
+        self.assertEqual(models.stages, ["recall", "arbitrate", "extract"])
 
     def test_prepare_revise_and_save_with_independent_clock(self):
         before = (self.root / hot.TURN_PATH).read_bytes()

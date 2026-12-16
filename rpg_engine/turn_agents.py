@@ -5,7 +5,7 @@ import copy
 from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
-               hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions)
+               hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
 from .agent_api import PROJECTION_FIELDS, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 
@@ -13,6 +13,10 @@ TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reacti
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
                      "world_reviewed", "truth", "must_done", "news_delivered"}
 LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
+
+
+class NeedsArbitration(ValueError):
+    """The one-step route cannot settle a mechanical or scheduled world event."""
 
 
 def _text(value, label, maximum=None):
@@ -194,6 +198,44 @@ class Turn:
         self._recall()
         return self._arbitrate()
 
+    def prepare_dialogue(self, at):
+        """A routine scene uses confirmed state, not three remote model calls.
+
+        The author selects this route only for an unambiguous ordinary action.
+        Mechanical outcomes, scheduled changes and chapter interventions still
+        require the normal prepare/revise cycle.
+        """
+        require(self.outcome is None, "Turn already prepared")
+        nxt, world = self.ctx.nxt, self.ctx.world
+        start, end = hot.parse_at(nxt["lag"]["at"]), hot.parse_at(at)
+        present = list((world.get("scene") or {}).get("present") or [])
+        if (end < start or (end - start).total_seconds() > 300
+                or nxt.get("must") or nxt.get("must_pending")
+                or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active")):
+            raise NeedsArbitration("Use prepare for mechanical or scheduled events")
+        for clock in (world.get("offscreen") or {}).get("clocks", {}).values():
+            if isinstance(clock, dict) and clock.get("due") and not clock.get("closed"):
+                if start < hot.parse_at(clock["due"]) <= end:
+                    raise NeedsArbitration("A world deadline is crossed")
+        for actor, _, _, due in will.agendas(world):
+            if due and (start < due <= end or due <= start and actor in present):
+                raise NeedsArbitration("An independent agenda is due")
+        current_scene = world.get("scene") or {}
+        self.sources = _memory_sources(self.ctx)
+        self.data, self.memory = {"sources": self.sources}, []
+        proposal = {"at": at, "place": world["cursor"]["place"],
+                    "d": {"scene": {"present": present,
+                                    "positions": current_scene.get("positions") or "Текущее положение сохраняется."}}}
+        decision = {"result": "Обычное взаимодействие", "change": "Продолжение текущей сцены",
+                    "acts": [], "cause": "Подтверждённое положение и заявка игрока",
+                    "interventions": [], "disclosures": []}
+        locked = chapter_bridge.lock(self.ctx.plan, nxt, self._base_turn(proposal), decision)
+        receipt = locked["receipt"] or {}
+        if receipt.get("marks") or receipt.get("closed") or receipt.get("skip"):
+            raise NeedsArbitration("The chapter needs its normal arbitration")
+        self.outcome, self.locked = proposal, locked
+        return proposal
+
     def revise(self, correction):
         require(self.outcome is not None and not self.revised, "An author revision is already used")
         self.revised = True
@@ -303,12 +345,17 @@ class Turn:
         preview["gm"] = " ".join(row.setdefault("evidence", row["reason"]) for row in cancelled)
         reactions.transition(self.ctx.nxt.get("reaction_window"), preview)
 
-    def finish(self, gm):
+    def finish(self, gm, projection=None):
         """GPT has already reviewed and edited the prose. The keeper only projects state."""
         require(self.outcome is not None, "No confirmed proposal")
         gm = _text(gm, "scene")
         turn = self._base_turn(self.outcome)
         turn["gm"] = gm
+        if projection is not None:
+            # GPT has already checked the scene; only the small factual record is
+            # supplied here. Full prose and normal fold remain primary.
+            extracted = self._author_projection(turn, projection)
+            return self._finalize(turn, self._normalize_extraction(turn, extracted))
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
@@ -326,6 +373,43 @@ class Turn:
             extracted = self.models.call("keeper", "repair_memory", prompts.EXTRACT, {
                 **payload, "error": str(error)[:350], "prior_answer": extracted})
             return self._finalize(turn, self._normalize_extraction(turn, extracted))
+
+    def _author_projection(self, turn, value):
+        require(isinstance(value, dict) and set(value) <= {
+            "line", "situation", "positions", "present", "states", "facts",
+            "units", "evidence", "delta"}, "Invalid author projection")
+        patch = copy.deepcopy(value.get("delta") or {})
+        require(isinstance(patch, dict) and set(patch) <= set(PROJECTION_FIELDS),
+                "Author projection cannot change mechanical outcomes")
+        scene = patch.setdefault("scene", {})
+        require(isinstance(scene, dict), "Invalid scene projection")
+        for key in ("positions", "present"):
+            if key in value:
+                scene[key] = value[key]
+        if "present" in scene:
+            require(isinstance(scene["present"], list) and all(
+                isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in scene["present"]),
+                "Invalid scene roster")
+        if "decision" not in self.outcome:
+            # The ordinary route may include departure of present characters,
+            # but a new participant needs the normal memory/arbitration route.
+            require(set(scene.get("present", turn["d"]["scene"]["present"]))
+                    <= set(turn["d"]["scene"]["present"]), "Use prepare for a new participant")
+            require(not (set(patch) & {"entity_facts", "canon+", "cognition"}),
+                    "Use prepare for a consequential change")
+        from .agent_api import dumps
+        units = value.get("units")
+        if units is None:
+            # Default only for a fully performed ordinary request. The author
+            # explicitly supplies dispositions for interrupted or delegated acts.
+            units = ["spoken" if unit["type"] == "speech" else "done"
+                     for unit in player_gate.units(self.player)]
+        evidence = value.get("evidence") or {}
+        require(isinstance(evidence, dict), "Invalid author evidence")
+        return {"line": value["line"], "situation": value["situation"],
+                "states": value.get("states") or {}, "facts": value.get("facts") or [],
+                "units": units, "evidence": [{"id": k, "quote": v} for k, v in evidence.items()],
+                "patch": [{"field": k, "value_json": dumps(v)} for k, v in patch.items()]}
 
     def _normalize_extraction(self, turn, extracted):
         require(isinstance(extracted, dict) and set(extracted) == {
@@ -362,8 +446,15 @@ class Turn:
                 verified.extend(agent_memory.pack(turn, [row], hashes)["facts"])
             except (ValueError, KeyError, TypeError, AttributeError):
                 continue
-        evidence = {row["id"]: row["quote"] for row in extracted["evidence"]}
-        require(len(evidence) == len(extracted["evidence"]), "Duplicate evidence slot")
+        # Evidence is an auxiliary projection. Duplicate and unsolicited
+        # entries cannot invalidate an otherwise complete scene. Only a
+        # genuinely required slot is checked during finalization.
+        evidence = {}
+        for row in extracted["evidence"]:
+            if (isinstance(row, dict) and isinstance(row.get("id"), str)
+                    and isinstance(row.get("quote"), str) and row["quote"].strip()
+                    and row["quote"] in turn["gm"]):
+                evidence.setdefault(row["id"], row["quote"])
         return {**extracted, "facts": verified, "evidence": evidence,
                 "delta": _delta(extracted["patch"])}
 

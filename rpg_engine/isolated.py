@@ -127,7 +127,7 @@ def _active_card(card):
 
 class Context:
     """One pinned snapshot. Private material goes only to the designated arbiter."""
-    def __init__(self, state, *, pins=None, receipts=()):
+    def __init__(self, state, *, pins=None, receipts=(), local_only=False):
         self.state = Path(state)
         self.nxt, local = current(self.state, receipts)
         self.episode = Episode(state, self.nxt, local)
@@ -160,7 +160,7 @@ class Context:
         if isinstance(positions, str) and positions.strip():
             self.episode.body["positions"] = public_text(positions)
         self.plan = _chapter(self.state, self.nxt, pins, self.world)
-        self.story = _story(self.state, self.nxt, pins)
+        self.story = {} if local_only else _story(self.state, self.nxt, pins)
         self.cards = {}
         self.local = local
         self.primary = {}

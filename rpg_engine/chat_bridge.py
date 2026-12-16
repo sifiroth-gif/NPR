@@ -21,13 +21,15 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from . import player_gate, scene_host as gitio
 from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
 from .isolated import Context
-from .turn_agents import Turn
+from .turn_agents import NeedsArbitration, Turn
 
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
 PUBLIC = "NPR_PUBLIC.json"
 PINS = "NPR_PINS.json"
-SCHEMA = "npr-chat/1"
+SCHEMA = "npr-chat/1"  # legacy administrative transport
+PLAIN_SCHEMA = "npr-chat/2"
+PREPARED = "NPR_PREPARED.json"
 LIMIT = 5 * 1024 * 1024
 HEX = re.compile(r"[0-9a-f]{40}")
 
@@ -116,10 +118,10 @@ def _pin_files(directory, pins):
         (directory / oid).write_bytes(contents.encode("utf-8"))
 
 
-def _context(state, directory, pins):
+def _context(state, directory, pins, *, local_only=False):
     _pin_files(directory, pins)
     return Context(state, pins=directory,
-                   receipts=lambda *args: gitio._chain(state, "HEAD", *args))
+                   receipts=lambda *args: gitio._chain(state, "HEAD", *args), local_only=local_only)
 
 
 def _state_fingerprint(state):
@@ -163,7 +165,7 @@ def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
 
 
 def _restore(state, pins_dir, capsule, models, emit):
-    ctx = _context(state, pins_dir, capsule["pins"])
+    ctx = _context(state, pins_dir, capsule["pins"], local_only=capsule.get("local_only", False))
     require(ctx.nxt["turn_file"] == capsule["basis"] and
             _state_fingerprint(state) == capsule["fingerprint"], "The game snapshot has moved")
     flow = Turn(ctx, models, capsule["player"], new_chat=capsule["new_chat"], emit=emit)
@@ -213,13 +215,17 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prepared = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
-    accepted = flow.finish(payload["scene"])
+    accepted = flow.finish(payload["scene"], projection=payload.get("projection"))
     accepted["review"]["submission"] = sha_text(payload["capsule"])
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
         prior["turns"].append(accepted)
         return {"status": "verified", "id": accepted["id"], "accepted": accepted,
                 "replay": _encrypt(capsule_key, prior, "rehearsal history")}
+    return _save_live(state, pins_dir, capsule, accepted, models, emit)
+
+
+def _save_live(state, pins_dir, capsule, accepted, models, emit):
     from time import monotonic
     start = monotonic()
     head = gitio._fetch(state)
@@ -236,6 +242,35 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         saved = gitio.publish(state, head, capsule["basis"], accepted)
     emit({"stage": "cas", "seconds": round(monotonic() - start, 3)})
     return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
+
+
+def execute_dialogue(body, state, pins_dir, pins, emit, models=None):
+    """One job and zero external inference calls for an ordinary scene."""
+    from .overlay import blob_sha
+    require(set(body) <= {"basis", "player", "new_chat", "at", "scene", "projection"},
+            "Invalid ordinary request")
+    player = body["player"]
+    _player_input(player)
+    basis = body["basis"]
+    require(isinstance(basis, str) and HEX.fullmatch(basis), "Invalid basis")
+    submission = sha_text(dumps({"basis": basis, "player": player, "scene": body["scene"],
+                                 "at": body["at"], "projection": body["projection"]}))
+    raw = gitio._turn(state, "HEAD")
+    prior = json.loads(raw)
+    if ((prior.get("review") or {}).get("submission") == submission
+            and prior.get("gm") == body["scene"]):
+        return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
+                "content_sha": blob_sha(raw)}
+    if blob_sha(raw) != basis:
+        raise gitio.Conflict("The player turn moved before publication")
+    ctx = _context(state, pins_dir, pins, local_only=True)
+    flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
+    flow.prepare_dialogue(body["at"])
+    accepted = flow.finish(body["scene"], projection=body["projection"])
+    accepted["review"]["submission"] = submission
+    capsule = _capsule(flow, pins, _state_fingerprint(state), False)
+    capsule["local_only"] = True
+    return _save_live(state, pins_dir, capsule, accepted, flow.models, emit)
 
 
 def _send(chat, ref, expected, files):
@@ -260,6 +295,71 @@ def _fold_output(saved):
 
 
 
+def _plain_worker(chat, state, ref, raw, request, seal):
+    """Readable commands and responses; the protected snapshot never leaves the worker.
+
+    Only game-visible material is sent to the public transport branch. Private
+    chapter pins and the intermediate mechanical capsule remain sealed at rest.
+    """
+    require(ref == "refs/heads/npr/chat", "Ordinary transport is live-only")
+    require(set(request) == {"schema", "op", "nonce", "payload"}
+            and request["schema"] == PLAIN_SCHEMA
+            and isinstance(request["nonce"], str)
+            and re.fullmatch(r"[A-Za-z0-9._-]{8,100}", request["nonce"])
+            and isinstance(request["payload"], dict)
+            and len(raw) <= LIMIT, "Invalid plain command")
+    nonce, op = request["nonce"], request["op"]
+    prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
+    if prior.get("nonce") == nonce and "status" in prior:
+        _fold_output(prior["status"] == "saved")
+        return
+    body = dict(request["payload"])
+    saved_files = {}
+    emit = lambda event: print(dumps(event), flush=True)
+    try:
+        require(op in ("play", "prepare", "revise", "finish"), "Unknown plain operation")
+        with tempfile.TemporaryDirectory(prefix="npr-pins-") as folder:
+            pins_dir = Path(folder)
+            available = {}
+            if (chat / PINS).is_file():
+                available = _decrypt(seal, _read(chat / PINS)["sealed"], "chapter cache")
+            if op == "play":
+                result = execute_dialogue(body, state, pins_dir, available, emit)
+            else:
+                if op == "prepare":
+                    from .overlay import blob_sha
+                    require(set(body) <= {"player", "new_chat", "basis"}, "Invalid prepare request")
+                    if body.pop("basis", None) != blob_sha(gitio._turn(state, "HEAD")):
+                        raise gitio.Conflict("Stale prepare request")
+                    body["pins"] = available
+                else:
+                    permitted = {"prepared", "scene", "projection"} if op == "finish" else {"prepared", "correction"}
+                    require(set(body) <= permitted, "Invalid phase request")
+                    cached = _read(chat / PREPARED)
+                    if body.pop("prepared", None) != cached["id"]:
+                        raise gitio.Conflict("Prepared turn changed")
+                    body["capsule"] = cached["sealed"]
+                result = execute(op, body, state, pins_dir, seal, live=True, emit=emit)
+                if result.get("status") == "prepared":
+                    saved_files[PREPARED] = {"id": nonce, "sealed": result.pop("capsule")}
+                    result.pop("pin_cache", None)
+                    result["prepared"] = nonce
+    except NeedsArbitration:
+        result = {"status": "needs_prepare", "reason": "The scene requires the normal mechanical preparation."}
+    except ProviderUnavailable as error:
+        result = {"status": "unavailable", "role": error.role, "reason": error.reason}
+    except gitio.Conflict:
+        result = {"status": "conflict"}
+    except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
+        # The transport branch is public. Do not copy arbitrary hidden validation
+        # data or private model output into a readable error response.
+        result = {"status": "error", "reason": type(error).__name__,
+                  "detail": "Technical state or projection validation failed."}
+    _fold_output(result.get("status") == "saved")
+    saved_files[RESULT] = {"nonce": nonce, **result}
+    _send(chat, ref, raw, saved_files)
+
+
 def worker(chat, state):
     ref = os.environ["NPR_CHAT_REF"]
     require(ref in {"refs/heads/npr/chat", "refs/heads/architecture/literary-orchestration"},
@@ -267,6 +367,8 @@ def worker(chat, state):
     server, seal = _server_key()
     raw = (chat / REQUEST).read_bytes() if (chat / REQUEST).is_file() else None
     request = object_response(raw) if raw else {"op": "bootstrap"}
+    if request.get("schema") == PLAIN_SCHEMA:
+        return _plain_worker(chat, state, ref, raw, request, seal)
     if request["op"] == "bootstrap":
         _send(chat, ref, raw, {PUBLIC: {"server": _b64(server.public_key().public_bytes_raw())}})
         return
