@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.022",
+  "cursor": "s47.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 532,
+      "mention_count": 533,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:00:00",
-          "excerpt": "сто неприятный, теперь был почти приятен: он теперь был частью дороги домой, а не концом рабочего дня. Итачи кивнул — коротко, без выражения, но как человек, услышавший именно то, что ожидал услышать. — Тогда я тоже пойду, — ***сказал он и положил сложенный пе",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.020"
         },
         {
           "at": "0028-09-16T19:01:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.022"
+        },
+        {
+          "at": "0028-09-16T19:04:00",
+          "excerpt": "день деревом, клеем для переплётов и мокрой известью — где-то внизу только что подмазали стенной шов. Итачи шёл на полшага впереди, и по тому, как он держал сложенный перечень, было видно: в канцелярию он идёт не с тревогой, а с простой мыслью — куда положить.",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.023"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.022",
-          "state": "Готов идти в канцелярию и до моста, держит сложенный перечень; ждёт Шики у двери."
+          "seen": "s47.text.023",
+          "state": "Оставил перечень на разбор, готов идти с Шики до моста."
         },
         {
-          "state": "Готов идти в канцелярию и до моста, держит сложенный перечень; ждёт Шики у двери."
+          "state": "Оставил перечень на разбор, готов идти с Шики до моста."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.022"
+        "s47.text.023"
       ]
     },
     "itachi_puppet": {
@@ -14043,7 +14043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.022",
+        "s47.text.023",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42369,7 +42369,7 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.022",
+          "seen": "s47.text.023",
           "state": "Принял перенос на завтра, уточнил время и место; вышел из кабинета в канцелярию.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -43927,5 +43927,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4626
+  "source_turns_indexed": 4627
 }
