@@ -621,8 +621,13 @@ class Turn:
                 row[field] = evidence
         if self.locked["receipt"]:
             turn["narrative"] = {**self.locked["receipt"], "prose": sha_text(gm)}
-        report = preflight.inspect({**self.ctx.nxt, "lag_status": None}, turn)
-        require(report["mechanical_ok"], "; ".join(report["errors"]))
+        # Ordinary turns have already checked the clock, chapter and open
+        # reaction window before writing. Run the actual state transition
+        # once, rather than replaying the full preflight on an everyday scene.
+        # Complex adjudications retain the dice/resource/clinical preflight.
+        if "decision" in self.outcome or any(key in turn["d"] for key in MECHANICAL_FIELDS):
+            report = preflight.inspect({**self.ctx.nxt, "lag_status": None}, turn)
+            require(report["mechanical_ok"], "; ".join(report["errors"]))
         self._check_transition(turn)
         self._time("validation", start)
         return turn
