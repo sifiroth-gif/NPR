@@ -98,7 +98,8 @@ class Episode:
                 # session, or the preceding session if it has no published scene.
                 sessions = [hot.turn_number(i)[0] for i, row in self.records.items()
                             if row.get("kind") not in ("ooc", "technical", "void")
-                            and authorial.published_scene(row.get("gm"))]
+                            and ((row.get("kind") == "play" and row.get("gm"))
+                                 or authorial.published_scene(row.get("gm")))]
                 floor = (max(sessions, default=hot.turn_number(cursor)[0]), 0)
         self.recent = {}
         self.sources = {}
@@ -113,7 +114,7 @@ class Episode:
             if not complete and place is not None and row.get("place") != place:
                 break
             # Older journals can contain technical entries without a kind.
-            if ident not in local and not authorial.published_scene(row["gm"]):
+            if ident not in local and row.get("kind") != "play" and not authorial.published_scene(row["gm"]):
                 continue
             if not complete and self.recent and total + len(row["gm"].encode()) > RECENT_BYTES:
                 break

@@ -452,10 +452,12 @@ class Turn:
                                   for row in performed) if interruption else self.player)
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
                                  cited=packet.get("history", {}))
-        if (performed and not interruption and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
-                and not any(row["type"] == "speech" or player_gate.DELEGATE.search(row["source"])
+        if (performed and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
                             for row in performed)):
-            packet["declaration_mode"] = "Заявлено только действие. Шики молчит."
+            packet["shiki_speech"] = ("Только заявленные реплики Шики из sequence."
+                                      if any(row["type"] == "speech" for row in performed)
+                                      else "Шики действует молча. Слов Шики в этой сцене нет.")
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
@@ -583,7 +585,7 @@ class Turn:
 
     def _base_turn(self, outcome):
         nxt = self.ctx.nxt
-        turn = {"schema": hot.TURN_SCHEMA, "id": nxt["next_id"], "at": outcome["at"],
+        turn = {"schema": hot.TURN_SCHEMA, "kind": "play", "id": nxt["next_id"], "at": outcome["at"],
                 "place": outcome["place"], "player": self.player, "d": copy.deepcopy(outcome["d"]),
                 "review": {"predecessor": nxt["cursor"], "agent_protocol": agency.PROTOCOL}}
         if self.new_chat:

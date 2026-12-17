@@ -242,10 +242,13 @@ class Models:
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
             require(stage in ("write", "advise") and not deliberate, "The writer uses fast prose or peer advice")
+        speech = ""
         if role == "writer" and stage == "write":
             from .writer_context import pack
             original = data
             data = pack(data)
+            if data is not original:
+                speech = data.get("current_scene", {}).pop("shiki_speech", "")
             if self.emit and data is not original:
                 self.emit({"stage": "writer_wire",
                            "original_bytes": len(dumps(original).encode("utf-8")),
@@ -279,6 +282,12 @@ class Models:
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
             name, description, schema, _ = tool
+            if stage == "write":
+                # Bind only the authority actually delegated in this request.
+                # This is presentation metadata, never a test on the prose.
+                if speech:
+                    field = {**schema["properties"]["scene"], "description": speech}
+                    schema = {**schema, "properties": {**schema["properties"], "scene": field}}
             body["tools"] = [{"type": "function", "function": {
                 "name": name, "description": description, "strict": True, "parameters": schema}}]
             body["tool_choice"] = {"type": "function", "function": {"name": name}}

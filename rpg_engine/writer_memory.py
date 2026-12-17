@@ -144,7 +144,9 @@ class WriterMemory:
                            "summary": row.get("line") or row.get("headline")})
         # The short initial packet is enough for routine scenes; exact earlier
         # prose is available through read_memory, not guessed from summaries.
-        relevant = corrections(nxt["cursor"], actors, player + " " + context, [*cited, *list(self.ctx.episode.recent)[-2:]])
+        related = relevant_rulings(nxt["cursor"], actors, player + " " + context,
+                                   [*cited, *list(self.ctx.episode.recent)[-2:]])
+        relevant = [item["correction"] for item in related]
         ledger = self.state / "recovery" / "RETRACTED_TURNS.json"
         if ledger.is_file():
             record = json.loads(ledger.read_text(encoding="utf-8"))
@@ -155,6 +157,12 @@ class WriterMemory:
                 "inventory": inventory.view(world),
                 "family": family, "people": people, "recent_episode_index": recent,
                 "relevant_player_corrections": relevant}
+        # If GPT cites a disputed passage, include the related exchanges
+        # that make the correction intelligible, not just the disputed quote.
+        related_ids = dict.fromkeys(i for item in related if set(cited).intersection(item["source_turns"])
+                                    for i in item["source_turns"] if i not in cited)
+        if related_ids:
+            packet["correction_evidence"] = {i: row for i in related_ids if (row := self.scene(i))}
         # No blanket retrieval on routine turns. A direct historical question
         # receives a bounded primary-source packet before generation.
         from .associative_memory import WIDE, NEAR
