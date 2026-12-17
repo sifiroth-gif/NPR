@@ -221,7 +221,7 @@ class Turn:
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}
 
-    def prepare_dialogue(self, at, *, place=None, scene=None):
+    def prepare_dialogue(self, at, *, place=None, scene=None, chakra_spend=None, shiki_body=None):
         """A routine scene uses confirmed state, not three remote model calls.
 
         The author selects this route only for an unambiguous ordinary action.
@@ -259,6 +259,12 @@ class Turn:
             anchor.update(scene)
         proposal = {"at": at, "place": public_text(place) if place else world["cursor"]["place"],
                     "d": {"scene": anchor}}
+        if chakra_spend is not None:
+            require(isinstance(chakra_spend, list) and all(isinstance(row, dict) for row in chakra_spend),
+                    "Invalid confirmed routine expenditure")
+            proposal["d"]["chakra"] = {"spend": copy.deepcopy(chakra_spend)}
+        if shiki_body is not None:
+            proposal["confirmed_body"] = public_text(shiki_body)
         decision = {"result": "Обычное взаимодействие", "change": "Продолжение текущей сцены",
                     "acts": [], "cause": "Подтверждённое положение и заявка игрока",
                     "interventions": [], "disclosures": []}
@@ -365,6 +371,11 @@ class Turn:
         network = Network(self.ctx, self.models, self.sources, gpt_answer=peer_answer)
         memory = network.memory
         context = memory.initial(actors, self.player)
+        if self.outcome.get("confirmed_body"):
+            body = self.outcome["confirmed_body"]
+            context["current_shiki"]["body"] = body
+            packet["shiki"] = body
+            packet.setdefault("continuity", {})["body"] = body
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
@@ -626,6 +637,8 @@ class Turn:
         turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], extracted["delta"])
         self._extract(turn, extracted)
+        if self.outcome.get("confirmed_body"):
+            turn["d"].setdefault("shiki", {})["body"] = self.outcome["confirmed_body"]
         for key, _, row, field in _evidence_slots(turn, self.locked):
             evidence = extracted["evidence"].get(key)
             require(isinstance(evidence, str) and evidence.strip() and evidence in gm,
