@@ -17,6 +17,10 @@ def _before(turn, cursor):
 def view(memory, actors, query="", *, at=None, allowed=None):
     world = getattr(memory.ctx, "world", {})
     cursor = memory.ctx.nxt["cursor"]
+    at = at or (world.get("cursor") or {}).get("at")
+    # Date-only requests include the full stated game day.
+    if isinstance(at, str) and len(at) == 10:
+        at += "T23:59:59"
     result = {}
     try:
         ledger = entity_memory.load(memory.state)
@@ -33,6 +37,8 @@ def view(memory, actors, query="", *, at=None, allowed=None):
                 continue
             # A historical value cannot be projected as current simply
             # because its superseding record lacks a known validity date.
+            if at and fact.get("recorded_at") and fact["recorded_at"] > at:
+                continue
             status = "superseded" if fact.get("superseded_by") else (
                 "within_recorded_window" if entity_memory.active_at(fact, at) else "outside_recorded_window")
             entries.append({k: fact[k] for k in ("id", "field", "value", "source", "valid_from",
@@ -46,9 +52,12 @@ def view(memory, actors, query="", *, at=None, allowed=None):
                     or item.get("actor", actor) != actor or not _before(acquired, cursor)
                     or not _before(source, cursor)):
                 continue
-            if at and (row := memory.ctx.episode.record(acquired)) and row.get("at", "") > at:
+            acquired_row = memory.ctx.episode.record(acquired)
+            if not acquired_row or (at and (not acquired_row.get("at") or acquired_row["at"] > at)):
                 continue
-            if (allowed is not None and source not in allowed) or memory.scene(source) is None:
+            if (allowed is not None and not {source, acquired}.issubset(allowed)):
+                continue
+            if memory.scene(source) is None or memory.scene(acquired) is None:
                 continue
             entries.append({k: item[k] for k in ("claim", "source", "turn", "channel", "certainty")
                             if k in item} | {"record_type": "acquired_claim", "holder": actor})

@@ -61,9 +61,9 @@ def retrieval(state, cases, *, repeats=2):
         sources = response["sources"]
         return list(sources), {i: dream_keeper.source_hash(v) for i, v in sources.items()}, elapsed
     with tempfile.TemporaryDirectory(prefix="npr-benchmark-") as directory:
-        for mode, folder in (("scan", None), ("fts", directory), ("associative", directory)):
+        for mode, folder in (("scan", None), ("fts", directory), ("associative_scan", None), ("associative_fts", directory)):
             samples, times, cold = [], [], None
-            with search_mode(folder, associative=mode == "associative"):
+            with search_mode(folder, associative=mode.startswith("associative")):
                 for run in range(repeats):
                     for case in cases:
                         expected = case["expected"]

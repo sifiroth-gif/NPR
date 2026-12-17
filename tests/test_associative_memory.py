@@ -81,7 +81,10 @@ class AssociativeTests(unittest.TestCase):
             {"actor":"riku","claim":"Секрет","source":a,"turn":b,"visibility":"gm_only"}]}}}
         ledger={"entities":{"riku":{"facts":[fact,{**fact,"id":"secret","visibility":"gm_only"}]}}}
         with patch("rpg_engine.entity_memory.load",return_value=ledger):
-            records=temporal_memory.view(self.memory,["riku"],allowed={a})["by_actor"]["riku"]
+            # Both the event and the acquisition must have been supplied.
+            records=temporal_memory.view(self.memory,["riku"],allowed={a,b})["by_actor"]["riku"]
+            without_acquisition=temporal_memory.view(self.memory,["riku"],allowed={a})["by_actor"]["riku"]
+        self.assertEqual(len(without_acquisition),1)
         self.assertEqual([x["record_type"] for x in records],["world_fact","acquired_claim"])
         self.assertEqual(records[0]["status"],"superseded")
         self.assertEqual(records[1]["holder"],"riku")

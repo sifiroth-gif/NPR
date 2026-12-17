@@ -8,6 +8,6 @@ MemPalace design reference: f95a9a279fa19d0712d9e369c47e3032ae65a7d9 (develop). 
 - For extended queries navigate verified shared-source references and adjacent same-place scenes. No association is proof of causality or character knowledge. Existing source-hash validation rejects stale projections. No invented IDs for early archival spans that cannot resolve to accepted turns.
 - Temporal metadata reads existing recorded windows and actor-specific acquisition records. Superseded values remain historical; unknown intervals are not reconstructed. Only player-known metadata for returned primary sources is included; private knowledge is not exported.
 - NPR_ASSOCIATIVE_MEMORY=0 restores old writer search ranking and disables proactive history; no state migration.
-- A small benchmark compares legacy scan, legacy FTS, and associative ranking on pinned Russian scenes, including older sessions. Speed of full play, narrative quality and completeness of the oldest pre-turn archives are separate problems. No imported MemPalace scores are treated as NPR results.
+- A small benchmark compares legacy scan, legacy FTS, associative scan and associative FTS on pinned Russian scenes, including older sessions. Speed of full play, narrative quality and completeness of the oldest pre-turn archives are separate problems. No imported MemPalace scores are treated as NPR results.
 
 The primary archive is unchanged. Current source evidence overrides old projections, and explicit player corrections retain priority.

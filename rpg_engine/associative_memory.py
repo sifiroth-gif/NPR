@@ -64,7 +64,7 @@ def _advanced(memory, query, sessions, date):
     No model download, no remote inference. Index hits are candidates only;
     unresolvable legacy fragments never become invented scene IDs.
     """
-    from . import meaning, recall_request
+    from . import meaning
     state = Path(memory.state)
     manifest = state / "archive/heuristic-recall/manifest.json"
     if not manifest.is_file():
@@ -192,7 +192,7 @@ def select(memory, query, lexical, explicit, actors=()):
         if len(selected) >= limit or ident in selected:
             return
         row = source_record(memory, ident)
-        if row is not None and _matches_scope(row, ident, sessions, date):
+        if row is not None and _matches_scope(row, ident, sessions, date) and memory.scene(ident) is not None:
             selected.append(ident)
             reasons[ident] = why
     if wide or near:
