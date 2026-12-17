@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.025",
+  "cursor": "s47.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 535,
+      "mention_count": 536,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:04:00",
-          "excerpt": "день деревом, клеем для переплётов и мокрой известью — где-то внизу только что подмазали стенной шов. Итачи шёл на полшага впереди, и по тому, как он держал сложенный перечень, было видно: в канцелярию он идёт не с тревогой, а с простой мыслью — куда положить.",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.023"
         },
         {
           "at": "0028-09-16T19:07:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.025"
+        },
+        {
+          "at": "0028-09-16T19:12:00",
+          "excerpt": "Итачи, почему на вы? И я подзабыл. о чем ты спрашиваешь? #улыбаясь# **Суббота, 16 сентября 1305 года · 19:12** *Футигакурэ. Улица у моста.* Мокрый камень под ногами успел отдать",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.025",
-          "state": "Задал Шики вопрос о том, от чего тот отказался: от должности или от права не отвечать; ждёт ответа до завтрашней встречи."
+          "seen": "s47.text.026",
+          "state": "Объяснил, почему обращался на «вы», перешёл обратно на «ты»; прямо спросил Шики, от чего тот отказался, исключив должность; ждёт ответа."
         },
         {
-          "state": "Задал Шики вопрос о том, от чего тот отказался: от должности или от права не отвечать; ждёт ответа до завтрашней встречи."
+          "state": "Объяснил, почему обращался на «вы», перешёл обратно на «ты»; прямо спросил Шики, от чего тот отказался, исключив должность; ждёт ответа."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.025"
+        "s47.text.026"
       ]
     },
     "itachi_puppet": {
@@ -17331,6 +17331,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s47.text.026",
         "s47.text.025"
       ]
     },
@@ -43958,5 +43959,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4629
+  "source_turns_indexed": 4630
 }
