@@ -36,6 +36,7 @@ class CausalTests(unittest.TestCase):
             events = will.advance(h)
         self.assertEqual(events[0]["outcome"], "Доступ получен.")
         self.assertEqual(events[0]["status"], "fulfilled")
+        self.assertEqual(events[0]["at"], h["cursor"]["at"])
         self.assertEqual(will.advance(h), [])
 
     def test_unknown_and_changed_step_do_not_resolve(self):

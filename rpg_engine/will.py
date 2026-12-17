@@ -280,10 +280,13 @@ def advance(hot, always_present=()):
         profile = hot["_psyche"][key]
         profile["intent"].pop(name, None)
         done = profile.setdefault("intent_done", [])
-        done.append({"key": name, "at": plan.get("due"), **entry, "by": "world", "roll": roll,
+        # Causal conditions are checked at the current snapshot, not at an
+        # unobserved historical deadline. Never backdate a newly known outcome.
+        event_at = now.isoformat() if resolved else plan.get("due")
+        done.append({"key": name, **entry, "at": event_at, "by": "world", "roll": roll,
                      "turn": (hot.get("cursor") or {}).get("id")})
         del done[:-npc_memory.LOG_KEEP]
-        event = {"npc": key, "name": _name(hot, key), "plan": name, "at": plan.get("due"), "status": status,
+        event = {"npc": key, "name": _name(hot, key), "plan": name, "at": event_at, "status": status,
                  "outcome": entry["outcome"], "turn": (hot.get("cursor") or {}).get("id"), "shown": 0}
         if plan.get("against_shiki"):
             event["against_shiki"] = str(plan["against_shiki"])[:200]
