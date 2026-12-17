@@ -173,8 +173,9 @@ class Turn:
         start = monotonic()
         data = self.ctx.payload(self.player)
         self.sources = _memory_sources(self.ctx)
-        projected = agent_memory.candidates(self.ctx.state, set(data["cards"]) | {
-            actor.removeprefix("npc/") for actor in data["cards"]}, set(self.sources), self.ctx.local,
+        actors = set((self.ctx.world.get("scene") or {}).get("present", ()))
+        actors.update(actor.removeprefix("npc/") for actor in data["cards"])
+        projected = agent_memory.candidates(self.ctx.state, actors, set(self.sources), self.ctx.local,
             cursor=self.ctx.nxt["cursor"], limit=None)
         # Verify before applying the 24-entry limit.
         def resolve(ident):
@@ -204,6 +205,7 @@ class Turn:
         answer = self.models.call("keeper", "recall", prompts.RECALL, request,
                                   peer_lookup=lambda question: network.ask("keeper", question))
         require(isinstance(answer.get("facts"), list), "Keeper did not return sourced facts")
+        evidence_start = monotonic()
         self.memory = []
         for row in answer["facts"]:
             try:
@@ -211,7 +213,7 @@ class Turn:
             except (ValueError, KeyError, TypeError, AttributeError):
                 # Discard the unsupported reading, not the primary source.
                 continue
-        self._time("keeper_evidence", monotonic(), supported=len(self.memory),
+        self._time("keeper_evidence", evidence_start, supported=len(self.memory),
                    unverified=len(answer["facts"]) - len(self.memory))
         # Select complete primary scenes for the chat. The sealed snapshot still
         # owns private state, the chapter and the deterministic counters.
@@ -400,12 +402,13 @@ class Turn:
                         if isinstance(suggestion, dict) and suggestion.get("actor") not in (None, "", "shiki", "player")
                         and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
-        opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
+        reaction = (d.get("fight") or {}).get("reaction") or {}
+        opening = reaction.get("open")
         if opening:
             visible["reaction"] = {key: public_text(opening[key]) for key in ("perception", "position", "window")}
             visible["reaction"]["threats"] = [public_text(row["threat"]) for row in opening["attacks"]]
             visible["reaction"]["status"] = "Последнее мгновение — начало атаки противника. Удар ещё в пути. Игрок решит, как ответить. Попадание и промах пока неизвестны."
-        if (d.get("fight") or {}).get("reaction", {}).get("resolve"):
+        if reaction.get("resolve"):
             previous = nxt["reaction_window"]
             visible["responding_to"] = {
                 "position": public_text(previous["position"]),

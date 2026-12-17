@@ -201,6 +201,7 @@ class Context:
         nxt, world = self.nxt, self.world
         # A projected turn can have changed the roster since the last NEXT.
         actors = list((world.get("scene") or {}).get("present", nxt.get("present") or {}))
+        names = []
         sources = list((nxt.get("source_routes") or {}).get("turns", {}))
         sources.extend(ID.findall(_json(nxt.get("scene_facts"))))
         for actor in actors:
@@ -210,11 +211,18 @@ class Context:
             if card:
                 self.cards[key] = _active_card(card)
             person = (nxt.get("present") or {}).get(actor, {})
+            current = (world.get("cast") or {}).get(actor) or {}
+            names.append(current.get("name") or person.get("name") or actor)
+            # A lag projection intentionally drops NEXT.present. Link current
+            # cast fields and confirmed facts to their own primary sources.
+            if not person or (nxt.get("lag_status") or {}).get("status") == "projected":
+                sources.extend(ID.findall(_json(current.get("since"))))
+                sources.extend(ID.findall(_json((nxt.get("confirmed_current_facts") or {}).get(actor))))
             for key in ("current_facts", "state_snapshot"):
                 sources.extend(ID.findall(_json(person.get(key))))
             sources.extend(ID.findall(_json(person.get("past")))[:3])
         self.add_sources(list(dict.fromkeys(i for i in sources if ID.fullmatch(i))), required=False)
-        query = " ".join([player] + [v.get("name", "") for v in (nxt.get("present") or {}).values()])
+        query = " ".join([player, *names])
         recall = self.recall(query)
         active = {k: nxt[k] for k in ("cursor", "place", "lag", "ages", "canon", "scene_facts", "due")
                   if k in nxt}

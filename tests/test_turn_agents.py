@@ -148,6 +148,29 @@ class TurnTests(unittest.TestCase):
                 flow.write(outcome="Шики завершил действие.")
             self.assertEqual(agent_prompts.SILENT in writer.call_args.args[2], silent)
 
+    def test_interrupting_attack_preserves_both_the_cue_and_the_open_window(self):
+        from rpg_engine.writer_context import pack
+        data = {"literary_memory": {}, "scene_context": {"reaction": {"status": "Удар в пути."}},
+                "interruption_card": {"visible": "Дверь распахнулась."}}
+        stop = pack(data)["current_scene"]["stop_at"]
+        self.assertEqual(stop, "Дверь распахнулась. Удар в пути.")
+        data["interruption_card"] = {"at": END}
+        with self.assertRaisesRegex(ValueError, "visible interruption"):
+            pack(data)
+
+    def test_projected_keeper_uses_actual_roster_and_confirmed_sources(self):
+        from unittest.mock import patch
+        ctx = self.flow().ctx
+        ctx.world["scene"]["present"] = ["tetsu"]
+        ctx.world.setdefault("cast", {})["tetsu"] = {"name": "Тэцу", "since": {"state": "s42.text.017"}}
+        ctx.nxt["confirmed_current_facts"] = {"tetsu": {"source": "s45.text.031"}}
+        with patch.object(ctx, "recall", return_value={"hits": []}) as recall, \
+                patch.object(ctx, "add_sources") as sources:
+            ctx.payload("Вопрос")
+        recall.assert_called_once_with("Вопрос Тэцу")
+        self.assertIn("s42.text.017", sources.call_args.args[0])
+        self.assertIn("s45.text.031", sources.call_args.args[0])
+
     def test_grace_does_not_inform_writer_or_require_a_keeper(self):
         from unittest.mock import patch
         flow = self.flow()

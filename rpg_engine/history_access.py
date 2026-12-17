@@ -44,9 +44,14 @@ def retraction_ledger(state, commit, ident):
     import subprocess
     if not re.fullmatch(r"[a-f0-9]{40}", commit) or not PLAYED.fullmatch(ident):
         raise ValueError("Expected a complete commit SHA and turn ID")
-    turn = json.loads(subprocess.check_output(
-        ["git", "-C", str(state), "show", commit + ":recovery/TURN.json"]))
-    if turn.get("id") != ident or not isinstance(turn.get("gm"), str) or "d" not in turn:
+    try:
+        turn = json.loads(subprocess.check_output(
+            ["git", "-C", str(state), "show", commit + ":recovery/TURN.json"],
+            stderr=subprocess.PIPE))
+    except (subprocess.CalledProcessError, ValueError) as error:
+        raise ValueError("Commit does not contain a readable TURN") from error
+    if (not isinstance(turn, dict) or turn.get("id") != ident
+            or not isinstance(turn.get("gm"), str) or "d" not in turn):
         raise ValueError("Commit does not contain the requested TURN")
     path = Path(state) / "recovery/RETRACTED_TURNS.json"
     ledger = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}

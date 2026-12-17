@@ -330,10 +330,13 @@ class Models:
                 calls = response["choices"][0]["message"].get("tool_calls") or []
                 callbacks = {WRITER_LOOKUP[0]: (WRITER_LOOKUP, memory_lookup),
                              PEER_LOOKUP[0]: (PEER_LOOKUP, peer_lookup)}
-                if calls and all(c["function"]["name"] in callbacks for c in calls):
+                results = {}
+                base_data = data
+                while calls and all(c["function"]["name"] in callbacks for c in calls):
                     # Some providers batch several tool calls into one answer.
-                    # Dispatch distinct questions once and keep every result.
-                    results = {}
+                    # Preserve new leads across requests. A repeated batch
+                    # supplies no new information and must not loop forever.
+                    previous = len(results)
                     for item in calls:
                         selected = item["function"]["name"]
                         lookup_tool, callback = callbacks[selected]
@@ -362,17 +365,21 @@ class Models:
                     self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
                                role, model, deliberate, start, usage, "ok")
                     if len(results) == 1:
-                        data = _with_answer(data, memory_result=next(iter(results.values()))["result"])
+                        data = _with_answer(base_data, memory_result=next(iter(results.values()))["result"])
                     else:
-                        data = _with_answer(data, memory_results=list(results.values()))
+                        data = _with_answer(base_data, memory_results=list(results.values()))
                     body["messages"][1]["content"] = dumps(data)
-                    body["tools"] = body["tools"][:1]
-                    body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
+                    if len(results) == previous:
+                        body["tools"] = body["tools"][:1]
+                        body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
                     request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                     start = time.monotonic()
                     response = self._send(request, role)
                     usage = response.get("usage") or {}
-                elif not calls:
+                    calls = response["choices"][0]["message"].get("tool_calls") or []
+                    if len(results) == previous:
+                        break
+                if not calls:
                     # An auto-tool provider may answer in prose. Request the
                     # same scene in the agreed envelope, not a new arbitration.
                     content = response["choices"][0]["message"].get("content")

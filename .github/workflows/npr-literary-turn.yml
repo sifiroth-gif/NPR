@@ -64,10 +64,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Ensure server-side cache dependency
-        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || python -m pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+        run: python -m pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
       - name: Cached E5 runtime
         if: steps.phase.outputs.semantic == 'true'
-        id: runtime
         uses: actions/cache@v4
         with:
           path: .npr-deps

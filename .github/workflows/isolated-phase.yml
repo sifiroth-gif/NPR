@@ -1,0 +1,100 @@
+name: Isolated phase
+on:
+  workflow_call:
+    inputs:
+      phase:
+        type: string
+        required: true
+      scenario:
+        type: string
+        required: true
+      state:
+        type: string
+        required: true
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'sifiroth-gif/NPR' && github.ref == 'refs/heads/experiment/npr-cycle-20261217' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: _chat
+          ref: 130fc25450f1a1dda164990f7cec14f6dbe166b6
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: _engine
+          persist-credentials: false
+      - name: Choose phase
+        id: phase
+        run: |
+          echo "op=${{ inputs.phase }}" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.phase }}" = prepare ] && [ "${{ inputs.scenario }}" = conflict ]; then echo "semantic=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.phase.outputs.op != 'bootstrap'
+        with:
+          ref: ${{ inputs.state }}
+          path: _state
+          fetch-depth: 24
+          filter: blob:none
+          sparse-checkout: |
+            /recovery/
+            !/recovery/sqlite/
+            /memory/
+            /campaigns/shiki/plans/
+            /campaigns/shiki/continuity/
+            /archive/session-*-turns.jsonl
+            /archive/npc-memory/
+            /archive/agent-memory/
+            /archive/shiki-canon.jsonl
+            ${{ (steps.phase.outputs.semantic == 'true' || steps.phase.outputs.op == 'finish') && '/archive/heuristic-recall/' || '' }}
+            ${{ steps.phase.outputs.semantic == 'true' && '/archive/meaning/' || '' }}
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ensure server-side cache dependency
+        run: python -m pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+      - name: Cached E5 runtime
+        if: steps.phase.outputs.semantic == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .npr-deps
+          key: npr-e5-py312-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('_engine/requirements-meaning.txt') }}
+      - name: Install E5 runtime
+        if: steps.phase.outputs.semantic == 'true'
+        run: |
+          echo "PYTHONPATH=$GITHUB_WORKSPACE/_engine:$GITHUB_WORKSPACE/.npr-deps" >> "$GITHUB_ENV"
+          if ! PYTHONPATH=.npr-deps python -c 'import numpy, onnxruntime, tokenizers, huggingface_hub' 2>/dev/null; then
+            python -m pip install --disable-pip-version-check -q --target .npr-deps --upgrade -r _engine/requirements-meaning.txt
+          fi
+      - name: Cached E5 model
+        id: meaning-cache
+        if: steps.phase.outputs.semantic == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
+      - name: Prepare E5 if cold
+        if: steps.meaning-cache.outcome == 'success' && steps.meaning-cache.outputs.cache-hit != 'true'
+        run: python -m rpg_engine meaning-fetch --dir .npr-meaning
+      - name: Optional writer index
+        if: vars.NPR_WRITER_INDEX_CACHE == '1' && (steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult' || steps.phase.outputs.op == 'finish')
+        uses: actions/cache@v4
+        with:
+          path: .npr-writer-index
+          key: npr-writer-index-v1-${{ hashFiles('_state/archive/session-*-turns.jsonl', '_state/recovery/RETRACTED_TURNS.json') }}
+          restore-keys: npr-writer-index-v1-
+      - name: Measure isolated turn
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine:${{ github.workspace }}/.npr-deps
+          NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NPR_BRIDGE_KEY: ${{ secrets.NPR_BRIDGE_KEY }}
+        run: python _engine/trial.py ${{ inputs.scenario }} ${{ inputs.phase }}
