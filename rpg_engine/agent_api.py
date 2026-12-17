@@ -54,6 +54,7 @@ def _keeper_format(stage, data, *, consult=False):
     properties = {"facts": facts}
     if consult and stage == "recall":
         properties["peer_question"] = _STRING
+        properties["peer_target"] = {"type": "string", "enum": ["writer", "gpt", "none"]}
     if stage != "recall":
         # Explicit keys keep the grammar closed, with null meaning no new state.
         states = {actor: {"type": ["string", "null"]} for actor in data.get("actors") or []}
@@ -298,7 +299,13 @@ class Models:
             if not tool:
                 answer = self._content(response, role)
                 question = answer.pop("peer_question", "")
-                if stage == "recall" and peer_lookup is not None and isinstance(question, str) and question.strip():
+                target = answer.pop("peer_target", "writer")
+                if stage == "recall" and peer_lookup is not None and target == "gpt" and isinstance(question, str) and question.strip():
+                    # GPT receives the question in the ordinary prepare packet;
+                    # no second prepare or round trip just to ask it.
+                    answer["question_for_gpt"] = question[:1200]
+                    return answer
+                if target == "writer" and stage == "recall" and peer_lookup is not None and isinstance(question, str) and question.strip():
                     try:
                         advice = peer_lookup({"target": "writer", "query": question,
                                               "turns": [], "actors": []})

@@ -107,6 +107,15 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(result, {"facts": []})
         self.assertIn("Это только предположение.", transport.requests[1][1]["messages"][1]["content"])
 
+    def test_keeper_question_for_gpt_joins_preparation_without_an_extra_call(self):
+        transport = Transport([answer('{"facts":[],"peer_question":"Когда разрешён исход?","peer_target":"gpt"}')])
+        def unexpected(value):
+            raise AssertionError("GPT is the real chat, not a remote subordinate")
+        with patch.dict("os.environ", {"OPENROUTER_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("keeper", "recall", "Recall", {"sources": {}}, peer_lookup=unexpected)
+        self.assertEqual(result["question_for_gpt"], "Когда разрешён исход?")
+        self.assertEqual(len(transport.requests), 1)
+
     def test_writer_advice_is_not_a_scene(self):
         transport = Transport([tool_answer("record_advice", {"answer": "Неясно.", "sources": [], "uncertainty": "Нет источника."})])
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):

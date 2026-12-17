@@ -35,6 +35,12 @@ class Network:
                         "memory": context}
             raise PeerQuestion(sender, {"query": query, "turns": list(context["sources"]),
                                        "actors": list(context["cards"])})
+        if sender == "gpt":
+            # Standalone advice travels via a public response. Keep only the
+            # public card projection, not author-only psychology.
+            context["cards"] = {actor: {k: v for k, v in card.items()
+                                        if k not in ("author_only_character", "relationship_to_shiki")}
+                                for actor, card in context["cards"].items()}
         payload = {"question": query, "from": sender, "cursor": self.ctx.nxt["cursor"],
                    "sources": context["sources"], "cards": context["cards"],
                    "missing_turns": context["missing_turns"]}

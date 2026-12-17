@@ -201,6 +201,7 @@ class Turn:
         # by the keeper. The arbiter can dereference all additional source IDs.
         selected = recent + [i for i in selected if i not in recent][:4]
         self.data = {**data, "memory": self.memory, "uncertain_readings": unresolved,
+                     "question_for_gpt": answer.get("question_for_gpt", ""),
                      "sources": {i: self.sources[i] for i in selected if i in self.sources}}
         self.data.pop("episode", None)
         self.data.pop("primary", None)
@@ -215,6 +216,7 @@ class Turn:
                 "continuity": self.ctx.episode.body,
                 "scene": self.ctx.nxt.get("scene_context"),
                 "memory": self.memory,
+                "question_for_gpt": self.data.get("question_for_gpt", ""),
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}

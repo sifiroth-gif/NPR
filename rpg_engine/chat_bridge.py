@@ -348,7 +348,9 @@ def execute_consultation(body, state, pins_dir, pins, emit, models=None):
     ctx = _context(state, pins_dir, pins, local_only=True)
     request = {key: body[key] for key in ("target", "query", "turns", "actors")}
     network = Network(ctx, models or Models(emit), {})
-    return {"status": "advice", "basis": body["basis"], "advice": network.ask("gpt", request)}
+    advice = network.ask("gpt", request)
+    advice.pop("memory", None)  # Do not publish an unnecessary copy of the memory packet.
+    return {"status": "advice", "basis": body["basis"], "advice": advice}
 
 
 def _plain_worker(chat, state, ref, raw, request, seal):
