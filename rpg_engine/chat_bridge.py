@@ -251,7 +251,7 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
     """One job and one fast writer call for a confirmed ordinary outcome."""
     from .overlay import blob_sha
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context"},
             "Play expects time and a visible outcome from GPT")
     player = body["player"]
     _player_input(player)
@@ -260,8 +260,12 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     outcome = body.get("outcome", "Продолжение текущего взаимодействия")
     from .episode import public_text
     outcome = public_text(outcome)
+    author_context = body.get("context", "")
+    if author_context:
+        author_context = public_text(author_context)
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
-                                 "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome}))
+                                 "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
+                                 "context": author_context}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -272,7 +276,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     ctx = _context(state, pins_dir, pins, local_only=True)
     flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"])
-    accepted = flow.write(outcome=outcome)
+    accepted = flow.write(outcome=outcome, author_context=author_context)
     accepted["review"]["submission"] = submission
     if not live:
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}

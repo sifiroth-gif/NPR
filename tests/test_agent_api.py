@@ -62,6 +62,24 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(request["thinking"]["type"], "disabled")
         self.assertEqual(request["tool_choice"]["function"]["name"], "record_scene")
 
+    def test_writer_can_read_memory_before_finishing(self):
+        arguments = {"scene": "Сцена.", "line": "Событие.", "situation": "У стола.",
+                     "positions": "", "states": [], "facts": [], "units": [],
+                     "evidence": [], "patch": []}
+        query = {"query": "семья Шики", "turns": ["s47.text.019"], "actors": ["karin"]}
+        transport = Transport([tool_answer("read_memory", query), tool_answer("record_scene", arguments)])
+        observed = []
+        def lookup(value):
+            observed.append(value)
+            return {"sources": {"s47.text.019": {"gm": "Дословная история."}}}
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("writer", "write", "Write", {}, memory_lookup=lookup)
+        self.assertEqual(observed, [query])
+        self.assertEqual(result["scene"], "Сцена.")
+        self.assertEqual(transport.requests[0][1]["tool_choice"], "auto")
+        self.assertIn("Дословная история.", transport.requests[1][1]["messages"][1]["content"])
+        self.assertEqual(transport.requests[1][1]["tool_choice"]["function"]["name"], "record_scene")
+
     def test_incomplete_scene_has_one_format_repair(self):
         incomplete = tool_answer("record_scene", {"scene": "Черновик"})
         transport = Transport([incomplete, incomplete])

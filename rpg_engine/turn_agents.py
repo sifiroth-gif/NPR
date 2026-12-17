@@ -9,6 +9,7 @@ from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, f
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
 from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
+from .writer_memory import WriterMemory
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
@@ -203,6 +204,8 @@ class Turn:
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
+                "scene": self.ctx.nxt.get("scene_context"),
+                "memory": self.memory,
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}
@@ -272,6 +275,9 @@ class Turn:
                     [*d["scene"]["present"], *(d.get("cast") or {})]), "Invalid actor ID")
         raw_visible = answer["visible"]
         require(isinstance(raw_visible, dict), "Missing perceivable context")
+        author_context = raw_visible.get("author_context", "")
+        if author_context:
+            author_context = public_text(author_context)
         decision = answer.get("decision") or {}
         require(isinstance(decision, dict), "Missing causal decision")
         physical = bool(d.get("rolls") or d.get("chakra") or d.get("heal") or
@@ -304,6 +310,8 @@ class Turn:
         # Verify a proposed reaction before giving the writer an attack outcome.
         self._preview_reaction(turn)
         visible = self.ctx.episode.visible(answer["visible"])
+        if author_context:
+            visible["author_context"] = author_context
         suggestion = answer["suggestion"]
         visible.update({"place": public_text(answer["place"]), "time": hot.heading(answer["at"]),
                         "outcome": public_text(decision["result"]), "change": public_text(decision["change"]),
@@ -320,7 +328,7 @@ class Turn:
         self.outcome, self.locked = answer, locked
         return visible
 
-    def write(self, packet=None, *, outcome=""):
+    def write(self, packet=None, *, outcome="", author_context=""):
         """One fast prose call with the same projection an author could supply."""
         turn = self._base_turn(self.outcome)
         if packet is None:
@@ -333,6 +341,8 @@ class Turn:
             }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
         cast = self.ctx.world.get("cast") or {}
         actors = turn["d"]["scene"]["present"]
+        memory = WriterMemory(self.ctx, self.sources)
+        context = memory.initial(actors, self.player)
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
@@ -347,11 +357,17 @@ class Turn:
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
-        draft = self.models.call("writer", "write", system, {
+        declarations = player_gate.units(self.player)
+        writer_input = {
             "player": self.player, "scene_context": packet, "present": actors, "people": people,
-            "turn_id": turn["id"], "units": player_gate.units(self.player),
+            "literary_memory": context, "arbiter_context": author_context or packet.get("author_context", ""),
+            "turn_id": turn["id"], "units": declarations,
+            "player_control": {"declared_speech": [row["source"] for row in declarations if row["type"] == "speech"],
+                               "declared_actions": [row["source"] for row in declarations if row["type"] == "action"],
+                               "rule": "Не сочиняй ни одной новой сознательной реплики Шики. Намерение не равно исполнению. Не передавай вещи и не перемещай героя без заявки. Если NPC спросил — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
-        })
+        }
+        draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup)
         projection = draft["projection"]
         # A note about somebody absent cannot change their card or prevent saving the scene.
         states = {actor: state for actor, state in projection.get("states", {}).items() if actor in actors}

@@ -124,6 +124,31 @@ class TurnTests(unittest.TestCase):
         self.assertNotIn("absent", turn["d"]["cast"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
 
+    def test_writer_gets_character_memory_and_arbitrary_prior_source(self):
+        from rpg_engine.writer_memory import WriterMemory
+        flow = self.flow()
+        flow.ctx.world["shiki"]["home"] = "Дом семьи у реки."
+        family = self.root / "memory/npc/karin.md"
+        family.write_text("# Карин\n\n## Постоянное\n- родство: жена Шики. [s46.text.073]\n", encoding="utf-8")
+        card = self.root / "memory/npc/nori.md"
+        card.write_text("# Нори\n\n## Характер\n- голос: сухой.\n", encoding="utf-8")
+        older = "s02.text.001"
+        folder = self.root / "archive"
+        folder.mkdir(exist_ok=True)
+        prose = "**Дата**\n\nСемья у реки.\n\n**Ход Шики.**"
+        (folder / "session-002-turns.jsonl").write_text(json.dumps({
+            "id": older, "kind": "play", "at": "0001-01-01T10:00:00", "gm": prose,
+            "player": "Смотрю", "place": "Дом"}, ensure_ascii=False) + "\n", encoding="utf-8")
+        memory = WriterMemory(flow.ctx, flow.sources)
+        packet = memory.initial(["nori"], "Домой")
+        self.assertEqual(packet["current_shiki"]["home"], "Дом семьи у реки.")
+        self.assertIn("жена Шики", repr(packet["family"]))
+        self.assertIn("голос: сухой", packet["people"]["nori"]["card"])
+        self.assertNotIn("Скрытый ход", repr(packet))
+        source = memory.lookup({"query": "семья реки", "turns": [older], "actors": ["karin"]})
+        self.assertEqual(source["sources"][older]["gm"], prose)
+        self.assertIn(older, flow.sources)
+
     def test_dialogue_cannot_cross_clock_or_open_reaction(self):
         flow = self.flow()
         flow.ctx.world.setdefault("offscreen", {}).setdefault("clocks", {})["deadline"] = {

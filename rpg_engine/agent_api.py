@@ -147,6 +147,10 @@ def _writer_data(row):
 WRITER = ("record_scene", "Return the completed literary scene and its small factual projection.",
           WRITER_SCHEMA, _writer_data)
 
+WRITER_LOOKUP = ("read_memory", "Read accepted primary scenes and current NPC or Shiki cards. "
+                 "Use only if a material fact or past relationship is missing; batch all questions.",
+                 _object({"query": _STRING, "turns": _STRINGS, "actors": _STRINGS}), lambda row: row)
+
 
 class ProviderUnavailable(RuntimeError):
     def __init__(self, role, reason):
@@ -195,7 +199,7 @@ class Models:
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
 
-    def call(self, role, stage, prompt, data, *, deliberate=False):
+    def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None):
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
             require(stage == "write" and not deliberate, "The writer uses one fast prose call")
@@ -227,6 +231,12 @@ class Models:
             body["tools"] = [{"type": "function", "function": {
                 "name": name, "description": description, "strict": True, "parameters": schema}}]
             body["tool_choice"] = {"type": "function", "function": {"name": name}}
+            if role == "writer" and memory_lookup is not None:
+                lookup_name, lookup_description, lookup_schema, _ = WRITER_LOOKUP
+                body["tools"].append({"type": "function", "function": {"name": lookup_name,
+                                      "description": lookup_description, "strict": True,
+                                      "parameters": lookup_schema}})
+                body["tool_choice"] = "auto"
         request = urllib.request.Request(
             url, dumps(body).encode("utf-8"),
             {"Content-Type": "application/json", "Authorization": "Bearer " + key},
@@ -242,6 +252,33 @@ class Models:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
             if not tool:
                 return self._content(response, role)
+            if role == "writer" and memory_lookup is not None:
+                calls = response["choices"][0]["message"].get("tool_calls") or []
+                if len(calls) == 1 and calls[0]["function"].get("name") == WRITER_LOOKUP[0]:
+                    lookup = self._tool_content(response, role, WRITER_LOOKUP)
+                    memory_result = memory_lookup(lookup)
+                    self._emit("writer_memory", role, model, deliberate, start, usage, "ok")
+                    # One optional batched memory query; the ordinary path still
+                    # has one inference call. The final request keeps exact sources.
+                    data = {**data, "memory_result": memory_result}
+                    body["messages"][1]["content"] = dumps(data)
+                    body["tools"] = body["tools"][:1]
+                    body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
+                    request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
+                    start = time.monotonic()
+                    response = self._send(request, role)
+                    usage = response.get("usage") or {}
+                elif not calls:
+                    # An auto-tool provider may answer in prose. Request the
+                    # same scene in the agreed envelope, not a new arbitration.
+                    content = response["choices"][0]["message"].get("content")
+                    body["messages"][1]["content"] = dumps({**data, "draft": content or ""})
+                    body["tools"] = body["tools"][:1]
+                    body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
+                    request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
+                    start = time.monotonic()
+                    response = self._send(request, role)
+                    usage = response.get("usage") or {}
             try:
                 return self._tool_content(response, role, tool)
             except ProviderUnavailable as error:
