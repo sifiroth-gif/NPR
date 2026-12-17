@@ -181,7 +181,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     models = models or Models(emit)
     rehearsal = not live
     if op == "prepare":
-        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay"}, "Invalid prepare request")
+        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until"}, "Invalid prepare request")
         player = payload["player"]
         _player_input(player)
         pins = payload.get("pins", {})
@@ -192,7 +192,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
             _apply_rehearsal(state, replay, capsule_key, emit)
         ctx = _context(state, pins_dir, pins)
         flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
-        packet = flow.prepare()
+        packet = flow.prepare(until=payload.get("until"))
         prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
@@ -392,7 +392,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
             else:
                 if op == "prepare":
                     from .overlay import blob_sha
-                    require(set(body) <= {"player", "new_chat", "basis"}, "Invalid prepare request")
+                    require(set(body) <= {"player", "new_chat", "basis", "until"}, "Invalid prepare request")
                     if body.pop("basis", None) != blob_sha(gitio._turn(state, "HEAD")):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
@@ -413,8 +413,10 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                   "question": question.question, "question_basis": _question_basis(op, request["payload"])}
     except DraftAvailable as draft:
         result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
-    except NeedsArbitration:
+    except NeedsArbitration as required:
         result = {"status": "needs_prepare", "reason": "The scene requires the normal mechanical preparation."}
+        if required.dispatch is not None:
+            result["event_window"] = required.dispatch
     except ProviderUnavailable as error:
         result = {"status": "unavailable", "role": error.role, "reason": error.reason}
     except gitio.Conflict:

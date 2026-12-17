@@ -10,7 +10,7 @@ from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, f
 from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 from .agent_network import Network
-from . import inventory
+from . import inventory, scheduler
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
@@ -21,6 +21,9 @@ ROLES = {"arbiter": "GPT", "writer": DEEPSEEK}
 
 class NeedsArbitration(ValueError):
     """The one-step route cannot settle a mechanical or scheduled world event."""
+    def __init__(self, message, dispatch=None):
+        super().__init__(message)
+        self.dispatch = dispatch
 
 
 class DraftAvailable(Exception):
@@ -207,9 +210,13 @@ class Turn:
         self.data.pop("episode", None)
         self.data.pop("primary", None)
 
-    def prepare(self):
+    def prepare(self, until=None):
         require(self.data is None, "Turn already prepared")
         self._recall()
+        event_window = None
+        if until is not None:
+            event_window = scheduler.dispatch(self.ctx.world, self.ctx.plan, self.ctx.nxt, until)
+            self.data["planned_until"] = until
         nxt = self.ctx.nxt
         scene = self.ctx.world.get("scene") or {}
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
@@ -218,6 +225,7 @@ class Turn:
                 "scene": self.ctx.nxt.get("scene_context"),
                 "memory": self.memory,
                 "question_for_gpt": self.data.get("question_for_gpt", ""),
+                **({"event_window": event_window} if event_window is not None else {}),
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}
@@ -233,17 +241,12 @@ class Turn:
         nxt, world = self.ctx.nxt, self.ctx.world
         start, end = hot.parse_at(nxt["lag"]["at"]), hot.parse_at(at)
         present = list((world.get("scene") or {}).get("present") or [])
-        if (end < start
-                or nxt.get("must") or nxt.get("must_pending")
-                or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active")):
-            raise NeedsArbitration("Use prepare for mechanical or scheduled events")
-        for clock in (world.get("offscreen") or {}).get("clocks", {}).values():
-            if isinstance(clock, dict) and clock.get("due") and not clock.get("closed"):
-                if start < hot.parse_at(clock["due"]) <= end:
-                    raise NeedsArbitration("A world deadline is crossed")
-        for actor, _, _, due in will.agendas(world):
-            if due and (start < due <= end or due <= start and actor in present):
-                raise NeedsArbitration("An independent agenda is due")
+        event_window = scheduler.window(nxt["lag"]["at"], at)
+        cards = scheduler.world_cards(world, nxt["lag"]["at"], at)
+        if (nxt.get("must") or nxt.get("must_pending")
+                or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active") or cards):
+            raise NeedsArbitration("Use prepare for mechanical or scheduled events",
+                                   {**event_window, "cards": cards})
         current_scene = world.get("scene") or {}
         self.sources = _memory_sources(self.ctx)
         self.data, self.memory = {"sources": self.sources}, []
@@ -272,10 +275,11 @@ class Turn:
         decision = {"result": "Обычное взаимодействие", "change": "Продолжение текущей сцены",
                     "acts": [], "cause": "Подтверждённое положение и заявка игрока",
                     "interventions": [], "disclosures": []}
-        locked = chapter_bridge.lock(self.ctx.plan, nxt, self._base_turn(proposal), decision)
+        locked = chapter_bridge.lock(self.ctx.plan, nxt, self._base_turn(proposal), decision, probe=True)
         receipt = locked["receipt"] or {}
         if receipt.get("marks") or receipt.get("closed") or receipt.get("skip"):
-            raise NeedsArbitration("The chapter needs its normal arbitration")
+            raise NeedsArbitration("The chapter needs its normal arbitration",
+                                   {**event_window, "cards": scheduler.actual_chapter(locked)})
         self.outcome, self.locked = proposal, locked
         return proposal
 
@@ -296,7 +300,7 @@ class Turn:
         if answer.get("blocked") is True:
             raise ValueError("Arbitration found no grounded outcome: " + str(answer.get("reason", ""))[:180])
         require(mandatory <= answer.keys(), "Arbitration omitted fields: " + ",".join(sorted(mandatory - answer.keys())))
-        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion", "decision", "interventions", "disclosures"}}
+        answer = {key: value for key, value in answer.items() if key in mandatory | {"suggestion", "decision", "interventions", "disclosures", "interruption", "event_background"}}
         answer.setdefault("suggestion", "")
         require(hot.parse_at(answer["at"]) >= hot.parse_at(nxt["lag"]["at"]), "Backdated proposal")
         d = answer["d"]
@@ -338,6 +342,13 @@ class Turn:
         decision = chapter_bridge.clean_proposal(self.ctx.plan, nxt, decision)
         answer["decision"] = decision
         locked = chapter_bridge.lock(self.ctx.plan, nxt, turn, decision)
+        cards = scheduler.world_cards(self.ctx.world, nxt["lag"]["at"], answer["at"]) + scheduler.actual_chapter(locked)
+        interruption = scheduler.confirm(self.player, nxt["lag"]["at"], answer["at"],
+                                         self.data.get("planned_until"), cards,
+                                         answer.get("interruption"), answer.get("event_background"))
+        if interruption:
+            public_text(interruption["visible"])
+            answer["interruption_card"] = interruption
         # Verify a proposed reaction before giving the writer an attack outcome.
         self._preview_reaction(turn)
         visible = self.ctx.episode.visible(answer["visible"])
@@ -391,14 +402,18 @@ class Turn:
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
         declarations = player_gate.units(self.player)
+        interruption = self.outcome.get("interruption_card")
+        performed = ([{**unit, "source": entry["performed"]} for unit, entry in zip(declarations, interruption["units"])
+                      if entry["performed"]] if interruption else declarations)
         writer_input = {
             "player": self.player, "scene_context": packet, "present": actors, "people": people,
             "literary_memory": context, "arbiter_context": author_context or packet.get("author_context", ""),
             "peer_answer": peer_answer,
             "confirmed_inventory_changes": {k: v for k, v in turn["d"].get("things", {}).items() if inventory.tracked(k)},
             "turn_id": turn["id"], "units": declarations,
-            "player_control": {"declared_speech": [row["source"] for row in declarations if row["type"] == "speech"],
-                               "declared_actions": [row["source"] for row in declarations if row["type"] == "action"],
+            "interruption_card": interruption,
+            "player_control": {"declared_speech": [row["source"] for row in performed if row["type"] == "speech"],
+                               "declared_actions": [row["source"] for row in performed if row["type"] == "action"],
                                "rule": "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Ясное намерение доводи до исполнения, включая необходимые бытовые действия и перемещения, если нет препятствий мира. Новых решений не принимай. Если NPC спросил о новом выборе — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
@@ -637,6 +652,10 @@ class Turn:
         # The dispositions are transcription of the already written player action,
         # not a second model's judgement of the author. Retain the old receipt shape.
         units = extracted["units"] if player_gate.units(self.player) else []
+        interruption = self.outcome.get("interruption_card")
+        if interruption:
+            units = [row["outcome"] for row in interruption["units"]]
+            turn["review"]["interruption"] = copy.deepcopy(interruption)
         turn["review"]["agency"] = {"units": units, "player_sha": sha_text(self.player),
                                     "scene_sha": sha_text(gm)}
         turn["d"] = self._played_delta(turn["d"])

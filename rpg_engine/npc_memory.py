@@ -431,7 +431,7 @@ def _successor_key(active, done, key):
     return f"{key}_{n}"
 
 
-PLAN_FIELDS = frozenset(("plan", "goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "outcome"))
+PLAN_FIELDS = frozenset(("plan", "goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "outcome", "interrupt"))
 
 
 def _flat(patch):

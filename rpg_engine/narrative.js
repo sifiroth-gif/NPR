@@ -92,7 +92,8 @@
     }
     for (const row of plan.events) {
       require(moment(row.at) && row.at >= plan.start && plan.actors[row.actor] && isText(row.change)
-        && typeof row.terminal === "boolean" && Array.isArray(row.clues) && validGuards(row),
+        && typeof row.terminal === "boolean" && Array.isArray(row.clues) && validGuards(row)
+        && (row.interrupt === undefined || typeof row.interrupt === "boolean"),
         "недействительное событие главы");
       for (const clue of row.clues) {
         require(CLUE.test(clue?.id) && !clues.has(clue.id) && CHANNELS.includes(clue.channel)
@@ -261,7 +262,7 @@
     return result;
   }
 
-  function lock(opened, packet, turn, decision) {
+  function lock(opened, packet, turn, decision, probe = false) {
     require(turn && !Object.hasOwn(turn, "gm") && !Object.hasOwn(turn, "coverage")
       && !Object.hasOwn(turn, "narrative") && isText(turn.player) && turn.d && isText(turn.place)
       && !["ooc", "technical", "void"].includes(turn.kind), "исход фиксируется до появления прозы");
@@ -269,7 +270,7 @@
       && Array.isArray(decision.acts) && decision.acts.every(isText)
       && Array.isArray(decision.disclosures), "не задан наблюдаемый исход хода");
     const world = run(opened, packet, turn, decision.interventions);
-    if (world.closed) {
+    if (world.closed && !probe) {
       for (const id of read(opened).plot || []) {
         require(isText(turn.d.plot?.[id]?.closed), "развязка должна закрыть действующий сюжетный узел " + id);
       }
@@ -288,7 +289,8 @@
     const reactionWindow = packet.reaction_window ?? packet.fight?.active?.reaction_window ?? null;
     const seed = JSON.stringify({turn, writer, reactionWindow, receipt: {basis: opened.basis, marks: world.marks,
       seen: [...revealed], skip: rhythm.skip, closed: world.closed}});
-    return {writer: copy(writer), seed, seal: digest(seed)};
+    return {writer: copy(writer), seed, seal: digest(seed),
+      events: world.passed.map(row => ({id: row.id, at: world.history[row.id], interrupt: row.interrupt === true}))};
   }
 
   function submit(locked, draft, _legacy, playerGate) {

@@ -17,3 +17,10 @@ def validate(turn):
     require(isinstance(dispositions, list) and len(dispositions) == len(units(turn["player"]))
             and all(isinstance(row, str) and row in DISPOSITIONS for row in dispositions),
             "Review did not account for each player declaration")
+    interruption = review.get("interruption")
+    if interruption is not None:
+        require(isinstance(interruption, dict) and interruption.get("at") == turn["at"]
+                and interruption.get("priority") == "interrupt_player"
+                and isinstance(interruption.get("units"), list)
+                and [row.get("outcome") for row in interruption["units"]] == dispositions,
+                "Invalid interruption receipt")

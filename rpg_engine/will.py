@@ -31,7 +31,7 @@ from . import npc_memory
 SEED = "memory/_curated/will.GM_ONLY.json"
 PASSIVE_TURNS = 4          # ходов рядом с Шики без собственного шага
 SOON_HOURS = 24
-AGENDA_FIELDS = ("goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "canon")
+AGENDA_FIELDS = ("goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "canon", "interrupt")
 DARK = ("У NPC есть собственные привязанности, интересы и пределы. Он может помочь, ошибиться или "
         "воспротивиться Шики по своей причине. Сыгранный выбор меняет его дальнейшие действия.")
 
