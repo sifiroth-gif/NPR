@@ -42,8 +42,12 @@ def _text(value, label, maximum=None):
 def _memory_sources(ctx, extra=()):
     ids = list(dict.fromkeys([*ctx.episode.recent, *ctx.primary, *extra]))
     full = {}
+    from . import history_access
+    versions = history_access.retracted_versions(ctx.state)
     for ident in ids:
         row = ctx.episode.record(ident) or {}
+        if history_access.is_retracted(row, versions):
+            continue
         if row.get("kind") in ("ooc", "technical", "void"):
             # A correction from the player remains authoritative, even on an OOC turn.
             if row.get("player"):
@@ -169,13 +173,17 @@ class Turn:
         self.sources = _memory_sources(self.ctx)
         projected = agent_memory.candidates(self.ctx.state, set(data["cards"]) | {
             actor.removeprefix("npc/") for actor in data["cards"]}, set(self.sources), self.ctx.local,
-            cursor=self.ctx.nxt["cursor"])
-        # If a stored interpretation is relevant, retrieve its original documents before using it.
-        refs = {ident for row in projected for ident in row["sources"]}
-        self.sources.update(_memory_sources(self.ctx, refs - self.sources.keys()))
-        hashes = _scene_hashes(self.ctx, self.sources)
-        projected = [row for row in projected if all(
-            hashes.get(ref) == row["hashes"].get(ref) for ref in row["sources"])]
+            cursor=self.ctx.nxt["cursor"], limit=None)
+        # Verify before applying the 24-entry limit.
+        def resolve(ident):
+            record = self.sources.get(ident) or _memory_sources(self.ctx, [ident]).get(ident)
+            if record:
+                digest = _scene_hashes(self.ctx, {ident: record}).get(ident)
+                if digest:
+                    return digest, record
+            return None
+        projected, verified_sources = agent_memory.verified_candidates(projected, resolve)
+        self.sources.update(verified_sources)
         self._time("retrieval", start, sources=len(self.sources),
                    semantic=any("смысл" in row.get("how", "") for row in data["recall"].get("hits", [])))
         memory_current = {k: v for k, v in data["next"].items() if k in

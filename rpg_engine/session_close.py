@@ -216,6 +216,16 @@ def handle(root):
         text += "\n## Память до → после (байт)\n\n"
         for name, size in result["memory_after"].items():
             text += f"- {name}: {result['memory_before'].get(name, 0)} → {size}.\n"
+        # Derived review cannot prevent a completed session close.
+        try:
+            from . import dream_keeper
+            review = dream_keeper.save(root, result["closed"])
+            text += (f"\n## Межсессионная консолидация\n\n- Отчёт: `{review['path']}`.\n"
+                     f"- Подтверждённых источниками записей: {review['verified']}; "
+                     f"неразрешённых: {review['unresolved']}; точных групп: {review['equivalent_groups']}.\n"
+                     f"- Замечаний к рассмотрению автором: {review['author_review']}.\n")
+        except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
+            text += f"\n- Вспомогательная консолидация не выполнена: {type(error).__name__}. Сессия закрыта.\n"
         outcome = "closed"
     except Exception as exc:   # сессия не закрыта — игра продолжается в прежней
         text = f"# Сессия не закрыта\n\nПричина: {type(exc).__name__}: {exc}\n\nИгра продолжается в прежней сессии.\n"

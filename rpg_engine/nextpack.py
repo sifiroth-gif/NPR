@@ -95,9 +95,12 @@ def _due(hot, brief, always_present=()):
     for item in will.soon(hot, hours=DUE_HOURS, always_present=always_present):
         due = _parse(item.get("due"))
         decide = (due + timedelta(hours=will.GRACE_HOURS)).strftime("%H:%M") if due else "?"
+        fallback = ("проверить условия и источник; неизвестное не разрешать броском"
+                    if item.get("causal") and item.get("review_required") else
+                    "по установленным причинным условиям" if item.get("causal") else
+                    f"не решишь до {decide} — решит бросок")
         out.append((due or datetime.max, f"{_clock(item.get('due'))} {item['name']}: {_short(item.get('next'))}"
-                                         f" → {_short(item.get('if_unopposed'), 140)} (не решишь до {decide} — "
-                                         "решит бросок)"))
+                                         f" → {_short(item.get('if_unopposed'), 140)} ({fallback})"))
     out.sort(key=lambda x: x[0])
     return [text for _, text in out][:8]
 
