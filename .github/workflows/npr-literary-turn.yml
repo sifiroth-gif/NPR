@@ -33,11 +33,11 @@ jobs:
             op=$(jq -er '.op' _chat/NPR_REQUEST.json)
           fi
           case "$op" in
-            bootstrap|configure|prepare|revise|finish|play) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            bootstrap|configure|prepare|revise|finish|play|consult) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
       - uses: actions/checkout@v4
-        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play'
+        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play' && steps.phase.outputs.op != 'consult'
         with:
           ref: game-state/shiki
           path: _state
@@ -49,7 +49,7 @@ jobs:
             !/recovery/sqlite/
           sparse-checkout-cone-mode: false
       - uses: actions/checkout@v4
-        if: steps.phase.outputs.op == 'play'
+        if: steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult'
         with:
           ref: game-state/shiki
           path: _state
