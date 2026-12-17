@@ -21,7 +21,7 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from . import player_gate, scene_host as gitio
 from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
 from .isolated import Context
-from .turn_agents import ROLES, NeedsArbitration, Turn
+from .turn_agents import ROLES, DraftAvailable, NeedsArbitration, Turn
 
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
@@ -226,7 +226,19 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prior["turns"].append(accepted)
         return {"status": "verified", "id": accepted["id"], "accepted": accepted,
                 "replay": _encrypt(capsule_key, prior, "rehearsal history")}
-    return _save_live(state, pins_dir, capsule, accepted, models, emit)
+    return _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit)
+
+
+def _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit):
+    try:
+        result = _save_live(state, pins_dir, capsule, accepted, models, emit)
+        if accepted.get("review", {}).get("memory_pending"):
+            result["memory_pending"] = True
+        return result
+    except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
+        # A conflict does not authorize applying a scene to a different basis.
+        # Return the actual prose, explicitly uncommitted, rather than losing it.
+        raise DraftAvailable(accepted["gm"], "publication") from error
 
 
 def _save_live(state, pins_dir, capsule, accepted, models, emit):
@@ -282,7 +294,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
     capsule = _capsule(flow, pins, _state_fingerprint(state), False)
     capsule["local_only"] = True
-    return _save_live(state, pins_dir, capsule, accepted, flow.models, emit)
+    return _publish_or_keep_draft(state, pins_dir, capsule, accepted, flow.models, emit)
 
 
 def _send(chat, ref, expected, files):
@@ -356,6 +368,8 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                     saved_files[PREPARED] = {"id": nonce, "sealed": result.pop("capsule")}
                     result.pop("pin_cache", None)
                     result["prepared"] = nonce
+    except DraftAvailable as draft:
+        result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
     except NeedsArbitration:
         result = {"status": "needs_prepare", "reason": "The scene requires the normal mechanical preparation."}
     except ProviderUnavailable as error:

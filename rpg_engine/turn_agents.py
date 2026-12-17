@@ -22,6 +22,13 @@ class NeedsArbitration(ValueError):
     """The one-step route cannot settle a mechanical or scheduled world event."""
 
 
+class DraftAvailable(Exception):
+    """The writer finished. A technical fault must not discard the prose."""
+    def __init__(self, gm, phase="journal"):
+        self.gm, self.phase = gm, phase
+        super().__init__(phase)
+
+
 def _text(value, label, maximum=None):
     require(isinstance(value, str) and value.strip()
             and (maximum is None or len(value) <= maximum), "Invalid " + label)
@@ -368,10 +375,75 @@ class Turn:
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
         draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup)
-        projection = draft["projection"]
-        # A note about somebody absent cannot change their card or prevent saving the scene.
-        states = {actor: state for actor, state in projection.get("states", {}).items() if actor in actors}
-        return self.finish(draft["scene"], projection={**projection, "states": states})
+        gm = _text(draft["scene"], "scene")
+        # From this point onward the authored text is a durable result, even if
+        # an auxiliary index or the storage transaction fails.
+        self.draft = gm
+        projection = draft.get("projection") or {}
+        try:
+            return self.finish(gm, projection=self._clean_writer_projection(projection, actors))
+        except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
+            self._time("memory_projection_deferred", monotonic(), reason=type(error).__name__)
+            # Do not generate a second scene or reconsult an LLM. If the
+            # auxiliary delta is faulty, save the original prose with the
+            # confirmed arbiter transition and a recoverable memory marker.
+            try:
+                minimal = self._clean_writer_projection(projection, actors, minimal=True)
+                accepted = self.finish(gm, projection=minimal)
+                accepted["review"]["memory_pending"] = True
+                return accepted
+            except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as failure:
+                raise DraftAvailable(gm, "state_transition") from failure
+
+    def _clean_writer_projection(self, value, actors, *, minimal=False):
+        """Keep valid new memory; repair bookkeeping without judging fiction."""
+        value = value if isinstance(value, dict) else {}
+        def short(key, fallback, limit):
+            item = value.get(key)
+            return item.strip()[:limit] if isinstance(item, str) and item.strip() else fallback
+        result = {
+            "line": short("line", "Продолжение сцены; см. дословный журнал.", hot.LINE_LIMIT),
+            "situation": short("situation", "Продолжение текущего разговора; см. последний ход.", 1800),
+        }
+        states = value.get("states")
+        if isinstance(states, dict):
+            result["states"] = {actor: state.strip()[:1800] for actor, state in states.items()
+                                if actor in actors and isinstance(state, str) and state.strip()}
+        units = value.get("units")
+        if isinstance(units, list) and len(units) == len(player_gate.units(self.player)) and all(
+                isinstance(row, str) and row in agency.DISPOSITIONS for row in units):
+            result["units"] = units
+        evidence = value.get("evidence")
+        if isinstance(evidence, dict):
+            result["evidence"] = {k: v for k, v in evidence.items()
+                                  if isinstance(k, str) and isinstance(v, str) and v}
+        facts = value.get("facts")
+        if isinstance(facts, list):
+            result["facts"] = [row for row in facts if isinstance(row, dict)][:48]
+        positions = value.get("positions")
+        if isinstance(positions, str) and positions.strip():
+            result["positions"] = positions
+        if minimal:
+            # Preserve the last confirmed roster/objects/mechanics if the
+            # proposed update is broken; the exact scene remains the source.
+            result.pop("facts", None)
+            result.pop("positions", None)
+            return result
+        delta = value.get("delta")
+        if isinstance(delta, dict):
+            allowed = set(PROJECTION_FIELDS)
+            if "decision" not in self.outcome:
+                allowed -= {"entity_facts", "canon+", "cognition"}
+            patch = {key: copy.deepcopy(item) for key, item in delta.items() if key in allowed}
+            if "scene" in patch and not isinstance(patch["scene"], dict):
+                patch.pop("scene")
+            # No code-level ban on new mundane participants. Actor IDs and
+            # structural state are checked by the journal; the writer and GPT
+            # decide whether their presence is consistent with the story.
+            result["delta"] = patch
+        if isinstance(value.get("present"), list):
+            result["present"] = value["present"]
+        return result
 
     def _base_turn(self, outcome):
         nxt = self.ctx.nxt
@@ -435,12 +507,10 @@ class Turn:
                 isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in scene["present"]),
                 "Invalid scene roster")
         if "decision" not in self.outcome:
-            # The ordinary route may include departure of present characters,
-            # but a new participant needs the normal memory/arbitration route.
-            require(set(scene.get("present", turn["d"]["scene"]["present"]))
-                    <= set(turn["d"]["scene"]["present"]), "Use prepare for a new participant")
+            # The arbiter, not a roster whitelist, determines fictional
+            # plausibility. Ordinary prose may introduce a mundane NPC.
             require(not (set(patch) & {"entity_facts", "canon+", "cognition"}),
-                    "Use prepare for a consequential change")
+                    "Mechanical/consequential ledger updates require arbitration")
         from .agent_api import dumps
         units = value.get("units")
         if units is None:
@@ -571,6 +641,9 @@ class Turn:
         errors = live_scene.validate_admission(self.ctx.world, turn, policy=policy,
                                                accepted=[{"id": ident, "kind": record.get("kind")}
                                                          for ident, record in known.items()])
+        # Knowledge provenance belongs to the memory layer. Do not let a
+        # semantic registration issue veto an already authored ordinary scene.
+        # The lightweight retry removes unsupported auxiliary changes instead.
         require(not errors, "; ".join(errors))
         if (turn["d"].get("entity_facts") or turn["d"].get("things") or turn["d"].get("body_status")):
             from .entity_memory import load

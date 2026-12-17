@@ -124,6 +124,24 @@ class TurnTests(unittest.TestCase):
         self.assertNotIn("absent", turn["d"]["cast"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
 
+    def test_auxiliary_projection_does_not_destroy_scene(self):
+        class BrokenMemory(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "write":
+                    answer["projection"]["delta"] = {"scene": {"present": "bad roster"}}
+                    answer["projection"]["line"] = "x" * 10000
+                return answer
+        models = BrokenMemory()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        flow.prepare_dialogue(AT)
+        turn = flow.write(outcome="Шики кивнул.")
+        self.assertEqual(turn["gm"], GM)
+        self.assertTrue(turn["review"]["memory_pending"])
+        self.assertEqual(models.stages, ["write"])
+        self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+        hot.validate_turn(turn)
+
     def test_writer_gets_character_memory_and_arbitrary_prior_source(self):
         from rpg_engine.writer_memory import WriterMemory
         flow = self.flow()

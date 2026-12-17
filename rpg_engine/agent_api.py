@@ -134,14 +134,32 @@ WRITER_SCHEMA = _object({
 
 
 def _writer_data(row):
-    projection = {key: row[key] for key in ("line", "situation", "units")}
-    projection["facts"] = [{**fact, "holder": fact["holder"] or None} for fact in row["facts"]]
-    if row["positions"]:
+    # A complete scene is the primary response. Auxiliary fields are optional
+    # at decoding time even when the provider was asked for them.
+    scene = row.get("scene")
+    require(isinstance(scene, str) and bool(scene.strip()), "missing scene")
+    projection = {key: row[key] for key in ("line", "situation", "units") if key in row}
+    facts = row.get("facts")
+    projection["facts"] = [{**fact, "holder": fact.get("holder") or None}
+                           for fact in facts if isinstance(fact, dict)] if isinstance(facts, list) else []
+    if isinstance(row.get("positions"), str) and row["positions"]:
         projection["positions"] = row["positions"]
-    projection["states"] = {item["actor"]: item["state"] for item in row["states"]}
-    projection["evidence"] = {item["id"]: item["quote"] for item in row["evidence"]}
-    projection["delta"] = _delta(row["patch"])
-    return {"scene": row["scene"], "projection": projection}
+    for field, key, value in (("states", "actor", "state"), ("evidence", "id", "quote")):
+        items = row.get(field)
+        projection[field] = {item[key]: item[value] for item in items
+                             if isinstance(item, dict) and isinstance(item.get(key), str)
+                             and isinstance(item.get(value), str)} if isinstance(items, list) else {}
+    patch = {}
+    if isinstance(row.get("patch"), list):
+        for entry in row["patch"]:
+            try:
+                field = entry["field"]
+                if field in PROJECTION_FIELDS and field not in patch:
+                    patch[field] = _value(entry["value_json"])
+            except (ValueError, KeyError, TypeError, AttributeError):
+                continue
+    projection["delta"] = patch
+    return {"scene": scene, "projection": projection}
 
 
 WRITER = ("record_scene", "Return the completed literary scene and its small factual projection.",
@@ -333,7 +351,8 @@ class Models:
         try:
             arguments = object_response(function["arguments"])
             missing = schema["properties"].keys() - arguments.keys()
-            require(not missing, "missing " + ", ".join(sorted(missing)))
+            if name != "record_scene":
+                require(not missing, "missing " + ", ".join(sorted(missing)))
             return decode(arguments)
         except (ValueError, KeyError, TypeError, AttributeError) as error:
             if isinstance(error, json.JSONDecodeError):

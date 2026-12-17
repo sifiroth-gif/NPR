@@ -80,13 +80,15 @@ class ProviderTest(unittest.TestCase):
         self.assertIn("Дословная история.", transport.requests[1][1]["messages"][1]["content"])
         self.assertEqual(transport.requests[1][1]["tool_choice"]["function"]["name"], "record_scene")
 
-    def test_incomplete_scene_has_one_format_repair(self):
-        incomplete = tool_answer("record_scene", {"scene": "Черновик"})
-        transport = Transport([incomplete, incomplete])
+    def test_scene_survives_missing_or_malformed_auxiliary_fields(self):
+        incomplete = tool_answer("record_scene", {"scene": "Готовая сцена.",
+                                 "patch": [{"field": "scene", "value_json": "не JSON"}]})
+        transport = Transport([incomplete])
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
-            with self.assertRaisesRegex(agent_api.ProviderUnavailable, "malformed structured arguments"):
-                agent_api.Models(opener=transport).call("writer", "write", "Write", {})
-        self.assertEqual(len(transport.requests), 2)
+            result = agent_api.Models(opener=transport).call("writer", "write", "Write", {})
+        self.assertEqual(result["scene"], "Готовая сцена.")
+        self.assertEqual(result["projection"]["delta"], {})
+        self.assertEqual(len(transport.requests), 1)
 
     def test_finished_prose_goes_to_keeper_not_arbiter(self):
         projection = {"line": "Сцена", "situation": "У стола.", "states": {"nori": None},
