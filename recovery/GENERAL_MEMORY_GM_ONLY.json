@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.027",
+  "cursor": "s47.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 537,
+      "mention_count": 538,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:11:00",
-          "excerpt": "пойдем Итачи, а насчёт разговоров как пожелаешь. Если хочешь что-то спросить, спрашивай #когда будем проходить рядом с лужей суйтон чакрой убрать воду в канал# *Футигакурэ. Улица к мосту.",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.025"
         },
         {
           "at": "0028-09-16T19:12:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.027"
+        },
+        {
+          "at": "0028-09-16T19:15:00",
+          "excerpt": "порой удивляюсь тебе Итачи. Все нормально, мы же поговорили и в кабинете тоже бы смогли. Хорошо что поговорили. Собственно эта мысль и была в кабинете. Нужно разговаривать. #дальше по игре# **Суббота,",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.027",
-          "state": "Признал, что вывод об отказе был его собственной ошибкой; разобрал по фразам, что именно услышал и как связал; ждёт, принимает ли Шики это объяснение."
+          "seen": "s47.text.028",
+          "state": "Ошибка разобрана и принята; ждёт, что скажет Шики дальше; идёт рядом."
         },
         {
-          "state": "Признал, что вывод об отказе был его собственной ошибкой; разобрал по фразам, что именно услышал и как связал; ждёт, принимает ли Шики это объяснение."
+          "state": "Ошибка разобрана и принята; ждёт, что скажет Шики дальше; идёт рядом."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.027"
+        "s47.text.028"
       ]
     },
     "itachi_puppet": {
@@ -16207,6 +16207,23 @@
         "s23.text.009"
       ]
     },
+    "place:2d5c93a8e058c566": {
+      "aliases": [
+        "place:2d5c93a8e058c566",
+        "Футигакурэ, мост",
+        "Футигакурэ"
+      ],
+      "facts": [],
+      "id": "place:2d5c93a8e058c566",
+      "kind": "place",
+      "label": "Футигакурэ, мост",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s47.text.028"
+      ]
+    },
     "place:2dc519e8c9ee1dc9": {
       "aliases": [
         "place:2dc519e8c9ee1dc9",
@@ -17331,9 +17348,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.027",
         "s47.text.025",
-        "s47.text.026"
+        "s47.text.026",
+        "s47.text.027"
       ]
     },
     "place:3bdfb2ac35d5c5ef": {
@@ -43960,5 +43977,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4631
+  "source_turns_indexed": 4632
 }

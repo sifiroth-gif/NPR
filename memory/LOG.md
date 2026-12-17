@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s47.text.028: Итачи Учиха (`npc/itachi`)
 - s47.text.027: Итачи Учиха (`npc/itachi`)
 - s47.text.026: Итачи Учиха (`npc/itachi`)
 - s47.text.025: Итачи Учиха (`npc/itachi`)
@@ -57,4 +58,3 @@
 - s46.text.046: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.045: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.044: Сэкино Рёхэй (`npc/sekino_ryohei`)
-- s46.text.043: Сэкино Рёхэй (`npc/sekino_ryohei`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
