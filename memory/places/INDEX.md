@@ -373,6 +373,7 @@
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 1 ход(ов), s46–s46
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
+- Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 1 ход(ов), s47–s47
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
 - Горное кладбище, поверхность над центральной частью убежища · `places/gornoe-kladbishche-poverkhnost-nad-tsentralnoy-chastyu-ubezh` · 1 ход(ов), s26–s26

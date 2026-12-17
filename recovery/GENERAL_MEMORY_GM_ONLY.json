@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.024",
+  "cursor": "s47.text.025",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 534,
+      "mention_count": 535,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:02:00",
-          "excerpt": "Пойдем Итачи #беру коммуникатор, диктофон встаю# только диктофон оставлю **Суббота, 16 сентября 1305 года · 19:02** *Футигакурэ. Кабинет Сэнкагэ.* — Пойдём, Итачи, — **сказал Шики**, и",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.022"
         },
         {
           "at": "0028-09-16T19:04:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.024"
+        },
+        {
+          "at": "0028-09-16T19:11:00",
+          "excerpt": "пойдем Итачи, а насчёт разговоров как пожелаешь. Если хочешь что-то спросить, спрашивай #когда будем проходить рядом с лужей суйтон чакрой убрать воду в канал# *Футигакурэ. Улица к мосту.",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.025"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.024",
-          "state": "Идёт рядом с Шики до моста; готов молчать или говорить не о делах."
+          "seen": "s47.text.025",
+          "state": "Задал Шики вопрос о том, от чего тот отказался: от должности или от права не отвечать; ждёт ответа до завтрашней встречи."
         },
         {
-          "state": "Идёт рядом с Шики до моста; готов молчать или говорить не о делах."
+          "state": "Задал Шики вопрос о том, от чего тот отказался: от должности или от права не отвечать; ждёт ответа до завтрашней встречи."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.024"
+        "s47.text.025"
       ]
     },
     "itachi_puppet": {
@@ -17314,6 +17314,24 @@
       "projections": [],
       "sources": [
         "s44.text.090"
+      ]
+    },
+    "place:3bbff284ef6131cd": {
+      "aliases": [
+        "place:3bbff284ef6131cd",
+        "Футигакурэ, улица у моста",
+        "Футигакурэ",
+        "улица у моста"
+      ],
+      "facts": [],
+      "id": "place:3bbff284ef6131cd",
+      "kind": "place",
+      "label": "Футигакурэ, улица у моста",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s47.text.025"
       ]
     },
     "place:3bdfb2ac35d5c5ef": {
@@ -43940,5 +43958,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4628
+  "source_turns_indexed": 4629
 }
