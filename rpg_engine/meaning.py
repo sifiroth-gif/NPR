@@ -20,6 +20,9 @@ import base64
 import hashlib
 import json
 import os
+import re
+import shutil
+import time
 import urllib.request
 from pathlib import Path
 
@@ -43,32 +46,81 @@ _MATRIX: dict = {}
 
 # ── модель ───────────────────────────────────────────────────────────────────
 
+def _verified_file(path, size, etag):
+    """Match upstream byte size and LFS SHA-256 or Git blob SHA-1."""
+    try:
+        if path.stat().st_size != size:
+            return None
+        sha256 = hashlib.sha256()
+        git_blob = hashlib.sha1(f"blob {size}\0".encode())
+        with path.open("rb") as stream:
+            for block in iter(lambda: stream.read(1 << 20), b""):
+                sha256.update(block)
+                git_blob.update(block)
+        actual = sha256.hexdigest()
+        expected = actual if len(etag) == 64 else git_blob.hexdigest()
+        return actual if expected == etag else None
+    except OSError:
+        return None
+
+
 def fetch(folder):
-    """Скачивает закреплённую ревизию модели в каталог (если её там ещё нет)."""
+    """Repair only corrupt/missing files, using pinned upstream metadata.
+
+    A locally computed checksum is not proof of a complete transfer.
+    Hugging Face's downloader can resume an incomplete file; verify again
+    before installing it and never publish a stamp for partial files.
+    """
+    from huggingface_hub import get_hf_file_metadata, hf_hub_download, hf_hub_url
+
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     stamp = folder / "MODEL.json"
-    if stamp.is_file() and all((folder / name).is_file() for name in FILES):
-        info = json.loads(stamp.read_text(encoding="utf-8"))
-        if info.get("repo") == REPO and info.get("revision") == REVISION:
-            return {"status": "cached", **info}
-    sums = {}
+    sums, sizes = {}, {}
+    changed = False
     for name, remote in FILES.items():
-        url = f"https://huggingface.co/{REPO}/resolve/{REVISION}/{remote}"
-        part = folder / (name + ".part")
-        digest = hashlib.sha256()
-        with urllib.request.urlopen(url, timeout=300) as response, part.open("wb") as out:
-            while True:
-                block = response.read(1 << 20)
-                if not block:
-                    break
-                digest.update(block)
-                out.write(block)
-        os.replace(part, folder / name)
-        sums[name] = digest.hexdigest()
-    info = {"repo": REPO, "revision": REVISION, "sha256": sums}
-    stamp.write_text(json.dumps(info, indent=1) + "\n", encoding="utf-8")
-    return {"status": "downloaded", **info}
+        dest = folder / name
+        url = hf_hub_url(REPO, filename=remote, revision=REVISION)
+        last_error = None
+        force = False
+        for attempt in range(4):
+            try:
+                meta = get_hf_file_metadata(url, timeout=60)
+                size, etag = meta.size, meta.etag
+                if (meta.commit_hash != REVISION or type(size) is not int or size <= 0
+                        or not isinstance(etag, str) or not re.fullmatch(r"[a-f0-9]{40}|[a-f0-9]{64}", etag)):
+                    raise ValueError("Missing or invalid pinned upstream metadata")
+                actual = _verified_file(dest, size, etag)
+                if actual is None:
+                    downloaded = Path(hf_hub_download(
+                        REPO, filename=remote, revision=REVISION,
+                        local_dir=folder / ".download", force_download=force,
+                        etag_timeout=60))
+                    actual = _verified_file(downloaded, size, etag)
+                    if actual is None:
+                        force = True
+                        raise ValueError("Downloaded bytes do not match upstream metadata")
+                    part = folder / (name + ".part")
+                    shutil.copyfile(downloaded, part)
+                    if _verified_file(part, size, etag) != actual:
+                        raise ValueError("Local copy failed integrity check")
+                    os.replace(part, dest)
+                    downloaded.unlink()
+                    changed = True
+                sums[name] = actual
+                sizes[name] = size
+                break
+            except Exception as error:
+                last_error = error
+                if attempt < 3:
+                    time.sleep(2 ** attempt)
+        else:
+            raise RuntimeError(f"Unable to verify or download {name}; rerun meaning-fetch") from last_error
+    info = {"repo": REPO, "revision": REVISION, "sha256": sums, "sizes": sizes}
+    part = folder / "MODEL.json.part"
+    part.write_text(json.dumps(info, indent=1) + "\n", encoding="utf-8")
+    os.replace(part, stamp)
+    return {"status": "downloaded" if changed else "cached", **info}
 
 
 class _Onnx:

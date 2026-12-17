@@ -53,6 +53,23 @@ def _state():
     return state
 
 
+class DownloadIntegrityTest(unittest.TestCase):
+    def test_upstream_size_and_hash(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "tokenizer.json"
+            content = b'{"ok": true}'
+            path.write_bytes(content)
+            sha = hashlib.sha256(content).hexdigest()
+            blob = hashlib.sha1(b"blob " + str(len(content)).encode() + b"\0" + content).hexdigest()
+            self.assertEqual(meaning._verified_file(path, len(content), sha), sha)
+            self.assertEqual(meaning._verified_file(path, len(content), blob), sha)
+            self.assertIsNone(meaning._verified_file(path, len(content) + 1, sha))
+            self.assertIsNone(meaning._verified_file(path, len(content), "0" * 64))
+            path.write_bytes(content[:-1])
+            self.assertIsNone(meaning._verified_file(path, len(content), sha))
+
+
 class MeaningTest(unittest.TestCase):
     def setUp(self):
         meaning._MATRIX.clear()
