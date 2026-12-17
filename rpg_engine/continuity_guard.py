@@ -166,8 +166,11 @@ def apply_things(hot, delta, turn_id, at):
                 item[field] = value
         item["turn"] = turn_id
         _valid(hot, turn_id, key, item)
-    if len(things) > THINGS_KEEP:
-        for key in list(things)[: len(things) - THINGS_KEEP]:
+    # Personal loadout is persistent; only unrelated operational things are aged out.
+    from . import inventory
+    transient = [key for key in things if not inventory.tracked(key)]
+    if len(transient) > THINGS_KEEP:
+        for key in transient[: len(transient) - THINGS_KEEP]:
             gone = hot.setdefault("things_gone", [])
             gone.append({"key": key, "name": things[key].get("name", key), "turn": turn_id,
                          "at": at, "how": "вытеснено из оперативного учёта"})

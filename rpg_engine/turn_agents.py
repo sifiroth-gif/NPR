@@ -10,6 +10,7 @@ from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, f
 from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 from .agent_network import Network
+from . import inventory
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
@@ -221,7 +222,7 @@ class Turn:
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}
 
-    def prepare_dialogue(self, at, *, place=None, scene=None, chakra_spend=None, shiki_body=None):
+    def prepare_dialogue(self, at, *, place=None, scene=None, chakra_spend=None, shiki_body=None, inventory_changes=None):
         """A routine scene uses confirmed state, not three remote model calls.
 
         The author selects this route only for an unambiguous ordinary action.
@@ -265,6 +266,9 @@ class Turn:
             proposal["d"]["chakra"] = {"spend": copy.deepcopy(chakra_spend)}
         if shiki_body is not None:
             proposal["confirmed_body"] = public_text(shiki_body)
+        changes = inventory.confirmed(inventory_changes)
+        if changes:
+            proposal["d"]["things"] = changes
         decision = {"result": "Обычное взаимодействие", "change": "Продолжение текущей сцены",
                     "acts": [], "cause": "Подтверждённое положение и заявка игрока",
                     "interventions": [], "disclosures": []}
@@ -391,6 +395,7 @@ class Turn:
             "player": self.player, "scene_context": packet, "present": actors, "people": people,
             "literary_memory": context, "arbiter_context": author_context or packet.get("author_context", ""),
             "peer_answer": peer_answer,
+            "confirmed_inventory_changes": {k: v for k, v in turn["d"].get("things", {}).items() if inventory.tracked(k)},
             "turn_id": turn["id"], "units": declarations,
             "player_control": {"declared_speech": [row["source"] for row in declarations if row["type"] == "speech"],
                                "declared_actions": [row["source"] for row in declarations if row["type"] == "action"],
@@ -637,6 +642,11 @@ class Turn:
         turn["d"] = self._played_delta(turn["d"])
         _patch(turn["d"], extracted["delta"])
         self._extract(turn, extracted)
+        # Never let an optional author projection erase an arbiter-confirmed item transition.
+        fixed_items = {k: copy.deepcopy(v) for k, v in self.outcome["d"].get("things", {}).items()
+                       if inventory.tracked(k)}
+        if fixed_items:
+            turn["d"].setdefault("things", {}).update(fixed_items)
         if self.outcome.get("confirmed_body"):
             turn["d"].setdefault("shiki", {})["body"] = self.outcome["confirmed_body"]
         for key, _, row, field in _evidence_slots(turn, self.locked):

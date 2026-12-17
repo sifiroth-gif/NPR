@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from . import agent_memory, hot, history_access
+from . import agent_memory, hot, history_access, inventory
 from .episode import ACTOR, ID, journal
 from .agent_api import require, sha_text
 
@@ -89,7 +89,7 @@ class WriterMemory:
         appearance = next((p for p in parts if p.startswith("## Единый актуальный")), "")
         portrait = [parts[0], "\n".join(line for line in appearance.splitlines()
                     if line.startswith(("**Облик", "- **Общий облик", "- **Чешуя", "- **Глаза", "- **Костюм",
-                                        "- **Кисти и предплечья", "- **Суми")))]
+                                        "- **Кисти и предплечья", "- **Суми", "- **Сумки и крепления", "- **Переносной хирургический набор", "- **Принадлежности")))]
         portrait.extend(p for p in parts if p.startswith("## Физиология,"))
         family = {}
         for actor in FAMILY:
@@ -134,6 +134,7 @@ class WriterMemory:
                            if nxt["next_id"] in line]
         return {"shiki_portrait": "\n\n".join(portrait),
                 "current_shiki": {k: shiki[k] for k in ("age", "home", "body", "look", "equipment", "form", "title", "posture") if k in shiki},
+                "inventory": inventory.view(world),
                 "family": family, "people": people, "recent_episode_index": recent,
                 "relevant_player_corrections": corrections,
                 "memory_access": "read_memory: точный ID сыгранного хода, поиск по архиву, карточка NPC/Шики. Прошлое нельзя додумывать, но новое возможно."}

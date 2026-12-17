@@ -408,6 +408,10 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
                            if isinstance(kit, dict) else {"status": "unknown"},
         }
     scene = hot.get("scene") or {}
+    from . import inventory
+    loadout = inventory.view(hot)
+    if loadout is not None:
+        pack["inventory"] = loadout
     if scene or (extra or {}).get("capabilities"):
         pack["scene_context"] = {"as_of": scene.get("as_of"), "source": "recovery/HOT.json#scene",
                                  **{key: scene[key] for key in ("situation", "positions", "pressure")

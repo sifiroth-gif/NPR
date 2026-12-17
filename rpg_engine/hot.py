@@ -32,7 +32,7 @@ import traceback
 import zlib
 from pathlib import Path
 
-from . import cognition, history_access, narrative
+from . import cognition, history_access, narrative, inventory
 from .history_access import turn_digest as _turn_digest
 from . import acquaint, aging, arcs, body, canon, claims, drama, echo, expertise, favor, limits, continuity_guard, directives, dread, fight, identity, inquiry, keeper, lore, merge, nextpack, npc_memory, plot, presence, will
 
@@ -676,6 +676,7 @@ def _apply_turn_inplace(hot, turn, *, narrative_entry=None):
     if cursor.get("time"):
         hot.setdefault("scene", {})["time"] = cursor["time"]
     continuity_guard.apply_things(hot, delta, turn["id"], turn["at"])
+    inventory.refresh(hot)
     npc_memory.apply(hot, turn, inner)
     will.track(hot, turn, inner)
     dread.after_turn(hot, turn, inner, delta)
@@ -1179,6 +1180,7 @@ def _read_state(state_dir):
     for key, hidden in hot["_hides"].items():
         if key in hot.get("cast", {}):
             hot["cast"][key]["hides"] = hidden
+    inventory.initialize(state_dir, hot)
     return hot, (raw_hot, raw_secret)
 
 
@@ -1262,7 +1264,8 @@ def _write_state(state_dir, hot, before=("", "")):
     if undo_changed:
         undo_path.parent.mkdir(parents=True, exist_ok=True)
         undo_path.write_text(undo_text, encoding="utf-8")
-    return texts, texts != tuple(before) or undo_changed
+    inventory_changed = inventory.write(state_dir, hot)
+    return texts, texts != tuple(before) or undo_changed or inventory_changed
 
 
 def _write_cast(state_dir, hot):
