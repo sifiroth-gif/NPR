@@ -147,6 +147,11 @@ class TurnTests(unittest.TestCase):
             with patch.object(self.models, "call", wraps=self.models.call) as writer:
                 flow.write(outcome="Шики завершил действие.")
             self.assertEqual(agent_prompts.SILENT in writer.call_args.args[2], silent)
+            voice = writer.call_args.args[3]["scene_context"].get("dialogue")
+            if silent:
+                self.assertEqual(voice, {"Шики": "молчит", "собственные реплики": ["nori"]})
+            else:
+                self.assertIsNone(voice)
 
     def test_interrupting_attack_preserves_both_the_cue_and_the_open_window(self):
         from rpg_engine.writer_context import pack

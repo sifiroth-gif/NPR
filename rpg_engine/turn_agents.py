@@ -489,11 +489,13 @@ class Turn:
         system = prompts.WRITE + "\n\n" + author
         # A scoped authorship boundary, never a quotation of the request in
         # system text. Explicit delegation remains with the player.
-        if (performed and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+        if (not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
                 and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
                             for row in performed)):
-            system += "\n" + (prompts.SPOKEN if any(row["type"] == "speech" for row in performed)
-                               else prompts.SILENT)
+            speaking = any(row["type"] == "speech" for row in performed)
+            packet["dialogue"] = {"Шики": "только заявленные реплики" if speaking else "молчит",
+                                  "собственные реплики": [who for who in actors if who not in ("shiki", "player")]}
+            system += "\n" + (prompts.SPOKEN if speaking else prompts.SILENT)
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]

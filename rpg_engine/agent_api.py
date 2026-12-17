@@ -72,9 +72,24 @@ def _keeper_format(stage, data, *, consult=False):
                                                      "schema": _object(properties)}}
 
 
-_DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
 PROJECTION_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
                      "threads", "obligations", "canon+", "cognition")
+
+# Keep wire types at the tool boundary. The author should not have to infer
+# a JSON patch shape from the prose, or restate facts as ledger mutations.
+_DELTA = {
+    **_array(_object({"field": {"type": "string", "enum": list(PROJECTION_FIELDS)},
+                      "value_json": _STRING})),
+    "description": (
+        "По умолчанию []. Пиши только дополнительные изменения учёта из editable_fields. "
+        "positions, states, situation и facts уже сохранены отдельно. Договорённости относятся к facts. "
+        "value_json кодирует объект. Для cast это {id:{state:текст}}, shiki — {body:текст}, "
+        "threads — {id:{state:текст}}, plot — {id:{touch:true}} для существующей линии. "
+        "things — {id:{was:{holder:id},now:{holder:id}}} для смены владельца учтённой вещи. "
+        "Исключение knowledge_events — список [{actor:id,claim:текст,source:ID хода,channel:witness или told_in_scene}] "
+        "для очевидца или слушателя в этой сцене."
+    ),
+}
 
 # Decode earlier tool-shaped arbitration as well as native GPT decisions.
 # The current wire contract is in Turn.prepare and docs/SCENE_PIPELINE.md.
