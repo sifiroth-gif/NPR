@@ -358,14 +358,10 @@ class Turn:
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
-        refs = ROOT / "skills/dark-literary-gm/references/horror-masters.md"
-        samples = refs.read_text(encoding="utf-8")
-        combat = bool(self.ctx.nxt.get("reaction_window") or turn["d"].get("fight"))
-        sample = samples[samples.index("### 6 —"):samples.index("### 7 —")] if combat else (
-            samples[samples.index("### 4 —"):samples.index("### 6 —")])
         author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
-        skill = (ROOT / "skills/dark-literary-gm/SKILL.md").read_text(encoding="utf-8")
-        system = prompts.WRITE + "\n\n" + author + "\n\n" + skill + "\n\n" + sample
+        # Literary references are optional resources, not mandatory prompts.
+        # The author chooses the method; the live call carries the core contract only.
+        system = prompts.WRITE + "\n\n" + author
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
@@ -377,7 +373,7 @@ class Turn:
             "turn_id": turn["id"], "units": declarations,
             "player_control": {"declared_speech": [row["source"] for row in declarations if row["type"] == "speech"],
                                "declared_actions": [row["source"] for row in declarations if row["type"] == "action"],
-                               "rule": "Не сочиняй ни одной новой сознательной реплики Шики. Намерение не равно исполнению. Не передавай вещи и не перемещай героя без заявки. Если NPC спросил — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
+                               "rule": "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Намерение не равно исполнению. Не передавай вещи и не перемещай героя без заявки. Если NPC спросил — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
         draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
