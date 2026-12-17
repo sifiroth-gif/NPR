@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s47.text.031: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s47.text.029: Итачи Учиха (`npc/itachi`)
 - s47.text.028: Итачи Учиха (`npc/itachi`)
 - s47.text.027: Итачи Учиха (`npc/itachi`)
@@ -56,4 +57,3 @@
 - s46.text.049: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.048: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.047: Сэкино Рёхэй (`npc/sekino_ryohei`)
-- s46.text.046: Сэкино Рёхэй (`npc/sekino_ryohei`)
