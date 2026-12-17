@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.026",
+  "cursor": "s47.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 536,
+      "mention_count": 537,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:07:00",
-          "excerpt": "которого никто не задавал.*** — Сторожу, как и вчера, скажу, что шкаф проверила, чтобы никто не переживал. Итачи, стоявший на шаг позади Шики, первым сделал движение к двери — не распахнул её, а только приоткрыл створку плечом, держа локоть у самого косяка, чт",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.024"
         },
         {
           "at": "0028-09-16T19:11:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.026"
+        },
+        {
+          "at": "0028-09-16T19:13:00",
+          "excerpt": "#останавливаюсь, снимаю шляпу# Итачи, мы идём домой с работы #смотрю на него# Шики я, Шики не сэнкагэ. И подожди, я не помню что бы я от чего-то отказывался. Какие мои слова прозвучали так что ты подумал что я",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.027"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.026",
-          "state": "Объяснил, почему обращался на «вы», перешёл обратно на «ты»; прямо спросил Шики, от чего тот отказался, исключив должность; ждёт ответа."
+          "seen": "s47.text.027",
+          "state": "Признал, что вывод об отказе был его собственной ошибкой; разобрал по фразам, что именно услышал и как связал; ждёт, принимает ли Шики это объяснение."
         },
         {
-          "state": "Объяснил, почему обращался на «вы», перешёл обратно на «ты»; прямо спросил Шики, от чего тот отказался, исключив должность; ждёт ответа."
+          "state": "Признал, что вывод об отказе был его собственной ошибкой; разобрал по фразам, что именно услышал и как связал; ждёт, принимает ли Шики это объяснение."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.026"
+        "s47.text.027"
       ]
     },
     "itachi_puppet": {
@@ -17331,8 +17331,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.026",
-        "s47.text.025"
+        "s47.text.027",
+        "s47.text.025",
+        "s47.text.026"
       ]
     },
     "place:3bdfb2ac35d5c5ef": {
@@ -43959,5 +43960,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4630
+  "source_turns_indexed": 4631
 }
