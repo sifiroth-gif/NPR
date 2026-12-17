@@ -1,4 +1,4 @@
-"""GitHub Actions transport for the one NPR game cycle. Only GPT supplies the prose."""
+"""GitHub Actions transport for the NPR game cycle."""
 from __future__ import annotations
 
 import argparse
@@ -21,7 +21,7 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 from . import player_gate, scene_host as gitio
 from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
 from .isolated import Context
-from .turn_agents import NeedsArbitration, Turn
+from .turn_agents import ROLES, NeedsArbitration, Turn
 
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
@@ -158,7 +158,7 @@ def _apply_rehearsal(state, signed, seal, emit):
 
 
 def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
-    return {"player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
+    return {"roles": ROLES, "player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
             "data": flow.data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
             "revised": flow.revised, "basis": flow.ctx.nxt["turn_file"], "fingerprint": fingerprint,
             "pins": pins, "rehearsal": rehearsal, "replay": replay}
@@ -199,10 +199,12 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     require(op in ("revise", "finish"), "Unknown operation")
     capsule = _decrypt(capsule_key, payload["capsule"], "prepared turn")
     require(capsule["rehearsal"] is rehearsal, "Turn from another environment")
+    require(capsule.get("roles") == ROLES, "Prepare the turn with the current role binding")
     if op == "finish":
+        require(set(payload) <= {"capsule", "arbitration"}, "Finish expects GPT's arbitration")
+        submission = sha_text(dumps(payload))
         prior = json.loads(gitio._turn(state, "HEAD"))
-        if ((prior.get("review") or {}).get("submission") == sha_text(payload["capsule"])
-                and prior.get("gm") == payload.get("scene")):
+        if (prior.get("review") or {}).get("submission") == submission:
             return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
                     "content_sha": gitio.git(state, "rev-parse", "HEAD:" + gitio.TURN).decode().strip()}
     prior_rehearsal = None
@@ -211,12 +213,14 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prior_rehearsal = _apply_rehearsal(state, capsule["replay"], capsule_key, emit)
     flow = _restore(state, pins_dir, capsule, models, emit)
     if op == "revise":
+        require(set(payload) == {"capsule", "correction"}, "Revise expects GPT's corrected arbitration")
         packet = flow.revise(payload["correction"])
         prepared = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
-        return {"status": "prepared", "packet": packet,
+        return {"status": "prepared", "packet": {**packet, "roles": ROLES},
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
-    accepted = flow.finish(payload["scene"], projection=payload.get("projection"))
-    accepted["review"]["submission"] = sha_text(payload["capsule"])
+    arbiter = payload.get("arbitration", flow.outcome)
+    accepted = flow.write(flow.arbitrate(arbiter))
+    accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
         prior["turns"].append(accepted)
@@ -244,21 +248,23 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
     return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
 
 
-def execute_dialogue(body, state, pins_dir, pins, emit, models=None):
-    """One job and zero external inference calls for an ordinary scene."""
+def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
+    """One job and one fast writer call for a confirmed ordinary outcome."""
     from .overlay import blob_sha
-    require(set(body) <= {"basis", "player", "new_chat", "at", "scene", "projection"},
-            "Invalid ordinary request")
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome"},
+            "Play expects time and a visible outcome from GPT")
     player = body["player"]
     _player_input(player)
     basis = body["basis"]
     require(isinstance(basis, str) and HEX.fullmatch(basis), "Invalid basis")
-    submission = sha_text(dumps({"basis": basis, "player": player, "scene": body["scene"],
-                                 "at": body["at"], "projection": body["projection"]}))
+    outcome = body.get("outcome", "Продолжение текущего взаимодействия")
+    from .episode import public_text
+    outcome = public_text(outcome)
+    submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
+                                 "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
-    if ((prior.get("review") or {}).get("submission") == submission
-            and prior.get("gm") == body["scene"]):
+    if (prior.get("review") or {}).get("submission") == submission:
         return {"status": "saved", "id": prior["id"], "gm": prior["gm"],
                 "content_sha": blob_sha(raw)}
     if blob_sha(raw) != basis:
@@ -266,8 +272,10 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None):
     ctx = _context(state, pins_dir, pins, local_only=True)
     flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"])
-    accepted = flow.finish(body["scene"], projection=body["projection"])
+    accepted = flow.write(outcome=outcome)
     accepted["review"]["submission"] = submission
+    if not live:
+        return {"status": "verified", "id": accepted["id"], "accepted": accepted}
     capsule = _capsule(flow, pins, _state_fingerprint(state), False)
     capsule["local_only"] = True
     return _save_live(state, pins_dir, capsule, accepted, flow.models, emit)
@@ -333,7 +341,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
                 else:
-                    permitted = {"prepared", "scene", "projection"} if op == "finish" else {"prepared", "correction"}
+                    permitted = {"prepared", "arbitration"} if op == "finish" else {"prepared", "correction"}
                     require(set(body) <= permitted, "Invalid phase request")
                     cached = _read(chat / PREPARED)
                     if body.pop("prepared", None) != cached["id"]:
@@ -356,7 +364,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
-    saved_files[RESULT] = {"nonce": nonce, **result}
+    saved_files[RESULT] = {"nonce": nonce, "roles": ROLES, **result}
     _send(chat, ref, raw, saved_files)
 
 
@@ -394,7 +402,12 @@ def worker(chat, state):
                 pins = {**available, **body["pins"]}
                 context = _context(state, pins_dir, pins)
                 saved_files[PINS] = {"sealed": _encrypt(seal, pins, "chapter cache")}
-                result = {"status": "ready", "id": context.nxt["cursor"]}
+                result = {"status": "ready", "id": context.nxt["cursor"], "roles": ROLES}
+            elif request["op"] == "play":
+                require(not live, "Use the plain live command for play")
+                pins = {**available, **body.pop("pins", {})}
+                result = execute_dialogue(body, state, pins_dir, pins, lambda event: print(dumps(event), flush=True),
+                                          live=False)
             else:
                 if request["op"] == "prepare":
                     body["pins"] = {**available, **body.get("pins", {})}
@@ -450,7 +463,9 @@ def main(argv=None):
         if args.replay:
             payload["replay"] = _read(args.replay)["replay"]
     else:
-        payload = {"capsule": previous["capsule"], "correction" if args.op == "revise" else "scene": value}
+        payload = {"capsule": previous["capsule"]}
+        if value.strip():
+            payload["correction" if args.op == "revise" else "arbitration"] = object_response(value)
     print(dumps(make_request(args.op, payload, public, client)))
 
 

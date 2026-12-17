@@ -1,18 +1,20 @@
-"""One split-phase turn: recall, mechanical arbitration, GPT, then technical extraction."""
+"""One split-phase turn: recall, chat arbitration, literary generation, saving."""
 from __future__ import annotations
 
 import copy
+from pathlib import Path
 from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
-from .agent_api import PROJECTION_FIELDS, _delta, require, sha_text
+from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
                      "world_reviewed", "truth", "must_done", "news_delivered"}
-LOOKUP_FIELDS = {"turns", "cards", "truth", "state", "query"}
+ROOT = Path(__file__).resolve().parents[1]
+ROLES = {"arbiter": "GPT", "writer": DEEPSEEK}
 
 
 class NeedsArbitration(ValueError):
@@ -181,8 +183,8 @@ class Turn:
                 # The unconfirmed reading can help the arbiter locate evidence,
                 # but it cannot be written back as established canon or as a known belief.
                 unresolved.append({"reading": row, "problem": str(error)})
-        # Exact primary texts remain available to both technical agents. The arbiter also
-        # gets hidden state, but only the writer's projection leaves this process.
+        # Select complete primary scenes for the chat. The sealed snapshot still
+        # owns private state, the chapter and the deterministic counters.
         selected = list(dict.fromkeys(i for row in self.memory for i in row["sources"]))
         recent = list(self.ctx.episode.recent)[-2:]
         # Keep whole records, prioritizing the current exchange and changes selected
@@ -194,9 +196,16 @@ class Turn:
         self.data.pop("primary", None)
 
     def prepare(self):
-        require(self.outcome is None, "Turn already prepared")
+        require(self.data is None, "Turn already prepared")
         self._recall()
-        return self._arbitrate()
+        nxt = self.ctx.nxt
+        scene = self.ctx.world.get("scene") or {}
+        return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
+                "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
+                "continuity": self.ctx.episode.body,
+                "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
+                "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
+                "arbitration_rules": prompts.ARBITRATE}
 
     def prepare_dialogue(self, at):
         """A routine scene uses confirmed state, not three remote model calls.
@@ -236,36 +245,19 @@ class Turn:
         self.outcome, self.locked = proposal, locked
         return proposal
 
-    def revise(self, correction):
-        require(self.outcome is not None and not self.revised, "An author revision is already used")
+    def revise(self, answer):
+        require(not self.revised, "An arbitration revision is already used")
+        packet = self.arbitrate(answer)
         self.revised = True
-        return self._arbitrate(_text(correction, "author correction", 6000))
+        return packet
 
-    def _arbitrate(self, correction=None):
+    def arbitrate(self, answer):
+        """Lock GPT's decision with the same mechanics and chapter checks."""
         nxt = self.ctx.nxt
-        data = self.data
-        complex_turn = bool({"combat", "medical", "medicine"} & set(data.get("routes", [])) or
-                            nxt.get("reaction_window") or nxt.get("must"))
-        if correction:
-            data = {**data, "author_correction": correction, "previous_proposal": {
-                key: self.outcome[key] for key in ("at", "place", "d", "decision")}}
-        from .agent_api import dumps
-        system = prompts.ARBITRATE + "\nПравила мира:\n" + dumps(data["rules"])
-        request = {key: value for key, value in data.items() if key != "rules"}
-        answer = self.models.call("arbiter", "revise" if correction else "arbitrate",
-                                  system, request, deliberate=complex_turn)
-        if "lookup" in answer and "d" not in answer:
-            query = answer["lookup"]
-            require(isinstance(query, dict) and set(query) <= LOOKUP_FIELDS, "Invalid source request")
-            for key in ("turns", "cards", "truth", "state"):
-                if key in query:
-                    require(isinstance(query[key], list) and len(query[key]) <= 8
-                            and all(isinstance(item, str) for item in query[key]), "Invalid source list")
-            more = self.ctx.lookup(query)
-            self.sources.update(_memory_sources(self.ctx))
-            answer = self.models.call("arbiter", "resolve_sources", system +
-                                      "\nЗапрос источника уже выполнен. Верни решение или blocked.",
-                                      {**request, "additional": more, "sources": self.sources}, deliberate=complex_turn)
+        require(self.data is not None and isinstance(answer, dict), "Expected GPT arbitration")
+        answer = copy.deepcopy(answer)
+        if "status" in answer:
+            answer = _arbitration_data(answer)
         mandatory = {"at", "place", "d", "visible"}
         if answer.get("blocked") is True:
             raise ValueError("Arbitration found no grounded outcome: " + str(answer.get("reason", ""))[:180])
@@ -328,6 +320,43 @@ class Turn:
         self.outcome, self.locked = answer, locked
         return visible
 
+    def write(self, packet=None, *, outcome=""):
+        """One fast prose call with the same projection an author could supply."""
+        turn = self._base_turn(self.outcome)
+        if packet is None:
+            scene = self.ctx.world.get("scene") or {}
+            packet = self.ctx.episode.visible({
+                "setting": scene.get("situation") or turn["place"],
+                "shiki": " ".join(self.ctx.episode.body.values()) or "Состояние продолжается.",
+                "senses": "Используй то, что доступно Шики на месте.",
+                "people": [], "boundary": "Ближайшая естественная граница сцены.", "history": [],
+            }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
+        cast = self.ctx.world.get("cast") or {}
+        actors = turn["d"]["scene"]["present"]
+        people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
+                  for actor in actors if actor in cast and actor != "shiki"}
+        evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
+        refs = ROOT / "skills/dark-literary-gm/references/horror-masters.md"
+        samples = refs.read_text(encoding="utf-8")
+        combat = bool(self.ctx.nxt.get("reaction_window") or turn["d"].get("fight"))
+        sample = samples[samples.index("### 6 —"):samples.index("### 7 —")] if combat else (
+            samples[samples.index("### 4 —"):samples.index("### 6 —")])
+        author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
+        skill = (ROOT / "skills/dark-literary-gm/SKILL.md").read_text(encoding="utf-8")
+        system = prompts.WRITE + "\n\n" + author + "\n\n" + skill + "\n\n" + sample
+        ordinary = "decision" not in self.outcome
+        fields = [key for key in PROJECTION_FIELDS
+                  if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
+        draft = self.models.call("writer", "write", system, {
+            "player": self.player, "scene_context": packet, "present": actors, "people": people,
+            "turn_id": turn["id"], "units": player_gate.units(self.player),
+            "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
+        })
+        projection = draft["projection"]
+        # A note about somebody absent cannot change their card or prevent saving the scene.
+        states = {actor: state for actor, state in projection.get("states", {}).items() if actor in actors}
+        return self.finish(draft["scene"], projection={**projection, "states": states})
+
     def _base_turn(self, outcome):
         nxt = self.ctx.nxt
         turn = {"schema": hot.TURN_SCHEMA, "id": nxt["next_id"], "at": outcome["at"],
@@ -346,14 +375,13 @@ class Turn:
         reactions.transition(self.ctx.nxt.get("reaction_window"), preview)
 
     def finish(self, gm, projection=None):
-        """GPT has already reviewed and edited the prose. The keeper only projects state."""
+        """Validate the author's scene and project its played changes."""
         require(self.outcome is not None, "No confirmed proposal")
         gm = _text(gm, "scene")
         turn = self._base_turn(self.outcome)
         turn["gm"] = gm
         if projection is not None:
-            # GPT has already checked the scene; only the small factual record is
-            # supplied here. Full prose and normal fold remain primary.
+            # Full prose and normal fold remain primary.
             extracted = self._author_projection(turn, projection)
             return self._finalize(turn, self._normalize_extraction(turn, extracted))
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}

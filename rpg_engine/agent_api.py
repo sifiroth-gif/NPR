@@ -11,7 +11,7 @@ from decimal import Decimal
 DEEPSEEK = "deepseek-flash"
 KEEPER = "nvidia/nemotron-3.5-super-vl:free"
 ROUTES = {
-    "arbiter": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY", DEEPSEEK),
+    "writer": ("https://api.deepseek.com/beta/chat/completions", "DEEPSEEK_API_KEY", DEEPSEEK),
     "keeper": ("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY", KEEPER),
 }
 ZERO_PRICE = {key: 0 for key in ("prompt", "completion", "request", "image", "audio")}
@@ -121,16 +121,31 @@ def _arbitration_data(row):
     delta = _delta(row.get("patch", []))
     delta["scene"] = row["scene"]
     return {"at": row["at"], "place": row["place"], "d": delta,
-            "decision": decision, "visible": row["visible"], "suggestion": row["suggestion"]}
+            "decision": decision, "visible": row["visible"], "suggestion": row.get("suggestion", {})}
 
 
-ARBITRATION = (ARBITRATION_TOOL, "Return grounded possibilities, mechanics, or a source lookup.",
-               ARBITRATION_SCHEMA, _arbitration_data)
-REQUIRED_ARGUMENTS = {
-    "resolved": {"status", "at", "place", "scene", "decision", "visible"},
-    "lookup": {"status", "lookup"},
-    "blocked": {"status", "reason"},
-}
+WRITER_SCHEMA = _object({
+    "scene": _STRING, "line": _STRING, "situation": _STRING, "positions": _STRING,
+    "states": _array(_object({"actor": _STRING, "state": _STRING})),
+    "facts": _array(_object({**_FACT["properties"], "holder": _STRING})), "units": _STRINGS,
+    "evidence": _array(_object({"id": _STRING, "quote": _STRING})),
+    "patch": _DELTA,
+})
+
+
+def _writer_data(row):
+    projection = {key: row[key] for key in ("line", "situation", "units")}
+    projection["facts"] = [{**fact, "holder": fact["holder"] or None} for fact in row["facts"]]
+    if row["positions"]:
+        projection["positions"] = row["positions"]
+    projection["states"] = {item["actor"]: item["state"] for item in row["states"]}
+    projection["evidence"] = {item["id"]: item["quote"] for item in row["evidence"]}
+    projection["delta"] = _delta(row["patch"])
+    return {"scene": row["scene"], "projection": projection}
+
+
+WRITER = ("record_scene", "Return the completed literary scene and its small factual projection.",
+          WRITER_SCHEMA, _writer_data)
 
 
 class ProviderUnavailable(RuntimeError):
@@ -181,8 +196,9 @@ class Models:
         self.timeout = timeout
 
     def call(self, role, stage, prompt, data, *, deliberate=False):
-        if role == "arbiter":
-            require(stage in {"arbitrate", "revise", "resolve_sources"}, "DeepSeek is mechanical arbiter only")
+        require(role in ROUTES, "Unsupported remote role")
+        if role == "writer":
+            require(stage == "write" and not deliberate, "The writer uses one fast prose call")
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None
@@ -203,13 +219,10 @@ class Models:
             body["response_format"] = _keeper_format(stage, data)
             body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
         else:
-            body["thinking"] = {"type": "enabled" if deliberate else "disabled"}
-            if deliberate:
-                body["reasoning_effort"] = "high"
-            tool = ARBITRATION
+            body["thinking"] = {"type": "disabled"}
+            tool = WRITER
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
-            url = "https://api.deepseek.com/beta/chat/completions"
             name, description, schema, _ = tool
             body["tools"] = [{"type": "function", "function": {
                 "name": name, "description": description, "strict": True, "parameters": schema}}]
@@ -244,8 +257,7 @@ class Models:
                     pass
                 body["messages"][1]["content"] = dumps(repair)
                 body["messages"][0]["content"] = (prompt + "\nИсправь только структуру вызова. "
-                    "Сохрани исход, данные, кости и причинные основания. "
-                    "Верни только обоснованные исправления, соблюдай JSON-экранирование строковых значений.")
+                    "Сохрани сцены и исход. Соблюдай JSON-экранирование строковых значений.")
                 retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                 start = time.monotonic()
                 response = self._send(retry, role)
@@ -283,12 +295,8 @@ class Models:
             raise ProviderUnavailable(role, "unexpected structured response envelope")
         try:
             arguments = object_response(function["arguments"])
-            required = REQUIRED_ARGUMENTS.get(arguments.get("status"), set(schema["properties"])) \
-                if tool is ARBITRATION else set(schema["properties"])
-            missing = required - arguments.keys()
+            missing = schema["properties"].keys() - arguments.keys()
             require(not missing, "missing " + ", ".join(sorted(missing)))
-            if tool is ARBITRATION:
-                arguments.setdefault("suggestion", {})
             return decode(arguments)
         except (ValueError, KeyError, TypeError, AttributeError) as error:
             if isinstance(error, json.JSONDecodeError):

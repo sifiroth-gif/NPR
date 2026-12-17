@@ -44,37 +44,30 @@ class ProviderTest(unittest.TestCase):
         self.assertFalse("models" in request)
         self.assertEqual(metrics[0]["cost_usd_reported"], 0)
 
-    def test_arbitration_uses_a_typed_outcome_with_structured_world_delta(self):
-        arguments = {"status": "resolved", "reason": "", "lookup": {},
-                     "at": "1305-09-16T18:59:00", "place": "Кабинет",
-                     "scene": {"present": ["shiki"], "positions": "У стола"},
-                     "patch": [{"field": "heal", "value_json": '{"actor":"shiki"}'}],
-                     "decision": {"result": "Угроза замечена", "interventions": [
-                         {"id": "offer", "at": "1305-09-16T18:59:00", "mode": "delay",
-                          "basis": "препятствие", "roll_json": '{"value":2}'}]},
-                     "visible": {"boundary": "Начало реакции"}, "suggestion": {}}
-        transport = Transport([tool_answer("record_arbitration", arguments)])
+    def test_writer_uses_one_fast_deepseek_call_and_preserves_prose(self):
+        prose = 'Шики кивнул.\n\n**Ход Шики.**\n'
+        arguments = {"scene": prose, "line": "Кивнул.", "situation": "У стола.",
+                     "positions": "", "states": [], "facts": [], "units": ["done"],
+                     "evidence": [], "patch": []}
+        transport = Transport([tool_answer("record_scene", arguments)])
         client = agent_api.Models(opener=transport)
-        facts = {"dice": [2, 19], "player": "x"}
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
-            result = client.call("arbiter", "revise", "Arbitrate", facts, deliberate=True)
-        self.assertEqual(result["d"], {"scene": {"present": ["shiki"], "positions": "У стола"},
-                                       "heal": {"actor": "shiki"}})
-        self.assertEqual(result["decision"]["interventions"][0]["roll"], {"value": 2})
-        self.assertEqual(result["visible"]["boundary"], "Начало реакции")
+            result = client.call("writer", "write", "Write", {"player": "Киваю."})
+        self.assertEqual(result["scene"], prose)
+        self.assertEqual(result["projection"]["units"], ["done"])
         self.assertEqual(len(transport.requests), 1)
         url, request, _ = transport.requests[0]
         self.assertEqual(url, "https://api.deepseek.com/beta/chat/completions")
-        self.assertEqual(request["thinking"]["type"], "enabled")
-        self.assertTrue(request["tools"][0]["function"]["strict"])
-        self.assertEqual(request["tool_choice"]["function"]["name"], "record_arbitration")
+        self.assertEqual(request["model"], "deepseek-flash")
+        self.assertEqual(request["thinking"]["type"], "disabled")
+        self.assertEqual(request["tool_choice"]["function"]["name"], "record_scene")
 
-    def test_incomplete_arbitration_is_rejected_before_state_changes(self):
-        incomplete = tool_answer("record_arbitration", {"status": "resolved"})
+    def test_incomplete_scene_has_one_format_repair(self):
+        incomplete = tool_answer("record_scene", {"scene": "Черновик"})
         transport = Transport([incomplete, incomplete])
         with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
             with self.assertRaisesRegex(agent_api.ProviderUnavailable, "malformed structured arguments"):
-                agent_api.Models(opener=transport).call("arbiter", "arbitrate", "Arbitrate", {})
+                agent_api.Models(opener=transport).call("writer", "write", "Write", {})
         self.assertEqual(len(transport.requests), 2)
 
     def test_finished_prose_goes_to_keeper_not_arbiter(self):
@@ -85,7 +78,7 @@ class ProviderTest(unittest.TestCase):
             client = agent_api.Models(opener=transport)
             result = client.call("keeper", "extract", "Extract", {"scene": "Готовая сцена.", "actors": ["nori"],
                                                                "turn_id": "s47.text.019"})
-            with self.assertRaisesRegex(ValueError, "mechanical arbiter only"):
+            with self.assertRaisesRegex(ValueError, "Unsupported remote role"):
                 client.call("arbiter", "submit_review", "No", {"scene": "Готовая сцена."})
         self.assertEqual(result, projection)
         self.assertEqual(len(transport.requests), 1)
