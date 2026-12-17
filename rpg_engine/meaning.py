@@ -88,6 +88,12 @@ class _Onnx:
         self.tok.enable_padding(pad_id=1 if pad is None else pad, pad_token="<pad>")
         options = onnxruntime.SessionOptions()
         options.log_severity_level = 3
+        # Optional bounded CPU pool for Android/PRoot: setting an explicit
+        # intra-op count also avoids ORT's automatic CPU affinity requests.
+        threads = os.getenv("NPR_E5_THREADS")
+        if threads:
+            options.intra_op_num_threads = max(1, min(8, int(threads)))
+            options.inter_op_num_threads = 1
         self.session = onnxruntime.InferenceSession(str(model), options,
                                                     providers=["CPUExecutionProvider"])
         self.inputs = {i.name for i in self.session.get_inputs()}
