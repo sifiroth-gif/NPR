@@ -310,17 +310,47 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
 
 
 def _send(chat, ref, expected, files):
-    gitio.git(chat, "fetch", "--no-tags", "origin", ref)
-    head = gitio.git(chat, "rev-parse", "FETCH_HEAD").decode().strip()
+    # A resident worker already holds the exact authenticated request checkout.
+    # An optimistic lease is just as strict as a prior fetch: the result commit
+    # must be a child of the unchanged request head, never overwrite a new one.
+    fast = (os.getenv("NPR_RESIDENT_FAST_SEND") == "1"
+            and ref == "refs/heads/npr/chat" and expected is not None)
+    if fast:
+        head = gitio.git(chat, "rev-parse", "HEAD").decode().strip()
+    else:
+        gitio.git(chat, "fetch", "--no-tags", "origin", ref)
+        head = gitio.git(chat, "rev-parse", "FETCH_HEAD").decode().strip()
     if expected is not None and gitio.git(chat, "show", head + ":" + REQUEST) != expected:
         raise gitio.Conflict("Another chat command took precedence")
-    gitio.git(chat, "reset", "--hard", head)
+    if not fast:
+        gitio.git(chat, "reset", "--hard", head)
     for name, value in files.items():
         _write(chat / name, value)
     gitio.git(chat, "add", "--", *files)
     if gitio.git(chat, "diff", "--cached", "--name-only"):
         gitio.git(chat, "commit", "-m", "NPR chat result")
-        gitio.git(chat, "push", "--force-with-lease=" + ref + ":" + head, "origin", "HEAD:" + ref)
+        commit = gitio.git(chat, "rev-parse", "HEAD").decode().strip()
+        require(gitio.git(chat, "rev-parse", commit + "^").decode().strip() == head,
+                "Invalid result parent")
+        try:
+            gitio.git(chat, "push", "--force-with-lease=" + ref + ":" + head, "origin", commit + ":" + ref)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+            if not fast:
+                raise
+            # A dropped acknowledgement is not proof of failure. Verify the
+            # remote result; only retry the same commit against the same base.
+            remote = gitio._fetch(chat, ref)
+            if remote == commit:
+                return
+            if remote == head:
+                gitio.git(chat, "push", "--force-with-lease=" + ref + ":" + head,
+                          "origin", commit + ":" + ref)
+                return
+            if (gitio.git(chat, "show", remote + ":" + REQUEST) == expected
+                    and all(gitio.git(chat, "show", remote + ":" + name)
+                            == (chat / name).read_bytes() for name in files)):
+                return
+            raise gitio.Conflict("Result publication conflicted; request or result moved") from error
 
 
 def _fold_output(saved):

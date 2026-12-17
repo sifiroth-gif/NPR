@@ -7,6 +7,7 @@ The explicit repository switch prevents competition with the Actions executor.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import fcntl
 import json
 import os
@@ -81,6 +82,15 @@ class GitHub:
             raise ValueError("Unexpected chat ref")
         return self.head
 
+    def ref_head(self, ref):
+        if ref not in (MAIN, STATE):
+            raise ValueError("Invalid read-only ref")
+        row, _ = self.get("/git/ref/" + ref.removeprefix("refs/"))
+        head = row["object"]["sha"]
+        if not chat_bridge.HEX.fullmatch(head):
+            raise ValueError("Unexpected ref")
+        return head
+
     def enabled(self):
         # Fail closed on missing permission, absent variable or a network error.
         try:
@@ -101,8 +111,15 @@ def check_clone(path):
         raise ValueError("Not a dedicated NPR clone")
 
 
-def sync(path, ref):
+def sync(path, ref, observed=None):
     check_clone(path)
+    current = git(path, "rev-parse", "HEAD")
+    if observed == current:
+        # Even with an unchanged ref, a failed CAS can leave staged changes.
+        # Inspect tracked changes; do not reuse a dirty index.
+        if git(path, "status", "--porcelain", "--untracked-files=no"):
+            git(path, "reset", "--hard", current)
+        return current
     git(path, "fetch", "--no-tags", "--no-recurse-submodules", "origin", ref)
     head = git(path, "rev-parse", "FETCH_HEAD")
     git(path, "reset", "--hard", head)
@@ -143,6 +160,7 @@ def require_env():
     # is necessary to read cached chapter and prepared capsules.
     chat_bridge._server_key()
     os.environ["NPR_CHAT_REF"] = CHAT
+    os.environ["NPR_RESIDENT_FAST_SEND"] = "1"
     os.environ.pop("GITHUB_OUTPUT", None)
     if os.getenv("NPR_MEANING_MODEL") and meaning.encoder() is None:
         raise ValueError("E5 configured but unavailable")
@@ -156,10 +174,13 @@ def check(args, api):
          resident_enabled=api.enabled(), e5=meaning.encoder() is not None)
 
 
-def update_engine():
+def update_engine(observed=None):
     check_clone(ROOT)
+    current = git(ROOT, "rev-parse", "HEAD")
+    if observed == current:
+        return
     git(ROOT, "fetch", "--no-tags", "--no-recurse-submodules", "origin", MAIN)
-    head, current = git(ROOT, "rev-parse", "FETCH_HEAD"), git(ROOT, "rev-parse", "HEAD")
+    head = git(ROOT, "rev-parse", "FETCH_HEAD")
     if head == current:
         return
     # Only update the installed code at a command boundary. Restart Python
@@ -171,6 +192,19 @@ def update_engine():
     os.execv(sys.executable, [sys.executable, "-m", "rpg_engine.resident", *sys.argv[1:]])
 
 
+def read_refs(api):
+    """Independent authenticated GETs; no writes or speculative model calls."""
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        engine = pool.submit(api.ref_head, MAIN)
+        state = pool.submit(api.ref_head, STATE)
+        return engine.result(), state.result()
+
+
+def recheck_request(chat, api, previous):
+    observed = api.chat_head()
+    return previous if observed == previous else sync(chat, CHAT, observed)
+
+
 def serve(args, api):
     last_head = None
     backoff = args.interval
@@ -179,17 +213,18 @@ def serve(args, api):
             remote = api.chat_head()
             if remote != last_head:
                 start = time.monotonic()
-                actual = timed("phone_sync_request", sync, args.chat, CHAT)
+                actual = timed("phone_sync_request", sync, args.chat, CHAT, remote)
                 if not pending(args.chat):
                     last_head = actual
                 elif timed("phone_executor_gate", api.enabled):
-                    timed("phone_engine_check", update_engine)
+                    engine_head, state_head = timed("phone_refs", read_refs, api)
+                    timed("phone_engine_check", update_engine, engine_head)
                     if STOP:
                         break
-                    timed("phone_sync_state", sync, args.state, STATE)
-                    # Re-read request after state sync, and check the switch
-                    # immediately before the single existing bridge call.
-                    actual = timed("phone_recheck_request", sync, args.chat, CHAT)
+                    timed("phone_sync_state", sync, args.state, STATE, state_head)
+                    # Re-read authenticated ref, only fetch if the request changed.
+                    # The gate is still checked immediately before execution.
+                    actual = timed("phone_recheck_request", recheck_request, args.chat, api, actual)
                     if pending(args.chat) and timed("phone_executor_recheck", api.enabled) and not STOP:
                         chat_bridge.worker(args.chat, args.state)
                         emit("resident_command", seconds=round(time.monotonic() - start, 3))
