@@ -137,11 +137,27 @@ class TurnTests(unittest.TestCase):
         self.assertNotIn("подполья", repr(data))
         self.assertIn(agent_prompts.SPOKEN, writer.call_args.args[2])
         self.assertEqual(data["current_scene"]["declaration"]["sequence"][0]["speaker"], "Мугами Шики")
+        self.assertEqual(data["current_scene"]["dialogue"]["Шики"], {"произносит вслух": ["Нори, подай мне"]})
+
+    def test_remembered_private_context_is_not_a_spoken_line(self):
+        from unittest.mock import patch
+        private, speech = "вспоминаю разговор на набережной", "Я тогда отказался?"
+        player = "#" + private + "# " + speech
+        flow = Turn(isolated.Context(self.root), self.models, player)
+        flow.prepare_dialogue(AT)
+        with patch.object(self.models, "call", wraps=self.models.call) as writer:
+            turn = flow.write(outcome="Шики вспоминает разговор и задаёт вопрос.")
+        data = writer.call_args.args[3]
+        self.assertEqual(turn["player"], player)
+        self.assertEqual(data["scene_context"]["dialogue"]["Шики"], {"произносит вслух": [speech]})
+        self.assertEqual(data["units"][0]["source"], private)
 
     def test_mute_action_and_delegation_use_different_authority(self):
         from unittest.mock import patch
         from rpg_engine import agent_prompts
-        for player, silent in (("#киваю#", True), ("#рассказываю Нори о поездке#", False)):
+        for player, silent in (("#киваю#", True), ("#вспоминаю разговор#", True),
+                               ("#не говорю ни слова#", True), ("#отвечаю кивком#", True),
+                               ("#рассказываю Нори о поездке#", False)):
             flow = Turn(isolated.Context(self.root), self.models, player)
             flow.prepare_dialogue(AT)
             with patch.object(self.models, "call", wraps=self.models.call) as writer:
@@ -178,6 +194,8 @@ class TurnTests(unittest.TestCase):
 
     def test_treatment_packet_preserves_residual_without_inventing_a_diagnosis(self):
         flow = self.flow()
+        flow.ctx.world["injuries"] = {"nori": [{"where": "предплечье", "bleed": True},
+                                              {"where": "скрытая травма", "lost": "приватно"}]}
         flow.prepare(recall="local")
         ans = self.models.arbitration()
         ans["d"]["heal"] = [{"who": "nori", "where": "предплечье", "stop": True,
@@ -186,7 +204,8 @@ class TurnTests(unittest.TestCase):
         ans["decision"]["result"] = "Кровотечение остановлено."
         visible = flow.arbitrate(ans)
         self.assertEqual(visible["treatment"], [{"patient": "nori", "site": "предплечье",
-                         "bleeding_stopped": True, "remaining_impairment": "слабость кисти"}])
+                         "before_treatment": {"bleeding": True},
+                         "after_treatment": {"bleeding_stopped": True, "remaining_impairment": "слабость кисти"}}])
         self.assertNotIn("скрытая травма", repr(visible))
         self.assertIn("Предел осмотра", visible["boundary"])
 

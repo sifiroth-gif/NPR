@@ -432,11 +432,21 @@ class Turn:
                 result = {"patient": step["who"]}
                 if step.get("where"):
                     result["site"] = public_text(step["where"])
+                after = {}
                 if step.get("stop") is True:
-                    result["bleeding_stopped"] = True
+                    after["bleeding_stopped"] = True
+                    # The target of a confirmed local haemostasis can be
+                    # described before treatment. Other wounds stay private.
+                    matches = [w for w in (self.ctx.world.get("injuries") or {}).get(step["who"], ())
+                               if step.get("where") and w.get("where") == step["where"] and not w.get("healed")
+                               and (not step.get("injury_turn") or step["injury_turn"] == w.get("turn"))]
+                    if len(matches) == 1 and matches[0].get("bleed") is True:
+                        result["before_treatment"] = {"bleeding": True}
                 residual = step.get("residual") or {}
                 if isinstance(residual, dict) and residual.get("lost"):
-                    result["remaining_impairment"] = public_text(residual["lost"])
+                    after["remaining_impairment"] = public_text(residual["lost"])
+                if after:
+                    result["after_treatment"] = after
                 care.append(result)
             if care:
                 visible["treatment"] = care
@@ -490,12 +500,12 @@ class Turn:
         # A scoped authorship boundary, never a quotation of the request in
         # system text. Explicit delegation remains with the player.
         if (not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
-                and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
+                and not any(row["type"] == "action" and player_gate.delegates_speech(row["source"])
                             for row in performed)):
-            speaking = any(row["type"] == "speech" for row in performed)
-            packet["dialogue"] = {"Шики": "только заявленные реплики" if speaking else "молчит",
+            spoken = [row["source"] for row in performed if row["type"] == "speech"]
+            packet["dialogue"] = {"Шики": {"произносит вслух": spoken} if spoken else "молчит",
                                   "собственные реплики": [who for who in actors if who not in ("shiki", "player")]}
-            system += "\n" + (prompts.SPOKEN if speaking else prompts.SILENT)
+            system += "\n" + (prompts.SPOKEN if spoken else prompts.SILENT)
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]

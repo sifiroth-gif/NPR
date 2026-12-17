@@ -35,7 +35,21 @@ VARIANTS = [
     ["меч","клин","дзанпакто"],["тринадцат","xiii"],["трет","треть","iii"],
 ]
 ATTEMPT = re.compile(r"попыт|начал|потян|не смог|не успел|помеш|прерва|намерев|останов", re.I)
+# Historical coverage receipts use the original matcher, as in player_gate.js.
 DELEGATE = re.compile(r"рассказыва|объясня|говор|отвеча|делегир|расскажи|объясни|перескаж|представля|прямой\s+речью\s+рассказ", re.I)
+
+
+def delegates_speech(action):
+    """Only explicit speaking instructions give the live writer a voice.
+
+    The historical matcher also matches the noun «разговор», including
+    in a silent recollection. Do not reinterpret already accepted receipts.
+    """
+    text = " ".join(action.lower().replace("ё", "е").split())
+    return bool(re.search(
+        r"(?<!не )\b(?:рассказываю|расскажи|пересказываю|перескажи|объясняю|объясни|"
+        r"говорю|представляюсь|отвечаю (?:вслух|словами)|делегирую (?:тебе )?(?:речь|реплики|ответ)|"
+        r"можешь говорить за шики|прямой речью рассказ)\b", text))
 
 
 def required(turn):
