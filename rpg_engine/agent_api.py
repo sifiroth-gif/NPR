@@ -244,6 +244,15 @@ class Models:
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
             require(stage in ("write", "advise") and not deliberate, "The writer uses fast prose or peer advice")
+        if role == "writer" and stage == "write":
+            from .writer_context import pack
+            original = data
+            data = pack(data)
+            if self.emit and data is not original:
+                self.emit({"stage": "writer_wire",
+                           "original_bytes": len(dumps(original).encode("utf-8")),
+                           "packed_bytes": len(dumps(data).encode("utf-8")),
+                           "reference_bytes": len(dumps(data["literary_reference"]).encode("utf-8"))})
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None
@@ -323,7 +332,12 @@ class Models:
                     lookup_tool, callback = (WRITER_LOOKUP, memory_lookup) if selected == WRITER_LOOKUP[0] else (PEER_LOOKUP, peer_lookup)
                     require(callback is not None, "Unavailable consultation channel")
                     lookup = self._tool_content(response, role, lookup_tool)
+                    lookup_start = time.monotonic()
                     memory_result = callback(lookup)
+                    if self.emit:
+                        self.emit({"stage": "writer_lookup_local" if selected == WRITER_LOOKUP[0]
+                                   else "writer_peer_wait",
+                                   "seconds": round(time.monotonic() - lookup_start, 3)})
                     self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
                                role, model, deliberate, start, usage, "ok")
                     data = {**data, "memory_result": memory_result}

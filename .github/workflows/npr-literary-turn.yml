@@ -87,6 +87,13 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
+      - name: Optional derived writer index cache (measure before enabling)
+        if: vars.NPR_WRITER_INDEX_CACHE == '1' && (steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult' || steps.phase.outputs.op == 'finish')
+        uses: actions/cache@v4
+        with:
+          path: .npr-writer-index
+          key: npr-writer-index-v1-${{ hashFiles('_state/archive/session-*-turns.jsonl', '_state/recovery/RETRACTED_TURNS.json') }}
+          restore-keys: npr-writer-index-v1-
       - name: Execute the chat command
         id: exchange
         env:
@@ -96,6 +103,7 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NPR_BRIDGE_KEY: ${{ secrets.NPR_BRIDGE_KEY }}
           NPR_CHAT_REF: refs/heads/${{ github.ref_name }}
+          NPR_WRITER_INDEX_DIR: ${{ vars.NPR_WRITER_INDEX_CACHE == '1' && format('{0}/.npr-writer-index', github.workspace) || '' }}
         run: |
           git -C _chat config user.name "github-actions[bot]"
           git -C _chat config user.email "41898282+github-actions[bot]@users.noreply.github.com"
