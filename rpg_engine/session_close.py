@@ -130,7 +130,7 @@ def close(root, number=None):
             receipt = game.prepare(packet)
             game.confirm(packet["id"], receipt["draft_sha"])
         except Exception as exc:
-            raise RuntimeError(f"перенос сессии {number} сорвался на {row['id']}") from exc
+            raise RuntimeError(f"перенос сессии {number} сорвался на {row['id']}: {type(exc).__name__}: {exc}") from exc
         played += 1
         index.append({"id": row["id"], "status": "played", "sqlite": packet["id"], "at": row["at"], "source": ref})
 
