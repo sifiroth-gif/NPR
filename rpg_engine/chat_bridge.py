@@ -263,7 +263,9 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
     """One job and one fast writer call for a confirmed ordinary outcome."""
+    from time import monotonic
     from .overlay import blob_sha
+    start = monotonic()
     require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes"},
             "Play expects time and a visible outcome from GPT")
     player = body["player"]
@@ -288,17 +290,22 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     if blob_sha(raw) != basis:
         raise gitio.Conflict("The player turn moved before publication")
     ctx = _context(state, pins_dir, pins, local_only=True)
+    emit({"stage": "play_context", "seconds": round(monotonic() - start, 3)})
+    start = monotonic()
     flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"], place=body.get("place"), scene=body.get("scene"),
                           chakra_spend=body.get("chakra_spend"), shiki_body=body.get("shiki_body"),
                           inventory_changes=body.get("inventory_changes"))
+    emit({"stage": "play_arbitration", "seconds": round(monotonic() - start, 3)})
     accepted = flow.write(outcome=outcome, author_context=author_context,
                           peer_answer=body.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if not live:
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
+    start = monotonic()
     capsule = _capsule(flow, pins, _state_fingerprint(state), False)
     capsule["local_only"] = True
+    emit({"stage": "play_capsule", "seconds": round(monotonic() - start, 3)})
     return _publish_or_keep_draft(state, pins_dir, capsule, accepted, flow.models, emit)
 
 
@@ -428,7 +435,10 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
     saved_files[RESULT] = {"nonce": nonce, "roles": ROLES, **result}
+    from time import monotonic
+    started = monotonic()
     _send(chat, ref, raw, saved_files)
+    emit({"stage": "publish_result", "seconds": round(monotonic() - started, 3)})
 
 
 def worker(chat, state):

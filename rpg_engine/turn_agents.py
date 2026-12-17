@@ -372,6 +372,7 @@ class Turn:
 
     def write(self, packet=None, *, outcome="", author_context="", peer_answer=""):
         """One fast prose call with the same projection an author could supply."""
+        writer_start = monotonic()
         turn = self._base_turn(self.outcome)
         if packet is None:
             scene = self.ctx.world.get("scene") or {}
@@ -424,6 +425,7 @@ class Turn:
                                "rule": ("Событие из interruption_card прерывает заявку в указанное время. Воплоти только declared_speech/declared_actions; после события оставь новое решение игроку. Не добавляй реплик." if interruption else "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Ясное намерение доводи до исполнения, включая необходимые бытовые действия и перемещения, если нет препятствий мира. Новых решений не принимай. Если NPC спросил о новом выборе — ответ оставь игроку. Исключение только прямо делегированное игроком авторство.")},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
+        self._time("writer_context", writer_start)
         draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
                                  peer_lookup=lambda question: network.ask("writer", question))
         gm = _text(draft["scene"], "scene")

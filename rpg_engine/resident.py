@@ -34,6 +34,14 @@ def emit(stage, **fields):
     print(json.dumps({"stage": stage, **fields}, ensure_ascii=False), flush=True)
 
 
+def timed(stage, call, *args, **kwargs):
+    started = time.monotonic()
+    try:
+        return call(*args, **kwargs)
+    finally:
+        emit(stage, seconds=round(time.monotonic() - started, 3))
+
+
 def stop(*_):
     global STOP
     STOP = True
@@ -171,18 +179,18 @@ def serve(args, api):
             remote = api.chat_head()
             if remote != last_head:
                 start = time.monotonic()
-                actual = sync(args.chat, CHAT)
+                actual = timed("phone_sync_request", sync, args.chat, CHAT)
                 if not pending(args.chat):
                     last_head = actual
-                elif api.enabled():
-                    update_engine()
+                elif timed("phone_executor_gate", api.enabled):
+                    timed("phone_engine_check", update_engine)
                     if STOP:
                         break
-                    sync(args.state, STATE)
+                    timed("phone_sync_state", sync, args.state, STATE)
                     # Re-read request after state sync, and check the switch
                     # immediately before the single existing bridge call.
-                    actual = sync(args.chat, CHAT)
-                    if pending(args.chat) and api.enabled() and not STOP:
+                    actual = timed("phone_recheck_request", sync, args.chat, CHAT)
+                    if pending(args.chat) and timed("phone_executor_recheck", api.enabled) and not STOP:
                         chat_bridge.worker(args.chat, args.state)
                         emit("resident_command", seconds=round(time.monotonic() - start, 3))
                     # The bridge's result commit may change the head. Observe
