@@ -9,17 +9,15 @@ keys)
   # Read input without echo; write only inside the private guest, never in the
   # repository, terminal history, command line or Android shared storage.
   "$root/venv/bin/python" - "$envfile" <<'PY'
-import getpass, os, shlex, sys
+import getpass, os, shlex, sys, warnings
 from pathlib import Path
 path = Path(sys.argv[1])
-if not sys.stdin.isatty():
-    # The program itself is read from stdin. Open the controlling terminal.
-    terminal = open("/dev/tty", "r+")
-else:
-    terminal = sys.stdin
+# getpass opens the controlling TTY itself, even with a heredoc as stdin.
+# Abort rather than falling back to an input method that might echo a key.
+warnings.simplefilter("error", getpass.GetPassWarning)
 values = {}
 for key in ("GH_TOKEN", "DEEPSEEK_API_KEY", "OPENROUTER_API_KEY", "NPR_BRIDGE_KEY"):
-    value = getpass.getpass(key + ( " (empty only if existing Actions used DeepSeek fallback)" if key=="NPR_BRIDGE_KEY" else "") + ": ", stream=terminal)
+    value = getpass.getpass(key + ( " (empty only if existing Actions used DeepSeek fallback)" if key=="NPR_BRIDGE_KEY" else "") + ": ")
     if not value and key != "NPR_BRIDGE_KEY":
         raise SystemExit("Required value missing; previous file unchanged.")
     if "\n" in value or "\r" in value:
