@@ -81,7 +81,15 @@ def main():
             tmp=Path(directory)
             def local_remote():
                 bare=tmp/"only-local.git"
-                gitio.git(state,"clone","--bare","--shared",str(state),str(bare))
+                # Shallow/sparse Actions checkouts cannot use clone --shared.
+                # A bare object store with an alternate to the already pinned
+                # local objects is sufficient for the exact lease experiment.
+                bare.mkdir()
+                gitio.git(bare,"init","--bare")
+                gitdir=Path(gitio.git(state,"rev-parse","--absolute-git-dir").decode().strip())
+                (bare/"objects/info/alternates").write_text(str(gitdir/"objects")+"\n")
+                if (gitdir/"shallow").is_file():
+                    (bare/"shallow").write_bytes((gitdir/"shallow").read_bytes())
                 gitio.git(bare,"update-ref",gitio.REF,head)
                 gitio.git(state,"remote","set-url","origin",str(bare))
                 gitio.git(state,"config","remote.origin.pushurl",str(bare))
@@ -172,10 +180,13 @@ def main():
             result["memory_pending"]=bool(accepted.get("review",{}).get("memory_pending"))
             assert accepted["player"]==player
             assert gitio._turn(state,head)==raw
-            saved=timed("cas_local",lambda:gitio.publish(state,head,basis,accepted))
-            assert saved["gm"]==accepted["gm"]
-            assert gitio.git(bare,"rev-parse",gitio.REF).decode().strip()!=head
-            result["status"]="verified_local"
+            try:
+                saved=timed("cas_local",lambda:gitio.publish(state,head,basis,accepted))
+                assert saved["gm"]==accepted["gm"]
+                assert gitio.git(bare,"rev-parse",gitio.REF).decode().strip()!=head
+                result["status"]="verified_local"
+            except Exception as error:
+                result.update(status="verified_cas_failed",cas_error=type(error).__name__)
     except ProviderUnavailable as error:
         result.update(status="provider_unavailable",role=error.role)
         reason=error.reason
@@ -189,6 +200,9 @@ def main():
     except Exception as error:
         result.update(status="error",error_type=type(error).__name__)
         # Classify known diagnostic without leaking hidden inputs.
+        if hasattr(error,"cmd") and isinstance(error.cmd,list):
+            # Report only the git subcommand, never arguments or stderr.
+            result["git_operation"]=error.cmd[3] if len(error.cmd)>3 else "unknown"
         s=str(error)
         result["error_class"]=next((label for phrase,label in [
             ("pinned story","missing_pin"),("chapter","chapter"),("Chapter","chapter"),("REACTION_WINDOW","reaction"),
