@@ -60,6 +60,8 @@ jobs:
             /memory/
             /campaigns/shiki/plans/
             /archive/session-*-turns.jsonl
+            /archive/npc-memory/
+            /archive/agent-memory/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
