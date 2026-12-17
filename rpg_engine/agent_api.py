@@ -46,6 +46,10 @@ def _keeper_format(stage, data, *, consult=False):
         allowed.append(data["turn_id"])
     fact = _object({**_FACT["properties"], "sources": {"type": "array", "minItems": 1,
                                                        "items": {"type": "string", "enum": allowed}}})
+    if stage == "recall":
+        fact = _object({**fact["properties"], "evidence": _object({
+            "source": {"type": "string", "enum": allowed}, "quote": _STRING,
+            "subject": _STRING, "recipient": _STRING})})
     facts = {**_FACTS, "items": fact, "maxItems": 9 if stage == "recall" else 16}
     if stage == "advise":
         properties = {"answer": _STRING, "uncertainty": _STRING, "sources": _STRINGS}
@@ -68,36 +72,27 @@ def _keeper_format(stage, data, *, consult=False):
                                                      "schema": _object(properties)}}
 
 
-_DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
 PROJECTION_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
                      "threads", "obligations", "canon+", "cognition")
 
-ARBITRATION_TOOL = "record_arbitration"
-ARBITRATION_SCHEMA = _object({
-    "status": {"type": "string", "enum": ["resolved", "lookup", "blocked"]},
-    "reason": _STRING,
-    "lookup": _object({"turns": _STRINGS, "cards": _STRINGS, "truth": _STRINGS,
-                       "state": _STRINGS, "query": _STRING}),
-    "at": _STRING,
-    "place": _STRING,
-    "scene": _object({"present": _STRINGS, "positions": _STRING}),
-    "patch": _DELTA,
-    "decision": _object({
-        "result": _STRING, "change": _STRING, "acts": _STRINGS, "cause": _STRING,
-        "interventions": _array(_object({"id": _STRING, "at": _STRING, "mode": _STRING,
-                                         "basis": _STRING, "roll_json": _STRING})),
-        "disclosures": _array(_object({"id": _STRING, "channel": _STRING, "access": _STRING})),
-    }),
-    "visible": _object({
-        "setting": _STRING, "shiki": _STRING, "senses": _STRING, "boundary": _STRING,
-        "history": _STRINGS,
-        "people": _array(_object({"name": _STRING, "portrayal": _STRING, "relationship": _STRING,
-                                   "knowledge_limit": _STRING, "sources": _STRINGS})),
-    }),
-    "suggestion": _object({"actor": _STRING, "initiative": _STRING}),
-})
+# Keep wire types at the tool boundary. The author should not have to infer
+# a JSON patch shape from the prose, or restate facts as ledger mutations.
+_DELTA = {
+    **_array(_object({"field": {"type": "string", "enum": list(PROJECTION_FIELDS)},
+                      "value_json": _STRING})),
+    "description": (
+        "По умолчанию []. Пиши только дополнительные изменения учёта из editable_fields. "
+        "positions, states, situation и facts уже сохранены отдельно. Договорённости относятся к facts. "
+        "value_json кодирует объект. Для cast это {id:{state:текст}}, shiki — {body:текст}, "
+        "threads — {id:{state:текст}}, plot — {id:{touch:true}} для существующей линии. "
+        "things — {id:{was:{holder:id},now:{holder:id}}} для смены владельца учтённой вещи. "
+        "Исключение knowledge_events — список [{actor:id,claim:текст,source:ID хода,channel:witness или told_in_scene}] "
+        "для очевидца или слушателя в этой сцене."
+    ),
+}
 
-
+# Decode earlier tool-shaped arbitration as well as native GPT decisions.
+# The current wire contract is in Turn.prepare and docs/SCENE_PIPELINE.md.
 def _value(text):
     try:
         return object_response('{"value":' + text + "}")["value"]
@@ -128,6 +123,7 @@ def _arbitration_data(row):
     delta = _delta(row.get("patch", []))
     delta["scene"] = row["scene"]
     return {"at": row["at"], "place": row["place"], "d": delta,
+            **{k: row[k] for k in ("interruption", "event_background") if k in row},
             "decision": decision, "visible": row["visible"], "suggestion": row.get("suggestion", {})}
 
 
@@ -169,7 +165,7 @@ def _writer_data(row):
     return {"scene": scene, "projection": projection}
 
 
-WRITER = ("record_scene", "Return the completed literary scene and its small factual projection.",
+WRITER = ("record_scene", "Верни окончательную сцену по current_scene до stop_at с завершающей строкой **Ход Шики.** и её фактические изменения.",
           WRITER_SCHEMA, _writer_data)
 
 WRITER_LOOKUP = ("read_memory", "Read accepted primary scenes and current NPC or Shiki cards. "
@@ -236,8 +232,16 @@ def object_response(raw):
     return result
 
 
+def _with_answer(data, **answer):
+    # A lookup supplements the history. It cannot replace the final decision.
+    if "current_scene" not in data:
+        return {**data, **answer}
+    return {**{k: v for k, v in data.items() if k != "current_scene"}, **answer,
+            "current_scene": data["current_scene"]}
+
+
 class Models:
-    def __init__(self, emit=None, *, opener=None, timeout=40, call_limits=None):
+    def __init__(self, emit=None, *, opener=None, timeout=None, call_limits=None):
         self.emit = emit
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
@@ -273,9 +277,12 @@ class Models:
                 {"role": "system", "content": prompt},
                 {"role": "user", "content": dumps(data)},
             ],
-            "max_tokens": 9500 if deliberate else 3200,
             "stream": False,
         }
+        # Leave prose length to the writer/provider. The old 3200-token
+        # envelope truncated complete actions followed by their projections.
+        if stage != "write":
+            body["max_tokens"] = 9500 if deliberate else 3200
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
@@ -336,31 +343,70 @@ class Models:
                 return answer
             if stage == "write" and (memory_lookup is not None or peer_lookup is not None):
                 calls = response["choices"][0]["message"].get("tool_calls") or []
-                selected = calls[0]["function"].get("name") if len(calls) == 1 else None
-                if selected in (WRITER_LOOKUP[0], PEER_LOOKUP[0]):
-                    lookup_tool, callback = (WRITER_LOOKUP, memory_lookup) if selected == WRITER_LOOKUP[0] else (PEER_LOOKUP, peer_lookup)
-                    require(callback is not None, "Unavailable consultation channel")
-                    lookup = self._tool_content(response, role, lookup_tool)
-                    lookup_start = time.monotonic()
-                    memory_result = callback(lookup)
-                    if self.emit:
-                        self.emit({"stage": "writer_lookup_local" if selected == WRITER_LOOKUP[0]
-                                   else "writer_peer_wait",
-                                   "seconds": round(time.monotonic() - lookup_start, 3)})
+                callbacks = {WRITER_LOOKUP[0]: (WRITER_LOOKUP, memory_lookup),
+                             PEER_LOOKUP[0]: (PEER_LOOKUP, peer_lookup)}
+                results = {}
+                base_data = data
+                while calls and all(c["function"]["name"] in callbacks for c in calls):
+                    # Some providers batch several tool calls into one answer.
+                    # Preserve new leads across requests. A repeated batch
+                    # supplies no new information and must not loop forever.
+                    previous = len(results)
+                    for item in calls:
+                        selected = item["function"]["name"]
+                        lookup_tool, callback = callbacks[selected]
+                        require(callback is not None, "Unavailable consultation channel")
+                        single = {"choices": [{"finish_reason": response["choices"][0]["finish_reason"],
+                                               "message": {"tool_calls": [item]}}]}
+                        lookup = self._tool_content(single, role, lookup_tool)
+                        signature = (selected, json.dumps(lookup, sort_keys=True))
+                        if signature in results:
+                            continue
+                        lookup_start = time.monotonic()
+                        try:
+                            result = callback(lookup)
+                        except ValueError:
+                            # An invalid optional search pointer is not a failure
+                            # of the HTTP envelope. Never swallow a GPT question.
+                            if selected != WRITER_LOOKUP[0]:
+                                raise
+                            result = {"status": "invalid_lookup", "sources": {},
+                                      "missing_turns": lookup.get("turns", [])}
+                        results[signature] = {"request": lookup, "result": result}
+                        if self.emit:
+                            self.emit({"stage": "writer_lookup_local" if selected == WRITER_LOOKUP[0]
+                                       else "writer_peer_wait",
+                                       "seconds": round(time.monotonic() - lookup_start, 3)})
                     self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
                                role, model, deliberate, start, usage, "ok")
-                    data = {**data, "memory_result": memory_result}
+                    if len(results) == 1:
+                        data = _with_answer(base_data, memory_result=next(iter(results.values()))["result"])
+                    else:
+                        data = _with_answer(base_data, memory_results=list(results.values()))
                     body["messages"][1]["content"] = dumps(data)
-                    body["tools"] = body["tools"][:1]
-                    body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
+                    if len(results) == previous:
+                        body["tools"] = body["tools"][:1]
+                        body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
                     request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                     start = time.monotonic()
                     response = self._send(request, role)
                     usage = response.get("usage") or {}
-                elif not calls:
+                    calls = response["choices"][0]["message"].get("tool_calls") or []
+                    if len(results) == previous:
+                        break
+                if not calls:
                     # An auto-tool provider may answer in prose. Request the
                     # same scene in the agreed envelope, not a new arbitration.
                     content = response["choices"][0]["message"].get("content")
+                    if content and response["choices"][0].get("finish_reason") == "stop":
+                        try:
+                            raw = self._content(response, role)
+                        except ProviderUnavailable:
+                            pass
+                        else:
+                            if isinstance(raw, dict) and isinstance(raw.get("scene"), str) and raw["scene"].strip():
+                                return _writer_data(raw)
+                    self._emit("writer_envelope_retry", role, model, deliberate, start, usage, "ok")
                     body["messages"][1]["content"] = dumps({**data, "draft": content or ""})
                     body["tools"] = body["tools"][:1]
                     body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
@@ -406,7 +452,7 @@ class Models:
         started = time.monotonic()
         usage, ok = {}, False
         try:
-            with self.opener.open(request, timeout=self.timeout) as response:
+            with self.opener.open(request, timeout=self.timeout or (120 if role == "writer" else 40)) as response:
                 raw = response.read(MAX_REPLY + 1)
             require(len(raw) <= MAX_REPLY, "oversize reply")
             result = object_response(raw)

@@ -1,0 +1,964 @@
+{
+  "scope": "isolated GitHub Actions. See ../CONSOLIDATION_2026-12-17.md. All durations in seconds. No chat UI or human deliberation.",
+  "baseline": "c5fa71f8674156435eed6336a00bb916a78dc30b",
+  "snapshots": {
+    "event_interrupt": "e019583d180bed05fa8f8d932a80decb03465aed",
+    "other": "c7d03801eef81da9c23ab0e725f3491dcad99f1c"
+  },
+  "providers": {
+    "writer": "deepseek-flash",
+    "keeper": "nvidia/nemotron-3.5-super-vl:free"
+  },
+  "cases": {
+    "routine_a": {
+      "jobs": [
+        154296469646
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z"
+      ],
+      "worker_start_unix": [
+        1797509831.125
+      ],
+      "ready_unix": [
+        1797509848.312
+      ],
+      "semantic_lookup": false,
+      "total_s": 30.312,
+      "from_commit_s": 34.312,
+      "queue_s": 4,
+      "setup_s": [
+        9.125
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        17.188
+      ],
+      "context_s": 0.036,
+      "retrieval_s": 0,
+      "arbitration_s": 0.176,
+      "fixture_decision_s": null,
+      "validation_s": 0.143,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 7.644,
+          "in": 29898,
+          "out": 1476,
+          "cache": 29696
+        },
+        {
+          "role": "writer",
+          "s": 4.624,
+          "in": 31233,
+          "out": 1495,
+          "cache": 29440
+        }
+      ],
+      "writer_s": 12.268,
+      "keeper_s": 0,
+      "cas_s": 1.435,
+      "publish_s": [
+        1.301
+      ],
+      "readback_s": 0.213,
+      "fixture_branch_s": 1.577,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 127861,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "routine_b": {
+      "jobs": [
+        154296469594
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z"
+      ],
+      "worker_start_unix": [
+        1797509842.786
+      ],
+      "ready_unix": [
+        1797509862.776
+      ],
+      "semantic_lookup": false,
+      "total_s": 44.776,
+      "from_commit_s": 48.776,
+      "queue_s": 4,
+      "setup_s": [
+        20.786
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        19.99
+      ],
+      "context_s": 0.038,
+      "retrieval_s": 0,
+      "arbitration_s": 4.073,
+      "fixture_decision_s": null,
+      "validation_s": 0.147,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 6.776,
+          "in": 29765,
+          "out": 1562,
+          "cache": 29568
+        },
+        {
+          "role": "writer",
+          "s": 4.542,
+          "in": 31205,
+          "out": 1525,
+          "cache": 29312
+        }
+      ],
+      "writer_s": 11.318,
+      "keeper_s": 0,
+      "cas_s": 1.415,
+      "publish_s": [
+        1.34
+      ],
+      "readback_s": 0.265,
+      "fixture_branch_s": 1.354,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 127097,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "long": {
+      "jobs": [
+        154296468897
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:06Z"
+      ],
+      "worker_start_unix": [
+        1797509837.702
+      ],
+      "ready_unix": [
+        1797509860.859
+      ],
+      "semantic_lookup": false,
+      "total_s": 42.859,
+      "from_commit_s": 46.859,
+      "queue_s": 8,
+      "setup_s": [
+        11.702
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        23.158
+      ],
+      "context_s": 0.875,
+      "retrieval_s": 0,
+      "arbitration_s": 0.18,
+      "fixture_decision_s": null,
+      "validation_s": 0.14,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 9.982,
+          "in": 80601,
+          "out": 2064,
+          "cache": 80384
+        },
+        {
+          "role": "writer",
+          "s": 7.175,
+          "in": 82469,
+          "out": 2241,
+          "cache": 9984
+        }
+      ],
+      "writer_s": 17.157,
+      "keeper_s": 0,
+      "cas_s": 1.508,
+      "publish_s": [
+        1.484
+      ],
+      "readback_s": 0.329,
+      "fixture_branch_s": 1.436,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 402088,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "ensemble": {
+      "jobs": [
+        154296469987
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z"
+      ],
+      "worker_start_unix": [
+        1797509842.134
+      ],
+      "ready_unix": [
+        1797509862.893
+      ],
+      "semantic_lookup": false,
+      "total_s": 44.893,
+      "from_commit_s": 48.893,
+      "queue_s": 4,
+      "setup_s": [
+        20.134
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        20.759
+      ],
+      "context_s": 0.037,
+      "retrieval_s": 0,
+      "arbitration_s": 0.2,
+      "fixture_decision_s": null,
+      "validation_s": 0.146,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 8.718,
+          "in": 31616,
+          "out": 1881,
+          "cache": 31360
+        },
+        {
+          "role": "writer",
+          "s": 7.576,
+          "in": 33385,
+          "out": 1816,
+          "cache": 31232
+        }
+      ],
+      "writer_s": 16.294,
+      "keeper_s": 0,
+      "cas_s": 1.328,
+      "publish_s": [
+        1.138
+      ],
+      "readback_s": 0.23,
+      "fixture_branch_s": 1.346,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 136538,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "emotion": {
+      "jobs": [
+        154296469427
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z"
+      ],
+      "worker_start_unix": [
+        1797509838.202
+      ],
+      "ready_unix": [
+        1797509856.582
+      ],
+      "semantic_lookup": false,
+      "total_s": 38.582,
+      "from_commit_s": 42.582,
+      "queue_s": 4,
+      "setup_s": [
+        16.202
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        18.381
+      ],
+      "context_s": 0.036,
+      "retrieval_s": 0,
+      "arbitration_s": 0.174,
+      "fixture_decision_s": null,
+      "validation_s": 0.128,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 8.227,
+          "in": 31391,
+          "out": 1737,
+          "cache": 31232
+        },
+        {
+          "role": "writer",
+          "s": 5.674,
+          "in": 33018,
+          "out": 1564,
+          "cache": 30848
+        }
+      ],
+      "writer_s": 13.901,
+      "keeper_s": 0,
+      "cas_s": 1.346,
+      "publish_s": [
+        1.195
+      ],
+      "readback_s": 0.21,
+      "fixture_branch_s": 1.349,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 135958,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "recall": {
+      "jobs": [
+        154296469723
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:23Z"
+      ],
+      "worker_start_unix": [
+        1797509859.178
+      ],
+      "ready_unix": [
+        1797509886.366
+      ],
+      "semantic_lookup": false,
+      "total_s": 68.366,
+      "from_commit_s": 72.366,
+      "queue_s": 25,
+      "setup_s": [
+        16.178
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        27.189
+      ],
+      "context_s": 0.721,
+      "retrieval_s": 0,
+      "arbitration_s": 4.226,
+      "fixture_decision_s": null,
+      "validation_s": 0.122,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 10.456,
+          "in": 60387,
+          "out": 2117,
+          "cache": 60160
+        },
+        {
+          "role": "writer",
+          "s": 7.547,
+          "in": 62279,
+          "out": 2268,
+          "cache": 59904
+        }
+      ],
+      "writer_s": 18.003,
+      "keeper_s": 0,
+      "cas_s": 1.369,
+      "publish_s": [
+        1.185
+      ],
+      "readback_s": 0.267,
+      "fixture_branch_s": 1.256,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 280290,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "conflict": {
+      "jobs": [
+        154296469983,
+        154297269876
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:03Z",
+        "2026-12-17T12:18:18Z"
+      ],
+      "worker_start_unix": [
+        1797509866.637,
+        1797509908.837
+      ],
+      "ready_unix": [
+        1797509891.839,
+        1797509927.144
+      ],
+      "semantic_lookup": true,
+      "total_s": 109.144,
+      "from_commit_s": 113.144,
+      "queue_s": 5,
+      "setup_s": [
+        43.637,
+        10.837
+      ],
+      "gap_s": 6.161,
+      "worker_s": [
+        25.202,
+        18.308
+      ],
+      "context_s": 0.01,
+      "retrieval_s": 15.726,
+      "arbitration_s": null,
+      "fixture_decision_s": 0,
+      "validation_s": 0.118,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 12.064,
+          "in": 46489,
+          "out": 802,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 1.407,
+          "in": 31805,
+          "out": 157,
+          "cache": 31616
+        },
+        {
+          "role": "writer",
+          "s": 7.39,
+          "in": 48168,
+          "out": 1562,
+          "cache": 9984
+        }
+      ],
+      "writer_s": 8.797,
+      "keeper_s": 12.064,
+      "cas_s": 1.289,
+      "publish_s": [
+        1.996,
+        1.341
+      ],
+      "readback_s": 0.312,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.623,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 137462,
+      "prepared_bytes": 240806,
+      "keeper_facts": 7
+    },
+    "event": {
+      "jobs": [
+        154296469540,
+        154297319613
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:07Z",
+        "2026-12-17T12:18:23Z"
+      ],
+      "worker_start_unix": [
+        1797509870.791,
+        1797509920.791
+      ],
+      "ready_unix": [
+        1797509897.493,
+        1797509934.415
+      ],
+      "semantic_lookup": true,
+      "total_s": 116.415,
+      "from_commit_s": 120.415,
+      "queue_s": 9,
+      "setup_s": [
+        43.791,
+        17.791
+      ],
+      "gap_s": 5.507,
+      "worker_s": [
+        26.702,
+        13.624
+      ],
+      "context_s": 0.011,
+      "retrieval_s": 6.246,
+      "arbitration_s": null,
+      "fixture_decision_s": 0,
+      "validation_s": 0.13,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 9.297,
+          "in": 43512,
+          "out": 879,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 6.872,
+          "in": 32000,
+          "out": 1473,
+          "cache": 31744
+        }
+      ],
+      "writer_s": 6.872,
+      "keeper_s": 9.297,
+      "cas_s": 1.131,
+      "publish_s": [
+        11.063,
+        1.295
+      ],
+      "readback_s": 0.143,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.226,
+      "resume_s": null,
+      "memory_pending": true,
+      "writer_bytes": 137379,
+      "prepared_bytes": 221214,
+      "keeper_facts": 9
+    },
+    "interrupt": {
+      "jobs": [
+        154296469701,
+        154297357169
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z",
+        "2026-12-17T12:18:27Z"
+      ],
+      "worker_start_unix": [
+        1797509868.911,
+        1797509944.637
+      ],
+      "ready_unix": [
+        1797509899.78,
+        1797509960.681
+      ],
+      "semantic_lookup": true,
+      "total_s": 142.681,
+      "from_commit_s": 146.681,
+      "queue_s": 4,
+      "setup_s": [
+        46.911,
+        37.637
+      ],
+      "gap_s": 7.22,
+      "worker_s": [
+        30.868,
+        16.044
+      ],
+      "context_s": 0.011,
+      "retrieval_s": 7.727,
+      "arbitration_s": null,
+      "fixture_decision_s": 0,
+      "validation_s": 0.123,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 11.18,
+          "in": 41221,
+          "out": 927,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 2.471,
+          "in": 29398,
+          "out": 287,
+          "cache": 29184
+        },
+        {
+          "role": "writer",
+          "s": 6.013,
+          "in": 29413,
+          "out": 1316,
+          "cache": 28928
+        }
+      ],
+      "writer_s": 8.484,
+      "keeper_s": 11.18,
+      "cas_s": 1.295,
+      "publish_s": [
+        11.873,
+        1.126
+      ],
+      "readback_s": 0.262,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.46,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 124715,
+      "prepared_bytes": 219546,
+      "keeper_facts": 9
+    },
+    "combat_open": {
+      "jobs": [
+        154296470261,
+        154297230131
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:07Z",
+        "2026-12-17T12:18:14Z"
+      ],
+      "worker_start_unix": [
+        1797509870.441,
+        1797509905.284
+      ],
+      "ready_unix": [
+        1797509889.298,
+        1797509922.466
+      ],
+      "semantic_lookup": true,
+      "total_s": 104.466,
+      "from_commit_s": 108.466,
+      "queue_s": 9,
+      "setup_s": [
+        43.441,
+        11.284
+      ],
+      "gap_s": 4.702,
+      "worker_s": [
+        18.857,
+        17.183
+      ],
+      "context_s": 0.007,
+      "retrieval_s": 8.918,
+      "arbitration_s": null,
+      "fixture_decision_s": 0,
+      "validation_s": 0.167,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 7.881,
+          "in": 41285,
+          "out": 682,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 6.734,
+          "in": 15213,
+          "out": 2152,
+          "cache": 14976
+        },
+        {
+          "role": "writer",
+          "s": 6.195,
+          "in": 17173,
+          "out": 2205,
+          "cache": 14720
+        }
+      ],
+      "writer_s": 12.929,
+      "keeper_s": 7.881,
+      "cas_s": 1.269,
+      "publish_s": [
+        1.967,
+        1.14
+      ],
+      "readback_s": 0.19,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.387,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 59127,
+      "prepared_bytes": 213890,
+      "keeper_facts": 6
+    },
+    "reaction": {
+      "jobs": [
+        154296469844,
+        154297262416
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:06Z",
+        "2026-12-17T12:18:18Z"
+      ],
+      "worker_start_unix": [
+        1797509872.813,
+        1797509933.502
+      ],
+      "ready_unix": [
+        1797509889.923,
+        1797509944.806
+      ],
+      "semantic_lookup": true,
+      "total_s": 126.806,
+      "from_commit_s": 130.806,
+      "queue_s": 8,
+      "setup_s": [
+        46.813,
+        35.502
+      ],
+      "gap_s": 8.077,
+      "worker_s": [
+        17.11,
+        11.305
+      ],
+      "context_s": 0.005,
+      "retrieval_s": 6.081,
+      "arbitration_s": null,
+      "fixture_decision_s": 0.015,
+      "validation_s": 0.119,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 9.207,
+          "in": 43502,
+          "out": 970,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 6.065,
+          "in": 15169,
+          "out": 1265,
+          "cache": 14976
+        }
+      ],
+      "writer_s": 6.065,
+      "keeper_s": 9.207,
+      "cas_s": 1.231,
+      "publish_s": [
+        1.744,
+        1.215
+      ],
+      "readback_s": 0.298,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.454,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 58807,
+      "prepared_bytes": 275846,
+      "keeper_facts": 9
+    },
+    "combat_roll": {
+      "jobs": [
+        154296469769,
+        154297063896
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:06Z",
+        "2026-12-17T12:17:58Z"
+      ],
+      "worker_start_unix": [
+        1797509850.72,
+        1797509888.04
+      ],
+      "ready_unix": [
+        1797509872.066,
+        1797509900.931
+      ],
+      "semantic_lookup": true,
+      "total_s": 82.931,
+      "from_commit_s": 86.931,
+      "queue_s": 8,
+      "setup_s": [
+        24.72,
+        10.04
+      ],
+      "gap_s": 5.934,
+      "worker_s": [
+        21.345,
+        12.892
+      ],
+      "context_s": 0.007,
+      "retrieval_s": 10.037,
+      "arbitration_s": null,
+      "fixture_decision_s": 0.024,
+      "validation_s": 0.166,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 9.581,
+          "in": 41455,
+          "out": 939,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 5.231,
+          "in": 15188,
+          "out": 1089,
+          "cache": 14976
+        },
+        {
+          "role": "writer",
+          "s": 3.589,
+          "in": 16071,
+          "out": 1158,
+          "cache": 14720
+        }
+      ],
+      "writer_s": 8.82,
+      "keeper_s": 9.581,
+      "cas_s": 1.294,
+      "publish_s": [
+        1.631,
+        1.154
+      ],
+      "readback_s": 0.169,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.27,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 58932,
+      "prepared_bytes": 277086,
+      "keeper_facts": 8
+    },
+    "medical": {
+      "jobs": [
+        154296469478,
+        154297295744
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z",
+        "2026-12-17T12:18:20Z"
+      ],
+      "worker_start_unix": [
+        1797509869.191,
+        1797509910.649
+      ],
+      "ready_unix": [
+        1797509892.862,
+        1797509936.037
+      ],
+      "semantic_lookup": true,
+      "total_s": 118.037,
+      "from_commit_s": 122.037,
+      "queue_s": 4,
+      "setup_s": [
+        47.191,
+        10.649
+      ],
+      "gap_s": 7.138,
+      "worker_s": [
+        23.671,
+        25.388
+      ],
+      "context_s": 0.008,
+      "retrieval_s": 14.199,
+      "arbitration_s": null,
+      "fixture_decision_s": 0,
+      "validation_s": 0.191,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 7.589,
+          "in": 45985,
+          "out": 764,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 11.711,
+          "in": 15222,
+          "out": 2558,
+          "cache": 14976
+        },
+        {
+          "role": "writer",
+          "s": 9.519,
+          "in": 17571,
+          "out": 2670,
+          "cache": 14720
+        }
+      ],
+      "writer_s": 21.23,
+      "keeper_s": 7.589,
+      "cas_s": 1.289,
+      "publish_s": [
+        1.774,
+        1.242
+      ],
+      "readback_s": 0.184,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.276,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 59393,
+      "prepared_bytes": 229134,
+      "keeper_facts": 9
+    },
+    "resume": {
+      "jobs": [
+        154296470003
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T12:17:02Z"
+      ],
+      "worker_start_unix": [
+        1797509837.361
+      ],
+      "ready_unix": [
+        1797509851.524
+      ],
+      "semantic_lookup": false,
+      "total_s": 33.524,
+      "from_commit_s": 37.524,
+      "queue_s": 4,
+      "setup_s": [
+        15.361
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        14.163
+      ],
+      "context_s": 0.044,
+      "retrieval_s": 0,
+      "arbitration_s": 0.243,
+      "fixture_decision_s": null,
+      "validation_s": 0.163,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 8.956,
+          "in": 29870,
+          "out": 1988,
+          "cache": 29696
+        }
+      ],
+      "writer_s": 8.956,
+      "keeper_s": 0,
+      "cas_s": 1.549,
+      "publish_s": [
+        1.235
+      ],
+      "readback_s": 0.16,
+      "fixture_branch_s": 1.277,
+      "fetch_prepared_s": 0,
+      "resume_s": 0.184,
+      "memory_pending": true,
+      "writer_bytes": 127785,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    }
+  },
+  "revision": "b2",
+  "run": 50050812308,
+  "commit": "e7fddac3e13651221061e10ea1387027be1393ef",
+  "commit_utc": "2026-12-17T12:16:54Z",
+  "registration_utc": "2026-12-17T12:16:58Z"
+}

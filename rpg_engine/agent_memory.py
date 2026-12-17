@@ -13,6 +13,23 @@ STATES = set(MEMORY_STATES)
 FIELDS = {"kind", "status", "text", "actors", "holder", "sources"}
 
 
+def rulings():
+    path = Path(__file__).resolve().parents[1] / "campaigns/shiki/continuity/PLAYER_CORRECTIONS.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def superseded():
+    return {(r["turn"], r["scene_sha256"], r["fact_sha256"])
+            for item in rulings() for r in item.get("supersedes", [])}
+
+
+def excluded(layer, fact, rulings):
+    """Match only the disavowed reading of this exact primary revision."""
+    from .history_access import turn_digest
+    ident = layer.get("turn")
+    return (ident, layer.get("hashes", {}).get(ident), turn_digest(fact)) in rulings
+
+
 def reviewed(rows, decisions):
     """The technical reviewer can discard or clarify a candidate, keeping its provenance."""
     require(isinstance(decisions, list), "Invalid memory review")
@@ -55,10 +72,30 @@ def validate_rows(rows, allowed):
     return result
 
 
+def grounded_recall(row, sources):
+    """Use accepted prose or an archived OOC correction, never a pending input."""
+    fact = {k: v for k, v in row.items() if k != "evidence"}
+    normalized, = validate_rows([fact], sources)
+    if normalized["kind"] == "contradiction":
+        require(len(normalized["sources"]) >= 2, "A contradiction needs both source IDs")
+    anchor = row["evidence"]
+    source, quote = anchor["source"], anchor["quote"]
+    require(source in normalized["sources"], "Unrelated source")
+    record = sources[source]
+    field = "player" if record.get("kind") == "ooc" else "gm"
+    require(isinstance(quote, str) and quote.strip() and quote in (record.get(field) or ""),
+            "No verbatim evidence in the cited turn")
+    roles = {k: anchor[k] for k in ("subject", "recipient") if anchor.get(k)}
+    require(all(isinstance(actor, str) and actor in normalized["actors"] for actor in roles.values()),
+            "Unknown participant in evidence")
+    return {**normalized, "evidence": {"source": source, "at": record.get("at"),
+                                      "quote": quote, **roles}}
+
+
 def pack(turn, rows, resolved):
     """Use the accepted prose hash, even for an amendment to the same turn ID."""
     ident = turn["id"]
-    refs = {ident: sha_text(turn["gm"]), **resolved}
+    refs = {**resolved, ident: sha_text(turn["gm"])}
     accepted = validate_rows(rows, refs)
     require(all(ident in row["sources"] for row in accepted), "No primary evidence from this scene")
     hashes = {source: refs[source] for row in accepted for source in row["sources"]}
@@ -83,10 +120,17 @@ def verify(turn):
                 and all(turn["id"] in row["sources"] for row in facts), "Memory belongs to other prose")
 
 
+def _same_projection(row, turn):
+    """A plain replay can lack a projection without invalidating the existing one."""
+    return (not turn.get("amend") and turn.get("agent_memory") is None
+            and isinstance(turn.get("gm"), str)
+            and row["hashes"].get(turn["id"]) == sha_text(turn["gm"]))
+
+
 def record(state, session, turns):
     """Replace a projection by its turn ID, including amendments; never touch verbatim sources."""
     path = Path(state) / DIRECTORY / f"s{session:03}.jsonl"
-    changes = {turn["id"]: turn for turn in turns if turn.get("agent_memory") is not None or turn.get("amend")}
+    changes = {turn["id"]: turn for turn in turns}
     if not changes:
         return
     existing = {}
@@ -96,6 +140,8 @@ def record(state, session, turns):
                 row = json.loads(line)
                 existing[row["turn"]] = row
     for ident, turn in changes.items():
+        if ident in existing and _same_projection(existing[ident], turn):
+            continue
         existing.pop(ident, None)
         layer = turn.get("agent_memory")
         if layer and layer["facts"]:
@@ -117,13 +163,17 @@ def candidates(state, actors, source_ids, local, *, cursor, limit=24):
         for line in path.read_text(encoding="utf-8").splitlines():
             if line:
                 row = json.loads(line)
-                records.setdefault(row["turn"], row)
+                if row["turn"] not in local or _same_projection(row, local[row["turn"]]):
+                    records.setdefault(row["turn"], row)
     relevant = []
+    withdrawn = superseded()
     for key in sorted(records, key=turn_number, reverse=True):
         if turn_number(key) > ceiling:
             continue
         row = records[key]
         for fact in row["facts"]:
+            if excluded(row, fact, withdrawn):
+                continue
             if fact["kind"] == "contradiction" and len(set(fact["sources"])) < 2:
                 continue
             if set(fact["sources"]) & source_ids or (set(fact["actors"]) - {"shiki"}) & actors or (

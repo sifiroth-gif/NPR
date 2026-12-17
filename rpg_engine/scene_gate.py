@@ -105,7 +105,11 @@ def played_turns(state_dir):
     """
     root = Path(state_dir)
     hot = _json(root / "recovery/HOT.json", {})
+    from . import history_access
+    versions = history_access.retracted_versions(root)
     latest = _json(root / "recovery/TURN.json", {})
+    if history_access.is_retracted(latest, versions):
+        latest = {}
     session = int(hot.get("session", 1))
     if latest.get("id"):
         match = re.fullmatch(r"s(\d+)\.text\.(\d+)", latest["id"])
@@ -117,7 +121,7 @@ def played_turns(state_dir):
         for raw in log.read_text(encoding="utf-8").splitlines():
             if raw.strip():
                 item = json.loads(raw)
-                if item.get("id") and item.get("kind") != "ooc":
+                if item.get("id") and item.get("kind") != "ooc" and not history_access.is_retracted(item, versions):
                     turns.append(item)
     if latest.get("id") and latest.get("kind") != "ooc":
         turns = [row for row in turns if row["id"] != latest["id"]]

@@ -86,7 +86,11 @@ def publish(root, head, expected, turn, *, ref=REF, allow_fold_advance=False):
     A normal child of head is the only allowed update. The lease detects even
     a concurrent rewind. On uncertain transport read back once, never push twice.
     """
+    from . import history_access
+    versions = history_access.retracted_versions(root)
     raw = _turn(root, head)
+    _require(not history_access.is_retracted(turn, versions)
+             and not history_access.is_retracted(json.loads(raw), versions), "Retracted TURN")
     _require(overlay.blob_sha(raw) == expected
              and json.loads(raw)["id"] == turn["review"]["predecessor"], "Stale TURN")
     content = (json.dumps(turn, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()

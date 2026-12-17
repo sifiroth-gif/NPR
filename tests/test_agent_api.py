@@ -29,6 +29,30 @@ def tool_answer(name, arguments):
 
 
 class ProviderTest(unittest.TestCase):
+    def test_batch_deduplicates_distinct_lookups_and_keeps_native_prose_length(self):
+        def query(text):
+            return tool_answer("read_memory", {"turns": [], "actors": [], "query": text})
+        batch = query("брат")
+        calls = batch["choices"][0]["message"]["tool_calls"]
+        calls.extend([calls[0], query("сестра")["choices"][0]["message"]["tool_calls"][0]])
+        transport = Transport([batch, tool_answer("record_scene", {"scene": "Сцена."})])
+        seen = []
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call(
+                "writer", "write", "Write", {}, memory_lookup=lambda q: seen.append(q["query"]))
+        self.assertEqual(seen, ["брат", "сестра"])
+        self.assertEqual(result["scene"], "Сцена.")
+        self.assertNotIn("max_tokens", transport.requests[0][1])
+        self.assertIn("memory_results", transport.requests[1][1]["messages"][1]["content"])
+
+    def test_complete_json_without_tool_is_not_regenerated(self):
+        transport = Transport([answer(json.dumps({"scene": "Текст."}))])
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call(
+                "writer", "write", "Write", {}, memory_lookup=lambda _: {})
+        self.assertEqual(result["scene"], "Текст.")
+        self.assertEqual(len(transport.requests), 1)
+
     def test_keeper_is_a_closed_zero_price_route(self):
         transport = Transport([answer('{"facts":[]}', usage={"cost": 0})])
         metrics = []
@@ -78,7 +102,24 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(result["scene"], "Сцена.")
         self.assertEqual(transport.requests[0][1]["tool_choice"], "auto")
         self.assertIn("Дословная история.", transport.requests[1][1]["messages"][1]["content"])
-        self.assertEqual(transport.requests[1][1]["tool_choice"]["function"]["name"], "record_scene")
+        self.assertEqual(transport.requests[1][1]["tool_choice"], "auto")
+
+    def test_follow_up_can_use_new_source_but_repeated_questions_do_not_loop(self):
+        first, second = [tool_answer("read_memory", {"turns": [], "actors": [], "query": q})
+                         for q in ("Нори", "его письмо")]
+        transport = Transport([first, second, second, tool_answer("record_scene", {"scene": "Сцена."})])
+        seen = []
+        def lookup(item):
+            seen.append(item["query"])
+            return {"answer": "ссылка на " + item["query"]}
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("writer", "write", "Write", {}, memory_lookup=lookup)
+        self.assertEqual(seen, ["Нори", "его письмо"])
+        self.assertEqual(result["scene"], "Сцена.")
+        final = transport.requests[-1][1]
+        self.assertEqual(final["tool_choice"]["function"]["name"], "record_scene")
+        items = json.loads(final["messages"][1]["content"])["memory_results"]
+        self.assertEqual([x["request"]["query"] for x in items], seen)
 
     def test_writer_can_consult_keeper_directly(self):
         question = {"target": "keeper", "query": "Что установлено?", "turns": [], "actors": []}

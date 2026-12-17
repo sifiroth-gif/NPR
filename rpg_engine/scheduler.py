@@ -55,6 +55,48 @@ def world_cards(world, start, end):
     return sorted(rows, key=lambda row: (row["at"], row["source"]))
 
 
+def routine_background(world, start, end, cards, present, always=()):
+    """Prove that every boundary is an unattended, deterministic grace expiry.
+
+    A deadline itself still gives the arbiter the full decision interval. No
+    clocks, chapter events, interventions or uncertain branches are inferred.
+    Return only private expectations for checking the real HOT transition.
+    """
+    if not cards:
+        return []
+    if any(c["kind"] != "agenda" or c["priority"] != "resolve_before_player"
+           or c["conditional"] for c in cards):
+        return None
+    here = set(present) | set(always) | set((world.get("scene") or {}).get("present") or [])
+    plans = {_ref("agenda", actor, key): (actor, key, plan, due)
+             for actor, key, plan, due in will.agendas(world)}
+    expected = []
+    for card in cards:
+        if card["source"] not in plans:
+            return None
+        actor, key, plan, due = plans[card["source"]]
+        if (actor in here or actor in ("player", "shiki") or not due or due > _at(start)
+                or plan.get("interrupt") or plan.get("against_shiki") or plan.get("canon")
+                or (not plan.get("if_unopposed") and "causal" not in plan)):
+            return None
+        grace = due + timedelta(hours=will.GRACE_HOURS)
+        if not (_at(start) < grace <= _at(end)) or grace != _at(card["at"]):
+            return None
+        result = will.resolve_plan(world, actor, key, plan)
+        if result is None:
+            return None
+        expected.append({"npc": actor, "plan": key, "status": result[0], "outcome": result[1]})
+    return expected
+
+
+def check_background(world, ident, expected):
+    events = [event for event in (world.get("_will") or {}).get("happened", [])
+              if event.get("turn") == ident]
+    for row in expected:
+        if sum(all(event.get(k) == v for k, v in row.items()) for event in events) != 1:
+            raise ValueError("Unattended plan changed after arbitration")
+
+
 def candidates(plan, packet, start, end):
     """Planning candidates, not promises: conditions may change within the interval."""
     if not plan:

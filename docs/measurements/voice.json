@@ -1,0 +1,269 @@
+{
+  "scope": "isolated GitHub Actions. See ../CONSOLIDATION_2026-12-17.md. All durations in seconds. No chat UI or human deliberation.",
+  "baseline": "c5fa71f8674156435eed6336a00bb916a78dc30b",
+  "snapshots": {
+    "event_interrupt": "e019583d180bed05fa8f8d932a80decb03465aed",
+    "other": "c7d03801eef81da9c23ab0e725f3491dcad99f1c"
+  },
+  "providers": {
+    "writer": "deepseek-flash",
+    "keeper": "nvidia/nemotron-3.5-super-vl:free"
+  },
+  "cases": {
+    "conflict": {
+      "jobs": [
+        154328681567,
+        154329291541
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T13:08:26Z",
+        "2026-12-17T13:09:24Z"
+      ],
+      "worker_start_unix": [
+        1797512928.584,
+        1797512991.348
+      ],
+      "ready_unix": [
+        1797512957.109,
+        1797513009.778
+      ],
+      "semantic_lookup": true,
+      "total_s": 107.778,
+      "from_commit_s": 111.778,
+      "queue_s": 4,
+      "setup_s": [
+        22.584,
+        27.348
+      ],
+      "gap_s": 6.891,
+      "worker_s": [
+        28.525,
+        18.431
+      ],
+      "context_s": 0.055,
+      "retrieval_s": 8.541,
+      "arbitration_s": 3.989,
+      "fixture_decision_s": 0,
+      "validation_s": 0.12,
+      "calls": [
+        {
+          "role": "keeper",
+          "s": 18.223,
+          "in": 64609,
+          "out": 1597,
+          "cache": null
+        },
+        {
+          "role": "writer",
+          "s": 10.677,
+          "in": 46598,
+          "out": 2365,
+          "cache": 16768
+        }
+      ],
+      "writer_s": 10.677,
+      "keeper_s": 18.223,
+      "cas_s": 1.287,
+      "publish_s": [
+        1.689,
+        1.108
+      ],
+      "readback_s": 0.274,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.424,
+      "resume_s": null,
+      "memory_pending": true,
+      "writer_bytes": 223943,
+      "prepared_bytes": 159846,
+      "keeper_facts": 2,
+      "supported": 2,
+      "unverified": 7
+    },
+    "event": {
+      "jobs": [
+        154328681828
+      ],
+      "path": "play",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T13:08:31Z"
+      ],
+      "worker_start_unix": [
+        1797512925.273
+      ],
+      "ready_unix": [
+        1797512963.443
+      ],
+      "semantic_lookup": false,
+      "total_s": 61.443,
+      "from_commit_s": 65.443,
+      "queue_s": 9,
+      "setup_s": [
+        14.273
+      ],
+      "gap_s": 0,
+      "worker_s": [
+        38.17
+      ],
+      "context_s": 0.046,
+      "retrieval_s": 0,
+      "arbitration_s": 0.278,
+      "fixture_decision_s": null,
+      "validation_s": 0.169,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 8.949,
+          "in": 28802,
+          "out": 1972,
+          "cache": 28288
+        }
+      ],
+      "writer_s": 8.949,
+      "keeper_s": 0,
+      "cas_s": 1.31,
+      "publish_s": [
+        1.12
+      ],
+      "readback_s": 0.188,
+      "fixture_branch_s": 25.913,
+      "fetch_prepared_s": 0,
+      "resume_s": null,
+      "memory_pending": true,
+      "writer_bytes": 122751,
+      "prepared_bytes": null,
+      "keeper_facts": null
+    },
+    "interrupt": {
+      "jobs": [
+        154328681792,
+        154329173029
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T13:08:26Z",
+        "2026-12-17T13:09:12Z"
+      ],
+      "worker_start_unix": [
+        1797512920.529,
+        1797512969.59
+      ],
+      "ready_unix": [
+        1797512947.074,
+        1797512980.427
+      ],
+      "semantic_lookup": false,
+      "total_s": 78.427,
+      "from_commit_s": 82.427,
+      "queue_s": 4,
+      "setup_s": [
+        14.529,
+        17.59
+      ],
+      "gap_s": 4.926,
+      "worker_s": [
+        26.545,
+        10.838
+      ],
+      "context_s": 0.072,
+      "retrieval_s": 0,
+      "arbitration_s": 0.245,
+      "fixture_decision_s": 0,
+      "validation_s": 0.169,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 7.264,
+          "in": 28781,
+          "out": 1448,
+          "cache": 28160
+        }
+      ],
+      "writer_s": 7.264,
+      "keeper_s": 0,
+      "cas_s": 1.157,
+      "publish_s": [
+        26.456,
+        1.194
+      ],
+      "readback_s": 0.174,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.255,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 122411,
+      "prepared_bytes": 48402,
+      "keeper_facts": 0
+    },
+    "medical": {
+      "jobs": [
+        154328681179,
+        154328854761
+      ],
+      "path": "prepare+finish",
+      "result": "verified",
+      "job_start_utc": [
+        "2026-12-17T13:08:26Z",
+        "2026-12-17T13:08:41Z"
+      ],
+      "worker_start_unix": [
+        1797512913.63,
+        1797512931.995
+      ],
+      "ready_unix": [
+        1797512915.505,
+        1797512948.379
+      ],
+      "semantic_lookup": false,
+      "total_s": 46.379,
+      "from_commit_s": 50.379,
+      "queue_s": 4,
+      "setup_s": [
+        7.63,
+        10.995
+      ],
+      "gap_s": 5.495,
+      "worker_s": [
+        1.875,
+        16.385
+      ],
+      "context_s": 0.058,
+      "retrieval_s": 0,
+      "arbitration_s": 2.182,
+      "fixture_decision_s": 0,
+      "validation_s": 0.168,
+      "calls": [
+        {
+          "role": "writer",
+          "s": 10.647,
+          "in": 11051,
+          "out": 2153,
+          "cache": 10496
+        }
+      ],
+      "writer_s": 10.647,
+      "keeper_s": 0,
+      "cas_s": 1.194,
+      "publish_s": [
+        1.803,
+        1.03
+      ],
+      "readback_s": 0.177,
+      "fixture_branch_s": 0,
+      "fetch_prepared_s": 0.304,
+      "resume_s": null,
+      "memory_pending": false,
+      "writer_bytes": 40100,
+      "prepared_bytes": 51750,
+      "keeper_facts": 0
+    }
+  },
+  "revision": "voice",
+  "run": 50060198001,
+  "commit": "03e11f49aaca4376338fd13454d60a8c823840d0",
+  "commit_utc": "2026-12-17T13:08:18Z",
+  "registration_utc": "2026-12-17T13:08:22Z"
+}

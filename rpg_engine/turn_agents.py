@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 import copy
+import json
 from pathlib import Path
 from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
-from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
+from .agent_api import DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 from .agent_network import Network
 from . import inventory, scheduler
@@ -39,11 +40,12 @@ def _text(value, label, maximum=None):
     return value
 
 
-def _memory_sources(ctx, extra=()):
-    ids = list(dict.fromkeys([*ctx.episode.recent, *ctx.primary, *extra]))
+def _memory_sources(ctx, ids=None):
+    if ids is None:
+        ids = dict.fromkeys([*ctx.episode.recent, *ctx.primary])
     full = {}
     from . import history_access
-    versions = history_access.retracted_versions(ctx.state)
+    versions = ctx.episode.versions
     for ident in ids:
         row = ctx.episode.record(ident) or {}
         if history_access.is_retracted(row, versions):
@@ -171,8 +173,9 @@ class Turn:
         start = monotonic()
         data = self.ctx.payload(self.player)
         self.sources = _memory_sources(self.ctx)
-        projected = agent_memory.candidates(self.ctx.state, set(data["cards"]) | {
-            actor.removeprefix("npc/") for actor in data["cards"]}, set(self.sources), self.ctx.local,
+        actors = set((self.ctx.world.get("scene") or {}).get("present", ()))
+        actors.update(actor.removeprefix("npc/") for actor in data["cards"])
+        projected = agent_memory.candidates(self.ctx.state, actors, set(self.sources), self.ctx.local,
             cursor=self.ctx.nxt["cursor"], limit=None)
         # Verify before applying the 24-entry limit.
         def resolve(ident):
@@ -184,43 +187,58 @@ class Turn:
             return None
         projected, verified_sources = agent_memory.verified_candidates(projected, resolve)
         self.sources.update(verified_sources)
+        from .writer_memory import corrections, relevant_rulings
+        # A question about a corrected incident warrants the actual exchange,
+        # even if a short query or E5 omitted the decisive turn.
+        focus = relevant_rulings(self.ctx.nxt["cursor"], (), self.player, ())
+        anchors = list(dict.fromkeys(i for rule in focus for i in rule["source_turns"]))
+        self.sources.update(_memory_sources(self.ctx, [i for i in anchors if i not in self.sources]))
+        request = {"current": data["next"], "cards": data["cards"], "retrieval": data["recall"],
+                   "memory_candidates": projected, "sources": self.sources,
+                   "player_corrections": corrections(self.ctx.nxt["cursor"], data["cards"],
+                                                     self.player, self.sources),
+                   "pending_input": {"actor": "shiki", "status": "not_yet_played",
+                                     "units": player_gate.units(self.player), "raw": self.player}}
         self._time("retrieval", start, sources=len(self.sources),
                    semantic=any("смысл" in row.get("how", "") for row in data["recall"].get("hits", [])))
-        memory_current = {k: v for k, v in data["next"].items() if k in
-                          ("cursor", "place", "lag", "ages", "canon", "scene_facts", "due")}
-        request = {"player": self.player, "current": memory_current, "cards": data["cards"],
-                   "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
         network = Network(self.ctx, self.models, self.sources)
         answer = self.models.call("keeper", "recall", prompts.RECALL, request,
                                   peer_lookup=lambda question: network.ask("keeper", question))
         require(isinstance(answer.get("facts"), list), "Keeper did not return sourced facts")
+        evidence_start = monotonic()
         self.memory = []
-        unresolved = []
         for row in answer["facts"]:
             try:
-                if row["kind"] == "contradiction":
-                    require(len(set(row["sources"])) >= 2, "A contradiction needs both source IDs")
-                self.memory.extend(agent_memory.validate_rows([row], self.sources))
-            except (ValueError, KeyError, TypeError) as error:
-                # The unconfirmed reading can help the arbiter locate evidence,
-                # but it cannot be written back as established canon or as a known belief.
-                unresolved.append({"reading": row, "problem": str(error)})
+                self.memory.append(agent_memory.grounded_recall(row, self.sources))
+            except (ValueError, KeyError, TypeError, AttributeError):
+                # Discard the unsupported reading, not the primary source.
+                continue
+        self._time("keeper_evidence", evidence_start, supported=len(self.memory),
+                   unverified=len(answer["facts"]) - len(self.memory))
         # Select complete primary scenes for the chat. The sealed snapshot still
         # owns private state, the chapter and the deterministic counters.
         selected = list(dict.fromkeys(i for row in self.memory for i in row["sources"]))
         recent = list(self.ctx.episode.recent)[-2:]
         # Keep whole records, prioritizing the current exchange and changes selected
         # by the keeper. The arbiter can dereference all additional source IDs.
-        selected = recent + [i for i in selected if i not in recent][:4]
-        self.data = {**data, "memory": self.memory, "uncertain_readings": unresolved,
-                     "question_for_gpt": answer.get("question_for_gpt", ""),
+        selected = list(dict.fromkeys([*recent, *anchors, *[i for i in selected if i not in recent][:4]]))
+        self.data = {"question_for_gpt": answer.get("question_for_gpt", ""),
+                     "player_corrections": request["player_corrections"],
                      "sources": {i: self.sources[i] for i in selected if i in self.sources}}
-        self.data.pop("episode", None)
-        self.data.pop("primary", None)
 
-    def prepare(self, until=None):
+    def prepare(self, until=None, *, recall="keeper"):
         require(self.data is None, "Turn already prepared")
-        self._recall()
+        require(recall in ("keeper", "local"), "Unknown recall mode")
+        if recall == "keeper":
+            self._recall()
+        else:
+            # GPT has already verified the historical basis for this mechanical decision.
+            start = monotonic()
+            self.sources = _memory_sources(self.ctx)
+            self.memory = []
+            recent = list(self.ctx.episode.recent)[-2:]
+            self.data = {"sources": {i: self.sources[i] for i in recent if i in self.sources}}
+            self._time("retrieval", start, sources=len(self.sources), semantic=False)
         event_window = None
         if until is not None:
             event_window = scheduler.dispatch(self.ctx.world, self.ctx.plan, self.ctx.nxt, until)
@@ -233,26 +251,29 @@ class Turn:
                 "scene": self.ctx.nxt.get("scene_context"),
                 "memory": self.memory,
                 "question_for_gpt": self.data.get("question_for_gpt", ""),
+                "player_corrections": self.data.get("player_corrections", []),
                 **({"event_window": event_window} if event_window is not None else {}),
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
-                "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
+                "finish_input": "arbitration", "arbitration_format": {
+                    "at": "YYYY-MM-DDTHH:MM:SS", "place": "место",
+                    "d": {"scene": {"present": ["npc_id"], "positions": "позиции"}},
+                    "visible": {"outcome": "наблюдаемый исход", "author_context": "контекст"},
+                    "optional": ["decision", "suggestion", "interruption", "event_background"]},
                 "arbitration_rules": prompts.ARBITRATE}
 
     def prepare_dialogue(self, at, *, place=None, scene=None, chakra_spend=None, shiki_body=None, inventory_changes=None):
         """A routine scene uses confirmed state, not three remote model calls.
 
         The author selects this route only for an unambiguous ordinary action.
-        Mechanical outcomes, scheduled changes and chapter interventions still
-        require the normal prepare/revise cycle.
+        Only unattended plans already decided by the world may run in the background.
         """
         require(self.outcome is None, "Turn already prepared")
         nxt, world = self.ctx.nxt, self.ctx.world
-        start, end = hot.parse_at(nxt["lag"]["at"]), hot.parse_at(at)
         present = list((world.get("scene") or {}).get("present") or [])
         event_window = scheduler.window(nxt["lag"]["at"], at)
         cards = scheduler.world_cards(world, nxt["lag"]["at"], at)
         if (nxt.get("must") or nxt.get("must_pending")
-                or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active") or cards):
+                or nxt.get("reaction_window") or (world.get("_fight") or {}).get("active")):
             raise NeedsArbitration("Use prepare for mechanical or scheduled events",
                                    {**event_window, "cards": cards})
         current_scene = world.get("scene") or {}
@@ -269,8 +290,18 @@ class Turn:
             if "positions" in scene:
                 require(isinstance(scene["positions"], str) and scene["positions"].strip(), "Invalid positions")
             anchor.update(scene)
+        background = scheduler.routine_background(
+            world, nxt["lag"]["at"], at, cards, anchor["present"],
+            hot._always_present(self.ctx.state) if cards else ())
+        if background is None or (cards and (place and place != world["cursor"]["place"]
+                                              or set(anchor["present"]) != set(present)
+                                              or (scene and "positions" in scene and scene["positions"] != current_scene.get("positions")))):
+            raise NeedsArbitration("Scheduled events require arbitration",
+                                   {**event_window, "cards": cards})
         proposal = {"at": at, "place": public_text(place) if place else world["cursor"]["place"],
                     "d": {"scene": anchor}}
+        if background:
+            proposal["background"] = background
         if chakra_spend is not None:
             require(isinstance(chakra_spend, list) and all(isinstance(row, dict) for row in chakra_spend),
                     "Invalid confirmed routine expenditure")
@@ -285,7 +316,7 @@ class Turn:
                     "interventions": [], "disclosures": []}
         locked = chapter_bridge.lock(self.ctx.plan, nxt, self._base_turn(proposal), decision, probe=True)
         receipt = locked["receipt"] or {}
-        if receipt.get("marks") or receipt.get("closed") or receipt.get("skip"):
+        if locked.get("events") or receipt.get("marks") or receipt.get("closed") or receipt.get("skip"):
             raise NeedsArbitration("The chapter needs its normal arbitration",
                                    {**event_window, "cards": scheduler.actual_chapter(locked)})
         self.outcome, self.locked = proposal, locked
@@ -339,7 +370,7 @@ class Turn:
         answer["decision"] = decision
         state_body = self.ctx.episode.body
         answer["visible"] = {
-            "setting": setting, "shiki": " ".join(state_body.values()) or "Состояние продолжается.",
+            "setting": setting, "shiki": " ".join(v for k, v in state_body.items() if k != "positions") or "Состояние продолжается.",
             "senses": "Обстановка доступна восприятию Шики.", "people": [], "history": [],
             "boundary": "Ближайшая естественная граница сцены.",
         } | {key: value for key, value in raw_visible.items() if value}
@@ -371,10 +402,58 @@ class Turn:
                         if isinstance(suggestion, dict) and suggestion.get("actor") not in (None, "", "shiki", "player")
                         and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
-        opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
+        reaction = (d.get("fight") or {}).get("reaction") or {}
+        opening = reaction.get("open")
         if opening:
             visible["reaction"] = {key: public_text(opening[key]) for key in ("perception", "position", "window")}
             visible["reaction"]["threats"] = [public_text(row["threat"]) for row in opening["attacks"]]
+            visible["reaction"]["status"] = "Последнее мгновение — начало атаки противника. Удар ещё в пути. Игрок решит, как ответить. Попадание и промах пока неизвестны."
+        if reaction.get("resolve"):
+            previous = nxt["reaction_window"]
+            visible["responding_to"] = {
+                "position": public_text(previous["position"]),
+                "perception": public_text(previous["perception"]),
+                "threats": [public_text(a["threat"]) for a in previous["attacks"]]}
+        from . import bands
+        results = [{"actor": roll["by"], "result": bands.CATEGORIES[roll["cat"]],
+                    "effect": bands.MEANING[roll["cat"]]}
+                   for roll in (d.get("fight") or {}).get("rolls", [])
+                   if roll.get("kind") != "world" and roll.get("by") in ("shiki", *d["scene"]["present"])
+                   and roll.get("cat") in bands.CATEGORIES]
+        if results:
+            visible["combat_results"] = results
+        # The target, haemostasis and residual deficit are separate facts.
+        # Do not expose hidden injuries or infer a diagnosis from a symptom.
+        if d.get("heal"):
+            care = []
+            for step in d["heal"]:
+                if not isinstance(step, dict) or step.get("who") not in ("shiki", *d["scene"]["present"]):
+                    continue
+                result = {"patient": step["who"]}
+                if step.get("where"):
+                    result["site"] = public_text(step["where"])
+                after = {}
+                if step.get("stop") is True:
+                    after["bleeding_stopped"] = True
+                    # The target of a confirmed local haemostasis can be
+                    # described before treatment. Other wounds stay private.
+                    matches = [w for w in (self.ctx.world.get("injuries") or {}).get(step["who"], ())
+                               if step.get("where") and w.get("where") == step["where"] and not w.get("healed")
+                               and (not step.get("injury_turn") or step["injury_turn"] == w.get("turn"))]
+                    if len(matches) == 1 and matches[0].get("bleed") is True:
+                        result["before_treatment"] = {"bleeding": True}
+                        result["cause"] = "В начале помощи кровь ещё идёт. Кровотечение останавливает проводимое сейчас лечение."
+                residual = step.get("residual") or {}
+                if isinstance(residual, dict) and residual.get("lost"):
+                    after["remaining_impairment"] = public_text(residual["lost"])
+                if after:
+                    result["after_treatment"] = after
+                care.append(result)
+            if care:
+                visible["treatment"] = care
+                visible["boundary"] = ("Предел осмотра и лечения задан в outcome и treatment. "
+                                       "Симптом сам по себе не устанавливает причину или новое повреждение. "
+                                       + visible["boundary"])
         self.outcome, self.locked = answer, locked
         return visible
 
@@ -386,7 +465,7 @@ class Turn:
             scene = self.ctx.world.get("scene") or {}
             packet = self.ctx.episode.visible({
                 "setting": scene.get("situation") or turn["place"],
-                "shiki": " ".join(self.ctx.episode.body.values()) or "Состояние продолжается.",
+                "shiki": " ".join(v for k, v in self.ctx.episode.body.items() if k != "positions") or "Состояние продолжается.",
                 "senses": "Используй то, что доступно Шики на месте.",
                 "people": [], "boundary": "Ближайшая естественная граница сцены.", "history": [],
             }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
@@ -394,7 +473,15 @@ class Turn:
         actors = turn["d"]["scene"]["present"]
         network = Network(self.ctx, self.models, self.sources, gpt_answer=peer_answer)
         memory = network.memory
-        context = memory.initial(actors, self.player)
+        declarations = player_gate.units(self.player)
+        interruption = self.outcome.get("interruption_card")
+        performed = ([{**unit, "source": entry["performed"]} for unit, entry in zip(declarations, interruption["units"])
+                      if entry["performed"]] if interruption else declarations)
+        # Exclude unperformed words even from lookup queries and correction routing.
+        writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
+                                  for row in performed) if interruption else self.player)
+        context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
+                                 cited=packet.get("history", {}))
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
@@ -402,22 +489,49 @@ class Turn:
             packet.setdefault("continuity", {})["body"] = body
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
+        for actor in actors:
+            new_card = (turn["d"].get("cast") or {}).get(actor)
+            if actor not in people and actor != "shiki" and isinstance(new_card, dict) and new_card.get("name"):
+                people[actor] = {"name": public_text(new_card["name"])}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
         # Literary references are optional resources, not mandatory prompts.
         # The author chooses the method; the live call carries the core contract only.
         system = prompts.WRITE + "\n\n" + author
+        # A scoped authorship boundary, never a quotation of the request in
+        # system text. Explicit delegation remains with the player.
+        if (not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                and not any(row["type"] == "action" and player_gate.delegates_speech(row["source"])
+                            for row in performed)):
+            spoken = [row["source"] for row in performed if row["type"] == "speech"]
+            packet["dialogue"] = {"Шики": {"произносит вслух": spoken} if spoken else "молчит",
+                                  "собственные реплики": [who for who in actors if who not in ("shiki", "player")]}
+            system += "\n" + (prompts.SPOKEN if spoken else prompts.SILENT)
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
-        declarations = player_gate.units(self.player)
-        interruption = self.outcome.get("interruption_card")
-        performed = ([{**unit, "source": entry["performed"]} for unit, entry in zip(declarations, interruption["units"])
-                      if entry["performed"]] if interruption else declarations)
-        # The archive retains the exact original player input. The writer must
-        # not receive the unperformed suffix as a live instruction.
-        writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
-                                  for row in performed) if interruption else self.player)
+        positions = turn["d"]["scene"].get("positions")
+        if positions:
+            packet["positions"] = public_text(positions)
+            packet.get("continuity", {}).pop("positions", None)
+        if turn["place"] != self.ctx.world["cursor"].get("place"):
+            packet.get("continuity", {}).pop("positions", None)
+            # Unrelated prose (including dialogue and old positions) otherwise
+            # competes with the current action. Keep IDs and exact on-demand
+            # access. Preserve continuity if any participant or citation overlaps.
+            previous = set((self.ctx.world.get("scene") or {}).get("present", [])) - {"shiki"}
+            if not previous.intersection(actors) and "decision" in self.outcome:
+                cited = {ident for ref in self.outcome["visible"].get("history", [])
+                         if isinstance(ref, str) for ident in ID.findall(ref)}
+                cited.update(i for p in packet.get("people", []) for i in p.get("sources", []))
+                packet["episode"] = {i: gm for i, gm in packet.get("episode", {}).items() if i in cited}
+                context["prior_episode_ids"] = [row["turn"] for row in context.pop("recent_episode_index", [])]
+                for person in context.get("family", {}).values():
+                    person.pop("state", None)
+            if "decision" not in self.outcome:
+                packet["setting"] = turn["place"]
+        heading = packet["time"]
+        packet["heading"] = f'**{heading["date"]} · {heading["time"]}**'
         writer_units = ([{**unit, "source": entry["performed"], "outcome": entry["outcome"]}
                          for unit, entry in zip(declarations, interruption["units"])]
                         if interruption else declarations)
@@ -428,9 +542,6 @@ class Turn:
             "confirmed_inventory_changes": {k: v for k, v in turn["d"].get("things", {}).items() if inventory.tracked(k)},
             "turn_id": turn["id"], "units": writer_units,
             "interruption_card": interruption,
-            "player_control": {"declared_speech": [row["source"] for row in performed if row["type"] == "speech"],
-                               "declared_actions": [row["source"] for row in performed if row["type"] == "action"],
-                               "rule": ("Событие из interruption_card прерывает заявку в указанное время. Воплоти только declared_speech/declared_actions; после события оставь новое решение игроку. Не добавляй реплик." if interruption else "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Ясное намерение доводи до исполнения, включая необходимые бытовые действия и перемещения, если нет препятствий мира. Новых решений не принимай. Если NPC спросил о новом выборе — ответ оставь игроку. Исключение только прямо делегированное игроком авторство.")},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
         self._time("writer_context", writer_start)
@@ -485,9 +596,8 @@ class Turn:
         if isinstance(positions, str) and positions.strip():
             result["positions"] = positions
         if minimal:
-            # Preserve the last confirmed roster/objects/mechanics if the
-            # proposed update is broken; the exact scene remains the source.
-            result.pop("facts", None)
+            # Drop the faulty update, retain separately source-verified
+            # semantic rows and all confirmed mechanical changes.
             result.pop("positions", None)
             return result
         delta = value.get("delta")
@@ -496,6 +606,17 @@ class Turn:
             if "decision" not in self.outcome:
                 allowed -= {"entity_facts", "canon+", "cognition"}
             patch = {key: copy.deepcopy(item) for key, item in delta.items() if key in allowed}
+            # A provider may encode the same {actor,state} pairs twice,
+            # including as an array in cast. Convert only unambiguous rows
+            # for known participants. Other changes still need normal review.
+            cast = patch.get("cast")
+            if isinstance(cast, list) and all(
+                    isinstance(row, dict) and set(row) == {"actor", "state"}
+                    and isinstance(row["actor"], str) and row["actor"] in actors
+                    and isinstance(row["state"], str) and row["state"].strip()
+                    and result.get("states", {}).get(row["actor"], row["state"]) == row["state"]
+                    for row in cast) and len({row["actor"] for row in cast}) == len(cast):
+                patch["cast"] = {row["actor"]: {"state": row["state"]} for row in cast}
             if "scene" in patch and not isinstance(patch["scene"], dict):
                 patch.pop("scene")
             # No code-level ban on new mundane participants. Actor IDs and
@@ -508,7 +629,7 @@ class Turn:
 
     def _base_turn(self, outcome):
         nxt = self.ctx.nxt
-        turn = {"schema": hot.TURN_SCHEMA, "id": nxt["next_id"], "at": outcome["at"],
+        turn = {"schema": hot.TURN_SCHEMA, "kind": "play", "id": nxt["next_id"], "at": outcome["at"],
                 "place": outcome["place"], "player": self.player, "d": copy.deepcopy(outcome["d"]),
                 "review": {"predecessor": nxt["cursor"], "agent_protocol": agency.PROTOCOL}}
         if self.new_chat:
@@ -630,11 +751,11 @@ class Turn:
                     and isinstance(row.get("quote"), str) and row["quote"].strip()
                     and row["quote"] in turn["gm"]):
                 evidence.setdefault(row["id"], row["quote"])
-        return {**extracted, "facts": verified, "evidence": evidence,
+        return {**extracted, "facts": verified, "hashes": hashes, "evidence": evidence,
                 "delta": _delta(extracted["patch"])}
 
     def _extract(self, turn, extracted):
-        turn["agent_memory"] = agent_memory.pack(turn, extracted["facts"], _scene_hashes(self.ctx, self.sources))
+        turn["agent_memory"] = agent_memory.pack(turn, extracted["facts"], extracted["hashes"])
         turn["line"] = extracted["line"]
         turn["d"]["scene"].setdefault("situation", extracted["situation"])
         allowed = set(turn["d"]["scene"]["present"])
@@ -728,8 +849,11 @@ class Turn:
             require(not errors, "; ".join(errors))
         candidate = copy.deepcopy(self.ctx.world)
         hot._recall_cast(self.ctx.state, candidate, turn)
-        require(hot.apply_turn(candidate, turn, narrative_entry=narrative.load(self.ctx.state)),
+        applied = {**turn, "_always": policy.get("always_present") or []}
+        require(hot.apply_turn(candidate, applied, narrative_entry=narrative.load(self.ctx.state)),
                 "World did not accept the transition")
+        if expected := self.outcome.get("background"):
+            scheduler.check_background(candidate, turn["id"], expected)
         errors = [row["text"] for row in candidate.get("_checks", []) if
                   row.get("turn") == turn["id"] and row.get("kind") in TECHNICAL_CHECKS]
         require(not errors, "; ".join(errors))

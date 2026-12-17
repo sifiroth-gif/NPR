@@ -33,17 +33,37 @@ class RecoveryTests(unittest.TestCase):
         with patch.object(bridge, "_send", side_effect=send), patch.object(bridge, "_fold_output"):
             return bridge._plain_worker(self.chat, self.state, self.ref, json.dumps(request).encode(), request, SEAL)
 
+    def test_unadmitted_draft_is_sealed_but_never_resumed_as_accepted(self):
+        with patch.object(bridge, "execute_dialogue", side_effect=bridge.DraftAvailable(TURN["gm"])):
+            result = self.run_command(NONCE, "play", {})
+        self.assertFalse(result["recoverable"])
+        self.assertNotIn("gm", result)
+        record = bridge._read(self.chat / bridge.RECOVERY)
+        self.assertEqual(bridge._decrypt(SEAL, record["sealed"], "unadmitted draft:" + NONCE),
+                         {"gm": TURN["gm"]})
+        self.assertNotEqual(self.run_command(RESUME, "resume", {"reply_to": NONCE})["status"], "saved")
+
+    def test_same_nonce_is_idempotent_only_for_same_payload(self):
+        with patch.object(bridge, "execute_dialogue", return_value={"status": "saved", **TURN}) as writer:
+            first = self.run_command(NONCE, "play", {"player": "Да."})
+            self.assertEqual(self.run_command(NONCE, "play", {"player": "Да."}), first)
+            with self.assertRaisesRegex(ValueError, "Nonce reused"):
+                self.run_command(NONCE, "play", {"player": "Нет."})
+            self.assertEqual(writer.call_count, 1)
+
     def test_failed_publication_seals_and_resumes_without_writer(self):
         with patch.object(bridge, "execute_dialogue", side_effect=bridge.PublicationDraft(CAPSULE, TURN)):
             first = self.run_command(NONCE, "play", {})
         self.assertTrue(first["recoverable"])
-        self.assertEqual(first["gm"], TURN["gm"])
+        self.assertNotIn("gm", first)
+        self.assertEqual(first["scene_sha256"], bridge.sha_text(TURN["gm"]))
+        self.assertNotIn(TURN["gm"], (self.chat / bridge.RESULT).read_text())
         self.assertNotIn(TURN["gm"], (self.chat / bridge.RECOVERY).read_text())
         recovered = {"status": "saved", "gm": TURN["gm"], "id": TURN["id"]}
         with patch.object(bridge, "_resume_publication", return_value=recovered) as resume, \
                 patch.object(bridge, "execute_dialogue", side_effect=AssertionError("writer repeated")):
             second = self.run_command(RESUME, "resume", {"reply_to": NONCE})
-        self.assertEqual(second["gm"], first["gm"])
+        self.assertEqual(second["gm"], TURN["gm"])
         self.assertEqual(resume.call_args.args[2], {"capsule": CAPSULE, "accepted": TURN})
         self.assertTrue(bridge._read(self.chat / bridge.RECOVERY)["cleared"])
 
@@ -54,7 +74,8 @@ class RecoveryTests(unittest.TestCase):
             blocked = self.run_command(RESUME, "play", {})
         self.assertEqual(blocked["blocked_by"], NONCE)
         self.assertEqual(blocked["recovery_nonce"], NONCE)
-        self.assertEqual(blocked["gm"], TURN["gm"])
+        self.assertEqual(blocked["scene_sha256"], bridge.sha_text(TURN["gm"]))
+        self.assertNotIn("gm", blocked)
 
     def test_discard_with_changed_basis_preserves_draft(self):
         with patch.object(bridge, "execute_dialogue", side_effect=bridge.PublicationDraft(CAPSULE, TURN)):
@@ -63,7 +84,8 @@ class RecoveryTests(unittest.TestCase):
             result = self.run_command(RESUME, "discard_draft", {"reply_to": NONCE})
         self.assertEqual(result["status"], "draft")
         self.assertTrue(result["recoverable"])
-        self.assertEqual(result["gm"], TURN["gm"])
+        self.assertEqual(result["scene_sha256"], bridge.sha_text(TURN["gm"]))
+        self.assertNotIn("gm", result)
         self.assertEqual(bridge._read(self.chat / bridge.RECOVERY)["nonce"], RESUME)
 
     def test_resume_revalidates_unchanged_basis_only(self):
@@ -91,12 +113,25 @@ class RecoveryTests(unittest.TestCase):
 
 
 class ClientTests(unittest.TestCase):
+    def test_existing_receipt_needs_no_more_reads(self):
+        client = transport.Client("test")
+        command = {"schema": "npr-chat/2", "op": "play", "nonce": NONCE, "payload": {}}
+        receipt = {"nonce": NONCE, "status": "saved", "id": "turn", "content_sha": "sha", "gm": "Scene"}
+        def read(name, ref):
+            return (command if name == "NPR_REQUEST.json" else receipt, None, "sha")
+        with patch.object(client, "_head", return_value="pinned"), patch.object(client, "_file", side_effect=read) as files:
+            self.assertEqual(client.execute(command), receipt)
+            self.assertEqual(files.call_count, 2)
+        with self.assertRaises(transport.TransportConflict):
+            client._terminal({"nonce": NONCE, "status": "saved", "gm": "No receipt"}, NONCE)
+        self.assertNotIn("gm", client._terminal({"status": "draft", "gm": "Private", "nonce": NONCE}, NONCE))
+
     def test_wait_matches_nonce_not_old_result(self):
         clock = [0.0]
         client = transport.Client("test", clock=lambda: clock[0], sleep=lambda t: clock.__setitem__(0, clock[0]+t))
         with patch.object(client, "_file", side_effect=[
             ({"nonce": NONCE, "status": "saved"}, "a", "sha"), (None, "a", None),
-            ({"nonce": RESUME, "status": "saved", "gm": "Scene"}, "b", "sha")]) as read:
+            ({"nonce": RESUME, "status": "saved", "id": "turn", "content_sha": "sha", "gm": "Scene"}, "b", "sha")]) as read:
             self.assertEqual(client.wait(RESUME, timeout=10, interval=2)["gm"], "Scene")
         self.assertEqual(read.call_args_list[1].kwargs["etag"], "a")
 

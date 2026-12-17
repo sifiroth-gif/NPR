@@ -113,6 +113,168 @@ class TurnTests(unittest.TestCase):
         flow.prepare()
         return flow.arbitrate(flow.models.arbitration())
 
+    def test_player_voice_and_interruption_are_scoped_before_lookup(self):
+        from unittest.mock import patch
+        from rpg_engine import agent_prompts, scheduler, writer_context
+        from rpg_engine.writer_memory import WriterMemory
+        source = "Нори, подай мне тетрадь. #вспоминаю историю подполья#"
+        flow = Turn(isolated.Context(self.root), self.models, source)
+        flow.ctx.world["offscreen"]["clocks"] = {
+            "courier": {"due": END, "what": "Звонок", "interrupt": True}}
+        packet = flow.prepare(until="0028-09-16T15:02:06", recall="local")
+        card = packet["event_window"]["cards"][0]
+        decision = self.models.arbitration()
+        decision["interruption"] = {"source": card["source"], "at": END, "visible": "Звонок",
+                                    "units": [{"outcome": "interrupted", "performed": "Нори, подай мне"},
+                                              {"outcome": "deferred", "performed": ""}]}
+        visible = flow.arbitrate(decision)
+        with patch.object(WriterMemory, "lookup", side_effect=AssertionError("Deferred lookup")), \
+                patch.object(self.models, "call", wraps=self.models.call) as writer:
+            turn = flow.write(visible)
+            data = writer_context.pack(writer.call_args.args[3])
+        self.assertEqual(turn["player"], source)
+        self.assertEqual(turn["review"]["agency"]["units"], ["interrupted", "deferred"])
+        self.assertNotIn("подполья", repr(data))
+        self.assertIn(agent_prompts.SPOKEN, writer.call_args.args[2])
+        self.assertEqual(data["current_scene"]["declaration"]["sequence"][0]["speaker"], "Мугами Шики")
+        self.assertEqual(data["current_scene"]["dialogue"]["Шики"], {"произносит вслух": ["Нори, подай мне"]})
+
+    def test_remembered_private_context_is_not_a_spoken_line(self):
+        from unittest.mock import patch
+        private, speech = "вспоминаю разговор на набережной", "Я тогда отказался?"
+        player = "#" + private + "# " + speech
+        flow = Turn(isolated.Context(self.root), self.models, player)
+        flow.prepare_dialogue(AT)
+        with patch.object(self.models, "call", wraps=self.models.call) as writer:
+            turn = flow.write(outcome="Шики вспоминает разговор и задаёт вопрос.")
+        data = writer.call_args.args[3]
+        self.assertEqual(turn["player"], player)
+        self.assertEqual(data["scene_context"]["dialogue"]["Шики"], {"произносит вслух": [speech]})
+        self.assertEqual(data["units"][0]["source"], private)
+
+    def test_mute_action_and_delegation_use_different_authority(self):
+        from unittest.mock import patch
+        from rpg_engine import agent_prompts
+        for player, silent in (("#киваю#", True), ("#вспоминаю разговор#", True),
+                               ("#не говорю ни слова#", True), ("#отвечаю кивком#", True),
+                               ("#рассказываю Нори о поездке#", False)):
+            flow = Turn(isolated.Context(self.root), self.models, player)
+            flow.prepare_dialogue(AT)
+            with patch.object(self.models, "call", wraps=self.models.call) as writer:
+                flow.write(outcome="Шики завершил действие.")
+            self.assertEqual(agent_prompts.SILENT in writer.call_args.args[2], silent)
+            voice = writer.call_args.args[3]["scene_context"].get("dialogue")
+            if silent:
+                self.assertEqual(voice, {"Шики": "молчит", "собственные реплики": ["nori"]})
+            else:
+                self.assertIsNone(voice)
+
+    def test_interrupting_attack_preserves_both_the_cue_and_the_open_window(self):
+        from rpg_engine.writer_context import pack
+        data = {"literary_memory": {}, "scene_context": {"reaction": {"status": "Удар в пути."}},
+                "interruption_card": {"visible": "Дверь распахнулась."}}
+        stop = pack(data)["current_scene"]["stop_at"]
+        self.assertEqual(stop, "Дверь распахнулась. Удар в пути.")
+        data["interruption_card"] = {"at": END}
+        with self.assertRaisesRegex(ValueError, "visible interruption"):
+            pack(data)
+
+    def test_projected_keeper_uses_actual_roster_and_confirmed_sources(self):
+        from unittest.mock import patch
+        ctx = self.flow().ctx
+        ctx.world["scene"]["present"] = ["tetsu"]
+        ctx.world.setdefault("cast", {})["tetsu"] = {"name": "Тэцу", "since": {"state": "s42.text.017"}}
+        ctx.nxt["confirmed_current_facts"] = {"tetsu": {"source": "s45.text.031"}}
+        with patch.object(ctx, "recall", return_value={"hits": []}) as recall, \
+                patch.object(ctx, "add_sources") as sources:
+            ctx.payload("Вопрос")
+        recall.assert_called_once_with("Вопрос Тэцу")
+        self.assertIn("s42.text.017", sources.call_args.args[0])
+        self.assertIn("s45.text.031", sources.call_args.args[0])
+
+    def test_treatment_packet_preserves_residual_without_inventing_a_diagnosis(self):
+        flow = self.flow()
+        flow.ctx.world["injuries"] = {"nori": [{"where": "предплечье", "bleed": True},
+                                              {"where": "скрытая травма", "lost": "приватно"}]}
+        flow.prepare(recall="local")
+        ans = self.models.arbitration()
+        ans["d"]["heal"] = [{"who": "nori", "where": "предплечье", "stop": True,
+                             "residual": {"lost": "слабость кисти"}},
+                            {"who": "absent", "where": "скрытая травма", "stop": True}]
+        ans["decision"]["result"] = "Кровотечение остановлено."
+        visible = flow.arbitrate(ans)
+        self.assertEqual(visible["treatment"], [{"patient": "nori", "site": "предплечье",
+                         "before_treatment": {"bleeding": True},
+                         "cause": "В начале помощи кровь ещё идёт. Кровотечение останавливает проводимое сейчас лечение.",
+                         "after_treatment": {"bleeding_stopped": True, "remaining_impairment": "слабость кисти"}}])
+        self.assertNotIn("скрытая травма", repr(visible))
+        self.assertIn("Предел осмотра", visible["boundary"])
+
+    def test_grace_does_not_inform_writer_or_require_a_keeper(self):
+        from unittest.mock import patch
+        flow = self.flow()
+        world = flow.ctx.world
+        world["offscreen"]["clocks"] = {}
+        world["_psyche"]["courier"] = {"intent": {"dispatch": {
+            "due": "0028-09-16T14:02:01", "if_unopposed": "Секретное письмо"}}}
+        proposal = flow.prepare_dialogue(END)
+        self.assertEqual(len(proposal["background"]), 1)
+        with patch.object(self.models, "call", wraps=self.models.call) as writer:
+            turn = flow.write(outcome="Шики кивнул.")
+            self.assertNotIn("Секретное письмо", repr(writer.call_args.args[3]))
+        self.assertEqual(self.models.stages, ["write"])
+        self.assertNotIn("background", turn)
+        self.assertNotIn("news_delivered", turn["d"])
+        self.assertTrue(hot.apply_turn(world, turn))
+        self.assertEqual(world["_will"]["happened"][-1]["plan"], "dispatch")
+        self.assertEqual(world["_will"]["happened"][-1]["shown"], 0)
+
+    def test_local_prepare_does_not_skip_the_arbiter(self):
+        flow = self.flow()
+        flow.ctx.world["offscreen"]["clocks"] = {"courier": {"due": END, "what": "Письмо"}}
+        prepared = flow.prepare(until=END, recall="local")
+        self.assertEqual(prepared["sources"][OLD], PREVIOUS)
+        self.assertEqual(self.models.stages, [])
+        self.assertEqual(prepared["event_window"]["cards"][0]["kind"], "clock")
+        confirmed = flow.write(flow.arbitrate(self.models.arbitration()))
+        self.assertEqual(self.models.stages, ["write"])
+        self.assertIn("courier", confirmed["d"]["clocks"])
+
+    def test_new_roster_keeps_history_reachable_without_old_positions(self):
+        from unittest.mock import patch
+        from rpg_engine.writer_context import pack
+        flow = self.flow()
+        flow.ctx.episode.body["positions"] = "За старым столом."
+        flow.prepare(recall="local")
+        ruling = self.models.arbitration()
+        ruling.update(place="Площадка")
+        ruling["visible"]["setting"] = "На песке"
+        ruling["d"]["scene"] = {"present": ["tetsu"], "positions": "В одном шаге."}
+        visible = flow.arbitrate(ruling)
+        with patch.object(self.models, "call", wraps=self.models.call) as writer:
+            flow.write(visible)
+            data = pack(writer.call_args.args[3])
+        self.assertEqual(data["current_scene"]["positions"], "В одном шаге.")
+        self.assertNotIn("За старым столом.", repr(data["current_scene"]))
+        self.assertNotIn(PREVIOUS, repr(data))
+        self.assertEqual(flow.ctx.episode.scene(OLD), PREVIOUS)
+
+    def test_keeper_needs_played_evidence_and_scoped_participants(self):
+        row = fact("action", "Юи спрашивает отца", OLD)
+        quote = "Юи, а у тебя когда экзамен?"
+        row["evidence"] = {"source": OLD, "quote": quote, "subject": "shiki", "recipient": "nori"}
+        with self.assertRaises(ValueError):
+            agent_memory.grounded_recall(row, {OLD: {"gm": PREVIOUS, "player": quote}})
+        with self.assertRaises(ValueError):
+            agent_memory.grounded_recall({**row, "evidence": {**row["evidence"], "source": NEW}},
+                                         {OLD: {"gm": quote}, NEW: {"gm": quote}})
+        row["evidence"]["recipient"] = "unknown"
+        with self.assertRaises(ValueError):
+            agent_memory.grounded_recall(row, {OLD: {"gm": quote}})
+        row["evidence"]["recipient"] = "nori"
+        row["text"] = "Шики задаёт вопрос."
+        self.assertEqual(agent_memory.grounded_recall(row, {OLD: {"gm": quote}})["evidence"]["quote"], quote)
+
     def test_dialogue_uses_only_the_fast_writer(self):
         flow = self.flow()
         flow.prepare_dialogue(AT)
@@ -141,6 +303,19 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(models.stages, ["write"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
         hot.validate_turn(turn)
+
+    def test_writer_cast_array_only_normalizes_known_unambiguous_state_pairs(self):
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        row = {"actor": "nori", "state": "Смотрит в окно."}
+        def cast(rows, states=None):
+            return flow._clean_writer_projection(
+                {"delta": {"cast": rows}, "states": states or {}}, ["nori"])["delta"]["cast"]
+        self.assertEqual(cast([row]), {"nori": {"state": row["state"]}})
+        self.assertEqual(cast([row, row]), [row, row])
+        self.assertEqual(cast([row], {"nori": "Спит."}), [row])
+        other = {**row, "actor": "unknown"}
+        self.assertEqual(cast([other]), [other])
 
     def test_network_peer_query_uses_read_only_history(self):
         from rpg_engine.agent_network import Network

@@ -6,7 +6,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import authorial, hot, overlay
+from . import authorial, history_access, hot, overlay
 from .agent_api import require as _require
 
 ID = re.compile(r"s\d{2,}\.text\.\d{3,4}\b")
@@ -51,7 +51,7 @@ def journal(state, number):
                 yield json.loads(line)
 
 
-def _records(state, cursor, local, start=None):
+def _records(state, cursor, local, start=None, versions=None):
     """Latest revision wins. OOC advances the cursor, never replaces the last scene."""
     session, _ = hot.turn_number(cursor)
     records = {}
@@ -59,8 +59,9 @@ def _records(state, cursor, local, start=None):
     for number in range(max(0, first), session + 1):
         for item in journal(state, number):
             if ID.fullmatch(item["id"]) and hot.turn_number(item["id"]) <= hot.turn_number(cursor):
-                records[item["id"]] = item
-    records.update(local)
+                if not history_access.is_retracted(item, versions or {}):
+                    records[item["id"]] = item
+    records.update({k: v for k, v in local.items() if not history_access.is_retracted(v, versions or {})})
     return records
 
 
@@ -85,7 +86,8 @@ class Episode:
                      and ID.fullmatch(episode_start)
                      and hot.turn_number(episode_start) <= hot.turn_number(cursor),
                      "Invalid episode start")
-        self.records = _records(self.state, cursor, local, episode_start)
+        self.versions = history_access.retracted_versions(self.state)
+        self.records = _records(self.state, cursor, local, episode_start, self.versions)
         self.loaded_sessions = {hot.turn_number(i)[0] for i in self.records if i not in local}
         floor = None
         if complete:
@@ -96,7 +98,8 @@ class Episode:
                 # session, or the preceding session if it has no published scene.
                 sessions = [hot.turn_number(i)[0] for i, row in self.records.items()
                             if row.get("kind") not in ("ooc", "technical", "void")
-                            and authorial.published_scene(row.get("gm"))]
+                            and ((row.get("kind") == "play" and row.get("gm"))
+                                 or authorial.published_scene(row.get("gm")))]
                 floor = (max(sessions, default=hot.turn_number(cursor)[0]), 0)
         self.recent = {}
         self.sources = {}
@@ -111,7 +114,7 @@ class Episode:
             if not complete and place is not None and row.get("place") != place:
                 break
             # Older journals can contain technical entries without a kind.
-            if ident not in local and not authorial.published_scene(row["gm"]):
+            if ident not in local and row.get("kind") != "play" and not authorial.published_scene(row["gm"]):
                 continue
             if not complete and self.recent and total + len(row["gm"].encode()) > RECENT_BYTES:
                 break
@@ -133,20 +136,21 @@ class Episode:
             self.loaded_sessions.add(session)
             for row in journal(self.state, session):
                 if ID.fullmatch(row["id"]) and hot.turn_number(row["id"]) <= hot.turn_number(self.nxt["cursor"]):
-                    self.records.setdefault(row["id"], row)
+                    if not history_access.is_retracted(row, self.versions):
+                        self.records[row["id"]] = row
         return self.records.get(ident)
 
     def scene(self, ident):
         _require(isinstance(ident, str) and ID.fullmatch(ident)
                  and hot.turn_number(ident) <= hot.turn_number(self.nxt["cursor"]), "Invalid source ID")
         if ident not in self.sources:
-            item = self.records.get(ident) or {}
+            item = self.record(ident) or {}
             _require(item.get("kind") not in ("ooc", "technical", "void"), "Non-scene source")
             if ident in self.local:
                 gm = item.get("gm")
             else:
                 gm = (self.record(ident) or {}).get("gm")
-                if not gm:
+                if not gm and ident not in self.versions:
                     path = self.state / "archive/turns" / ident.split(".")[0] / (ident + ".md")
                     if path.is_file():
                         raw = path.read_text(encoding="utf-8")
