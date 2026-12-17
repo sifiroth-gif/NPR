@@ -69,6 +69,16 @@ class RevisionTests(unittest.TestCase):
         hot._append_log(self.root, 46, [self.new])
         self.assertEqual(episode.Episode(self.root, {"cursor": NEW}, {}).scene(NEW), self.new["gm"])
 
+    def test_missing_turn_in_a_real_commit_never_produces_a_ledger(self):
+        git = ["git", "-C", str(self.root)]
+        subprocess.check_call(git + ["rm", "-q", "recovery/TURN.json"])
+        subprocess.check_call(git + ["-c", "user.name=Test", "-c", "user.email=npr@example.invalid",
+                                      "commit", "-qm", "No turn"])
+        rev = subprocess.check_output(git + ["rev-parse", "HEAD"]).decode().strip()
+        with self.assertRaisesRegex(ValueError, "readable TURN"):
+            versions.retraction_ledger(self.root, rev, NEW)
+        self.assertFalse(self.ledger.exists())
+
     def test_identical_text_different_mechanics_retains_the_accepted_turn(self):
         write(self.ledger, versions.retraction_ledger(self.root, self.commit, NEW))
         accepted = {**self.turn, "d": {"scene": {"present": ["nori"]}}}
@@ -100,6 +110,17 @@ class RevisionTests(unittest.TestCase):
         self.assertEqual(dream_keeper.build(self.root, 47)["memory_pending"], [])
         hot._append_log(self.root, 46, [{**flagged, "review": {}}])
         self.assertEqual(dream_keeper.build(self.root, 46)["memory_pending"], [])
+
+    def test_plain_replay_preserves_verified_memory_until_amended(self):
+        row = fact("action", "Нори у стола.", NEW)
+        saved = {**self.turn, "agent_memory": agent_memory.pack(self.turn, [row], {})}
+        agent_memory.record(self.root, 46, [saved])
+        agent_memory.record(self.root, 46, [self.turn])
+        for local in ({}, {NEW: self.turn}):
+            hits = agent_memory.candidates(self.root, {"nori"}, set(), local, cursor=NEW)
+            self.assertEqual([hit["text"] for hit in hits], [row["text"]])
+        agent_memory.record(self.root, 46, [{**self.turn, "amend": True}])
+        self.assertFalse(agent_memory.candidates(self.root, {"nori"}, set(), {}, cursor=NEW))
 
     def test_corrections_are_scoped_by_subject_and_cursor(self):
         self.assertEqual(corrections(OLD, ["itachi"], "Перечень", []), [])

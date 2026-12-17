@@ -101,10 +101,15 @@ def pack(data):
         if "player" in scene:
             scene["declaration"] = {"actor": "Мугами Шики", "original": scene.pop("player"),
                                     "sequence": scene.pop("units", [])}
+        limits = []
+        if (cut := scene.get("interruption_card")) is not None:
+            if not isinstance(cut, dict) or not isinstance(cut.get("visible"), str) or not cut["visible"].strip():
+                raise ValueError("Missing visible interruption")
+            limits.append(cut["visible"])
         if reaction := scene.get("reaction"):
-            scene["boundary"] = reaction.pop("status", "Окно реакции открыто.")
-        if cut := scene.get("interruption_card"):
-            scene["boundary"] = cut["visible"]
+            limits.append(reaction.pop("status", "Окно реакции открыто."))
+        if limits:
+            scene["boundary"] = " ".join(limits)
         if "boundary" in scene:
             scene["stop_at"] = scene.pop("boundary")
         live["current_scene"] = scene

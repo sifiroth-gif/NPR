@@ -72,9 +72,24 @@ def _keeper_format(stage, data, *, consult=False):
                                                      "schema": _object(properties)}}
 
 
-_DELTA = _array(_object({"field": _STRING, "value_json": _STRING}))
 PROJECTION_FIELDS = ("scene", "cast", "shiki", "knowledge_events", "entity_facts", "things", "plot",
                      "threads", "obligations", "canon+", "cognition")
+
+# Keep wire types at the tool boundary. The author should not have to infer
+# a JSON patch shape from the prose, or restate facts as ledger mutations.
+_DELTA = {
+    **_array(_object({"field": {"type": "string", "enum": list(PROJECTION_FIELDS)},
+                      "value_json": _STRING})),
+    "description": (
+        "По умолчанию []. Пиши только дополнительные изменения учёта из editable_fields. "
+        "positions, states, situation и facts уже сохранены отдельно. Договорённости относятся к facts. "
+        "value_json кодирует объект. Для cast это {id:{state:текст}}, shiki — {body:текст}, "
+        "threads — {id:{state:текст}}, plot — {id:{touch:true}} для существующей линии. "
+        "things — {id:{was:{holder:id},now:{holder:id}}} для смены владельца учтённой вещи. "
+        "Исключение knowledge_events — список [{actor:id,claim:текст,source:ID хода,channel:witness или told_in_scene}] "
+        "для очевидца или слушателя в этой сцене."
+    ),
+}
 
 # Decode earlier tool-shaped arbitration as well as native GPT decisions.
 # The current wire contract is in Turn.prepare and docs/SCENE_PIPELINE.md.
@@ -330,10 +345,13 @@ class Models:
                 calls = response["choices"][0]["message"].get("tool_calls") or []
                 callbacks = {WRITER_LOOKUP[0]: (WRITER_LOOKUP, memory_lookup),
                              PEER_LOOKUP[0]: (PEER_LOOKUP, peer_lookup)}
-                if calls and all(c["function"]["name"] in callbacks for c in calls):
+                results = {}
+                base_data = data
+                while calls and all(c["function"]["name"] in callbacks for c in calls):
                     # Some providers batch several tool calls into one answer.
-                    # Dispatch distinct questions once and keep every result.
-                    results = {}
+                    # Preserve new leads across requests. A repeated batch
+                    # supplies no new information and must not loop forever.
+                    previous = len(results)
                     for item in calls:
                         selected = item["function"]["name"]
                         lookup_tool, callback = callbacks[selected]
@@ -362,17 +380,21 @@ class Models:
                     self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
                                role, model, deliberate, start, usage, "ok")
                     if len(results) == 1:
-                        data = _with_answer(data, memory_result=next(iter(results.values()))["result"])
+                        data = _with_answer(base_data, memory_result=next(iter(results.values()))["result"])
                     else:
-                        data = _with_answer(data, memory_results=list(results.values()))
+                        data = _with_answer(base_data, memory_results=list(results.values()))
                     body["messages"][1]["content"] = dumps(data)
-                    body["tools"] = body["tools"][:1]
-                    body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
+                    if len(results) == previous:
+                        body["tools"] = body["tools"][:1]
+                        body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
                     request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
                     start = time.monotonic()
                     response = self._send(request, role)
                     usage = response.get("usage") or {}
-                elif not calls:
+                    calls = response["choices"][0]["message"].get("tool_calls") or []
+                    if len(results) == previous:
+                        break
+                if not calls:
                     # An auto-tool provider may answer in prose. Request the
                     # same scene in the agreed envelope, not a new arbitration.
                     content = response["choices"][0]["message"].get("content")

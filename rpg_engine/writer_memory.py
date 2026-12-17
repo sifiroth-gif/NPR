@@ -151,7 +151,7 @@ class WriterMemory:
         if ledger.is_file():
             record = json.loads(ledger.read_text(encoding="utf-8"))
             relevant.extend(line for line in record.get("decision", "").splitlines()
-                            if nxt.get("next_id") and nxt["next_id"] in line)
+                            if nxt.get("next_id") and nxt["next_id"] in ID.findall(line))
         packet = {"shiki_portrait": "\n\n".join(portrait),
                 "current_shiki": {k: shiki[k] for k in ("age", "home", "body", "look", "equipment", "form", "title", "posture") if k in shiki},
                 "inventory": inventory.view(world),

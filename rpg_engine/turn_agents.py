@@ -173,8 +173,9 @@ class Turn:
         start = monotonic()
         data = self.ctx.payload(self.player)
         self.sources = _memory_sources(self.ctx)
-        projected = agent_memory.candidates(self.ctx.state, set(data["cards"]) | {
-            actor.removeprefix("npc/") for actor in data["cards"]}, set(self.sources), self.ctx.local,
+        actors = set((self.ctx.world.get("scene") or {}).get("present", ()))
+        actors.update(actor.removeprefix("npc/") for actor in data["cards"])
+        projected = agent_memory.candidates(self.ctx.state, actors, set(self.sources), self.ctx.local,
             cursor=self.ctx.nxt["cursor"], limit=None)
         # Verify before applying the 24-entry limit.
         def resolve(ident):
@@ -204,6 +205,7 @@ class Turn:
         answer = self.models.call("keeper", "recall", prompts.RECALL, request,
                                   peer_lookup=lambda question: network.ask("keeper", question))
         require(isinstance(answer.get("facts"), list), "Keeper did not return sourced facts")
+        evidence_start = monotonic()
         self.memory = []
         for row in answer["facts"]:
             try:
@@ -211,7 +213,7 @@ class Turn:
             except (ValueError, KeyError, TypeError, AttributeError):
                 # Discard the unsupported reading, not the primary source.
                 continue
-        self._time("keeper_evidence", monotonic(), supported=len(self.memory),
+        self._time("keeper_evidence", evidence_start, supported=len(self.memory),
                    unverified=len(answer["facts"]) - len(self.memory))
         # Select complete primary scenes for the chat. The sealed snapshot still
         # owns private state, the chapter and the deterministic counters.
@@ -400,12 +402,13 @@ class Turn:
                         if isinstance(suggestion, dict) and suggestion.get("actor") not in (None, "", "shiki", "player")
                         and suggestion.get("initiative") else None,
                         "observations": locked["observations"]})
-        opening = (((d.get("fight") or {}).get("reaction") or {}).get("open"))
+        reaction = (d.get("fight") or {}).get("reaction") or {}
+        opening = reaction.get("open")
         if opening:
             visible["reaction"] = {key: public_text(opening[key]) for key in ("perception", "position", "window")}
             visible["reaction"]["threats"] = [public_text(row["threat"]) for row in opening["attacks"]]
             visible["reaction"]["status"] = "Последнее мгновение — начало атаки противника. Удар ещё в пути. Игрок решит, как ответить. Попадание и промах пока неизвестны."
-        if (d.get("fight") or {}).get("reaction", {}).get("resolve"):
+        if reaction.get("resolve"):
             previous = nxt["reaction_window"]
             visible["responding_to"] = {
                 "position": public_text(previous["position"]),
@@ -419,11 +422,38 @@ class Turn:
                    and roll.get("cat") in bands.CATEGORIES]
         if results:
             visible["combat_results"] = results
-        # Only the treatment itself, for a patient in view. No private diagnosis.
+        # The target, haemostasis and residual deficit are separate facts.
+        # Do not expose hidden injuries or infer a diagnosis from a symptom.
         if d.get("heal"):
-            visible["treatment"] = [{"patient": step["who"], "site": public_text(step["where"])}
-                                    for step in d["heal"] if isinstance(step, dict) and step.get("where")
-                                    and step.get("who") in ("shiki", *d["scene"]["present"])]
+            care = []
+            for step in d["heal"]:
+                if not isinstance(step, dict) or step.get("who") not in ("shiki", *d["scene"]["present"]):
+                    continue
+                result = {"patient": step["who"]}
+                if step.get("where"):
+                    result["site"] = public_text(step["where"])
+                after = {}
+                if step.get("stop") is True:
+                    after["bleeding_stopped"] = True
+                    # The target of a confirmed local haemostasis can be
+                    # described before treatment. Other wounds stay private.
+                    matches = [w for w in (self.ctx.world.get("injuries") or {}).get(step["who"], ())
+                               if step.get("where") and w.get("where") == step["where"] and not w.get("healed")
+                               and (not step.get("injury_turn") or step["injury_turn"] == w.get("turn"))]
+                    if len(matches) == 1 and matches[0].get("bleed") is True:
+                        result["before_treatment"] = {"bleeding": True}
+                        result["cause"] = "В начале помощи кровь ещё идёт. Кровотечение останавливает проводимое сейчас лечение."
+                residual = step.get("residual") or {}
+                if isinstance(residual, dict) and residual.get("lost"):
+                    after["remaining_impairment"] = public_text(residual["lost"])
+                if after:
+                    result["after_treatment"] = after
+                care.append(result)
+            if care:
+                visible["treatment"] = care
+                visible["boundary"] = ("Предел осмотра и лечения задан в outcome и treatment. "
+                                       "Симптом сам по себе не устанавливает причину или новое повреждение. "
+                                       + visible["boundary"])
         self.outcome, self.locked = answer, locked
         return visible
 
@@ -470,11 +500,13 @@ class Turn:
         system = prompts.WRITE + "\n\n" + author
         # A scoped authorship boundary, never a quotation of the request in
         # system text. Explicit delegation remains with the player.
-        if (performed and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
-                and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
+        if (not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                and not any(row["type"] == "action" and player_gate.delegates_speech(row["source"])
                             for row in performed)):
-            system += "\n" + (prompts.SPOKEN if any(row["type"] == "speech" for row in performed)
-                               else prompts.SILENT)
+            spoken = [row["source"] for row in performed if row["type"] == "speech"]
+            packet["dialogue"] = {"Шики": {"произносит вслух": spoken} if spoken else "молчит",
+                                  "собственные реплики": [who for who in actors if who not in ("shiki", "player")]}
+            system += "\n" + (prompts.SPOKEN if spoken else prompts.SILENT)
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
@@ -574,6 +606,17 @@ class Turn:
             if "decision" not in self.outcome:
                 allowed -= {"entity_facts", "canon+", "cognition"}
             patch = {key: copy.deepcopy(item) for key, item in delta.items() if key in allowed}
+            # A provider may encode the same {actor,state} pairs twice,
+            # including as an array in cast. Convert only unambiguous rows
+            # for known participants. Other changes still need normal review.
+            cast = patch.get("cast")
+            if isinstance(cast, list) and all(
+                    isinstance(row, dict) and set(row) == {"actor", "state"}
+                    and isinstance(row["actor"], str) and row["actor"] in actors
+                    and isinstance(row["state"], str) and row["state"].strip()
+                    and result.get("states", {}).get(row["actor"], row["state"]) == row["state"]
+                    for row in cast) and len({row["actor"] for row in cast}) == len(cast):
+                patch["cast"] = {row["actor"]: {"state": row["state"]} for row in cast}
             if "scene" in patch and not isinstance(patch["scene"], dict):
                 patch.pop("scene")
             # No code-level ban on new mundane participants. Actor IDs and

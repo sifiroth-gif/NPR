@@ -73,7 +73,7 @@ def validate_rows(rows, allowed):
 
 
 def grounded_recall(row, sources):
-    """The keeper's evidence describes played text, never an incoming request."""
+    """Use accepted prose or an archived OOC correction, never a pending input."""
     fact = {k: v for k, v in row.items() if k != "evidence"}
     normalized, = validate_rows([fact], sources)
     if normalized["kind"] == "contradiction":
@@ -120,6 +120,13 @@ def verify(turn):
                 and all(turn["id"] in row["sources"] for row in facts), "Memory belongs to other prose")
 
 
+def _same_projection(row, turn):
+    """A plain replay can lack a projection without invalidating the existing one."""
+    return (not turn.get("amend") and turn.get("agent_memory") is None
+            and isinstance(turn.get("gm"), str)
+            and row["hashes"].get(turn["id"]) == sha_text(turn["gm"]))
+
+
 def record(state, session, turns):
     """Replace a projection by its turn ID, including amendments; never touch verbatim sources."""
     path = Path(state) / DIRECTORY / f"s{session:03}.jsonl"
@@ -133,6 +140,8 @@ def record(state, session, turns):
                 row = json.loads(line)
                 existing[row["turn"]] = row
     for ident, turn in changes.items():
+        if ident in existing and _same_projection(existing[ident], turn):
+            continue
         existing.pop(ident, None)
         layer = turn.get("agent_memory")
         if layer and layer["facts"]:
@@ -154,7 +163,7 @@ def candidates(state, actors, source_ids, local, *, cursor, limit=24):
         for line in path.read_text(encoding="utf-8").splitlines():
             if line:
                 row = json.loads(line)
-                if row["turn"] not in local:
+                if row["turn"] not in local or _same_projection(row, local[row["turn"]]):
                     records.setdefault(row["turn"], row)
     relevant = []
     withdrawn = superseded()
