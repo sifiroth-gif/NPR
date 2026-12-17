@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.028",
+  "cursor": "s47.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 538,
+      "mention_count": 539,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:12:00",
-          "excerpt": "Итачи, почему на вы? И я подзабыл. о чем ты спрашиваешь? #улыбаясь# **Суббота, 16 сентября 1305 года · 19:12** *Футигакурэ. Улица у моста.* Мокрый камень под ногами успел отдать",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.026"
         },
         {
           "at": "0028-09-16T19:13:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.028"
+        },
+        {
+          "at": "0028-09-16T19:17:00",
+          "excerpt": "ежала у него под локтем, тёплая и покорная; чешуйки у скулы ловили свет фонаря мелкими серыми бликами. Итачи шёл рядом, чуть отступя, как шёл последние четверть часа; на досках его шаг стал тише — он ступал осторожно, привычно, не проверяя, выдержит ли настил.",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.029"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.028",
-          "state": "Ошибка разобрана и принята; ждёт, что скажет Шики дальше; идёт рядом."
+          "seen": "s47.text.029",
+          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
         },
         {
-          "state": "Ошибка разобрана и принята; ждёт, что скажет Шики дальше; идёт рядом."
+          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.028"
+        "s47.text.029"
       ]
     },
     "itachi_puppet": {
@@ -16221,6 +16221,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s47.text.029",
         "s47.text.028"
       ]
     },
@@ -43977,5 +43978,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4632
+  "source_turns_indexed": 4633
 }
