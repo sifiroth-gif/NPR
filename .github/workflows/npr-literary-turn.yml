@@ -33,7 +33,7 @@ jobs:
             op=$(jq -er '.op' _chat/NPR_REQUEST.json)
           fi
           case "$op" in
-            bootstrap|configure|prepare|revise|finish|play|consult) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            bootstrap|configure|prepare|revise|finish|play|consult|resume|discard_draft) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
       - uses: actions/checkout@v4
