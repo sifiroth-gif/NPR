@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.021",
+  "cursor": "s47.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 531,
+      "mention_count": 532,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T18:59:00",
-          "excerpt": "жите вопросы, предложите правки. А сегодня, если я ещё раз услышу бюрократическую речь, я сойду с ума! Итачи не выдержал. Он отвернулся к окну, но по его вздрагивающим плечам было видно, что это не помогло. — Ты нас, между прочим, семнадцать минут ею мучил, — ",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.019"
         },
         {
           "at": "0028-09-16T19:00:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.021"
+        },
+        {
+          "at": "0028-09-16T19:02:00",
+          "excerpt": "Пойдем Итачи #беру коммуникатор, диктофон встаю# только диктофон оставлю **Суббота, 16 сентября 1305 года · 19:02** *Футигакурэ. Кабинет Сэнкагэ.* — Пойдём, Итачи, — **сказал Шики**, и",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.022"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.021",
-          "state": "Отозвался на разговор о лодках собственным воспоминанием; стоит у стола, ждёт, собирается занести список в канцелярию."
+          "seen": "s47.text.022",
+          "state": "Готов идти в канцелярию и до моста, держит сложенный перечень; ждёт Шики у двери."
         },
         {
-          "state": "Отозвался на разговор о лодках собственным воспоминанием; стоит у стола, ждёт, собирается занести список в канцелярию."
+          "state": "Готов идти в канцелярию и до моста, держит сложенный перечень; ждёт Шики у двери."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.021"
+        "s47.text.022"
       ]
     },
     "itachi_puppet": {
@@ -14043,7 +14043,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.021",
+        "s47.text.022",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42369,7 +42369,7 @@
       ],
       "projections": [
         {
-          "seen": "s47.text.021",
+          "seen": "s47.text.022",
           "state": "Принял перенос на завтра, уточнил время и место; вышел из кабинета в канцелярию.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -42381,8 +42381,7 @@
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s47.text.021"
+        "recovery/HOT.json"
       ]
     },
     "tobirama_fuchikage_office_hiraishin": {
@@ -43928,5 +43927,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4625
+  "source_turns_indexed": 4626
 }
