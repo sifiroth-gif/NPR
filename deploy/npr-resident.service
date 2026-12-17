@@ -1,0 +1,24 @@
+[Unit]
+Description=NPR resident game worker
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=%h/npr/engine
+EnvironmentFile=%h/.config/npr/worker.env
+Environment=GIT_TERMINAL_PROMPT=0
+Environment=GIT_ASKPASS=%h/npr/engine/deploy/git-askpass.sh
+Environment=NPR_MEANING_MODEL=%h/npr/meaning
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/npr/venv/bin/python -m rpg_engine.resident --chat %h/npr/chat --state %h/npr/state --lock %h/npr/resident.lock
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=420
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target
