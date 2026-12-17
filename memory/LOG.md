@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s47.text.038: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s47.text.037: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s47.text.036: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s47.text.035: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
@@ -56,4 +57,3 @@
 - s46.text.056: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.055: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.054: Кисамэ Хошигаки (`npc/kisame`)
-- s46.text.053: Сэкино Рёхэй (`npc/sekino_ryohei`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), поправки игрока: 1
