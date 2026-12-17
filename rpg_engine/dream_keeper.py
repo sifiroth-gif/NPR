@@ -40,7 +40,12 @@ def source_hash(row):
 
 def build(state, session, *, author_core=None):
     state = Path(state)
-    hashes = {ident: source_hash(row) for ident, row in primary(state).items()}
+    records = primary(state)
+    hashes = {ident: source_hash(row) for ident, row in records.items()}
+    deferred = sorted((ident for ident, row in records.items()
+                       if hot.turn_number(ident)[0] == int(session)
+                       and (row.get("memory_pending") or (row.get("review") or {}).get("memory_pending"))),
+                      key=hot.turn_number)
     ceiling = (int(session), 10**9)
     grouped, unresolved = defaultdict(list), []
     total = 0
@@ -97,6 +102,7 @@ def build(state, session, *, author_core=None):
             if refs:
                 corrections.append({"source": "GM_CORE.md", "turns": refs, "text": line})
     return {"schema": "npr-dream-review/1", "session": session, "projections": total,
+            "memory_pending": deferred,
             "source_verified": total - len(unresolved), "unique_readings": len(grouped),
             "equivalent_readings": clusters, "unresolved": unresolved, "author_review": corrections,
             "rule": "Only source integrity and exact equivalence checked. No semantic verdict, new canon, automatic literary rule or deletion."}
@@ -111,7 +117,7 @@ def save(state, session):
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return {"path": str(path.relative_to(root)), "verified": result["source_verified"],
             "unresolved": len(result["unresolved"]), "equivalent_groups": len(result["equivalent_readings"]),
-            "author_review": len(result["author_review"])}
+            "author_review": len(result["author_review"]), "memory_pending": len(result["memory_pending"])}
 
 
 def main():

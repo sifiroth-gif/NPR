@@ -32,8 +32,11 @@ def retracted_versions(state_dir):
 
 
 def journal_row(turn):
-    return {k: turn[k] for k in ("id", "at", "place", "player", "gm", "line", "kind", "roll")
-            if k in turn}
+    row = {k: turn[k] for k in ("id", "at", "place", "player", "gm", "line", "kind", "roll")
+           if k in turn}
+    if turn.get("memory_pending") or (turn.get("review") or {}).get("memory_pending"):
+        row["memory_pending"] = True
+    return row
 
 
 def retraction_ledger(state, commit, ident):
