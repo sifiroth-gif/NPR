@@ -1,0 +1,101 @@
+name: Isolated phase
+on:
+  workflow_call:
+    inputs:
+      phase:
+        type: string
+        required: true
+      scenario:
+        type: string
+        required: true
+      state:
+        type: string
+        required: true
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'sifiroth-gif/NPR' && github.ref == 'refs/heads/experiment/npr-cycle-20261217' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: _chat
+          ref: 130fc25450f1a1dda164990f7cec14f6dbe166b6
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: _engine
+          persist-credentials: false
+      - name: Choose phase
+        id: phase
+        run: echo "op=${{ inputs.phase }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play' && steps.phase.outputs.op != 'consult'
+        with:
+          ref: ${{ inputs.state }}
+          path: _state
+          fetch-depth: 24
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/campaign.sqlite
+            !/recovery/sqlite/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult'
+        with:
+          ref: ${{ inputs.state }}
+          path: _state
+          fetch-depth: 24
+          sparse-checkout: |
+            /recovery/
+            !/recovery/sqlite/
+            /memory/
+            /campaigns/shiki/plans/
+            /archive/session-*-turns.jsonl
+            /archive/npc-memory/
+            /archive/agent-memory/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            _engine/requirements-chat.txt
+            _engine/requirements-meaning.txt
+      - name: Ensure server-side cache dependency
+        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+      - name: Install E5 runtime
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
+        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
+      - name: Cached E5 model
+        id: meaning-cache
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
+        uses: actions/cache@v4
+        with:
+          path: .npr-meaning
+          key: npr-meaning-e5small-ffdcc22a
+      - name: Prepare E5 if cold
+        if: steps.meaning-cache.outcome == 'success' && steps.meaning-cache.outputs.cache-hit != 'true'
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+        run: python -m rpg_engine meaning-fetch --dir .npr-meaning
+      - name: Optional derived writer index cache (measure before enabling)
+        if: vars.NPR_WRITER_INDEX_CACHE == '1' && (steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult' || steps.phase.outputs.op == 'finish')
+        uses: actions/cache@v4
+        with:
+          path: .npr-writer-index
+          key: npr-writer-index-v1-${{ hashFiles('_state/archive/session-*-turns.jsonl', '_state/recovery/RETRACTED_TURNS.json') }}
+          restore-keys: npr-writer-index-v1-
+      - name: Measure isolated turn
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+          NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NPR_BRIDGE_KEY: ${{ secrets.NPR_BRIDGE_KEY }}
+        run: python _engine/trial.py ${{ inputs.scenario }} ${{ inputs.phase }}
