@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.023",
+  "cursor": "s47.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5358,7 +5358,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 533,
+      "mention_count": 534,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5366,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:01:00",
-          "excerpt": "чивать свои дела или можно не торопиться. И где сидеть-то будем? Здесь или у тебя внизу, где канцелярия? Итачи тем временем всё ещё держал сложенный перечень в опущенной руке. Он не смотрел ни на Шики, ни на Тобираму; взгляд его был направлен куда-то мимо окна",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.021"
         },
         {
           "at": "0028-09-16T19:02:00",
@@ -5387,15 +5380,22 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.023"
+        },
+        {
+          "at": "0028-09-16T19:07:00",
+          "excerpt": "которого никто не задавал.*** — Сторожу, как и вчера, скажу, что шкаф проверила, чтобы никто не переживал. Итачи, стоявший на шаг позади Шики, первым сделал движение к двери — не распахнул её, а только приоткрыл створку плечом, держа локоть у самого косяка, чт",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.024"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.023",
-          "state": "Оставил перечень на разбор, готов идти с Шики до моста."
+          "seen": "s47.text.024",
+          "state": "Идёт рядом с Шики до моста; готов молчать или говорить не о делах."
         },
         {
-          "state": "Оставил перечень на разбор, готов идти с Шики до моста."
+          "state": "Идёт рядом с Шики до моста; готов молчать или говорить не о делах."
         }
       ],
       "sources": [
@@ -5403,7 +5403,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s47.text.023"
+        "s47.text.024"
       ]
     },
     "itachi_puppet": {
@@ -11630,6 +11630,24 @@
         "s06.text.046"
       ]
     },
+    "place:021a32cd742cc2e6": {
+      "aliases": [
+        "place:021a32cd742cc2e6",
+        "Футигакурэ, улица у здания Сэнкагэ",
+        "Футигакурэ",
+        "улица у здания Сэнкагэ"
+      ],
+      "facts": [],
+      "id": "place:021a32cd742cc2e6",
+      "kind": "place",
+      "label": "Футигакурэ, улица у здания Сэнкагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s47.text.024"
+      ]
+    },
     "place:0228bfade18f6358": {
       "aliases": [
         "place:0228bfade18f6358",
@@ -14043,7 +14061,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.023",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14066,7 +14083,8 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047"
+        "s46.text.047",
+        "s46.text.048"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -42373,15 +42391,10 @@
           "state": "Принял перенос на завтра, уточнил время и место; вышел из кабинета в канцелярию.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
-        },
-        {
-          "state": "Принял перенос на завтра, уточнил время и место; вышел из кабинета в канцелярию.",
-          "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/cast/tobirama.json"
       ]
     },
     "tobirama_fuchikage_office_hiraishin": {
@@ -43927,5 +43940,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4627
+  "source_turns_indexed": 4628
 }
