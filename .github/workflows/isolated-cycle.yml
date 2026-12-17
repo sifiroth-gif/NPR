@@ -62,19 +62,11 @@ jobs:
       phase: finish
       scenario: conflict
       state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  event_prepare:
+  event_play:
     uses: ./.github/workflows/isolated-phase.yml
     secrets: inherit
     with:
-      phase: prepare
-      scenario: event
-      state: e019583d180bed05fa8f8d932a80decb03465aed
-  event_finish:
-    needs: event_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
+      phase: play
       scenario: event
       state: e019583d180bed05fa8f8d932a80decb03465aed
   interrupt_prepare:

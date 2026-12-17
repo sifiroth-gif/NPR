@@ -129,7 +129,7 @@ def _context(state, directory, pins, *, local_only=False):
 def _state_fingerprint(state):
     # Exclude projections that the normal fold can update while the author writes.
     paths = ["recovery/NARRATIVE.json", "recovery/GATE_POLICY.json", "campaigns/shiki/plans",
-             "memory/_curated", "recovery/ENTITY_SEED_GM_ONLY.json"]
+             "memory/_curated", "recovery/ENTITY_SEED_GM_ONLY.json", "recovery/RETRACTED_TURNS.json"]
     index = gitio.git(state, "ls-tree", "HEAD", "--", *paths)
     # untracked fixture edits must not be used by production.
     return hashlib.sha256(index).hexdigest()
@@ -160,8 +160,13 @@ def _apply_rehearsal(state, signed, seal, emit):
 
 
 def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
+    # Sources already include the selected primaries. Keep only the horizon
+    # and source IDs, not another copy of the archive, instructions and plans.
+    data = {"source_ids": list(flow.data.get("sources", {}))}
+    if "planned_until" in flow.data:
+        data["planned_until"] = flow.data["planned_until"]
     return {"roles": ROLES, "player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
-            "data": flow.data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
+            "local_only": True, "data": data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
             "revised": flow.revised, "basis": flow.ctx.nxt["turn_file"], "fingerprint": fingerprint,
             "pins": pins, "rehearsal": rehearsal, "replay": replay}
 
@@ -173,6 +178,8 @@ def _restore(state, pins_dir, capsule, models, emit):
     flow = Turn(ctx, models, capsule["player"], new_chat=capsule["new_chat"], emit=emit)
     for name in ("data", "sources", "memory", "locked", "revised"):
         setattr(flow, name, capsule[name])
+    if "source_ids" in flow.data:
+        flow.data = {**flow.data, "sources": {i: flow.sources[i] for i in flow.data["source_ids"]}}
     flow.outcome = capsule["prepared"]
     return flow
 
@@ -182,7 +189,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     models = models or Models(emit)
     rehearsal = not live
     if op == "prepare":
-        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until"}, "Invalid prepare request")
+        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until", "recall"}, "Invalid prepare request")
         player = payload["player"]
         _player_input(player)
         pins = payload.get("pins", {})
@@ -191,9 +198,12 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         if replay := payload.get("replay"):
             require(rehearsal, "Isolated replay is not a live action")
             _apply_rehearsal(state, replay, capsule_key, emit)
-        ctx = _context(state, pins_dir, pins)
+        from time import monotonic
+        tick = monotonic()
+        ctx = _context(state, pins_dir, pins, local_only=True)
+        emit({"stage": "prepare_context", "seconds": round(monotonic() - tick, 3)})
         flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
-        packet = flow.prepare(until=payload.get("until"))
+        packet = flow.prepare(until=payload.get("until"), recall=payload.get("recall", "keeper"))
         prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
@@ -213,7 +223,10 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     if capsule.get("replay"):
         require(rehearsal, "Isolated replay is not a live action")
         prior_rehearsal = _apply_rehearsal(state, capsule["replay"], capsule_key, emit)
+    from time import monotonic
+    tick = monotonic()
     flow = _restore(state, pins_dir, capsule, models, emit)
+    emit({"stage": "restore_context", "seconds": round(monotonic() - tick, 3)})
     if op == "revise":
         require(set(payload) == {"capsule", "correction"}, "Revise expects GPT's corrected arbitration")
         packet = flow.revise(payload["correction"])
@@ -221,7 +234,10 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         return {"status": "prepared", "packet": {**packet, "roles": ROLES},
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
     arbiter = payload.get("arbitration", flow.outcome)
-    accepted = flow.write(flow.arbitrate(arbiter), peer_answer=payload.get("peer_answer", ""))
+    tick = monotonic()
+    visible = flow.arbitrate(arbiter)
+    emit({"stage": "arbitration", "seconds": round(monotonic() - tick, 3)})
+    accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
@@ -334,7 +350,6 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
     start = monotonic()
     capsule = _capsule(flow, pins, _state_fingerprint(state), False)
-    capsule["local_only"] = True
     emit({"stage": "play_capsule", "seconds": round(monotonic() - start, 3)})
     return _publish_or_keep_draft(state, pins_dir, capsule, accepted, flow.models, emit)
 
@@ -504,7 +519,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
             else:
                 if op == "prepare":
                     from .overlay import blob_sha
-                    require(set(body) <= {"player", "new_chat", "basis", "until"}, "Invalid prepare request")
+                    require(set(body) <= {"player", "new_chat", "basis", "until", "recall"}, "Invalid prepare request")
                     if body.pop("basis", None) != blob_sha(gitio._turn(state, "HEAD")):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available

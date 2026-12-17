@@ -146,7 +146,7 @@ def main():
         try: return fn()
         finally: report[label]=round(time.monotonic()-t,3)
     def emit(row):
-        report["stages"].append({k:v for k,v in row.items() if k in ("stage","seconds","role","semantic","prompt_tokens","completion_tokens","prompt_cache_hit_tokens","packed_bytes","sources","model")})
+        report["stages"].append({k:v for k,v in row.items() if k in ("stage","seconds","role","semantic","prompt_tokens","completion_tokens","prompt_cache_hit_tokens","packed_bytes","sources","model","supported","unverified")})
     def push(commit,old):
         git.git(state,"push","--force-with-lease="+ref+":"+old,"origin",commit+":"+ref)
     def publish(parent,filename,record,old):
@@ -170,7 +170,7 @@ def main():
         models=Models(emit)
         folder=Path(tempfile.mkdtemp())
         if phase=="prepare":
-            packet=timed("prepare",lambda:b.execute("prepare",{"player":player,"until":end,"pins":pins},state,folder,seal,live=False,emit=emit,models=models))
+            packet=timed("prepare",lambda:b.execute("prepare",{"player":player,"until":end,"pins":pins,"recall":"keeper" if name=="conflict" else "local"},state,folder,seal,live=False,emit=emit,models=models))
             report["keeper_facts"]=len(packet["packet"]["memory"])
             public={"capsule":packet["capsule"],"sealed":b._encrypt(seal,packet["packet"],"packet")}
             report["packet_bytes"]=len(dumps(public))

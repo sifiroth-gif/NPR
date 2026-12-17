@@ -30,6 +30,18 @@ def _tokens(text):
             if len(word) >= 4 and word not in STOP}
 
 
+def corrections(cursor, actors, query, sources):
+    """Late player rulings are historical data, scoped to the source or subject."""
+    path = ROOT / "campaigns/shiki/continuity/PLAYER_CORRECTIONS.json"
+    names = {actor.removeprefix("npc/") for actor in actors}
+    text = query.casefold()
+    ids = set(sources) | set(ID.findall(query))
+    return [item["correction"] for item in json.loads(path.read_text(encoding="utf-8"))
+            if hot.turn_number(item["source_turns"][0]) <= hot.turn_number(cursor)
+            and (ids.intersection(item["source_turns"]) or names.intersection(item["actors"])
+                 or any(topic in text for topic in item["topics"]))]
+
+
 class WriterMemory:
     def __init__(self, context, sources):
         self.ctx, self.sources = context, sources
@@ -83,7 +95,7 @@ class WriterMemory:
             result["player_corrections"] = selected[-12:]
         return result if latest or text or inner or relation else {}
 
-    def initial(self, actors, player):
+    def initial(self, actors, player, *, context="", cited=()):
         world, nxt = self.ctx.world, self.ctx.nxt
         shiki = world.get("shiki") or {}
         profile = (ROOT / "campaigns/shiki/SHIKI.md").read_text(encoding="utf-8")
@@ -91,7 +103,7 @@ class WriterMemory:
         appearance = next((p for p in parts if p.startswith("## Единый актуальный")), "")
         portrait = [parts[0], "\n".join(line for line in appearance.splitlines()
                     if line.startswith(("**Облик", "- **Общий облик", "- **Чешуя", "- **Глаза", "- **Костюм",
-                                        "- **Кисти и предплечья", "- **Суми", "- **Сумки и крепления", "- **Переносной хирургический набор", "- **Принадлежности")))]
+                                        "- **Кисти и предплечья", "- **Суми", "- **Сумки и крепления", "- **Переносной хирургический набор", "- **Принадлежности", "- **После медицинской работы")))]
         portrait.extend(p for p in parts if p.startswith("## Физиология,"))
         family = {}
         for actor in FAMILY:
@@ -128,18 +140,17 @@ class WriterMemory:
                            "summary": row.get("line") or row.get("headline")})
         # The short initial packet is enough for routine scenes; exact earlier
         # prose is available through read_memory, not guessed from summaries.
-        corrections = []
+        relevant = corrections(nxt["cursor"], actors, player + " " + context, [*cited, *list(self.ctx.episode.recent)[-2:]])
         ledger = self.state / "recovery" / "RETRACTED_TURNS.json"
         if ledger.is_file():
             record = json.loads(ledger.read_text(encoding="utf-8"))
-            corrections = [line for line in record.get("decision", "").splitlines()
-                           if nxt["next_id"] in line]
+            relevant.extend(line for line in record.get("decision", "").splitlines()
+                            if nxt.get("next_id") and nxt["next_id"] in line)
         packet = {"shiki_portrait": "\n\n".join(portrait),
                 "current_shiki": {k: shiki[k] for k in ("age", "home", "body", "look", "equipment", "form", "title", "posture") if k in shiki},
                 "inventory": inventory.view(world),
                 "family": family, "people": people, "recent_episode_index": recent,
-                "relevant_player_corrections": corrections,
-                "memory_access": "read_memory: точный ID сыгранного хода, поиск по архиву, карточка NPC/Шики. Прошлое нельзя додумывать, но новое возможно."}
+                "relevant_player_corrections": relevant}
         # No blanket retrieval on routine turns. A direct historical question
         # receives a bounded primary-source packet before generation.
         from .associative_memory import WIDE, NEAR
@@ -235,4 +246,7 @@ class WriterMemory:
                                                             allowed=set(result))
                 if request_scope(query)[1]:
                     response["rule"] += " Карточки отражают настоящее; исторический ответ относится к temporal.as_of. Не переносить текущие сведения в прошлое."
+        relevant = corrections(self.ctx.nxt["cursor"], actors, query, result)
+        if relevant:
+            response["relevant_player_corrections"] = relevant
         return response

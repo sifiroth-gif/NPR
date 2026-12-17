@@ -55,10 +55,30 @@ def validate_rows(rows, allowed):
     return result
 
 
+def grounded_recall(row, sources):
+    """The keeper's evidence describes played text, never an incoming request."""
+    fact = {k: v for k, v in row.items() if k != "evidence"}
+    normalized, = validate_rows([fact], sources)
+    if normalized["kind"] == "contradiction":
+        require(len(normalized["sources"]) >= 2, "A contradiction needs both source IDs")
+    anchor = row["evidence"]
+    source, quote = anchor["source"], anchor["quote"]
+    require(source in normalized["sources"], "Unrelated source")
+    record = sources[source]
+    field = "player" if record.get("kind") == "ooc" else "gm"
+    require(isinstance(quote, str) and quote.strip() and quote in (record.get(field) or ""),
+            "No verbatim evidence in the cited turn")
+    roles = {k: anchor[k] for k in ("subject", "recipient") if anchor.get(k)}
+    require(all(isinstance(actor, str) and actor in normalized["actors"] for actor in roles.values()),
+            "Unknown participant in evidence")
+    return {**normalized, "evidence": {"source": source, "at": record.get("at"),
+                                      "quote": quote, **roles}}
+
+
 def pack(turn, rows, resolved):
     """Use the accepted prose hash, even for an amendment to the same turn ID."""
     ident = turn["id"]
-    refs = {ident: sha_text(turn["gm"]), **resolved}
+    refs = {**resolved, ident: sha_text(turn["gm"])}
     accepted = validate_rows(rows, refs)
     require(all(ident in row["sources"] for row in accepted), "No primary evidence from this scene")
     hashes = {source: refs[source] for row in accepted for source in row["sources"]}

@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: _chat
-          fetch-depth: 2
+          fetch-depth: 1
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -36,24 +36,17 @@ jobs:
             bootstrap|configure|prepare|revise|finish|play|consult|resume|discard_draft) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
+          # Only full primary-source recall uses the E5 runtime and vector shards.
+          if [ "$op" = prepare ] && [ "$(jq -r '.payload.recall? // "keeper"' _chat/NPR_REQUEST.json)" != local ]; then
+            echo "semantic=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v4
-        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play' && steps.phase.outputs.op != 'consult'
+        if: steps.phase.outputs.op != 'bootstrap'
         with:
           ref: game-state/shiki
           path: _state
           fetch-depth: 24
           filter: blob:none
-          sparse-checkout: |
-            /*
-            !/campaign.sqlite
-            !/recovery/sqlite/
-          sparse-checkout-cone-mode: false
-      - uses: actions/checkout@v4
-        if: steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult'
-        with:
-          ref: game-state/shiki
-          path: _state
-          fetch-depth: 24
           sparse-checkout: |
             /recovery/
             !/recovery/sqlite/
@@ -62,32 +55,40 @@ jobs:
             /archive/session-*-turns.jsonl
             /archive/npc-memory/
             /archive/agent-memory/
+            /archive/shiki-canon.jsonl
+            ${{ (steps.phase.outputs.semantic == 'true' || steps.phase.outputs.op == 'finish') && '/archive/heuristic-recall/' || '' }}
+            ${{ steps.phase.outputs.semantic == 'true' && '/archive/meaning/' || '' }}
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
-          cache-dependency-path: |
-            _engine/requirements-chat.txt
-            _engine/requirements-meaning.txt
       - name: Ensure server-side cache dependency
-        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || python -m pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+      - name: Cached E5 runtime
+        if: steps.phase.outputs.semantic == 'true'
+        id: runtime
+        uses: actions/cache@v4
+        with:
+          path: .npr-deps
+          key: npr-e5-py312-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('_engine/requirements-meaning.txt') }}
       - name: Install E5 runtime
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
-        run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
+        if: steps.phase.outputs.semantic == 'true'
+        run: |
+          echo "PYTHONPATH=$GITHUB_WORKSPACE/_engine:$GITHUB_WORKSPACE/.npr-deps" >> "$GITHUB_ENV"
+          if ! PYTHONPATH=.npr-deps python -c 'import numpy, onnxruntime, tokenizers, huggingface_hub' 2>/dev/null; then
+            python -m pip install --disable-pip-version-check -q --target .npr-deps --upgrade -r _engine/requirements-meaning.txt
+          fi
       - name: Cached E5 model
         id: meaning-cache
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
+        if: steps.phase.outputs.semantic == 'true'
         uses: actions/cache@v4
         with:
           path: .npr-meaning
           key: npr-meaning-e5small-ffdcc22a
       - name: Prepare E5 if cold
         if: steps.meaning-cache.outcome == 'success' && steps.meaning-cache.outputs.cache-hit != 'true'
-        env:
-          PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
-      - name: Optional derived writer index cache (measure before enabling)
+      - name: Optional writer index
         if: vars.NPR_WRITER_INDEX_CACHE == '1' && (steps.phase.outputs.op == 'play' || steps.phase.outputs.op == 'consult' || steps.phase.outputs.op == 'finish')
         uses: actions/cache@v4
         with:
@@ -97,7 +98,7 @@ jobs:
       - name: Execute the chat command
         id: exchange
         env:
-          PYTHONPATH: ${{ github.workspace }}/_engine
+          PYTHONPATH: ${{ github.workspace }}/_engine:${{ github.workspace }}/.npr-deps
           NPR_MEANING_MODEL: ${{ github.workspace }}/.npr-meaning
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}

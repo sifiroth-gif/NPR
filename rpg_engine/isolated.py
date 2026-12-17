@@ -1,13 +1,12 @@
 """Isolated current Shiki turns. Host-owned inputs and unprivileged model calls."""
 from __future__ import annotations
 
-import copy
 import hashlib
 import json
 import re
 from pathlib import Path
 
-from . import (canon, capabilities, fight, hot, narrative, overlay, recall_request, will)
+from . import (canon, fight, hot, narrative, overlay, recall_request, history_access)
 from .episode import ACTOR, ID, Episode, public_text, read_pin
 from .agent_api import dumps as _json, require as _require
 
@@ -28,6 +27,8 @@ def current(state, receipts=()):
              and not nxt.get("state_errors") and (nxt.get("lag_status") or {}).get("write_allowed") is not False,
              "Blocked NEXT")
     _require(nxt.get("turn_file") and nxt.get("cursor") and nxt.get("next_id"), "Incomplete NEXT")
+    versions = history_access.retracted_versions(state)
+    _require(not history_access.is_retracted(turn, versions), "Retracted TURN")
     sha = overlay.blob_sha(raw)
     if callable(receipts):
         receipts = (receipts(nxt["cursor"], nxt["turn_file"])
@@ -36,6 +37,8 @@ def current(state, receipts=()):
         # A single immediate successor is itself a complete chain.
         _require(turn["id"] == nxt["next_id"] and not turn.get("amend"), "TURN changed")
         receipts = [{"turn": turn, "sha": sha}]
+    _require(not any(history_access.is_retracted(r["turn"], versions) for r in receipts),
+             "Retracted TURN in pending chain")
     projected = overlay.project(nxt, receipts)
     _require(projected.get("cursor") == turn["id"] and projected.get("turn_file") == sha
              and projected.get("next_id") and (projected.get("lag_status") or {}).get("write_allowed") is not False,
@@ -43,20 +46,6 @@ def current(state, receipts=()):
     local = {row["turn"]["id"]: row["turn"] for row in receipts}
     local[turn["id"]] = turn
     return projected, local
-
-
-def _arbiter_rules(nxt):
-    """Deduplicate by ID without changing original text, order or archive."""
-    technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
-                 "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical", "inventory",
-                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc", "narrative")
-    rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
-    directives = rules.get("directives") or {}
-    ids, values = directives.get("standing_ids", []), directives.get("standing", [])
-    if ids and len(ids) == len(values) == len(set(ids)):
-        directives["standing"] = dict(zip(directives.pop("standing_ids"), values))
-        directives["recent"] = [s for s in directives.get("recent", []) if s not in values]
-    return rules
 
 
 def _story(state, nxt, pins):
@@ -95,21 +84,6 @@ def _chapter(state, nxt, pins, world):
     return plan
 
 
-def _rules(world, nxt, player):
-    folder = ROOT / "campaigns/shiki"
-    profile = "FUSION" if nxt.get("fusion_profile") else "NEMERA"
-    registry = capabilities.load(ROOT, "shiki", world)
-    combat = bool(nxt.get("reaction_window") or (nxt.get("fight") or {}).get("active")
-                  or (world.get("_fight") or {}).get("active"))
-    routes = capabilities.for_request(registry, player, scene=nxt.get("scene_context"), active_fight=combat)
-    paths = [folder / "RULES.md", folder / "SHIKI.md", folder / f"ref/{profile}.md"]
-    paths.extend(ROOT / path for path in routes["read"])
-    if "combat" in routes["routes"]:
-        paths += [ROOT / "docs/REACTION_WINDOWS.md", folder / "ref/FOES.json"]
-    rules = {p.name: p.read_text(encoding="utf-8") for p in dict.fromkeys(paths)}
-    return rules, routes["routes"]
-
-
 def _remember(state, ident):
     _require(re.fullmatch(r"(?:npc|items|places)/[a-zA-Z0-9_-]+(?:\.talk)?", ident), "Invalid card")
     path = state / "memory" / (ident + ".md")
@@ -139,7 +113,8 @@ class Context:
         for ident, turn in local.items():
             if hot.turn_number(ident) > hot.turn_number(base):
                 hot._recall_cast(self.state, self.world, turn)
-                hot.apply_turn(self.world, turn, narrative_entry=narrative.load(self.state))
+                hot.apply_turn(self.world, {**turn, "_always": hot._always_present(self.state)},
+                               narrative_entry=narrative.load(self.state))
         if self.nxt.get("lag_status", {}).get("status") == "projected":
             # Use the confirmed overlay's cursor and consumed resources, never the older NEXT pool.
             pool = fight.dice(self.world)
@@ -153,6 +128,8 @@ class Context:
             window = ((self.world.get("_fight") or {}).get("active") or {}).get("reaction_window")
             if window:
                 self.nxt["reaction_window"] = window
+            else:
+                self.nxt.pop("reaction_window", None)
         from . import inventory
         loadout = inventory.view(self.world)
         if loadout is not None:
@@ -178,17 +155,17 @@ class Context:
             if ident in self.episode.local:
                 self.primary[ident] = self.episode.local[ident]
                 continue
+            row = self.episode.record(ident)
+            if row:
+                self.primary[ident] = row
+                continue
             path = self.state / "archive/turns" / ident.split(".")[0] / (ident + ".md")
             if path.is_file():
                 raw = path.read_text(encoding="utf-8")
                 _require(raw.startswith(f"# Ход \x60{ident}\x60\n"), "Archive ID mismatch")
                 self.primary[ident] = raw
-            else:
-                row = self.episode.record(ident)
-                if row:
-                    self.primary[ident] = row
-                elif required:
-                    raise ValueError("Primary source unavailable")
+            elif required:
+                raise ValueError("Primary source unavailable")
 
     def lookup(self, request):
         _require(isinstance(request, dict) and set(request) <= {"turns", "cards", "truth", "query", "state"},
@@ -222,9 +199,8 @@ class Context:
 
     def payload(self, player):
         nxt, world = self.nxt, self.world
-        rules, routes = _rules(world, nxt, player)
-        actors = list(nxt.get("present") or (world.get("scene") or {}).get("present") or [])
-        private = {}
+        # A projected turn can have changed the roster since the last NEXT.
+        actors = list((world.get("scene") or {}).get("present", nxt.get("present") or {}))
         sources = list((nxt.get("source_routes") or {}).get("turns", {}))
         sources.extend(ID.findall(_json(nxt.get("scene_facts"))))
         for actor in actors:
@@ -233,8 +209,6 @@ class Context:
             card = _remember(self.state, key)
             if card:
                 self.cards[key] = _active_card(card)
-            private[actor] = {k: world[k][actor] for k in ("_hides", "_psyche", "_npc_knowledge")
-                              if actor in world.get(k, {})}
             person = (nxt.get("present") or {}).get(actor, {})
             for key in ("current_facts", "state_snapshot"):
                 sources.extend(ID.findall(_json(person.get(key))))
@@ -242,31 +216,10 @@ class Context:
         self.add_sources(list(dict.fromkeys(i for i in sources if ID.fullmatch(i))), required=False)
         query = " ".join([player] + [v.get("name", "") for v in (nxt.get("present") or {}).values()])
         recall = self.recall(query)
-        offscreen = world.get("offscreen") or {}
-        active = _arbiter_rules(nxt)
+        active = {k: nxt[k] for k in ("cursor", "place", "lag", "ages", "canon", "scene_facts", "due")
+                  if k in nxt}
         match = self.canon_for(player)
         if match:
             old = (active.get("canon") or {}).get("items", [])
             active["canon"] = {**match, "items": list(dict.fromkeys(old + match["items"]))}
-        if nxt.get("lag_status"):
-            # Never borrow the stale, pre-overlay NEXT roster or retired fight.
-            active["confirmed_cast"] = {a: world.get("cast", {}).get(a) for a in actors}
-            active["confirmed_fight"] = (world.get("_fight") or {}).get("active")
-            active["confirmed_scene"] = world.get("scene")
-        story = {key: value for key, value in self.story.items() if key != "dramaturgy"}
-        # Future outline stays available to an unresolved chapter, not every exchange.
-        if self.plan:
-            story.pop("outline", None)
-        truth = offscreen.get("truth") or {}
-        focus = set(routes) & {"knowledge", "investigation", "lore"}
-        truth_keys = list(truth) if focus else []
-        agendas = [{"npc": key, "plan": name, **{k: row[k] for k in will.AGENDA_FIELDS if k in row}}
-                   for key, name, row, _ in will.agendas(world)]
-        return {"player": player, "next": active, "rules": rules, "routes": routes,
-                "story": story, "chapter": json.loads(self.plan["content"]) if self.plan else None,
-                "world": {k: world.get(k) for k in ("_plot", "threads", "injuries", "shiki")},
-                "clocks": offscreen.get("clocks"), "agendas": agendas, "truth_keys": truth_keys,
-                "actors": private, "cards": self.cards, "primary": self.primary,
-                "episode": self.episode.recent, "recall": recall,
-                "brief_at_base": {k: self.brief.get(k) for k in ("agendas", "plot", "world", "continuity")}
-                if not nxt.get("lag_status") else None}
+        return {"next": active, "cards": self.cards, "recall": recall}
