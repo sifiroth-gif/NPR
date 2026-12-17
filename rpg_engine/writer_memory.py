@@ -165,6 +165,17 @@ class WriterMemory:
                 result[ident] = record
             else:
                 missing.append(ident)
+        historical_ids = []
+        if actors and query and os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0":
+            from .associative_memory import request_scope
+            date = request_scope(query)[1]
+            if date:
+                from . import temporal_memory
+                historical_ids = temporal_memory.historical_sources(self, actors[:6], date, existing=result)
+                for ident in historical_ids:
+                    record = self.scene(ident)
+                    if record:
+                        result[ident] = record
         terms = _tokens(query)
         if terms:
             ceiling = hot.turn_number(self.ctx.nxt["cursor"])
@@ -207,6 +218,9 @@ class WriterMemory:
                     result[ident] = record
             # Preserve primary sources only. Navigation metadata is not evidence.
             navigation = {ident: reasons[ident] for ident in result if ident in reasons}
+            for ident in historical_ids:
+                if ident in result:
+                    navigation[ident] = ["historical_validity_evidence"]
         else:
             navigation = {}
         cards = {actor: self.card(actor, query) for actor in dict.fromkeys(actors[:6])}
@@ -219,4 +233,6 @@ class WriterMemory:
                 from . import temporal_memory
                 response["temporal"] = temporal_memory.view(self, actors[:6], query, at=request_scope(query)[1],
                                                             allowed=set(result))
+                if request_scope(query)[1]:
+                    response["rule"] += " Карточки отражают настоящее; исторический ответ относится к temporal.as_of. Не переносить текущие сведения в прошлое."
         return response

@@ -186,6 +186,35 @@ def active_at(fact, at=None):
                         or (fact.get("valid_until") and fact["valid_until"] <= at)))
 
 
+def historical_status(fact, at, successor=None):
+    """Retrospective world validity, not what an actor knew at the time.
+
+    The caller must verify primary sources, including a successor if used.
+    Never turn an undated supersession or correction into an invented event.
+    The live active_at/current_view contract remains unchanged.
+    """
+    if not at:
+        return "superseded" if fact.get("superseded_by") else "within_recorded_window"
+    start, end = fact.get("valid_from"), fact.get("valid_until")
+    if fact.get("superseded_by"):
+        if (not successor or successor.get("id") != fact["superseded_by"] or
+                successor.get("field") != fact.get("field") or
+                fact.get("id") not in successor.get("supersedes", []) or
+                successor.get("authority") not in ("played", "played_source")):
+            return "superseded"
+        # An explicit effective date of a played replacement can close an
+        # older window. Recording time is not an effective date.
+        replacement = successor.get("valid_from")
+        if not replacement:
+            return "superseded"
+        end = min(end, replacement) if end else replacement
+    if start and at < start or end and at >= end:
+        return "outside_recorded_window"
+    if not start or (end and end <= start):
+        return "unknown_window"
+    return "within_recorded_window"
+
+
 def current_view(ledger, actors, at=None):
     """Public, active source-backed facts for the ordinary NEXT read.
     No secret facts, superseded values, expired windows or lexical candidates.
