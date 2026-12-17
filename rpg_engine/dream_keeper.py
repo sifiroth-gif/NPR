@@ -44,6 +44,7 @@ def build(state, session, *, author_core=None):
     ceiling = (int(session), 10**9)
     grouped, unresolved = defaultdict(list), []
     total = 0
+    withdrawn = agent_memory.superseded()
     for path in sorted((state / agent_memory.DIRECTORY).glob("s[0-9][0-9][0-9].jsonl")):
         for raw in path.read_text(encoding="utf-8").splitlines():
             if not raw.strip():
@@ -55,6 +56,10 @@ def build(state, session, *, author_core=None):
             for index, fact in enumerate(layer.get("facts") or []):
                 total += 1
                 try:
+                    if agent_memory.excluded(layer, fact, withdrawn):
+                        unresolved.append({"turn": ident, "index": index,
+                                           "reason": "corrected_reading"})
+                        continue
                     valid = agent_memory.validate_rows([fact], layer["hashes"])[0]
                     refs = valid["sources"]
                     invalid = [ref for ref in refs if not hashes.get(ref) or hashes[ref] != layer["hashes"].get(ref)
@@ -80,6 +85,10 @@ def build(state, session, *, author_core=None):
             refs = [ref for ref in dict.fromkeys(ID.findall(line)) if hot.turn_number(ref) <= ceiling]
             if refs:
                 corrections.append({"source": "retraction_ledger", "turns": refs, "text": line})
+    for item in agent_memory.rulings():
+        if hot.turn_number(item.get("effective_from", item["source_turns"][-1])) <= ceiling:
+            corrections.append({"source": "PLAYER_CORRECTIONS.json",
+                                "turns": item["source_turns"], "text": item["correction"]})
     if author_core:
         for line in Path(author_core).read_text(encoding="utf-8").splitlines():
             if "поправк" not in line.lower():

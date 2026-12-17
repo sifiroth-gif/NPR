@@ -801,6 +801,12 @@ def collect_turns(state_dir, hot):
     def take(raw, origin, legacy=False):
         if not legacy and history_access.is_retracted(raw, retracted):
             return
+        if not legacy and isinstance(raw, dict) and raw.get("id") in retracted:
+            prose = raw.get("gm")
+            if isinstance(prose, str) and hashlib.sha256(prose.encode()).hexdigest() in retracted[raw["id"]]:
+                errors.append(f"{origin}: {raw['id']} has scene SHA instead of TURN digest "
+                              f"{history_access.turn_digest(raw)} in RETRACTED_TURNS.json")
+                return
         key = None
         try:
             turn = _normalize_recorded_turn(turn_from_legacy(raw) if legacy else raw)
@@ -861,9 +867,13 @@ def _append_log(state_dir, session, turns):
             if raw.strip():
                 row = json.loads(raw)
                 rows[row["id"]] = row
+    withdrawn = history_access.retracted_versions(state_dir)
     for turn in turns:
-        rows[turn["id"]] = {k: turn[k] for k in ("id", "at", "place", "player", "gm", "line", "kind", "roll")
-                            if k in turn}
+        row = history_access.journal_row(turn)
+        # Disambiguate an accepted version with identical prose but changed mechanics.
+        if turn["id"] in withdrawn:
+            row["source_turn_sha256"] = history_access.turn_digest(turn)
+        rows[turn["id"]] = row
     ordered = sorted(rows.values(), key=lambda row: turn_number(row["id"]))
     path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in ordered),
                     encoding="utf-8")

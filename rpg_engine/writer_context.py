@@ -95,5 +95,7 @@ def pack(data):
                 if value or key in ("player", "present", "units"):
                     scene[key] = value
         scene["player_actor"] = "shiki"
-        live["current_scene"] = scene
+        # Put the decision before variable historical material. Tools may
+        # subsequently append evidence, without displacing the current task.
+        live = {"current_scene": scene, **live}
     return {"literary_reference": reference, **live}

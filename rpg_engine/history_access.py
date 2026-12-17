@@ -24,12 +24,48 @@ def retracted_versions(state_dir):
     path = Path(state_dir) / "recovery/RETRACTED_TURNS.json"
     if not path.is_file():
         return {}
-    return json.loads(path.read_text(encoding="utf-8"))["versions"]
+    ledger = json.loads(path.read_text(encoding="utf-8"))
+    versions = ledger["versions"]
+    for ident, values in ledger.get("journal_versions", {}).items():
+        versions.setdefault(ident, []).extend(values)
+    return versions
+
+
+def journal_row(turn):
+    return {k: turn[k] for k in ("id", "at", "place", "player", "gm", "line", "kind", "roll")
+            if k in turn}
+
+
+def retraction_ledger(state, commit, ident):
+    """Build a proposal from an immutable submission. Never change the game."""
+    import subprocess
+    if not re.fullmatch(r"[a-f0-9]{40}", commit) or not PLAYED.fullmatch(ident):
+        raise ValueError("Expected a complete commit SHA and turn ID")
+    turn = json.loads(subprocess.check_output(
+        ["git", "-C", str(state), "show", commit + ":recovery/TURN.json"]))
+    if turn.get("id") != ident or not isinstance(turn.get("gm"), str) or "d" not in turn:
+        raise ValueError("Commit does not contain the requested TURN")
+    path = Path(state) / "recovery/RETRACTED_TURNS.json"
+    ledger = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    prose_hash = hashlib.sha256(turn["gm"].encode("utf-8")).hexdigest()
+    for section, row in (("versions", turn), ("journal_versions", journal_row(turn))):
+        values = ledger.setdefault(section, {}).setdefault(ident, [])
+        # Repair only a demonstrable scene-hash mixup for this exact revision.
+        if section == "versions" and prose_hash in values:
+            values.remove(prose_hash)
+        digest = turn_digest(row)
+        if digest not in values:
+            values.append(digest)
+    return ledger
 
 
 def is_retracted(turn, versions):
     digests = versions.get(turn.get("id")) if isinstance(turn, dict) else None
-    return bool(digests) and turn_digest(turn) in digests
+    if not digests:
+        return False
+    if "d" not in turn and "source_turn_sha256" in turn:
+        return turn["source_turn_sha256"] in digests
+    return turn_digest(turn) in digests
 
 
 def _ordinal(value):
@@ -121,3 +157,13 @@ def own_speech(text, actor, turn, names, rules, scope=None):
     from . import acquaint
     return [said for label, said in acquaint.lines(text)
             if said and speaker(rules, turn, label, names, scope) == actor]
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Print a proposed retraction ledger without writing state")
+    parser.add_argument("--state", required=True, type=Path)
+    parser.add_argument("--commit", required=True)
+    parser.add_argument("--turn", required=True)
+    args = parser.parse_args()
+    print(json.dumps(retraction_ledger(args.state, args.commit, args.turn), ensure_ascii=False, indent=2))

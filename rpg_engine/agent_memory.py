@@ -13,6 +13,23 @@ STATES = set(MEMORY_STATES)
 FIELDS = {"kind", "status", "text", "actors", "holder", "sources"}
 
 
+def rulings():
+    path = Path(__file__).resolve().parents[1] / "campaigns/shiki/continuity/PLAYER_CORRECTIONS.json"
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def superseded():
+    return {(r["turn"], r["scene_sha256"], r["fact_sha256"])
+            for item in rulings() for r in item.get("supersedes", [])}
+
+
+def excluded(layer, fact, rulings):
+    """Match only the disavowed reading of this exact primary revision."""
+    from .history_access import turn_digest
+    ident = layer.get("turn")
+    return (ident, layer.get("hashes", {}).get(ident), turn_digest(fact)) in rulings
+
+
 def reviewed(rows, decisions):
     """The technical reviewer can discard or clarify a candidate, keeping its provenance."""
     require(isinstance(decisions, list), "Invalid memory review")
@@ -106,7 +123,7 @@ def verify(turn):
 def record(state, session, turns):
     """Replace a projection by its turn ID, including amendments; never touch verbatim sources."""
     path = Path(state) / DIRECTORY / f"s{session:03}.jsonl"
-    changes = {turn["id"]: turn for turn in turns if turn.get("agent_memory") is not None or turn.get("amend")}
+    changes = {turn["id"]: turn for turn in turns}
     if not changes:
         return
     existing = {}
@@ -137,13 +154,17 @@ def candidates(state, actors, source_ids, local, *, cursor, limit=24):
         for line in path.read_text(encoding="utf-8").splitlines():
             if line:
                 row = json.loads(line)
-                records.setdefault(row["turn"], row)
+                if row["turn"] not in local:
+                    records.setdefault(row["turn"], row)
     relevant = []
+    withdrawn = superseded()
     for key in sorted(records, key=turn_number, reverse=True):
         if turn_number(key) > ceiling:
             continue
         row = records[key]
         for fact in row["facts"]:
+            if excluded(row, fact, withdrawn):
+                continue
             if fact["kind"] == "contradiction" and len(set(fact["sources"])) < 2:
                 continue
             if set(fact["sources"]) & source_ids or (set(fact["actors"]) - {"shiki"}) & actors or (

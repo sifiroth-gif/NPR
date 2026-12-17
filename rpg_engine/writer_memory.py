@@ -32,12 +32,11 @@ def _tokens(text):
 
 def corrections(cursor, actors, query, sources):
     """Late player rulings are historical data, scoped to the source or subject."""
-    path = ROOT / "campaigns/shiki/continuity/PLAYER_CORRECTIONS.json"
     names = {actor.removeprefix("npc/") for actor in actors}
     text = query.casefold()
     ids = set(sources) | set(ID.findall(query))
-    return [item["correction"] for item in json.loads(path.read_text(encoding="utf-8"))
-            if hot.turn_number(item["source_turns"][0]) <= hot.turn_number(cursor)
+    return [item["correction"] for item in agent_memory.rulings()
+            if hot.turn_number(item.get("effective_from", item["source_turns"][-1])) <= hot.turn_number(cursor)
             and (ids.intersection(item["source_turns"]) or names.intersection(item["actors"])
                  or any(topic in text for topic in item["topics"]))]
 

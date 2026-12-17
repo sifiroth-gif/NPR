@@ -360,7 +360,7 @@ class Turn:
         answer["decision"] = decision
         state_body = self.ctx.episode.body
         answer["visible"] = {
-            "setting": setting, "shiki": " ".join(state_body.values()) or "Состояние продолжается.",
+            "setting": setting, "shiki": " ".join(v for k, v in state_body.items() if k != "positions") or "Состояние продолжается.",
             "senses": "Обстановка доступна восприятию Шики.", "people": [], "history": [],
             "boundary": "Ближайшая естественная граница сцены.",
         } | {key: value for key, value in raw_visible.items() if value}
@@ -396,6 +396,7 @@ class Turn:
         if opening:
             visible["reaction"] = {key: public_text(opening[key]) for key in ("perception", "position", "window")}
             visible["reaction"]["threats"] = [public_text(row["threat"]) for row in opening["attacks"]]
+            visible["reaction"]["status"] = "Окно открыто. Остановись до ответа Шики и исхода атаки."
         if (d.get("fight") or {}).get("reaction", {}).get("resolve"):
             previous = nxt["reaction_window"]
             visible["responding_to"] = {
@@ -403,12 +404,18 @@ class Turn:
                 "perception": public_text(previous["perception"]),
                 "threats": [public_text(a["threat"]) for a in previous["attacks"]]}
         from . import bands
-        results = [{"actor": roll["by"], "result": bands.CATEGORIES[roll["cat"]]}
+        results = [{"actor": roll["by"], "result": bands.CATEGORIES[roll["cat"]],
+                    "effect": bands.MEANING[roll["cat"]]}
                    for roll in (d.get("fight") or {}).get("rolls", [])
                    if roll.get("kind") != "world" and roll.get("by") in ("shiki", *d["scene"]["present"])
                    and roll.get("cat") in bands.CATEGORIES]
         if results:
             visible["combat_results"] = results
+        # Only the treatment itself, for a patient in view. No private diagnosis.
+        if d.get("heal"):
+            visible["treatment"] = [{"patient": step["who"], "site": public_text(step["where"])}
+                                    for step in d["heal"] if isinstance(step, dict) and step.get("where")
+                                    and step.get("who") in ("shiki", *d["scene"]["present"])]
         self.outcome, self.locked = answer, locked
         return visible
 
@@ -420,7 +427,7 @@ class Turn:
             scene = self.ctx.world.get("scene") or {}
             packet = self.ctx.episode.visible({
                 "setting": scene.get("situation") or turn["place"],
-                "shiki": " ".join(self.ctx.episode.body.values()) or "Состояние продолжается.",
+                "shiki": " ".join(v for k, v in self.ctx.episode.body.items() if k != "positions") or "Состояние продолжается.",
                 "senses": "Используй то, что доступно Шики на месте.",
                 "people": [], "boundary": "Ближайшая естественная граница сцены.", "history": [],
             }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
@@ -457,8 +464,19 @@ class Turn:
             packet["positions"] = public_text(positions)
             packet.get("continuity", {}).pop("positions", None)
         if turn["place"] != self.ctx.world["cursor"].get("place"):
-            packet["prior_location"] = self.ctx.world["cursor"].get("place")
             packet.get("continuity", {}).pop("positions", None)
+            # Unrelated prose (including dialogue and old positions) otherwise
+            # competes with the current action. Keep IDs and exact on-demand
+            # access. Preserve continuity if any participant or citation overlaps.
+            previous = set((self.ctx.world.get("scene") or {}).get("present", [])) - {"shiki"}
+            if not previous.intersection(actors) and "decision" in self.outcome:
+                cited = {ident for ref in self.outcome["visible"].get("history", [])
+                         if isinstance(ref, str) for ident in ID.findall(ref)}
+                cited.update(i for p in packet.get("people", []) for i in p.get("sources", []))
+                packet["episode"] = {i: gm for i, gm in packet.get("episode", {}).items() if i in cited}
+                context["prior_episode_ids"] = [row["turn"] for row in context.pop("recent_episode_index", [])]
+                for person in context.get("family", {}).values():
+                    person.pop("state", None)
             if "decision" not in self.outcome:
                 packet["setting"] = turn["place"]
         heading = packet["time"]

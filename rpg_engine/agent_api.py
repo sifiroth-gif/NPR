@@ -218,7 +218,7 @@ def object_response(raw):
 
 
 class Models:
-    def __init__(self, emit=None, *, opener=None, timeout=40, call_limits=None):
+    def __init__(self, emit=None, *, opener=None, timeout=None, call_limits=None):
         self.emit = emit
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
@@ -254,9 +254,12 @@ class Models:
                 {"role": "system", "content": prompt},
                 {"role": "user", "content": dumps(data)},
             ],
-            "max_tokens": 9500 if deliberate else 3200,
             "stream": False,
         }
+        # Leave prose length to the writer/provider. The old 3200-token
+        # envelope truncated complete actions followed by their projections.
+        if stage != "write":
+            body["max_tokens"] = 9500 if deliberate else 3200
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
@@ -410,7 +413,7 @@ class Models:
         started = time.monotonic()
         usage, ok = {}, False
         try:
-            with self.opener.open(request, timeout=self.timeout) as response:
+            with self.opener.open(request, timeout=self.timeout or (120 if role == "writer" else 40)) as response:
                 raw = response.read(MAX_REPLY + 1)
             require(len(raw) <= MAX_REPLY, "oversize reply")
             result = object_response(raw)

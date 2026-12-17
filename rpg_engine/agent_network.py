@@ -43,7 +43,8 @@ class Network:
                                 for actor, card in context["cards"].items()}
         payload = {"question": query, "from": sender, "cursor": self.ctx.nxt["cursor"],
                    "sources": context["sources"], "cards": context["cards"],
-                   "missing_turns": context["missing_turns"]}
+                   "missing_turns": context["missing_turns"],
+                   "player_corrections": context.get("relevant_player_corrections", [])}
         try:
             answer = self.models.call(target, "advise", ADVICE_PROMPT, payload)
         except (ProviderUnavailable, ValueError, TypeError, KeyError):

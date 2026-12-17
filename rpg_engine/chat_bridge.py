@@ -456,7 +456,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     total_start = monotonic()
     nonce, op = request["nonce"], request["op"]
     prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
+    digest = sha_text(json.dumps(request, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     if prior.get("nonce") == nonce and "status" in prior:
+        require(prior.get("request_sha256", digest) == digest, "Nonce reused for a different request")
         _fold_output(prior["status"] == "saved")
         return prior
     body = dict(request["payload"])
@@ -466,7 +468,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     # Keep a recoverable draft available even if a different request is sent
     # accidentally. It may be explicitly rejected, but never silently erased.
     if pending and (op not in ("resume", "discard_draft") or body != {"reply_to": prior["nonce"]}):
-        blocked = {**prior, "nonce": nonce, "blocked_by": prior["nonce"]}
+        blocked = {**prior, "nonce": nonce, "request_sha256": digest, "blocked_by": prior["nonce"]}
         recovery = _read(chat / RECOVERY)
         require(recovery["nonce"] == prior.get("recovery_nonce", prior["nonce"]), "Missing recovery record")
         blocked["recovery_nonce"] = recovery["nonce"]
@@ -567,7 +569,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
-    envelope = {"nonce": nonce, "roles": ROLES, **result}
+    envelope = {"nonce": nonce, "roles": ROLES, **result, "request_sha256": digest}
     saved_files[RESULT] = envelope
     started = monotonic()
     _send(chat, ref, raw, saved_files)
