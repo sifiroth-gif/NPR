@@ -246,6 +246,22 @@ def _roll(key, plan, due):
     return int(digest[:8], 16) % 100 + 1
 
 
+def resolve_plan(hot, key, name, plan):
+    """Pure preview shared by scheduling and the authoritative world transition."""
+    roll = None
+    if plan.get("canon"):
+        status = "fulfilled"
+    elif "causal" in plan:
+        resolved = causal_plan.resolve(hot, key, plan)
+        if resolved is None:
+            return None
+        return resolved["status"], resolved["outcome"][:240], None
+    else:
+        roll = _roll(key, name, plan.get("due"))
+        status = "fulfilled" if roll <= ROLL_FULL else "partial" if roll <= ROLL_PARTIAL else "failed"
+    return status, npc_memory.default_outcome(dict(plan, status=status))[:240], roll
+
+
 def advance(hot, always_present=()):
     """Просроченный план отсутствующего NPC исполняется сам: мир не ждёт ведущего.
 
@@ -263,26 +279,17 @@ def advance(hot, always_present=()):
     for key, name, plan, due in agendas(hot):
         if not due or key in present or due + timedelta(hours=GRACE_HOURS) > now:
             continue
-        resolved = None
-        if plan.get("canon"):   # каноническое событие: к сроку случается, если его не изменили в игре
-            roll, status = None, "fulfilled"
-        elif "causal" in plan:
-            resolved = causal_plan.resolve(hot, key, plan)
-            if resolved is None:
-                # Missing evidence leaves the plan open; never invent an outcome.
-                continue
-            roll, status = None, resolved["status"]
-        else:
-            roll = _roll(key, name, plan.get("due"))
-            status = "fulfilled" if roll <= ROLL_FULL else "partial" if roll <= ROLL_PARTIAL else "failed"
-        entry = dict(plan, status=status)
-        entry["outcome"] = (resolved["outcome"] if resolved else npc_memory.default_outcome(entry))[:240]
+        result = resolve_plan(hot, key, name, plan)
+        if result is None:
+            continue
+        status, outcome, roll = result
+        entry = dict(plan, status=status, outcome=outcome)
         profile = hot["_psyche"][key]
         profile["intent"].pop(name, None)
         done = profile.setdefault("intent_done", [])
         # Causal conditions are checked at the current snapshot, not at an
         # unobserved historical deadline. Never backdate a newly known outcome.
-        event_at = now.isoformat() if resolved else plan.get("due")
+        event_at = now.isoformat() if "causal" in plan and not plan.get("canon") else plan.get("due")
         done.append({"key": name, **entry, "at": event_at, "by": "world", "roll": roll,
                      "turn": (hot.get("cursor") or {}).get("id")})
         del done[:-npc_memory.LOG_KEEP]

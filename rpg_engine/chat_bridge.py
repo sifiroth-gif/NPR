@@ -129,7 +129,7 @@ def _context(state, directory, pins, *, local_only=False):
 def _state_fingerprint(state):
     # Exclude projections that the normal fold can update while the author writes.
     paths = ["recovery/NARRATIVE.json", "recovery/GATE_POLICY.json", "campaigns/shiki/plans",
-             "memory/_curated", "recovery/ENTITY_SEED_GM_ONLY.json"]
+             "memory/_curated", "recovery/ENTITY_SEED_GM_ONLY.json", "recovery/RETRACTED_TURNS.json"]
     index = gitio.git(state, "ls-tree", "HEAD", "--", *paths)
     # untracked fixture edits must not be used by production.
     return hashlib.sha256(index).hexdigest()
@@ -160,8 +160,13 @@ def _apply_rehearsal(state, signed, seal, emit):
 
 
 def _capsule(flow, pins, fingerprint, rehearsal, replay=None):
+    # Sources already include the selected primaries. Keep only the horizon
+    # and source IDs, not another copy of the archive, instructions and plans.
+    data = {"source_ids": list(flow.data.get("sources", {}))}
+    if "planned_until" in flow.data:
+        data["planned_until"] = flow.data["planned_until"]
     return {"roles": ROLES, "player": flow.player, "new_chat": flow.new_chat, "prepared": flow.outcome,
-            "data": flow.data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
+            "local_only": True, "data": data, "sources": flow.sources, "memory": flow.memory, "locked": flow.locked,
             "revised": flow.revised, "basis": flow.ctx.nxt["turn_file"], "fingerprint": fingerprint,
             "pins": pins, "rehearsal": rehearsal, "replay": replay}
 
@@ -173,6 +178,8 @@ def _restore(state, pins_dir, capsule, models, emit):
     flow = Turn(ctx, models, capsule["player"], new_chat=capsule["new_chat"], emit=emit)
     for name in ("data", "sources", "memory", "locked", "revised"):
         setattr(flow, name, capsule[name])
+    if "source_ids" in flow.data:
+        flow.data = {**flow.data, "sources": {i: flow.sources[i] for i in flow.data["source_ids"]}}
     flow.outcome = capsule["prepared"]
     return flow
 
@@ -182,7 +189,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     models = models or Models(emit)
     rehearsal = not live
     if op == "prepare":
-        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until"}, "Invalid prepare request")
+        require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until", "recall"}, "Invalid prepare request")
         player = payload["player"]
         _player_input(player)
         pins = payload.get("pins", {})
@@ -191,9 +198,12 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         if replay := payload.get("replay"):
             require(rehearsal, "Isolated replay is not a live action")
             _apply_rehearsal(state, replay, capsule_key, emit)
-        ctx = _context(state, pins_dir, pins)
+        from time import monotonic
+        tick = monotonic()
+        ctx = _context(state, pins_dir, pins, local_only=True)
+        emit({"stage": "prepare_context", "seconds": round(monotonic() - tick, 3)})
         flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
-        packet = flow.prepare(until=payload.get("until"))
+        packet = flow.prepare(until=payload.get("until"), recall=payload.get("recall", "keeper"))
         prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
@@ -213,7 +223,10 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     if capsule.get("replay"):
         require(rehearsal, "Isolated replay is not a live action")
         prior_rehearsal = _apply_rehearsal(state, capsule["replay"], capsule_key, emit)
+    from time import monotonic
+    tick = monotonic()
     flow = _restore(state, pins_dir, capsule, models, emit)
+    emit({"stage": "restore_context", "seconds": round(monotonic() - tick, 3)})
     if op == "revise":
         require(set(payload) == {"capsule", "correction"}, "Revise expects GPT's corrected arbitration")
         packet = flow.revise(payload["correction"])
@@ -221,7 +234,10 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         return {"status": "prepared", "packet": {**packet, "roles": ROLES},
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
     arbiter = payload.get("arbitration", flow.outcome)
-    accepted = flow.write(flow.arbitrate(arbiter), peer_answer=payload.get("peer_answer", ""))
+    tick = monotonic()
+    visible = flow.arbitrate(arbiter)
+    emit({"stage": "arbitration", "seconds": round(monotonic() - tick, 3)})
+    accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
@@ -334,7 +350,6 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
     start = monotonic()
     capsule = _capsule(flow, pins, _state_fingerprint(state), False)
-    capsule["local_only"] = True
     emit({"stage": "play_capsule", "seconds": round(monotonic() - start, 3)})
     return _publish_or_keep_draft(state, pins_dir, capsule, accepted, flow.models, emit)
 
@@ -441,7 +456,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     total_start = monotonic()
     nonce, op = request["nonce"], request["op"]
     prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
+    digest = sha_text(json.dumps(request, ensure_ascii=False, sort_keys=True, separators=(",", ":")))
     if prior.get("nonce") == nonce and "status" in prior:
+        require(prior.get("request_sha256", digest) == digest, "Nonce reused for a different request")
         _fold_output(prior["status"] == "saved")
         return prior
     body = dict(request["payload"])
@@ -451,9 +468,11 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     # Keep a recoverable draft available even if a different request is sent
     # accidentally. It may be explicitly rejected, but never silently erased.
     if pending and (op not in ("resume", "discard_draft") or body != {"reply_to": prior["nonce"]}):
-        blocked = {**prior, "nonce": nonce, "blocked_by": prior["nonce"]}
+        blocked = {**prior, "nonce": nonce, "request_sha256": digest, "blocked_by": prior["nonce"]}
         recovery = _read(chat / RECOVERY)
         require(recovery["nonce"] == prior.get("recovery_nonce", prior["nonce"]), "Missing recovery record")
+        if "gm" in blocked:
+            blocked["scene_sha256"] = sha_text(blocked.pop("gm"))
         blocked["recovery_nonce"] = recovery["nonce"]
         _send(chat, ref, raw, {RESULT: blocked})
         return blocked
@@ -470,7 +489,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                 original = prior.get("recovery_nonce", prior["nonce"])
                 require(recovery["nonce"] == original, "Recovery request mismatch")
                 checkpoint = _decrypt(seal, recovery["sealed"], "publication draft:" + original)
-                require(checkpoint["accepted"]["gm"] == prior["gm"], "Recovery scene mismatch")
+                prose = checkpoint["accepted"]["gm"]
+                require((sha_text(prose) == prior["scene_sha256"] if "scene_sha256" in prior
+                         else prose == prior.get("gm")), "Recovery scene mismatch")
                 if op == "discard_draft":
                     # Never label a confirmed turn as discarded. A lost
                     # acknowledgement may have left a draft response.
@@ -504,7 +525,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
             else:
                 if op == "prepare":
                     from .overlay import blob_sha
-                    require(set(body) <= {"player", "new_chat", "basis", "until"}, "Invalid prepare request")
+                    require(set(body) <= {"player", "new_chat", "basis", "until", "recall"}, "Invalid prepare request")
                     if body.pop("basis", None) != blob_sha(gitio._turn(state, "HEAD")):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
@@ -527,17 +548,23 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         # Seal the admitted delta and exact source snapshot, never expose
         # author-only material on the public transport branch. This is not a
         # game-state write. A subsequent resume performs CAS only.
-        result = {"status": "draft", "gm": draft.gm, "saved": False,
+        result = {"status": "draft", "scene_sha256": sha_text(draft.gm), "saved": False,
                   "reason": draft.phase, "recoverable": True}
         try:
             saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
                 seal, {"capsule": draft.capsule, "accepted": draft.accepted},
                 "publication draft:" + nonce)}
         except (ValueError, TypeError, OSError):
+            saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
+                seal, {"gm": draft.gm}, "unadmitted draft:" + nonce)}
             result["recoverable"] = False
         emit({"stage": "publication_draft", "recoverable": result["recoverable"]})
     except DraftAvailable as draft:
-        result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
+        # No confirmed transition exists. Preserve prose for diagnosis only.
+        saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
+            seal, {"gm": draft.gm}, "unadmitted draft:" + nonce)}
+        result = {"status": "draft", "scene_sha256": sha_text(draft.gm), "saved": False,
+                  "recoverable": False, "reason": draft.phase}
     except NeedsArbitration as required:
         result = {"status": "needs_prepare", "reason": "The scene requires the normal mechanical preparation."}
         if required.dispatch is not None:
@@ -552,7 +579,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
-    envelope = {"nonce": nonce, "roles": ROLES, **result}
+    envelope = {"nonce": nonce, "roles": ROLES, **result, "request_sha256": digest}
     saved_files[RESULT] = envelope
     started = monotonic()
     _send(chat, ref, raw, saved_files)

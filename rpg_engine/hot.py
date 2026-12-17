@@ -801,6 +801,12 @@ def collect_turns(state_dir, hot):
     def take(raw, origin, legacy=False):
         if not legacy and history_access.is_retracted(raw, retracted):
             return
+        if not legacy and isinstance(raw, dict) and raw.get("id") in retracted:
+            prose = raw.get("gm")
+            if isinstance(prose, str) and hashlib.sha256(prose.encode()).hexdigest() in retracted[raw["id"]]:
+                errors.append(f"{origin}: {raw['id']} has scene SHA instead of TURN digest "
+                              f"{history_access.turn_digest(raw)} in RETRACTED_TURNS.json")
+                return
         key = None
         try:
             turn = _normalize_recorded_turn(turn_from_legacy(raw) if legacy else raw)
@@ -852,7 +858,7 @@ def _dump_hot(data):
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
-def _append_log(state_dir, session, turns):
+def _append_log(state_dir, session, turns, *, submitted=None):
     path = Path(state_dir) / f"archive/session-{session:03}-turns.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
     rows = {}
@@ -861,9 +867,13 @@ def _append_log(state_dir, session, turns):
             if raw.strip():
                 row = json.loads(raw)
                 rows[row["id"]] = row
+    withdrawn = history_access.retracted_versions(state_dir)
     for turn in turns:
-        rows[turn["id"]] = {k: turn[k] for k in ("id", "at", "place", "player", "gm", "line", "kind", "roll")
-                            if k in turn}
+        row = history_access.journal_row(turn)
+        # Disambiguate an accepted version with identical prose but changed mechanics.
+        if turn["id"] in withdrawn:
+            row["source_turn_sha256"] = (submitted or {}).get(turn["id"]) or history_access.turn_digest(turn)
+        rows[turn["id"]] = row
     ordered = sorted(rows.values(), key=lambda row: turn_number(row["id"]))
     path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in ordered),
                     encoding="utf-8")
@@ -1426,6 +1436,7 @@ def fold(state_dir):
     mark("setup")
     visited = None
     applied = []
+    submitted = {}
     amended = []
     archived = None
     for turn in turns:
@@ -1499,6 +1510,7 @@ def fold(state_dir):
                         hot.setdefault("_hides", {})[key] = card["hides"]
             if apply_turn(hot, turn, narrative_entry=narrative_entry):
                 hot.setdefault("fold", {})["turn_digest"] = fingerprint
+                submitted[turn["id"]] = fingerprint
                 applied.append(turn)
                 if amendment:
                     amended.append(turn["id"])
@@ -1559,7 +1571,7 @@ def fold(state_dir):
     for turn in applied:
         by_session.setdefault(turn_number(turn["id"])[0], []).append(turn)
     for session, batch in by_session.items():
-        _append_log(state_dir, session, batch)
+        _append_log(state_dir, session, batch, submitted=submitted)
         from . import agent_memory
         agent_memory.record(state_dir, session, batch)
     from . import wiki

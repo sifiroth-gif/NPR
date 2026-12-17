@@ -38,6 +38,11 @@ class AssociativeTests(unittest.TestCase):
             row("s30.text.001","Рику парус балласт",kind="ooc")])
         self.lex = {"s10.text.001":2,"s20.text.001":2,"s47.text.037":3,"s47.text.038":9,"s30.text.001":9}
 
+    def test_instruction_about_single_change_is_not_a_request_for_history(self):
+        self.assertIsNone(am.WIDE.search("Я не хочу, чтобы ты менял сразу всё."))
+        for query in ("Как менялся план?", "Когда ты менял парус?", "история лодки"):
+            self.assertIsNotNone(am.WIDE.search(query))
+
     def test_candidate_union_and_cursor(self):
         with patch.object(am,"_advanced",return_value=({},{"s10.text.002":.9})):
             ordered,reasons = am.ranked(self.memory,"Рику парус балласт",self.lex)

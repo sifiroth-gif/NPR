@@ -44,3 +44,33 @@ class SchedulerTests(unittest.TestCase):
         self.assertEqual(rows[0]["priority"], "interrupt_if_accessible")
         self.assertNotIn("hidden", str(rows))
         self.assertEqual(scheduler.world_cards(world, self.start, "0028-09-16T19:09:00"), [])
+
+    def test_only_absent_already_decided_plans_can_cross_grace(self):
+        from rpg_engine import will
+        base = {"due": "0028-09-16T18:10:00", "if_unopposed": "Письмо отправлено."}
+        def decision(plan, *, here=(), always=(), extra=()):
+            world = {"_psyche": {"courier": {"intent": {"send": plan}}}}
+            cards = scheduler.world_cards(world, self.start, self.end)
+            return scheduler.routine_background(world, self.start, self.end, [*cards, *extra], here, always)
+        self.assertEqual(decision(base)[0]["npc"], "courier")
+        for changed in ({"interrupt": True}, {"canon": True}, {"against_shiki": "да"},
+                        {"causal": {"review_required": True}}, {"due": self.event},
+                        {"if_unopposed": ""}):
+            self.assertIsNone(decision({**base, **changed}), changed)
+        self.assertIsNone(decision(base, here=["courier"]))
+        self.assertIsNone(decision(base, always=["courier"]))
+        self.assertIsNone(decision(base, extra=[self.card]))
+        causal = {"step": "отправить", "options": [
+            {"requires": [], "status": "fulfilled", "outcome": "Квитанция получена."}]}
+        world = {"cursor": {"id": "s47.text.001", "at": self.end},
+                 "_psyche": {"courier": {"intent": {"send": base, "copy": {**base, "next": "отправить", "causal": causal}}}}}
+        cards = scheduler.world_cards(world, self.start, self.end)
+        expected = scheduler.routine_background(world, self.start, self.end, cards, [])
+        self.assertEqual(len(expected), 2)
+        self.assertNotIn("_will", world)
+        will.advance(world)
+        scheduler.check_background(world, "s47.text.001", expected)
+        self.assertEqual(will.advance(world), [])
+        world["_will"]["happened"] *= 2
+        with self.assertRaises(ValueError):
+            scheduler.check_background(world, "s47.text.001", expected)
