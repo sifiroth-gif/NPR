@@ -19,7 +19,8 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 
 from . import player_gate, scene_host as gitio
-from .agent_api import Models, ProviderUnavailable, dumps, object_response, require, sha_text
+from .agent_api import Models, PeerQuestion, ProviderUnavailable, dumps, object_response, require, sha_text
+from .agent_network import Network
 from .isolated import Context
 from .turn_agents import ROLES, DraftAvailable, NeedsArbitration, Turn
 
@@ -201,7 +202,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     require(capsule["rehearsal"] is rehearsal, "Turn from another environment")
     require(capsule.get("roles") == ROLES, "Prepare the turn with the current role binding")
     if op == "finish":
-        require(set(payload) <= {"capsule", "arbitration"}, "Finish expects GPT's arbitration")
+        require(set(payload) <= {"capsule", "arbitration", "peer_answer"}, "Finish expects GPT's arbitration")
         submission = sha_text(dumps(payload))
         prior = json.loads(gitio._turn(state, "HEAD"))
         if (prior.get("review") or {}).get("submission") == submission:
@@ -219,7 +220,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         return {"status": "prepared", "packet": {**packet, "roles": ROLES},
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn")}
     arbiter = payload.get("arbitration", flow.outcome)
-    accepted = flow.write(flow.arbitrate(arbiter))
+    accepted = flow.write(flow.arbitrate(arbiter), peer_answer=payload.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
@@ -263,7 +264,7 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
     """One job and one fast writer call for a confirmed ordinary outcome."""
     from .overlay import blob_sha
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer"},
             "Play expects time and a visible outcome from GPT")
     player = body["player"]
     _player_input(player)
@@ -277,7 +278,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         author_context = public_text(author_context)
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
-                                 "context": author_context}))
+                                 "context": author_context, "peer_answer": body.get("peer_answer", "")}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -288,7 +289,8 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     ctx = _context(state, pins_dir, pins, local_only=True)
     flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"])
-    accepted = flow.write(outcome=outcome, author_context=author_context)
+    accepted = flow.write(outcome=outcome, author_context=author_context,
+                          peer_answer=body.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if not live:
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
@@ -319,6 +321,36 @@ def _fold_output(saved):
 
 
 
+def _question_basis(op, body):
+    return sha_text(json.dumps({"op": op, "body": body}, sort_keys=True,
+                               ensure_ascii=False, separators=(",", ":")))
+
+
+def _peer_reply(op, body, prior):
+    if "peer_answer" not in body:
+        return body
+    from .episode import public_text
+    reply = body["peer_answer"]
+    original = {k: v for k, v in body.items() if k != "peer_answer"}
+    require(op in ("play", "finish") and prior.get("status") == "consultation"
+            and prior.get("question_basis") == _question_basis(op, original)
+            and isinstance(reply, dict) and reply.get("reply_to") == prior.get("nonce"),
+            "The consultation belongs to another request")
+    return {**original, "peer_answer": public_text(reply["answer"])}
+
+
+def execute_consultation(body, state, pins_dir, pins, emit, models=None):
+    """GPT may consult either remote peer without writing a game turn."""
+    from .overlay import blob_sha
+    require(set(body) == {"basis", "target", "query", "turns", "actors"}, "Invalid consultation")
+    if body["basis"] != blob_sha(gitio._turn(state, "HEAD")):
+        raise gitio.Conflict("Consultation basis changed")
+    ctx = _context(state, pins_dir, pins, local_only=True)
+    request = {key: body[key] for key in ("target", "query", "turns", "actors")}
+    network = Network(ctx, models or Models(emit), {})
+    return {"status": "advice", "basis": body["basis"], "advice": network.ask("gpt", request)}
+
+
 def _plain_worker(chat, state, ref, raw, request, seal):
     """Readable commands and responses; the protected snapshot never leaves the worker.
 
@@ -341,13 +373,16 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     saved_files = {}
     emit = lambda event: print(dumps(event), flush=True)
     try:
-        require(op in ("play", "prepare", "revise", "finish"), "Unknown plain operation")
+        require(op in ("play", "prepare", "revise", "finish", "consult"), "Unknown plain operation")
+        body = _peer_reply(op, body, prior)
         with tempfile.TemporaryDirectory(prefix="npr-pins-") as folder:
             pins_dir = Path(folder)
             available = {}
             if (chat / PINS).is_file():
                 available = _decrypt(seal, _read(chat / PINS)["sealed"], "chapter cache")
-            if op == "play":
+            if op == "consult":
+                result = execute_consultation(body, state, pins_dir, available, emit)
+            elif op == "play":
                 result = execute_dialogue(body, state, pins_dir, available, emit)
             else:
                 if op == "prepare":
@@ -357,7 +392,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
                 else:
-                    permitted = {"prepared", "arbitration"} if op == "finish" else {"prepared", "correction"}
+                    permitted = {"prepared", "arbitration", "peer_answer"} if op == "finish" else {"prepared", "correction"}
                     require(set(body) <= permitted, "Invalid phase request")
                     cached = _read(chat / PREPARED)
                     if body.pop("prepared", None) != cached["id"]:
@@ -368,6 +403,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                     saved_files[PREPARED] = {"id": nonce, "sealed": result.pop("capsule")}
                     result.pop("pin_cache", None)
                     result["prepared"] = nonce
+    except PeerQuestion as question:
+        result = {"status": "consultation", "from": question.sender, "to": "gpt",
+                  "question": question.question, "question_basis": _question_basis(op, request["payload"])}
     except DraftAvailable as draft:
         result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
     except NeedsArbitration:

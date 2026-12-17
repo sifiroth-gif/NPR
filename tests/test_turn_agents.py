@@ -142,6 +142,33 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
         hot.validate_turn(turn)
 
+    def test_network_peer_query_uses_read_only_history(self):
+        from rpg_engine.agent_network import Network
+        from rpg_engine.agent_api import PeerQuestion
+        class Peer(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                if stage == "advise":
+                    self.stages.append(stage)
+                    assert role == "keeper"
+                    assert OLD in data["sources"]
+                    assert not kwargs
+                    return {"answer": "Папка была у Нори.", "sources": [OLD, "s01.text.999"],
+                            "uncertainty": ""}
+                return super().call(role, stage, prompt, data, **kwargs)
+        model = Peer()
+        flow = Turn(isolated.Context(self.root), model, PLAYER)
+        network = Network(flow.ctx, model, flow.sources)
+        request = {"target": "keeper", "query": "папка", "turns": [OLD], "actors": ["nori"]}
+        before = (self.root / hot.TURN_PATH).read_bytes()
+        reply = network.ask("writer", request)
+        self.assertEqual(reply["sources"], [OLD])
+        self.assertEqual(model.stages, ["advise"])
+        with self.assertRaises(PeerQuestion):
+            network.ask("writer", {**request, "target": "gpt"})
+        network.gpt_answer = "Положение не менялось."
+        self.assertEqual(network.ask("writer", {**request, "target": "gpt"})["answer"], network.gpt_answer)
+        self.assertEqual((self.root / hot.TURN_PATH).read_bytes(), before)
+
     def test_writer_gets_character_memory_and_arbitrary_prior_source(self):
         from rpg_engine.writer_memory import WriterMemory
         flow = self.flow()

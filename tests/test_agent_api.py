@@ -80,6 +80,40 @@ class ProviderTest(unittest.TestCase):
         self.assertIn("Дословная история.", transport.requests[1][1]["messages"][1]["content"])
         self.assertEqual(transport.requests[1][1]["tool_choice"]["function"]["name"], "record_scene")
 
+    def test_writer_can_consult_keeper_directly(self):
+        question = {"target": "keeper", "query": "Что установлено?", "turns": [], "actors": []}
+        transport = Transport([tool_answer("consult_peer", question),
+                               tool_answer("record_scene", {"scene": "Сцена."})])
+        seen = []
+        def ask(value):
+            seen.append(value)
+            return {"status": "answered", "answer": "Сведения коллеги."}
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("writer", "write", "Write", {}, peer_lookup=ask)
+        self.assertEqual(seen, [question])
+        self.assertEqual(result["scene"], "Сцена.")
+        self.assertIn("Сведения коллеги.", transport.requests[1][1]["messages"][1]["content"])
+
+    def test_keeper_can_ask_writer_without_mandatory_review(self):
+        transport = Transport([answer('{"facts":[],"peer_question":"Что означает реакция?"}'),
+                               answer('{"facts":[]}')])
+        seen = []
+        def ask(value):
+            seen.append(value)
+            return {"status": "answered", "answer": "Это только предположение."}
+        with patch.dict("os.environ", {"OPENROUTER_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("keeper", "recall", "Recall", {"sources": {}}, peer_lookup=ask)
+        self.assertEqual(seen[0]["target"], "writer")
+        self.assertEqual(result, {"facts": []})
+        self.assertIn("Это только предположение.", transport.requests[1][1]["messages"][1]["content"])
+
+    def test_writer_advice_is_not_a_scene(self):
+        transport = Transport([tool_answer("record_advice", {"answer": "Неясно.", "sources": [], "uncertainty": "Нет источника."})])
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("writer", "advise", "Advise", {})
+        self.assertEqual(result["answer"], "Неясно.")
+        self.assertEqual(transport.requests[0][1]["tool_choice"]["function"]["name"], "record_advice")
+
     def test_scene_survives_missing_or_malformed_auxiliary_fields(self):
         incomplete = tool_answer("record_scene", {"scene": "Готовая сцена.",
                                  "patch": [{"field": "scene", "value_json": "не JSON"}]})

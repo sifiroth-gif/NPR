@@ -9,7 +9,7 @@ from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, f
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
 from .agent_api import ARBITRATION_SCHEMA, DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
-from .writer_memory import WriterMemory
+from .agent_network import Network
 
 TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reaction"}
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
@@ -178,7 +178,9 @@ class Turn:
                           ("cursor", "place", "lag", "ages", "canon", "scene_facts", "due")}
         request = {"player": self.player, "current": memory_current, "cards": data["cards"],
                    "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
-        answer = self.models.call("keeper", "recall", prompts.RECALL, request)
+        network = Network(self.ctx, self.models, self.sources)
+        answer = self.models.call("keeper", "recall", prompts.RECALL, request,
+                                  peer_lookup=lambda question: network.ask("keeper", question))
         require(isinstance(answer.get("facts"), list), "Keeper did not return sourced facts")
         self.memory = []
         unresolved = []
@@ -335,7 +337,7 @@ class Turn:
         self.outcome, self.locked = answer, locked
         return visible
 
-    def write(self, packet=None, *, outcome="", author_context=""):
+    def write(self, packet=None, *, outcome="", author_context="", peer_answer=""):
         """One fast prose call with the same projection an author could supply."""
         turn = self._base_turn(self.outcome)
         if packet is None:
@@ -348,7 +350,8 @@ class Turn:
             }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
         cast = self.ctx.world.get("cast") or {}
         actors = turn["d"]["scene"]["present"]
-        memory = WriterMemory(self.ctx, self.sources)
+        network = Network(self.ctx, self.models, self.sources, gpt_answer=peer_answer)
+        memory = network.memory
         context = memory.initial(actors, self.player)
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
@@ -368,13 +371,15 @@ class Turn:
         writer_input = {
             "player": self.player, "scene_context": packet, "present": actors, "people": people,
             "literary_memory": context, "arbiter_context": author_context or packet.get("author_context", ""),
+            "peer_answer": peer_answer,
             "turn_id": turn["id"], "units": declarations,
             "player_control": {"declared_speech": [row["source"] for row in declarations if row["type"] == "speech"],
                                "declared_actions": [row["source"] for row in declarations if row["type"] == "action"],
                                "rule": "Не сочиняй ни одной новой сознательной реплики Шики. Намерение не равно исполнению. Не передавай вещи и не перемещай героя без заявки. Если NPC спросил — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
-        draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup)
+        draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
+                                 peer_lookup=lambda question: network.ask("writer", question))
         gm = _text(draft["scene"], "scene")
         # From this point onward the authored text is a durable result, even if
         # an auxiliary index or the storage transaction fails.

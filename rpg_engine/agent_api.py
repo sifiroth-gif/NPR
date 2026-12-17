@@ -40,14 +40,20 @@ _FACT = _object({
 _FACTS = _array(_FACT)
 
 
-def _keeper_format(stage, data):
+def _keeper_format(stage, data, *, consult=False):
     allowed = list(data.get("sources") or {})
     if data.get("turn_id"):
         allowed.append(data["turn_id"])
     fact = _object({**_FACT["properties"], "sources": {"type": "array", "minItems": 1,
                                                        "items": {"type": "string", "enum": allowed}}})
     facts = {**_FACTS, "items": fact, "maxItems": 9 if stage == "recall" else 16}
+    if stage == "advise":
+        properties = {"answer": _STRING, "uncertainty": _STRING, "sources": _STRINGS}
+        return {"type": "json_schema", "json_schema": {"name": "npr_advice", "strict": True,
+                                                         "schema": _object(properties)}}
     properties = {"facts": facts}
+    if consult and stage == "recall":
+        properties["peer_question"] = _STRING
     if stage != "recall":
         # Explicit keys keep the grammar closed, with null meaning no new state.
         states = {actor: {"type": ["string", "null"]} for actor in data.get("actors") or []}
@@ -170,6 +176,22 @@ WRITER_LOOKUP = ("read_memory", "Read accepted primary scenes and current NPC or
                  _object({"query": _STRING, "turns": _STRINGS, "actors": _STRINGS}), lambda row: row)
 
 
+PEER_QUERY = _object({"target": {"type": "string", "enum": ["keeper", "gpt"]},
+                      "query": _STRING, "turns": _STRINGS, "actors": _STRINGS})
+PEER_LOOKUP = ("consult_peer", "Ask a colleague only about an unresolved material memory or arbitration question. "
+               "Keeper interprets evidence; GPT resolves objective outcomes. Neither approves the prose.",
+               PEER_QUERY, lambda row: row)
+ADVICE = ("record_advice", "Return a short source-grounded answer, not a scene or state change.",
+          _object({"answer": _STRING, "uncertainty": _STRING, "sources": _STRINGS}), lambda row: row)
+
+
+class PeerQuestion(RuntimeError):
+    """The chat participant is the actual GPT, not a simulated API model."""
+    def __init__(self, sender, question):
+        self.sender, self.question = sender, question
+        super().__init__("Peer consultation needed")
+
+
 class ProviderUnavailable(RuntimeError):
     def __init__(self, role, reason):
         self.role, self.reason = role, reason
@@ -217,10 +239,10 @@ class Models:
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
 
-    def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None):
+    def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None, peer_lookup=None):
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
-            require(stage == "write" and not deliberate, "The writer uses one fast prose call")
+            require(stage in ("write", "advise") and not deliberate, "The writer uses fast prose or peer advice")
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None
@@ -238,22 +260,27 @@ class Models:
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
-            body["response_format"] = _keeper_format(stage, data)
+            body["response_format"] = _keeper_format(stage, data, consult=peer_lookup is not None)
             body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
         else:
             body["thinking"] = {"type": "disabled"}
-            tool = WRITER
+            tool = ADVICE if stage == "advise" else WRITER
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
             name, description, schema, _ = tool
             body["tools"] = [{"type": "function", "function": {
                 "name": name, "description": description, "strict": True, "parameters": schema}}]
             body["tool_choice"] = {"type": "function", "function": {"name": name}}
-            if role == "writer" and memory_lookup is not None:
-                lookup_name, lookup_description, lookup_schema, _ = WRITER_LOOKUP
+            optional = []
+            if stage == "write" and memory_lookup is not None:
+                optional.append(WRITER_LOOKUP)
+            if stage == "write" and peer_lookup is not None:
+                optional.append(PEER_LOOKUP)
+            for lookup_name, lookup_description, lookup_schema, _ in optional:
                 body["tools"].append({"type": "function", "function": {"name": lookup_name,
                                       "description": lookup_description, "strict": True,
                                       "parameters": lookup_schema}})
+            if optional:
                 body["tool_choice"] = "auto"
         request = urllib.request.Request(
             url, dumps(body).encode("utf-8"),
@@ -269,15 +296,29 @@ class Models:
             if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
             if not tool:
-                return self._content(response, role)
-            if role == "writer" and memory_lookup is not None:
+                answer = self._content(response, role)
+                question = answer.pop("peer_question", "")
+                if stage == "recall" and peer_lookup is not None and isinstance(question, str) and question.strip():
+                    try:
+                        advice = peer_lookup({"target": "writer", "query": question,
+                                              "turns": [], "actors": []})
+                        if advice.get("status") == "answered":
+                            return self.call(role, stage, prompt, {**data, "peer_advice": advice,
+                                              "prior_facts": answer.get("facts", [])},
+                                             deliberate=deliberate)
+                    except (ProviderUnavailable, ValueError, KeyError, TypeError):
+                        pass
+                return answer
+            if stage == "write" and (memory_lookup is not None or peer_lookup is not None):
                 calls = response["choices"][0]["message"].get("tool_calls") or []
-                if len(calls) == 1 and calls[0]["function"].get("name") == WRITER_LOOKUP[0]:
-                    lookup = self._tool_content(response, role, WRITER_LOOKUP)
-                    memory_result = memory_lookup(lookup)
-                    self._emit("writer_memory", role, model, deliberate, start, usage, "ok")
-                    # One optional batched memory query; the ordinary path still
-                    # has one inference call. The final request keeps exact sources.
+                selected = calls[0]["function"].get("name") if len(calls) == 1 else None
+                if selected in (WRITER_LOOKUP[0], PEER_LOOKUP[0]):
+                    lookup_tool, callback = (WRITER_LOOKUP, memory_lookup) if selected == WRITER_LOOKUP[0] else (PEER_LOOKUP, peer_lookup)
+                    require(callback is not None, "Unavailable consultation channel")
+                    lookup = self._tool_content(response, role, lookup_tool)
+                    memory_result = callback(lookup)
+                    self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
+                               role, model, deliberate, start, usage, "ok")
                     data = {**data, "memory_result": memory_result}
                     body["messages"][1]["content"] = dumps(data)
                     body["tools"] = body["tools"][:1]
