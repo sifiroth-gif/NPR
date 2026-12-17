@@ -442,6 +442,7 @@ class Turn:
                                and (not step.get("injury_turn") or step["injury_turn"] == w.get("turn"))]
                     if len(matches) == 1 and matches[0].get("bleed") is True:
                         result["before_treatment"] = {"bleeding": True}
+                        result["cause"] = "В начале помощи кровь ещё идёт. Кровотечение останавливает проводимое сейчас лечение."
                 residual = step.get("residual") or {}
                 if isinstance(residual, dict) and residual.get("lost"):
                     after["remaining_impairment"] = public_text(residual["lost"])
@@ -605,6 +606,17 @@ class Turn:
             if "decision" not in self.outcome:
                 allowed -= {"entity_facts", "canon+", "cognition"}
             patch = {key: copy.deepcopy(item) for key, item in delta.items() if key in allowed}
+            # A provider may encode the same {actor,state} pairs twice,
+            # including as an array in cast. Convert only unambiguous rows
+            # for known participants. Other changes still need normal review.
+            cast = patch.get("cast")
+            if isinstance(cast, list) and all(
+                    isinstance(row, dict) and set(row) == {"actor", "state"}
+                    and isinstance(row["actor"], str) and row["actor"] in actors
+                    and isinstance(row["state"], str) and row["state"].strip()
+                    and result.get("states", {}).get(row["actor"], row["state"]) == row["state"]
+                    for row in cast) and len({row["actor"] for row in cast}) == len(cast):
+                patch["cast"] = {row["actor"]: {"state": row["state"]} for row in cast}
             if "scene" in patch and not isinstance(patch["scene"], dict):
                 patch.pop("scene")
             # No code-level ban on new mundane participants. Actor IDs and

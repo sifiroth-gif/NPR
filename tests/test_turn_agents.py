@@ -205,6 +205,7 @@ class TurnTests(unittest.TestCase):
         visible = flow.arbitrate(ans)
         self.assertEqual(visible["treatment"], [{"patient": "nori", "site": "предплечье",
                          "before_treatment": {"bleeding": True},
+                         "cause": "В начале помощи кровь ещё идёт. Кровотечение останавливает проводимое сейчас лечение.",
                          "after_treatment": {"bleeding_stopped": True, "remaining_impairment": "слабость кисти"}}])
         self.assertNotIn("скрытая травма", repr(visible))
         self.assertIn("Предел осмотра", visible["boundary"])
@@ -302,6 +303,19 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(models.stages, ["write"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
         hot.validate_turn(turn)
+
+    def test_writer_cast_array_only_normalizes_known_unambiguous_state_pairs(self):
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        row = {"actor": "nori", "state": "Смотрит в окно."}
+        def cast(rows, states=None):
+            return flow._clean_writer_projection(
+                {"delta": {"cast": rows}, "states": states or {}}, ["nori"])["delta"]["cast"]
+        self.assertEqual(cast([row]), {"nori": {"state": row["state"]}})
+        self.assertEqual(cast([row, row]), [row, row])
+        self.assertEqual(cast([row], {"nori": "Спит."}), [row])
+        other = {**row, "actor": "unknown"}
+        self.assertEqual(cast([other]), [other])
 
     def test_network_peer_query_uses_read_only_history(self):
         from rpg_engine.agent_network import Network
