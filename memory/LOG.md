@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.002: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.001: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `exam_yui_28_09`
 - s47.text.039: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s47.text.038: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
@@ -56,4 +57,3 @@
 - s46.text.059: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.058: Кисамэ Хошигаки (`npc/kisame`)
 - s46.text.057: Кисамэ Хошигаки (`npc/kisame`)
-- s46.text.056: Кисамэ Хошигаки (`npc/kisame`)
