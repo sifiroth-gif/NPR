@@ -71,6 +71,9 @@ class Client:
         return object_response(raw), stamp, entry["sha"]
 
     def submit(self, request):
+        return self._submit(request)[0]
+
+    def _submit(self, request):
         require(isinstance(request, dict) and set(request) == {"schema", "op", "nonce", "payload"}
                 and request["schema"] == "npr-chat/2" and request["op"] in OPS
                 and isinstance(request["nonce"], str) and re.fullmatch(r"[A-Za-z0-9._-]{8,100}", request["nonce"])
@@ -86,7 +89,7 @@ class Client:
         if previous.get("nonce") == nonce:
             if previous != request:
                 raise TransportConflict("Nonce already belongs to different request")
-            return nonce
+            return nonce, self._terminal(result, nonce)
         if previous.get("nonce") != result.get("nonce"):
             raise TransportConflict("A different command is pending; reconnect to its nonce")
         if result.get("nonce") == nonce:
@@ -106,7 +109,18 @@ class Client:
                 raise Pending("Submission unconfirmed: " + nonce) from error
             if current != request:
                 raise TransportConflict("Submission not confirmed; inspect request before retry")
-        return nonce
+        return nonce, None
+
+    @staticmethod
+    def _terminal(result, nonce):
+        if not result or result.get("nonce") != nonce or "status" not in result:
+            return None
+        if result["status"] == "draft":
+            return {k: v for k, v in result.items() if k != "gm"}
+        if result["status"] == "saved" and not all(
+                isinstance(result.get(k), str) and result[k].strip() for k in ("gm", "id", "content_sha")):
+            raise TransportConflict("Missing saved scene or CAS receipt")
+        return result
 
     def wait(self, nonce, *, timeout=180, interval=3):
         require(isinstance(nonce, str) and re.fullmatch(r"[A-Za-z0-9._-]{8,100}", nonce)
@@ -117,8 +131,8 @@ class Client:
             try:
                 result, etag, _ = self._file("NPR_RESULT.json", BRANCH, etag=etag,
                     timeout=min(15, max(.1, until - self.clock())))
-                if result and result.get("nonce") == nonce and "status" in result:
-                    return result
+                if confirmed := self._terminal(result, nonce):
+                    return confirmed
             except urllib.error.HTTPError as error:
                 if error.code not in (408, 429, 500, 502, 503, 504):
                     raise
@@ -130,7 +144,8 @@ class Client:
         raise Pending("No confirmed result yet; reconnect to nonce " + nonce)
 
     def execute(self, request, *, timeout=180):
-        return self.wait(self.submit(request), timeout=timeout)
+        nonce, confirmed = self._submit(request)
+        return confirmed or self.wait(nonce, timeout=timeout)
 
 
 def main(argv=None):

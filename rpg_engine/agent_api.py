@@ -345,7 +345,16 @@ class Models:
                         if signature in results:
                             continue
                         lookup_start = time.monotonic()
-                        results[signature] = {"request": lookup, "result": callback(lookup)}
+                        try:
+                            result = callback(lookup)
+                        except ValueError:
+                            # An invalid optional search pointer is not a failure
+                            # of the HTTP envelope. Never swallow a GPT question.
+                            if selected != WRITER_LOOKUP[0]:
+                                raise
+                            result = {"status": "invalid_lookup", "sources": {},
+                                      "missing_turns": lookup.get("turns", [])}
+                        results[signature] = {"request": lookup, "result": result}
                         if self.emit:
                             self.emit({"stage": "writer_lookup_local" if selected == WRITER_LOOKUP[0]
                                        else "writer_peer_wait",

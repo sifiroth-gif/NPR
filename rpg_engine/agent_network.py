@@ -2,7 +2,7 @@
 No new service, permanent queues or consensus gates. Advice is not canon.
 """
 from .agent_api import PeerQuestion, ProviderUnavailable, require
-from .episode import public_text
+from .episode import ACTOR, ID, public_text
 from .writer_memory import WriterMemory
 
 ADVICE_PROMPT = """Ты участник сети NPR, коллега, а не начальник другого агента.
@@ -27,7 +27,12 @@ class Network:
         require(target in {"gpt", "writer", "keeper"} - {sender}, "Unknown peer target")
         query = public_text(request["query"])
         require(len(query) <= 1200, "Question is not focused")
-        lookup = {k: request[k] for k in ("query", "turns", "actors")}
+        # Advisory pointers are optional. A display name, malformed ID or a
+        # provider's invented source must never become a file path or a fact.
+        lookup = {"query": query}
+        for field, pattern in (("turns", ID), ("actors", ACTOR)):
+            require(isinstance(request[field], list), "Invalid question references")
+            lookup[field] = [s for s in request[field] if isinstance(s, str) and pattern.fullmatch(s)]
         context = self.memory.lookup(lookup)
         if target == "gpt":
             if self.gpt_answer:

@@ -455,7 +455,7 @@ class Turn:
         if (performed and not interruption and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
                 and not any(row["type"] == "speech" or player_gate.DELEGATE.search(row["source"])
                             for row in performed)):
-            packet["declaration_mode"] = "Заявка на действие без слов Шики. Устная речь Шики не заявлена."
+            packet["declaration_mode"] = "Заявлено только действие. Шики молчит."
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
@@ -463,6 +463,10 @@ class Turn:
             packet.setdefault("continuity", {})["body"] = body
         people = {actor: {k: cast[actor][k] for k in ("name", "look", "state", "stance") if k in cast[actor]}
                   for actor in actors if actor in cast and actor != "shiki"}
+        for actor in actors:
+            new_card = (turn["d"].get("cast") or {}).get(actor)
+            if actor not in people and actor != "shiki" and isinstance(new_card, dict) and new_card.get("name"):
+                people[actor] = {"name": public_text(new_card["name"])}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
         # Literary references are optional resources, not mandatory prompts.

@@ -471,6 +471,8 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         blocked = {**prior, "nonce": nonce, "request_sha256": digest, "blocked_by": prior["nonce"]}
         recovery = _read(chat / RECOVERY)
         require(recovery["nonce"] == prior.get("recovery_nonce", prior["nonce"]), "Missing recovery record")
+        if "gm" in blocked:
+            blocked["scene_sha256"] = sha_text(blocked.pop("gm"))
         blocked["recovery_nonce"] = recovery["nonce"]
         _send(chat, ref, raw, {RESULT: blocked})
         return blocked
@@ -487,7 +489,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                 original = prior.get("recovery_nonce", prior["nonce"])
                 require(recovery["nonce"] == original, "Recovery request mismatch")
                 checkpoint = _decrypt(seal, recovery["sealed"], "publication draft:" + original)
-                require(checkpoint["accepted"]["gm"] == prior["gm"], "Recovery scene mismatch")
+                prose = checkpoint["accepted"]["gm"]
+                require((sha_text(prose) == prior["scene_sha256"] if "scene_sha256" in prior
+                         else prose == prior.get("gm")), "Recovery scene mismatch")
                 if op == "discard_draft":
                     # Never label a confirmed turn as discarded. A lost
                     # acknowledgement may have left a draft response.
@@ -544,17 +548,23 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         # Seal the admitted delta and exact source snapshot, never expose
         # author-only material on the public transport branch. This is not a
         # game-state write. A subsequent resume performs CAS only.
-        result = {"status": "draft", "gm": draft.gm, "saved": False,
+        result = {"status": "draft", "scene_sha256": sha_text(draft.gm), "saved": False,
                   "reason": draft.phase, "recoverable": True}
         try:
             saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
                 seal, {"capsule": draft.capsule, "accepted": draft.accepted},
                 "publication draft:" + nonce)}
         except (ValueError, TypeError, OSError):
+            saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
+                seal, {"gm": draft.gm}, "unadmitted draft:" + nonce)}
             result["recoverable"] = False
         emit({"stage": "publication_draft", "recoverable": result["recoverable"]})
     except DraftAvailable as draft:
-        result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
+        # No confirmed transition exists. Preserve prose for diagnosis only.
+        saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
+            seal, {"gm": draft.gm}, "unadmitted draft:" + nonce)}
+        result = {"status": "draft", "scene_sha256": sha_text(draft.gm), "saved": False,
+                  "recoverable": False, "reason": draft.phase}
     except NeedsArbitration as required:
         result = {"status": "needs_prepare", "reason": "The scene requires the normal mechanical preparation."}
         if required.dispatch is not None:
