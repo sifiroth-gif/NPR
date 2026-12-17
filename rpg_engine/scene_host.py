@@ -21,6 +21,14 @@ class Conflict(Exception):
     """The snapshot changed. Never rebase a decision onto a different turn."""
 
 
+class FoldAdvanced(Conflict):
+    """Remote head changed, but the exact predecessor TURN stayed intact."""
+
+    def __init__(self, head):
+        super().__init__("Derived fold advanced before publication")
+        self.head = head
+
+
 def git(repo, *args, data=None, timeout=120):
     return subprocess.run(["git", "-C", str(repo), *args], input=data, capture_output=True,
                           timeout=timeout, check=True, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}).stdout
@@ -72,7 +80,7 @@ def snapshot(repo, head):
             git(repo, "worktree", "remove", "--force", str(root))
 
 
-def publish(root, head, expected, turn, *, ref=REF):
+def publish(root, head, expected, turn, *, ref=REF, allow_fold_advance=False):
     """Commit a single file, conditional on both the base tree and the TURN blob.
 
     A normal child of head is the only allowed update. The lease detects even
@@ -93,9 +101,12 @@ def publish(root, head, expected, turn, *, ref=REF):
     try:
         git(root, "push", "--force-with-lease=" + ref + ":" + head, "origin", commit + ":" + ref)
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
-        current = _turn(root, _fetch(root, ref))
+        remote = _fetch(root, ref)
+        current = _turn(root, remote)
         decision = overlay.cas_decision(expected, current, turn)
         if decision["status"] != "already_written":
+            if allow_fold_advance and remote != head and current == raw:
+                raise FoldAdvanced(remote) from exc
             raise Conflict("Publication unconfirmed or concurrent edit") from exc
         oid = decision["sha"]
     return {"id": turn["id"], "content_sha": oid, "gm": turn["gm"]}

@@ -244,6 +244,9 @@ class Models:
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
             require(stage in ("write", "advise") and not deliberate, "The writer uses fast prose or peer advice")
+        if role == "writer" and stage == "write":
+            from .writer_context import pack
+            data = pack(data)
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None

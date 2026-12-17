@@ -245,19 +245,19 @@ def _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit):
 def _save_live(state, pins_dir, capsule, accepted, models, emit):
     from time import monotonic
     start = monotonic()
-    head = gitio._fetch(state)
-    if head != gitio.git(state, "rev-parse", "HEAD").decode().strip():
-        # A concurrent derived fold may change Git HEAD while preserving the player's turn.
-        # Admit the same draft against the latest snapshot; do not generate or arbitrate again.
-        if gitio._turn(state, head) != gitio._turn(state, "HEAD"):
-            raise gitio.Conflict("The player turn moved before publication")
-        with gitio.snapshot(state, head) as fresh:
+    head = gitio.git(state, "rev-parse", "HEAD").decode().strip()
+    mode = "optimistic"
+    # The exact branch lease already checks the remote head atomically.
+    # A moved fold requires the old full re-admission, not a new writer call.
+    try:
+        saved = gitio.publish(state, head, capsule["basis"], accepted, allow_fold_advance=True)
+    except gitio.FoldAdvanced as moved:
+        mode = "fold_retry"
+        with gitio.snapshot(state, moved.head) as fresh:
             current = _restore(fresh, pins_dir, capsule, models, emit)
             current._check_transition(accepted)
-            saved = gitio.publish(fresh, head, capsule["basis"], accepted)
-    else:
-        saved = gitio.publish(state, head, capsule["basis"], accepted)
-    emit({"stage": "cas", "seconds": round(monotonic() - start, 3)})
+            saved = gitio.publish(fresh, moved.head, capsule["basis"], accepted)
+    emit({"stage": "cas", "mode": mode, "seconds": round(monotonic() - start, 3)})
     return {"status": "saved", "id": saved["id"], "content_sha": saved["content_sha"], "gm": saved["gm"]}
 
 
@@ -313,8 +313,9 @@ def _send(chat, ref, expected, files):
     # A resident worker already holds the exact authenticated request checkout.
     # An optimistic lease is just as strict as a prior fetch: the result commit
     # must be a child of the unchanged request head, never overwrite a new one.
-    fast = (os.getenv("NPR_RESIDENT_FAST_SEND") == "1"
-            and ref == "refs/heads/npr/chat" and expected is not None)
+    fast = ((os.getenv("NPR_RESIDENT_FAST_SEND") == "1" or os.getenv("GITHUB_ACTIONS") == "true")
+            and ref == "refs/heads/npr/chat" and expected is not None
+            and gitio.git(chat, "show", "HEAD:" + REQUEST) == expected)
     if fast:
         head = gitio.git(chat, "rev-parse", "HEAD").decode().strip()
     else:

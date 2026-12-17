@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import json
 import re
+import os
+import sqlite3
 from pathlib import Path
 
 from . import agent_memory, hot, history_access, inventory
@@ -156,24 +158,30 @@ class WriterMemory:
                 missing.append(ident)
         terms = _tokens(query)
         if terms:
-            candidates = {}
             ceiling = hot.turn_number(self.ctx.nxt["cursor"])
-            # Full campaign, not only the two latest turns. This is a local
-            # lexical fallback; no paid inference or E5 startup in ordinary play.
-            for path in sorted((self.state / "archive").glob("session-*-turns.jsonl"), reverse=True):
-                match = re.fullmatch(r"session-(\d+)-turns\.jsonl", path.name)
-                if not match:
-                    continue
-                for row in journal(self.state, int(match[1])):
-                    ident = row.get("id")
-                    if not isinstance(ident, str) or not ID.fullmatch(ident) or hot.turn_number(ident) > ceiling:
+            try:
+                if not os.getenv("NPR_WRITER_INDEX_DIR"):
+                    raise OSError("No persistent derived index configured")
+                from .archive_search import candidates as indexed_candidates
+                candidates = indexed_candidates(self.state, self.versions, ceiling, terms, _tokens)
+            except (sqlite3.Error, OSError, ValueError, TypeError):
+                candidates = {}
+                # Full campaign, not only the two latest turns. This is a local
+                # lexical fallback; no paid inference or E5 startup in ordinary play.
+                for path in sorted((self.state / "archive").glob("session-*-turns.jsonl"), reverse=True):
+                    match = re.fullmatch(r"session-(\d+)-turns\.jsonl", path.name)
+                    if not match:
                         continue
-                    if row.get("kind") in ("ooc", "technical", "void") or history_access.is_retracted(row, self.versions):
-                        continue
-                    value = " ".join(str(row.get(k) or "") for k in ("player", "gm", "line", "place"))
-                    score = len(terms & _tokens(value))
-                    if score:
-                        candidates[ident] = score
+                    for row in journal(self.state, int(match[1])):
+                        ident = row.get("id")
+                        if not isinstance(ident, str) or not ID.fullmatch(ident) or hot.turn_number(ident) > ceiling:
+                            continue
+                        if row.get("kind") in ("ooc", "technical", "void") or history_access.is_retracted(row, self.versions):
+                            continue
+                        value = " ".join(str(row.get(k) or "") for k in ("player", "gm", "line", "place"))
+                        score = len(terms & _tokens(value))
+                        if score:
+                            candidates[ident] = score
             for ident in sorted(candidates, key=lambda x: (candidates[x], hot.turn_number(x)), reverse=True):
                 if ident in result:
                     continue
