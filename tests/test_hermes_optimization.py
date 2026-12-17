@@ -53,3 +53,79 @@ class WriterOptimizationTests(unittest.TestCase):
                 self.assertEqual(search({a["id"]: [history_access.turn_digest(a)]}), {b["id"]: 1})
                 write([a, {**b, "gm": "Лодка"}, c])
                 self.assertEqual(search({a["id"]: [history_access.turn_digest(a)]}), {})
+
+
+class TransportOptimizationTests(unittest.TestCase):
+    def test_normal_cas_does_not_prefetch(self):
+        from rpg_engine import chat_bridge
+        from unittest.mock import Mock
+        state, pins, models = object(), object(), object()
+        capsule = {"basis": "a" * 40}
+        turn = {"id": "s01.text.002", "gm": "Дословно"}
+        saved = {**turn, "content_sha": "b" * 40}
+        emit = Mock()
+        with patch.object(chat_bridge.gitio, "git", return_value=b"old-head\n"), \
+                patch.object(chat_bridge.gitio, "_fetch", side_effect=AssertionError("redundant fetch")), \
+                patch.object(chat_bridge.gitio, "publish", return_value=saved) as publish:
+            result = chat_bridge._save_live(state, pins, capsule, turn, models, emit)
+        publish.assert_called_once_with(state, "old-head", capsule["basis"], turn, allow_fold_advance=True)
+        self.assertEqual(result["gm"], turn["gm"])
+        self.assertEqual(emit.call_args.args[0]["mode"], "optimistic")
+
+    def test_fold_retry_revalidates_same_prose(self):
+        from rpg_engine import chat_bridge
+        from contextlib import nullcontext
+        from unittest.mock import Mock
+        state, fresh, pins, models = object(), object(), object(), object()
+        capsule = {"basis": "a" * 40}
+        turn = {"id": "s01.text.002", "gm": "Дословно"}
+        saved = {**turn, "content_sha": "b" * 40}
+        restored = Mock()
+        emit = Mock()
+        with patch.object(chat_bridge.gitio, "git", return_value=b"old-head\n"), \
+                patch.object(chat_bridge.gitio, "publish", side_effect=[
+                    chat_bridge.gitio.FoldAdvanced("new-head"), saved]) as publish, \
+                patch.object(chat_bridge.gitio, "snapshot", return_value=nullcontext(fresh)), \
+                patch.object(chat_bridge, "_restore", return_value=restored):
+            result = chat_bridge._save_live(state, pins, capsule, turn, models, emit)
+        restored._check_transition.assert_called_once_with(turn)
+        self.assertEqual(publish.call_args_list[1].args, (fresh, "new-head", capsule["basis"], turn))
+        self.assertEqual(result["gm"], turn["gm"])
+        self.assertEqual(emit.call_args.args[0]["mode"], "fold_retry")
+
+    def test_actual_git_lease_rejects_moved_fold_then_rechecks(self):
+        from rpg_engine import scene_host as host, overlay
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder) / "game"
+            root.mkdir()
+            host.git(root, "init", "-b", "game-state/shiki")
+            host.git(root, "config", "user.email", "test@example.invalid")
+            host.git(root, "config", "user.name", "NPR test")
+            path = root / host.TURN
+            path.parent.mkdir(parents=True)
+            prior = {"id": "s01.text.001", "gm": "Первый"}
+            raw = (json.dumps(prior, ensure_ascii=False) + "\n").encode()
+            path.write_bytes(raw)
+            host.git(root, "add", ".")
+            host.git(root, "commit", "-m", "initial")
+            old = host.git(root, "rev-parse", "HEAD").decode().strip()
+            remote = Path(folder) / "remote"
+            host.git(root, "clone", "--bare", str(root), str(remote))
+            host.git(root, "remote", "add", "origin", str(remote))
+            (root / "fold.txt").write_text("new derived projection", encoding="utf-8")
+            host.git(root, "add", "fold.txt")
+            host.git(root, "commit", "-m", "fold")
+            moved = host.git(root, "rev-parse", "HEAD").decode().strip()
+            host.git(root, "push", "origin", "HEAD:" + host.REF)
+            turn = {"id": "s01.text.002", "review": {"predecessor": prior["id"]}, "gm": "Второй"}
+            with host.snapshot(root, old) as stale:
+                with self.assertRaises(host.FoldAdvanced) as error:
+                    host.publish(stale, old, overlay.blob_sha(raw), turn, allow_fold_advance=True)
+                self.assertEqual(error.exception.head, moved)
+            with host.snapshot(root, moved) as fresh:
+                saved = host.publish(fresh, moved, overlay.blob_sha(raw), turn)
+                self.assertEqual(saved["gm"], "Второй")
+            with host.snapshot(root, moved) as stale:
+                with self.assertRaises(host.Conflict):
+                    host.publish(stale, moved, overlay.blob_sha(raw),
+                                 {**turn, "gm": "Чужая версия"}, allow_fold_advance=True)

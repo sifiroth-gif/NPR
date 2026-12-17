@@ -10,3 +10,5 @@ Reference: NousResearch/hermes-agent, commit c2f4dd97f0cc6fa264f2b5ba0effd1f0e1e
 
 ## Acceptance
 Compare paired, isolated requests (same source state, prose settings, same provider, cold/warm runs) before production claims. Measure request-to-result wall time, queue/checkout, writer cache hit/miss and actual token counts, provider time, CAS mode, publication, search latency and retrieved source IDs. Verify exact source and current-state retention, conflict and lost-ack behavior, no added model calls. No live turn or history is used for testing. Workflow changes in main alone do not update a workflow triggered by npr/chat; synchronize that workflow only after regression tests pass. No guaranteed speedup stated.
+
+Transport tests include a real local bare Git remote, a moved derived fold, concurrent TURN conflict, and no-prefetch/re-admission checks. Logs `writer_wire` and `writer_lookup_local` expose only byte counts and timings, never text or source content.
