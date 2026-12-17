@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   turn:
-    if: github.repository == 'sifiroth-gif/NPR' && github.ref == 'refs/heads/npr/chat'
+    if: github.repository == 'sifiroth-gif/NPR' && github.ref == 'refs/heads/npr/chat' && vars.NPR_EXECUTOR != 'resident'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
