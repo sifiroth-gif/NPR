@@ -57,4 +57,3 @@
 - s46.text.048: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.047: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s46.text.046: Сэкино Рёхэй (`npc/sekino_ryohei`)
-- s46.text.045: Сэкино Рёхэй (`npc/sekino_ryohei`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s47.text.029",
+  "cursor": "s47.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5061,6 +5061,23 @@
         "recovery/cast/hospital_transporter.json"
       ]
     },
+    "i": {
+      "aliases": [],
+      "facts": [],
+      "id": "i",
+      "kind": "npc",
+      "label": "И",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "по подписи в сцене"
+        }
+      ],
+      "sources": [
+        "recovery/cast/i.json"
+      ]
+    },
     "ichigo": {
       "aliases": [
         "ichigo",
@@ -5358,7 +5375,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 539,
+      "mention_count": 540,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5366,13 +5383,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:13:00",
-          "excerpt": "#останавливаюсь, снимаю шляпу# Итачи, мы идём домой с работы #смотрю на него# Шики я, Шики не сэнкагэ. И подожди, я не помню что бы я от чего-то отказывался. Какие мои слова прозвучали так что ты подумал что я",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.027"
         },
         {
           "at": "0028-09-16T19:15:00",
@@ -5387,23 +5397,25 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.029"
+        },
+        {
+          "at": "0028-09-16T19:21:00",
+          "excerpt": "ает у реки под деревянным настилом. Шляпа лежала у локтя, тёплая от собственного тела, а не от солнца. Итачи не переспросил и не принялся сравнивать пути. Ладонь его ещё оставалась на перилах; большой палец медленно провёл по мокрому дереву раз, другой — не пр",
+          "source": "archive/session-047-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s47.text.030"
         }
       ],
       "projections": [
         {
           "seen": "s47.text.029",
           "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
-        },
-        {
-          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s47.text.029"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -16221,8 +16233,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s47.text.029",
-        "s47.text.028"
+        "s47.text.028",
+        "s47.text.029"
       ]
     },
     "place:2dc519e8c9ee1dc9": {
@@ -36363,6 +36375,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s47.text.030",
         "s46.text.020",
         "s46.text.021"
       ]
@@ -43978,5 +43991,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4633
+  "source_turns_indexed": 4634
 }
