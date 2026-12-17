@@ -56,6 +56,16 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(blocked["recovery_nonce"], NONCE)
         self.assertEqual(blocked["gm"], TURN["gm"])
 
+    def test_discard_with_changed_basis_preserves_draft(self):
+        with patch.object(bridge, "execute_dialogue", side_effect=bridge.PublicationDraft(CAPSULE, TURN)):
+            self.run_command(NONCE, "play", {})
+        with patch.object(bridge.gitio, "_turn", return_value=b'{"id":"s01.text.003"}'):
+            result = self.run_command(RESUME, "discard_draft", {"reply_to": NONCE})
+        self.assertEqual(result["status"], "draft")
+        self.assertTrue(result["recoverable"])
+        self.assertEqual(result["gm"], TURN["gm"])
+        self.assertEqual(bridge._read(self.chat / bridge.RECOVERY)["nonce"], RESUME)
+
     def test_resume_revalidates_unchanged_basis_only(self):
         model, flow = Mock(), Mock()
         checkpoint = {"capsule": CAPSULE, "accepted": TURN}

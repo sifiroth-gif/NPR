@@ -483,7 +483,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                     elif observed["status"] == "retry_same_sha":
                         result = {"status": "discarded", "reply_to": original}
                     else:
-                        raise gitio.Conflict("Cannot discard an unresolved changed predecessor")
+                        # Preserve the sealed draft until a developer can resolve
+                        # the changed predecessor; do not silently clear it.
+                        raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"])
                 else:
                     try:
                         result = _resume_publication(state, pins_dir, checkpoint, Models(emit), emit)
