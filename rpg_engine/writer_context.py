@@ -98,9 +98,9 @@ def pack(data):
         # word, even if a past episode contained a similar question.
         for unit in scene.get("units", []):
             unit["speaker" if unit["type"] == "speech" else "actor"] = "Мугами Шики"
-        if scene.get("units"):
+        if "player" in scene:
             scene["declaration"] = {"actor": "Мугами Шики", "original": scene.pop("player"),
-                                    "sequence": scene.pop("units")}
+                                    "sequence": scene.pop("units", [])}
         if reaction := scene.get("reaction"):
             scene["boundary"] = reaction.pop("status", "Окно реакции открыто.")
         if cut := scene.get("interruption_card"):

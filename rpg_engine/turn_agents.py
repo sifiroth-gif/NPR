@@ -452,12 +452,6 @@ class Turn:
                                   for row in performed) if interruption else self.player)
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
                                  cited=packet.get("history", {}))
-        if (performed and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
-                and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
-                            for row in performed)):
-            packet["shiki_speech"] = ("Только заявленные реплики Шики из sequence."
-                                      if any(row["type"] == "speech" for row in performed)
-                                      else "Шики действует молча. Слов Шики в этой сцене нет.")
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
@@ -474,6 +468,13 @@ class Turn:
         # Literary references are optional resources, not mandatory prompts.
         # The author chooses the method; the live call carries the core contract only.
         system = prompts.WRITE + "\n\n" + author
+        # A scoped authorship boundary, never a quotation of the request in
+        # system text. Explicit delegation remains with the player.
+        if (performed and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                and not any(row["type"] == "action" and player_gate.DELEGATE.search(row["source"])
+                            for row in performed)):
+            system += "\n" + (prompts.SPOKEN if any(row["type"] == "speech" for row in performed)
+                               else prompts.SILENT)
         ordinary = "decision" not in self.outcome
         fields = [key for key in PROJECTION_FIELDS
                   if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
