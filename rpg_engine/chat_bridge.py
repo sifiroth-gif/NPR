@@ -264,7 +264,7 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
     """One job and one fast writer call for a confirmed ordinary outcome."""
     from .overlay import blob_sha
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene"},
             "Play expects time and a visible outcome from GPT")
     player = body["player"]
     _player_input(player)
@@ -278,7 +278,8 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         author_context = public_text(author_context)
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
-                                 "context": author_context, "peer_answer": body.get("peer_answer", "")}))
+                                 "context": author_context, "peer_answer": body.get("peer_answer", ""),
+                                 **{k: body[k] for k in ("place", "scene") if k in body}}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -288,7 +289,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         raise gitio.Conflict("The player turn moved before publication")
     ctx = _context(state, pins_dir, pins, local_only=True)
     flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
-    flow.prepare_dialogue(body["at"])
+    flow.prepare_dialogue(body["at"], place=body.get("place"), scene=body.get("scene"))
     accepted = flow.write(outcome=outcome, author_context=author_context,
                           peer_answer=body.get("peer_answer", ""))
     accepted["review"]["submission"] = submission

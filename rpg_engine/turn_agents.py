@@ -221,7 +221,7 @@ class Turn:
                 "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
                 "arbitration_rules": prompts.ARBITRATE}
 
-    def prepare_dialogue(self, at):
+    def prepare_dialogue(self, at, *, place=None, scene=None):
         """A routine scene uses confirmed state, not three remote model calls.
 
         The author selects this route only for an unambiguous ordinary action.
@@ -246,9 +246,19 @@ class Turn:
         current_scene = world.get("scene") or {}
         self.sources = _memory_sources(self.ctx)
         self.data, self.memory = {"sources": self.sources}, []
-        proposal = {"at": at, "place": world["cursor"]["place"],
-                    "d": {"scene": {"present": present,
-                                    "positions": current_scene.get("positions") or "Текущее положение сохраняется."}}}
+        # GPT may confirm a mundane movement and repair a stale scene anchor
+        # without an extra model call; these are arbiter facts, not prose rules.
+        anchor = {"present": present,
+                  "positions": current_scene.get("positions") or "Текущее положение сохраняется."}
+        if scene is not None:
+            require(isinstance(scene, dict) and set(scene) <= {"present", "positions"}, "Invalid scene anchor")
+            if "present" in scene:
+                require(isinstance(scene["present"], list) and all(isinstance(actor, str) and ACTOR.fullmatch(actor) for actor in scene["present"]), "Invalid scene roster")
+            if "positions" in scene:
+                require(isinstance(scene["positions"], str) and scene["positions"].strip(), "Invalid positions")
+            anchor.update(scene)
+        proposal = {"at": at, "place": public_text(place) if place else world["cursor"]["place"],
+                    "d": {"scene": anchor}}
         decision = {"result": "Обычное взаимодействие", "change": "Продолжение текущей сцены",
                     "acts": [], "cause": "Подтверждённое положение и заявка игрока",
                     "interventions": [], "disclosures": []}
