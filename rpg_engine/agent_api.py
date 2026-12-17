@@ -173,7 +173,9 @@ WRITER = ("record_scene", "Return the completed literary scene and its small fac
           WRITER_SCHEMA, _writer_data)
 
 WRITER_LOOKUP = ("read_memory", "Read accepted primary scenes and current NPC or Shiki cards. "
-                 "Use only if a material fact or past relationship is missing; batch all questions.",
+                 "Use only if a material fact or past relationship is missing; batch all questions. "
+                 "Use a precise query, explicit source IDs, actor IDs; for a history of relationships or "
+                 "context before/after an event ask for that explicitly. Navigation is not NPC knowledge.",
                  _object({"query": _STRING, "turns": _STRINGS, "actors": _STRINGS}), lambda row: row)
 
 

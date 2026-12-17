@@ -22,9 +22,11 @@ def latency(values):
 
 
 @contextmanager
-def search_mode(folder):
+def search_mode(folder, *, associative=False):
     key = "NPR_WRITER_INDEX_DIR"
     previous = os.environ.get(key)
+    previous_associative = os.environ.get("NPR_ASSOCIATIVE_MEMORY")
+    os.environ["NPR_ASSOCIATIVE_MEMORY"] = "1" if associative else "0"
     try:
         if folder is None:
             os.environ.pop(key, None)
@@ -36,6 +38,10 @@ def search_mode(folder):
             os.environ.pop(key, None)
         else:
             os.environ[key] = previous
+        if previous_associative is None:
+            os.environ.pop("NPR_ASSOCIATIVE_MEMORY", None)
+        else:
+            os.environ["NPR_ASSOCIATIVE_MEMORY"] = previous_associative
 
 
 def retrieval(state, cases, *, repeats=2):
@@ -55,9 +61,9 @@ def retrieval(state, cases, *, repeats=2):
         sources = response["sources"]
         return list(sources), {i: dream_keeper.source_hash(v) for i, v in sources.items()}, elapsed
     with tempfile.TemporaryDirectory(prefix="npr-benchmark-") as directory:
-        for mode, folder in (("scan", None), ("fts", directory)):
+        for mode, folder in (("scan", None), ("fts", directory), ("associative_scan", None), ("associative_fts", directory)):
             samples, times, cold = [], [], None
-            with search_mode(folder):
+            with search_mode(folder, associative=mode.startswith("associative")):
                 for run in range(repeats):
                     for case in cases:
                         expected = case["expected"]
