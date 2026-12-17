@@ -48,7 +48,7 @@ def current(state, receipts=()):
 def _arbiter_rules(nxt):
     """Deduplicate by ID without changing original text, order or archive."""
     technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
-                 "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical",
+                 "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical", "inventory",
                  "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc", "narrative")
     rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
     directives = rules.get("directives") or {}
@@ -153,6 +153,10 @@ class Context:
             window = ((self.world.get("_fight") or {}).get("active") or {}).get("reaction_window")
             if window:
                 self.nxt["reaction_window"] = window
+        from . import inventory
+        loadout = inventory.view(self.world)
+        if loadout is not None:
+            self.nxt["inventory"] = loadout
         shiki = self.world.get("shiki", {})
         self.episode.body = {k: public_text(shiki[k]) for k in ("body", "equipment")
                              if isinstance(shiki.get(k), str) and shiki[k].strip()}

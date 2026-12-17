@@ -405,16 +405,23 @@ class Turn:
         interruption = self.outcome.get("interruption_card")
         performed = ([{**unit, "source": entry["performed"]} for unit, entry in zip(declarations, interruption["units"])
                       if entry["performed"]] if interruption else declarations)
+        # The archive retains the exact original player input. The writer must
+        # not receive the unperformed suffix as a live instruction.
+        writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
+                                  for row in performed) if interruption else self.player)
+        writer_units = ([{**unit, "source": entry["performed"], "outcome": entry["outcome"]}
+                         for unit, entry in zip(declarations, interruption["units"])]
+                        if interruption else declarations)
         writer_input = {
-            "player": self.player, "scene_context": packet, "present": actors, "people": people,
+            "player": writer_player, "scene_context": packet, "present": actors, "people": people,
             "literary_memory": context, "arbiter_context": author_context or packet.get("author_context", ""),
             "peer_answer": peer_answer,
             "confirmed_inventory_changes": {k: v for k, v in turn["d"].get("things", {}).items() if inventory.tracked(k)},
-            "turn_id": turn["id"], "units": declarations,
+            "turn_id": turn["id"], "units": writer_units,
             "interruption_card": interruption,
             "player_control": {"declared_speech": [row["source"] for row in performed if row["type"] == "speech"],
                                "declared_actions": [row["source"] for row in performed if row["type"] == "action"],
-                               "rule": "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Ясное намерение доводи до исполнения, включая необходимые бытовые действия и перемещения, если нет препятствий мира. Новых решений не принимай. Если NPC спросил о новом выборе — ответ оставь игроку. Исключение только прямо делегированное игроком авторство."},
+                               "rule": ("Событие из interruption_card прерывает заявку в указанное время. Воплоти только declared_speech/declared_actions; после события оставь новое решение игроку. Не добавляй реплик." if interruption else "Включи каждую заявленную реплику Шики прямой речью, органично в сцену, без потери смысла. Не сочиняй ни одной новой сознательной реплики Шики. Ясное намерение доводи до исполнения, включая необходимые бытовые действия и перемещения, если нет препятствий мира. Новых решений не принимай. Если NPC спросил о новом выборе — ответ оставь игроку. Исключение только прямо делегированное игроком авторство.")},
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
         draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,

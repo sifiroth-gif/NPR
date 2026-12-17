@@ -140,8 +140,11 @@ def confirm(player, start, end, planned_until, cards, interruption=None, backgro
                 raise ValueError("Completed speech must retain the declaration")
             elif status == "done" and (part["type"] != "action" or text != part["source"]):
                 raise ValueError("Completed action must retain the declaration")
-            elif status in {"attempt", "delegated", "context"} and not text.strip():
-                raise ValueError("Executed unit needs its performed part")
+            elif status in {"attempt", "delegated", "context"}:
+                if not text.strip():
+                    raise ValueError("Executed unit needs its performed part")
+                if part["type"] == "speech" and text != part["source"]:
+                    raise ValueError("A partial speech unit requires an interrupted disposition")
         if declared and not cut:
             # At the exact end a world event can take the next decision before
             # any unrequested continuation, even if the whole declaration is done.
