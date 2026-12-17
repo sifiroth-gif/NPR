@@ -26,12 +26,12 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import npc_memory
+from . import npc_memory, causal_plan
 
 SEED = "memory/_curated/will.GM_ONLY.json"
 PASSIVE_TURNS = 4          # ходов рядом с Шики без собственного шага
 SOON_HOURS = 24
-AGENDA_FIELDS = ("goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "canon", "interrupt")
+AGENDA_FIELDS = ("goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "canon", "interrupt", "causal")
 DARK = ("У NPC есть собственные привязанности, интересы и пределы. Он может помочь, ошибиться или "
         "воспротивиться Шики по своей причине. Сыгранный выбор меняет его дальнейшие действия.")
 
@@ -129,7 +129,8 @@ def seed(state_dir, hot):
             entry = active.setdefault(name, {"status": "committed", "turn": "keeper"})
             for field in AGENDA_FIELDS:
                 if agenda.get(field) and not entry.get(field):
-                    entry[field] = str(agenda[field])[:300]
+                    entry[field] = (causal_plan.normalized(agenda[field]) if field == "causal"
+                                    else str(agenda[field])[:300])
             changed.append(key)
     state["seed"] = digest
     return sorted(set(changed))
@@ -262,13 +263,20 @@ def advance(hot, always_present=()):
     for key, name, plan, due in agendas(hot):
         if not due or key in present or due + timedelta(hours=GRACE_HOURS) > now:
             continue
+        resolved = None
         if plan.get("canon"):   # каноническое событие: к сроку случается, если его не изменили в игре
             roll, status = None, "fulfilled"
+        elif "causal" in plan:
+            resolved = causal_plan.resolve(hot, key, plan)
+            if resolved is None:
+                # Missing evidence leaves the plan open; never invent an outcome.
+                continue
+            roll, status = None, resolved["status"]
         else:
             roll = _roll(key, name, plan.get("due"))
             status = "fulfilled" if roll <= ROLL_FULL else "partial" if roll <= ROLL_PARTIAL else "failed"
         entry = dict(plan, status=status)
-        entry["outcome"] = npc_memory.default_outcome(entry)[:240]
+        entry["outcome"] = (resolved["outcome"] if resolved else npc_memory.default_outcome(entry))[:240]
         profile = hot["_psyche"][key]
         profile["intent"].pop(name, None)
         done = profile.setdefault("intent_done", [])
@@ -367,6 +375,8 @@ def soon(hot, hours=SOON_HOURS, always_present=()):
     present = set((hot.get("scene") or {}).get("present") or []) | set(always_present)
     return [{"npc": key, "name": _name(hot, key), "plan": name,
              **{f: str(a[f])[:170] for f in ("next", "due", "if_unopposed", "against_shiki") if a.get(f)},
-             "overdue": due <= now}
+             "overdue": due <= now,
+             **({"causal": True, "review_required": causal_plan.resolve(hot, key, a) is None}
+                if "causal" in a and not a.get("canon") else {})}
             for key, name, a, due in agendas(hot)
             if due and due <= horizon and key not in present][:6]   # присутствующие — в present_npcs

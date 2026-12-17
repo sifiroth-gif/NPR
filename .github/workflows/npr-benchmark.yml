@@ -1,0 +1,42 @@
+name: NPR retrieval benchmark
+on:
+  pull_request:
+    paths:
+      - "rpg_engine/benchmark.py"
+      - "rpg_engine/writer_memory.py"
+      - "rpg_engine/archive_search.py"
+      - "rpg_engine/dream_keeper.py"
+      - "tests/fixtures/npr_retrieval_cases.json"
+      - ".github/workflows/npr-benchmark.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 648c542c69d356b27c91f077d605ac4cf1a5e4a0
+          path: state
+          persist-credentials: false
+          sparse-checkout: |
+            /recovery/
+            !/recovery/sqlite/
+            /archive/session-*-turns.jsonl
+            /archive/agent-memory/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install existing engine dependency
+        run: python -m pip install -q -r engine/requirements-chat.txt
+      - name: Compare original lexical scan with FTS5
+        run: PYTHONPATH="$GITHUB_WORKSPACE/engine" python -m rpg_engine.benchmark retrieval state engine/tests/fixtures/npr_retrieval_cases.json --output "$RUNNER_TEMP/npr-benchmark.json"
+      - name: Check state was not modified
+        run: git -C state diff --exit-code

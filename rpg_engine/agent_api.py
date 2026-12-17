@@ -235,10 +235,17 @@ def object_response(raw):
 
 
 class Models:
-    def __init__(self, emit=None, *, opener=None, timeout=40):
+    def __init__(self, emit=None, *, opener=None, timeout=40, call_limits=None):
         self.emit = emit
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
+        self.calls = {role: 0 for role in ROUTES}
+        if call_limits is None:
+            call_limits = {role: int(os.environ["NPR_MAX_" + role.upper() + "_CALLS"])
+                           for role in ROUTES if os.getenv("NPR_MAX_" + role.upper() + "_CALLS")}
+        require(set(call_limits) <= set(ROUTES) and all(type(n) is int and n > 0 for n in call_limits.values()),
+                "Invalid provider call budget")
+        self.call_limits = dict(call_limits)
 
     def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None, peer_lookup=None):
         require(role in ROUTES, "Unsupported remote role")
@@ -390,15 +397,35 @@ class Models:
             self._emit(stage, role, model, deliberate, start, usage, status)
 
     def _send(self, request, role):
+        limit = self.call_limits.get(role)
+        if limit is not None and self.calls[role] >= limit:
+            raise ProviderUnavailable(role, "configured turn call budget exhausted")
+        self.calls[role] += 1
+        started = time.monotonic()
+        usage, ok = {}, False
         try:
             with self.opener.open(request, timeout=self.timeout) as response:
                 raw = response.read(MAX_REPLY + 1)
             require(len(raw) <= MAX_REPLY, "oversize reply")
-            return object_response(raw)
+            result = object_response(raw)
+            usage = result.get("usage") or {}
+            ok = True
+            return result
         except urllib.error.HTTPError as error:
             raise ProviderUnavailable(role, f"http {error.code}") from None
         except (urllib.error.URLError, TimeoutError, OSError):
             raise ProviderUnavailable(role, "transport timeout or failure") from None
+        finally:
+            if self.emit:
+                counts = {k: v for k, v in usage.items() if k in {
+                    "prompt_tokens", "completion_tokens", "total_tokens",
+                    "prompt_cache_hit_tokens", "prompt_cache_miss_tokens"}
+                          and type(v) is int and v >= 0} if isinstance(usage, dict) else {}
+                if role == "keeper" and ok and isinstance(usage, dict) and usage.get("cost") == 0:
+                    counts["cost_usd_reported"] = 0
+                self.emit({"stage": "provider_call", "role": role, "model": ROUTES[role][2],
+                           "attempt": self.calls[role], "status": "ok" if ok else "error",
+                           "seconds": round(time.monotonic() - started, 3), **counts})
 
     @staticmethod
     def _tool_content(response, role, tool):

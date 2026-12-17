@@ -106,7 +106,7 @@ def record(state, session, turns):
         path.write_text(data, encoding="utf-8")
 
 
-def candidates(state, actors, source_ids, local, *, cursor):
+def candidates(state, actors, source_ids, local, *, cursor, limit=24):
     """A later interpretation never overwrites an earlier one; both are evidence candidates."""
     from .hot import turn_number
     root = Path(state) / DIRECTORY
@@ -131,4 +131,31 @@ def candidates(state, actors, source_ids, local, *, cursor):
                 relevant.append({"turn": key, "at": row["at"], **fact, "hashes": row["hashes"]})
     relevant.sort(key=lambda row: not bool(set(row["sources"]) & source_ids))
     # Bound candidate count, preserve full original sources for every included interpretation.
-    return relevant[:24]
+    return relevant if limit is None else relevant[:limit]
+
+
+def verified_candidates(rows, resolve, *, limit=24):
+    """Check primary hashes before the selection quota; retain exact evidence."""
+    selected, sources, cache, seen = [], {}, {}, set()
+    for row in rows:
+        try:
+            refs = row["sources"]
+            if not refs or row["turn"] not in refs:
+                continue
+            for ref in refs:
+                if ref not in cache:
+                    cache[ref] = resolve(ref)
+            if not all(cache[ref] and cache[ref][0] == row["hashes"].get(ref) for ref in refs):
+                continue
+            signature = dumps([row["kind"], row["status"], row["text"], sorted(set(row["actors"])),
+                               row["holder"], sorted((ref, row["hashes"][ref]) for ref in set(refs))])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if signature in seen:
+            continue
+        seen.add(signature)
+        selected.append(row)
+        sources.update({ref: cache[ref][1] for ref in refs})
+        if len(selected) >= limit:
+            break
+    return selected, sources

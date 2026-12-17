@@ -431,7 +431,7 @@ def _successor_key(active, done, key):
     return f"{key}_{n}"
 
 
-PLAN_FIELDS = frozenset(("plan", "goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "outcome", "interrupt"))
+PLAN_FIELDS = frozenset(("plan", "goal", "next", "due", "flaw", "against_shiki", "if_unopposed", "status", "outcome", "interrupt", "causal"))
 
 
 def _flat(patch):
@@ -497,7 +497,13 @@ def _intents(hot, profile, patch, turn_id, at):
             value = {"goal": value}
         entry = dict(active.get(key, {}))
         before_next = entry.get("next")
-        entry.update({k: _short(v, 240) for k, v in value.items() if isinstance(v, str)})
+        entry.update({k: _short(v, 240) for k, v in value.items() if isinstance(v, str) and k != "causal"})
+        if "causal" in value:
+            from . import causal_plan
+            if value["causal"] is None:
+                entry.pop("causal", None)
+            else:
+                entry["causal"] = causal_plan.normalized(value["causal"])
         entry["status"] = status_of(entry.get("status"))
         if entry["status"] not in INTENT_STATUS:
             _check(hot, turn_id, "intent", f"намерение {key}: статус «{entry['status']}» непонятен — "
