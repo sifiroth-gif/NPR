@@ -94,8 +94,18 @@ def pack(data):
                 value = live.pop(key)
                 if value or key in ("player", "present", "units"):
                     scene[key] = value
-        scene["player_actor"] = "shiki"
-        # Put the decision before variable historical material. Tools may
-        # subsequently append evidence, without displacing the current task.
-        live = {"current_scene": scene, **live}
+        # The arbiter's decision and the player's actual voice have the last
+        # word, even if a past episode contained a similar question.
+        for unit in scene.get("units", []):
+            unit["speaker" if unit["type"] == "speech" else "actor"] = "Мугами Шики"
+        if scene.get("units"):
+            scene["declaration"] = {"actor": "Мугами Шики", "original": scene.pop("player"),
+                                    "sequence": scene.pop("units")}
+        if reaction := scene.get("reaction"):
+            scene["boundary"] = reaction.pop("status", "Окно реакции открыто.")
+        if cut := scene.get("interruption_card"):
+            scene["boundary"] = cut["visible"]
+        if "boundary" in scene:
+            scene["stop_at"] = scene.pop("boundary")
+        live["current_scene"] = scene
     return {"literary_reference": reference, **live}

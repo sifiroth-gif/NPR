@@ -30,22 +30,27 @@ def _tokens(text):
             if len(word) >= 4 and word not in STOP}
 
 
-def corrections(cursor, actors, query, sources):
+def relevant_rulings(cursor, actors, query, sources):
     """Late player rulings are historical data, scoped to the source or subject."""
     names = {actor.removeprefix("npc/") for actor in actors}
     text = query.casefold()
     ids = set(sources) | set(ID.findall(query))
-    return [item["correction"] for item in agent_memory.rulings()
+    return [item for item in agent_memory.rulings()
             if hot.turn_number(item.get("effective_from", item["source_turns"][-1])) <= hot.turn_number(cursor)
             and (ids.intersection(item["source_turns"]) or names.intersection(item["actors"])
                  or any(topic in text for topic in item["topics"]))]
+
+
+def corrections(cursor, actors, query, sources):
+    return [r["correction"] for r in relevant_rulings(cursor, actors, query, sources)]
 
 
 class WriterMemory:
     def __init__(self, context, sources):
         self.ctx, self.sources = context, sources
         self.state = context.state
-        self.versions = history_access.retracted_versions(self.state)
+        self.versions = (context.episode.versions if hasattr(context.episode, "versions")
+                         else history_access.retracted_versions(self.state))
 
     def scene(self, ident):
         if not isinstance(ident, str) or not ID.fullmatch(ident):

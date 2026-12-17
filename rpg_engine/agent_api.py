@@ -150,7 +150,7 @@ def _writer_data(row):
     return {"scene": scene, "projection": projection}
 
 
-WRITER = ("record_scene", "Return the completed literary scene and its small factual projection.",
+WRITER = ("record_scene", "Верни окончательную сцену по current_scene и её фактические изменения. Слова Шики определяет игрок, включая прямое делегирование. Сохрани границу stop_at.",
           WRITER_SCHEMA, _writer_data)
 
 WRITER_LOOKUP = ("read_memory", "Read accepted primary scenes and current NPC or Shiki cards. "
@@ -215,6 +215,14 @@ def object_response(raw):
     result = json.loads(raw, object_pairs_hook=pairs, parse_constant=reject_constant)
     require(isinstance(result, dict), "expected JSON object")
     return result
+
+
+def _with_answer(data, **answer):
+    # A lookup supplements the history. It cannot replace the final decision.
+    if "current_scene" not in data:
+        return {**data, **answer}
+    return {**{k: v for k, v in data.items() if k != "current_scene"}, **answer,
+            "current_scene": data["current_scene"]}
 
 
 class Models:
@@ -345,9 +353,9 @@ class Models:
                     self._emit("writer_memory" if selected == WRITER_LOOKUP[0] else "peer_consultation",
                                role, model, deliberate, start, usage, "ok")
                     if len(results) == 1:
-                        data = {**data, "memory_result": next(iter(results.values()))["result"]}
+                        data = _with_answer(data, memory_result=next(iter(results.values()))["result"])
                     else:
-                        data = {**data, "memory_results": list(results.values())}
+                        data = _with_answer(data, memory_results=list(results.values()))
                     body["messages"][1]["content"] = dumps(data)
                     body["tools"] = body["tools"][:1]
                     body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}

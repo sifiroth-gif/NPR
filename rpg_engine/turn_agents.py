@@ -45,7 +45,7 @@ def _memory_sources(ctx, ids=None):
         ids = dict.fromkeys([*ctx.episode.recent, *ctx.primary])
     full = {}
     from . import history_access
-    versions = history_access.retracted_versions(ctx.state)
+    versions = ctx.episode.versions
     for ident in ids:
         row = ctx.episode.record(ident) or {}
         if history_access.is_retracted(row, versions):
@@ -186,15 +186,20 @@ class Turn:
             return None
         projected, verified_sources = agent_memory.verified_candidates(projected, resolve)
         self.sources.update(verified_sources)
-        self._time("retrieval", start, sources=len(self.sources),
-                   semantic=any("смысл" in row.get("how", "") for row in data["recall"].get("hits", [])))
-        from .writer_memory import corrections
-        request = {"pending_input": {"actor": "shiki", "status": "not_yet_played",
-                                     "units": player_gate.units(self.player), "raw": self.player},
-                   "current": data["next"], "cards": data["cards"],
+        from .writer_memory import corrections, relevant_rulings
+        # A question about a corrected incident warrants the actual exchange,
+        # even if a short query or E5 omitted the decisive turn.
+        focus = relevant_rulings(self.ctx.nxt["cursor"], (), self.player, ())
+        anchors = list(dict.fromkeys(i for rule in focus for i in rule["source_turns"]))
+        self.sources.update(_memory_sources(self.ctx, [i for i in anchors if i not in self.sources]))
+        request = {"current": data["next"], "cards": data["cards"], "retrieval": data["recall"],
+                   "memory_candidates": projected, "sources": self.sources,
                    "player_corrections": corrections(self.ctx.nxt["cursor"], data["cards"],
                                                      self.player, self.sources),
-                   "sources": self.sources, "memory_candidates": projected, "retrieval": data["recall"]}
+                   "pending_input": {"actor": "shiki", "status": "not_yet_played",
+                                     "units": player_gate.units(self.player), "raw": self.player}}
+        self._time("retrieval", start, sources=len(self.sources),
+                   semantic=any("смысл" in row.get("how", "") for row in data["recall"].get("hits", [])))
         network = Network(self.ctx, self.models, self.sources)
         answer = self.models.call("keeper", "recall", prompts.RECALL, request,
                                   peer_lookup=lambda question: network.ask("keeper", question))
@@ -214,8 +219,9 @@ class Turn:
         recent = list(self.ctx.episode.recent)[-2:]
         # Keep whole records, prioritizing the current exchange and changes selected
         # by the keeper. The arbiter can dereference all additional source IDs.
-        selected = recent + [i for i in selected if i not in recent][:4]
+        selected = list(dict.fromkeys([*recent, *anchors, *[i for i in selected if i not in recent][:4]]))
         self.data = {"question_for_gpt": answer.get("question_for_gpt", ""),
+                     "player_corrections": request["player_corrections"],
                      "sources": {i: self.sources[i] for i in selected if i in self.sources}}
 
     def prepare(self, until=None, *, recall="keeper"):
@@ -243,6 +249,7 @@ class Turn:
                 "scene": self.ctx.nxt.get("scene_context"),
                 "memory": self.memory,
                 "question_for_gpt": self.data.get("question_for_gpt", ""),
+                "player_corrections": self.data.get("player_corrections", []),
                 **({"event_window": event_window} if event_window is not None else {}),
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
                 "finish_input": "arbitration", "arbitration_format": {
@@ -285,7 +292,8 @@ class Turn:
             world, nxt["lag"]["at"], at, cards, anchor["present"],
             hot._always_present(self.ctx.state) if cards else ())
         if background is None or (cards and (place and place != world["cursor"]["place"]
-                                              or set(anchor["present"]) != set(present))):
+                                              or set(anchor["present"]) != set(present)
+                                              or (scene and "positions" in scene and scene["positions"] != current_scene.get("positions")))):
             raise NeedsArbitration("Scheduled events require arbitration",
                                    {**event_window, "cards": cards})
         proposal = {"at": at, "place": public_text(place) if place else world["cursor"]["place"],
@@ -396,7 +404,7 @@ class Turn:
         if opening:
             visible["reaction"] = {key: public_text(opening[key]) for key in ("perception", "position", "window")}
             visible["reaction"]["threats"] = [public_text(row["threat"]) for row in opening["attacks"]]
-            visible["reaction"]["status"] = "Окно открыто. Остановись до ответа Шики и исхода атаки."
+            visible["reaction"]["status"] = "Последнее мгновение — начало атаки противника. Удар ещё в пути. Игрок решит, как ответить. Попадание и промах пока неизвестны."
         if (d.get("fight") or {}).get("reaction", {}).get("resolve"):
             previous = nxt["reaction_window"]
             visible["responding_to"] = {
@@ -444,6 +452,10 @@ class Turn:
                                   for row in performed) if interruption else self.player)
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
                                  cited=packet.get("history", {}))
+        if (performed and not interruption and not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                and not any(row["type"] == "speech" or player_gate.DELEGATE.search(row["source"])
+                            for row in performed)):
+            packet["declaration_mode"] = "Заявка на действие без слов Шики. Устная речь Шики не заявлена."
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
@@ -545,9 +557,8 @@ class Turn:
         if isinstance(positions, str) and positions.strip():
             result["positions"] = positions
         if minimal:
-            # Preserve the last confirmed roster/objects/mechanics if the
-            # proposed update is broken; the exact scene remains the source.
-            result.pop("facts", None)
+            # Drop the faulty update, retain separately source-verified
+            # semantic rows and all confirmed mechanical changes.
             result.pop("positions", None)
             return result
         delta = value.get("delta")

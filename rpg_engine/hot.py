@@ -858,7 +858,7 @@ def _dump_hot(data):
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
-def _append_log(state_dir, session, turns):
+def _append_log(state_dir, session, turns, *, submitted=None):
     path = Path(state_dir) / f"archive/session-{session:03}-turns.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
     rows = {}
@@ -872,7 +872,7 @@ def _append_log(state_dir, session, turns):
         row = history_access.journal_row(turn)
         # Disambiguate an accepted version with identical prose but changed mechanics.
         if turn["id"] in withdrawn:
-            row["source_turn_sha256"] = history_access.turn_digest(turn)
+            row["source_turn_sha256"] = (submitted or {}).get(turn["id"]) or history_access.turn_digest(turn)
         rows[turn["id"]] = row
     ordered = sorted(rows.values(), key=lambda row: turn_number(row["id"]))
     path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in ordered),
@@ -1436,6 +1436,7 @@ def fold(state_dir):
     mark("setup")
     visited = None
     applied = []
+    submitted = {}
     amended = []
     archived = None
     for turn in turns:
@@ -1509,6 +1510,7 @@ def fold(state_dir):
                         hot.setdefault("_hides", {})[key] = card["hides"]
             if apply_turn(hot, turn, narrative_entry=narrative_entry):
                 hot.setdefault("fold", {})["turn_digest"] = fingerprint
+                submitted[turn["id"]] = fingerprint
                 applied.append(turn)
                 if amendment:
                     amended.append(turn["id"])
@@ -1569,7 +1571,7 @@ def fold(state_dir):
     for turn in applied:
         by_session.setdefault(turn_number(turn["id"])[0], []).append(turn)
     for session, batch in by_session.items():
-        _append_log(state_dir, session, batch)
+        _append_log(state_dir, session, batch, submitted=submitted)
         from . import agent_memory
         agent_memory.record(state_dir, session, batch)
     from . import wiki

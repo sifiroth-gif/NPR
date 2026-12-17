@@ -160,7 +160,7 @@ class Context:
                 self.primary[ident] = row
                 continue
             path = self.state / "archive/turns" / ident.split(".")[0] / (ident + ".md")
-            if path.is_file():
+            if path.is_file() and ident not in self.episode.versions:
                 raw = path.read_text(encoding="utf-8")
                 _require(raw.startswith(f"# Ход \x60{ident}\x60\n"), "Archive ID mismatch")
                 self.primary[ident] = raw
