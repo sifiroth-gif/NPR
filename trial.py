@@ -151,7 +151,6 @@ def main():
         git.git(state,"push","--force-with-lease="+ref+":"+old,"origin",commit+":"+ref)
     def publish(parent,filename,record,old):
         oid=git.git(state,"hash-object","-w","--stdin",data=(dumps(record)+"\n").encode()).decode().strip()
-        git.git(state,"read-tree",parent)
         git.git(state,"update-index","--add","--cacheinfo","100644",oid,filename)
         tree=git.git(state,"write-tree").decode().strip()
         assert git.git(state,"diff","--name-only",parent,tree).decode().splitlines()==[filename]
@@ -172,6 +171,7 @@ def main():
         folder=Path(tempfile.mkdtemp())
         if phase=="prepare":
             packet=timed("prepare",lambda:b.execute("prepare",{"player":player,"until":end,"pins":pins},state,folder,seal,live=False,emit=emit,models=models))
+            report["keeper_facts"]=len(packet["packet"]["memory"])
             public={"capsule":packet["capsule"],"sealed":b._encrypt(seal,packet["packet"],"packet")}
             report["packet_bytes"]=len(dumps(public))
             owned=timed("publication",lambda:publish(head,"TRIAL.json",public,""))
@@ -187,7 +187,7 @@ def main():
             world=hot._read_state(state)[0]
             choice=timed("arbitration",lambda:adjudicate(name,player,outcome,nxt,world,end))
             ans=timed("finish",lambda:b.execute("finish",{"capsule":rec["capsule"],"arbitration":choice},state,folder,seal,live=False,emit=emit,models=models))
-            git.git(state,"read-tree",owned)
+            git.git(state,"update-index","--add","--cacheinfo","100644",git.git(state,"rev-parse",owned+":TRIAL.json").decode().strip(),"TRIAL.json")
         else:
             timed("fixture_ref",lambda:push(head,""))
             owned=head
@@ -237,6 +237,7 @@ def main():
         report.update(status="failed",error=type(e).__name__,trace=[(Path(x.filename).name,x.lineno) for x in traceback.extract_tb(e.__traceback__)[-7:]])
         if isinstance(e,b.ProviderUnavailable):
             report["role"]=e.role
+            report["provider_reason"]=next((x for x in ("incomplete structured","unexpected structured","malformed structured","finish","transport","missing") if e.reason.startswith(x)),"other")
             if re.fullmatch(r"http [0-9]+",e.reason):report["http"]=e.reason
         raise SystemExit(1) from None
     finally:
