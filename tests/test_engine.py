@@ -96,6 +96,19 @@ class CampaignTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unavailable"):
             self.game.entry("event", "secret")
 
+    def test_exact_session_archive_keeps_long_scene_without_truncation(self):
+        prose = "Сцена. " * 4015
+        self.assertGreater(len(prose), 28000)
+        with self.assertRaisesRegex(ValueError, "maximum 20000"):
+            self.game.prepare(packet(text=prose))
+        original = packet(id="s47.played.018", text=prose,
+                          source_ref="archive/session-047-turns.jsonl#s47.text.018",
+                          source_status="exact", input_mode="direction")
+        receipt = self.game.prepare(original)
+        self.game.confirm(original["id"], receipt["draft_sha"])
+        self.assertEqual(self.game.entry("turn", original["id"], audience="gm")["text"], prose)
+        self.assertEqual(self.game.verify()["revision"], 1)
+
     def test_rejected_candidate_leaves_world_and_fts_untouched(self):
         events = [event("one", fact("open", True, "player_known"), summary="Unique clue"),
                   event("two", {"op": "delete_fact", "subject": "gate", "name": "absent"})]

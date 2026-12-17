@@ -123,7 +123,17 @@ def turn_value(packet):
     revision_value(packet["expected_revision"])
     world.time_value(packet["at"], "turn at")
     world.text_value(packet["location"], "turn location", 500)
-    world.text_value(packet["text"], "GM response", 20000)
+    # Session closure replays an already accepted, exact live journal row.
+    # Do not impose the live input limit on that primary source.
+    source = packet.get("source_ref")
+    archived = (packet.get("source_status") == "exact" and isinstance(source, str)
+                and re.fullmatch(r"archive/session-(\d{3})-turns\.jsonl#s(\d{2,})\.text\.(\d{3,})", source))
+    if (archived and int(archived[1]) == int(archived[2])
+            and packet["id"] == f"s{int(archived[1])}.played.{archived[3]}"):
+        if not isinstance(packet["text"], str) or not packet["text"].strip():
+            raise ValueError("GM response: expected nonempty exact archive text")
+    else:
+        world.text_value(packet["text"], "GM response", 20000)
     player_input = packet["player_input"]
     if not isinstance(player_input, str) or len(player_input) > 20000:
         raise ValueError("player_input must be text of at most 20000 characters")
