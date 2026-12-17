@@ -31,6 +31,7 @@ PINS = "NPR_PINS.json"
 SCHEMA = "npr-chat/1"  # legacy administrative transport
 PLAIN_SCHEMA = "npr-chat/2"
 PREPARED = "NPR_PREPARED.json"
+RECOVERY = "NPR_RECOVERY.json"
 LIMIT = 5 * 1024 * 1024
 HEX = re.compile(r"[0-9a-f]{40}")
 
@@ -227,6 +228,35 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         prior["turns"].append(accepted)
         return {"status": "verified", "id": accepted["id"], "accepted": accepted,
                 "replay": _encrypt(capsule_key, prior, "rehearsal history")}
+    # Include any primary sources retrieved by the writer during this finish.
+    capsule = _capsule(flow, capsule["pins"], capsule["fingerprint"], False)
+    return _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit)
+
+
+class PublicationDraft(DraftAvailable):
+    """An admitted turn whose publication failed; never regenerate its prose."""
+
+    def __init__(self, capsule, accepted):
+        super().__init__(accepted["gm"], "publication")
+        self.capsule = capsule
+        self.accepted = accepted
+
+
+def _resume_publication(state, pins_dir, checkpoint, models, emit):
+    from . import hot, overlay
+    capsule, accepted = checkpoint["capsule"], checkpoint["accepted"]
+    require(capsule["roles"] == ROLES and capsule["rehearsal"] is False,
+            "Recovery belongs to another role binding or environment")
+    raw = gitio._turn(state, "HEAD")
+    decision = overlay.cas_decision(capsule["basis"], raw, accepted)
+    if decision["status"] == "already_written":
+        return {"status": "saved", "id": accepted["id"], "gm": accepted["gm"],
+                "content_sha": decision["sha"]}
+    if decision["status"] != "retry_same_sha":
+        raise gitio.Conflict("Recovery predecessor changed")
+    hot.validate_turn(accepted)
+    current = _restore(state, pins_dir, capsule, models, emit)
+    current._check_transition(accepted)
     return _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit)
 
 
@@ -239,7 +269,7 @@ def _publish_or_keep_draft(state, pins_dir, capsule, accepted, models, emit):
     except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError) as error:
         # A conflict does not authorize applying a scene to a different basis.
         # Return the actual prose, explicitly uncommitted, rather than losing it.
-        raise DraftAvailable(accepted["gm"], "publication") from error
+        raise PublicationDraft(capsule, accepted) from error
 
 
 def _save_live(state, pins_dir, capsule, accepted, models, emit):
@@ -407,23 +437,67 @@ def _plain_worker(chat, state, ref, raw, request, seal):
             and re.fullmatch(r"[A-Za-z0-9._-]{8,100}", request["nonce"])
             and isinstance(request["payload"], dict)
             and len(raw) <= LIMIT, "Invalid plain command")
+    from time import monotonic
+    total_start = monotonic()
     nonce, op = request["nonce"], request["op"]
     prior = _read(chat / RESULT) if (chat / RESULT).is_file() else {}
     if prior.get("nonce") == nonce and "status" in prior:
         _fold_output(prior["status"] == "saved")
-        return
+        return prior
     body = dict(request["payload"])
     saved_files = {}
-    emit = lambda event: print(dumps(event), flush=True)
+    emit = lambda event: print(dumps({"nonce": nonce, "op": op, **event}), flush=True)
+    pending = prior.get("status") == "draft" and prior.get("recoverable") is True
+    # Keep a recoverable draft available even if a different request is sent
+    # accidentally. It may be explicitly rejected, but never silently erased.
+    if pending and (op not in ("resume", "discard_draft") or body != {"reply_to": prior["nonce"]}):
+        blocked = {**prior, "nonce": nonce, "blocked_by": prior["nonce"]}
+        recovery = _read(chat / RECOVERY)
+        require(recovery["nonce"] == prior.get("recovery_nonce", prior["nonce"]), "Missing recovery record")
+        blocked["recovery_nonce"] = recovery["nonce"]
+        _send(chat, ref, raw, {RESULT: blocked})
+        return blocked
     try:
-        require(op in ("play", "prepare", "revise", "finish", "consult"), "Unknown plain operation")
+        require(op in ("play", "prepare", "revise", "finish", "consult", "resume", "discard_draft"),
+                "Unknown plain operation")
         body = _peer_reply(op, body, prior)
         with tempfile.TemporaryDirectory(prefix="npr-pins-") as folder:
             pins_dir = Path(folder)
             available = {}
-            if (chat / PINS).is_file():
+            if op in ("resume", "discard_draft"):
+                require(pending and body == {"reply_to": prior["nonce"]}, "No matching recoverable draft")
+                recovery = _read(chat / RECOVERY)
+                original = prior.get("recovery_nonce", prior["nonce"])
+                require(recovery["nonce"] == original, "Recovery request mismatch")
+                checkpoint = _decrypt(seal, recovery["sealed"], "publication draft:" + original)
+                require(checkpoint["accepted"]["gm"] == prior["gm"], "Recovery scene mismatch")
+                if op == "discard_draft":
+                    # Never label a confirmed turn as discarded. A lost
+                    # acknowledgement may have left a draft response.
+                    from . import overlay
+                    observed = overlay.cas_decision(checkpoint["capsule"]["basis"],
+                                                    gitio._turn(state, "HEAD"), checkpoint["accepted"])
+                    if observed["status"] == "already_written":
+                        result = {"status": "saved", "id": checkpoint["accepted"]["id"],
+                                  "gm": checkpoint["accepted"]["gm"], "content_sha": observed["sha"]}
+                    elif observed["status"] == "retry_same_sha":
+                        result = {"status": "discarded", "reply_to": original}
+                    else:
+                        # Preserve the sealed draft until a developer can resolve
+                        # the changed predecessor; do not silently clear it.
+                        raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"])
+                else:
+                    try:
+                        result = _resume_publication(state, pins_dir, checkpoint, Models(emit), emit)
+                    except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
+                            OSError, subprocess.SubprocessError) as error:
+                        raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"]) from error
+                saved_files[RECOVERY] = {"nonce": nonce, "cleared": True}
+            elif (chat / PINS).is_file():
                 available = _decrypt(seal, _read(chat / PINS)["sealed"], "chapter cache")
-            if op == "consult":
+            if op in ("resume", "discard_draft"):
+                pass
+            elif op == "consult":
                 result = execute_consultation(body, state, pins_dir, available, emit)
             elif op == "play":
                 result = execute_dialogue(body, state, pins_dir, available, emit)
@@ -449,6 +523,19 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     except PeerQuestion as question:
         result = {"status": "consultation", "from": question.sender, "to": "gpt",
                   "question": question.question, "question_basis": _question_basis(op, request["payload"])}
+    except PublicationDraft as draft:
+        # Seal the admitted delta and exact source snapshot, never expose
+        # author-only material on the public transport branch. This is not a
+        # game-state write. A subsequent resume performs CAS only.
+        result = {"status": "draft", "gm": draft.gm, "saved": False,
+                  "reason": draft.phase, "recoverable": True}
+        try:
+            saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(
+                seal, {"capsule": draft.capsule, "accepted": draft.accepted},
+                "publication draft:" + nonce)}
+        except (ValueError, TypeError, OSError):
+            result["recoverable"] = False
+        emit({"stage": "publication_draft", "recoverable": result["recoverable"]})
     except DraftAvailable as draft:
         result = {"status": "draft", "gm": draft.gm, "saved": False, "reason": draft.phase}
     except NeedsArbitration as required:
@@ -465,11 +552,14 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
-    saved_files[RESULT] = {"nonce": nonce, "roles": ROLES, **result}
-    from time import monotonic
+    envelope = {"nonce": nonce, "roles": ROLES, **result}
+    saved_files[RESULT] = envelope
     started = monotonic()
     _send(chat, ref, raw, saved_files)
     emit({"stage": "publish_result", "seconds": round(monotonic() - started, 3)})
+    emit({"stage": "execution_total", "status": result["status"],
+          "seconds": round(monotonic() - total_start, 3)})
+    return envelope
 
 
 def worker(chat, state):
