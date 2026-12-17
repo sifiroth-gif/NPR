@@ -204,7 +204,8 @@ class Turn:
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
                 "sources": {i: row["gm"] for i, row in self.data["sources"].items() if row.get("gm")},
-                "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA}
+                "finish_input": "arbitration", "arbitration_format": ARBITRATION_SCHEMA,
+                "arbitration_rules": prompts.ARBITRATE}
 
     def prepare_dialogue(self, at):
         """A routine scene uses confirmed state, not three remote model calls.
@@ -343,12 +344,18 @@ class Turn:
         author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
         skill = (ROOT / "skills/dark-literary-gm/SKILL.md").read_text(encoding="utf-8")
         system = prompts.WRITE + "\n\n" + author + "\n\n" + skill + "\n\n" + sample
+        ordinary = "decision" not in self.outcome
+        fields = [key for key in PROJECTION_FIELDS
+                  if not ordinary or key not in {"entity_facts", "canon+", "cognition"}]
         draft = self.models.call("writer", "write", system, {
             "player": self.player, "scene_context": packet, "present": actors, "people": people,
             "turn_id": turn["id"], "units": player_gate.units(self.player),
-            "evidence": evidence, "editable_fields": PROJECTION_FIELDS,
+            "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         })
-        return self.finish(draft["scene"], projection=draft["projection"])
+        projection = draft["projection"]
+        # A note about somebody absent cannot change their card or prevent saving the scene.
+        states = {actor: state for actor, state in projection.get("states", {}).items() if actor in actors}
+        return self.finish(draft["scene"], projection={**projection, "states": states})
 
     def _base_turn(self, outcome):
         nxt = self.ctx.nxt

@@ -1,4 +1,4 @@
-"""The author is in ChatGPT. These roles return structured working data only."""
+"""Role prompts for the literary turn."""
 
 WRITE = """Ты выполняешь авторскую роль, описанную в приложенных литературных материалах.
 Арбитраж GPT и заявка игрока задают исход, но форму сцены выбираешь ты.

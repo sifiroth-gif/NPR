@@ -1,4 +1,4 @@
-"""GitHub Actions transport for the one NPR game cycle. Only GPT supplies the prose."""
+"""GitHub Actions transport for the NPR game cycle."""
 from __future__ import annotations
 
 import argparse
@@ -364,7 +364,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
     _fold_output(result.get("status") == "saved")
-    saved_files[RESULT] = {"nonce": nonce, **result}
+    saved_files[RESULT] = {"nonce": nonce, "roles": ROLES, **result}
     _send(chat, ref, raw, saved_files)
 
 

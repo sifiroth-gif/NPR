@@ -85,7 +85,8 @@ class Models:
         if stage == "write":
             assert role == "writer" and "Скрытый мотив" not in repr(data)
             return {"scene": GM, "projection": {"line": "Шики кивнул.",
-                     "situation": "Экземпляр остался у Нори.", "states": {"nori": "Папка на коленях."}}}
+                     "situation": "Экземпляр остался у Нори.",
+                     "states": {"nori": "Папка на коленях.", "absent": "В другом месте."}}}
         if stage in ("extract", "repair_memory"):
             return {"line": "Нори удерживает экземпляр.",
                     "situation": "Шики кивнул у стола. Экземпляр остался у Нори.",
@@ -120,6 +121,7 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(turn["gm"], GM)
         self.assertEqual(turn["review"]["agency"]["units"], ["done"])
         self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
+        self.assertNotIn("absent", turn["d"]["cast"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
 
     def test_dialogue_cannot_cross_clock_or_open_reaction(self):
