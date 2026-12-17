@@ -171,6 +171,20 @@ class TurnTests(unittest.TestCase):
         self.assertIn("s42.text.017", sources.call_args.args[0])
         self.assertIn("s45.text.031", sources.call_args.args[0])
 
+    def test_treatment_packet_preserves_residual_without_inventing_a_diagnosis(self):
+        flow = self.flow()
+        flow.prepare(recall="local")
+        ans = self.models.arbitration()
+        ans["d"]["heal"] = [{"who": "nori", "where": "предплечье", "stop": True,
+                             "residual": {"lost": "слабость кисти"}},
+                            {"who": "absent", "where": "скрытая травма", "stop": True}]
+        ans["decision"]["result"] = "Кровотечение остановлено."
+        visible = flow.arbitrate(ans)
+        self.assertEqual(visible["treatment"], [{"patient": "nori", "site": "предплечье",
+                         "bleeding_stopped": True, "remaining_impairment": "слабость кисти"}])
+        self.assertNotIn("скрытая травма", repr(visible))
+        self.assertIn("Предел осмотра", visible["boundary"])
+
     def test_grace_does_not_inform_writer_or_require_a_keeper(self):
         from unittest.mock import patch
         flow = self.flow()

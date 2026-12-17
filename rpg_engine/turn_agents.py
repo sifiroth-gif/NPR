@@ -422,11 +422,27 @@ class Turn:
                    and roll.get("cat") in bands.CATEGORIES]
         if results:
             visible["combat_results"] = results
-        # Only the treatment itself, for a patient in view. No private diagnosis.
+        # The target, haemostasis and residual deficit are separate facts.
+        # Do not expose hidden injuries or infer a diagnosis from a symptom.
         if d.get("heal"):
-            visible["treatment"] = [{"patient": step["who"], "site": public_text(step["where"])}
-                                    for step in d["heal"] if isinstance(step, dict) and step.get("where")
-                                    and step.get("who") in ("shiki", *d["scene"]["present"])]
+            care = []
+            for step in d["heal"]:
+                if not isinstance(step, dict) or step.get("who") not in ("shiki", *d["scene"]["present"]):
+                    continue
+                result = {"patient": step["who"]}
+                if step.get("where"):
+                    result["site"] = public_text(step["where"])
+                if step.get("stop") is True:
+                    result["bleeding_stopped"] = True
+                residual = step.get("residual") or {}
+                if isinstance(residual, dict) and residual.get("lost"):
+                    result["remaining_impairment"] = public_text(residual["lost"])
+                care.append(result)
+            if care:
+                visible["treatment"] = care
+                visible["boundary"] = ("Предел осмотра и лечения задан в outcome и treatment. "
+                                       "Симптом сам по себе не устанавливает причину или новое повреждение. "
+                                       + visible["boundary"])
         self.outcome, self.locked = answer, locked
         return visible
 

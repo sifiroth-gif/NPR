@@ -168,6 +168,17 @@ def main():
         seal=b._derive(key,"isolated "+run+name)
         pins=b._decrypt(key,b._read(chat/b.PINS)["sealed"],"chapter cache")
         models=Models(emit)
+        from rpg_engine.turn_agents import Turn
+        errors=[]
+        original_finish=Turn.finish
+        def diagnostic(self,gm,projection=None):
+            try:
+                return original_finish(self,gm,projection=projection)
+            except (ValueError,TypeError,KeyError,AttributeError,OverflowError) as err:
+                shape={k:list(v.keys())[:8] if isinstance(v,dict) else type(v).__name__ for k,v in (projection.get("delta") or {}).items()}
+                errors.append([str(err)[:200], shape, [(Path(x.filename).name,x.lineno) for x in traceback.extract_tb(err.__traceback__)[-4:]]])
+                raise
+        Turn.finish=diagnostic
         folder=Path(tempfile.mkdtemp())
         if phase=="prepare":
             packet=timed("prepare",lambda:b.execute("prepare",{"player":player,"until":end,"pins":pins,"recall":"keeper" if name=="conflict" else "local"},state,folder,seal,live=False,emit=emit,models=models))
@@ -232,7 +243,7 @@ def main():
         # Solely for qualitative reading by the tester. No state, prompts, model metadata or credentials.
         pk=b.X25519PrivateKey.generate()
         box=b._shared(pk,"tSPVsvGoudaDEqjNBAyBTCmtKS7ORF8SUGzVx4CGbCM=")
-        print("TEST_READING",b._b64(pk.public_key().public_bytes_raw()),b._encrypt(box,{"gm":accepted["gm"]},"reading"))
+        print("TEST_READING",b._b64(pk.public_key().public_bytes_raw()),b._encrypt(box,{"gm":json.dumps(errors,ensure_ascii=False)+"\n"+accepted["gm"]},"reading"))
     except BaseException as e:
         report.update(status="failed",error=type(e).__name__,trace=[(Path(x.filename).name,x.lineno) for x in traceback.extract_tb(e.__traceback__)[-7:]])
         if isinstance(e,b.ProviderUnavailable):

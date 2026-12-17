@@ -5,130 +5,6 @@ on:
 permissions:
   contents: write
 jobs:
-  routine_a_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: routine_a
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  routine_b_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: routine_b
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  long_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: long
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  ensemble_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: ensemble
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  emotion_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: emotion
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  recall_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: recall
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  conflict_prepare:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: prepare
-      scenario: conflict
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  conflict_finish:
-    needs: conflict_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
-      scenario: conflict
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  event_play:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: play
-      scenario: event
-      state: e019583d180bed05fa8f8d932a80decb03465aed
-  interrupt_prepare:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: prepare
-      scenario: interrupt
-      state: e019583d180bed05fa8f8d932a80decb03465aed
-  interrupt_finish:
-    needs: interrupt_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
-      scenario: interrupt
-      state: e019583d180bed05fa8f8d932a80decb03465aed
-  combat_open_prepare:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: prepare
-      scenario: combat_open
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  combat_open_finish:
-    needs: combat_open_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
-      scenario: combat_open
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  reaction_prepare:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: prepare
-      scenario: reaction
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  reaction_finish:
-    needs: reaction_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
-      scenario: reaction
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  combat_roll_prepare:
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: prepare
-      scenario: combat_roll
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
-  combat_roll_finish:
-    needs: combat_roll_prepare
-    uses: ./.github/workflows/isolated-phase.yml
-    secrets: inherit
-    with:
-      phase: finish
-      scenario: combat_roll
-      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
   medical_prepare:
     uses: ./.github/workflows/isolated-phase.yml
     secrets: inherit
@@ -144,10 +20,60 @@ jobs:
       phase: finish
       scenario: medical
       state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  routine_b_play:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: play
+      scenario: routine_b
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  long_play:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: play
+      scenario: long
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  event_play:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: play
+      scenario: event
+      state: e019583d180bed05fa8f8d932a80decb03465aed
+  ensemble_play:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: play
+      scenario: ensemble
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  recall_play:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: play
+      scenario: recall
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
   resume_play:
     uses: ./.github/workflows/isolated-phase.yml
     secrets: inherit
     with:
       phase: play
       scenario: resume
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  conflict_prepare:
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: prepare
+      scenario: conflict
+      state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
+  conflict_finish:
+    needs: conflict_prepare
+    uses: ./.github/workflows/isolated-phase.yml
+    secrets: inherit
+    with:
+      phase: finish
+      scenario: conflict
       state: c7d03801eef81da9c23ab0e725f3491dcad99f1c
