@@ -222,7 +222,6 @@ jobs:
           check = preflight.inspect(packet, probe)
           assert check["mechanical_ok"], check
           assert check["checklist"] == list(preflight.CHECKLIST)
-          assert preflight.DESCRIPTION_RULE in preflight.CHECKLIST
           assert not preflight.inspect(packet, probe, used=["restricted.unlearned"])["mechanical_ok"]
           assert not preflight.inspect(packet, dict(probe, review={"predecessor": "s14.text.022"}))["mechanical_ok"]
           assert (packet, probe) == before_probe

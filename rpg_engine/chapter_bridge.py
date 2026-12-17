@@ -24,6 +24,22 @@ try {
 """
 
 
+def clean_proposal(plan, packet, decision):
+    """Discard impossible chapter IDs from a model proposal, never a legal new intervention.
+
+    Prior marks and event IDs are not new interventions. A known, new signal still goes
+    through all original timing, causal, roll and access checks in narrative.js.
+    """
+    if not plan:
+        return decision
+    signals = json.loads(plan["content"])["signals"]
+    previous = (packet["narrative"].get("progress") or {}).get("marks") or {}
+    items = decision["interventions"]
+    return {**decision, "interventions": [
+        row for row in items if isinstance(row, dict) and row.get("id") in signals
+        and row["id"] not in previous]}
+
+
 def lock(plan, packet, turn, decision):
     if not plan:
         require(not decision["interventions"] and not decision["disclosures"],

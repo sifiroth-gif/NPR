@@ -114,7 +114,7 @@ def files_in(root, *, campaign="shiki"):
         if folder.is_dir():
             found.extend(folder.rglob("*.json"))
     for name in ("lore.json", "SCENE_PACK.json", "WORLD_ONTOLOGY.md",
-                 "WORLD_LORE.md", "GM_PROTOCOL.md"):
+                 "WORLD_LORE.md", "GM_CORE.md"):
         p = base / name
         if p.is_file():
             found.append(p)

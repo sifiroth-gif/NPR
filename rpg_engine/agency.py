@@ -1,4 +1,4 @@
-"""Validate the shape and binding of an arbiter's semantic player-agency review."""
+"""Validate the technical registration of player declarations and exact prose binding."""
 from .agent_api import require, sha_text
 from .player_gate import units
 

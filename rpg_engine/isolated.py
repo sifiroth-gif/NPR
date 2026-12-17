@@ -49,7 +49,7 @@ def _arbiter_rules(nxt):
     """Deduplicate by ID without changing original text, order or archive."""
     technical = ("cursor", "next_id", "place", "lag", "directives", "ages", "news_id", "news_offer", "fusion_profile",
                  "must", "offscreen", "due", "dice", "chakra", "capabilities", "medical",
-                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc")
+                 "fences", "canon", "scene_facts", "state_sources", "reaction_window", "arc", "narrative")
     rules = {key: copy.deepcopy(nxt[key]) for key in technical if key in nxt}
     directives = rules.get("directives") or {}
     ids, values = directives.get("standing_ids", []), directives.get("standing", [])
@@ -127,7 +127,7 @@ def _active_card(card):
 
 class Context:
     """One pinned snapshot. Private material goes only to the designated arbiter."""
-    def __init__(self, state, *, pins=None, receipts=()):
+    def __init__(self, state, *, pins=None, receipts=(), local_only=False):
         self.state = Path(state)
         self.nxt, local = current(self.state, receipts)
         self.episode = Episode(state, self.nxt, local)
@@ -160,7 +160,7 @@ class Context:
         if isinstance(positions, str) and positions.strip():
             self.episode.body["positions"] = public_text(positions)
         self.plan = _chapter(self.state, self.nxt, pins, self.world)
-        self.story = _story(self.state, self.nxt, pins)
+        self.story = {} if local_only else _story(self.state, self.nxt, pins)
         self.cards = {}
         self.local = local
         self.primary = {}

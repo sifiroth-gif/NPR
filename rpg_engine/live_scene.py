@@ -344,13 +344,6 @@ def build(hot, turns, *, alignments=None, entity_ledger=None, memory_index=None)
     return result
 
 
-def _requires_review(turn):
-    player = turn.get("player", "")
-    gm = turn.get("gm", "")
-    return bool(scene_gate.SENSITIVE.search(player) or
-                (scene_gate.NOVELTY.search(gm) and scene_gate.DISCLOSURE.search(gm)))
-
-
 def validate_admission(hot, turn, *, policy, accepted=()):
     """Fail closed on absent source review, fabricated actor knowledge and ignored clocks.
 

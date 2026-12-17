@@ -1,7 +1,7 @@
 name: NPR literary turn
 on:
   push:
-    branches: [npr/chat, architecture/literary-orchestration]
+    branches: [architecture/literary-orchestration]
     paths: [NPR_REQUEST.json]
   workflow_dispatch:
 permissions:
@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   turn:
-    if: github.repository == 'sifiroth-gif/NPR' && (github.ref == 'refs/heads/npr/chat' || github.ref == 'refs/heads/architecture/literary-orchestration')
+    if: github.repository == 'sifiroth-gif/NPR' && github.ref == 'refs/heads/architecture/literary-orchestration'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 2
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref_name == 'npr/chat' && 'main' || github.sha }}
+          ref: ${{ github.sha }}
           path: _engine
           persist-credentials: false
       - name: Read command phase
@@ -33,13 +33,13 @@ jobs:
             op=$(jq -er '.op' _chat/NPR_REQUEST.json)
           fi
           case "$op" in
-            bootstrap|configure|prepare|revise|finish) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
+            bootstrap|configure|prepare|revise|finish|play) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
       - uses: actions/checkout@v4
-        if: steps.phase.outputs.op != 'bootstrap'
+        if: steps.phase.outputs.op != 'bootstrap' && steps.phase.outputs.op != 'play'
         with:
-          ref: ${{ github.ref_name == 'npr/chat' && 'game-state/shiki' || 'backup/shiki-before-literary-orchestration-2026-12-16' }}
+          ref: 90fd1676c238b1322b4301995d889ea8174b3451
           path: _state
           fetch-depth: 24
           filter: blob:none
@@ -48,26 +48,44 @@ jobs:
             !/campaign.sqlite
             !/recovery/sqlite/
           sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: steps.phase.outputs.op == 'play'
+        with:
+          ref: 90fd1676c238b1322b4301995d889ea8174b3451
+          path: _state
+          fetch-depth: 24
+          sparse-checkout: |
+            /recovery/
+            !/recovery/sqlite/
+            /memory/
+            /campaigns/shiki/plans/
+            /archive/session-*-turns.jsonl
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install inference and transport dependencies
-        run: pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
+          cache: pip
+          cache-dependency-path: |
+            _engine/requirements-chat.txt
+            _engine/requirements-meaning.txt
+      - name: Ensure server-side cache dependency
+        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || pip install --disable-pip-version-check -q -r _engine/requirements-chat.txt
       - name: Install E5 runtime
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
         run: pip install --disable-pip-version-check -q -r _engine/requirements-meaning.txt
       - name: Cached E5 model
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
+        id: meaning-cache
+        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise' || steps.phase.outputs.op == 'configure'
         uses: actions/cache@v4
         with:
           path: .npr-meaning
           key: npr-meaning-e5small-ffdcc22a
       - name: Prepare E5 if cold
-        if: steps.phase.outputs.op == 'prepare' || steps.phase.outputs.op == 'revise'
+        if: steps.meaning-cache.outcome == 'success' && steps.meaning-cache.outputs.cache-hit != 'true'
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
-      - name: Execute the authenticated chat command
+      - name: Execute the chat command
         id: exchange
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
@@ -86,7 +104,7 @@ jobs:
           python -m rpg_engine.chat_bridge worker --chat _chat --state _state
 
       - name: Dispatch the existing fold after a successful CAS
-        if: always() && steps.exchange.outputs.saved == 'true' && github.ref_name == 'npr/chat'
+        if: always() && steps.exchange.outputs.saved == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run npr-live-memory.yml --repo sifiroth-gif/NPR --ref game-state/shiki

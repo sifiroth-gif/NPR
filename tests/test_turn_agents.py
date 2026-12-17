@@ -10,7 +10,7 @@ from pathlib import Path
 from rpg_engine import agent_memory, fight, hot, isolated, overlay, player_gate
 from rpg_engine.agent_api import ProviderUnavailable, sha_text
 from rpg_engine.scene_host import Conflict, git, publish, snapshot
-from rpg_engine.turn_agents import AuthorRevision, Turn
+from rpg_engine.turn_agents import NeedsArbitration, Turn
 from tests.test_hot import base
 
 AT, END = "0028-09-16T15:02:00", "0028-09-16T15:02:01"
@@ -62,18 +62,11 @@ class Models:
     def __init__(self):
         self.stages = []
         self.failure = None
-        self.author = False
         self.malformed = False
 
-    def call(self, role, stage, prompt, data, **kwargs):
-        self.stages.append(stage)
-        if stage == self.failure:
-            raise ProviderUnavailable(role, "rate limited")
-        if stage == "recall":
-            return {"facts": [fact("condition", "У Нори папка.", OLD)]}
-        if stage in ("arbitrate", "revise"):
-            acts = ["Нори ждёт"] if stage == "arbitrate" else ["Нори придерживает папку"]
-            return {"at": END, "place": "Кабинет",
+    def arbitration(self, *, revised=False):
+        acts = ["Нори придерживает папку"] if revised else ["Нори ждёт"]
+        return {"at": END, "place": "Кабинет",
                     "d": {"scene": {"present": ["nori"], "positions": "У стола"},
                           "clocks": {"courier": {"done": "Курьер независимо отправил письмо."}}},
                     "decision": {"result": "Шики кивнул", "change": "Разговор продолжается",
@@ -82,17 +75,25 @@ class Models:
                     "visible": {"setting": "Папка у Нори.", "shiki": "Ноет плечо.", "senses": "Шорох бумаги.",
                                 "people": [], "boundary": "Разговор открыт.", "history": []},
                     "suggestion": "Нори придерживает папку"}
+
+    def call(self, role, stage, prompt, data, **kwargs):
+        self.stages.append(stage)
+        if stage == self.failure:
+            raise ProviderUnavailable(role, "rate limited")
+        if stage == "recall":
+            return {"facts": [fact("condition", "У Нори папка.", OLD)]}
+        if stage == "write":
+            assert role == "writer" and "Скрытый мотив" not in repr(data)
+            return {"scene": GM, "projection": {"line": "Шики кивнул.",
+                     "situation": "Экземпляр остался у Нори.", "states": {"nori": "Папка на коленях."}}}
         if stage in ("extract", "repair_memory"):
             return {"line": "Нори удерживает экземпляр.",
                     "situation": "Шики кивнул у стола. Экземпляр остался у Нори.",
                     "states": {"nori": "Папка на коленях."},
-                    "facts": [fact("action", "Экземпляр остаётся у Нори", NEW)]}
-        if self.author:
-            return {"status": "author", "scope": "player_will", "actor": "shiki",
-                    "quote": "Шики кивнул.", "issue": "Изменилось решение Шики."}
-        if self.malformed and stage == "submit_review":
-            return {"status": "accept", "units": [], "evidence": {}, "delta": {}}
-        return {"status": "accept", "units": ["done"], "evidence": {}, "delta": {}, "memory": []}
+                    "facts": [fact("action", "Экземпляр остаётся у Нори", NEW)],
+                    "units": [] if self.malformed and stage == "extract" else ["done"],
+                    "evidence": [], "patch": []}
+        raise AssertionError("Unexpected external stage: " + stage)
 
 
 class TurnTests(unittest.TestCase):
@@ -107,14 +108,56 @@ class TurnTests(unittest.TestCase):
     def flow(self):
         return Turn(isolated.Context(self.root), self.models, PLAYER, new_chat=True)
 
+    def settle(self, flow):
+        flow.prepare()
+        return flow.arbitrate(flow.models.arbitration())
+
+    def test_dialogue_uses_only_the_fast_writer(self):
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        turn = flow.write(outcome="Шики кивнул.")
+        self.assertEqual(self.models.stages, ["write"])
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(turn["review"]["agency"]["units"], ["done"])
+        self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
+        self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+
+    def test_dialogue_cannot_cross_clock_or_open_reaction(self):
+        flow = self.flow()
+        flow.ctx.world.setdefault("offscreen", {}).setdefault("clocks", {})["deadline"] = {
+            "what": "Отправить письмо", "due": END}
+        with self.assertRaises(NeedsArbitration):
+            flow.prepare_dialogue(END)
+        flow.ctx.nxt["reaction_window"] = {"id": OLD}
+        with self.assertRaises(NeedsArbitration):
+            flow.prepare_dialogue(AT)
+        self.assertEqual(self.models.stages, [])
+
+    def test_duplicate_unrequested_evidence_does_not_block_prose(self):
+        class Keeper(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["evidence"] = [{"id": "noise", "quote": "Шики кивнул."}] * 2
+                return answer
+
+        models = Keeper()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        self.settle(flow)
+        self.assertEqual(flow.finish(GM)["gm"], GM)
+        self.assertEqual(models.stages, ["recall", "extract"])
+
     def test_prepare_revise_and_save_with_independent_clock(self):
         before = (self.root / hot.TURN_PATH).read_bytes()
         flow = self.flow()
-        writer = flow.prepare()
+        packet = flow.prepare()
+        self.assertEqual(packet["roles"], {"arbiter": "GPT", "writer": "deepseek-flash"})
+        self.assertNotIn("chapter", packet)
+        writer = flow.arbitrate(self.models.arbitration())
         self.assertIn("Ноет плечо", writer["shiki"])
         self.assertIn(PREVIOUS, writer["episode"].values())
         self.assertNotIn("Скрытый мотив", repr(writer))
-        revised = flow.revise("Нори придерживает папку. Реплики и ожидание решает автор.")
+        revised = flow.revise(self.models.arbitration(revised=True))
         self.assertEqual(revised["acts"], ["Нори придерживает папку"])
         with self.assertRaises(ValueError):
             flow.revise("Второй пересчёт")
@@ -149,13 +192,13 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(next_context.nxt["cursor"], NEW)
         self.assertIn(GM, next_context.episode.recent.values())
 
-    def test_retry_reuses_gpt_prose_and_rejects_foreign_source(self):
+    def test_retry_reuses_the_prose_and_rejects_foreign_source(self):
         flow = self.flow()
-        flow.prepare()
+        self.settle(flow)
         self.models.malformed = True
         accepted = flow.finish(GM)
         self.assertEqual(accepted["gm"], GM)
-        self.assertEqual(self.models.stages.count("repair_review"), 1)
+        self.assertEqual(self.models.stages, ["recall", "extract", "repair_memory"])
         broken = copy.deepcopy(accepted)
         broken["gm"] += "\nДругой текст."
         with self.assertRaises(ValueError):
@@ -165,10 +208,9 @@ class TurnTests(unittest.TestCase):
 
     def test_author_packet_has_an_open_reaction_and_no_premature_wound(self):
         class Battle(Models):
-            def call(self, role, stage, prompt, data, **kwargs):
-                answer = super().call(role, stage, prompt, data, **kwargs)
-                if stage == "arbitrate":
-                    answer["d"]["fight"] = {
+            def arbitration(self, *, revised=False):
+                answer = super().arbitration(revised=revised)
+                answer["d"]["fight"] = {
                         "start": {"id": "yard"},
                         "foes": {"enemy": {"name": "Противник", "rank": "jonin"}},
                         "reaction": {"open": {"id": NEW, "perception": "Движение в дверях",
@@ -176,12 +218,12 @@ class TurnTests(unittest.TestCase):
                             "attacks": [{"key": "a", "by": "enemy", "skill": "taijutsu",
                                          "threat": "противник начал движение", "risk": "рана"}]}},
                     }
-                    answer["d"]["cast"] = {"nori": {"state": "Предложенная реакция арбитра"},
+                answer["d"]["cast"] = {"nori": {"state": "Предложенная реакция арбитра"},
                                            "courier": {"state": "Независимо отправил письмо"}}
                 return answer
 
         flow = Turn(isolated.Context(self.root), Battle(), PLAYER)
-        visible = flow.prepare()
+        visible = self.settle(flow)
         self.assertIn("успевает ответить", visible["reaction"]["window"])
         self.assertNotIn("wounds", flow.outcome["d"]["fight"])
         turn = flow.finish(GM)
@@ -189,20 +231,24 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(turn["d"]["cast"]["courier"]["state"], "Независимо отправил письмо")
         self.assertNotIn("wounds", turn["d"]["fight"])
 
-    def test_editor_never_receives_optional_npc_direction(self):
-        class Editor(Models):
+    def test_no_external_inspector_and_new_npc_initiative(self):
+        class Keeper(Models):
             def call(self, role, stage, prompt, data, **kwargs):
-                if stage.startswith("submit_review"):
-                    self.stages.append(stage)
-                    if "outcome" in data or "suggestion" in data:
-                        raise AssertionError("The writer's creative directions reached the technical gate")
-                    return {"status": "author", "scope": "player_will", "actor": "nori",
-                            "quote": "Экземпляр пока остался у Нори.", "issue": "Инициатива Нори."}
-                return super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    assert "suggestion" not in data and role == "keeper"
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "extract":
+                    answer["facts"].append(fact("intent", "Нори собирается зайти к знакомой", NEW))
+                return answer
 
-        flow = Turn(isolated.Context(self.root), Editor(), PLAYER)
-        flow.prepare()
-        self.assertEqual(flow.finish(GM)["gm"], GM)
+        models = Keeper()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        self.settle(flow)
+        prose = GM.replace("Экземпляр пока остался у Нори.", "Экземпляр пока остался у Нори. Нори сказала, что зайдёт к знакомой.")
+        turn = flow.finish(prose)
+        self.assertEqual(turn["gm"], prose)
+        self.assertEqual(models.stages, ["recall", "extract"])
+        self.assertEqual(turn["agent_memory"]["facts"][-1]["kind"], "intent")
 
     def test_contradiction_requires_two_sources_and_review_cannot_rewrite_clock(self):
         class NoisyProviders(Models):
@@ -213,13 +259,14 @@ class TurnTests(unittest.TestCase):
                         fact("belief", "Кто-то считает, что письмо уже отправлено.", NEW),
                         fact("contradiction", "Нет отдельного подтверждения отправки.", NEW),
                     ])
-                if stage == "submit_review":
-                    answer["delta"]["clocks"] = {"courier": {"done": "Переписанный исход"}}
-                    answer["delta"]["cast"] = {"nori": {"knows+": ["Письмо отправилось."]}}
+                    answer["patch"] = [
+                        {"field": "clocks", "value_json": json.dumps({"courier": {"done": "Переписанный исход"}})},
+                        {"field": "cast", "value_json": json.dumps({"nori": {"knows+": ["Письмо отправилось."]}})},
+                    ]
                 return answer
 
         flow = Turn(isolated.Context(self.root), NoisyProviders(), PLAYER)
-        flow.prepare()
+        self.settle(flow)
         turn = flow.finish(GM)
         self.assertEqual(turn["d"]["clocks"]["courier"]["done"], "Курьер независимо отправил письмо.")
         self.assertNotIn("knows+", turn["d"]["cast"]["nori"])
@@ -228,36 +275,34 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(facts[1]["status"], "uncertain")
         self.assertIsNone(facts[1]["holder"])
 
-    def test_memory_review_corrects_modality_and_rejects_replayed_action(self):
-        class Reviewer(Models):
+    def test_unsupported_memory_is_dropped_without_rejecting_prose(self):
+        class NoisyKeeper(Models):
             def call(self, role, stage, prompt, data, **kwargs):
                 answer = super().call(role, stage, prompt, data, **kwargs)
                 if stage == "extract":
-                    answer["facts"].append(fact("action", "Шики уже передал папку", NEW))
-                if stage == "submit_review":
-                    assert data["memory_candidates"][1]["text"] == "Шики уже передал папку"
-                    answer["memory"] = [
-                        {"index": 0, "decision": "clarify", "kind": "condition",
-                         "status": "current", "text": "Папка у Нори"},
-                        {"index": 1, "decision": "omit"},
-                    ]
+                    answer["facts"].append(fact("action", "Старая передача папки", OLD))
+                    foreign = fact("fact", "Чужой источник", NEW)
+                    foreign["sources"].append("s01.text.001")
+                    answer["facts"].append(foreign)
                 return answer
 
-        flow = Turn(isolated.Context(self.root), Reviewer(), PLAYER)
-        flow.prepare()
+        models = NoisyKeeper()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        self.settle(flow)
         turn = flow.finish(GM)
         self.assertEqual(turn["gm"], GM)
-        self.assertEqual(turn["agent_memory"]["facts"], [fact("condition", "Папка у Нори", NEW)])
+        self.assertEqual(turn["agent_memory"]["facts"], [fact("action", "Экземпляр остаётся у Нори", NEW)])
+        self.assertEqual(models.stages, ["recall", "extract"])
 
-    def test_unavailable_model_and_author_revision_are_not_saved(self):
+    def test_unavailable_model_does_not_save(self):
         flow = self.flow()
         self.models.failure = "recall"
         with self.assertRaises(ProviderUnavailable):
             flow.prepare()
         self.assertEqual(self.models.stages, ["recall"])
         self.models.failure = None
-        flow.prepare()
-        self.models.author = True
-        with self.assertRaises(AuthorRevision):
+        self.settle(flow)
+        self.models.failure = "extract"
+        with self.assertRaises(ProviderUnavailable):
             flow.finish(GM)
         self.assertEqual(isolated.current(self.root)[0]["cursor"], OLD)
