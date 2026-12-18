@@ -32,6 +32,31 @@ class ArchiveRebuildTests(unittest.TestCase):
         self.assertEqual(rebuild.apply_audit([self.claim], {"decisions": [
             {"index": 0, "keep": False, "reason": "Не следует из источника"}]}), [])
 
+    def test_free_only_reading_survives_failed_audit(self):
+        from rpg_engine.agent_api import ProviderUnavailable
+        case = self
+        class Models:
+            def __init__(self, fail):
+                self.fail, self.stages = fail, []
+            def call(self, role, stage, prompt, data, **kwargs):
+                case.assertEqual(role, "keeper")
+                self.stages.append(stage)
+                if stage == "archive_study":
+                    return case.reading
+                if self.fail:
+                    raise ProviderUnavailable("keeper", "http 429")
+                return {"decisions": [{"index": 0, "keep": True, "reason": "Источник"}]}
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "reading.json"
+            first = Models(True)
+            with self.assertRaises(ProviderUnavailable):
+                rebuild.read_batch([self.row], {}, [], first, reading_path=path)
+            self.assertTrue(path.is_file())
+            second = Models(False)
+            part = rebuild.read_batch([self.row], {}, [], second, reading_path=path)
+            self.assertEqual(second.stages, ["archive_audit"])
+            self.assertEqual(part["claims"], [self.claim])
+
     def test_full_graph_with_source_links_and_partial_manifest(self):
         with tempfile.TemporaryDirectory() as temp:
             state = Path(temp)

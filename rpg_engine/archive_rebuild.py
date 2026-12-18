@@ -154,21 +154,48 @@ def matching_actors(batch, names):
                                     for form in item["forms"] + list(item["parts"]))}
 
 
-def read_batch(batch, names, corrections, models=None):
+def read_batch(batch, names, corrections, models=None, *, reading_path=None):
+    """Free-only analysis; persist valid reading before separate audit calls."""
     models = models or Models(timeout=150)
     inputs = {"source_records": {r["id"]: r for r in batch}, "actors": matching_actors(batch, names)}
     ids = set(inputs["source_records"])
     inputs["player_corrections"] = [c["correction"] for c in corrections if ids.intersection(c["source_turns"])]
-    reading = models.call("writer", "archive_study", STUDY, inputs)
+    hashes = {r["id"]: source_digest(r) for r in batch}
+    reading = None
+    if reading_path is not None and reading_path.is_file():
+        saved = json.loads(reading_path.read_text(encoding="utf-8"))
+        if saved.get("source_hashes") == hashes:
+            reading = saved["reading"]
+    if reading is None:
+        reading = models.call("keeper", "archive_study", STUDY, inputs, deliberate=True)
+        validate_read(reading, batch)
+        if reading_path is not None:
+            write_json(reading_path, {"source_hashes": hashes, "reading": reading})
     claims, invalid = validate_read(reading, batch)
-    # A verified receipt is a coverage marker, not proof of exhaustive understanding.
-    verdict = models.call("keeper", "archive_audit", AUDIT, {**inputs, "claims": claims})
-    reviewed = apply_audit(claims, verdict)
+    # Preserve the expensive reading even when the separate review fails.
+    reviewed = []
+    for start in range(0, len(claims), 12):
+        chunk = claims[start:start + 12]
+        audit_path = reading_path.with_name(reading_path.stem + f".audit-{start}.json") if reading_path else None
+        digest = sha_text(dumps(chunk))
+        verdict = None
+        if audit_path is not None and audit_path.is_file():
+            saved = json.loads(audit_path.read_text(encoding="utf-8"))
+            if saved.get("claims_sha256") == digest:
+                verdict = saved["verdict"]
+        if verdict is None:
+            refs = {row["turn"] for row in chunk}
+            scoped = {**inputs, "source_records": {i: row for i, row in inputs["source_records"].items() if i in refs}}
+            verdict = models.call("keeper", "archive_audit", AUDIT, {**scoped, "claims": chunk}, deliberate=True)
+            apply_audit(chunk, verdict)
+            if audit_path is not None:
+                write_json(audit_path, {"claims_sha256": digest, "verdict": verdict})
+        reviewed.extend(apply_audit(chunk, verdict))
     return {"schema": VERSION, "key": key_for(batch), "turns": list(inputs["source_records"]),
             "source_hashes": {r["id"]: source_digest(r) for r in batch},
             "receipts": reading["receipts"], "claims": reviewed,
-            "discarded": invalid + len(claims) - len(reviewed), "writer": "deepseek-flash",
-            "auditor": "nemotron"}
+            "discarded": invalid + len(claims) - len(reviewed), "writer": "nemotron-ultra-free",
+            "auditor": "nemotron-ultra-free-separate-call"}
 
 
 def entity_id(label, names):
@@ -306,7 +333,7 @@ def context(memory, actors, query, *, limit=12):
         return {}
 
 
-def run(state, basis, workers=4, checkpoint=None):
+def run(state, basis, workers=1, checkpoint=None, *, max_batches=4, max_calls=20):
     state = Path(state)
     dest = state / DIR
     partdir = dest / "batches"
@@ -330,38 +357,35 @@ def run(state, basis, workers=4, checkpoint=None):
         pending.append(batch)
     print(dumps({"phase": "planned", "turns": len(rows), "batches": len(planned),
                  "pending": len(pending)}), flush=True)
-    def study(batch):
-        # One retry of the same source batch; no false coverage on provider failure.
-        for attempt in range(2):
-            try:
-                return read_batch(batch, names, corrections)
-            except (ProviderUnavailable, ValueError, KeyError, TypeError):
-                if attempt:
-                    raise
-                time.sleep(3)
+    # Manual bounded run. No paid calls, no parallel burst against the free quota.
+    models = Models(timeout=150, call_limits={"keeper": max_calls})
     failed = []
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = {pool.submit(study, batch): batch for batch in pending}
-        for future in as_completed(futures):
-            batch = futures[future]
-            key = key_for(batch)
-            try:
-                part = future.result()
-                write_json(partdir / (key + ".json"), part)
-                done[key] = part
-            except Exception as error:
-                failed.append(key)
-                print(dumps({"phase": "batch_failed", "key": key,
-                             "error": type(error).__name__}), flush=True)
-            if len(done) % 8 == 0 or len(done) + len(failed) == len(planned):
-                print(dumps({"phase": "progress", "reviewed_batches": len(done),
-                             "total_batches": len(planned), "failed": len(failed)}), flush=True)
-                write_json(dest / "progress.json", {"basis": basis, "cursor": next(reversed(rows)),
-                           "reviewed_batches": len(done), "total_batches": len(planned),
-                           "failed": failed})
-                if checkpoint:
-                    checkpoint()
-    result = render(state, rows, list(done.values()), names, basis, not failed and len(done) == len(planned))
+    processed = 0
+    for batch in pending:
+        if processed >= max_batches or models.calls["keeper"] >= max_calls:
+            break
+        key = key_for(batch)
+        processed += 1
+        try:
+            part = read_batch(batch, names, corrections, models,
+                              reading_path=dest / "readings" / (key + ".json"))
+            write_json(partdir / (key + ".json"), part)
+            done[key] = part
+        except (ProviderUnavailable, ValueError, KeyError, TypeError) as error:
+            failed.append(key)
+            reason = error.reason if isinstance(error, ProviderUnavailable) else type(error).__name__
+            print(dumps({"phase": "batch_failed", "key": key, "reason": reason}), flush=True)
+            # Do not burn through an exhausted daily quota or unavailable provider.
+            if isinstance(error, ProviderUnavailable):
+                break
+        finally:
+            write_json(dest / "progress.json", {"basis": basis, "cursor": next(reversed(rows)),
+                       "reviewed_batches": len(done), "total_batches": len(planned),
+                       "failed": failed, "free_calls_this_run": models.calls["keeper"]})
+            if checkpoint:
+                checkpoint()
+    result = render(state, rows, list(done.values()), names, basis, len(done) == len(planned))
+    result["free_calls_this_run"] = models.calls["keeper"]
     print(dumps(result), flush=True)
     if checkpoint:
         checkpoint()
@@ -373,7 +397,9 @@ def main():
     parser.add_argument("--state", required=True, type=Path)
     parser.add_argument("--basis", required=True)
     parser.add_argument("--branch")
-    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--max-batches", type=int, default=4)
+    parser.add_argument("--max-calls", type=int, default=20)
     args = parser.parse_args()
     require(re.fullmatch(r"[a-f0-9]{40}", args.basis) is not None, "Invalid pinned state")
     require(1 <= args.workers <= 6, "Invalid worker count")
@@ -391,9 +417,9 @@ def main():
         require(git("merge-base", args.basis, "HEAD") == args.basis, "Wrong reconstruction snapshot")
     else:
         require(git("rev-parse", "HEAD") == args.basis, "Wrong reconstruction snapshot")
-    result = run(args.state, args.basis, args.workers, checkpoint if args.branch else None)
-    if not result["complete"]:
-        raise SystemExit(2)
+    require(1 <= args.max_batches <= 12 and 1 <= args.max_calls <= 30, "Invalid free run budget")
+    run(args.state, args.basis, args.workers, checkpoint if args.branch else None,
+        max_batches=args.max_batches, max_calls=args.max_calls)
 
 
 if __name__ == "__main__":

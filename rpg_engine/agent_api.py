@@ -53,6 +53,9 @@ ARCHIVE_STUDY = ("record_archive_study", "Source-bound reading of an archive bat
 
 
 def _keeper_format(stage, data, *, consult=False):
+    if stage == "archive_study":
+        return {"type": "json_schema", "json_schema": {"name": "npr_archive_study",
+                    "strict": True, "schema": ARCHIVE_STUDY[2]}}
     if stage == "archive_audit":
         properties = {"decisions": _array(_object({"index": {"type": "integer"},
                         "keep": {"type": "boolean"}, "reason": _STRING}))}
@@ -365,7 +368,7 @@ class Models:
             body["tool_choice"] = {"type": "function", "function": {"name": "record_keeper_result"}}
             body["messages"][0]["content"] = prompt + "\nВерни результат через record_keeper_result."
             # Review must reason rather than simply return an empty verdict.
-            think = deliberate or stage in ("scene_review", "recall", "archive_audit")
+            think = deliberate or stage in ("scene_review", "recall", "archive_study", "archive_audit")
             body["reasoning"] = {"exclude": True, **({"max_tokens": 2048} if think else {"enabled": False})}
         else:
             body["thinking"] = {"type": "disabled"}
