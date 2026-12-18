@@ -228,7 +228,7 @@ class TurnTests(unittest.TestCase):
         with patch.object(self.models, "call", wraps=self.models.call) as writer:
             turn = flow.write(outcome="Шики кивнул.")
             self.assertNotIn("Секретное письмо", repr(next(call.args for call in writer.call_args_list if call.args[1] == "write")[3]))
-        self.assertEqual(self.models.stages, ["write", "scene_review"])
+        self.assertEqual(self.models.stages, ["write"])
         self.assertNotIn("background", turn)
         self.assertNotIn("news_delivered", turn["d"])
         self.assertTrue(hot.apply_turn(world, turn))
@@ -281,16 +281,26 @@ class TurnTests(unittest.TestCase):
         row["text"] = "Шики задаёт вопрос."
         self.assertEqual(agent_memory.grounded_recall(row, {OLD: {"gm": quote}})["evidence"]["quote"], quote)
 
-    def test_dialogue_uses_writer_and_independent_review(self):
+    def test_dialogue_uses_one_writer_call_and_normal_admission(self):
         flow = self.flow()
         flow.prepare_dialogue(AT)
         turn = flow.write(outcome="Шики кивнул.")
-        self.assertEqual(self.models.stages, ["write", "scene_review"])
+        self.assertEqual(self.models.stages, ["write"])
         self.assertEqual(turn["gm"], GM)
         self.assertEqual(turn["review"]["agency"]["units"], ["done"])
         self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
         self.assertNotIn("absent", turn["d"]["cast"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+
+
+    def test_ordinary_dialogue_does_not_depend_on_remote_reviewer(self):
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        self.models.failure = "scene_review"
+        turn = flow.write(outcome="Шики кивнул.")
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(self.models.stages, ["write"])
+        hot.validate_turn(turn)
 
     def test_review_patches_only_the_error_and_refreshes_memory(self):
         class Reviewer(Models):
@@ -306,7 +316,7 @@ class TurnTests(unittest.TestCase):
         models = Reviewer()
         flow = Turn(isolated.Context(self.root), models, PLAYER)
         flow.prepare_dialogue(AT)
-        turn = flow.write(outcome="Шики кивнул.")
+        turn = flow.write(outcome="Шики кивнул.", fact_review=True)
         self.assertEqual(turn["gm"], GM)
         self.assertEqual(models.stages, ["write", "scene_review", "extract"])
         self.assertEqual(turn["review"]["agency"]["scene_sha"], sha_text(GM))
@@ -318,7 +328,7 @@ class TurnTests(unittest.TestCase):
         flow.prepare_dialogue(AT)
         self.models.failure = "scene_review"
         with self.assertRaises(ReviewDraft) as caught:
-            flow.write(outcome="Шики кивнул.")
+            flow.write(outcome="Шики кивнул.", fact_review=True)
         self.assertEqual(caught.exception.gm, GM)
         self.assertEqual(isolated.current(self.root)[0]["cursor"], OLD)
         self.models.failure = None
@@ -366,7 +376,7 @@ class TurnTests(unittest.TestCase):
         turn = flow.write(outcome="Шики кивнул.")
         self.assertEqual(turn["gm"], GM)
         self.assertTrue(turn["review"]["memory_pending"])
-        self.assertEqual(models.stages, ["write", "scene_review"])
+        self.assertEqual(models.stages, ["write"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
         hot.validate_turn(turn)
 

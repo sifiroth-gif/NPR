@@ -338,12 +338,13 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
-    """One author call followed by source-bound review of the finished scene."""
+    """One ordinary author call and admission; explicit factual review when requested."""
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review"},
             "Play expects time and a visible outcome from GPT")
+    require(type(body.get("fact_review", False)) is bool, "Invalid factual review selection")
     player = body["player"]
     _player_input(player)
     basis = body["basis"]
@@ -357,7 +358,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
                                  "context": author_context, "peer_answer": body.get("peer_answer", ""),
-                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes") if k in body}}))
+                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review") if k in body}}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -375,7 +376,8 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     emit({"stage": "play_arbitration", "seconds": round(monotonic() - start, 3)})
     try:
         accepted = flow.write(outcome=outcome, author_context=author_context,
-                              peer_answer=body.get("peer_answer", ""))
+                              peer_answer=body.get("peer_answer", ""),
+                              fact_review=body.get("fact_review", False))
     except ReviewDraft as draft:
         draft.capsule = _capsule(flow, pins, _state_fingerprint(state), not live)
         draft.submission = submission

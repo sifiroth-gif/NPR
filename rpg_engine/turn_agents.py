@@ -475,8 +475,9 @@ class Turn:
         return visible
 
     def write(self, packet=None, *, outcome="", author_context="", peer_answer="",
-              existing_scene=None, existing_projection=None):
-        """Author once, then check the finished scene against its sources."""
+              existing_scene=None, existing_projection=None, fact_review=False):
+        """Author once. Independent review is addressed, not a routine latency tax."""
+        require(type(fact_review) is bool, "Invalid factual review selection")
         writer_start = monotonic()
         turn = self._base_turn(self.outcome)
         if packet is None:
@@ -569,7 +570,12 @@ class Turn:
             gm, projection = _text(draft["scene"], "scene"), draft.get("projection") or {}
         else:
             gm, projection = _text(existing_scene, "scene"), existing_projection
-        return self.review_and_finish(gm, projection, writer_input)
+        # A prepared mechanical scene or explicit repair keeps independent
+        # review; ordinary play needs one writer call and normal admission.
+        if fact_review or "decision" in self.outcome or existing_scene is not None:
+            return self.review_and_finish(gm, projection, writer_input)
+        self.draft = gm
+        return self._finish_projection(gm, projection)
 
     def review_and_finish(self, gm, projection, writer_input):
         from . import scene_review
@@ -595,6 +601,10 @@ class Turn:
         self._time("scene_review_applied", start, edits=len(verdict["edits"]), refresh=refresh)
         if refresh:
             return self._finish_reviewed(gm, writer_input)
+        return self._finish_projection(gm, projection)
+
+    def _finish_projection(self, gm, projection):
+        """Normal mechanical/state admission with source-bound writer memory."""
         actors = self._base_turn(self.outcome)["d"]["scene"]["present"]
         try:
             return self.finish(gm, projection=self._clean_writer_projection(projection, actors))
