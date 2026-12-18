@@ -113,7 +113,7 @@ class WriterMemory:
             return {"sources": {}, "cards": {}, "missing_turns": [], "navigation": {}}
         return self.lookup({"query": query, "turns": ids, "actors": actors})
 
-    def initial(self, actors, player, *, context="", cited=()):
+    def initial(self, actors, player, *, context="", cited=(), shared_lookup=True):
         world, nxt = self.ctx.world, self.ctx.nxt
         shiki = world.get("shiki") or {}
         profile = (ROOT / "campaigns/shiki/SHIKI.md").read_text(encoding="utf-8")
@@ -180,8 +180,9 @@ class WriterMemory:
                                     for i in item["source_turns"] if i not in cited)
         if related_ids:
             packet["correction_evidence"] = {i: row for i in related_ids if (row := self.scene(i))}
-        # Use the same source facade for routine and explicitly historical scenes.
-        if os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0":
+        # Use the same source facade; a truncated declaration must never cause
+        # retrieval of the unperformed suffix. Explicit lookup remains available.
+        if shared_lookup and os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0":
             try:
                 packet["historical_context"] = self.shared(actors, player, context=context, cited=cited)
             except (OSError, ValueError, KeyError, TypeError):

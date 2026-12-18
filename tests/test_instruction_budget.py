@@ -23,7 +23,7 @@ class InstructionBudgetTest(unittest.TestCase):
         from rpg_engine import limits
         arch = (ROOT / "docs/ARCHITECTURE.md").read_text(encoding="utf-8")
         boot = (ROOT / "campaigns/shiki/BOOT.md").read_text(encoding="utf-8")
-        for role in ("GPT", "DeepSeek", "Nemotron Super VL", "E5", "NPR"):
+        for role in ("GPT", "DeepSeek", "Nemotron 3 Ultra", "E5", "NPR"):
             self.assertIn(role, arch)
         for action in ("prepare", "revise", "finish", "saved"):
             self.assertIn(action, boot)

@@ -499,7 +499,7 @@ class Turn:
         writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
                                   for row in performed) if interruption else self.player)
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
-                                 cited=packet.get("history", {}))
+                                 cited=packet.get("history", {}), shared_lookup=not interruption)
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body
