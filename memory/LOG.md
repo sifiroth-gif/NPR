@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.013: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.012: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`, бой
 - s48.text.011: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`
 - s48.text.010: вещь `fuchikage_hat`, план сюжета
@@ -56,4 +57,3 @@
 - s46.text.070: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
 - s46.text.069: Наруто Узумаки (`npc/naruto`), Тобирама Сенджу (`npc/tobirama`)
 - s46.text.068: Наруто Узумаки (`npc/naruto`), Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
-- s46.text.067: Наруто Узумаки (`npc/naruto`)
