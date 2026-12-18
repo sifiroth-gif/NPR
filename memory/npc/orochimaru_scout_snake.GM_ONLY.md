@@ -4,3 +4,6 @@
 
 ## Намерение
 - goal: Наблюдать за Шики; next: Уйти после наблюдения и доставить сведения; due: 0010-03-29T16:30:00; flaw: Замечена Сирамэ
+
+## Психика
+- intent: goal: goal: Наблюдать за Шики; status: committed; turn: s13.text.014; next: goal: Уйти после наблюдения и доставить сведения; status: committed; turn: s13.text.014; due: goal: 0010-03-29T16:30:00; status: committed; turn: s13.text.014; flaw: goal: Замечена Сирамэ; status: committed; turn: s13.text.014; name: Коричневая змея-наблюдатель

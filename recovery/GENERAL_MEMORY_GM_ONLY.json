@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.025",
+  "cursor": "s48.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6014,7 +6014,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 543,
+      "mention_count": 544,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -6022,13 +6022,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:27:00",
-          "excerpt": "#беру коммуникатор сообщение тобираме и Итачи: \"гонки в 10 утра, в кабинете буду в 8 утра разберусь со стенограммой, предлагаю собраться в 15:00. После иду сажусь за стол# **Суббота, 16 сентября 1305 года · 19:27** *Фут",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.033"
         },
         {
           "at": "0028-09-17T08:00:00",
@@ -6043,18 +6036,29 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.025"
+        },
+        {
+          "at": "0028-09-17T11:09:00",
+          "excerpt": "а его уголке. Дверь за спиной осталась приоткрытой, но прошло немного времени, и в проёме обозначился Итачи. Шаг, другой — и он оказался у стола, держа в руке несколько листов, сколотых у угла так ровно, как он всегда скреплял свои бумаги. — Я не за стенограмм",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.029",
+          "seen": "s48.text.026",
+          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
+        },
+        {
           "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -8689,7 +8693,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -8697,13 +8701,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-16T10:44:00",
-          "excerpt": "и адреса, спорили о работе. Даже когда уже было известно, что за ними едут из Ивы. — Тогда я свяжусь с Куроцучи, — решил Итачи. Он достал коммуникатор. Пока устанавливалась связь, Кисамэ отошёл от окна и заглянул в акт через его плечо. — Только не отправляйте ",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.040"
         },
         {
           "at": "0028-09-17T10:42:00",
@@ -8718,6 +8715,13 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.025"
+        },
+        {
+          "at": "0028-09-17T11:09:00",
+          "excerpt": "прохладой и запахом старого дерева. Шики вошёл в кабинет и, не торопясь, дошёл до стола — тот же лист Куроцучи лежал на камне, разглаженный, прочитанный до конца ещё утром; рядом чистовик, а шляпа, недвижная с десяти сорока двух, держала тень на его уголке. Дв",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.026"
         }
       ],
       "projections": [
@@ -30485,6 +30489,25 @@
         "s02.text.100"
       ]
     },
+    "place:b79e8cec28f58cfe": {
+      "aliases": [
+        "place:b79e8cec28f58cfe",
+        "Футигакурэ, главное здание, кабинет Сэнкагэ",
+        "Футигакурэ",
+        "главное здание",
+        "кабинет Сэнкагэ"
+      ],
+      "facts": [],
+      "id": "place:b79e8cec28f58cfe",
+      "kind": "place",
+      "label": "Футигакурэ, главное здание, кабинет Сэнкагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s48.text.026"
+      ]
+    },
     "place:b8676a2ae8ac090b": {
       "aliases": [
         "place:b8676a2ae8ac090b",
@@ -40687,11 +40710,12 @@
       ],
       "projections": [
         {
-          "seen": "s44.text.092"
+          "seen": "s48.text.026"
         }
       ],
       "sources": [
-        "recovery/cast/shiki.json"
+        "recovery/cast/shiki.json",
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44877,5 +44901,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4668
+  "source_turns_indexed": 4669
 }
