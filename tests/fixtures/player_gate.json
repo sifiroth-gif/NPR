@@ -1352,5 +1352,59 @@
       }
     },
     "ok": true
+  },
+  {
+    "name": "pacing complaint is not Shiki speech",
+    "turn": {
+      "id": "s48.text.008",
+      "player": "Дальше по игре как то мы долго тут",
+      "gm": "Карин убрала чашки.\n\n**Ход Шики.**",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Команда темпа, не речь героя"
+        },
+        "units": []
+      }
+    },
+    "ok": true
+  },
+  {
+    "name": "pacing complaint with punctuation",
+    "turn": {
+      "id": "s48.text.008",
+      "player": "Дальше по игре, как-то мы тут долго.",
+      "gm": "Карин убрала чашки.\n\n**Ход Шики.**",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Команда темпа, не речь героя"
+        },
+        "units": []
+      }
+    },
+    "ok": true
+  },
+  {
+    "name": "do not voice pacing complaint",
+    "turn": {
+      "id": "s48.text.008",
+      "player": "Дальше по игре как то мы долго тут",
+      "gm": "— Дальше по игре, как-то мы долго тут, — ***сказал Шики.***\n\n**Ход Шики.**",
+      "coverage": {
+        "mode": "semantic-v1",
+        "review": {
+          "faithful": true,
+          "no_new_choices": true,
+          "reason": "Команда темпа, не речь героя"
+        },
+        "units": []
+      }
+    },
+    "ok": false
   }
 ]
