@@ -468,6 +468,14 @@ def execute_consultation(body, state, pins_dir, pins, emit, models=None):
         raise gitio.Conflict("Consultation basis changed")
     ctx = _context(state, pins_dir, pins, local_only=True)
     request = {key: body[key] for key in ("target", "query", "turns", "actors")}
+    if request["target"] == "memory":
+        from .writer_memory import WriterMemory
+        memory = WriterMemory(ctx, {}).lookup({k: request[k] for k in ("query", "turns", "actors")})
+        memory["cards"] = {actor: {k: v for k, v in card.items()
+                                   if k not in ("author_only_character", "relationship_to_shiki")}
+                           for actor, card in memory["cards"].items()}
+        return {"status": "advice", "basis": body["basis"], "advice": {
+            "status": "answered", "from": "memory", **memory}}
     network = Network(ctx, models or Models(emit), {})
     advice = network.ask("gpt", request)
     advice.pop("memory", None)  # Do not publish an unnecessary copy of the memory packet.

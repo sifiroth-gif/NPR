@@ -68,6 +68,8 @@ def sources(flow, writer_input, memory, gm):
     primary.update(i for i in flow.sources if i not in episode.recent and i in packet.get("history", {}))
     graph = literary.get("historical_graph") or {}
     primary.update(row["turn"] for row in graph.get("evidence", []) if row.get("turn"))
+    shared = literary.get("historical_context") or {}
+    primary.update(shared.get("sources", {}))
     primary.update(ID.findall(catalog["corrections"]))
     primary.update(ID.findall(writer_input.get("arbiter_context", "")))
     primary.update(ID.findall(gm))

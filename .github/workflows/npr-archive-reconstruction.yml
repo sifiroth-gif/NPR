@@ -1,9 +1,11 @@
 name: NPR full archive reconstruction
 on:
-  push:
-    branches: [main]
-    paths: [campaigns/shiki/reconstruction_request.json]
   workflow_dispatch:
+    inputs:
+      allow_paid_deepseek:
+        description: "Explicit authorization for paid DeepSeek full-archive calls"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -11,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   rebuild:
-    if: github.repository == 'sifiroth-gif/NPR'
+    if: github.repository == 'sifiroth-gif/NPR' && inputs.allow_paid_deepseek == true
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

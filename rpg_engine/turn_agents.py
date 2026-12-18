@@ -183,6 +183,9 @@ class Turn:
         self.sources = _memory_sources(self.ctx)
         actors = set((self.ctx.world.get("scene") or {}).get("present", ()))
         actors.update(actor.removeprefix("npc/") for actor in data["cards"])
+        from .writer_memory import WriterMemory
+        shared = WriterMemory(self.ctx, self.sources).shared(sorted(actors), self.player)
+        self.sources.update(shared["sources"])
         projected = agent_memory.candidates(self.ctx.state, actors, set(self.sources), self.ctx.local,
             cursor=self.ctx.nxt["cursor"], limit=None)
         # Verify before applying the 24-entry limit.
@@ -229,7 +232,7 @@ class Turn:
         recent = list(self.ctx.episode.recent)[-2:]
         # Keep whole records, prioritizing the current exchange and changes selected
         # by the keeper. The arbiter can dereference all additional source IDs.
-        selected = list(dict.fromkeys([*recent, *anchors, *[i for i in selected if i not in recent][:4]]))
+        selected = list(dict.fromkeys([*recent, *anchors, *shared["sources"], *[i for i in selected if i not in recent][:4]]))
         self.data = {"question_for_gpt": answer.get("question_for_gpt", ""),
                      "player_corrections": request["player_corrections"],
                      "sources": {i: self.sources[i] for i in selected if i in self.sources}}
@@ -245,8 +248,14 @@ class Turn:
             self.sources = _memory_sources(self.ctx)
             self.memory = []
             recent = list(self.ctx.episode.recent)[-2:]
-            self.data = {"sources": {i: self.sources[i] for i in recent if i in self.sources}}
-            self._time("retrieval", start, sources=len(self.sources), semantic=False)
+            from .writer_memory import WriterMemory
+            shared = WriterMemory(self.ctx, self.sources).shared(
+                (self.ctx.world.get("scene") or {}).get("present", []), self.player)
+            selected = list(dict.fromkeys([*recent, *shared["sources"]]))
+            self.data = {"sources": {i: self.sources[i] for i in selected if i in self.sources},
+                         "player_corrections": shared.get("relevant_player_corrections", [])}
+            self._time("retrieval", start, sources=len(selected), semantic=any(
+                "semantic" in reasons for reasons in shared.get("navigation", {}).values()))
         event_window = None
         if until is not None:
             event_window = scheduler.dispatch(self.ctx.world, self.ctx.plan, self.ctx.nxt, until)

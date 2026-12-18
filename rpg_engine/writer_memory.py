@@ -99,6 +99,20 @@ class WriterMemory:
             result["player_corrections"] = selected[-12:]
         return result if latest or text or inner or relation else {}
 
+    def shared(self, actors, player, *, context="", cited=()):
+        """One bounded lookup for any role, anchored to the same accepted history."""
+        actors = list(dict.fromkeys(actor for actor in actors if ACTOR.fullmatch(actor)))[:6]
+        ids = list(dict.fromkeys([i for i in ID.findall(context) if ID.fullmatch(i)] +
+                                  [i for i in cited if isinstance(i, str) and ID.fullmatch(i)]))[:6]
+        # Include the current interlocutors in short declarations.
+        cast = self.ctx.world.get("cast") or {}
+        names = " ".join(str((cast.get(actor) or {}).get("name") or actor)
+                         for actor in actors if actor not in ("shiki", "player"))
+        query = " ".join(x for x in (player, names, context) if x).strip()[:1200]
+        if not query and not ids:
+            return {"sources": {}, "cards": {}, "missing_turns": [], "navigation": {}}
+        return self.lookup({"query": query, "turns": ids, "actors": actors})
+
     def initial(self, actors, player, *, context="", cited=()):
         world, nxt = self.ctx.world, self.ctx.nxt
         shiki = world.get("shiki") or {}
@@ -166,12 +180,10 @@ class WriterMemory:
                                     for i in item["source_turns"] if i not in cited)
         if related_ids:
             packet["correction_evidence"] = {i: row for i in related_ids if (row := self.scene(i))}
-        # No blanket retrieval on routine turns. A direct historical question
-        # receives a bounded primary-source packet before generation.
-        from .associative_memory import WIDE, NEAR
-        if os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0" and (WIDE.search(player) or NEAR.search(player)):
+        # Use the same source facade for routine and explicitly historical scenes.
+        if os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0":
             try:
-                packet["historical_context"] = self.lookup({"query": player[:1200], "turns": [], "actors": list(actors)[:6]})
+                packet["historical_context"] = self.shared(actors, player, context=context, cited=cited)
             except (OSError, ValueError, KeyError, TypeError):
                 pass
         return packet
