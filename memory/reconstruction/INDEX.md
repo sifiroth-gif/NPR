@@ -1,0 +1,95 @@
+# Источниковая реконструкция истории
+
+Покрытие: 196 / 4862 записей. Проверенных извлечений: 679.
+
+Сведения датированы и не означают автоматически текущее состояние. Слова, мнения и знания отделены от событий. Первичный текст и поздние поправки имеют приоритет.
+
+- [Акамару](wiki/akamaru.md) — 2 связей
+- [Мидзухара Аки](wiki/aki.md) — 2 связей
+- [Накамура Михо](wiki/aoki_doctor_miho.md) — 5 связей
+- [Кагэцу Арата](wiki/arata.md) — 78 связей
+- [Боруто Узумаки](wiki/boruto.md) — 4 связей
+- [Тиё](wiki/chiyo.md) — 26 связей
+- [Регистратор гражданского управления Облака](wiki/cloud_marriage_registrar_s26.md) — 1 связей
+- [Шимура Данзо](wiki/danzo.md) — 6 связей
+- [Дейдара](wiki/deidara.md) — 11 связей
+- [Досу Кинута](wiki/dosu.md) — 1 связей
+- [Дзанму-но-Гайо](wiki/dzanmu.md) — 16 связей
+- [Эй](wiki/ei.md) — 14 связей
+- [Мастер фуиндзюцу охраны Кусагакуре](wiki/fuin_master_v7.md) — 5 связей
+- [Гаара](wiki/gaara.md) — 7 связей
+- [Гэнма Ширануи](wiki/genma.md) — 3 связей
+- [Исида Гэнъити (Стекольщик)](wiki/glassmaker_ishida.md) — 33 связей
+- [Хаку](wiki/haku.md) — 1 связей
+- [Хаятэ Гэкко](wiki/hayate.md) — 4 связей
+- [Хината Хьюга](wiki/hinata.md) — 5 связей
+- [Хирузен Сарутоби](wiki/hiruzen.md) — 1 связей
+- [Исанэ Котэцу](wiki/isane.md) — 24 связей
+- [Итачи Учиха](wiki/itachi.md) — 26 связей
+- [Иваши Татами](wiki/iwashi.md) — 1 связей
+- [Джирайя](wiki/jiraiya.md) — 9 связей
+- [Джуго](wiki/jugo.md) — 11 связей
+- [Кабуто Якуши](wiki/kabuto.md) — 123 связей
+- [Какаши Хатакэ](wiki/kakashi.md) — 21 связей
+- [Мугами Карин](wiki/karin.md) — 84 связей
+- [Каваки](wiki/kawaki.md) — 11 связей
+- [Киба Инудзука](wiki/kiba.md) — 3 связей
+- [Кин Цути](wiki/kin.md) — 1 связей
+- [Неизвестный](wiki/kiri_guest_visitor.md) — 14 связей
+- [Второй неизвестный](wiki/kiri_guest_visitor_second.md) — 6 связей
+- [Начальник исследовательского отдела](wiki/kiri_research_chief.md) — 1 связей
+- [Старший у повозки](wiki/kiri_transfer_senior.md) — 17 связей
+- [Куробэ](wiki/kurobe.md) — 2 связей
+- [Хасуми Дзюнъити](wiki/kuroishi_hasumi.md) — 12 связей
+- [Кидзима Суми](wiki/kuroishi_visitor.md) — 1 связей
+- [Куроцучи](wiki/kurotsuchi.md) — 1 связей
+- [Глава Кусагакуре](wiki/kusa_head.md) — 2 связей
+- [Рок Ли](wiki/lee.md) — 3 связей
+- [Минаги Дзэн](wiki/minagi_zen.md) — 13 связей
+- [Минасэ Кэйко](wiki/minase_keiko.md) — 5 связей
+- [Минато Намикадзе](wiki/minato.md) — 4 связей
+- [Мисуми Цуруги](wiki/misumi.md) — 1 связей
+- [Молодая змея](wiki/molodaya_zmeya.md) — 1 связей
+- [Нагаэ Рокуто](wiki/nagae_rokuto.md) — 1 связей
+- [Наруто Узумаки](wiki/naruto.md) — 12 связей
+- [Нэдзи Хьюга](wiki/neji.md) — 8 связей
+- [Немера (Невыписанная)](wiki/nemera.md) — 23 связей
+- [Хаясэ Нори](wiki/nori.md) — 29 связей
+- [Орочимару](wiki/orochimaru.md) — 52 связей
+- [Райдо Намиаси](wiki/raido.md) — 1 связей
+- [Разведчик Звука](wiki/razvedchik_zvuka.md) — 2 связей
+- [Тёмная змея](wiki/refuge_dark_snake_1287.md) — 10 связей
+- [Хасэгава Итиро](wiki/registration_officer.md) — 13 связей
+- [Хаясэ Рэн](wiki/ren.md) — 12 связей
+- [Сай](wiki/sai.md) — 2 связей
+- [Фурофуси Сайто](wiki/saito.md) — 8 связей
+- [Сакура Харуно](wiki/sakura.md) — 31 связей
+- [Сасори Красных Песков](wiki/sasori.md) — 27 связей
+- [Учиха Саске](wiki/sasuke.md) — 6 связей
+- [Кирисава Сэйна](wiki/seina.md) — 3 связей
+- [Сэкидо Тадао](wiki/sekido_tadao.md) — 2 связей
+- [Тору](wiki/shige_patient_toru.md) — 3 связей
+- [Мугами Шики](wiki/shiki.md) — 601 связей
+- [Шино Абураме](wiki/shino.md) — 2 связей
+- [Сирамэ](wiki/shirame.md) — 6 связей
+- [Шизунэ](wiki/shizune.md) — 6 связей
+- [Сой Фон](wiki/soifon.md) — 17 связей
+- [Старший шиноби Звука](wiki/sound_kagen_senior.md) — 5 связей
+- [Суга Мио](wiki/suga_mio.md) — 3 связей
+- [Суга Рэйдзи](wiki/suga_reiji.md) — 21 связей
+- [Суйгецу Ходзуки](wiki/suigetsu.md) — 12 связей
+- [Тада](wiki/tada.md) — 2 связей
+- [Такаги Рэн](wiki/takagi_ren.md) — 1 связей
+- [Тамура Рэйка](wiki/tamura_reika.md) — 14 связей
+- [Темари](wiki/temari.md) — 1 связей
+- [Тика Сихоин](wiki/tika_shihoin.md) — 3 связей
+- [Цунадэ](wiki/tsunade.md) — 24 связей
+- [Кисукэ Урахара](wiki/urahara.md) — 36 связей
+- [Уцуро](wiki/utsuro.md) — 3 связей
+- [Коюки](wiki/western_nest_young_courier.md) — 26 связей
+- [Белая Змея / Хакудзя-сэннин](wiki/white_snake_sage.md) — 1 связей
+- [Ямато](wiki/yamato.md) — 5 связей
+- [Йиг](wiki/yig.md) — 7 связей
+- [Ёрои Акадо](wiki/yoroi.md) — 14 связей
+- [Йоруичи Сихоин](wiki/yoruichi.md) — 25 связей
+- [Заку Абуми](wiki/zaku.md) — 1 связей
