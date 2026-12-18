@@ -40,7 +40,24 @@ _FACT = _object({
 _FACTS = _array(_FACT)
 
 
+ARCHIVE_RECEIPT = _object({"turn": _STRING, "field": _STRING, "quote": _STRING})
+ARCHIVE_CLAIM = _object({
+    "turn": _STRING, "field": _STRING, "quote": _STRING,
+    "subject": _STRING, "predicate": _STRING, "object": _STRING,
+    "related": _STRINGS, "holder": _STRING, "event_at": _STRING,
+    "modality": {"type": "string", "enum": ["event", "condition", "relationship",
+        "knowledge", "reported", "intent", "belief", "speech", "correction", "uncertain"]},
+})
+ARCHIVE_STUDY = ("record_archive_study", "Source-bound reading of an archive batch.",
+    _object({"receipts": _array(ARCHIVE_RECEIPT), "claims": _array(ARCHIVE_CLAIM)}), lambda row: row)
+
+
 def _keeper_format(stage, data, *, consult=False):
+    if stage == "archive_audit":
+        properties = {"decisions": _array(_object({"index": {"type": "integer"},
+                        "keep": {"type": "boolean"}, "reason": _STRING}))}
+        return {"type": "json_schema", "json_schema": {"name": "npr_archive_audit",
+                    "strict": True, "schema": _object(properties)}}
     if stage == "scene_review":
         finding = {"old": _STRING, "source": _STRING, "evidence": _STRING, "reason": _STRING}
         properties = {"edits": _array(_object({**finding, "new": _STRING})),
@@ -263,7 +280,7 @@ class Models:
     def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None, peer_lookup=None):
         require(role in ROUTES, "Unsupported remote role")
         if role == "writer":
-            require(stage in ("write", "advise") and not deliberate, "The writer uses fast prose or peer advice")
+            require(stage in ("write", "advise", "archive_study") and not deliberate, "The writer uses fast prose, peer advice or archive study")
         if role == "writer" and stage == "write":
             from .writer_context import pack
             original = data
@@ -289,7 +306,7 @@ class Models:
         # Leave prose length to the writer/provider. The old 3200-token
         # envelope truncated complete actions followed by their projections.
         if stage != "write":
-            body["max_tokens"] = 9500 if deliberate else 3200
+            body["max_tokens"] = 9000 if stage in ("archive_study", "archive_audit") else (9500 if deliberate else 3200)
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
@@ -297,7 +314,7 @@ class Models:
             body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
         else:
             body["thinking"] = {"type": "disabled"}
-            tool = ADVICE if stage == "advise" else WRITER
+            tool = ARCHIVE_STUDY if stage == "archive_study" else (ADVICE if stage == "advise" else WRITER)
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
             name, description, schema, _ = tool
