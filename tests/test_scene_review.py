@@ -51,3 +51,36 @@ class SceneReviewTests(unittest.TestCase):
         verdict["edits"] = []
         with self.assertRaisesRegex(ValueError, "not repaired"):
             apply(self.gm, verdict, self.catalog, spans)
+
+    def test_reviewer_repair_uses_same_scene_and_exact_validation_error(self):
+        from unittest.mock import Mock
+        from rpg_engine.scene_review import checked_review, historical_spans
+        spans = historical_spans(self.gm)
+        good = self.verdict([self.edit])
+        good["history_checks"] = [{"index": spans[0]["index"], "status": "needs_edit",
+                                   "source": "s48.text.014", "evidence": self.edit["evidence"],
+                                   "reason": "Хронология."}]
+        bad = {**good, "history_checks": []}
+        models, report = Mock(), Mock()
+        models.call.side_effect = [bad, good]
+        data = {"scene": self.gm, "source_catalog": self.catalog, "historical_spans": spans}
+        reviewed, refresh, verdict = checked_review(models, "prompt", data, report)
+        self.assertEqual(reviewed, self.gm.replace(self.edit["old"], self.edit["new"]))
+        self.assertTrue(refresh)
+        self.assertEqual(verdict, good)
+        retry = models.call.call_args.args[3]
+        self.assertEqual(retry["scene"], self.gm)
+        self.assertEqual(retry["source_catalog"], self.catalog)
+        self.assertEqual(retry["review_repair"]["reason"], "Incomplete historical review")
+        self.assertEqual(report.call_args.args[0]["reason"], "Incomplete historical review")
+
+    def test_reviewer_repair_never_bypasses_failed_review(self):
+        from unittest.mock import Mock
+        from rpg_engine.scene_review import checked_review, historical_spans
+        models = Mock()
+        models.call.return_value = {**self.verdict(), "history_checks": []}
+        data = {"scene": self.gm, "source_catalog": self.catalog,
+                "historical_spans": historical_spans(self.gm)}
+        with self.assertRaisesRegex(ValueError, "Incomplete historical"):
+            checked_review(models, "prompt", data)
+        self.assertEqual(models.call.call_count, 2)

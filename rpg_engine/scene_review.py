@@ -155,3 +155,42 @@ def apply(gm, verdict, catalog, spans=None):
     require(edited.strip() and edited.endswith("**Ход Шики.**") == gm.endswith("**Ход Шики.**"),
             "Review damaged the scene boundary")
     return edited, bool(ranges or verdict["refresh_projection"])
+
+
+def checked_review(models, prompt, data, report=None):
+    """Retry a rejected reviewer answer once, not the writer or arbitration."""
+    from .agent_api import ProviderUnavailable
+
+    errors = {
+        "Invalid scene review", "Invalid projection review", "Invalid review findings",
+        "Malformed review finding", "Unanchored scene correction", "Invalid local replacement",
+        "Missing historical review", "Invalid historical review", "Unanchored historical claim",
+        "Historical error not repaired", "Incomplete historical review",
+        "Unresolved source contradiction", "Overlapping scene corrections",
+        "Review damaged the scene boundary",
+    }
+    repair = None
+    for attempt in range(2):
+        verdict = None
+        try:
+            verdict = models.call("keeper", "scene_review", prompt,
+                                  data if repair is None else {**data, "review_repair": repair})
+            reviewed, refresh = apply(data["scene"], verdict, data["source_catalog"],
+                                      data["historical_spans"])
+            return reviewed, refresh, verdict
+        except (ValueError, ProviderUnavailable) as error:
+            if isinstance(error, ProviderUnavailable):
+                reason = "Invalid provider envelope" if error.reason == "invalid provider envelope" else "Provider unavailable"
+                retryable = reason == "Invalid provider envelope"
+            else:
+                reason = str(error) if str(error) in errors else "Invalid review response"
+                retryable = True
+            if report:
+                report({"stage": "scene_review_rejected", "attempt": attempt + 1,
+                        "reason": reason})
+            if attempt or not retryable:
+                raise
+            repair = {"reason": reason, "previous_verdict": verdict,
+                      "instruction": "Исправь только указанный дефект проверки. Верни полный результат, "
+                                     "проверь точность цитат и индексов. Не меняй исходную сцену, "
+                                     "не скрывай доказанное существенное противоречие."}
