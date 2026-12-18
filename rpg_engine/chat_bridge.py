@@ -137,8 +137,13 @@ def _state_fingerprint(state):
 
 def _player_input(player):
     require(isinstance(player, str) and player.strip() and
-            not re.fullmatch(r"(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9]+", player.strip()) and
-            not player_gate.META.match(player_gate._game_source(player).lstrip()), "Not an in-game action")
+            not re.fullmatch(r"(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9]+", player.strip()), "Not an in-game action")
+    source = player_gate._game_source(player).lstrip()
+    # A direct instruction to advance the scene is a valid silent play turn.
+    addressed = re.fullmatch(r"(?:мастеру?|ooc|вне игры|режиссура)\s*:\s*(.+)", source, re.I | re.S)
+    require(not player_gate.META.match(source) or
+            (addressed is not None and player_gate.PACING.fullmatch(addressed.group(1).strip()) is not None),
+            "Not an in-game action")
 
 
 def _apply_rehearsal(state, signed, seal, emit):
