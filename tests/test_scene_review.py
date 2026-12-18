@@ -35,3 +35,19 @@ class SceneReviewTests(unittest.TestCase):
         finding = {k: v for k, v in self.edit.items() if k != "new"}
         with self.assertRaisesRegex(ValueError, "Unresolved"):
             apply(self.gm, self.verdict(unresolved=[finding]), self.catalog)
+
+    def test_explicit_historical_spans_require_coverage_and_exact_evidence(self):
+        from rpg_engine.scene_review import historical_spans
+        spans = historical_spans(self.gm)
+        self.assertEqual(len(spans), 1)
+        verdict = self.verdict([self.edit])
+        verdict["history_checks"] = []
+        with self.assertRaisesRegex(ValueError, "Incomplete historical"):
+            apply(self.gm, verdict, self.catalog, spans)
+        verdict["history_checks"] = [{"index": spans[0]["index"], "status": "needs_edit",
+                                      "source": "s48.text.014", "evidence": self.edit["evidence"],
+                                      "reason": "Письмо прочитано сегодня."}]
+        self.assertTrue(apply(self.gm, verdict, self.catalog, spans)[1])
+        verdict["edits"] = []
+        with self.assertRaisesRegex(ValueError, "not repaired"):
+            apply(self.gm, verdict, self.catalog, spans)

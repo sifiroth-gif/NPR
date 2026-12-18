@@ -1,0 +1,74 @@
+name: NPR full archive reconstruction
+on:
+  push:
+    branches: [main]
+    paths: [campaigns/shiki/reconstruction_request.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: npr-shiki-archive-reconstruction
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    if: github.repository == 'sifiroth-gif/NPR'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: _engine
+          persist-credentials: false
+      - id: request
+        run: |
+          set -euo pipefail
+          p=_engine/campaigns/shiki/reconstruction_request.json
+          basis=$(jq -er '.basis' "$p")
+          branch=$(jq -er '.branch' "$p")
+          cursor=$(jq -er '.cursor' "$p")
+          workers=$(jq -er '.workers' "$p")
+          [[ "$basis" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$branch" =~ ^memory/shiki-rebuild-[0-9]+$ ]]
+          [[ "$cursor" =~ ^s[0-9]+\.text\.[0-9]+$ ]]
+          [[ "$workers" =~ ^[1-6]$ ]]
+          printf 'basis=%s\nbranch=%s\ncursor=%s\nworkers=%s\n' "$basis" "$branch" "$cursor" "$workers" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.request.outputs.basis }}
+          path: _state
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Study every accepted archive batch and independently audit its claims
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          BASIS: ${{ steps.request.outputs.basis }}
+          BRANCH: ${{ steps.request.outputs.branch }}
+          CURSOR: ${{ steps.request.outputs.cursor }}
+          WORKERS: ${{ steps.request.outputs.workers }}
+        run: |
+          set -euo pipefail
+          test -n "$DEEPSEEK_API_KEY"
+          test -n "$OPENROUTER_API_KEY"
+          git -C _state config user.name "github-actions[bot]"
+          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git -C _state ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
+            git -C _state fetch origin "refs/heads/$BRANCH"
+            git -C _state checkout --detach FETCH_HEAD
+          fi
+          test "$(jq -er '.id' _state/recovery/TURN.json)" = "$CURSOR"
+          git -C _state diff --quiet "$BASIS" HEAD -- recovery archive campaigns
+          python -m rpg_engine.archive_rebuild --state _state --basis "$BASIS" --branch "$BRANCH" --workers "$WORKERS"
+      - name: Publish completed graph and wiki with fast-forward protection
+        env:
+          BASIS: ${{ steps.request.outputs.basis }}
+          CURSOR: ${{ steps.request.outputs.cursor }}
+        run: |
+          set -euo pipefail
+          m=_state/memory/reconstruction/manifest.json
+          jq -e --arg b "$BASIS" --arg c "$CURSOR" '.complete and .basis==$b and .cursor==$c and .turns==.reviewed_turns' "$m"
+          git -C _state diff --quiet "$BASIS" HEAD -- recovery archive campaigns
+          git -C _state push origin HEAD:refs/heads/game-state/shiki

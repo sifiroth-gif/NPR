@@ -84,7 +84,10 @@ class Models:
             return {"facts": [fact("condition", "У Нори папка.", OLD)]}
         if stage == "scene_review":
             assert role == "keeper"
-            return {"edits": [], "refresh_projection": False, "unresolved": []}
+            return {"edits": [], "refresh_projection": False, "unresolved": [],
+                    "history_checks": [{"index": span["index"], "status": "not_historical",
+                                        "source": "", "evidence": "", "reason": "Fixture"}
+                                       for span in data.get("historical_spans", [])]}
         if stage == "write":
             assert role == "writer" and "Скрытый мотив" not in repr(data)
             return {"scene": GM, "projection": {"line": "Шики кивнул.",
