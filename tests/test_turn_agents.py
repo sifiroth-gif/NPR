@@ -327,6 +327,31 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(turn["gm"], GM)
         self.assertEqual(self.models.stages, ["write", "scene_review", "scene_review"])
 
+
+    def test_reviewed_routine_resume_keeps_exact_prose_without_model_calls(self):
+        flow = Turn(isolated.Context(self.root), self.models, "Дальше по игре")
+        flow.prepare_dialogue(AT)
+        gm = "**16 сентября 1305 года · 15:02**\n\nНори придерживает папку.\n\n**Ход Шики.**"
+        self.assertEqual(player_gate.units(flow.player), [])
+        turn = flow.review_and_finish(gm, None, {})
+        self.assertEqual(turn["gm"], gm)
+        self.assertTrue(turn["review"]["memory_pending"])
+        self.assertEqual(turn["review"]["agency"]["units"], [])
+        self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+        self.assertEqual(self.models.stages, [])
+        hot.validate_turn(turn)
+
+    def test_reviewed_resume_with_explicit_action_cannot_defer_required_extraction(self):
+        from rpg_engine.turn_agents import ReviewDraft
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        self.models.failure = "extract"
+        with self.assertRaises(ReviewDraft) as caught:
+            flow.review_and_finish(GM, None, {"scene_context": {}})
+        self.assertIsNone(caught.exception.projection)
+        self.assertEqual(self.models.stages, ["extract"])
+        self.assertEqual(caught.exception.gm, GM)
+
     def test_auxiliary_projection_does_not_destroy_scene(self):
         class BrokenMemory(Models):
             def call(self, role, stage, prompt, data, **kwargs):

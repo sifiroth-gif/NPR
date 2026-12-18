@@ -575,6 +575,10 @@ class Turn:
         from . import scene_review
         from .writer_memory import WriterMemory
         self.draft = gm
+        # The sealed checkpoint stores None only AFTER successful factual review
+        # when extraction of the corrected prose failed. Do not review it again.
+        if projection is None:
+            return self._finish_reviewed(gm, writer_input, resume=True)
         start = monotonic()
         try:
             catalog = scene_review.sources(self, writer_input, WriterMemory(self.ctx, self.sources), gm)
@@ -589,11 +593,8 @@ class Turn:
             raise ReviewDraft(gm, projection, writer_input) from error
         self.draft = gm = reviewed
         self._time("scene_review_applied", start, edits=len(verdict["edits"]), refresh=refresh)
-        if refresh or projection is None:
-            try:
-                return self.finish(gm, review_context=writer_input)
-            except (ProviderUnavailable, ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
-                raise ReviewDraft(gm, None, writer_input) from error
+        if refresh:
+            return self._finish_reviewed(gm, writer_input)
         actors = self._base_turn(self.outcome)["d"]["scene"]["present"]
         try:
             return self.finish(gm, projection=self._clean_writer_projection(projection, actors))
@@ -609,6 +610,37 @@ class Turn:
                 return accepted
             except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as failure:
                 raise DraftAvailable(gm, "state_transition") from failure
+
+
+    def _finish_reviewed(self, gm, writer_input, *, resume=False):
+        """Project fact-checked prose without regenerating or reviewing it again.
+
+        Only an ordinary scene with no player units or required evidence can
+        use the existing journal-first memory_pending path without extraction.
+        All normal state admission, chapter checks and CAS still apply.
+        """
+        base = self._base_turn(self.outcome)
+        can_defer = ("decision" not in self.outcome
+                     and not player_gate.units(self.player)
+                     and not self.outcome.get("interruption_card")
+                     and not any(_evidence_slots(base, self.locked)))
+        if not resume or not can_defer:
+            try:
+                return self.finish(gm, review_context=writer_input)
+            except (ProviderUnavailable, ValueError, KeyError, TypeError,
+                    AttributeError, OverflowError) as error:
+                self._time("reviewed_extraction_failed", monotonic(),
+                           reason=type(error).__name__)
+                if not can_defer:
+                    raise ReviewDraft(gm, None, writer_input) from error
+        try:
+            minimal = self._clean_writer_projection({}, base["d"]["scene"]["present"], minimal=True)
+            accepted = self.finish(gm, projection=minimal)
+            accepted["review"]["memory_pending"] = True
+            self._time("reviewed_memory_deferred", monotonic())
+            return accepted
+        except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
+            raise ReviewDraft(gm, None, writer_input) from error
 
     def _clean_writer_projection(self, value, actors, *, minimal=False):
         """Keep valid new memory; repair bookkeeping without judging fiction."""
