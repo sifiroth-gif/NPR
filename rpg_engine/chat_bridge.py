@@ -218,7 +218,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     require(capsule["rehearsal"] is rehearsal, "Turn from another environment")
     require(capsule.get("roles") == ROLES, "Prepare the turn with the current role binding")
     if op == "finish":
-        require(set(payload) <= {"capsule", "arbitration", "peer_answer"}, "Finish expects GPT's arbitration")
+        require(set(payload) <= {"capsule", "arbitration", "peer_answer", "repair_prose", "repair_projection"}, "Finish expects GPT's arbitration")
         submission = sha_text(dumps(payload))
         prior = json.loads(gitio._turn(state, "HEAD"))
         if (prior.get("review") or {}).get("submission") == submission:
@@ -242,7 +242,12 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     tick = monotonic()
     visible = flow.arbitrate(arbiter)
     emit({"stage": "arbitration", "seconds": round(monotonic() - tick, 3)})
-    accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
+    if "repair_prose" in payload:
+        require(live and isinstance(payload.get("repair_projection"), dict), "Explicit draft repair requires a projection")
+        # Re-admit the exact previously authored prose; never skip any gate.
+        accepted = flow.finish(payload["repair_prose"], projection=payload["repair_projection"])
+    else:
+        accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
     accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
@@ -535,13 +540,28 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
                 else:
-                    permitted = {"prepared", "arbitration", "peer_answer"} if op == "finish" else {"prepared", "correction"}
+                    permitted = {"prepared", "arbitration", "peer_answer", "repair_draft", "repair_projection"} if op == "finish" else {"prepared", "correction"}
                     require(set(body) <= permitted, "Invalid phase request")
                     cached = _read(chat / PREPARED)
                     if body.pop("prepared", None) != cached["id"]:
                         raise gitio.Conflict("Prepared turn changed")
                     body["capsule"] = cached["sealed"]
+                    if "repair_draft" in body:
+                        original = body.pop("repair_draft")
+                        require(op == "finish" and prior.get("status") == "draft"
+                                and prior.get("recoverable") is False
+                                and prior.get("reason") == "state_transition"
+                                and prior.get("recovery_nonce", prior.get("nonce")) == original, "No matching unadmitted draft")
+                        recovery = _read(chat / RECOVERY)
+                        require(recovery["nonce"] == original, "Recovery request mismatch")
+                        prose = _decrypt(seal, recovery["sealed"], "unadmitted draft:" + original)["gm"]
+                        require(sha_text(prose) == prior["scene_sha256"], "Recovery scene mismatch")
+                        body["repair_prose"] = prose
+                    else:
+                        require("repair_projection" not in body, "Repair projection requires matching draft")
                 result = execute(op, body, state, pins_dir, seal, live=True, emit=emit)
+                if "repair_prose" in body and result.get("status") == "saved":
+                    saved_files[RECOVERY] = {"nonce": nonce, "cleared": True}
                 if result.get("status") == "prepared":
                     saved_files[PREPARED] = {"id": nonce, "sealed": result.pop("capsule")}
                     result.pop("pin_cache", None)
@@ -583,6 +603,17 @@ def _plain_worker(chat, state, ref, raw, request, seal):
         # data or private model output into a readable error response.
         result = {"status": "error", "reason": type(error).__name__,
                   "detail": "Technical state or projection validation failed."}
+        if "repair_prose" in body and prior.get("status") == "draft":
+            # Never lose the sealed original on a failed editorial repair.
+            result = {k: v for k, v in prior.items() if k not in ("nonce", "request_sha256", "roles")}
+            result["recovery_nonce"] = prior.get("recovery_nonce", prior["nonce"])
+            message = str(error)
+            # Classify failure without publishing hidden facts or prose.
+            categories = ("Narrative Engine", "PLAYER_GATE", "stale review", "time jump crossed",
+                          "Missing player-agency review", "Invalid", "World did not accept",
+                          "predecessor", "sequence gap", "No actual scene evidence", "Unknown actor",
+                          "The game snapshot has moved", "contradiction", "entity transition", "worn")
+            result["repair_failure"] = next((s for s in categories if s.casefold() in message.casefold()), type(error).__name__)
     _fold_output(result.get("status") == "saved")
     envelope = {"nonce": nonce, "roles": ROLES, **result, "request_sha256": digest}
     saved_files[RESULT] = envelope
