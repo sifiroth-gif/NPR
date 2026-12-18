@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.008: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.007: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s48.text.006: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.005: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
@@ -56,4 +57,3 @@
 - s46.text.065: Наруто Узумаки (`npc/naruto`)
 - s46.text.064: Наруто Узумаки (`npc/naruto`), Тобирама Сенджу (`npc/tobirama`)
 - s46.text.063: Кисамэ Хошигаки (`npc/kisame`), Наруто Узумаки (`npc/naruto`)
-- s46.text.062: Кисамэ Хошигаки (`npc/kisame`)
