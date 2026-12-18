@@ -49,6 +49,7 @@ class Network:
         payload = {"question": query, "from": sender, "cursor": self.ctx.nxt["cursor"],
                    "sources": context["sources"], "cards": context["cards"],
                    "missing_turns": context["missing_turns"],
+                   "individual_voice": context.get("individual_voice", {}),
                    "player_corrections": context.get("relevant_player_corrections", [])}
         try:
             answer = self.models.call(target, "advise", ADVICE_PROMPT, payload)

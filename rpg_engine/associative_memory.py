@@ -58,7 +58,7 @@ def _ranked(scores):
     return sorted(scores, key=lambda x: (scores[x], hot.turn_number(x)), reverse=True)
 
 
-def _advanced(memory, query, sessions, date):
+def _advanced(memory, query, sessions, date, actor_refs=()):
     """Reuse the existing whole-history index only when the checkout has it.
 
     No model download, no remote inference. Index hits are candidates only;
@@ -68,7 +68,7 @@ def _advanced(memory, query, sessions, date):
     state = Path(memory.state)
     manifest = state / "archive/heuristic-recall/manifest.json"
     if not manifest.is_file():
-        return {}, {}
+        return {}, {}, {}
     try:
         index = getattr(memory, "_associative_index", None)
         if index is None:
@@ -85,16 +85,20 @@ def _advanced(memory, query, sessions, date):
         lex = {hit["id"]: float(hit["coverage"]) for hit in lexical}
         # Only use a local installed encoder and existing vectors. No startup
         # on the regular sparse-checkout play path.
-        semantic = {}
+        semantic, actor_semantic = {}, {}
         if (state / meaning.FOLDER / "meta.json").is_file():
             enc = meaning.encoder()
             if enc is not None:
                 hits = meaning.search(state, query, enc=enc, limit=POOL,
                                       allow=lambda rid: rid in eligible)
                 semantic = {ident: float(score) for ident, score in (hits or [])}
-        return lex, semantic
+                if actor_refs:
+                    hits = meaning.search(state, query, enc=enc, limit=POOL,
+                                          allow=lambda rid: rid in eligible and rid in actor_refs)
+                    actor_semantic = {ident: float(score) for ident, score in (hits or [])}
+        return lex, semantic, actor_semantic
     except (OSError, ValueError, KeyError, TypeError, RuntimeError, ImportError):
-        return {}, {}
+        return {}, {}, {}
 
 
 def ranked(memory, query, lexical, *, actors=()):
@@ -105,8 +109,11 @@ def ranked(memory, query, lexical, *, actors=()):
         initial = [i for i in initial if (r := source_record(memory, i)) and
                    _matches_scope(r, i, sessions, date)]
     baseline = initial[:POOL]
-    extra, semantic = _advanced(memory, query, sessions, date)
-    pool = list(dict.fromkeys([*baseline, *extra, *semantic]))
+    from . import voice_memory
+    actor_refs = voice_memory.links(memory, actors)
+    extra, semantic, actor_semantic = _advanced(memory, query, sessions, date, actor_refs)
+    actor_lex = [i for i in initial if i in actor_refs][:POOL]
+    pool = list(dict.fromkeys([*baseline, *extra, *semantic, *actor_semantic, *actor_lex]))
     rows = {}
     for ident in pool:
         row = source_record(memory, ident)
@@ -135,6 +142,8 @@ def ranked(memory, query, lexical, *, actors=()):
     add([i for i in _ranked(exact) if exact[i] > 0], "exact_words", .8)
     add(list(extra), "heuristic", .65)
     add(list(semantic), "semantic", 1.15)
+    add(list(actor_semantic), "actor_semantic", 2.0)
+    add(actor_lex, "actor_source", 1.0)
     # An actor request is a navigation hint. A name occurrence is explicitly
     # NOT witness evidence. Do not rank all family history for routine queries.
     world = getattr(memory.ctx, "world", {})
@@ -179,7 +188,8 @@ def _verified_links(memory, seeds, *, actors=(), query=""):
 
 def select(memory, query, lexical, explicit, actors=()):
     """Return additional source IDs plus transparent retrieval reasons."""
-    wide = bool(WIDE.search(query))
+    from .voice_memory import VOICE_QUERY
+    wide = bool(WIDE.search(query) or VOICE_QUERY.search(query))
     near = bool(NEAR.search(query))
     limit = max(len(explicit), 8 if wide else 5 if near else 3)
     # Exact explicit requests retain priority; the search may add context.

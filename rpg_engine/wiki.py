@@ -542,8 +542,10 @@ def build(state_dir, hot, source_root=None):
             if any(_norm(f) in text for f in forms):
                 entity["fixes"].append({"turn": rule.get("turn"), "rule": _text(rule.get("rule"))})
     where = places.collect(state_dir, {k: e["talk"] for k, e in store.items() if e.get("talk")})
+    from . import voice_memory
+    voices, source_graph = voice_memory.collect(state_dir, store, (hot.get("cursor") or {}).get("id"), root)
     return {"schema": SCHEMA, "cursor": (hot.get("cursor") or {}).get("id"),
-            "entities": store, "things": things, "threads": threads,
+            "voices": voices, "source_graph": source_graph, "entities": store, "things": things, "threads": threads,
             "aged_threads": _aged(state_dir, "threads.jsonl", hot.get("threads")),
             "aged_things": _aged(state_dir, "things.jsonl", hot.get("things")),
             "fixes": fixes, "changes": changes, "skipped": skipped, "places": where, "recent": [r for r in deltas if not r.get("curated")][-LOG_TURNS:]}
@@ -1139,6 +1141,13 @@ def render(state_dir, hot, registry):
     lines += [f"- {f.get('turn')}: {_text(f.get('rule'))}" for f in rest]
     files[f"{DIR}/world-fixes.md"] = "\n".join(lines) + "\n"
     files.update(_turn_files(state_dir, registry["fixes"]))
+    if "voices" in registry:
+        from . import voice_memory
+        files.update(voice_memory.pages(registry))
+        for actor, rows in registry["voices"].items():
+            path = f"{DIR}/npc/{actor}.md"
+            if path in files:
+                files[path] += f"\n## Индивидуальная речь\n- {len(rows)} явно атрибутированных фрагментов: `memory/npc/{actor}.voice.md`.\n"
     return files
 
 

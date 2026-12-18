@@ -70,6 +70,8 @@ def sources(flow, writer_input, memory, gm):
     primary.update(row["turn"] for row in graph.get("evidence", []) if row.get("turn"))
     shared = literary.get("historical_context") or {}
     primary.update(shared.get("sources", {}))
+    for entries in literary.get("individual_voice", {}).values():
+        primary.update(row["turn"] for row in entries)
     primary.update(ID.findall(catalog["corrections"]))
     primary.update(ID.findall(writer_input.get("arbiter_context", "")))
     primary.update(ID.findall(gm))
