@@ -41,6 +41,13 @@ _FACTS = _array(_FACT)
 
 
 def _keeper_format(stage, data, *, consult=False):
+    if stage == "scene_review":
+        finding = {"old": _STRING, "source": _STRING, "evidence": _STRING, "reason": _STRING}
+        properties = {"edits": _array(_object({**finding, "new": _STRING})),
+                      "refresh_projection": {"type": "boolean"},
+                      "unresolved": _array(_object(finding))}
+        return {"type": "json_schema", "json_schema": {"name": "npr_scene_review",
+                    "strict": True, "schema": _object(properties)}}
     allowed = list(data.get("sources") or {})
     if data.get("turn_id"):
         allowed.append(data["turn_id"])

@@ -8,7 +8,7 @@ from time import monotonic
 
 from . import (agency, agent_memory, agent_prompts as prompts, chapter_bridge, fight,
                hot, live_scene, memory_guard, narrative, player_gate, preflight, reactions, will)
-from .agent_api import DEEPSEEK, PROJECTION_FIELDS, _arbitration_data, _delta, require, sha_text
+from .agent_api import DEEPSEEK, PROJECTION_FIELDS, ProviderUnavailable, _arbitration_data, _delta, require, sha_text
 from .episode import ACTOR, ID, public_text
 from .agent_network import Network
 from . import inventory, scheduler
@@ -32,6 +32,14 @@ class DraftAvailable(Exception):
     def __init__(self, gm, phase="journal"):
         self.gm, self.phase = gm, phase
         super().__init__(phase)
+
+
+class ReviewDraft(DraftAvailable):
+    """An authored scene awaiting factual review or refreshed memory; do not regenerate."""
+    def __init__(self, gm, projection, writer_input):
+        super().__init__(gm, "scene_review")
+        self.projection = projection
+        self.writer_input = writer_input
 
 
 def _text(value, label, maximum=None):
@@ -457,8 +465,9 @@ class Turn:
         self.outcome, self.locked = answer, locked
         return visible
 
-    def write(self, packet=None, *, outcome="", author_context="", peer_answer=""):
-        """One fast prose call with the same projection an author could supply."""
+    def write(self, packet=None, *, outcome="", author_context="", peer_answer="",
+              existing_scene=None, existing_projection=None):
+        """Author once, then check the finished scene against its sources."""
         writer_start = monotonic()
         turn = self._base_turn(self.outcome)
         if packet is None:
@@ -545,13 +554,36 @@ class Turn:
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
         self._time("writer_context", writer_start)
-        draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
-                                 peer_lookup=lambda question: network.ask("writer", question))
-        gm = _text(draft["scene"], "scene")
-        # From this point onward the authored text is a durable result, even if
-        # an auxiliary index or the storage transaction fails.
+        if existing_scene is None:
+            draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
+                                     peer_lookup=lambda question: network.ask("writer", question))
+            gm, projection = _text(draft["scene"], "scene"), draft.get("projection") or {}
+        else:
+            gm, projection = _text(existing_scene, "scene"), existing_projection
+        return self.review_and_finish(gm, projection, writer_input)
+
+    def review_and_finish(self, gm, projection, writer_input):
+        from . import scene_review
+        from .writer_memory import WriterMemory
         self.draft = gm
-        projection = draft.get("projection") or {}
+        start = monotonic()
+        try:
+            catalog = scene_review.sources(self, writer_input, WriterMemory(self.ctx, self.sources), gm)
+            verdict = self.models.call("keeper", "scene_review", prompts.SCENE_REVIEW, {
+                "scene": gm, "projection": projection, "source_catalog": catalog,
+                "turn_id": self.ctx.nxt["next_id"],
+            })
+            reviewed, refresh = scene_review.apply(gm, verdict, catalog)
+        except (ProviderUnavailable, ValueError, KeyError, TypeError, AttributeError, OSError) as error:
+            raise ReviewDraft(gm, projection, writer_input) from error
+        self.draft = gm = reviewed
+        self._time("scene_review_applied", start, edits=len(verdict["edits"]), refresh=refresh)
+        if refresh or projection is None:
+            try:
+                return self.finish(gm, review_context=writer_input)
+            except (ProviderUnavailable, ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
+                raise ReviewDraft(gm, None, writer_input) from error
+        actors = self._base_turn(self.outcome)["d"]["scene"]["present"]
         try:
             return self.finish(gm, projection=self._clean_writer_projection(projection, actors))
         except (ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
@@ -644,7 +676,7 @@ class Turn:
         preview["gm"] = " ".join(row.setdefault("evidence", row["reason"]) for row in cancelled)
         reactions.transition(self.ctx.nxt.get("reaction_window"), preview)
 
-    def finish(self, gm, projection=None):
+    def finish(self, gm, projection=None, *, review_context=None):
         """Validate the author's scene and project its played changes."""
         require(self.outcome is not None, "No confirmed proposal")
         gm = _text(gm, "scene")
@@ -658,7 +690,11 @@ class Turn:
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],
                    "pre_scene_turn": self.ctx.nxt["cursor"],
-                   "sources": self.data["sources"], "recent_memory": self.memory,
+                   "sources": self.sources if review_context is not None else self.data["sources"],
+                   "recent_memory": self.memory,
+                   **({"scene_context": review_context["scene_context"],
+                       "confirmed_inventory_changes": review_context.get("confirmed_inventory_changes")}
+                      if review_context is not None else {}),
                    "actors": turn["d"]["scene"]["present"],
                    "units": player_gate.units(self.player),
                    "mechanics": {"at": turn["at"], "place": turn["place"], "delta": confirmed},

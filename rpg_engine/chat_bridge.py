@@ -22,7 +22,7 @@ from . import player_gate, scene_host as gitio
 from .agent_api import Models, PeerQuestion, ProviderUnavailable, dumps, object_response, require, sha_text
 from .agent_network import Network
 from .isolated import Context
-from .turn_agents import ROLES, DraftAvailable, NeedsArbitration, Turn
+from .turn_agents import ROLES, DraftAvailable, NeedsArbitration, ReviewDraft, Turn
 
 REQUEST = "NPR_REQUEST.json"
 RESULT = "NPR_RESULT.json"
@@ -242,12 +242,17 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     tick = monotonic()
     visible = flow.arbitrate(arbiter)
     emit({"stage": "arbitration", "seconds": round(monotonic() - tick, 3)})
-    if "repair_prose" in payload:
-        require(live and isinstance(payload.get("repair_projection"), dict), "Explicit draft repair requires a projection")
-        # Re-admit the exact previously authored prose; never skip any gate.
-        accepted = flow.finish(payload["repair_prose"], projection=payload["repair_projection"])
-    else:
-        accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
+    try:
+        if "repair_prose" in payload:
+            require(live and isinstance(payload.get("repair_projection"), dict), "Explicit draft repair requires a projection")
+            accepted = flow.write(visible, existing_scene=payload["repair_prose"],
+                                  existing_projection=payload["repair_projection"])
+        else:
+            accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
+    except ReviewDraft as draft:
+        draft.capsule = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
+        draft.submission = submission
+        raise
     accepted["review"]["submission"] = submission
     if rehearsal:
         prior = prior_rehearsal or {"base": capsule["basis"], "turns": []}
@@ -266,6 +271,21 @@ class PublicationDraft(DraftAvailable):
         super().__init__(accepted["gm"], "publication")
         self.capsule = capsule
         self.accepted = accepted
+
+
+def _resume_review(state, pins_dir, checkpoint, models, emit):
+    capsule, review = checkpoint["capsule"], checkpoint["review"]
+    require(capsule["roles"] == ROLES and not capsule["rehearsal"], "Wrong review snapshot")
+    flow = _restore(state, pins_dir, capsule, models, emit)
+    try:
+        accepted = flow.review_and_finish(review["gm"], review["projection"], review["writer_input"])
+    except ReviewDraft as draft:
+        draft.capsule = _capsule(flow, capsule["pins"], capsule["fingerprint"], False)
+        draft.submission = review["submission"]
+        raise
+    accepted["review"]["submission"] = review["submission"]
+    return _publish_or_keep_draft(state, pins_dir,
+        _capsule(flow, capsule["pins"], capsule["fingerprint"], False), accepted, models, emit)
 
 
 def _resume_publication(state, pins_dir, checkpoint, models, emit):
@@ -318,7 +338,7 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
-    """One job and one fast writer call for a confirmed ordinary outcome."""
+    """One author call followed by source-bound review of the finished scene."""
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
@@ -353,8 +373,13 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
                           chakra_spend=body.get("chakra_spend"), shiki_body=body.get("shiki_body"),
                           inventory_changes=body.get("inventory_changes"))
     emit({"stage": "play_arbitration", "seconds": round(monotonic() - start, 3)})
-    accepted = flow.write(outcome=outcome, author_context=author_context,
-                          peer_answer=body.get("peer_answer", ""))
+    try:
+        accepted = flow.write(outcome=outcome, author_context=author_context,
+                              peer_answer=body.get("peer_answer", ""))
+    except ReviewDraft as draft:
+        draft.capsule = _capsule(flow, pins, _state_fingerprint(state), not live)
+        draft.submission = submission
+        raise
     accepted["review"]["submission"] = submission
     if not live:
         return {"status": "verified", "id": accepted["id"], "accepted": accepted}
@@ -499,10 +524,18 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                 original = prior.get("recovery_nonce", prior["nonce"])
                 require(recovery["nonce"] == original, "Recovery request mismatch")
                 checkpoint = _decrypt(seal, recovery["sealed"], "publication draft:" + original)
-                prose = checkpoint["accepted"]["gm"]
+                is_review = "review" in checkpoint
+                prose = checkpoint["review"]["gm"] if is_review else checkpoint["accepted"]["gm"]
                 require((sha_text(prose) == prior["scene_sha256"] if "scene_sha256" in prior
                          else prose == prior.get("gm")), "Recovery scene mismatch")
-                if op == "discard_draft":
+                if op == "discard_draft" and is_review:
+                    from .overlay import blob_sha
+                    if blob_sha(gitio._turn(state, "HEAD")) != checkpoint["capsule"]["basis"]:
+                        draft = ReviewDraft(prose, checkpoint["review"]["projection"], checkpoint["review"]["writer_input"])
+                        draft.capsule, draft.submission = checkpoint["capsule"], checkpoint["review"]["submission"]
+                        raise draft
+                    result = {"status": "discarded", "reply_to": original}
+                elif op == "discard_draft":
                     # Never label a confirmed turn as discarded. A lost
                     # acknowledgement may have left a draft response.
                     from . import overlay
@@ -517,6 +550,14 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         # Preserve the sealed draft until a developer can resolve
                         # the changed predecessor; do not silently clear it.
                         raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"])
+                elif is_review:
+                    try:
+                        result = _resume_review(state, pins_dir, checkpoint, Models(emit), emit)
+                    except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
+                            OSError, subprocess.SubprocessError) as error:
+                        draft = ReviewDraft(prose, checkpoint["review"]["projection"], checkpoint["review"]["writer_input"])
+                        draft.capsule, draft.submission = checkpoint["capsule"], checkpoint["review"]["submission"]
+                        raise draft from error
                 else:
                     try:
                         result = _resume_publication(state, pins_dir, checkpoint, Models(emit), emit)
@@ -569,6 +610,13 @@ def _plain_worker(chat, state, ref, raw, request, seal):
     except PeerQuestion as question:
         result = {"status": "consultation", "from": question.sender, "to": "gpt",
                   "question": question.question, "question_basis": _question_basis(op, request["payload"])}
+    except ReviewDraft as draft:
+        saved_files[RECOVERY] = {"nonce": nonce, "sealed": _encrypt(seal, {
+            "capsule": draft.capsule, "review": {"gm": draft.gm,
+            "projection": draft.projection, "writer_input": draft.writer_input,
+            "submission": draft.submission}}, "publication draft:" + nonce)}
+        result = {"status": "draft", "scene_sha256": sha_text(draft.gm), "saved": False,
+                  "reason": draft.phase, "recoverable": True}
     except PublicationDraft as draft:
         # Seal the admitted delta and exact source snapshot, never expose
         # author-only material on the public transport branch. This is not a
