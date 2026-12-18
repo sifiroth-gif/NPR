@@ -101,6 +101,18 @@ EMBODIED_FORM = (
     "в авторской прозе из восприятия Шики. "
 )
 
+DARK_RESET_START = (48, 30)
+DARK_FORM = "Мрачное фэнтези. Свободная авторская сцена; игрок — воля Шики. Дата, место, Ход Шики."
+
+def reset_pack(pack):
+    """Retire accumulated editorial instructions, retaining the archived facts."""
+    if _pair(pack.get("next_id")) >= DARK_RESET_START:
+        pack["form"] = DARK_FORM
+        for key in ("directives", "style", "scene_review", "prose"):
+            pack.pop(key, None)
+    return pack
+
+
 def rule_for(ident):
     if _pair(ident) >= EMBODIED_START:
         return EMBODIED_RULE

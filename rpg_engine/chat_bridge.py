@@ -191,7 +191,7 @@ def _restore(state, pins_dir, capsule, models, emit):
 
 def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=None):
     """Test uses the identical flow with the final Git CAS confined to the fixture."""
-    models = models or Models(emit)
+    models = models or Models(emit, game_only=True)
     rehearsal = not live
     if op == "prepare":
         require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until", "recall"}, "Invalid prepare request")
@@ -208,7 +208,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
         ctx = _context(state, pins_dir, pins, local_only=True)
         emit({"stage": "prepare_context", "seconds": round(monotonic() - tick, 3)})
         flow = Turn(ctx, models, player, new_chat=payload.get("new_chat", False), emit=emit)
-        packet = flow.prepare(until=payload.get("until"), recall=payload.get("recall", "keeper"))
+        packet = flow.prepare(until=payload.get("until"), recall=payload.get("recall", "local"))
         prepared = _capsule(flow, pins, _state_fingerprint(state), rehearsal, replay)
         return {"status": "prepared", "packet": packet,
                 "capsule": _encrypt(capsule_key, prepared, "prepared turn"),
@@ -350,7 +350,7 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
-    """One ordinary author call and admission; explicit factual review when requested."""
+    """One author call; GPT supplies the outcome and memory, local engine admits."""
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
@@ -381,7 +381,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     ctx = _context(state, pins_dir, pins, local_only=True)
     emit({"stage": "play_context", "seconds": round(monotonic() - start, 3)})
     start = monotonic()
-    flow = Turn(ctx, models or Models(emit), player, new_chat=body.get("new_chat", False), emit=emit)
+    flow = Turn(ctx, models or Models(emit, game_only=True), player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"], place=body.get("place"), scene=body.get("scene"),
                           chakra_spend=body.get("chakra_spend"), shiki_body=body.get("shiki_body"),
                           inventory_changes=body.get("inventory_changes"))
@@ -490,7 +490,7 @@ def execute_consultation(body, state, pins_dir, pins, emit, models=None):
                            for actor, card in memory["cards"].items()}
         return {"status": "advice", "basis": body["basis"], "advice": {
             "status": "answered", "from": "memory", **memory}}
-    network = Network(ctx, models or Models(emit), {})
+    network = Network(ctx, models or Models(emit, game_only=True), {})
     advice = network.ask("gpt", request)
     advice.pop("memory", None)  # Do not publish an unnecessary copy of the memory packet.
     return {"status": "advice", "basis": body["basis"], "advice": advice}
@@ -574,7 +574,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"])
                 elif is_review:
                     try:
-                        result = _resume_review(state, pins_dir, checkpoint, Models(emit), emit)
+                        result = _resume_review(state, pins_dir, checkpoint, Models(emit, game_only=True), emit)
                     except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
                             OSError, subprocess.SubprocessError) as error:
                         draft = ReviewDraft(prose, checkpoint["review"]["projection"], checkpoint["review"]["writer_input"])
@@ -582,7 +582,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise draft from error
                 else:
                     try:
-                        result = _resume_publication(state, pins_dir, checkpoint, Models(emit), emit)
+                        result = _resume_publication(state, pins_dir, checkpoint, Models(emit, game_only=True), emit)
                     except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
                             OSError, subprocess.SubprocessError) as error:
                         raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"]) from error

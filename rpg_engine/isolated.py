@@ -45,7 +45,8 @@ def current(state, receipts=()):
              "Unconfirmed TURN chain")
     local = {row["turn"]["id"]: row["turn"] for row in receipts}
     local[turn["id"]] = turn
-    return projected, local
+    from . import authorial
+    return authorial.reset_pack(projected), local
 
 
 def _story(state, nxt, pins):

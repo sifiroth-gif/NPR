@@ -316,8 +316,9 @@ def _with_answer(data, **answer):
 
 
 class Models:
-    def __init__(self, emit=None, *, opener=None, timeout=None, call_limits=None):
+    def __init__(self, emit=None, *, opener=None, timeout=None, call_limits=None, game_only=False):
         self.emit = emit
+        self.game_only = game_only
         self.opener = opener or urllib.request.build_opener(NoRedirect())
         self.timeout = timeout
         self.calls = {role: 0 for role in ROUTES}
@@ -330,6 +331,8 @@ class Models:
 
     def call(self, role, stage, prompt, data, *, deliberate=False, memory_lookup=None, peer_lookup=None):
         require(role in ROUTES, "Unsupported remote role")
+        if self.game_only and role != "writer":
+            raise ProviderUnavailable(role, "Remote keeper disabled in live game")
         if role == "writer":
             require(stage in ("write", "advise", "archive_study") and not deliberate, "The writer uses fast prose, peer advice or archive study")
         if role == "writer" and stage == "write":

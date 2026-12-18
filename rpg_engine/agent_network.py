@@ -14,8 +14,9 @@ ADVICE_PROMPT = """Ты участник сети NPR, коллега, а не �
 
 
 class Network:
-    def __init__(self, context, models, sources, *, gpt_answer=""):
+    def __init__(self, context, models, sources, *, gpt_answer="", legacy_keeper=False):
         self.ctx, self.models = context, models
+        self.legacy_keeper = legacy_keeper
         self.memory = WriterMemory(context, sources)
         self.gpt_answer = gpt_answer
 
@@ -34,6 +35,9 @@ class Network:
             require(isinstance(request[field], list), "Invalid question references")
             lookup[field] = [s for s in request[field] if isinstance(s, str) and pattern.fullmatch(s)]
         context = self.memory.lookup(lookup)
+        if target == "keeper" and not self.legacy_keeper:
+            return {"status": "answered", "from": "memory", "memory": context,
+                    "rule": "Хранитель — GPT. Вот первоисточники, без удалённого проверяющего."}
         if target == "gpt":
             if self.gpt_answer:
                 return {"status": "answered", "from": "gpt", "answer": self.gpt_answer,

@@ -163,8 +163,10 @@ def _pool(d, nxt, world):
 
 
 class Turn:
-    def __init__(self, context, models, player, *, new_chat=False, emit=None):
+    def __init__(self, context, models, player, *, new_chat=False, emit=None, legacy_keeper=False):
         self.ctx, self.models = context, models
+        # The old three-role pipeline is retained only for archival regression replay.
+        self.legacy_keeper = legacy_keeper
         self.emit = emit
         self.player = _text(player, "player", 30000)
         require(type(new_chat) is bool, "Invalid chat marker")
@@ -240,7 +242,7 @@ class Turn:
     def prepare(self, until=None, *, recall="keeper"):
         require(self.data is None, "Turn already prepared")
         require(recall in ("keeper", "local"), "Unknown recall mode")
-        if recall == "keeper":
+        if recall == "keeper" and self.legacy_keeper:
             self._recall()
         else:
             # GPT has already verified the historical basis for this mechanical decision.
@@ -262,11 +264,13 @@ class Turn:
             self.data["planned_until"] = until
         nxt = self.ctx.nxt
         scene = self.ctx.world.get("scene") or {}
+        from .writer_memory import WriterMemory
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
                 "scene": self.ctx.nxt.get("scene_context"),
                 "memory": self.memory,
+                **({"echo": echo} if (echo := WriterMemory(self.ctx, self.sources).echo()) else {}),
                 "question_for_gpt": self.data.get("question_for_gpt", ""),
                 "player_corrections": self.data.get("player_corrections", []),
                 **({"event_window": event_window} if event_window is not None else {}),
@@ -490,7 +494,8 @@ class Turn:
             }) | {"time": hot.heading(turn["at"]), "place": turn["place"], "outcome": outcome}
         cast = self.ctx.world.get("cast") or {}
         actors = turn["d"]["scene"]["present"]
-        network = Network(self.ctx, self.models, self.sources, gpt_answer=peer_answer)
+        network = Network(self.ctx, self.models, self.sources, gpt_answer=peer_answer,
+                          legacy_keeper=self.legacy_keeper)
         memory = network.memory
         declarations = player_gate.units(self.player)
         interruption = self.outcome.get("interruption_card")
@@ -563,6 +568,8 @@ class Turn:
             "interruption_card": interruption,
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
+        if not self.legacy_keeper and (echo := memory.echo()):
+            writer_input["echo"] = echo
         self._time("writer_context", writer_start)
         if existing_scene is None:
             draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,
@@ -570,15 +577,19 @@ class Turn:
             gm, projection = _text(draft["scene"], "scene"), draft.get("projection") or {}
         else:
             gm, projection = _text(existing_scene, "scene"), existing_projection
-        # A prepared mechanical scene or explicit repair keeps independent
-        # review; ordinary play needs one writer call and normal admission.
-        if fact_review or "decision" in self.outcome or existing_scene is not None:
+        # Live game: GPT keeps memory and arbitrates; DeepSeek writes.
+        # Neither an old flag nor a prepared battle can call a remote reviewer.
+        if self.legacy_keeper and (fact_review or "decision" in self.outcome or existing_scene is not None):
             writer_input["fact_review"] = True
             return self.review_and_finish(gm, projection, writer_input)
         self.draft = gm
         return self._finish_projection(gm, projection)
 
     def review_and_finish(self, gm, projection, writer_input):
+        if not self.legacy_keeper:
+            if projection is not None:
+                return self._finish_projection(gm, projection)
+            return self.finish(gm)
         from . import scene_review
         from .writer_memory import WriterMemory
         self.draft = gm
@@ -740,6 +751,16 @@ class Turn:
             # Full prose and normal fold remain primary.
             extracted = self._author_projection(turn, projection)
             return self._finalize(turn, self._normalize_extraction(turn, extracted))
+        if not self.legacy_keeper:
+            # No invented execution receipt. A previously saved prose draft
+            # with no projection needs a GPT-supplied projection unless no
+            # declaration or evidence requires one.
+            require(not player_gate.units(self.player) and not any(_evidence_slots(turn, self.locked)),
+                    "GPT must supply the missing source-bound projection")
+            minimal = self._clean_writer_projection({}, turn["d"]["scene"]["present"], minimal=True)
+            accepted = self.finish(gm, projection=minimal)
+            accepted["review"]["memory_pending"] = True
+            return accepted
         dst = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         confirmed = {key: value for key, value in self.outcome["d"].items() if key in MECHANICAL_FIELDS}
         payload = {"player": self.player, "scene": gm, "turn_id": turn["id"],

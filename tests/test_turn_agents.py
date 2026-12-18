@@ -10,7 +10,12 @@ from pathlib import Path
 from rpg_engine import agent_memory, fight, hot, isolated, overlay, player_gate
 from rpg_engine.agent_api import ProviderUnavailable, sha_text
 from rpg_engine.scene_host import Conflict, git, publish, snapshot
-from rpg_engine.turn_agents import NeedsArbitration, Turn
+from rpg_engine.turn_agents import NeedsArbitration, Turn as LiveTurn
+
+
+def Turn(*args, **kwargs):
+    # Replay old three-role tests explicitly; new tests below use the live binding.
+    return LiveTurn(*args, legacy_keeper=True, **kwargs)
 from tests.test_hot import base
 
 AT, END = "0028-09-16T15:02:00", "0028-09-16T15:02:01"
@@ -281,6 +286,41 @@ class TurnTests(unittest.TestCase):
         row["text"] = "Шики задаёт вопрос."
         self.assertEqual(agent_memory.grounded_recall(row, {OLD: {"gm": quote}})["evidence"]["quote"], quote)
 
+    def test_live_prepared_scene_never_calls_remote_keeper(self):
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        prepared = flow.prepare()
+        self.assertIn(OLD, prepared["sources"])
+        self.assertEqual(models.stages, [])
+        turn = flow.write(flow.arbitrate(models.arbitration()), fact_review=True)
+        self.assertEqual(models.stages, ["write"])
+        self.assertEqual(turn["gm"], GM)
+        self.assertIn("courier", turn["d"]["clocks"])
+        hot.validate_turn(turn)
+
+    def test_live_echo_reaches_writer_with_primary_source(self):
+        from unittest.mock import patch
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        flow.ctx.nxt["echo"] = {"kind": "эпизод", "from": OLD, "what": "Папка", "echoes": "папка"}
+        flow.prepare_dialogue(AT)
+        with patch.object(models, "call", wraps=models.call) as call:
+            turn = flow.write(outcome="Шики кивнул.")
+        payload = call.call_args.args[3]
+        self.assertEqual(payload["echo"]["primary"]["gm"], PREVIOUS)
+        self.assertEqual(models.stages, ["write"])
+        self.assertEqual(turn["gm"], GM)
+
+    def test_live_keeper_consultation_is_local(self):
+        from rpg_engine.agent_network import Network
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        result = Network(flow.ctx, models, flow.sources).ask("writer", {
+            "target": "keeper", "query": "папка", "turns": [OLD], "actors": ["nori"]})
+        self.assertEqual(result["from"], "memory")
+        self.assertIn(OLD, result["memory"]["sources"])
+        self.assertEqual(models.stages, [])
+
     def test_dialogue_uses_one_writer_call_and_normal_admission(self):
         flow = self.flow()
         flow.prepare_dialogue(AT)
@@ -408,7 +448,7 @@ class TurnTests(unittest.TestCase):
                 return super().call(role, stage, prompt, data, **kwargs)
         model = Peer()
         flow = Turn(isolated.Context(self.root), model, PLAYER)
-        network = Network(flow.ctx, model, flow.sources)
+        network = Network(flow.ctx, model, flow.sources, legacy_keeper=True)
         request = {"target": "keeper", "query": "папка", "turns": [OLD], "actors": ["nori"]}
         before = (self.root / hot.TURN_PATH).read_bytes()
         reply = network.ask("writer", request)

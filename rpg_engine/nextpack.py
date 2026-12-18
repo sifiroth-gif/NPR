@@ -441,6 +441,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
             pack["preflight"] = LIVE_NARRATIVE_RULE if pack.get("narrative") else LIVE_RULE
     pack["source_priority"] = SOURCE_PRIORITY
     pack["rule"] = RULE
+    authorial.reset_pack(pack)
     _fit(pack)
     # Optional retrieval must not displace rules, dice, clocks, or NPC cues.
     facts = (extra or {}).get("scene_facts") or {}
@@ -518,7 +519,8 @@ def _squeeze_present(pack):
 
 
 def _squeeze_minor(pack):
-    pack.pop("echo", None)
+    if authorial._pair(pack.get("next_id")) < authorial.DARK_RESET_START:
+        pack.pop("echo", None)
     pack.pop("scene_review", None)
     if pack.get("fences"):
         pack["fences"] = [_cut(f, 300) if isinstance(f, str) else f for f in pack["fences"][:2]]
@@ -598,6 +600,7 @@ def _attach_source_routes(state_dir, pack):
                 ids.setdefault(m.group(), int(m.group(1)))
 
     add(pack.get("cursor"))
+    add((pack.get("echo") or {}).get("from"))
     for person in (pack.get("present") or {}).values():
         for fact in (person.get("current_facts") or {}).get("facts", []):
             add(fact.get("source"))

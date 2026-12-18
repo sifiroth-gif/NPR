@@ -113,6 +113,35 @@ class WriterMemory:
             return {"sources": {}, "cards": {}, "missing_turns": [], "navigation": {}}
         return self.lookup({"query": query, "turns": ids, "actors": actors})
 
+    def echo(self):
+        """Pass the old thread and its primary scene, not merely a keyword hint."""
+        from . import echo as protocol, aging
+        nxt = self.ctx.nxt
+        candidate = nxt.get("echo")
+        state = (self.ctx.world.get("fold") or {}).get("echo") or {}
+        if not candidate:
+            candidate = state.get("current")
+            if candidate:
+                now = aging._ordinal(nxt.get("cursor"))
+                last = state.get("last")
+                if now is None or last is None or now - last >= protocol.HOLD:
+                    return None
+                pending = [row for ident, row in getattr(self.ctx, "local", {}).items()
+                           if hot.turn_number(ident) > hot.turn_number(state.get("at") or nxt["cursor"])]
+                if pending and protocol._event_use(state, self.ctx.world, pending)[0]:
+                    return None
+        if not isinstance(candidate, dict) or not candidate.get("from"):
+            return None
+        ident = candidate["from"]
+        result = {k: candidate[k] for k in ("kind", "from", "what", "echoes") if k in candidate}
+        primary = self.scene(ident)
+        if primary:
+            result["primary"] = primary
+        else:
+            # Legacy archive IDs remain searchable; a summary is not evidence.
+            result["source_unverified"] = True
+        return result
+
     def initial(self, actors, player, *, context="", cited=(), shared_lookup=True):
         world, nxt = self.ctx.world, self.ctx.nxt
         shiki = world.get("shiki") or {}
