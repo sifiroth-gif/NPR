@@ -25,7 +25,7 @@ import subprocess
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import fight, history_access, identity, places, plot, talk
+from . import fight, identity, places, plot, talk
 
 SCHEMA = "npr-wiki/1"
 DIR = "memory"
@@ -123,6 +123,8 @@ def record_deltas(state_dir, turns):
 
 def backfill_deltas(state_dir, ref="HEAD"):
     """Разово восстанавливает дельты всех ходов из истории recovery/TURN.json."""
+    # history_access imports presence, which uses the wiki role helpers.
+    from . import history_access
     state_dir = Path(state_dir)
     log = subprocess.run(["git", "-C", str(state_dir), "log", "--reverse", "--format=%H", ref,
                           "--", "recovery/TURN.json"], capture_output=True, text=True, check=True)
