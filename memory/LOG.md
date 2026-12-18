@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.029: Итачи Учиха (`npc/itachi`), план сюжета
 - s48.text.028: Итачи Учиха (`npc/itachi`)
 - s48.text.027: Итачи Учиха (`npc/itachi`), вещь `inv_communicator`
 - s48.text.024: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
@@ -57,4 +58,3 @@
 - s47.text.012: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s47.text.011: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), план сюжета
 - s47.text.010: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), план сюжета
-- s47.text.008: Хаширама Сенджу (`npc/hashirama`)
