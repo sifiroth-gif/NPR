@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 import tempfile
+import subprocess
+import sys
 from types import SimpleNamespace
 import unittest
 
@@ -9,6 +11,14 @@ from rpg_engine.agent_api import sha_text
 
 
 class VoiceTest(unittest.TestCase):
+    def test_fresh_process_import_order(self):
+        root = Path(__file__).resolve().parents[1]
+        for module in ('wiki', 'history_access', 'presence', 'voice_memory'):
+            with self.subTest(module=module):
+                result = subprocess.run([sys.executable, '-c', f'from rpg_engine import {module}'],
+                                        cwd=root, capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_explicit_literary_speech_not_an_unattributed_reply(self):
         gm = ("— Буду в три, — сказал Итачи.\n\n"
               "— Не торопись, — Карин ответила тихо.\n\n"
