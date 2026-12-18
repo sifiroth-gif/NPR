@@ -157,6 +157,51 @@ def apply(gm, verdict, catalog, spans=None):
     return edited, bool(ranges or verdict["refresh_projection"])
 
 
+
+def review_index(data):
+    """Offer exact source and scene addresses instead of asking the model to copy prose."""
+    evidence, annotated, fragments = {}, {}, {}
+    for key, raw in data["source_catalog"].items():
+        lines = []
+        # Every nonempty line is retained verbatim; labels are never evidence.
+        for match in re.finditer(r"[^\n]+", raw):
+            value = match.group().strip()
+            if value:
+                ident = "E" + str(len(evidence) + 1)
+                evidence[ident] = (key, value)
+                lines.append(f"[{ident}] {value}")
+        annotated[key] = "\n".join(lines)
+    for part in re.split(r"(?<=[.!?…])\s+|\n+", data["scene"]):
+        value = part.strip()
+        if value and not value.startswith("**") and data["scene"].count(value) == 1:
+            fragments["S" + str(len(fragments) + 1)] = value
+    return {**data, "source_catalog": annotated, "scene_fragments": fragments}, evidence, fragments
+
+
+def resolve_review(verdict, evidence, fragments):
+    """Resolve labels to exact original bytes; unknown labels still fail apply()."""
+    import copy
+    value = copy.deepcopy(verdict)
+    if not isinstance(value, dict):
+        return value
+    for field in ("edits", "unresolved", "history_checks"):
+        rows = value.get(field)
+        if not isinstance(rows, list):
+            continue
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            ident = row.get("evidence")
+            if isinstance(ident, str) and ident in evidence:
+                # The unique address supplies both source and quote, without
+                # trusting redundant free-text metadata from the provider.
+                row["source"], row["evidence"] = evidence[ident]
+            old = row.get("old")
+            if isinstance(old, str) and old in fragments:
+                row["old"] = fragments[old]
+    return value
+
+
 def checked_review(models, prompt, data, report=None):
     """Retry a rejected reviewer answer once, not the writer or arbitration."""
     from .agent_api import ProviderUnavailable
@@ -169,15 +214,26 @@ def checked_review(models, prompt, data, report=None):
         "Unresolved source contradiction", "Overlapping scene corrections",
         "Review damaged the scene boundary",
     }
+    indexed, evidence, fragments = review_index(data)
+    prompt += ("\nФормат ссылок в этом запросе: в evidence указывай только адрес E с цифрами "
+               "из квадратных скобок source_catalog, а не перепечатанную цитату. "
+               "Один адрес однозначно задаёт и источник, и его дословный текст. "
+               "Для old используй короткий точный фрагмент scene или адрес S с цифрами "
+               "из scene_fragments, если требуется замена целого предложения. "
+               "new всегда содержит только новый текст, не адрес. "
+               "Не придумывай адресов. Для not_historical оставь source и evidence пустыми. "
+               "Для needs_edit без положительного исторического свидетельства укажи действительное "
+               "основание ограничения (например, arbitration или corrections), а не выдуманную цитату.")
     repair = None
     for attempt in range(2):
         verdict = None
         try:
             verdict = models.call("keeper", "scene_review", prompt,
-                                  data if repair is None else {**data, "review_repair": repair})
-            reviewed, refresh = apply(data["scene"], verdict, data["source_catalog"],
+                                  indexed if repair is None else {**indexed, "review_repair": repair})
+            resolved = resolve_review(verdict, evidence, fragments)
+            reviewed, refresh = apply(data["scene"], resolved, data["source_catalog"],
                                       data["historical_spans"])
-            return reviewed, refresh, verdict
+            return reviewed, refresh, resolved
         except (ValueError, ProviderUnavailable) as error:
             if isinstance(error, ProviderUnavailable):
                 reason = "Invalid provider envelope" if error.reason == "invalid provider envelope" else "Provider unavailable"

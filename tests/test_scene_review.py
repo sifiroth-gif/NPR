@@ -70,7 +70,7 @@ class SceneReviewTests(unittest.TestCase):
         self.assertEqual(verdict, good)
         retry = models.call.call_args.args[3]
         self.assertEqual(retry["scene"], self.gm)
-        self.assertEqual(retry["source_catalog"], self.catalog)
+        self.assertEqual(retry["source_catalog"], {"s48.text.014": "[E1] " + self.catalog["s48.text.014"]})
         self.assertEqual(retry["review_repair"]["reason"], "Incomplete historical review")
         self.assertEqual(report.call_args.args[0]["reason"], "Incomplete historical review")
 
@@ -84,3 +84,41 @@ class SceneReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Incomplete historical"):
             checked_review(models, "prompt", data)
         self.assertEqual(models.call.call_count, 2)
+
+    def test_addressed_evidence_and_scene_fragment_resolve_to_original_bytes(self):
+        from unittest.mock import Mock
+        from rpg_engine.scene_review import checked_review, historical_spans, review_index
+        spans = historical_spans(self.gm)
+        data = {"scene": self.gm, "source_catalog": self.catalog, "historical_spans": spans}
+        indexed, _, fragments = review_index(data)
+        self.assertIn("[E1]", indexed["source_catalog"]["s48.text.014"])
+        old = spans[0]["text"]
+        ident = next(k for k, v in fragments.items() if v == old)
+        edit = {**self.edit, "old": ident, "new": "Лежало прочитанное утром письмо.",
+                "source": "", "evidence": "E1"}
+        verdict = self.verdict([edit])
+        verdict["history_checks"] = [{"index": spans[0]["index"], "status": "needs_edit",
+                                      "source": "", "evidence": "E1", "reason": "Хронология."}]
+        models = Mock()
+        models.call.return_value = verdict
+        reviewed, refresh, resolved = checked_review(models, "prompt", data)
+        self.assertEqual(reviewed, self.gm.replace(old, edit["new"]))
+        self.assertTrue(refresh)
+        self.assertEqual(resolved["edits"][0]["source"], "s48.text.014")
+        self.assertEqual(resolved["edits"][0]["evidence"], self.catalog["s48.text.014"])
+        self.assertEqual(resolved["edits"][0]["old"], old)
+        self.assertEqual(models.call.call_count, 1)
+
+    def test_unknown_evidence_address_never_admits_scene(self):
+        from unittest.mock import Mock
+        from rpg_engine.scene_review import checked_review, historical_spans
+        spans = historical_spans(self.gm)
+        verdict = self.verdict([self.edit])
+        verdict["history_checks"] = [{"index": spans[0]["index"], "status": "needs_edit",
+                                      "source": "s48.text.014", "evidence": "E99999",
+                                      "reason": "Хронология."}]
+        models = Mock()
+        models.call.return_value = verdict
+        with self.assertRaisesRegex(ValueError, "Unanchored historical claim"):
+            checked_review(models, "prompt", {"scene": self.gm, "source_catalog": self.catalog,
+                                              "historical_spans": spans})
