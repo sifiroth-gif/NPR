@@ -1,0 +1,37 @@
+import unittest
+from rpg_engine.scene_review import apply
+
+
+class SceneReviewTests(unittest.TestCase):
+    def setUp(self):
+        self.gm = "**Сегодня · 11:04**\n\nЛежало непрочитанное второй день письмо. Он улыбнулся.\n\n**Ход Шики.**"
+        self.catalog = {"s48.text.014": "Сегодня в 10:42 Шики дочитал письмо до конца."}
+        self.edit = {"old": "непрочитанное второй день письмо", "new": "прочитанное утром письмо",
+                     "source": "s48.text.014", "evidence": "Шики дочитал письмо до конца.",
+                     "reason": "Хронология письма"}
+
+    def verdict(self, edits=(), unresolved=(), refresh=False):
+        return {"edits": list(edits), "unresolved": list(unresolved), "refresh_projection": refresh}
+
+    def test_no_edits_means_exact_prose(self):
+        self.assertEqual(apply(self.gm, self.verdict(), self.catalog), (self.gm, False))
+
+    def test_minimal_patch_and_memory_refresh(self):
+        self.assertEqual(apply(self.gm, self.verdict([self.edit]), self.catalog),
+                         (self.gm.replace(self.edit["old"], self.edit["new"]), True))
+
+    def test_only_memory_needs_refresh(self):
+        self.assertEqual(apply(self.gm, self.verdict(refresh=True), self.catalog), (self.gm, True))
+
+    def test_reject_invented_evidence_and_unanchored_or_overlapping_replacement(self):
+        for edit in ({**self.edit, "source": "s01.text.001"}, {**self.edit, "evidence": "не было"},
+                     {**self.edit, "old": "вымышленный текст"}, {**self.edit, "old": self.gm}):
+            with self.assertRaises(ValueError):
+                apply(self.gm, self.verdict([edit]), self.catalog)
+        with self.assertRaises(ValueError):
+            apply(self.gm, self.verdict([self.edit, self.edit]), self.catalog)
+
+    def test_unresolved_contradiction_is_not_published(self):
+        finding = {k: v for k, v in self.edit.items() if k != "new"}
+        with self.assertRaisesRegex(ValueError, "Unresolved"):
+            apply(self.gm, self.verdict(unresolved=[finding]), self.catalog)

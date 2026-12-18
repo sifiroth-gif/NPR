@@ -174,6 +174,16 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(result["projection"]["delta"], {})
         self.assertEqual(len(transport.requests), 1)
 
+    def test_scene_review_has_a_distinct_closed_schema(self):
+        verdict = {"edits": [], "refresh_projection": False, "unresolved": []}
+        transport = Transport([answer(json.dumps(verdict))])
+        with patch.dict("os.environ", {"OPENROUTER_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport).call("keeper", "scene_review", "Review",
+                           {"scene": "Готовая сцена.", "source_catalog": {"player": "Киваю."}})
+        self.assertEqual(result, verdict)
+        props = transport.requests[0][1]["response_format"]["json_schema"]["schema"]["properties"]
+        self.assertEqual(set(props), set(verdict))
+
     def test_finished_prose_goes_to_keeper_not_arbiter(self):
         projection = {"line": "Сцена", "situation": "У стола.", "states": {"nori": None},
                       "facts": [], "units": [], "evidence": [], "patch": []}

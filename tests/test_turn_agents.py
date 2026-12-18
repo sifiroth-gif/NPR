@@ -82,6 +82,9 @@ class Models:
             raise ProviderUnavailable(role, "rate limited")
         if stage == "recall":
             return {"facts": [fact("condition", "У Нори папка.", OLD)]}
+        if stage == "scene_review":
+            assert role == "keeper"
+            return {"edits": [], "refresh_projection": False, "unresolved": []}
         if stage == "write":
             assert role == "writer" and "Скрытый мотив" not in repr(data)
             return {"scene": GM, "projection": {"line": "Шики кивнул.",
@@ -131,11 +134,11 @@ class TurnTests(unittest.TestCase):
         with patch.object(WriterMemory, "lookup", side_effect=AssertionError("Deferred lookup")), \
                 patch.object(self.models, "call", wraps=self.models.call) as writer:
             turn = flow.write(visible)
-            data = writer_context.pack(writer.call_args.args[3])
+            data = writer_context.pack(next(call.args for call in writer.call_args_list if call.args[1] == "write")[3])
         self.assertEqual(turn["player"], source)
         self.assertEqual(turn["review"]["agency"]["units"], ["interrupted", "deferred"])
         self.assertNotIn("подполья", repr(data))
-        self.assertIn(agent_prompts.SPOKEN, writer.call_args.args[2])
+        self.assertIn(agent_prompts.SPOKEN, next(call.args for call in writer.call_args_list if call.args[1] == "write")[2])
         self.assertEqual(data["current_scene"]["declaration"]["sequence"][0]["speaker"], "Мугами Шики")
         self.assertEqual(data["current_scene"]["dialogue"]["Шики"], {"произносит вслух": ["Нори, подай мне"]})
 
@@ -147,7 +150,7 @@ class TurnTests(unittest.TestCase):
         flow.prepare_dialogue(AT)
         with patch.object(self.models, "call", wraps=self.models.call) as writer:
             turn = flow.write(outcome="Шики вспоминает разговор и задаёт вопрос.")
-        data = writer.call_args.args[3]
+        data = next(call.args for call in writer.call_args_list if call.args[1] == "write")[3]
         self.assertEqual(turn["player"], player)
         self.assertEqual(data["scene_context"]["dialogue"]["Шики"], {"произносит вслух": [speech]})
         self.assertEqual(data["units"][0]["source"], private)
@@ -162,8 +165,8 @@ class TurnTests(unittest.TestCase):
             flow.prepare_dialogue(AT)
             with patch.object(self.models, "call", wraps=self.models.call) as writer:
                 flow.write(outcome="Шики завершил действие.")
-            self.assertEqual(agent_prompts.SILENT in writer.call_args.args[2], silent)
-            voice = writer.call_args.args[3]["scene_context"].get("dialogue")
+            self.assertEqual(agent_prompts.SILENT in next(call.args for call in writer.call_args_list if call.args[1] == "write")[2], silent)
+            voice = next(call.args for call in writer.call_args_list if call.args[1] == "write")[3]["scene_context"].get("dialogue")
             if silent:
                 self.assertEqual(voice, {"Шики": "молчит", "собственные реплики": ["nori"]})
             else:
@@ -210,7 +213,7 @@ class TurnTests(unittest.TestCase):
         self.assertNotIn("скрытая травма", repr(visible))
         self.assertIn("Предел осмотра", visible["boundary"])
 
-    def test_grace_does_not_inform_writer_or_require_a_keeper(self):
+    def test_grace_does_not_disclose_offscreen_plans(self):
         from unittest.mock import patch
         flow = self.flow()
         world = flow.ctx.world
@@ -221,8 +224,8 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(len(proposal["background"]), 1)
         with patch.object(self.models, "call", wraps=self.models.call) as writer:
             turn = flow.write(outcome="Шики кивнул.")
-            self.assertNotIn("Секретное письмо", repr(writer.call_args.args[3]))
-        self.assertEqual(self.models.stages, ["write"])
+            self.assertNotIn("Секретное письмо", repr(next(call.args for call in writer.call_args_list if call.args[1] == "write")[3]))
+        self.assertEqual(self.models.stages, ["write", "scene_review"])
         self.assertNotIn("background", turn)
         self.assertNotIn("news_delivered", turn["d"])
         self.assertTrue(hot.apply_turn(world, turn))
@@ -237,7 +240,7 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(self.models.stages, [])
         self.assertEqual(prepared["event_window"]["cards"][0]["kind"], "clock")
         confirmed = flow.write(flow.arbitrate(self.models.arbitration()))
-        self.assertEqual(self.models.stages, ["write"])
+        self.assertEqual(self.models.stages, ["write", "scene_review"])
         self.assertIn("courier", confirmed["d"]["clocks"])
 
     def test_new_roster_keeps_history_reachable_without_old_positions(self):
@@ -253,7 +256,7 @@ class TurnTests(unittest.TestCase):
         visible = flow.arbitrate(ruling)
         with patch.object(self.models, "call", wraps=self.models.call) as writer:
             flow.write(visible)
-            data = pack(writer.call_args.args[3])
+            data = pack(next(call.args for call in writer.call_args_list if call.args[1] == "write")[3])
         self.assertEqual(data["current_scene"]["positions"], "В одном шаге.")
         self.assertNotIn("За старым столом.", repr(data["current_scene"]))
         self.assertNotIn(PREVIOUS, repr(data))
@@ -275,16 +278,51 @@ class TurnTests(unittest.TestCase):
         row["text"] = "Шики задаёт вопрос."
         self.assertEqual(agent_memory.grounded_recall(row, {OLD: {"gm": quote}})["evidence"]["quote"], quote)
 
-    def test_dialogue_uses_only_the_fast_writer(self):
+    def test_dialogue_uses_writer_and_independent_review(self):
         flow = self.flow()
         flow.prepare_dialogue(AT)
         turn = flow.write(outcome="Шики кивнул.")
-        self.assertEqual(self.models.stages, ["write"])
+        self.assertEqual(self.models.stages, ["write", "scene_review"])
         self.assertEqual(turn["gm"], GM)
         self.assertEqual(turn["review"]["agency"]["units"], ["done"])
         self.assertEqual(turn["d"]["cast"]["nori"]["state"], "Папка на коленях.")
         self.assertNotIn("absent", turn["d"]["cast"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
+
+    def test_review_patches_only_the_error_and_refreshes_memory(self):
+        class Reviewer(Models):
+            def call(self, role, stage, prompt, data, **kwargs):
+                answer = super().call(role, stage, prompt, data, **kwargs)
+                if stage == "write":
+                    answer["scene"] = GM.replace("Шики кивнул.", "— Да, — сказал Шики и кивнул.")
+                if stage == "scene_review":
+                    answer["edits"] = [{"old": "— Да, — сказал Шики и кивнул.",
+                                        "new": "Шики кивнул.", "source": "player",
+                                        "evidence": "#киваю#", "reason": "Незаявленная реплика"}]
+                return answer
+        models = Reviewer()
+        flow = Turn(isolated.Context(self.root), models, PLAYER)
+        flow.prepare_dialogue(AT)
+        turn = flow.write(outcome="Шики кивнул.")
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(models.stages, ["write", "scene_review", "extract"])
+        self.assertEqual(turn["review"]["agency"]["scene_sha"], sha_text(GM))
+        self.assertEqual(turn["line"], "Нори удерживает экземпляр.")
+
+    def test_review_provider_failure_preserves_draft_without_admission(self):
+        from rpg_engine.turn_agents import ReviewDraft
+        flow = self.flow()
+        flow.prepare_dialogue(AT)
+        self.models.failure = "scene_review"
+        with self.assertRaises(ReviewDraft) as caught:
+            flow.write(outcome="Шики кивнул.")
+        self.assertEqual(caught.exception.gm, GM)
+        self.assertEqual(isolated.current(self.root)[0]["cursor"], OLD)
+        self.models.failure = None
+        turn = flow.review_and_finish(caught.exception.gm, caught.exception.projection,
+                                      caught.exception.writer_input)
+        self.assertEqual(turn["gm"], GM)
+        self.assertEqual(self.models.stages, ["write", "scene_review", "scene_review"])
 
     def test_auxiliary_projection_does_not_destroy_scene(self):
         class BrokenMemory(Models):
@@ -300,7 +338,7 @@ class TurnTests(unittest.TestCase):
         turn = flow.write(outcome="Шики кивнул.")
         self.assertEqual(turn["gm"], GM)
         self.assertTrue(turn["review"]["memory_pending"])
-        self.assertEqual(models.stages, ["write"])
+        self.assertEqual(models.stages, ["write", "scene_review"])
         self.assertEqual(turn["d"]["scene"]["present"], ["nori"])
         hot.validate_turn(turn)
 
@@ -387,7 +425,7 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(self.models.stages, ["recall"])
         scene = flow.arbitrate(self.models.arbitration())
         accepted = flow.write(scene)
-        self.assertEqual(self.models.stages, ["recall", "write"])
+        self.assertEqual(self.models.stages, ["recall", "write", "scene_review"])
         self.assertEqual(accepted["gm"], GM)
         self.assertIn("courier", accepted["d"]["clocks"])
 
