@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.010",
+  "cursor": "s48.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2931,11 +2931,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s48.text.010"
+          "turn": "s48.text.011"
         }
       ],
       "sources": [
-        "s48.text.010"
+        "s48.text.011"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -11033,7 +11033,8 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику"
+        "Мугами Рику",
+        "mugami_riku"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -11074,20 +11075,29 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s48.text.008",
-          "state": "Ушёл умываться и к подушке; в спальне отсутствует.",
+          "seen": "s48.text.011",
+          "state": "Держит модель на руках, поправил подвижной парус, увидел отца и показал лодку.",
           "voice": "Молчаливее сестры, наблюдательный.",
+          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
+        },
+        {
+          "fears": "Не установлены.",
+          "role": "Младший сын",
+          "state": "Держит модель на руках, поправил подвижной парус, увидел отца и показал лодку.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json"
+        "recovery/cast/mugami_riku.json",
+        "recovery/HOT.json",
+        "s48.text.011"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи"
+        "Мугами Юи",
+        "mugami_yui"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -11128,14 +11138,22 @@
         {
           "fears": "Не установлены.",
           "role": "Старшая дочь",
-          "seen": "s48.text.008",
-          "state": "Ушла к тетради по геометрии; в спальне отсутствует.",
+          "seen": "s48.text.011",
+          "state": "Стоит под ивами с тетрадью, наблюдает за братом и отцом.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
+          "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
+        },
+        {
+          "fears": "Не установлены.",
+          "role": "Старшая дочь",
+          "state": "Стоит под ивами с тетрадью, наблюдает за братом и отцом.",
           "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json"
+        "recovery/cast/mugami_yui.json",
+        "recovery/HOT.json",
+        "s48.text.011"
       ]
     },
     "naemnik_u_shakhty": {
@@ -14712,7 +14730,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.010",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14735,7 +14752,8 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047"
+        "s46.text.047",
+        "s46.text.048"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -32004,6 +32022,24 @@
         "s43.text.021"
       ]
     },
+    "place:c958045440a64ab3": {
+      "aliases": [
+        "place:c958045440a64ab3",
+        "Футигакурэ, берег протоки за камнями",
+        "Футигакурэ",
+        "берег протоки за камнями"
+      ],
+      "facts": [],
+      "id": "place:c958045440a64ab3",
+      "kind": "place",
+      "label": "Футигакурэ, берег протоки за камнями",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s48.text.011"
+      ]
+    },
     "place:c95b67228be90e7a": {
       "aliases": [
         "place:c95b67228be90e7a",
@@ -44543,7 +44579,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s48.text.010",
+      "source": "s48.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44746,5 +44782,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4653
+  "source_turns_indexed": 4654
 }
