@@ -1,0 +1,59 @@
+name: NPR real response benchmark
+on:
+  pull_request:
+    paths:
+      - "rpg_engine/response_benchmark.py"
+      - ".github/workflows/npr-response-benchmark.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.repository == 'sifiroth-gif/NPR' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        case: [routine_a, routine_b, long, ensemble, emotion, recall, combat_open, combat_roll, event]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 648c542c69d356b27c91f077d605ac4cf1a5e4a0
+          path: state
+          fetch-depth: 24
+          persist-credentials: false
+          sparse-checkout: |
+            /*
+            !/campaign.sqlite
+            !/recovery/sqlite/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 87e9605ad246de1e5ee5f63f8dd2d99c4d1344d2
+          path: chat
+          persist-credentials: false
+          sparse-checkout: |
+            /NPR_PINS.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install existing chat dependency
+        run: python -c 'from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey; X25519PrivateKey.generate().private_bytes_raw()' || pip install --disable-pip-version-check -q -r engine/requirements-chat.txt
+      - name: Isolated real provider rehearsal
+        env:
+          PYTHONPATH: ${{ github.workspace }}/engine
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NPR_BRIDGE_KEY: ${{ secrets.NPR_BRIDGE_KEY }}
+          NPR_MAX_WRITER_CALLS: "3"
+          NPR_MAX_KEEPER_CALLS: "2"
+          NPR_MEANING_BUDGET: "0"
+          NPR_ASSOCIATIVE_MEMORY: "1"
+        run: python -m rpg_engine.response_benchmark --case ${{ matrix.case }} --state state --chat chat
