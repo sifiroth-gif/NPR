@@ -90,12 +90,11 @@ def _advanced(memory, query, sessions, date, actor_refs=()):
             enc = meaning.encoder()
             if enc is not None:
                 hits = meaning.search(state, query, enc=enc, limit=POOL,
-                                      allow=lambda rid: rid in eligible)
-                semantic = {ident: float(score) for ident, score in (hits or [])}
-                if actor_refs:
-                    hits = meaning.search(state, query, enc=enc, limit=POOL,
-                                          allow=lambda rid: rid in eligible and rid in actor_refs)
-                    actor_semantic = {ident: float(score) for ident, score in (hits or [])}
+                                      allow=lambda rid: rid in eligible,
+                                      scoped=lambda rid: rid in actor_refs)
+                general, specific = hits or ([], [])
+                semantic = {ident: float(score) for ident, score in general}
+                actor_semantic = {ident: float(score) for ident, score in specific}
         return lex, semantic, actor_semantic
     except (OSError, ValueError, KeyError, TypeError, RuntimeError, ImportError):
         return {}, {}, {}

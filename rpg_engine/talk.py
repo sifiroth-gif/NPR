@@ -156,12 +156,16 @@ def collect(state_dir, store, source_root=None):
     rules = identity.active(state_dir, source_root)
     talk, unknown = {}, {}
     rows = []
+    from . import history_access
+    versions = history_access.retracted_versions(state_dir)
     for path in sorted(Path(state_dir, "archive").glob("session-*-turns.jsonl")):
         for raw in path.read_text(encoding="utf-8").splitlines():
             if raw.strip():
                 row = json.loads(raw)
-                if row.get("id") and row.get("kind") != "ooc" and row.get("gm"):
+                if (row.get("id") and row.get("kind") not in ("ooc", "technical", "void") and row.get("gm")
+                        and not history_access.is_retracted(row, versions)):
                     rows.append(row)
+    rows = list({r["id"]: r for r in rows}.values())
     rows.sort(key=lambda r: _order(r["id"]))
     for row in rows:
         session = _session(row["id"])

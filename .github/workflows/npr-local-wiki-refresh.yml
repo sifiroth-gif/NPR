@@ -1,0 +1,58 @@
+name: NPR local wiki and source graph refresh
+on:
+  push:
+    branches: [main]
+    paths: [rpg_engine/voice_memory.py, .github/workflows/npr-local-wiki-refresh.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: npr-shiki-local-wiki
+  cancel-in-progress: false
+jobs:
+  rebuild:
+    if: github.repository == 'sifiroth-gif/NPR'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: _engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: game-state/shiki
+          path: _state
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Local source graph, voice and wiki build (no model API)
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+        run: |
+          set -euo pipefail
+          git -C _state config user.name "github-actions[bot]"
+          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from rpg_engine import wiki
+          state=Path("_state")
+          hot=json.loads((state/"recovery/HOT.json").read_text())
+          turn=json.loads((state/"recovery/TURN.json").read_text())
+          assert hot["cursor"]["id"]==turn["id"], "Fold before refreshing derived wiki"
+          report=wiki.write(state,hot)
+          graph=json.loads((state/"memory/source-graph.json").read_text())
+          assert graph["cursor"]==turn["id"]
+          print(json.dumps({"cursor":graph["cursor"],"sources":graph["sources"],
+                "actors":len(graph["actors"]),"links":sum(map(len,graph["actors"].values())),
+                "voice_pages":len(list((state/"memory/npc").glob("*.voice.json"))),
+                "wiki_files":report["files"],"written":report["written"])}))
+          PY
+          git -C _state add -A -- memory archive/turns
+          git -C _state diff --cached --name-only | awk '!/^(memory\/|archive\/turns\/)/ {bad=1} END {exit bad}'
+          git -C _state diff --quiet -- recovery archive/session-*-turns.jsonl
+          if git -C _state diff --cached --quiet; then exit 0; fi
+          git -C _state commit -m "Refresh local source graph, voice evidence and wiki"
+          git -C _state push origin HEAD:refs/heads/game-state/shiki

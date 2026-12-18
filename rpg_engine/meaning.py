@@ -368,7 +368,7 @@ def _matrix(state):
     return _MATRIX[key]
 
 
-def search(state, question, *, enc=None, limit=12, allow=None):
+def search(state, question, *, enc=None, limit=12, allow=None, scoped=None):
     """[(id записи, косинус)] по убыванию; None — слой выключен или пуст."""
     enc = enc or encoder()
     if enc is None or not str(question).strip():
@@ -393,4 +393,7 @@ def search(state, question, *, enc=None, limit=12, allow=None):
         if score > best.get(record_id, -2.0):
             best[record_id] = score
     ranked = sorted(best.items(), key=lambda kv: (-kv[1], kv[0]))
-    return [(k, round(v, 4)) for k, v in ranked[:limit]]
+    primary = [(k, round(v, 4)) for k, v in ranked[:limit]]
+    if scoped is not None:
+        return primary, [(k, round(v, 4)) for k, v in ranked if scoped(k)][:limit]
+    return primary

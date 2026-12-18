@@ -52,7 +52,6 @@ def explicit(gm):
 
 def accepted(state, cursor):
     """Use only the last non-retracted edition of each source at this cursor."""
-    from .archive_rebuild import records
     state = Path(state)
     # Fixtures and early snapshots may not have a TURN; use the same rules.
     versions = history_access.retracted_versions(state)
@@ -81,14 +80,16 @@ def collect(state, store, cursor, root=None):
     rules = identity.active(state, root)
     voices, links = defaultdict(list), defaultdict(dict)
     for ident, row in sorted(rows.items(), key=lambda p: hot.turn_number(p[0])):
-        gm = row["gm"]
+        from . import authorial
+        gm = authorial.published_scene(row["gm"]) or row["gm"]
         for label, quote, attribution in explicit(gm):
             actor = identity.speech_actor(rules, ident, label, store) or resolve(label, hot.turn_number(ident)[0])
             if not actor or actor not in store or not ACTOR.fullmatch(actor):
                 continue
             # A role or pronoun must not become the same person across unrelated episodes.
             if talk.Resolver.role(label) and not identity.speech_actor(rules, ident, label, store):
-                continue
+                if talk._norm(label) not in {talk._norm(store[actor].get("name")), *[talk._norm(a) for a in store[actor].get("aliases", [])]}:
+                    continue
             item = {"turn": ident, "at": row.get("at", ""), "quote": quote,
                     "attribution": attribution, "scene_sha256": sha_text(gm)}
             if item not in voices[actor]:
@@ -156,7 +157,7 @@ def samples(memory, actor, preferred=(), limit=5):
     entries = [r for r in entries if hot.turn_number(r["turn"]) <= ceiling]
     selected = [r for ident in preferred for r in entries if r["turn"] == ident]
     # The latest two and the earliest are useful contrasts, not current personality claims.
-    selected += list(reversed(entries[-3:])) + entries[:1]
+    selected += list(reversed(entries[-8:]))[:2] + entries[:1] + list(reversed(entries[-8:]))
     result, seen = [], set()
     for row in selected:
         key = (row["turn"], row["quote"])

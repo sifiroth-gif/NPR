@@ -44,7 +44,7 @@ class AssociativeTests(unittest.TestCase):
             self.assertIsNotNone(am.WIDE.search(query))
 
     def test_candidate_union_and_cursor(self):
-        with patch.object(am,"_advanced",return_value=({},{"s10.text.002":.9})):
+        with patch.object(am,"_advanced",return_value=({},{"s10.text.002":.9},{})):
             ordered,reasons = am.ranked(self.memory,"Рику парус балласт",self.lex)
         self.assertIn("s10.text.002",ordered)
         self.assertIn("semantic",reasons["s10.text.002"])
