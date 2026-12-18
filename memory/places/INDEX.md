@@ -239,6 +239,7 @@
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
+- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 3 ход(ов), s48–s48
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
 - Киригакурэ, кабинет Мидзукагэ · `places/kirigakure-kabinet-midzukage` · 3 ход(ов), s44–s44
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
@@ -278,7 +279,6 @@
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
-- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
