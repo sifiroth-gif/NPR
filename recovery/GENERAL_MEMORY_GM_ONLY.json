@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.026",
+  "cursor": "s48.text.027",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5330,11 +5330,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.032",
-          "turn": "s47.text.034"
+          "turn": "s48.text.027"
         }
       ],
       "sources": [
-        "s47.text.034"
+        "s48.text.027"
       ]
     },
     "inv_explosive_tags": {
@@ -6014,7 +6014,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 544,
+      "mention_count": 545,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -6022,13 +6022,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T08:00:00",
-          "excerpt": "ами и чуть-чуть — рекой. На столе, там, где она стояла всегда, ждала папка с бумагами, вчера оставленными Итачи, и рядом — тонкая стопка исписанных листов, придавленная сверху камнем, чтобы не сдуло сквозняком. Стенограмма. Он подошёл, снял шляпу и положил её ",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.009"
         },
         {
           "at": "0028-09-17T11:04:00",
@@ -6043,22 +6036,30 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.026"
+        },
+        {
+          "at": "0028-09-17T11:11:00",
+          "excerpt": "оле между ними, чужое и неловкое. Брови его чуть сошлись; рука, лежавшая на краю листов, остановилась. Итачи не улыбнулся. Он посмотрел на Шики ровно, и в его лице не было ни поправки, ни насмешки. — Тобираму Сенджу, — ***сказал он.*** — Второго Хокагэ. Я назв",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.027"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.026",
-          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
+          "seen": "s48.text.027",
+          "state": "Спокойно признал оговорку про имя Сэндая, держится ровно; ждёт, как Шики распорядится делами и ответом Тобирамы."
         },
         {
-          "state": "Тон ровный, разговор оставлен за спиной; открыто сказал, что Путь-перестраховка с обращением и должностью ещё не устоялась; ждёт, куда Шики идёт дальше."
+          "state": "Спокойно признал оговорку про имя Сэндая, держится ровно; ждёт, как Шики распорядится делами и ответом Тобирамы."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.027"
       ]
     },
     "itachi_puppet": {
@@ -30505,6 +30506,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s48.text.027",
         "s48.text.026"
       ]
     },
@@ -40710,12 +40712,17 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.026"
+          "seen": "s48.text.027",
+          "state": "Удивлён кратко, уточнил оговорку Итачи; просмотрел коммуникатор, видит вчерашнее исходящее и новый ответ Тобирамы. Положил аппарат на стол."
+        },
+        {
+          "state": "Удивлён кратко, уточнил оговорку Итачи; просмотрел коммуникатор, видит вчерашнее исходящее и новый ответ Тобирамы. Положил аппарат на стол."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.027"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44880,7 +44887,7 @@
     },
     {
       "from": "inv_communicator",
-      "source": "s47.text.034",
+      "source": "s48.text.027",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44901,5 +44908,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4669
+  "source_turns_indexed": 4670
 }
