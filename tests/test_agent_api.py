@@ -62,7 +62,7 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(result, {"facts": []})
         url, request, _ = transport.requests[0]
         self.assertEqual(url, "https://openrouter.ai/api/v1/chat/completions")
-        self.assertEqual(request["model"], "nvidia/nemotron-3.5-super-vl:free")
+        self.assertEqual(request["model"], "nvidia/nemotron-3-ultra-550b-a55b:free")
         self.assertFalse(request["provider"]["allow_fallbacks"])
         self.assertTrue(all(value == 0 for value in request["provider"]["max_price"].values()))
         self.assertFalse("models" in request)
@@ -181,7 +181,7 @@ class ProviderTest(unittest.TestCase):
             result = agent_api.Models(opener=transport).call("keeper", "scene_review", "Review",
                            {"scene": "Готовая сцена.", "source_catalog": {"player": "Киваю."}})
         self.assertEqual(result, verdict)
-        props = transport.requests[0][1]["response_format"]["json_schema"]["schema"]["properties"]
+        props = transport.requests[0][1]["tools"][0]["function"]["parameters"]["properties"]
         self.assertEqual(set(props), set(verdict))
 
     def test_finished_prose_goes_to_keeper_not_arbiter(self):
@@ -198,10 +198,26 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(len(transport.requests), 1)
         url, request, _ = transport.requests[0]
         self.assertEqual(url, "https://openrouter.ai/api/v1/chat/completions")
-        props = request["response_format"]["json_schema"]["schema"]["properties"]
+        props = request["tools"][0]["function"]["parameters"]["properties"]
         self.assertEqual(set(props), set(projection))
         self.assertNotIn("status", props)
-        self.assertNotIn("tools", request)
+        self.assertNotIn("response_format", request)
+
+    def test_ultra_native_tool_and_local_schema_validation(self):
+        verdict = {"edits": [], "refresh_projection": False, "unresolved": [], "history_checks": []}
+        transport = Transport([tool_answer("record_keeper_result", verdict),
+                               tool_answer("record_keeper_result", {**verdict, "refresh_projection": "false"})])
+        with patch.dict("os.environ", {"OPENROUTER_API_KEY": "test-key"}, clear=True):
+            client = agent_api.Models(opener=transport)
+            data = {"scene": "Сцена.", "historical_spans": []}
+            self.assertEqual(client.call("keeper", "scene_review", "Review", data), verdict)
+            with self.assertRaises(agent_api.ProviderUnavailable):
+                client.call("keeper", "scene_review", "Review", data)
+        body = transport.requests[0][1]
+        self.assertNotIn("response_format", body)
+        self.assertEqual(body["tool_choice"]["function"]["name"], "record_keeper_result")
+        self.assertEqual(body["reasoning"]["max_tokens"], 2048)
+        self.assertEqual(len(transport.requests), 2)
 
     def test_keeper_invalid_output_cannot_trigger_a_paid_retry(self):
         transport = Transport([answer('{"facts":[]}', usage={"cost": 0.1})])

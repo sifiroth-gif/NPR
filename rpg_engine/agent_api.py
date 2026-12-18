@@ -9,7 +9,7 @@ import urllib.request
 from decimal import Decimal
 
 DEEPSEEK = "deepseek-flash"
-KEEPER = "nvidia/nemotron-3.5-super-vl:free"
+KEEPER = "nvidia/nemotron-3-ultra-550b-a55b:free"
 ROUTES = {
     "writer": ("https://api.deepseek.com/beta/chat/completions", "DEEPSEEK_API_KEY", DEEPSEEK),
     "keeper": ("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY", KEEPER),
@@ -260,6 +260,50 @@ def object_response(raw):
     return result
 
 
+def _validate_schema(value, schema):
+    """Check the closed contract locally: Ultra does not enforce response_format."""
+    kind = schema.get("type")
+    options = kind if isinstance(kind, list) else [kind]
+    checks = {"object": isinstance(value, dict), "array": isinstance(value, list),
+              "string": isinstance(value, str), "null": value is None,
+              "boolean": type(value) is bool, "integer": type(value) is int}
+    require(any(checks.get(option, False) for option in options), "Wrong response field type")
+    if "enum" in schema:
+        require(value in schema["enum"], "Response value outside enum")
+    if isinstance(value, dict):
+        props = schema.get("properties", {})
+        require(set(schema.get("required", ())) <= set(value), "Missing response fields")
+        if schema.get("additionalProperties") is False:
+            require(set(value) <= set(props), "Unexpected response fields")
+        for key in set(value) & set(props):
+            _validate_schema(value[key], props[key])
+    if isinstance(value, list):
+        require(schema.get("minItems", 0) <= len(value) <= schema.get("maxItems", len(value)),
+                "Response array outside bounds")
+        if "items" in schema:
+            for item in value:
+                _validate_schema(item, schema["items"])
+
+
+def _keeper_answer(response, schema, *, consult=False):
+    """Accept the requested function or an equally valid JSON object, never prose."""
+    choice = response["choices"][0]
+    calls = choice["message"].get("tool_calls") or []
+    if calls:
+        require(choice.get("finish_reason") in ("tool_calls", "stop")
+                and len(calls) == 1, "Incomplete keeper response")
+        function = calls[0]["function"]
+        require(function.get("name") == "record_keeper_result", "Unexpected keeper function")
+        value = object_response(function["arguments"])
+    else:
+        value = Models._content(response, "keeper")
+    if consult:
+        value.setdefault("peer_question", "")
+        value.setdefault("peer_target", "writer" if value["peer_question"] else "none")
+    _validate_schema(value, schema)
+    return value
+
+
 def _with_answer(data, **answer):
     # A lookup supplements the history. It cannot replace the final decision.
     if "current_scene" not in data:
@@ -314,8 +358,15 @@ class Models:
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}
-            body["response_format"] = _keeper_format(stage, data, consult=peer_lookup is not None)
-            body["reasoning"] = {"exclude": True, **({"max_tokens": 1024} if deliberate else {"enabled": False})}
+            keeper_schema = _keeper_format(stage, data, consult=peer_lookup is not None)["json_schema"]["schema"]
+            body["tools"] = [{"type": "function", "function": {
+                "name": "record_keeper_result", "description": "Return the complete validated result for this task.",
+                "parameters": keeper_schema}}]
+            body["tool_choice"] = {"type": "function", "function": {"name": "record_keeper_result"}}
+            body["messages"][0]["content"] = prompt + "\nВерни результат через record_keeper_result."
+            # Review must reason rather than simply return an empty verdict.
+            think = deliberate or stage in ("scene_review", "recall", "archive_audit")
+            body["reasoning"] = {"exclude": True, **({"max_tokens": 2048} if think else {"enabled": False})}
         else:
             body["thinking"] = {"type": "disabled"}
             tool = ARCHIVE_STUDY if stage == "archive_study" else (ADVICE if stage == "advise" else WRITER)
@@ -350,7 +401,7 @@ class Models:
             if role == "keeper" and usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
                 raise ProviderUnavailable(role, "nonzero usage on the free route")
             if not tool:
-                answer = self._content(response, role)
+                answer = _keeper_answer(response, keeper_schema, consult=stage == "recall" and peer_lookup is not None)
                 question = answer.pop("peer_question", "")
                 target = answer.pop("peer_target", "writer")
                 if stage == "recall" and peer_lookup is not None and target == "gpt" and isinstance(question, str) and question.strip():
