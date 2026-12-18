@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.026: Итачи Учиха (`npc/itachi`), линия `free_movement_five`, план сюжета
 - s48.text.024: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.023: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.022: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
