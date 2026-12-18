@@ -36,10 +36,10 @@ jobs:
             bootstrap|configure|prepare|revise|finish|play|consult|resume|discard_draft) echo "op=$op" >> "$GITHUB_OUTPUT" ;;
             *) exit 2 ;;
           esac
-          # Only full primary-source recall uses the E5 runtime and vector shards.
-          if [ "$op" = prepare ] && [ "$(jq -r '.payload.recall? // "keeper"' _chat/NPR_REQUEST.json)" != local ]; then
-            echo "semantic=true" >> "$GITHUB_OUTPUT"
-          fi
+          # All three roles use the same local semantic index, including ordinary play.
+          case "$op" in
+            prepare|play|finish|consult|resume) echo "semantic=true" >> "$GITHUB_OUTPUT" ;;
+          esac
       - uses: actions/checkout@v4
         if: steps.phase.outputs.op != 'bootstrap'
         with:
@@ -72,6 +72,7 @@ jobs:
           path: .npr-deps
           key: npr-e5-py312-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('_engine/requirements-meaning.txt') }}
       - name: Install E5 runtime
+        continue-on-error: true
         if: steps.phase.outputs.semantic == 'true'
         run: |
           echo "PYTHONPATH=$GITHUB_WORKSPACE/_engine:$GITHUB_WORKSPACE/.npr-deps" >> "$GITHUB_ENV"
@@ -86,6 +87,7 @@ jobs:
           path: .npr-meaning
           key: npr-meaning-e5small-ffdcc22a
       - name: Prepare E5 if cold
+        continue-on-error: true
         if: steps.meaning-cache.outcome == 'success' && steps.meaning-cache.outputs.cache-hit != 'true'
         run: python -m rpg_engine meaning-fetch --dir .npr-meaning
       - name: Optional writer index
