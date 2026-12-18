@@ -13,7 +13,7 @@
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 57 ход(ов), s15–s19
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
-- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 54 ход(ов), s46–s48
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 55 ход(ов), s46–s48
 - Кумогакуре, госпиталь · `places/kumogakure-gospital` · 52 ход(ов), s26–s28
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
@@ -373,6 +373,7 @@
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
+- Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 1 ход(ов), s48–s48
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 1 ход(ов), s46–s46
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44

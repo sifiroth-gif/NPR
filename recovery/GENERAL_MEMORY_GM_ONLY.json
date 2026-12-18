@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.013",
+  "cursor": "s48.text.015",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2931,11 +2931,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s48.text.012"
+          "turn": "s48.text.014"
         }
       ],
       "sources": [
-        "s48.text.012"
+        "s48.text.014"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -3401,7 +3401,8 @@
     "glassmaker_ishida": {
       "aliases": [
         "glassmaker ishida",
-        "Исида Гэнъити (Стекольщик)"
+        "Исида Гэнъити (Стекольщик)",
+        "glassmaker_ishida"
       ],
       "facts": [],
       "id": "glassmaker_ishida",
@@ -3412,12 +3413,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s46.text.039",
-          "state": "Прибыл в Футигакурэ с четырьмя товарищами под временную охрану; по словам Итачи, просил о возможности инженерной работы до суда."
+          "seen": "s48.text.015",
+          "state": "Занимался разбором породы и расчётами; встретил Шики самостоятельно, спрашивает, нет ли новых известий. Содержания письма Куроцучи не знает."
+        },
+        {
+          "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
+          "state": "Занимался разбором породы и расчётами; встретил Шики самостоятельно, спрашивает, нет ли новых известий. Содержания письма Куроцучи не знает."
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_ishida.json"
+        "recovery/cast/glassmaker_ishida.json",
+        "recovery/HOT.json",
+        "s48.text.015"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -8689,7 +8696,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -8697,13 +8704,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-13T21:08:00",
-          "excerpt": "ё три контракта# **Среда, 13 сентября 1305 года · 19:36–21:08** *Страна Земли. Северные выработки.* Куроцучи вышла на связь, когда Масару уже начал собирать со стола пустые кружки. — Шики, я поговорила с даймё. Согласие получено, — *произнесла она, и в её голо",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.073"
         },
         {
           "at": "0028-09-16T10:26:00",
@@ -8718,6 +8718,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.040"
+        },
+        {
+          "at": "0028-09-17T10:42:00",
+          "excerpt": "ые по шахте окончательно не сверены; сведения будут направлены дополнительно. С уважением, Четвёртая Цучикагэ Куроцучи». Подпись стояла плотно, без излишеств, та же, что на прежних бумагах, — не росчерк, а как зарубка. Шики дочитал до конца, разгладил под паль",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.014"
         }
       ],
       "projections": [
@@ -9232,6 +9239,27 @@
       ],
       "sources": [
         "recovery/cast/lee.json"
+      ]
+    },
+    "letter_kurotsuchi_ishida_s48_014": {
+      "aliases": [
+        "letter kurotsuchi ishida s48 014",
+        "Ответ Цучикагэ на ходатайство об Исиде и четырёх товарищах от 16 сентября"
+      ],
+      "facts": [],
+      "id": "letter_kurotsuchi_ishida_s48_014",
+      "kind": "item",
+      "label": "Ответ Цучикагэ на ходатайство об Исиде и четырёх товарищах от 16 сентября",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s48.text.014"
+        }
+      ],
+      "sources": [
+        "s48.text.014"
       ]
     },
     "lisa_yadomaru": {
@@ -11033,8 +11061,7 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику",
-        "mugami_riku"
+        "Мугами Рику"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -11079,25 +11106,16 @@
           "state": "Радостно возбуждён победой; показывает отцу подвижное крепление, затем обсуждает заезд с товарищами; хочет уточнить у учителя расчёт перемены ветра.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Младший сын",
-          "state": "Радостно возбуждён победой; показывает отцу подвижное крепление, затем обсуждает заезд с товарищами; хочет уточнить у учителя расчёт перемены ветра.",
-          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "recovery/HOT.json",
-        "s48.text.013"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -11142,18 +11160,10 @@
           "state": "Закрыла тетрадь; решила сначала сдать экзамен, затем считать ветер на длинный круг; отошла к брату.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Старшая дочь",
-          "state": "Закрыла тетрадь; решила сначала сдать экзамен, затем считать ветер на длинный круг; отошла к брату.",
-          "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json",
-        "recovery/HOT.json",
-        "s48.text.013"
+        "recovery/cast/mugami_yui.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -23903,6 +23913,24 @@
         "s18.text.134"
       ]
     },
+    "place:7328e6f30a07b9c0": {
+      "aliases": [
+        "place:7328e6f30a07b9c0",
+        "Футигакурэ, охраняемое место содержания Исиды и его товарищей",
+        "Футигакурэ",
+        "охраняемое место содержания Исиды и его товарищей"
+      ],
+      "facts": [],
+      "id": "place:7328e6f30a07b9c0",
+      "kind": "place",
+      "label": "Футигакурэ, охраняемое место содержания Исиды и его товарищей",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s48.text.015"
+      ]
+    },
     "place:7356990db0f0bec1": {
       "aliases": [
         "place:7356990db0f0bec1",
@@ -32037,9 +32065,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.013",
         "s48.text.011",
-        "s48.text.012"
+        "s48.text.012",
+        "s48.text.013"
       ]
     },
     "place:c95b67228be90e7a": {
@@ -44581,7 +44609,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s48.text.012",
+      "source": "s48.text.014",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44781,8 +44809,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "letter_kurotsuchi_ishida_s48_014",
+      "source": "s48.text.014",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4656
+  "source_turns_indexed": 4658
 }

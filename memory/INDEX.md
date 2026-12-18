@@ -1,13 +1,14 @@
-# Карта мира NPR · на ходе `s48.text.013`
+# Карта мира NPR · на ходе `s48.text.015`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (608) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (609) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (451)
-- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku` · в сцене
-- Мугами Юи — Старшая дочь · `npc/mugami_yui` · в сцене
+- Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida` · в сцене
+- Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
+- Мугами Юи — Старшая дочь · `npc/mugami_yui`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - И — по подписи в сцене · `npc/i`
@@ -17,7 +18,6 @@
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
-- Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida`
 - Куроцучи — Четвёртая Цучикагэ, глава Ивагакуре · `npc/kurotsuchi`
 - Курода Син — Шиноби Киригакурэ, 19 лет по словам Кисамэ; ученик Кисамэ, не утверждённый насл… · `npc/kuroda_shin`
 - Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer`
@@ -464,7 +464,7 @@
 ## Давние линии (43, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (342)
+## Вещи (343)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -638,6 +638,7 @@
 - `kusa_shiki_warrant_revocation` · `items/kusa_shiki_warrant_revocation`
 - `leaf_shiki_agreement_copy` · `items/leaf_shiki_agreement_copy`
 - `leaf_shiki_agreement_original` · `items/leaf_shiki_agreement_original`
+- `letter_kurotsuchi_ishida_s48_014` · `items/letter_kurotsuchi_ishida_s48_014`
 - `local_medical_school_offer` · `items/local_medical_school_offer`
 - `market_chakra_paper_s37_062` · `items/market_chakra_paper_s37_062`
 - `market_consumables_25mar` · `items/market_consumables_25mar`

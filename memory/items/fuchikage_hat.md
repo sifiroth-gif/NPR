@@ -2,11 +2,11 @@
 
 - name: Нефритовая шляпа Сэнкагэ
 - holder: shiki
-- where: held
-- state: Снята, Шики держит её в руке.
+- where: office:край стола
+- state: Снята, лежит на краю рабочего стола.
 - since: s43.text.024
 - why: s47.text.027: снял шляпу; s47.text.032: убрал на полку.
-- turn: s48.text.012
+- turn: s48.text.014
 - count: 1
 
 ## Изменения по ходам
@@ -23,3 +23,4 @@
 - s48.text.010: was: where: worn; now: where: office:край стола; state: Снята и лежит на краю стола кабинета согласно s48.text.009.; why: Сверка с дословной сценой s48.text.009; не новое снятие.
 - s48.text.011: was: holder: shiki; where: office:край стола; now: holder: shiki; where: worn
 - s48.text.012: was: where: worn; now: where: held; state: Снята, Шики держит её в руке.; why: Прямая заявка игрока.
+- s48.text.014: was: where: held; now: where: office:край стола; state: Снята, лежит на краю рабочего стола.; why: Привычное возвращение в кабинет, шляпа была в руке.
