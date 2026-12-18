@@ -23,8 +23,10 @@ class InstructionBudgetTest(unittest.TestCase):
         from rpg_engine import limits
         arch = (ROOT / "docs/ARCHITECTURE.md").read_text(encoding="utf-8")
         boot = (ROOT / "campaigns/shiki/BOOT.md").read_text(encoding="utf-8")
-        for role in ("GPT", "DeepSeek", "Nemotron 3 Ultra", "E5", "NPR"):
+        for role in ("GPT", "DeepSeek", "E5", "NPR"):
             self.assertIn(role, arch)
+        self.assertIn("Никакого Nemotron в игровом цикле", arch)
+        self.assertIn("Хранитель, арбитр, оркестратор", arch)
         for action in ("prepare", "revise", "finish", "saved"):
             self.assertIn(action, boot)
         self.assertIn("не игровой ход", boot)
@@ -55,10 +57,26 @@ class InstructionBudgetTest(unittest.TestCase):
 
     def test_router_points_to_existing_files(self):
         text = (ROOT / "AGENTS.md").read_text(encoding="utf-8")
-        for path in ("campaigns/shiki/GM_CORE.md", "skills/dark-literary-gm/SKILL.md",
-                     "docs/ARCHITECTURE.md"):
+        for path in ("campaigns/shiki/GM_CORE.md", "campaigns/shiki/BOOT.md",
+                     "docs/ARCHITECTURE.md", "docs/SCENE_PIPELINE.md"):
             self.assertIn(path, text)
             self.assertTrue((ROOT / path).is_file(), path)
+    def test_dark_reset_retires_only_live_editorial_layer(self):
+        from rpg_engine.authorial import reset_pack, DARK_FORM
+        packet = {"next_id": "s48.text.030", "directives": {"standing": ["old style"]},
+                  "form": "old", "scene_review": {"cue": "old"}, "echo": {"from": "s12.text.001"},
+                  "dice": {"x": 1}, "scene_context": {"shiki": {"body": "injured"}},
+                  "canon": {"items": ["fact"]}}
+        result = reset_pack(packet)
+        self.assertNotIn("directives", result)
+        self.assertNotIn("scene_review", result)
+        self.assertEqual(result["form"], DARK_FORM)
+        self.assertEqual(result["echo"]["from"], "s12.text.001")
+        self.assertEqual(result["dice"], {"x": 1})
+        self.assertEqual(result["scene_context"]["shiki"]["body"], "injured")
+        self.assertEqual(result["canon"], {"items": ["fact"]})
+        self.assertEqual(reset_pack({"next_id": "s48.text.029", "form": "old"})["form"], "old")
+
     def test_rules_document_the_turn_schema(self):
         text = (ROOT / "campaigns/shiki/RULES.md").read_text(encoding="utf-8")
         self.assertIn(hot.TURN_SCHEMA, text)

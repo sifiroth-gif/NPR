@@ -177,7 +177,14 @@ def verify(root, state, packet, registry):
     sample = copy.deepcopy(state)
     sample["cursor"]["id"] = "s15.text.200"
     assert directives.active(root, sample) == active
-    assert directives.view(root, sample)["standing_ids"] == packet["directives"]["standing_ids"]
+    # The live dark-fantasy reset retires the editorial projection, not the
+    # historical directive ledger or its replay.
+    from . import authorial
+    if authorial._pair(packet.get("next_id")) < authorial.DARK_RESET_START:
+        assert directives.view(root, sample)["standing_ids"] == packet["directives"]["standing_ids"]
+    else:
+        assert "directives" not in authorial.reset_pack(dict(packet))
+        assert directives.view(root, sample)["standing_ids"] == directives.view(root, state)["standing_ids"]
     out["directives"] = True
 
     # 8. Retained real offer, synthetic receipt only in memory; exact replay.

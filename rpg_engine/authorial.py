@@ -114,6 +114,8 @@ def reset_pack(pack):
 
 
 def rule_for(ident):
+    if _pair(ident) >= DARK_RESET_START:
+        return DARK_FORM
     if _pair(ident) >= EMBODIED_START:
         return EMBODIED_RULE
     if _pair(ident) >= PACING_START:
