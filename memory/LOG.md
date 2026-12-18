@@ -56,4 +56,3 @@
 - s47.text.011: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), план сюжета
 - s47.text.010: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), план сюжета
 - s47.text.008: Хаширама Сенджу (`npc/hashirama`)
-- s47.text.004: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
