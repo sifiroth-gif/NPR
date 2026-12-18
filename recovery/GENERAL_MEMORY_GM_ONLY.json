@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.019",
+  "cursor": "s48.text.020",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3413,18 +3413,18 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s48.text.019",
-          "state": "Стоит у стола, правая кисть в руке Шики, не отнимает. Напомнил о показанном в пещере ожоге (s44.text.063); лечения не просил."
+          "seen": "s48.text.020",
+          "state": "Согласился на лечение правой кисти, поставив условие: рука остаётся его собственной, он не «стекло, выправленное для продажи под своим именем». Кисть повернул ладонью вверх сам. Лечение ещё не начато."
         },
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "state": "Стоит у стола, правая кисть в руке Шики, не отнимает. Напомнил о показанном в пещере ожоге (s44.text.063); лечения не просил."
+          "state": "Согласился на лечение правой кисти, поставив условие: рука остаётся его собственной, он не «стекло, выправленное для продажи под своим именем». Кисть повернул ладонью вверх сам. Лечение ещё не начато."
         }
       ],
       "sources": [
         "recovery/cast/glassmaker_ishida.json",
         "recovery/HOT.json",
-        "s48.text.019"
+        "s48.text.020"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -23928,11 +23928,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.019",
+        "s48.text.020",
         "s48.text.015",
         "s48.text.016",
         "s48.text.017",
-        "s48.text.018"
+        "s48.text.018",
+        "s48.text.019"
       ]
     },
     "place:7356990db0f0bec1": {
@@ -43020,6 +43021,27 @@
         "s48.text.001"
       ]
     },
+    "thread:ishida_hand": {
+      "aliases": [
+        "thread:ishida hand",
+        "ishida hand",
+        "ishida_hand"
+      ],
+      "facts": [],
+      "id": "thread:ishida_hand",
+      "kind": "thread",
+      "label": "ishida hand",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "Исида согласился на лечение правой кисти при условии сохранения её собственной; лечение не начато, ответ Шики на условие не дан."
+        }
+      ],
+      "sources": [
+        "s48.text.020"
+      ]
+    },
     "tika": {
       "aliases": [
         "tika"
@@ -44823,5 +44845,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4662
+  "source_turns_indexed": 4663
 }
