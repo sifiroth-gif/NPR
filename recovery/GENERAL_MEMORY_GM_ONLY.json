@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.008",
+  "cursor": "s48.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2931,11 +2931,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s47.text.032"
+          "turn": "s48.text.009"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s48.text.009"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5300,11 +5300,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s48.text.009"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s48.text.009"
       ]
     },
     "inv_communicator": {
@@ -5624,11 +5624,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.026",
-          "turn": "s47.text.032"
+          "turn": "s48.text.009"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s48.text.009"
       ]
     },
     "inv_seal_paper": {
@@ -5684,7 +5684,7 @@
       "id": "inv_senkage_mantle",
       "kind": "item",
       "label": "Мантия Сэнкагэ",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-16T19:21:00",
@@ -5692,17 +5692,24 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.030"
+        },
+        {
+          "at": "0028-09-17T08:00:00",
+          "excerpt": "хода — тяжёлый, с волглыми отсыревшими плечами, тот самый, со змеями, что лежали на спине тёмным узором; мантия Сэнкагэ легла поверх, ещё храня холод террасы; протектор — на левое плечо, пряжкой вверх; шляпа — на голову. Дверь кабинета отперлась привычно, ключ",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.009"
         }
       ],
       "projections": [
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s47.text.032"
+          "turn": "s48.text.009"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s48.text.009"
       ]
     },
     "inv_smoke": {
@@ -6007,7 +6014,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 541,
+      "mention_count": 542,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -6015,13 +6022,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-16T19:17:00",
-          "excerpt": "ежала у него под локтем, тёплая и покорная; чешуйки у скулы ловили свет фонаря мелкими серыми бликами. Итачи шёл рядом, чуть отступя, как шёл последние четверть часа; на досках его шаг стал тише — он ступал осторожно, привычно, не проверяя, выдержит ли настил.",
-          "source": "archive/session-047-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s47.text.029"
         },
         {
           "at": "0028-09-16T19:21:00",
@@ -6036,6 +6036,13 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.033"
+        },
+        {
+          "at": "0028-09-17T08:00:00",
+          "excerpt": "ами и чуть-чуть — рекой. На столе, там, где она стояла всегда, ждала папка с бумагами, вчера оставленными Итачи, и рядом — тонкая стопка исписанных листов, придавленная сверху камнем, чтобы не сдуло сквозняком. Стенограмма. Он подошёл, снял шляпу и положил её ",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.009"
         }
       ],
       "projections": [
@@ -6893,19 +6900,10 @@
           "state": "Сняла передник, прошла в спальню, оправила покрывало, обернулась к двери.",
           "voice": "Живая конкретная речь, быстрые реакции, иногда колкость и самоирония; с друзьями разговорнее, с пациентами собраннее, с Сэйной уважительнее, с Шики свободнее. Нежность естественна, не обязательна; ругань и спор только по реальному поводу. Не повторять «любимый",
           "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
-        },
-        {
-          "fears": "Принуждение и ценность исключительно как источник исцеления; утрата близких, беспомощность, отвержение; не сводить любое раздражение к травме.",
-          "role": "Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся клинике во время отсутствия мужа.",
-          "stance": "Любовь и доверие к Шики совместимы с автономией, собственным мнением и принятием помощи; может спокойно соглашаться. Привязанность к Саске исторична, не автоматическая ревность и не текущий любовный треугольник без нового события.",
-          "state": "Сняла передник, прошла в спальню, оправила покрывало, обернулась к двери.",
-          "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s48.text.008"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -11035,8 +11033,7 @@
     "mugami_riku": {
       "aliases": [
         "mugami riku",
-        "Мугами Рику",
-        "mugami_riku"
+        "Мугами Рику"
       ],
       "facts": [],
       "id": "mugami_riku",
@@ -11081,25 +11078,16 @@
           "state": "Ушёл умываться и к подушке; в спальне отсутствует.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Младший сын",
-          "state": "Ушёл умываться и к подушке; в спальне отсутствует.",
-          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "recovery/HOT.json",
-        "s48.text.008"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -11144,18 +11132,10 @@
           "state": "Ушла к тетради по геометрии; в спальне отсутствует.",
           "voice": "Любознательная, разговорчивая, прямые вопросы.",
           "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Старшая дочь",
-          "state": "Ушла к тетради по геометрии; в спальне отсутствует.",
-          "wants": "Самостоятельно сдать выпускной экзамен без отца в комиссии; попробовать медицинское обучение в Конохе. Направление медицины окончательно не выбрано."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json",
-        "recovery/HOT.json",
-        "s48.text.008"
+        "recovery/cast/mugami_yui.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -14732,6 +14712,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s48.text.009",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14754,8 +14735,7 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047",
-        "s46.text.048"
+        "s46.text.047"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -37034,7 +37014,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.008",
         "s46.text.020",
         "s46.text.021",
         "s47.text.030",
@@ -37053,7 +37032,8 @@
         "s48.text.004",
         "s48.text.005",
         "s48.text.006",
-        "s48.text.007"
+        "s48.text.007",
+        "s48.text.008"
       ]
     },
     "place:fc31185ea0cf46a7": {
@@ -44563,7 +44543,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s47.text.032",
+      "source": "s48.text.009",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44689,14 +44669,14 @@
     },
     {
       "from": "inv_coat",
-      "source": "s47.text.032",
+      "source": "s48.text.009",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s47.text.032",
+      "source": "s48.text.009",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44710,7 +44690,7 @@
     },
     {
       "from": "inv_protector",
-      "source": "s47.text.032",
+      "source": "s48.text.009",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44766,5 +44746,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4651
+  "source_turns_indexed": 4652
 }
