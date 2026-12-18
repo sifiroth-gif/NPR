@@ -2,7 +2,6 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
-- s48.text.023: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.022: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.021: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.020: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `ishida_hand`
@@ -57,3 +56,4 @@
 - s47.text.008: Хаширама Сенджу (`npc/hashirama`)
 - s47.text.004: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
 - s47.text.003: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `tobirama_fuchikage_office_hiraishin`
+- s47.text.002: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), вещь `tobirama_fuchikage_office_hiraishin`
