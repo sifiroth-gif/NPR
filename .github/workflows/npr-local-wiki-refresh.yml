@@ -2,7 +2,7 @@ name: NPR local wiki and source graph refresh
 on:
   push:
     branches: [main]
-    paths: [rpg_engine/voice_memory.py, .github/workflows/npr-local-wiki-refresh.yml]
+    paths: [rpg_engine/voice_memory.py, rpg_engine/wiki.py, rpg_engine/history_access.py, rpg_engine/presence.py, tests/test_voice_memory.py, .github/workflows/npr-local-wiki-refresh.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,6 +27,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Regression tests (isolated engine checkout)
+        working-directory: _engine
+        run: python -m unittest discover -s tests -q
       - name: Local source graph, voice and wiki build (no model API)
         env:
           PYTHONPATH: ${{ github.workspace }}/_engine
