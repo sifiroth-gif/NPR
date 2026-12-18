@@ -71,4 +71,6 @@ jobs:
           m=_state/memory/reconstruction/manifest.json
           jq -e --arg b "$BASIS" --arg c "$CURSOR" '.complete and .basis==$b and .cursor==$c and .turns==.reviewed_turns' "$m"
           git -C _state diff --quiet "$BASIS" HEAD -- recovery archive campaigns
-          git -C _state push origin HEAD:refs/heads/game-state/shiki
+          if ! git -C _state push origin HEAD:refs/heads/game-state/shiki; then
+            echo "Live branch advanced; verified publisher will compare every primary source hash before merging derived memory."
+          fi

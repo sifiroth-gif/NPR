@@ -1,0 +1,85 @@
+name: NPR publish verified reconstruction
+on:
+  workflow_run:
+    workflows: ["NPR full archive reconstruction"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: npr-shiki-reconstruction-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'sifiroth-gif/NPR' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: _engine
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: game-state/shiki
+          path: _state
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate source identity and publish only derived memory
+        env:
+          PYTHONPATH: ${{ github.workspace }}/_engine
+        run: |
+          set -euo pipefail
+          p=_engine/campaigns/shiki/reconstruction_request.json
+          basis=$(jq -er '.basis' "$p")
+          branch=$(jq -er '.branch' "$p")
+          cursor=$(jq -er '.cursor' "$p")
+          [[ "$basis" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$branch" =~ ^memory/shiki-rebuild-[0-9]+$ ]]
+          if ! git -C _state ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            echo "No reconstruction checkpoint exists; no publication."
+            exit 0
+          fi
+          git -C _state fetch origin "refs/heads/$branch"
+          reconstruction=$(git -C _state rev-parse FETCH_HEAD)
+          if ! git -C _state show "$reconstruction:memory/reconstruction/manifest.json" > "$RUNNER_TEMP/npr-reconstruction-manifest.json"; then
+            echo "No complete reconstruction manifest; no publication."
+            exit 0
+          fi
+          if ! jq -e --arg b "$basis" --arg c "$cursor" '.complete and .basis==$b and .cursor==$c and .turns==.reviewed_turns' "$RUNNER_TEMP/npr-reconstruction-manifest.json" >/dev/null; then
+            echo "Reconstruction is incomplete; no publication."
+            exit 0
+          fi
+          # Never publish a stale history or bring any state change from the working branch.
+          git -C _state diff --quiet "$basis" "$reconstruction" -- recovery archive campaigns
+          git -C _state config user.name "github-actions[bot]"
+          git -C _state config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C _state fetch origin refs/heads/game-state/shiki
+          git -C _state checkout --detach FETCH_HEAD
+          test "$(jq -er '.id' _state/recovery/TURN.json)" = "$cursor"
+          git -C _state checkout "$reconstruction" -- memory/reconstruction
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from rpg_engine.archive_rebuild import records, source_digest
+          state = Path("_state")
+          current = records(state)
+          graph = {}
+          with (state / "memory/reconstruction/turns.jsonl").open(encoding="utf-8") as f:
+              for line in f:
+                  row = json.loads(line)
+                  assert row["id"] not in graph, "Duplicate graph turn"
+                  graph[row["id"]] = row["sha256"]
+          assert graph == {key: source_digest(row) for key, row in current.items()}, "Primary history changed"
+          print("SOURCE_HASHES_VERIFIED", len(graph))
+          PY
+          if git -C _state diff --cached --quiet; then
+            echo "Reconstruction already published."
+            exit 0
+          fi
+          git -C _state diff --cached --name-only | awk '!/^memory\/reconstruction\// { bad=1 } END { exit bad }'
+          git -C _state commit -m "Publish independently reviewed full memory graph and wiki"
+          git -C _state push origin HEAD:refs/heads/game-state/shiki
