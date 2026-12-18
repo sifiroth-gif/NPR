@@ -278,7 +278,19 @@ def _resume_review(state, pins_dir, checkpoint, models, emit):
     require(capsule["roles"] == ROLES and not capsule["rehearsal"], "Wrong review snapshot")
     flow = _restore(state, pins_dir, capsule, models, emit)
     try:
-        accepted = flow.review_and_finish(review["gm"], review["projection"], review["writer_input"])
+        if ("decision" not in flow.outcome
+                and review["projection"] is not None
+                and not review["writer_input"].get("fact_review")):
+            # A legacy routine draft never requested independent review.
+            # Resume on the current ordinary path, preserving its original
+            # authored text and full mechanical/state admission.
+            try:
+                accepted = flow._finish_projection(review["gm"], review["projection"])
+            except DraftAvailable as error:
+                raise ReviewDraft(review["gm"], review["projection"],
+                                  review["writer_input"]) from error
+        else:
+            accepted = flow.review_and_finish(review["gm"], review["projection"], review["writer_input"])
     except ReviewDraft as draft:
         draft.capsule = _capsule(flow, capsule["pins"], capsule["fingerprint"], False)
         draft.submission = review["submission"]

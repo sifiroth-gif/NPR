@@ -573,6 +573,7 @@ class Turn:
         # A prepared mechanical scene or explicit repair keeps independent
         # review; ordinary play needs one writer call and normal admission.
         if fact_review or "decision" in self.outcome or existing_scene is not None:
+            writer_input["fact_review"] = True
             return self.review_and_finish(gm, projection, writer_input)
         self.draft = gm
         return self._finish_projection(gm, projection)
