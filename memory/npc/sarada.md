@@ -44,3 +44,6 @@
 - ранее: 30 эпизодов, полностью в `archive/npc-memory/sarada.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 5 явно атрибутированных фрагментов: `memory/npc/sarada.voice.md`.

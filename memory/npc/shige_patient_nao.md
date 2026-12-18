@@ -25,3 +25,6 @@
 - ранее: 21 эпизодов, полностью в `archive/npc-memory/shige_patient_nao.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 4 явно атрибутированных фрагментов: `memory/npc/shige_patient_nao.voice.md`.

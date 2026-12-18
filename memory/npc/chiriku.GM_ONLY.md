@@ -4,6 +4,3 @@
 
 ## Намерение
 - warn_asuma: status: cancelled; outcome: Ошибочная сцена отменена поправкой игрока, предупреждения не было.
-
-## Психика
-- intent_done: key: warn_asuma; at: 0010-04-24T03:56:00; status: abandoned; outcome: Ошибочная сцена отменена поправкой игрока, предупреждения не было.; turn: s15.text.163

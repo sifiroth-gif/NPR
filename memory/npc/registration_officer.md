@@ -35,3 +35,6 @@
 - экзамен: проводит экзамен
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 179 явно атрибутированных фрагментов: `memory/npc/registration_officer.voice.md`.

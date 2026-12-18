@@ -34,3 +34,6 @@
 - ранее: 15 эпизодов, полностью в `archive/npc-memory/himawari.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 1 явно атрибутированных фрагментов: `memory/npc/himawari.voice.md`.

@@ -28,3 +28,6 @@
 - ранее: 14 эпизодов, полностью в `archive/npc-memory/sekiguchi_kento.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 3 явно атрибутированных фрагментов: `memory/npc/sekiguchi_kento.voice.md`.

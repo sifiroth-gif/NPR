@@ -22,3 +22,6 @@
 - ранее: 13 эпизодов, полностью в `archive/npc-memory/kirigakure_med_kawase_midori.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 8 явно атрибутированных фрагментов: `memory/npc/kirigakure_med_kawase_midori.voice.md`.

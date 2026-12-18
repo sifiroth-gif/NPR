@@ -30,3 +30,6 @@
 - ранее: 13 эпизодов, полностью в `archive/npc-memory/glassmaker_ishida.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 4 явно атрибутированных фрагментов: `memory/npc/glassmaker_ishida.voice.md`.

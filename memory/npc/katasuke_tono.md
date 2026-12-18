@@ -79,3 +79,6 @@
 - ранее: 2 эпизодов, полностью в `archive/npc-memory/katasuke_tono.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 2 явно атрибутированных фрагментов: `memory/npc/katasuke_tono.voice.md`.

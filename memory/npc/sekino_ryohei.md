@@ -30,3 +30,6 @@
 - ранее: 2 эпизодов, полностью в `archive/npc-memory/sekino_ryohei.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 1 явно атрибутированных фрагментов: `memory/npc/sekino_ryohei.voice.md`.

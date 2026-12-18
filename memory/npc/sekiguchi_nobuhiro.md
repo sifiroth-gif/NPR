@@ -33,3 +33,6 @@
 - ранее: 11 эпизодов, полностью в `archive/npc-memory/sekiguchi_nobuhiro.json`
 
 Ход целиком: `archive/turns/sNN/<id>.md`.
+
+## Индивидуальная речь
+- 2 явно атрибутированных фрагментов: `memory/npc/sekiguchi_nobuhiro.voice.md`.
