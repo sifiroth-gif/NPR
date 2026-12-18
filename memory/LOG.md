@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.016: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.015: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.014: вещь `fuchikage_hat`, вещь `letter_kurotsuchi_ishida_s48_014`
 - s48.text.013: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
@@ -56,4 +57,3 @@
 - s46.text.073: Тобирама Сенджу (`npc/tobirama`)
 - s46.text.072: Тобирама Сенджу (`npc/tobirama`)
 - s46.text.071: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
-- s46.text.070: Тобирама Сенджу (`npc/tobirama`), вещь `fuchikage_hat`
