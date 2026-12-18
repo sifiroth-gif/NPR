@@ -48,7 +48,7 @@ jobs:
           print(json.dumps({"cursor":graph["cursor"],"sources":graph["sources"],
                 "actors":len(graph["actors"]),"links":sum(map(len,graph["actors"].values())),
                 "voice_pages":len(list((state/"memory/npc").glob("*.voice.json"))),
-                "wiki_files":report["files"],"written":report["written"])}))
+                "wiki_files":report["files"],"written":report["written"]}))
           PY
           git -C _state add -A -- memory archive/turns
           git -C _state diff --cached --name-only | awk '!/^(memory\/|archive\/turns\/)/ {bad=1} END {exit bad}'
