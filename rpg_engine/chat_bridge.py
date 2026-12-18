@@ -614,6 +614,9 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                           "predecessor", "sequence gap", "No actual scene evidence", "Unknown actor",
                           "The game snapshot has moved", "contradiction", "entity transition", "worn")
             result["repair_failure"] = next((s for s in categories if s.casefold() in message.casefold()), type(error).__name__)
+            import traceback
+            result["repair_trace"] = [f"{Path(frame.filename).name}:{frame.name}:{frame.lineno}"
+                                      for frame in traceback.extract_tb(error.__traceback__)[-8:]]
     _fold_output(result.get("status") == "saved")
     envelope = {"nonce": nonce, "roles": ROLES, **result, "request_sha256": digest}
     saved_files[RESULT] = envelope
