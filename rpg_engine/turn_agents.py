@@ -569,11 +569,13 @@ class Turn:
         start = monotonic()
         try:
             catalog = scene_review.sources(self, writer_input, WriterMemory(self.ctx, self.sources), gm)
+            spans = scene_review.historical_spans(gm)
             verdict = self.models.call("keeper", "scene_review", prompts.SCENE_REVIEW, {
                 "scene": gm, "projection": projection, "source_catalog": catalog,
+                "historical_spans": spans,
                 "turn_id": self.ctx.nxt["next_id"],
             })
-            reviewed, refresh = scene_review.apply(gm, verdict, catalog)
+            reviewed, refresh = scene_review.apply(gm, verdict, catalog, spans)
         except (ProviderUnavailable, ValueError, KeyError, TypeError, AttributeError, OSError) as error:
             raise ReviewDraft(gm, projection, writer_input) from error
         self.draft = gm = reviewed

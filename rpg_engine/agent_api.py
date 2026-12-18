@@ -63,6 +63,10 @@ def _keeper_format(stage, data, *, consult=False):
         properties = {"edits": _array(_object({**finding, "new": _STRING})),
                       "refresh_projection": {"type": "boolean"},
                       "unresolved": _array(_object(finding))}
+        if "historical_spans" in data:
+            properties["history_checks"] = _array(_object({"index": {"type": "integer"},
+                "status": {"type": "string", "enum": ["grounded", "not_historical", "needs_edit"]},
+                "source": _STRING, "evidence": _STRING, "reason": _STRING}))
         return {"type": "json_schema", "json_schema": {"name": "npr_scene_review",
                     "strict": True, "schema": _object(properties)}}
     allowed = list(data.get("sources") or {})
@@ -306,7 +310,7 @@ class Models:
         # Leave prose length to the writer/provider. The old 3200-token
         # envelope truncated complete actions followed by their projections.
         if stage != "write":
-            body["max_tokens"] = 9000 if stage in ("archive_study", "archive_audit") else (9500 if deliberate else 3200)
+            body["max_tokens"] = 9000 if stage in ("archive_study", "archive_audit", "scene_review") else (9500 if deliberate else 3200)
         if role == "keeper":
             body["provider"] = {"allow_fallbacks": False, "only": ["nvidia"],
                                 "max_price": ZERO_PRICE, "require_parameters": True}

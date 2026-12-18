@@ -157,6 +157,9 @@ class WriterMemory:
                 "inventory": inventory.view(world),
                 "family": family, "people": people, "recent_episode_index": recent,
                 "relevant_player_corrections": relevant}
+        from .archive_rebuild import context as graph_context
+        if graph := graph_context(self, actors, player + " " + context):
+            packet["historical_graph"] = graph
         # If GPT cites a disputed passage, include the related exchanges
         # that make the correction intelligible, not just the disputed quote.
         related_ids = dict.fromkeys(i for item in related if set(cited).intersection(item["source_turns"])
