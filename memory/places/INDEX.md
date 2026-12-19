@@ -40,11 +40,11 @@
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
 - Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 24 ход(ов), s27–s28
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 23 ход(ов), s05–s39
+- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 22 ход(ов), s48–s48
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 22 ход(ов), s20–s29
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
-- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 21 ход(ов), s48–s48
 - Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 21 ход(ов), s45–s45
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 21 ход(ов), s10–s41
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
