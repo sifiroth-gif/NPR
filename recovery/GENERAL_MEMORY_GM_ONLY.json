@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.049",
+  "cursor": "s48.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11052,15 +11052,10 @@
         {
           "seen": "s48.text.049",
           "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
-        },
-        {
-          "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s48.text.049"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -30268,7 +30263,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.049",
+        "s48.text.050",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30285,7 +30280,8 @@
         "s48.text.045",
         "s48.text.046",
         "s48.text.047",
-        "s48.text.048"
+        "s48.text.048",
+        "s48.text.049"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -38218,12 +38214,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s46.text.027",
-          "state": "Получил подтверждение присутствия отца на воскресных гонках; пошёл умываться."
+          "seen": "s48.text.050",
+          "state": "Стоит у края стола, держит обломок дощёчки; пришёл с Тикой просить, где достать дерево для новой модели лодки."
+        },
+        {
+          "state": "Стоит у края стола, держит обломок дощёчки; пришёл с Тикой просить, где достать дерево для новой модели лодки."
         }
       ],
       "sources": [
-        "recovery/cast/riku.json"
+        "recovery/cast/riku.json",
+        "recovery/HOT.json",
+        "s48.text.050"
       ]
     },
     "rin_nohara": {
@@ -40508,7 +40509,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.049",
+          "seen": "s48.text.050",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40517,8 +40518,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s48.text.049"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42913,12 +42913,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s43.text.023",
-          "state": "Ошибочный дубль ID; сведения относятся к tika_shihoin, не отдельному человеку."
+          "seen": "s48.text.050",
+          "state": "Рыжий мальчик с гонки, лет девяти; стоит в дверях, вежливо поздоровался, хочет другого паруса для своей лодки."
         }
       ],
       "sources": [
-        "recovery/cast/tika.json"
+        "recovery/cast/tika.json",
+        "s48.text.050"
       ]
     },
     "tika_shihoin": {
@@ -44704,5 +44705,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4692
+  "source_turns_indexed": 4693
 }

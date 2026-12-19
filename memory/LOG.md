@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.050: riku (`npc/riku`), tika (`npc/tika`)
 - s48.text.049: Наруто Узумаки (`npc/naruto`)
 - s48.text.048: Наруто Узумаки (`npc/naruto`)
 - s48.text.047: Наруто Узумаки (`npc/naruto`)
@@ -56,4 +57,3 @@
 - s47.text.033: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_communicator`
 - s47.text.032: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s47.text.031: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
-- s47.text.029: Итачи Учиха (`npc/itachi`)
