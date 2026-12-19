@@ -298,6 +298,26 @@ class TurnTests(unittest.TestCase):
         self.assertIn("courier", turn["d"]["clocks"])
         hot.validate_turn(turn)
 
+    def test_live_writer_receives_literary_skill_examples_and_ages(self):
+        from unittest.mock import patch
+        from rpg_engine import agent_prompts
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        flow.ctx.nxt["ages"] = {"Мугами Шики": "42", "Нори": "44"}
+        flow.prepare_dialogue(AT)
+        with patch.object(models, "call", wraps=models.call) as call:
+            turn = flow.write(outcome="Шики кивнул.")
+        _, stage, prompt, payload = call.call_args.args
+        self.assertEqual(stage, "write")
+        self.assertIn("Автор интерактивной полифонической драмы", prompt)
+        self.assertIn("Заявленные реплики воспроизводи дословно", prompt)
+        self.assertIn(agent_prompts.SILENT, prompt)
+        self.assertIn("classic", payload["literary_memory"]["literary_examples"])
+        self.assertIn("game", payload["literary_memory"]["literary_examples"])
+        self.assertEqual(payload["literary_memory"]["established_ages"]["Нори"], "44")
+        self.assertEqual(models.stages, ["write"])
+        self.assertEqual(turn["gm"], GM)
+
     def test_live_echo_reaches_writer_with_primary_source(self):
         from unittest.mock import patch
         models = Models()

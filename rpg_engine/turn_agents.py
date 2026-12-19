@@ -519,9 +519,19 @@ class Turn:
                 people[actor] = {"name": public_text(new_card["name"])}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
         author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
-        # Literary references are optional resources, not mandatory prompts.
-        # The author chooses the method; the live call carries the core contract only.
-        system = prompts.WRITE + "\n\n" + author
+        # The player restored the literary method on 19.12.2026.
+        # Feed the actual current skill and selected complete examples to the
+        # only author, rather than merely linking them in human documentation.
+        from . import authorial
+        skill = (authorial.SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+        system = prompts.WRITE + "\n\n" + author + "\n\n" + skill
+        classic, example = authorial.reference_material(self.ctx.nxt,
+            combat=bool(packet.get("reaction") or self.ctx.nxt.get("reaction_window")),
+            focus="ensemble" if len(actors) > 2 else None)
+        context["literary_examples"] = {"classic": classic, "game": example}
+        ages = self.ctx.nxt.get("ages")
+        if isinstance(ages, dict) and ages:
+            context["established_ages"] = ages
         # A scoped authorship boundary, never a quotation of the request in
         # system text. Explicit delegation remains with the player.
         if (not player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
