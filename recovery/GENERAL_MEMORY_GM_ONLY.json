@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.049",
+  "cursor": "s48.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11050,17 +11050,13 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.049",
-          "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
-        },
-        {
-          "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
+          "seen": "s48.text.050",
+          "state": "Попрощался с Шики и завершил голосовой вызов из госпиталя."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s48.text.049"
+        "s48.text.050"
       ]
     },
     "neji": {
@@ -30268,7 +30264,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.049",
+        "s48.text.050",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30285,7 +30281,8 @@
         "s48.text.045",
         "s48.text.046",
         "s48.text.047",
-        "s48.text.048"
+        "s48.text.048",
+        "s48.text.049"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -38206,26 +38203,6 @@
         "recovery/cast/residence_courier_v7.json"
       ]
     },
-    "riku": {
-      "aliases": [
-        "riku"
-      ],
-      "facts": [],
-      "id": "riku",
-      "kind": "npc",
-      "label": "riku",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "seen": "s46.text.027",
-          "state": "Получил подтверждение присутствия отца на воскресных гонках; пошёл умываться."
-        }
-      ],
-      "sources": [
-        "recovery/cast/riku.json"
-      ]
-    },
     "rin_nohara": {
       "aliases": [
         "rin nohara",
@@ -40508,7 +40485,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.049",
+          "seen": "s48.text.050",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40517,8 +40494,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s48.text.049"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44704,5 +44680,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4692
+  "source_turns_indexed": 4693
 }

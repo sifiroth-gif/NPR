@@ -52,11 +52,11 @@
 - Страна Рек, Седьмой колодец · `places/strana-rek-sedmoy-kolodets` · 20 ход(ов), s10–s10
 - Страна Травы, заброшенный сторожевой домик у юго-западного ответвления старой дороги · `places/strana-travy-zabroshennyy-storozhevoy-domik-u-yugo-zapadnogo` · 20 ход(ов), s13–s13
 - Ад, долина белого пепла · `places/ad-dolina-belogo-pepla` · 19 ход(ов), s34–s34
+- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 19 ход(ов), s48–s48
 - Страна Огня, Долина Завершения · `places/strana-ognya-dolina-zaversheniya` · 19 ход(ов), s09–s10
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 19 ход(ов), s44–s44
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
-- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 18 ход(ов), s48–s48
 - Ад, внутренний периметр · `places/ad-vnutrenniy-perimetr` · 17 ход(ов), s32–s33
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 17 ход(ов), s15–s41
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
