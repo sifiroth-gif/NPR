@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.039",
+  "cursor": "s48.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11050,12 +11050,17 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.069",
-          "state": "В госпитале; обещал узнать у компетентной стороны, возможна ли встреча с Данзо, и сообщить Шики. Запрос пока не отправлен."
+          "seen": "s48.text.040",
+          "state": "На связи с Шики; подтвердил, что запрос о Данзо передан, ответа нет; ждёт ответа Шики, не отключаясь."
+        },
+        {
+          "state": "На связи с Шики; подтвердил, что запрос о Данзо передан, ответа нет; ждёт ответа Шики, не отключаясь."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s48.text.040"
       ]
     },
     "neji": {
@@ -30263,14 +30268,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.039",
+        "s48.text.040",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
         "s48.text.029",
         "s48.text.030",
         "s48.text.031",
-        "s48.text.038"
+        "s48.text.038",
+        "s48.text.039"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -40493,17 +40499,17 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.039",
-          "state": "В кабинете за столом; на коммуникаторе входящий вызов от Наруто, не отвечал."
+          "seen": "s48.text.040",
+          "state": "В кабинете, держит коммуникатор у уха; слушает молча, линии не кладёт."
         },
         {
-          "state": "В кабинете за столом; на коммуникаторе входящий вызов от Наруто, не отвечал."
+          "state": "В кабинете, держит коммуникатор у уха; слушает молча, линии не кладёт."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s48.text.039"
+        "s48.text.040"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44689,5 +44695,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4682
+  "source_turns_indexed": 4683
 }
