@@ -187,7 +187,7 @@ class TurnTests(unittest.TestCase):
             self.assertEqual(agent_prompts.SILENT in next(call.args for call in writer.call_args_list if call.args[1] == "write")[2], silent)
             voice = next(call.args for call in writer.call_args_list if call.args[1] == "write")[3]["scene_context"].get("dialogue")
             if silent:
-                self.assertEqual(voice, {"Шики": "молчит", "собственные реплики": ["nori"]})
+                self.assertEqual(voice, {"Шики": "нет заявленной реплики", "собственные реплики": ["nori"]})
             else:
                 self.assertIsNone(voice)
 
