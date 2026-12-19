@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.050",
+  "cursor": "s48.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 561,
+      "mention_count": 562,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T13:17:40",
-          "excerpt": "Только вот что скажи, пока я не отключился и не ушёл в свои дела. Ты когда им скажешь, что именно их ждёт? Итачи-то с Тобирамой — они ведь сидят, наверное, каждый у себя и думают, что идут к тебе на обычное совещание о том, кто где бумаги подписывает. А ты им ",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.045"
         },
         {
           "at": "0028-09-17T13:18:00",
@@ -5750,18 +5743,30 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.047"
+        },
+        {
+          "at": "0028-09-17T14:58:00",
+          "excerpt": "и письмом Куроцучи теперь лежал тот самый лист с тремя нерешёнными вопросами. Первым в кабинет вошёл Итачи. — Я закончил с Иватой, — *сказал он, снимая с плеча папку.* — По гражданским семьям остаётся дождаться заключения госпиталя и разослать предложения. С п",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.051"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.036",
-          "state": "Ушёл один, к комнате над лавкой, затем к бумагам; подтвердил встречу в 15:00."
+          "seen": "s48.text.051",
+          "state": "В кабинете Сэнкагэ; сообщил, что прежний режим содержания пятерых сохраняется, взял сопровождение вопроса на себя."
+        },
+        {
+          "state": "В кабинете Сэнкагэ; сообщил, что прежний режим содержания пятерых сохраняется, взял сопровождение вопроса на себя."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s48.text.051"
       ]
     },
     "itachi_puppet": {
@@ -8396,7 +8401,7 @@
       "id": "kurotsuchi",
       "kind": "npc",
       "label": "Куроцучи",
-      "mention_count": 60,
+      "mention_count": 61,
       "mentions": [
         {
           "at": "0023-03-24T08:53:00",
@@ -8404,13 +8409,6 @@
           "source": "archive/session-030-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s30.text.013"
-        },
-        {
-          "at": "0028-09-17T11:04:00",
-          "excerpt": "ончен, ничто не требовало его голоса. Потом двинулся через двор к главному зданию — к кабинету, к столу, к письму Куроцучи, что лежало там непрочитанным уже второй день, и к человеку по имени Итачи, с которым это «сегодня» ещё предстояло сверить по часам. **Хо",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.025"
         },
         {
           "at": "0028-09-17T11:09:00",
@@ -8425,6 +8423,13 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.038"
+        },
+        {
+          "at": "0028-09-17T14:58:00",
+          "excerpt": "граде. За полтора часа Шики успел вернуться к прерванной работе. Между чистовиком положения и письмом Куроцучи теперь лежал тот самый лист с тремя нерешёнными вопросами. Первым в кабинет вошёл Итачи. — Я закончил с Иватой, — *сказал он, снимая с плеча папку.* ",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.051"
         }
       ],
       "projections": [
@@ -11055,8 +11060,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s48.text.050"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -30264,7 +30268,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.050",
+        "s48.text.051",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30282,7 +30286,8 @@
         "s48.text.046",
         "s48.text.047",
         "s48.text.048",
-        "s48.text.049"
+        "s48.text.049",
+        "s48.text.050"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -40485,7 +40490,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.050",
+          "seen": "s48.text.051",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43031,7 +43036,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 68,
+      "mention_count": 69,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -43039,13 +43044,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0013-03-04T20:22:00",
-          "excerpt": "тому, как друзья обращались к Шики: без титулов, без почтительной отстранённости, иногда даже с насмешкой. **Тобирама Сенджу:** — Мугами, по поводу документов. Не оформляй новые соглашения взамен утраченных. Достаточно получить заверенные копии прежних. Твоё и",
-          "source": "archive/session-028-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s28.text.121"
         },
         {
           "at": "0028-09-16T14:23:00",
@@ -43060,18 +43058,31 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.018"
+        },
+        {
+          "at": "0028-09-17T14:58:00",
+          "excerpt": "й голос: — У вас, Учиха, лестница на второй этаж обойдётся дороже, чем вы рассчитывали. Итачи обернулся. Тобирама Сенджу появился на пороге, держа под мышкой собственные бумаги. — Видел, как её собирают. Если уж ставите перила, поставьте их с обеих сторон. Ина",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.051"
         }
       ],
       "projections": [
         {
-          "seen": "s47.text.023",
-          "state": "Принял перенос на завтра, уточнил время и место; вышел из кабинета в канцелярию.",
+          "seen": "s48.text.051",
+          "state": "Пришёл на назначенную встречу в кабинет; выразил интерес к работе, готов обсуждать полномочия.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Пришёл на назначенную встречу в кабинет; выразил интерес к работе, готов обсуждать полномочия.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json",
+        "s48.text.051"
       ]
     },
     "torgovka": {
@@ -44680,5 +44691,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4693
+  "source_turns_indexed": 4694
 }
