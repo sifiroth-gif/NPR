@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.051",
+  "cursor": "s48.text.052",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 562,
+      "mention_count": 563,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T13:18:00",
-          "excerpt": "сать. То есть не просто выбрать из твоих тридцати трёх пунктов, а своими руками. Ладно. А Тобирама-сан с Итачи знают, что сегодня с ними такое устроят? Или ты решил им сюрприз? Он хмыкнул себе под нос, уже без прежней весёлости, как человек, который прикидывае",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.046"
         },
         {
           "at": "0028-09-17T13:18:35",
@@ -5750,11 +5743,18 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.051"
+        },
+        {
+          "at": "0028-09-17T14:58:00",
+          "excerpt": "С этого момента: — У вас, Учиха, лестница на второй этаж обойдётся дороже, чем вы рассчитывали. Итачи обернулся. Тобирама Сенджу появился на пороге, держа под мышкой собственные бумаги. — Видел, как её собирают. Если уж ставите перила, поставьте их с обеих сто",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.051",
+          "seen": "s48.text.052",
           "state": "В кабинете Сэнкагэ; сообщил, что прежний режим содержания пятерых сохраняется, взял сопровождение вопроса на себя."
         },
         {
@@ -5765,8 +5765,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s48.text.051"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -30268,7 +30267,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.051",
+        "s48.text.052",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30287,7 +30286,8 @@
         "s48.text.047",
         "s48.text.048",
         "s48.text.049",
-        "s48.text.050"
+        "s48.text.050",
+        "s48.text.051"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -40490,7 +40490,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.051",
+          "seen": "s48.text.052",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43036,7 +43036,7 @@
       "id": "tobirama",
       "kind": "npc",
       "label": "Тобирама Сенджу",
-      "mention_count": 69,
+      "mention_count": 70,
       "mentions": [
         {
           "at": "0010-10-31T00:19:00",
@@ -43044,13 +43044,6 @@
           "source": "archive/session-023-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s23.text.200"
-        },
-        {
-          "at": "0028-09-16T14:23:00",
-          "excerpt": "Тобирама Сенджу **Суббота, 16 сентября 1305 года · 14:21–14:23** *Футигакурэ. Берег реки.* — Тобирама Сенджу, — *сказал Шики.* Он произнёс это так, как произносят имена людей, о",
-          "source": "archive/session-046-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s46.text.062"
         },
         {
           "at": "0028-09-16T18:57:00",
@@ -43065,24 +43058,31 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.051"
+        },
+        {
+          "at": "0028-09-17T14:58:00",
+          "excerpt": "та: — У вас, Учиха, лестница на второй этаж обойдётся дороже, чем вы рассчитывали. Итачи обернулся. Тобирама Сенджу появился на пороге, держа под мышкой собственные бумаги. — Видел, как её собирают. Если уж ставите перила, поставьте их с обеих сторон. Иначе пр",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.052"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.051",
-          "state": "Пришёл на назначенную встречу в кабинет; выразил интерес к работе, готов обсуждать полномочия.",
+          "seen": "s48.text.052",
+          "state": "В кабинете у стола с бумагами; пожелал посетить госпиталь после разговора, попросил не обращаться к нему формально.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         },
         {
-          "state": "Пришёл на назначенную встречу в кабинет; выразил интерес к работе, готов обсуждать полномочия.",
+          "state": "В кабинете у стола с бумагами; пожелал посетить госпиталь после разговора, попросил не обращаться к нему формально.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
         "recovery/HOT.json",
-        "s48.text.051"
+        "s48.text.052"
       ]
     },
     "torgovka": {
@@ -44691,5 +44691,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4694
+  "source_turns_indexed": 4695
 }
