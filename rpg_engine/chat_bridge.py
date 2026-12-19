@@ -354,7 +354,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair"},
             "Play expects time and a visible outcome from GPT")
     require(type(body.get("fact_review", False)) is bool, "Invalid factual review selection")
     player = body["player"]
@@ -370,7 +370,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
                                  "context": author_context, "peer_answer": body.get("peer_answer", ""),
-                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review") if k in body}}))
+                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair") if k in body}}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -386,10 +386,36 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
                           chakra_spend=body.get("chakra_spend"), shiki_body=body.get("shiki_body"),
                           inventory_changes=body.get("inventory_changes"))
     emit({"stage": "play_arbitration", "seconds": round(monotonic() - start, 3)})
+    repair = body.get("editorial_repair")
+    if repair is not None:
+        # Editorial restoration of an already authored, withdrawn version.
+        # This is not a second writer or a bypass of state admission.
+        from . import history_access, player_gate
+        require(isinstance(repair, dict) and set(repair) == {"source_commit", "gm", "projection"},
+                "Invalid editorial repair")
+        require(isinstance(repair["source_commit"], str) and HEX.fullmatch(repair["source_commit"]),
+                "Missing exact rejected revision")
+        old = json.loads(gitio.git(state, "show", repair["source_commit"] + ":recovery/TURN.json"))
+        require(old["id"] == ctx.nxt["next_id"] and old["player"] == player
+                and old["review"]["predecessor"] == prior["id"]
+                and old["at"] == body["at"] and old["place"] == body.get("place")
+                and history_access.is_retracted(old, history_access.retracted_versions(state)),
+                "Editorial repair requires the matching retracted authored scene")
+        declared = player_gate.units(player)
+        require(len(declared) == 1 and declared[0]["type"] == "speech"
+                and not flow.outcome.get("interruption_card"), "Only uninterrupted single-reply restoration")
+        gm = repair["gm"]
+        require(isinstance(gm, str) and any(
+            player_gate.words(line[2:]) == player_gate.words(declared[0]["source"])
+            for line in gm.splitlines() if line.startswith("— ")),
+            "The exact player reply must appear as its own complete dialogue paragraph")
+        require(isinstance(repair["projection"], dict), "Missing editorial projection")
     try:
         accepted = flow.write(outcome=outcome, author_context=author_context,
                               peer_answer=body.get("peer_answer", ""),
-                              fact_review=body.get("fact_review", False))
+                              fact_review=body.get("fact_review", False),
+                              existing_scene=repair["gm"] if repair else None,
+                              existing_projection=repair["projection"] if repair else None)
     except ReviewDraft as draft:
         draft.capsule = _capsule(flow, pins, _state_fingerprint(state), not live)
         draft.submission = submission
