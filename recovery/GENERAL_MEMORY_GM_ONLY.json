@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.050",
+  "cursor": "s48.text.051",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -30263,7 +30263,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.050",
+        "s48.text.051",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30281,7 +30281,8 @@
         "s48.text.046",
         "s48.text.047",
         "s48.text.048",
-        "s48.text.049"
+        "s48.text.049",
+        "s48.text.050"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -38214,17 +38215,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s48.text.050",
-          "state": "Стоит у края стола, держит обломок дощёчки; пришёл с Тикой просить, где достать дерево для новой модели лодки."
+          "seen": "s48.text.051",
+          "state": "Пододвинул другу стул, предлагает начать с маленькой модели."
         },
         {
-          "state": "Стоит у края стола, держит обломок дощёчки; пришёл с Тикой просить, где достать дерево для новой модели лодки."
+          "state": "Пододвинул другу стул, предлагает начать с маленькой модели."
         }
       ],
       "sources": [
         "recovery/cast/riku.json",
         "recovery/HOT.json",
-        "s48.text.050"
+        "s48.text.051"
       ]
     },
     "rin_nohara": {
@@ -40509,7 +40510,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.050",
+          "seen": "s48.text.051",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -42913,13 +42914,17 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s48.text.050",
-          "state": "Рыжий мальчик с гонки, лет девяти; стоит в дверях, вежливо поздоровался, хочет другого паруса для своей лодки."
+          "seen": "s48.text.051",
+          "state": "Вошёл в кабинет, показал рисунок с размерами; хочет сначала модель, позже лодку на двоих."
+        },
+        {
+          "state": "Вошёл в кабинет, показал рисунок с размерами; хочет сначала модель, позже лодку на двоих."
         }
       ],
       "sources": [
         "recovery/cast/tika.json",
-        "s48.text.050"
+        "recovery/HOT.json",
+        "s48.text.051"
       ]
     },
     "tika_shihoin": {
@@ -44705,5 +44710,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4693
+  "source_turns_indexed": 4694
 }

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.051: riku (`npc/riku`), tika (`npc/tika`)
 - s48.text.050: riku (`npc/riku`), tika (`npc/tika`)
 - s48.text.049: Наруто Узумаки (`npc/naruto`)
 - s48.text.048: Наруто Узумаки (`npc/naruto`)
