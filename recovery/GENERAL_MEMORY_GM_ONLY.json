@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.033",
+  "cursor": "s48.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2768,6 +2768,104 @@
       ],
       "sources": [
         "s44.text.052"
+      ]
+    },
+    "fuchi_engineer": {
+      "aliases": [
+        "fuchi engineer",
+        "Инженер технической службы"
+      ],
+      "facts": [],
+      "id": "fuchi_engineer",
+      "kind": "npc",
+      "label": "Инженер технической службы",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "инженер технической службы",
+          "seen": "s48.text.034",
+          "wants": "проверить сети по проекту и не подписывать воду без лаборатории"
+        },
+        {
+          "role": "инженер технической службы",
+          "wants": "проверить сети по проекту и не подписывать воду без лаборатории"
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_engineer.json",
+        "recovery/HOT.json",
+        "s48.text.034"
+      ]
+    },
+    "fuchi_foreman_ivata": {
+      "aliases": [
+        "fuchi foreman ivata",
+        "Ивата"
+      ],
+      "facts": [],
+      "id": "fuchi_foreman_ivata",
+      "kind": "npc",
+      "label": "Ивата",
+      "mention_count": 2,
+      "mentions": [
+        {
+          "at": "0028-09-17T11:29:00",
+          "excerpt": "кожаных рукавицах, положив топор на приступку. У обоих на коленях и рукавах была серая глина. — Господин Ивата? — ***окликнул Итачи.*** Человек у угла поднял голову, вытер ладони о кафтан и встал неспешно, с тем достоинством, что не терпит суеты. Поклонился; в",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.033"
+        },
+        {
+          "at": "0028-09-17T11:42:00",
+          "excerpt": "ншетом под локтем — тыкал в чертёж концом графитного карандаша. На пальцах у него остались серые следы. Ивата стоял напротив, широкий, в закатанном кафтане, и слушал, сложив руки на груди; на рукавах его всё ещё держалась утренняя глина. — Вот магистраль, — **",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.034"
+        }
+      ],
+      "projections": [
+        {
+          "role": "распорядитель на объекте, принимает жильё",
+          "seen": "s48.text.034",
+          "voice": "низкий, с одеревеневшей хрипотцой; говорит неспешно, с достоинством",
+          "wants": "не подписать приёмку воды без бумаги с печатью"
+        },
+        {
+          "role": "распорядитель на объекте, принимает жильё",
+          "wants": "не подписать приёмку воды без бумаги с печатью"
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_foreman_ivata.json",
+        "recovery/HOT.json",
+        "s48.text.034"
+      ]
+    },
+    "fuchi_hospital_sampler": {
+      "aliases": [
+        "fuchi hospital sampler",
+        "Сотрудница госпиталя"
+      ],
+      "facts": [],
+      "id": "fuchi_hospital_sampler",
+      "kind": "npc",
+      "label": "Сотрудница госпиталя",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "role": "ирьёнин, направлена Карин для отбора проб",
+          "seen": "s48.text.034"
+        },
+        {
+          "role": "ирьёнин, направлена Карин для отбора проб"
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_hospital_sampler.json",
+        "recovery/HOT.json",
+        "s48.text.034"
       ]
     },
     "fuchi_izumiya_receipt": {
@@ -5632,7 +5730,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 551,
+      "mention_count": 552,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5640,13 +5738,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T11:17:00",
-          "excerpt": "Итачи я не держу людей. Так. По семьям предметно. Сегодня должен был состояться осмотр. И Карин тоже этим занималась со стороны госпиталя. Хозяйственные службы затягивают процесс,",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.031"
         },
         {
           "at": "0028-09-17T11:24:00",
@@ -5661,22 +5752,30 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.033"
+        },
+        {
+          "at": "0028-09-17T11:42:00",
+          "excerpt": "ла, будто извиняясь за точность:*** — Раньше шести не обещаю. — Значит, до шести воду не принимаю, — ***сказал Итачи.*** Он всё это время стоял с папкой под мышкой и не вмешивался; теперь подошёл к приступке, взглянул на пробирки, не трогая их, и повернулся к ",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.034"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.033",
-          "state": "Уточнил обстоятельства обхода и ждёт решения Шики; готов идти к дому красильщика."
+          "seen": "s48.text.034",
+          "state": "Проверка дома красильщика завершена: дом не отклонён, воду не принял до заключения к вечеру; поручил Ивате получить заключение и копии; уведомил Масару; переходит к бараку у причала."
         },
         {
-          "state": "Уточнил обстоятельства обхода и ждёт решения Шики; готов идти к дому красильщика."
+          "state": "Проверка дома красильщика завершена: дом не отклонён, воду не принял до заключения к вечеру; поручил Ивате получить заключение и копии; уведомил Масару; переходит к бараку у причала."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.034"
       ]
     },
     "itachi_puppet": {
@@ -21702,6 +21801,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s48.text.034",
         "s48.text.033"
       ]
     },
@@ -40369,16 +40469,17 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.033",
-          "state": "Стоит у стойки хозяйственной службы; готов идти дальше, решает, отправляться ли к дому красильщика."
+          "seen": "s48.text.034",
+          "state": "Молча наблюдает; шляпа под мышкой; следует за Итачи."
         },
         {
-          "state": "Стоит у стойки хозяйственной службы; готов идти дальше, решает, отправляться ли к дому красильщика."
+          "state": "Молча наблюдает; шляпа под мышкой; следует за Итачи."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.034"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44564,5 +44665,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4676
+  "source_turns_indexed": 4677
 }
