@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.038: план сюжета
 - s48.text.037: Сэкино Рёхэй (`npc/sekino_ryohei`), план сюжета
 - s48.text.036: Итачи Учиха (`npc/itachi`), Сэкино Рёхэй (`npc/sekino_ryohei`), план сюжета
 - s48.text.035: Итачи Учиха (`npc/itachi`), Ивата (`npc/fuchi_foreman_ivata`), план сюжета
@@ -57,4 +58,3 @@
 - s47.text.020: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s47.text.019: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s47.text.018: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
-- s47.text.017: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
