@@ -118,10 +118,12 @@ class WriterMemory:
         lore = ROOT / "campaigns/shiki/WORLD_LORE.md"
         cursor = self.ctx.nxt["cursor"]
         result = {"general": _sections(lore, ("Технологический канон мира шиноби",))}
-        # The local infrastructure did not exist before the foundation.
-        if ("футигакурэ" in str(place).casefold()
-                and hot.turn_number(cursor) >= hot.turn_number("s43.text.022")):
-            result["local"] = _sections(lore, ("Футигакурэ — первая очередь",))
+        # Foundation and opening of the first phase are separate dates.
+        if "футигакурэ" in str(place).casefold():
+            if hot.turn_number(cursor) >= hot.turn_number("s42.text.048"):
+                result["chronology"] = _sections(lore, ("Футигакурэ — основание и хронология",))
+            if hot.turn_number(cursor) >= hot.turn_number("s43.text.022"):
+                result["local"] = _sections(lore, ("Футигакурэ — первая очередь",))
         return result
 
     def echo(self):

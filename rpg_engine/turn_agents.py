@@ -520,13 +520,15 @@ class Turn:
             if actor not in people and actor != "shiki" and isinstance(new_card, dict) and new_card.get("name"):
                 people[actor] = {"name": public_text(new_card["name"])}
         evidence = {key: reason for key, reason, _, _ in _evidence_slots(turn, self.locked)}
-        author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
-        # The player restored the literary method on 19.12.2026.
-        # Feed the actual current skill and selected complete examples to the
-        # only author, rather than merely linking them in human documentation.
-        from . import authorial
-        skill = (authorial.SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
-        system = prompts.WRITE + "\n\n" + author + "\n\n" + skill
+        from . import authorial, project_context
+        # Shared campaign rules first; role and current scene are separate.
+        # Keep the replay-only path for archived three-role tests.
+        if self.legacy_keeper:
+            author = (ROOT / "campaigns/shiki/GM_CORE.md").read_text(encoding="utf-8")
+            skill = (authorial.SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+            system = prompts.WRITE + "\n\n" + author + "\n\n" + skill
+        else:
+            system = project_context.instructions(self.ctx.nxt) + "\n\n=== Текущая задача: писатель ===\n" + prompts.WRITE
         classic, example = authorial.reference_material(self.ctx.nxt,
             combat=bool(packet.get("reaction") or self.ctx.nxt.get("reaction_window")),
             focus="ensemble" if len(actors) > 2 else None)
@@ -580,8 +582,10 @@ class Turn:
             "interruption_card": interruption,
             "evidence": evidence, "editable_fields": fields, "ordinary_scene": ordinary,
         }
-        if not self.legacy_keeper and (echo := memory.echo()):
-            writer_input["echo"] = echo
+        if not self.legacy_keeper:
+            writer_input["shared_game_context"] = project_context.snapshot(self.ctx)
+            if echo := memory.echo():
+                writer_input["echo"] = echo
         self._time("writer_context", writer_start)
         if existing_scene is None:
             draft = self.models.call("writer", "write", system, writer_input, memory_lookup=memory.lookup,

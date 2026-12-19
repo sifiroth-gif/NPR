@@ -298,7 +298,7 @@ class TurnTests(unittest.TestCase):
         self.assertIn("courier", turn["d"]["clocks"])
         hot.validate_turn(turn)
 
-    def test_live_writer_receives_literary_skill_examples_and_ages(self):
+    def test_live_writer_receives_shared_rules_state_skill_examples_and_ages(self):
         from unittest.mock import patch
         from rpg_engine import agent_prompts
         models = Models()
@@ -312,6 +312,16 @@ class TurnTests(unittest.TestCase):
         self.assertIn("Автор интерактивной полифонической драмы", prompt)
         self.assertIn("Заявленную речь литературно воплощай", prompt)
         self.assertIn(agent_prompts.SILENT, prompt)
+        from rpg_engine import project_context
+        for path in project_context.paths(flow.ctx.nxt):
+            self.assertIn(f"=== {path} ===", prompt)
+            self.assertIn((project_context.ROOT / path).read_text(encoding="utf-8"), prompt)
+        shared = payload["shared_game_context"]
+        self.assertEqual(shared["NEXT"], flow.ctx.nxt)
+        self.assertEqual(shared["GM_BRIEF"], flow.ctx.brief)
+        self.assertEqual(shared["PLAYER_CORRECTIONS"],
+                         project_context.snapshot(flow.ctx)["PLAYER_CORRECTIONS"])
+        self.assertNotIn("Скрытый ход", repr(shared))
         self.assertIn("classic", payload["literary_memory"]["literary_examples"])
         self.assertIn("game", payload["literary_memory"]["literary_examples"])
         self.assertIn("Технологический канон мира шиноби", payload["literary_memory"]["world_context"]["general"])
@@ -325,11 +335,14 @@ class TurnTests(unittest.TestCase):
         memory = WriterMemory(flow.ctx, flow.sources)
         flow.ctx.nxt["cursor"] = "s42.text.059"
         self.assertNotIn("local", memory.world_context("Футигакурэ, госпиталь"))
+        self.assertIn("19.04.1305", memory.world_context("Футигакурэ, госпиталь")["chronology"])
         flow.ctx.nxt["cursor"] = "s48.text.033"
         local = memory.world_context("Футигакурэ, дом красильщика")
         self.assertIn("s43.text.022", local["local"])
         self.assertIn("водоснабжение, электричество, связь", local["local"])
         self.assertIn("канализац", local["local"])
+        self.assertIn("151 день", local["chronology"])
+        self.assertIn("19.08.1305", local["chronology"])
         self.assertNotIn("local", memory.world_context("Коноха"))
 
     def test_live_echo_reaches_writer_with_primary_source(self):
