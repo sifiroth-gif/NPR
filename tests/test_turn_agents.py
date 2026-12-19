@@ -323,6 +323,7 @@ class TurnTests(unittest.TestCase):
         from rpg_engine.writer_memory import WriterMemory
         flow = LiveTurn(isolated.Context(self.root), Models(), PLAYER)
         memory = WriterMemory(flow.ctx, flow.sources)
+        flow.ctx.nxt["cursor"] = "s42.text.059"
         self.assertNotIn("local", memory.world_context("Футигакурэ, госпиталь"))
         flow.ctx.nxt["cursor"] = "s48.text.033"
         local = memory.world_context("Футигакурэ, дом красильщика")
