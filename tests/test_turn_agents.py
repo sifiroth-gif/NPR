@@ -124,6 +124,17 @@ class TurnTests(unittest.TestCase):
         flow.prepare()
         return flow.arbitrate(flow.models.arbitration())
 
+    def test_routine_prefetch_keeps_explicit_sources_and_disables_broad_query(self):
+        from unittest.mock import patch
+        from rpg_engine.writer_memory import WriterMemory
+        flow = LiveTurn(isolated.Context(self.root), self.models, "Дальше по игре")
+        memory = WriterMemory(flow.ctx, flow.sources)
+        with patch.object(memory, "lookup", return_value={"sources": {}}) as lookup:
+            memory.shared(["nori"], "Дальше по игре",
+                          context=f"Хронология отношений. Источник {OLD}.", routine=True)
+        self.assertEqual(lookup.call_args.args[0],
+                         {"query": "", "turns": [OLD], "actors": ["nori"]})
+
     def test_player_voice_and_interruption_are_scoped_before_lookup(self):
         from unittest.mock import patch
         from rpg_engine import agent_prompts, scheduler, writer_context

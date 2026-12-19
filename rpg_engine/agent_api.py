@@ -335,18 +335,29 @@ class Models:
             raise ProviderUnavailable(role, "Remote keeper disabled in live game")
         if role == "writer":
             require(stage in ("write", "advise", "archive_study") and not deliberate, "The writer uses prose, peer advice or archive study")
-        # Give the live author time to compose and edit, without another model
-        # or mandatory second call. Legacy and archival operations stay fast.
-        creative_thinking = self.game_only and role == "writer" and stage == "write"
+        # Keep native tool exchange for both live modes. A straightforward
+        # continuation needs prose and editing, not a long hidden deliberation.
+        native_exchange = self.game_only and role == "writer" and stage == "write"
+        routine = native_exchange and data.get("routine_continuation") is True
+        creative_thinking = native_exchange and not routine
+        shared_wire = native_exchange and isinstance(data.get("shared_game_context"), dict)
         if role == "writer" and stage == "write":
-            from .writer_context import pack
+            from .writer_context import pack, WIRE_GUIDE, pack_lookup
             original = data
             data = pack(data)
+            if shared_wire:
+                # The static rule prefix stays byte-identical across turns.
+                prompt += "\n\n" + WIRE_GUIDE
+                if routine:
+                    prompt += "\nТекущая ситуация уже разрешена арбитром. Пиши и редактируй сцену непосредственно; не реконструируй всю историю без конкретного пробела."
             if self.emit and data is not original:
                 self.emit({"stage": "writer_wire",
                            "original_bytes": len(dumps(original).encode("utf-8")),
                            "packed_bytes": len(dumps(data).encode("utf-8")),
-                           "reference_bytes": len(dumps(data["literary_reference"]).encode("utf-8"))})
+                           "reference_bytes": len(dumps(data["literary_reference"]).encode("utf-8")),
+                           "system_bytes": len(prompt.encode("utf-8")),
+                           "routine": routine,
+                           "sections_bytes": {k: len(dumps(v).encode("utf-8")) for k, v in data.items()}})
         url, env, model = ROUTES[role]
         key = os.environ.get(env)
         tool = None
@@ -452,7 +463,7 @@ class Models:
                         lookup = self._tool_content(single, role, lookup_tool)
                         signature = (selected, json.dumps(lookup, sort_keys=True))
                         if signature in results:
-                            if creative_thinking:
+                            if native_exchange:
                                 tool_messages.append({"role": "tool", "tool_call_id": item["id"],
                                                       "content": dumps(results[signature]["result"])})
                             continue
@@ -466,8 +477,12 @@ class Models:
                                 raise
                             result = {"status": "invalid_lookup", "sources": {},
                                       "missing_turns": lookup.get("turns", [])}
+                        # Reference literal values in the initial input only,
+                        # never unverified source IDs or summaries.
+                        if shared_wire:
+                            result = pack_lookup(result, base_data)
                         results[signature] = {"request": lookup, "result": result}
-                        if creative_thinking:
+                        if native_exchange:
                             tool_messages.append({"role": "tool", "tool_call_id": item["id"],
                                                   "content": dumps(result)})
                         if self.emit:
@@ -480,11 +495,13 @@ class Models:
                         data = _with_answer(base_data, memory_result=next(iter(results.values()))["result"])
                     else:
                         data = _with_answer(base_data, memory_results=list(results.values()))
-                    if creative_thinking:
+                    if native_exchange:
                         message = response["choices"][0]["message"]
-                        body["messages"].append({"role": "assistant", "content": message.get("content") or "",
-                                                 "reasoning_content": message.get("reasoning_content") or "",
-                                                 "tool_calls": calls})
+                        prior = {"role": "assistant", "content": message.get("content") or "",
+                                 "tool_calls": calls}
+                        if creative_thinking:
+                            prior["reasoning_content"] = message.get("reasoning_content") or ""
+                        body["messages"].append(prior)
                         body["messages"].extend(tool_messages)
                     else:
                         body["messages"][1]["content"] = dumps(data)
@@ -511,10 +528,12 @@ class Models:
                             if isinstance(raw, dict) and isinstance(raw.get("scene"), str) and raw["scene"].strip():
                                 return _writer_data(raw)
                     self._emit("writer_envelope_retry", role, model, deliberate, start, usage, "ok")
-                    if creative_thinking:
+                    if native_exchange:
                         message = response["choices"][0]["message"]
-                        body["messages"].append({"role": "assistant", "content": content or "",
-                                                 "reasoning_content": message.get("reasoning_content") or ""})
+                        prior = {"role": "assistant", "content": content or ""}
+                        if creative_thinking:
+                            prior["reasoning_content"] = message.get("reasoning_content") or ""
+                        body["messages"].append(prior)
                         body["messages"].append({"role": "user", "content":
                             "Сохрани написанную сцену и верни её через record_scene."})
                     else:

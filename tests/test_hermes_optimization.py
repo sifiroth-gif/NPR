@@ -35,6 +35,26 @@ class WriterOptimizationTests(unittest.TestCase):
         self.assertEqual(packed["literary_reference"], second["literary_reference"])
         self.assertNotEqual(packed["literary_memory"], second["literary_memory"])
 
+    def test_shared_wire_keeps_full_rules_corrections_and_exact_text_once(self):
+        correction = "Прямая поправка игрока. " * 40
+        scene = "Дословная сцена из журнала. " * 60
+        corrections = [{"correction": correction, "source_turns": ["s48.text.001"]}]
+        raw = {"shared_game_context": {"NEXT": {"quote": scene},
+                    "GM_BRIEF": {"quote": scene}, "PLAYER_CORRECTIONS": corrections},
+               "literary_memory": {"shiki_portrait": "Подмножество SHIKI.md",
+                   "relevant_player_corrections": [correction],
+                   "history": {"s48.text.001": scene}}}
+        packed = writer_context.pack(raw)
+        self.assertEqual(packed["literary_reference"]["PLAYER_CORRECTIONS"], corrections)
+        self.assertEqual(packed["shared_game_context"]["PLAYER_CORRECTIONS"],
+                         {"$same_as": "input#/literary_reference/PLAYER_CORRECTIONS"})
+        self.assertEqual(json.dumps(packed, ensure_ascii=False).count(scene), 1)
+        self.assertEqual(json.dumps(packed, ensure_ascii=False).count(correction), 1)
+        self.assertEqual(raw["shared_game_context"]["GM_BRIEF"]["quote"], scene)
+        recall = writer_context.pack_lookup({"gm": scene, "other": "Новое"}, packed)
+        self.assertEqual(recall["other"], "Новое")
+        self.assertTrue(recall["gm"]["$same_as"].startswith("input#/"))
+
     def test_index_matches_terms_and_respects_retractions_and_ceiling(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

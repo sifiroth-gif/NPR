@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import json
 import re
 
 
@@ -11,6 +12,64 @@ def _ordered(value):
     if isinstance(value, list):
         return [_ordered(item) for item in value]
     return value
+
+
+def _pointer(path, key):
+    return path + "/" + str(key).replace("~", "~0").replace("/", "~1")
+
+
+def _fingerprint(value):
+    # Only large identical values: do not replace short names, dates, IDs,
+    # negations or numbers. The complete original is always still on the wire.
+    if isinstance(value, str):
+        return ("text", value) if len(value) >= 180 else None
+    if isinstance(value, (dict, list)):
+        if isinstance(value, dict) and "$same_as" in value:
+            return None
+        raw = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        return ("json", raw) if len(raw) >= 512 else None
+    return None
+
+
+def _intern(value, path, seen, *, replace=True, register=True):
+    key = _fingerprint(value)
+    if key is not None:
+        if replace and key in seen:
+            return {"$same_as": seen[key]}
+        if register:
+            seen.setdefault(key, path)
+    if isinstance(value, dict):
+        return {k: _intern(v, _pointer(path, k), seen, replace=replace, register=register)
+                for k, v in value.items()}
+    if isinstance(value, list):
+        return [_intern(v, _pointer(path, i), seen, replace=replace, register=register)
+                for i, v in enumerate(value)]
+    return value
+
+
+def deduplicate(data):
+    """Lossless exact-reference encoding of the live input only."""
+    return _intern(data, "input#", {})
+
+
+def pack_lookup(result, initial):
+    """Do not resend a complete value already in the initial input.
+
+    References point only into the initial user message, so they remain
+    valid even if the provider needs an output-envelope repair. No truncation.
+    """
+    seen = {}
+    _intern(initial, "input#", seen, replace=False)
+    return _intern(result, "lookup#", seen, register=False)
+
+
+WIRE_GUIDE = (
+    "В данных запроса объект {\"$same_as\":\"input#/…\"} означает точную копию "
+    "значения по JSON Pointer в исходном пользовательском пакете. "
+    "Это не пропуск, не гипотеза и не новая версия: читай значение по указанному пути "
+    "(~1 — /, ~0 — ~). Не цитируй технические ссылки в прозе. "
+    "Все правила проекта даны полными текстами; ссылки устраняют лишь точные повторы данных."
+)
 
 
 def pack(data):
@@ -24,7 +83,19 @@ def pack(data):
     live = copy.deepcopy(data)
     memory = live["literary_memory"]
     stable = {}
-    if "shiki_portrait" in memory:
+    shared = live.get("shared_game_context")
+    if isinstance(shared, dict):
+        # The complete SHIKI.md is in the system rule prefix. This field is
+        # only a subset of that exact file, with no mutable information.
+        if "shiki_portrait" in memory:
+            memory.pop("shiki_portrait")
+            stable["shiki_portrait_source"] = "campaigns/shiki/SHIKI.md (полный текст в правилах)"
+        # Corrections change rarely; place the complete list before live
+        # state and actor-dependent references for prefix cache reuse.
+        if "PLAYER_CORRECTIONS" in shared:
+            stable["PLAYER_CORRECTIONS"] = shared.pop("PLAYER_CORRECTIONS")
+            shared["PLAYER_CORRECTIONS"] = {"$same_as": "input#/literary_reference/PLAYER_CORRECTIONS"}
+    elif "shiki_portrait" in memory:
         stable["shiki_portrait"] = memory.pop("shiki_portrait")
     family = {}
     for actor, row in sorted(memory.get("family", {}).items()):
@@ -113,4 +184,5 @@ def pack(data):
         if "boundary" in scene:
             scene["stop_at"] = scene.pop("boundary")
         live["current_scene"] = scene
-    return {"literary_reference": reference, **live}
+    packed = {"literary_reference": reference, **live}
+    return deduplicate(packed) if isinstance(shared, dict) else packed

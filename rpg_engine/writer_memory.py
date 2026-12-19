@@ -99,7 +99,7 @@ class WriterMemory:
             result["player_corrections"] = selected[-12:]
         return result if latest or text or inner or relation else {}
 
-    def shared(self, actors, player, *, context="", cited=()):
+    def shared(self, actors, player, *, context="", cited=(), routine=False):
         """One bounded lookup for any role, anchored to the same accepted history."""
         actors = list(dict.fromkeys(actor for actor in actors if ACTOR.fullmatch(actor)))[:6]
         ids = list(dict.fromkeys([i for i in ID.findall(context) if ID.fullmatch(i)] +
@@ -109,6 +109,13 @@ class WriterMemory:
         names = " ".join(str((cast.get(actor) or {}).get("name") or actor)
                          for actor in actors if actor not in ("shiki", "player"))
         query = " ".join(x for x in (player, names, context) if x).strip()[:1200]
+        if routine:
+            # The arbiter has already chosen the outcome and supplied sources.
+            # Do not interpret a long description of current circumstances as
+            # a new broad history query. Keep every cited ID (within the
+            # existing explicit lookup contract), cards, voice and corrections;
+            # the writer can request any missing historical evidence normally.
+            return self.lookup({"query": "", "turns": ids, "actors": actors})
         if not query and not ids:
             return {"sources": {}, "cards": {}, "missing_turns": [], "navigation": {}}
         return self.lookup({"query": query, "turns": ids, "actors": actors})
@@ -155,7 +162,7 @@ class WriterMemory:
             result["source_unverified"] = True
         return result
 
-    def initial(self, actors, player, *, context="", cited=(), shared_lookup=True):
+    def initial(self, actors, player, *, context="", cited=(), shared_lookup=True, routine=False):
         world, nxt = self.ctx.world, self.ctx.nxt
         shiki = world.get("shiki") or {}
         profile = (ROOT / "campaigns/shiki/SHIKI.md").read_text(encoding="utf-8")
@@ -214,7 +221,9 @@ class WriterMemory:
                 "family": family, "people": people, "recent_episode_index": recent,
                 "relevant_player_corrections": relevant}
         from .archive_rebuild import context as graph_context
-        if graph := graph_context(self, actors, player + " " + context):
+        # Keep the verified graph's actor links even on the routine route;
+        # avoid broad searches over the entire arbiter briefing.
+        if graph := graph_context(self, actors, "" if routine else player + " " + context):
             packet["historical_graph"] = graph
         # If GPT cites a disputed passage, include the related exchanges
         # that make the correction intelligible, not just the disputed quote.
@@ -226,7 +235,7 @@ class WriterMemory:
         # retrieval of the unperformed suffix. Explicit lookup remains available.
         if shared_lookup and os.getenv("NPR_ASSOCIATIVE_MEMORY", "1") != "0":
             try:
-                packet["historical_context"] = self.shared(actors, player, context=context, cited=cited)
+                packet["historical_context"] = self.shared(actors, player, context=context, cited=cited, routine=routine)
                 packet["individual_voice"] = packet["historical_context"].pop("individual_voice", {})
             except (OSError, ValueError, KeyError, TypeError):
                 pass

@@ -504,8 +504,18 @@ class Turn:
         # Exclude unperformed words even from lookup queries and correction routing.
         writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
                                   for row in performed) if interruption else self.player)
+        # A plain continuation after a resolved outcome is not a request to
+        # reconstruct all relationships or reinterpret the campaign history.
+        # Explicit historical questions, delegated speech, contested scenes
+        # and reaction windows retain the full reasoning/search route.
+        routine = (not self.legacy_keeper and "decision" not in self.outcome
+                   and not interruption and not declarations
+                   and writer_player.strip().casefold().rstrip(".!…") in
+                   {"дальше", "дальше по игре", "дальше по сцене", "далее", "продолжай", "продолжи игру"}
+                   and not packet.get("reaction") and not self.ctx.nxt.get("reaction_window"))
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
-                                 cited=packet.get("history", {}), shared_lookup=not interruption)
+                                 cited=packet.get("history", {}), shared_lookup=not interruption,
+                                 routine=routine)
         # Resolve the current destination, not just the previous scene.
         context["world_context"] = memory.world_context(turn["place"])
         if self.outcome.get("confirmed_body"):
@@ -584,6 +594,7 @@ class Turn:
         }
         if not self.legacy_keeper:
             writer_input["shared_game_context"] = project_context.snapshot(self.ctx)
+            writer_input["routine_continuation"] = routine
             if echo := memory.echo():
                 writer_input["echo"] = echo
         self._time("writer_context", writer_start)
