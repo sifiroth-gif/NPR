@@ -113,6 +113,17 @@ class WriterMemory:
             return {"sources": {}, "cards": {}, "missing_turns": [], "navigation": {}}
         return self.lookup({"query": query, "turns": ids, "actors": actors})
 
+    def world_context(self, place):
+        """Actual technological canon, not a style suggestion or stale scene summary."""
+        lore = ROOT / "campaigns/shiki/WORLD_LORE.md"
+        cursor = self.ctx.nxt["cursor"]
+        result = {"general": _sections(lore, ("Технологический канон мира шиноби",))}
+        # The local infrastructure did not exist before the foundation.
+        if ("футигакурэ" in str(place).casefold()
+                and hot.turn_number(cursor) >= hot.turn_number("s43.text.022")):
+            result["local"] = _sections(lore, ("Футигакурэ — первая очередь",))
+        return result
+
     def echo(self):
         """Pass the old thread and its primary scene, not merely a keyword hint."""
         from . import echo as protocol, aging

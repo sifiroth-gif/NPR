@@ -506,6 +506,8 @@ class Turn:
                                   for row in performed) if interruption else self.player)
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
                                  cited=packet.get("history", {}), shared_lookup=not interruption)
+        # Resolve the current destination, not just the previous scene.
+        context["world_context"] = memory.world_context(turn["place"])
         if self.outcome.get("confirmed_body"):
             body = self.outcome["confirmed_body"]
             context["current_shiki"]["body"] = body

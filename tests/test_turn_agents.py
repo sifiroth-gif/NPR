@@ -314,9 +314,22 @@ class TurnTests(unittest.TestCase):
         self.assertIn(agent_prompts.SILENT, prompt)
         self.assertIn("classic", payload["literary_memory"]["literary_examples"])
         self.assertIn("game", payload["literary_memory"]["literary_examples"])
+        self.assertIn("Технологический канон мира шиноби", payload["literary_memory"]["world_context"]["general"])
         self.assertEqual(payload["literary_memory"]["established_ages"]["Нори"], "44")
         self.assertEqual(models.stages, ["write"])
         self.assertEqual(turn["gm"], GM)
+
+    def test_world_context_scopes_founded_infrastructure_to_place_and_time(self):
+        from rpg_engine.writer_memory import WriterMemory
+        flow = LiveTurn(isolated.Context(self.root), Models(), PLAYER)
+        memory = WriterMemory(flow.ctx, flow.sources)
+        self.assertNotIn("local", memory.world_context("Футигакурэ, госпиталь"))
+        flow.ctx.nxt["cursor"] = "s48.text.033"
+        local = memory.world_context("Футигакурэ, дом красильщика")
+        self.assertIn("s43.text.022", local["local"])
+        self.assertIn("водоснабжение, электричество, связь", local["local"])
+        self.assertIn("канализац", local["local"])
+        self.assertNotIn("local", memory.world_context("Коноха"))
 
     def test_live_echo_reaches_writer_with_primary_source(self):
         from unittest.mock import patch
