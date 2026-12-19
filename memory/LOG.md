@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Куроцучи (`npc/kurotsuchi`), план сюжета
 - s48.text.054: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s48.text.053: Тобирама Сенджу (`npc/tobirama`)
 - s48.text.052: Тобирама Сенджу (`npc/tobirama`)
@@ -56,5 +57,3 @@
 - s47.text.038: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s47.text.037: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s47.text.036: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
-- s47.text.035: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
-- s47.text.034: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_communicator`
