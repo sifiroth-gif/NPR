@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.047: Наруто Узумаки (`npc/naruto`)
 - s48.text.046: Наруто Узумаки (`npc/naruto`)
 - s48.text.045: Наруто Узумаки (`npc/naruto`)
 - s48.text.044: Наруто Узумаки (`npc/naruto`)
@@ -56,4 +57,3 @@
 - s47.text.029: Итачи Учиха (`npc/itachi`)
 - s47.text.028: Итачи Учиха (`npc/itachi`)
 - s47.text.027: Итачи Учиха (`npc/itachi`)
-- s47.text.026: Итачи Учиха (`npc/itachi`)
