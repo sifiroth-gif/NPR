@@ -310,7 +310,7 @@ class TurnTests(unittest.TestCase):
         _, stage, prompt, payload = call.call_args.args
         self.assertEqual(stage, "write")
         self.assertIn("Автор интерактивной полифонической драмы", prompt)
-        self.assertIn("Заявленные реплики воспроизводи дословно", prompt)
+        self.assertIn("Заявленную речь литературно воплощай", prompt)
         self.assertIn(agent_prompts.SILENT, prompt)
         self.assertIn("classic", payload["literary_memory"]["literary_examples"])
         self.assertIn("game", payload["literary_memory"]["literary_examples"])

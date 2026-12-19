@@ -406,7 +406,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
                 and not flow.outcome.get("interruption_card"), "Only uninterrupted single-reply restoration")
         gm = repair["gm"]
         require(isinstance(gm, str) and any(
-            player_gate.words(line[2:]) == player_gate.words(declared[0]["source"])
+            player_gate.words(re.sub(r"\*{1,3}[^*\n]+\*{1,3}", "", line[2:])) == player_gate.words(declared[0]["source"])
             for line in gm.splitlines() if line.startswith("— ")),
             "The exact player reply must appear as its own complete dialogue paragraph")
         require(isinstance(repair["projection"], dict), "Missing editorial projection")
