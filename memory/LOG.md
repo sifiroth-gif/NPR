@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.030: Итачи Учиха (`npc/itachi`)
 - s48.text.029: Итачи Учиха (`npc/itachi`), план сюжета
 - s48.text.028: Итачи Учиха (`npc/itachi`)
 - s48.text.027: Итачи Учиха (`npc/itachi`), вещь `inv_communicator`
