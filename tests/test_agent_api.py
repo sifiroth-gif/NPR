@@ -86,6 +86,24 @@ class ProviderTest(unittest.TestCase):
         self.assertEqual(request["thinking"]["type"], "disabled")
         self.assertEqual(request["tool_choice"]["function"]["name"], "record_scene")
 
+    def test_live_author_uses_high_thinking_and_keeps_lookup_exchange(self):
+        lookup = tool_answer("read_memory", {"turns": [], "actors": [], "query": "семья"})
+        msg = lookup["choices"][0]["message"]
+        msg["reasoning_content"] = "private reasoning"
+        msg["tool_calls"][0].update(id="call_1", type="function")
+        transport = Transport([lookup, tool_answer("record_scene", {"scene": "Сцена."})])
+        with patch.dict("os.environ", {"DEEPSEEK_API_KEY": "test-key"}, clear=True):
+            result = agent_api.Models(opener=transport, game_only=True).call(
+                "writer", "write", "Write", {}, memory_lookup=lambda _: {"answer": "Источник"})
+        self.assertEqual(result["scene"], "Сцена.")
+        first, follow = [request[1] for request in transport.requests]
+        self.assertEqual(first["thinking"]["type"], "enabled")
+        self.assertEqual(first["reasoning_effort"], "high")
+        self.assertNotIn("max_tokens", first)
+        self.assertEqual(follow["messages"][2]["reasoning_content"], "private reasoning")
+        self.assertEqual(follow["messages"][3]["tool_call_id"], "call_1")
+        self.assertIn("Источник", follow["messages"][3]["content"])
+
     def test_writer_can_read_memory_before_finishing(self):
         arguments = {"scene": "Сцена.", "line": "Событие.", "situation": "У стола.",
                      "positions": "", "states": [], "facts": [], "units": [],

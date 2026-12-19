@@ -334,7 +334,10 @@ class Models:
         if self.game_only and role != "writer":
             raise ProviderUnavailable(role, "Remote keeper disabled in live game")
         if role == "writer":
-            require(stage in ("write", "advise", "archive_study") and not deliberate, "The writer uses fast prose, peer advice or archive study")
+            require(stage in ("write", "advise", "archive_study") and not deliberate, "The writer uses prose, peer advice or archive study")
+        # Give the live author time to compose and edit, without another model
+        # or mandatory second call. Legacy and archival operations stay fast.
+        creative_thinking = self.game_only and role == "writer" and stage == "write"
         if role == "writer" and stage == "write":
             from .writer_context import pack
             original = data
@@ -374,7 +377,9 @@ class Models:
             think = deliberate or stage in ("scene_review", "recall", "archive_study", "archive_audit")
             body["reasoning"] = {"exclude": True, **({"max_tokens": 2048} if think else {"enabled": False})}
         else:
-            body["thinking"] = {"type": "disabled"}
+            body["thinking"] = {"type": "enabled" if creative_thinking else "disabled"}
+            if creative_thinking:
+                body["reasoning_effort"] = "high"
             tool = ARCHIVE_STUDY if stage == "archive_study" else (ADVICE if stage == "advise" else WRITER)
         if tool:
             # The function is an output envelope; it cannot execute code or change state.
@@ -437,6 +442,7 @@ class Models:
                     # Preserve new leads across requests. A repeated batch
                     # supplies no new information and must not loop forever.
                     previous = len(results)
+                    tool_messages = []
                     for item in calls:
                         selected = item["function"]["name"]
                         lookup_tool, callback = callbacks[selected]
@@ -446,6 +452,9 @@ class Models:
                         lookup = self._tool_content(single, role, lookup_tool)
                         signature = (selected, json.dumps(lookup, sort_keys=True))
                         if signature in results:
+                            if creative_thinking:
+                                tool_messages.append({"role": "tool", "tool_call_id": item["id"],
+                                                      "content": dumps(results[signature]["result"])})
                             continue
                         lookup_start = time.monotonic()
                         try:
@@ -458,6 +467,9 @@ class Models:
                             result = {"status": "invalid_lookup", "sources": {},
                                       "missing_turns": lookup.get("turns", [])}
                         results[signature] = {"request": lookup, "result": result}
+                        if creative_thinking:
+                            tool_messages.append({"role": "tool", "tool_call_id": item["id"],
+                                                  "content": dumps(result)})
                         if self.emit:
                             self.emit({"stage": "writer_lookup_local" if selected == WRITER_LOOKUP[0]
                                        else "writer_peer_wait",
@@ -468,7 +480,14 @@ class Models:
                         data = _with_answer(base_data, memory_result=next(iter(results.values()))["result"])
                     else:
                         data = _with_answer(base_data, memory_results=list(results.values()))
-                    body["messages"][1]["content"] = dumps(data)
+                    if creative_thinking:
+                        message = response["choices"][0]["message"]
+                        body["messages"].append({"role": "assistant", "content": message.get("content") or "",
+                                                 "reasoning_content": message.get("reasoning_content") or "",
+                                                 "tool_calls": calls})
+                        body["messages"].extend(tool_messages)
+                    else:
+                        body["messages"][1]["content"] = dumps(data)
                     if len(results) == previous:
                         body["tools"] = body["tools"][:1]
                         body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
@@ -492,7 +511,14 @@ class Models:
                             if isinstance(raw, dict) and isinstance(raw.get("scene"), str) and raw["scene"].strip():
                                 return _writer_data(raw)
                     self._emit("writer_envelope_retry", role, model, deliberate, start, usage, "ok")
-                    body["messages"][1]["content"] = dumps({**data, "draft": content or ""})
+                    if creative_thinking:
+                        message = response["choices"][0]["message"]
+                        body["messages"].append({"role": "assistant", "content": content or "",
+                                                 "reasoning_content": message.get("reasoning_content") or ""})
+                        body["messages"].append({"role": "user", "content":
+                            "Сохрани написанную сцену и верни её через record_scene."})
+                    else:
+                        body["messages"][1]["content"] = dumps({**data, "draft": content or ""})
                     body["tools"] = body["tools"][:1]
                     body["tool_choice"] = {"type": "function", "function": {"name": tool[0]}}
                     request = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
@@ -512,7 +538,9 @@ class Models:
                     repair["prior_arguments"] = object_response(call["arguments"])
                 except (ValueError, TypeError, KeyError):
                     pass
-                body["messages"][1]["content"] = dumps(repair)
+                # Start a fresh request for a malformed final envelope; no
+                # unfinished tool exchange is carried into this repair.
+                body["messages"] = [body["messages"][0], {"role": "user", "content": dumps(repair)}]
                 body["messages"][0]["content"] = (prompt + "\nИсправь только структуру вызова. "
                     "Сохрани сцены и исход. Соблюдай JSON-экранирование строковых значений.")
                 retry = urllib.request.Request(url, dumps(body).encode("utf-8"), request.headers)
@@ -537,7 +565,7 @@ class Models:
         started = time.monotonic()
         usage, ok = {}, False
         try:
-            with self.opener.open(request, timeout=self.timeout or (120 if role == "writer" else 40)) as response:
+            with self.opener.open(request, timeout=self.timeout or (240 if role == "writer" and self.game_only else 120 if role == "writer" else 40)) as response:
                 raw = response.read(MAX_REPLY + 1)
             require(len(raw) <= MAX_REPLY, "oversize reply")
             result = object_response(raw)
