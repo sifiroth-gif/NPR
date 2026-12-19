@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.051",
+  "cursor": "s48.text.049",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11052,10 +11052,15 @@
         {
           "seen": "s48.text.049",
           "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
+        },
+        {
+          "state": "На голосовой связи из госпиталя; признал, что сам разговорил Шики, пожелал удачи в три и стал прощаться перед приходом Сакуры."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s48.text.049"
       ]
     },
     "neji": {
@@ -30263,7 +30268,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.051",
+        "s48.text.049",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -30280,9 +30285,7 @@
         "s48.text.045",
         "s48.text.046",
         "s48.text.047",
-        "s48.text.048",
-        "s48.text.049",
-        "s48.text.050"
+        "s48.text.048"
       ]
     },
     "place:b8676a2ae8ac090b": {
@@ -38215,17 +38218,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s48.text.051",
-          "state": "Пододвинул другу стул, предлагает начать с маленькой модели."
-        },
-        {
-          "state": "Пододвинул другу стул, предлагает начать с маленькой модели."
+          "seen": "s46.text.027",
+          "state": "Получил подтверждение присутствия отца на воскресных гонках; пошёл умываться."
         }
       ],
       "sources": [
-        "recovery/cast/riku.json",
-        "recovery/HOT.json",
-        "s48.text.051"
+        "recovery/cast/riku.json"
       ]
     },
     "rin_nohara": {
@@ -40510,7 +40508,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.051",
+          "seen": "s48.text.049",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40519,7 +40517,8 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.049"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42914,17 +42913,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s48.text.051",
-          "state": "Вошёл в кабинет, показал рисунок с размерами; хочет сначала модель, позже лодку на двоих."
-        },
-        {
-          "state": "Вошёл в кабинет, показал рисунок с размерами; хочет сначала модель, позже лодку на двоих."
+          "seen": "s43.text.023",
+          "state": "Ошибочный дубль ID; сведения относятся к tika_shihoin, не отдельному человеку."
         }
       ],
       "sources": [
-        "recovery/cast/tika.json",
-        "recovery/HOT.json",
-        "s48.text.051"
+        "recovery/cast/tika.json"
       ]
     },
     "tika_shihoin": {
@@ -44710,5 +44704,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4694
+  "source_turns_indexed": 4692
 }

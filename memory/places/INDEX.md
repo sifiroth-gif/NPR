@@ -46,7 +46,6 @@
 - За границей проёма святилища Отца змей, лес Чёрной Козы · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-les-chernoy-koz` · 22 ход(ов), s23–s23
 - Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 21 ход(ов), s45–s45
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 21 ход(ов), s10–s41
-- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 20 ход(ов), s48–s48
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 20 ход(ов), s32–s32
@@ -57,6 +56,7 @@
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 19 ход(ов), s44–s44
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
+- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 18 ход(ов), s48–s48
 - Ад, внутренний периметр · `places/ad-vnutrenniy-perimetr` · 17 ход(ов), s32–s33
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 17 ход(ов), s15–s41
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
