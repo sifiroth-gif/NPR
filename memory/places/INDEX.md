@@ -375,6 +375,7 @@
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
+- Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 1 ход(ов), s48–s48
 - Футигакурэ, двор у охраняемого места содержания пятерых · `places/futigakure-dvor-u-okhranyaemogo-mesta-soderzhaniya-pyaterykh` · 1 ход(ов), s48–s48
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48

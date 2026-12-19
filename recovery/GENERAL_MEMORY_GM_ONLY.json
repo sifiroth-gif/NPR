@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.032",
+  "cursor": "s48.text.033",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5632,7 +5632,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 550,
+      "mention_count": 551,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5640,13 +5640,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T11:15:00",
-          "excerpt": "уку, только что вышедшую из повязки. — Что там с нашими прибывшими и желающими прибыть из Страны Земли? Итачи не ответил сразу. Он дочитал страницу, прижал её большим пальцем, будто боялся, что бумага сдвинется и он потеряет место, и только потом отложил кисть",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.030"
         },
         {
           "at": "0028-09-17T11:17:00",
@@ -5661,11 +5654,18 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.032"
+        },
+        {
+          "at": "0028-09-17T11:29:00",
+          "excerpt": "ал небрежно, как обыкновенную вещь, и в этом было что-то, отчего она глядела дольше, чем требовалось. Итачи шёл впереди, папку держал под мышкой и не глядел по сторонам. Шики держался на полшага позади и сбоку — так они ходили по мосту, не обгоняя и не отстава",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.033"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.032",
+          "seen": "s48.text.033",
           "state": "Уточнил обстоятельства обхода и ждёт решения Шики; готов идти к дому красильщика."
         },
         {
@@ -5676,8 +5676,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s48.text.032"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -21686,6 +21685,24 @@
       "projections": [],
       "sources": [
         "s33.text.059"
+      ]
+    },
+    "place:5fd089837d206b31": {
+      "aliases": [
+        "place:5fd089837d206b31",
+        "Футигакурэ, дом красильщика",
+        "Футигакурэ",
+        "дом красильщика"
+      ],
+      "facts": [],
+      "id": "place:5fd089837d206b31",
+      "kind": "place",
+      "label": "Футигакурэ, дом красильщика",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s48.text.033"
       ]
     },
     "place:5fe584857bc5378a": {
@@ -40352,7 +40369,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.032",
+          "seen": "s48.text.033",
           "state": "Стоит у стойки хозяйственной службы; готов идти дальше, решает, отправляться ли к дому красильщика."
         },
         {
@@ -40361,8 +40378,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s48.text.032"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44548,5 +44564,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4675
+  "source_turns_indexed": 4676
 }
