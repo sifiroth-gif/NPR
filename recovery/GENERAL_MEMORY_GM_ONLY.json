@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.033",
+  "cursor": "s48.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5632,7 +5632,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 551,
+      "mention_count": 552,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5640,13 +5640,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T11:17:00",
-          "excerpt": "Итачи я не держу людей. Так. По семьям предметно. Сегодня должен был состояться осмотр. И Карин тоже этим занималась со стороны госпиталя. Хозяйственные службы затягивают процесс,",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.031"
         },
         {
           "at": "0028-09-17T11:24:00",
@@ -5661,22 +5654,30 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.033"
+        },
+        {
+          "at": "0028-09-17T11:42:00",
+          "excerpt": "да на него посмотрели, выпрямился.*** — Шнуром и датчиком, — ***сказала Синобу.*** — И насосом. У канальщиков насос есть. Итачи всё это время стоял у забора, папку держал под мышкой и слушал так, как слушают люди, которые потом будут пересказывать. Он не вмеша",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.034"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.033",
-          "state": "Уточнил обстоятельства обхода и ждёт решения Шики; готов идти к дому красильщика."
+          "seen": "s48.text.034",
+          "state": "Закончил разговор с Масару, убрал коммуникатор; остался рядом с Шики у дома красильщика. Готов продолжить осмотр остальных домов сегодня."
         },
         {
-          "state": "Уточнил обстоятельства обхода и ждёт решения Шики; готов идти к дому красильщика."
+          "state": "Закончил разговор с Масару, убрал коммуникатор; остался рядом с Шики у дома красильщика. Готов продолжить осмотр остальных домов сегодня."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.034"
       ]
     },
     "itachi_puppet": {
@@ -21702,6 +21703,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s48.text.034",
         "s48.text.033"
       ]
     },
@@ -40369,16 +40371,17 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.033",
-          "state": "Стоит у стойки хозяйственной службы; готов идти дальше, решает, отправляться ли к дому красильщика."
+          "seen": "s48.text.034",
+          "state": "Стоит в тени карниза, шляпа под мышкой; молчит, наблюдает. Остаточная тяжесть в правой кисти."
         },
         {
-          "state": "Стоит у стойки хозяйственной службы; готов идти дальше, решает, отправляться ли к дому красильщика."
+          "state": "Стоит в тени карниза, шляпа под мышкой; молчит, наблюдает. Остаточная тяжесть в правой кисти."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s48.text.034"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -44564,5 +44567,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4676
+  "source_turns_indexed": 4677
 }
