@@ -56,8 +56,8 @@
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 19 ход(ов), s44–s44
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18
+- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 18 ход(ов), s48–s48
 - Ад, внутренний периметр · `places/ad-vnutrenniy-perimetr` · 17 ход(ов), s32–s33
-- Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 17 ход(ов), s48–s48
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 17 ход(ов), s15–s41
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
