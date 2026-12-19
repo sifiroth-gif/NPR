@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.056",
+  "cursor": "s48.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -965,12 +965,13 @@
       ],
       "projections": [
         {
-          "seen": "s46.text.007",
+          "seen": "s48.text.057",
           "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "s48.text.057"
       ]
     },
     "captain_x": {
@@ -5721,7 +5722,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 567,
+      "mention_count": 568,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5730,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T14:59:55",
-          "excerpt": "ушивать его. — Читайте и составляйте каждый своё положение. Когда будет три готовых варианта, обсудим. Итачи взял верхний лист, прочёл заголовок и перевернул его. Тобирама заглянул через его плечо. — Значит, независимо друг от друга? Это мне нравится, — *прого",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.054"
         },
         {
           "at": "0028-09-17T15:00:25",
@@ -5750,18 +5744,30 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.056"
+        },
+        {
+          "at": "0028-09-17T18:10:00",
+          "excerpt": "тет. Чем сложнее задача, тем больше думай. А сейчас По игре: #раблтаю с документами пока тобирама и Итачи работают над своими положениями# **Воскресенье, 17 сентября 1305 года · 18:10** *Футигакурэ, кабинет Сэнкагэ* Когда Шики снова взялся за бумаги, ему ещё н",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.055",
-          "state": "Вышел с Тобирамой в канцелярию за копиями и основной документацией."
+          "seen": "s48.text.057",
+          "state": "Вернулся в кабинет с собственной редакцией и ссылками на действующие положения."
+        },
+        {
+          "state": "Вернулся в кабинет с собственной редакцией и ссылками на действующие положения."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s48.text.057"
       ]
     },
     "itachi_puppet": {
@@ -30263,7 +30269,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.056",
+        "s48.text.057",
         "s48.text.026",
         "s48.text.027",
         "s48.text.028",
@@ -40489,7 +40495,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.056",
+          "seen": "s48.text.057",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43068,14 +43074,20 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.055",
-          "state": "Вышел с Итачи в канцелярию; намерен сверять все три редакции, в том числе редакцию Шики, с действующими документами.",
+          "seen": "s48.text.057",
+          "state": "Представил собственный проект, построенный от пределов решений должностных лиц; предложил выбрать способ ознакомления.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Представил собственный проект, построенный от пределов решений должностных лиц; предложил выбрать способ ознакомления.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json",
+        "s48.text.057"
       ]
     },
     "torgovka": {
@@ -44684,5 +44696,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4699
+  "source_turns_indexed": 4700
 }
