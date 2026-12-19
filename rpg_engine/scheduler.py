@@ -31,10 +31,10 @@ def window(start, end):
     return {"from": start, "until": end}
 
 
-def world_cards(world, start, end):
+def world_cards(world, start, end, *, additional_present=()):
     """Deadlines already used by the routine gate, plus the unattended grace deadline."""
     lo, hi = _at(start), _at(end)
-    present = set((world.get("scene") or {}).get("present") or [])
+    present = set((world.get("scene") or {}).get("present") or []) | set(additional_present)
     rows = []
     for key, clock in (world.get("offscreen") or {}).get("clocks", {}).items():
         if not isinstance(clock, dict) or not clock.get("due") or clock.get("closed"):

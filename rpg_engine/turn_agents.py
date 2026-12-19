@@ -311,12 +311,14 @@ class Turn:
             if "positions" in scene:
                 require(isinstance(scene["positions"], str) and scene["positions"].strip(), "Invalid positions")
             anchor.update(scene)
+        # An independently resolved grace expiry is safe during an ordinary
+        # movement too, provided neither endpoint contains its actor. Include
+        # newly present actors when looking for already overdue agendas.
+        cards = scheduler.world_cards(world, nxt["lag"]["at"], at, additional_present=anchor["present"])
         background = scheduler.routine_background(
             world, nxt["lag"]["at"], at, cards, anchor["present"],
             hot._always_present(self.ctx.state) if cards else ())
-        if background is None or (cards and (place and place != world["cursor"]["place"]
-                                              or set(anchor["present"]) != set(present)
-                                              or (scene and "positions" in scene and scene["positions"] != current_scene.get("positions")))):
+        if background is None:
             raise NeedsArbitration("Scheduled events require arbitration",
                                    {**event_window, "cards": cards})
         proposal = {"at": at, "place": public_text(place) if place else world["cursor"]["place"],
@@ -479,9 +481,13 @@ class Turn:
         return visible
 
     def write(self, packet=None, *, outcome="", author_context="", peer_answer="",
-              existing_scene=None, existing_projection=None, fact_review=False):
+              existing_scene=None, existing_projection=None, fact_review=False,
+              writer_effort="auto", literary_focus=None):
         """Author once. Independent review is addressed, not a routine latency tax."""
         require(type(fact_review) is bool, "Invalid factual review selection")
+        require(writer_effort in ("auto", "deep"), "Invalid writer effort")
+        from . import authorial
+        require(literary_focus is None or literary_focus in authorial.LITERARY_FOCI, "Invalid literary focus")
         writer_start = monotonic()
         turn = self._base_turn(self.outcome)
         if packet is None:
@@ -504,14 +510,15 @@ class Turn:
         # Exclude unperformed words even from lookup queries and correction routing.
         writer_player = ("\n".join("#" + row["source"] + "#" if row["type"] == "action" else row["source"]
                                   for row in performed) if interruption else self.player)
-        # A plain continuation after a resolved outcome is not a request to
-        # reconstruct all relationships or reinterpret the campaign history.
-        # Explicit historical questions, delegated speech, contested scenes
-        # and reaction windows retain the full reasoning/search route.
-        routine = (not self.legacy_keeper and "decision" not in self.outcome
-                   and not interruption and not declarations
-                   and writer_player.strip().casefold().rstrip(".!…") in
-                   {"дальше", "дальше по игре", "дальше по сцене", "далее", "продолжай", "продолжи игру"}
+        # A mechanically admitted ordinary play already has GPT's outcome.
+        # Speech and mundane actions do not in themselves require another
+        # long deliberation or semantic reconstruction of the entire archive.
+        # A demanding literary/history task can explicitly request deep mode.
+        delegated = (player_gate.SCENE_DELEGATION.fullmatch(writer_player.strip())
+                     or any(row["type"] == "action" and player_gate.delegates_speech(row["source"])
+                            for row in performed))
+        routine = (not self.legacy_keeper and writer_effort != "deep"
+                   and "decision" not in self.outcome and not interruption and not delegated
                    and not packet.get("reaction") and not self.ctx.nxt.get("reaction_window"))
         context = memory.initial(actors, writer_player, context=author_context or packet.get("author_context", ""),
                                  cited=packet.get("history", {}), shared_lookup=not interruption,
@@ -539,9 +546,13 @@ class Turn:
             system = prompts.WRITE + "\n\n" + author + "\n\n" + skill
         else:
             system = project_context.instructions(self.ctx.nxt) + "\n\n=== Текущая задача: писатель ===\n" + prompts.WRITE
+        interlocutors = [actor for actor in actors if actor not in ("shiki", "player")]
+        focus = literary_focus or ("embodied" if packet.get("treatment") else
+                                   "ensemble" if len(interlocutors) > 1 else
+                                   "dialogue" if interlocutors else "ordinary")
         classic, example = authorial.reference_material(self.ctx.nxt,
             combat=bool(packet.get("reaction") or self.ctx.nxt.get("reaction_window")),
-            focus="ensemble" if len(actors) > 2 else None)
+            focus=focus)
         context["literary_examples"] = {"classic": classic, "game": example}
         ages = self.ctx.nxt.get("ages")
         if isinstance(ages, dict) and ages:
@@ -552,7 +563,7 @@ class Turn:
                 and not any(row["type"] == "action" and player_gate.delegates_speech(row["source"])
                             for row in performed)):
             spoken = [row["source"] for row in performed if row["type"] == "speech"]
-            packet["dialogue"] = {"Шики": {"произносит вслух": spoken} if spoken else "молчит",
+            packet["dialogue"] = {"Шики": {"произносит вслух": spoken} if spoken else "нет заявленной реплики",
                                   "собственные реплики": [who for who in actors if who not in ("shiki", "player")]}
             system += "\n" + (prompts.SPOKEN if spoken else prompts.SILENT)
         ordinary = "decision" not in self.outcome
@@ -578,6 +589,20 @@ class Turn:
                     person.pop("state", None)
             if "decision" not in self.outcome:
                 packet["setting"] = turn["place"]
+        if not self.legacy_keeper:
+            # Keep the complete immediate predecessor at the point of writing,
+            # separately labelled as continuity rather than a style reference.
+            # Wire deduplication reuses the same literal in episode/history.
+            previous_id = self.ctx.nxt["cursor"]
+            previous = (packet.get("episode") or {}).get(previous_id)
+            if not previous:
+                previous = (self.sources.get(previous_id) or {}).get("gm")
+            if previous:
+                packet["preceding_scene"] = {
+                    "turn": previous_id, "text": previous,
+                    "relation": ("same_scene" if turn["place"] == self.ctx.world["cursor"].get("place")
+                                 else "transition"),
+                }
         heading = packet["time"]
         packet["heading"] = f'**{heading["date"]} · {heading["time"]}**'
         writer_units = ([{**unit, "source": entry["performed"], "outcome": entry["outcome"]}

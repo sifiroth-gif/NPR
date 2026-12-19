@@ -251,6 +251,23 @@ class TurnTests(unittest.TestCase):
         self.assertEqual(world["_will"]["happened"][-1]["plan"], "dispatch")
         self.assertEqual(world["_will"]["happened"][-1]["shown"], 0)
 
+    def test_unattended_grace_allows_movement_but_not_newly_present_actor(self):
+        flow = self.flow()
+        world = flow.ctx.world
+        world["offscreen"]["clocks"] = {}
+        world["_psyche"]["courier"] = {"intent": {"dispatch": {
+            "due": "0028-09-16T14:02:01", "if_unopposed": "Секретное письмо"}}}
+        with self.assertRaises(NeedsArbitration):
+            flow.prepare_dialogue(END, place="Площадка",
+                                  scene={"present": ["courier"], "positions": "У курьера"})
+        proposal = flow.prepare_dialogue(END, place="Площадка",
+                                         scene={"present": ["nori"], "positions": "На площадке"})
+        self.assertEqual(len(proposal["background"]), 1)
+        turn = flow.write(outcome="Шики кивнул.")
+        self.assertEqual(turn["place"], "Площадка")
+        self.assertEqual(self.models.stages, ["write"])
+        self.assertNotIn("news_delivered", turn["d"])
+
     def test_local_prepare_does_not_skip_the_arbiter(self):
         flow = self.flow()
         flow.ctx.world["offscreen"]["clocks"] = {"courier": {"due": END, "what": "Письмо"}}
@@ -337,8 +354,26 @@ class TurnTests(unittest.TestCase):
         self.assertIn("game", payload["literary_memory"]["literary_examples"])
         self.assertIn("Технологический канон мира шиноби", payload["literary_memory"]["world_context"]["general"])
         self.assertEqual(payload["literary_memory"]["established_ages"]["Нори"], "44")
+        self.assertTrue(payload["routine_continuation"])
+        self.assertEqual(payload["scene_context"]["dialogue"]["Шики"], "нет заявленной реплики")
+        self.assertEqual(payload["scene_context"]["preceding_scene"]["turn"], OLD)
+        self.assertEqual(payload["scene_context"]["preceding_scene"]["text"], PREVIOUS)
+        self.assertEqual(payload["scene_context"]["preceding_scene"]["relation"], "same_scene")
         self.assertEqual(models.stages, ["write"])
         self.assertEqual(turn["gm"], GM)
+
+    def test_deep_play_preserves_full_reasoning_path(self):
+        from unittest.mock import patch
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        flow.prepare_dialogue(AT)
+        with patch.object(models, "call", wraps=models.call) as call:
+            flow.write(outcome="Шики кивнул.", writer_effort="deep",
+                       literary_focus="intimate")
+        payload = call.call_args.args[3]
+        self.assertFalse(payload["routine_continuation"])
+        self.assertIn("L4", payload["literary_memory"]["literary_examples"]["classic"])
+        self.assertEqual(models.stages, ["write"])
 
     def test_world_context_scopes_founded_infrastructure_to_place_and_time(self):
         from rpg_engine.writer_memory import WriterMemory

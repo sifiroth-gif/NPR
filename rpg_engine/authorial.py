@@ -172,19 +172,31 @@ def scene_prose(turn):
     return {"turn": ident, "quote": prose} if prose else None
 
 
+LITERARY_FOCI = frozenset({"dialogue", "ensemble", "ordinary", "intimate", "embodied", "investigation", "uncanny", "combat"})
+
+
 def reference_material(pack, *, combat=False, focus=None, classic_id=None):
-    """Select an excerpt by the situation before sending any model request."""
-    scene = pack.get("scene_context") or {}
+    """Give the writer complete appropriate examples; a medium is not a genre.
+
+    Ordinary interactions get the compact approved library, not the hospital
+    horror scene merely because a communicator happens to be present.
+    """
+    if focus is not None and focus not in LITERARY_FOCI:
+        raise ValueError("unknown literary focus")
     routes = ((pack.get("capabilities") or {}).get("scene_hint") or {}).get("routes") or []
     if combat or focus == "combat" or pack.get("reaction_window") or (pack.get("fight") or {}).get("active"):
         classic, sample = "L2", "combat-player-reference.md"
     elif focus == "embodied" or (not focus and "medical" in routes):
         classic, sample = "L4", "embodied-drama-reference.md"
-    elif focus == "ensemble" or re.search(r"\b(?:на связи|по связи|в трубке|коммуникатор)\b",
-                   str(scene.get("positions") or ""), re.I):
-        classic, sample = "L1", "ward19-player-reference.md"
-    else:
+    elif focus == "uncanny":
+        classic, sample = "L5", "ward19-player-reference.md"
+    elif focus == "investigation":
         classic, sample = "L1", "arkham-player-reference.md"
+    else:
+        # The complete player-approved references 1–3 allow the writer to
+        # choose the relevant method, including quiet ordinary conversation.
+        classic = "L4" if focus == "intimate" else "L1" if focus == "ensemble" else "L3"
+        sample = "player-references-1-3.md"
     if classic_id:
         if classic_id not in {"L1", "L2", "L3", "L4", "L5"}:
             raise ValueError("unknown literary source")

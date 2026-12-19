@@ -58,6 +58,19 @@ class AuthorialTest(unittest.TestCase):
         self.assertIn(authorial.LITERARY_REMINDER, authorial.rule_for("s43.text.094"))
         self.assertIn(authorial.LITERARY_REMINDER, authorial.rule_for("s44.text.001"))
 
+    def test_ordinary_phone_does_not_select_horror_by_prop(self):
+        pack = {"scene_context": {"positions": "Шики говорит по связи, коммуникатор у уха"}}
+        classic, sample = authorial.reference_material(pack, focus="dialogue")
+        self.assertIn("L3", classic)
+        self.assertIn("Референс 1 — 7/10", sample)
+        self.assertIn("Референс 2 — 8/10", sample)
+        self.assertNotIn("больница Батлера", sample)
+        classic, sample = authorial.reference_material(pack, focus="uncanny")
+        self.assertIn("L5", classic)
+        self.assertIn("Голос из палаты девятнадцать", sample)
+        classic, sample = authorial.reference_material(pack, combat=True, focus="dialogue")
+        self.assertIn("L2", classic)
+
     def test_calm_scene_needs_no_dread(self):
         h = {"cursor": {"id": "s38.text.058"}, "cast": {"friend": {}},
              "scene": {"present": ["shiki", "friend"]},

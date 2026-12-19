@@ -354,9 +354,13 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair"},
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus"},
             "Play expects time and a visible outcome from GPT")
     require(type(body.get("fact_review", False)) is bool, "Invalid factual review selection")
+    from . import authorial
+    require(body.get("writer_effort", "auto") in ("auto", "deep"), "Invalid writer effort")
+    require(body.get("literary_focus") is None or body["literary_focus"] in authorial.LITERARY_FOCI,
+            "Invalid literary focus")
     player = body["player"]
     _player_input(player)
     basis = body["basis"]
@@ -370,7 +374,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
                                  "context": author_context, "peer_answer": body.get("peer_answer", ""),
-                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair") if k in body}}))
+                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus") if k in body}}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -414,6 +418,8 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
         accepted = flow.write(outcome=outcome, author_context=author_context,
                               peer_answer=body.get("peer_answer", ""),
                               fact_review=body.get("fact_review", False),
+                              writer_effort=body.get("writer_effort", "auto"),
+                              literary_focus=body.get("literary_focus"),
                               existing_scene=repair["gm"] if repair else None,
                               existing_projection=repair["projection"] if repair else None)
     except ReviewDraft as draft:
