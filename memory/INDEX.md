@@ -1,9 +1,9 @@
-# Карта мира NPR · на ходе `s48.text.031`
+# Карта мира NPR · на ходе `s48.text.032`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (612) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (613) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (451)
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi` · в сцене
@@ -465,7 +465,7 @@
 ## Давние линии (43, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (343)
+## Вещи (331)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -542,27 +542,15 @@
 - `inquiry_contact_token` · `items/inquiry_contact_token`
 - `inv_belts` · `items/inv_belts`
 - `inv_cases` · `items/inv_cases`
-- `inv_cigarettes` · `items/inv_cigarettes`
 - `inv_coat` · `items/inv_coat`
 - `inv_communicator` · `items/inv_communicator`
-- `inv_explosive_tags` · `items/inv_explosive_tags`
 - `inv_footwear` · `items/inv_footwear`
-- `inv_hiraishin_coins` · `items/inv_hiraishin_coins`
 - `inv_inner_clothes` · `items/inv_inner_clothes`
-- `inv_kiri_keys` · `items/inv_kiri_keys`
-- `inv_kunai_carried` · `items/inv_kunai_carried`
-- `inv_lighter` · `items/inv_lighter`
-- `inv_medical_consumables` · `items/inv_medical_consumables`
-- `inv_papers` · `items/inv_papers`
 - `inv_pouches` · `items/inv_pouches`
 - `inv_protector` · `items/inv_protector`
-- `inv_seal_paper` · `items/inv_seal_paper`
-- `inv_senbon_carried` · `items/inv_senbon_carried`
 - `inv_senkage_mantle` · `items/inv_senkage_mantle`
-- `inv_smoke` · `items/inv_smoke`
 - `inv_strap` · `items/inv_strap`
 - `inv_sumi` · `items/inv_sumi`
-- `inv_wire` · `items/inv_wire`
 - `iron_kagero_friendship_agreement` · `items/iron_kagero_friendship_agreement`
 - `iron_kagero_friendship_copy` · `items/iron_kagero_friendship_copy`
 - `iron_north_watchtower_photo_s25` · `items/iron_north_watchtower_photo_s25`
