@@ -17,7 +17,7 @@ TECHNICAL_CHECKS = {"contradiction", "things", "dice", "chakra", "body", "reacti
 MECHANICAL_FIELDS = {"fight", "rolls", "chakra", "heal", "body_status", "pact_events", "clocks",
                      "world_reviewed", "truth", "must_done", "news_delivered"}
 ROOT = Path(__file__).resolve().parents[1]
-ROLES = {"arbiter": "GPT", "writer": DEEPSEEK}
+ROLES = {"arbiter": "GPT", "writer": "GPT", "keeper": "GPT"}
 
 
 class NeedsArbitration(ValueError):

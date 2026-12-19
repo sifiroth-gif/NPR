@@ -14,6 +14,15 @@ RAW = b'{"id":"s01.text.001"}'
 CAPSULE = {"basis": overlay.blob_sha(RAW), "roles": bridge.ROLES, "rehearsal": False}
 
 
+class SoloModeTests(unittest.TestCase):
+    def test_live_remote_call_is_disabled(self):
+        from rpg_engine.agent_api import ProviderUnavailable
+        models = bridge.SoloModels(game_only=True)
+        for role in ("writer", "keeper"):
+            with self.assertRaises(ProviderUnavailable):
+                models.call(role, "write", "", {})
+
+
 class RecoveryTests(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()

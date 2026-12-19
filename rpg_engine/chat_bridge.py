@@ -36,6 +36,12 @@ LIMIT = 5 * 1024 * 1024
 HEX = re.compile(r"[0-9a-f]{40}")
 
 
+class SoloModels(Models):
+    """Live-game transport is deterministic; GPT supplies authored prose."""
+    def call(self, role, stage, prompt, data, **kwargs):
+        raise ProviderUnavailable(role, "Remote models disabled in live GPT-only game")
+
+
 def _b64(value):
     return base64.urlsafe_b64encode(value).decode()
 
@@ -191,7 +197,7 @@ def _restore(state, pins_dir, capsule, models, emit):
 
 def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=None):
     """Test uses the identical flow with the final Git CAS confined to the fixture."""
-    models = models or Models(emit, game_only=True)
+    models = models or (SoloModels(emit, game_only=True) if live else Models(emit, game_only=True))
     rehearsal = not live
     if op == "prepare":
         require(set(payload) <= {"player", "new_chat", "pins", "pin_cache", "replay", "until", "recall"}, "Invalid prepare request")
@@ -218,7 +224,7 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
     require(capsule["rehearsal"] is rehearsal, "Turn from another environment")
     require(capsule.get("roles") == ROLES, "Prepare the turn with the current role binding")
     if op == "finish":
-        require(set(payload) <= {"capsule", "arbitration", "peer_answer", "repair_prose", "repair_projection"}, "Finish expects GPT's arbitration")
+        require(set(payload) <= {"capsule", "arbitration", "peer_answer", "repair_prose", "repair_projection", "gm", "projection"}, "Finish expects GPT's arbitration and authored prose")
         submission = sha_text(dumps(payload))
         prior = json.loads(gitio._turn(state, "HEAD"))
         if (prior.get("review") or {}).get("submission") == submission:
@@ -247,7 +253,12 @@ def execute(op, payload, state, pins_dir, capsule_key, *, live, emit, models=Non
             require(live and isinstance(payload.get("repair_projection"), dict), "Explicit draft repair requires a projection")
             accepted = flow.write(visible, existing_scene=payload["repair_prose"],
                                   existing_projection=payload["repair_projection"])
+        elif "gm" in payload:
+            require(isinstance(payload.get("projection"), dict), "GPT must supply authored projection")
+            accepted = flow._finish_projection(payload["gm"], payload["projection"])
         else:
+            if isinstance(models, SoloModels):
+                raise ProviderUnavailable("writer", "GPT must supply gm and projection; remote writer disabled")
             accepted = flow.write(visible, peer_answer=payload.get("peer_answer", ""))
     except ReviewDraft as draft:
         draft.capsule = _capsule(flow, capsule["pins"], capsule["fingerprint"], rehearsal, capsule.get("replay"))
@@ -350,12 +361,12 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
-    """One author call; GPT supplies the outcome and memory, local engine admits."""
+    """GPT supplies prose and projection; local engine admits without a model."""
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
-    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus"},
-            "Play expects time and a visible outcome from GPT")
+    require(set(body) <= {"basis", "player", "new_chat", "at", "outcome", "context", "peer_answer", "place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus", "gm", "projection"},
+            "Play expects time, visible outcome and authored prose from GPT")
     require(type(body.get("fact_review", False)) is bool, "Invalid factual review selection")
     from . import authorial
     require(body.get("writer_effort", "auto") in ("auto", "deep"), "Invalid writer effort")
@@ -374,7 +385,7 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     submission = sha_text(dumps({"roles": ROLES, "basis": basis, "player": player,
                                  "new_chat": body.get("new_chat", False), "at": body["at"], "outcome": outcome,
                                  "context": author_context, "peer_answer": body.get("peer_answer", ""),
-                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus") if k in body}}))
+                                 **{k: body[k] for k in ("place", "scene", "chakra_spend", "shiki_body", "inventory_changes", "fact_review", "editorial_repair", "writer_effort", "literary_focus", "gm", "projection") if k in body}}))
     raw = gitio._turn(state, "HEAD")
     prior = json.loads(raw)
     if (prior.get("review") or {}).get("submission") == submission:
@@ -385,7 +396,8 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
     ctx = _context(state, pins_dir, pins, local_only=True)
     emit({"stage": "play_context", "seconds": round(monotonic() - start, 3)})
     start = monotonic()
-    flow = Turn(ctx, models or Models(emit, game_only=True), player, new_chat=body.get("new_chat", False), emit=emit)
+    models = models or (SoloModels(emit, game_only=True) if live else Models(emit, game_only=True))
+    flow = Turn(ctx, models, player, new_chat=body.get("new_chat", False), emit=emit)
     flow.prepare_dialogue(body["at"], place=body.get("place"), scene=body.get("scene"),
                           chakra_spend=body.get("chakra_spend"), shiki_body=body.get("shiki_body"),
                           inventory_changes=body.get("inventory_changes"))
@@ -415,13 +427,20 @@ def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=Tru
             "The exact player reply must appear as its own complete dialogue paragraph")
         require(isinstance(repair["projection"], dict), "Missing editorial projection")
     try:
-        accepted = flow.write(outcome=outcome, author_context=author_context,
-                              peer_answer=body.get("peer_answer", ""),
-                              fact_review=body.get("fact_review", False),
-                              writer_effort=body.get("writer_effort", "auto"),
-                              literary_focus=body.get("literary_focus"),
-                              existing_scene=repair["gm"] if repair else None,
-                              existing_projection=repair["projection"] if repair else None)
+        if "gm" in body:
+            require(repair is None and isinstance(body.get("projection"), dict),
+                    "GPT must supply authored projection")
+            accepted = flow._finish_projection(body["gm"], body["projection"])
+        else:
+            if isinstance(models, SoloModels) and repair is None:
+                raise ProviderUnavailable("writer", "GPT must supply gm and projection; remote writer disabled")
+            accepted = flow.write(outcome=outcome, author_context=author_context,
+                                  peer_answer=body.get("peer_answer", ""),
+                                  fact_review=body.get("fact_review", False),
+                                  writer_effort=body.get("writer_effort", "auto"),
+                                  literary_focus=body.get("literary_focus"),
+                                  existing_scene=repair["gm"] if repair else None,
+                                  existing_projection=repair["projection"] if repair else None)
     except ReviewDraft as draft:
         draft.capsule = _capsule(flow, pins, _state_fingerprint(state), not live)
         draft.submission = submission
@@ -522,7 +541,9 @@ def execute_consultation(body, state, pins_dir, pins, emit, models=None):
                            for actor, card in memory["cards"].items()}
         return {"status": "advice", "basis": body["basis"], "advice": {
             "status": "answered", "from": "memory", **memory}}
-    network = Network(ctx, models or Models(emit, game_only=True), {})
+    if models is None:
+        raise ProviderUnavailable("writer", "Only local memory consultation is available in live GPT-only game")
+    network = Network(ctx, models, {})
     advice = network.ask("gpt", request)
     advice.pop("memory", None)  # Do not publish an unnecessary copy of the memory packet.
     return {"status": "advice", "basis": body["basis"], "advice": advice}
@@ -606,7 +627,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"])
                 elif is_review:
                     try:
-                        result = _resume_review(state, pins_dir, checkpoint, Models(emit, game_only=True), emit)
+                        result = _resume_review(state, pins_dir, checkpoint, SoloModels(emit, game_only=True), emit)
                     except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
                             OSError, subprocess.SubprocessError) as error:
                         draft = ReviewDraft(prose, checkpoint["review"]["projection"], checkpoint["review"]["writer_input"])
@@ -614,7 +635,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise draft from error
                 else:
                     try:
-                        result = _resume_publication(state, pins_dir, checkpoint, Models(emit, game_only=True), emit)
+                        result = _resume_publication(state, pins_dir, checkpoint, SoloModels(emit, game_only=True), emit)
                     except (gitio.Conflict, ValueError, KeyError, TypeError, AttributeError,
                             OSError, subprocess.SubprocessError) as error:
                         raise PublicationDraft(checkpoint["capsule"], checkpoint["accepted"]) from error
@@ -635,7 +656,7 @@ def _plain_worker(chat, state, ref, raw, request, seal):
                         raise gitio.Conflict("Stale prepare request")
                     body["pins"] = available
                 else:
-                    permitted = {"prepared", "arbitration", "peer_answer", "repair_draft", "repair_projection"} if op == "finish" else {"prepared", "correction"}
+                    permitted = {"prepared", "arbitration", "peer_answer", "repair_draft", "repair_projection", "gm", "projection"} if op == "finish" else {"prepared", "correction"}
                     require(set(body) <= permitted, "Invalid phase request")
                     cached = _read(chat / PREPARED)
                     if body.pop("prepared", None) != cached["id"]:
