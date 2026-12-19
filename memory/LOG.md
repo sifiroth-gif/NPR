@@ -57,4 +57,3 @@
 - s47.text.021: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s47.text.020: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s47.text.019: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
-- s47.text.018: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
