@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.085: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`
 - s48.text.083: Мугами Юи (`npc/mugami_yui`)
 - s48.text.082: линия `exam_yui_28_09`
 - s48.text.081: линия `exam_yui_28_09`

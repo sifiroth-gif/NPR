@@ -17,3 +17,4 @@
 - s46.text.019: was: where: стол в кабинете Сэнкагэ; now: where: На Шики; state: Надета поверх штатного костюма.
 - s46.text.022: was: where: На Шики; now: where: Дом семьи Мугами, прихожая; state: Снята.
 - s46.text.027: was: where: Дом семьи Мугами, прихожая; now: where: На Шики; state: Надета.
+- s48.text.085: where: home:прихожая; state: Снята.
