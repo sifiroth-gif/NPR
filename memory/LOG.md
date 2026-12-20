@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.077: линия `throwing_training`
 - s48.text.059: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s48.text.058: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s48.text.057: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Боруто Узумаки (`npc/boruto`), план сюжета
@@ -39,5 +40,3 @@
 - s48.text.020: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `ishida_hand`
 - s48.text.019: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.018: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s48.text.017: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s48.text.016: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
