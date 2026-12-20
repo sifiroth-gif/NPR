@@ -1,0 +1,34 @@
+name: Isolated literary edit
+on:
+  push:
+    branches: [experiment/editor-s48-063]
+    paths: [.github/workflows/editor-s48-063.yml]
+permissions:
+  contents: read
+jobs:
+  editor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Edit scene using configured DeepSeek route
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          from rpg_engine.agent_api import ROUTES
+          url, env, model = ROUTES["writer"]
+          key = os.environ.get(env)
+          if not key: raise SystemExit("Missing configured DeepSeek secret")
+          scene = "**Воскресенье, 17 сентября 1305 года · 19:29**\n\n*Футигакурэ, харчевня у реки*\n\n— Зовущего. Но пока это был всего один зовущий, и он — часть меня. Поэтому здесь несколько иная история.\n\nТобирама задумчиво кивнул и наконец взялся за палочки.\n\n— Тогда я бы не ставил зов в один ряд с воспоминанием. У тебя есть основание полагать, что ты способен найти таким образом кого-то другого?\n\n— Господин Тобирама, — негромко вмешался Итачи, — вы ведь сейчас не формулу обсуждаете.\n\nСенджу поднял на него глаза.\n\n— А что же?\n\n— Условия, при которых она вообще возможна. Это довольно существенная разница.\n\nТобирама пожевал, потом отложил палочки.\n\n— Да. Именно поэтому и спрашиваю.\n\nШики почувствовал знакомое оживление, от которого прежде забывал о времени в лаборатории. Но в словах о зовущем для него было нечто совсем иное, нежели задача о перемещении тела. На мгновение тепло людного помещения и шум вечерней реки отступили перед памятью о той связи, для которой в обычном человеческом языке не находилось достаточно точного слова.\n\nТобирама допил чай.\n\n— Мне было бы интересно когда-нибудь увидеть сам переход. Не сейчас, разумеется, — *он взглянул на свою тарелку.* — Сейчас я ещё не закончил ужин.\n\n**Ход Шики.**"
+          prompt = "Проведи художественную редактуру без изменения смысла, не добавляй новых событий и реплик"
+          payload = {"model": model, "messages": [{"role":"system","content":prompt},{"role":"user","content":scene}], "stream":False,"thinking":{"type":"disabled"}}
+          req=urllib.request.Request(url, json.dumps(payload,ensure_ascii=False).encode(), {"Authorization":"Bearer "+key,"Content-Type":"application/json"})
+          with urllib.request.urlopen(req,timeout=45) as r: result=json.load(r)
+          text=result["choices"][0]["message"]["content"]
+          if not isinstance(text,str) or not text.strip(): raise SystemExit("Empty edit")
+          print("NPR_EDITOR_RESULT_BEGIN")
+          print(text)
+          print("NPR_EDITOR_RESULT_END")
+          PY
