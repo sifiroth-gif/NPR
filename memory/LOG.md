@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.080: линия `throwing_training`
 - s48.text.079: линия `throwing_training`
 - s48.text.078: линия `throwing_training`
 - s48.text.077: линия `throwing_training`
@@ -39,4 +40,3 @@
 - s48.text.023: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.022: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.021: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s48.text.020: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `ishida_hand`
