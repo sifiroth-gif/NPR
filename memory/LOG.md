@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.083: Мугами Юи (`npc/mugami_yui`)
 - s48.text.082: линия `exam_yui_28_09`
 - s48.text.081: линия `exam_yui_28_09`
 - s48.text.080: линия `throwing_training`
@@ -39,4 +40,3 @@
 - s48.text.028: Итачи Учиха (`npc/itachi`)
 - s48.text.027: Итачи Учиха (`npc/itachi`), вещь `inv_communicator`
 - s48.text.024: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s48.text.023: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
