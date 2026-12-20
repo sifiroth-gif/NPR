@@ -46,5 +46,3 @@
 - s48.text.013: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.012: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`, бой
 - s48.text.011: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`
-- s48.text.010: вещь `fuchikage_hat`, план сюжета
-- s48.text.009: вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_hat`
