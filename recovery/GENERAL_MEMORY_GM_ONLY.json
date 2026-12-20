@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.065",
+  "cursor": "s48.text.066",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 576,
+      "mention_count": 577,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T19:29:00",
-          "excerpt": "полагать, что ты способен найти таким образом кого-то другого? — Господин Тобирама, — негромко вмешался Итачи, — вы ведь сейчас не формулу обсуждаете. Сенджу поднял на него глаза. — А что же? — Условия, при которых она вообще возможна. Это довольно существенна",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.063"
         },
         {
           "at": "0028-09-17T19:30:00",
@@ -5750,11 +5743,18 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.065"
+        },
+        {
+          "at": "0028-09-17T19:32:00",
+          "excerpt": "другое. — Между всеми? — *Тобирама поднял брови.* — Вот это уже существенно. Хозяйка принесла чайник. Итачи освободил для неё место, и она поставила его на стол, между двумя людьми, которые, казалось, за несколько минут успели совершенно забыть, что пришли сюд",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.066"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.065",
+          "seen": "s48.text.066",
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         },
         {
@@ -11490,7 +11490,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 426,
+      "mention_count": 427,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -11498,13 +11498,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-09-17T19:25:00",
-          "excerpt": "ими. Тобирама покосился на Шики. — Помнишь, Мугами, сколько мы с тобой провозились над Хирайшином в лаборатории Орочимару? Вот об этом мне было бы интересно поговорить. Ты с тех пор сильно изменился. Твои возможности тоже. Ты ещё занимаешься исследованиями для",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.059"
         },
         {
           "at": "0028-09-17T19:26:00",
@@ -11519,6 +11512,13 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.064"
+        },
+        {
+          "at": "0028-09-17T19:32:00",
+          "excerpt": "перехода. Шики вдруг вспомнил, как мало они спали в ту пору, когда занимались пространственными техниками у Орочимару. Тогда бывало, что кто-нибудь уже уходил из кухни, а вслед ему задавали вопрос, и человек возвращался, забыв, зачем встал. Удивительно, как ле",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.066"
         }
       ],
       "projections": [
@@ -16484,13 +16484,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.065",
+        "s48.text.066",
         "s48.text.059",
         "s48.text.060",
         "s48.text.061",
         "s48.text.062",
         "s48.text.063",
-        "s48.text.064"
+        "s48.text.064",
+        "s48.text.065"
       ]
     },
     "place:2c5758f044d1146d": {
@@ -40517,7 +40518,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.065",
+          "seen": "s48.text.066",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43096,7 +43097,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.065",
+          "seen": "s48.text.066",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -44717,5 +44718,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4708
+  "source_turns_indexed": 4709
 }
