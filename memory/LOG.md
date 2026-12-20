@@ -45,4 +45,3 @@
 - s48.text.014: вещь `fuchikage_hat`, вещь `letter_kurotsuchi_ishida_s48_014`
 - s48.text.013: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.012: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`, бой
-- s48.text.011: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `fuchikage_hat`
