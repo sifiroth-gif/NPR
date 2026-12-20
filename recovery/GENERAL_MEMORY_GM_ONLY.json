@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.073",
+  "cursor": "s48.text.074",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 584,
+      "mention_count": 585,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T19:42:00",
-          "excerpt": "который он вкладывал в него несколько минут назад, объясняя устройство Хирайшина. — Проблема времени. Итачи поднял глаза. Он хорошо помнил Шики до его исчезновения, а теперь имел возможность почти каждый день видеть его за работой. Но о том, что происходило с ",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.071"
         },
         {
           "at": "0028-09-17T19:43:00",
@@ -5750,11 +5743,18 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.073"
+        },
+        {
+          "at": "0028-09-17T19:45:00",
+          "excerpt": "анством мне было бы интересно и в том случае, если бы никакой практической пользы из этого никогда не вышло. Итачи потянулся за чайником, заглянул внутрь и поставил его обратно. — Горячего чаю ещё принесите, пожалуйста! — ***попросил он хозяйку, повысив голос.",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.074"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.073",
+          "seen": "s48.text.074",
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         },
         {
@@ -16484,7 +16484,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.073",
+        "s48.text.074",
         "s48.text.059",
         "s48.text.060",
         "s48.text.061",
@@ -16498,7 +16498,8 @@
         "s48.text.069",
         "s48.text.070",
         "s48.text.071",
-        "s48.text.072"
+        "s48.text.072",
+        "s48.text.073"
       ]
     },
     "place:2c5758f044d1146d": {
@@ -40525,7 +40526,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.073",
+          "seen": "s48.text.074",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43104,7 +43105,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.073",
+          "seen": "s48.text.074",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -44725,5 +44726,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4716
+  "source_turns_indexed": 4717
 }
