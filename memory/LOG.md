@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.059: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s48.text.058: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s48.text.057: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Боруто Узумаки (`npc/boruto`), план сюжета
 - s48.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Куроцучи (`npc/kurotsuchi`), план сюжета
@@ -55,5 +56,3 @@
 - s48.text.003: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.002: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.001: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `exam_yui_28_09`
-- s47.text.039: Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
-- s47.text.038: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)

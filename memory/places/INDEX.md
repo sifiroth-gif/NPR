@@ -281,6 +281,7 @@
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
 - Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
+- Футигакурэ, небольшая харчевня у реки · `places/futigakure-nebolshaya-kharchevnya-u-reki` · 2 ход(ов), s48–s48
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 2 ход(ов), s48–s48
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
