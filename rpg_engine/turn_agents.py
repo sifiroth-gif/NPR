@@ -265,7 +265,10 @@ class Turn:
         nxt = self.ctx.nxt
         scene = self.ctx.world.get("scene") or {}
         from .writer_memory import WriterMemory
+        from . import literary_gm
+        story = literary_gm.compose(self.ctx.world, nxt, self.ctx.episode, player=self.player)
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
+                **({"story": story} if story else {}),
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
                 "scene": self.ctx.nxt.get("scene_context"),

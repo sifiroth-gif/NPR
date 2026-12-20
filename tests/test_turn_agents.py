@@ -618,7 +618,7 @@ class TurnTests(unittest.TestCase):
         before = (self.root / hot.TURN_PATH).read_bytes()
         flow = self.flow()
         packet = flow.prepare()
-        self.assertEqual(packet["roles"], {"arbiter": "GPT", "writer": "deepseek-flash"})
+        self.assertEqual(packet["roles"], {"arbiter": "GPT", "writer": "GPT", "keeper": "GPT"})
         self.assertNotIn("chapter", packet)
         writer = flow.arbitrate(self.models.arbitration())
         self.assertIn("Ноет плечо", writer["shiki"])

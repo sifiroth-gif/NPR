@@ -431,9 +431,23 @@ def _apply_delta(hot, delta, turn):
         patch = delta["scene"]
         # An observation scoped to the former participants must not leak into
         # an unrelated scene. Explicit new unread information is retained.
-        if "present" in patch and set(patch["present"] or []) != set(scene.get("present") or []) and "unread" not in patch:
+        roster_changed = ("present" in patch and
+                          set(patch["present"] or []) != set(scene.get("present") or []))
+        if roster_changed and "unread" not in patch:
             scene.pop("unread", None)
+        # Pressure is local to this encounter. Persistent deadlines live in clocks,
+        # threads and the chapter. The source is assigned by the fold, not the patch.
+        from . import literary_gm
+        track = turn_number(turn_id) >= literary_gm.START and turn.get("kind") not in ("ooc", "technical", "void")
+        if track:
+            patch = {key: value for key, value in patch.items() if key != "pressure_from"}
+            if "pressure" in patch:
+                scene["pressure_from"] = turn_id
+            elif roster_changed or scene.get("place") != turn.get("place") or not scene.get("pressure_from"):
+                scene.pop("pressure", None)
         _merge(scene, patch)
+        if track and not scene.get("pressure"):
+            scene.pop("pressure_from", None)
     present = set(hot.get("scene", {}).get("present", []))
     for key, patch in (delta.get("cast") or {}).items():
         if patch is None:

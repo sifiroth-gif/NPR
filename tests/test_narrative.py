@@ -105,10 +105,35 @@ assert.throws(() => runtime.run(opened, packet, {...template, player:'Ставл
   [{...intervention, at:end}]), /завершённой/);
 assert.throws(() => runtime.run(opened, packet, skip, [intervention]), /перемотка/);
 assert.throws(() => runtime.open(packet.narrative, {content:content+' ', sha:source.blob}), /версия/);
+// A possible fork, an actual fork and a clue are three distinct things.
+const choice = {...template, player:'Ставлю сеть.'};
+const prior = JSON.stringify(packet);
+const forecast = runtime.explore(opened, packet, {...choice,at:start}, [intervention]);
+assert.deepEqual(forecast.frontier,[{id:'e02',enabled:true},{id:'e03',enabled:false}]);
+assert.deepEqual(forecast.occurredOnlyWith, []);
+assert.deepEqual(forecast.routes, [{event:'e01',id:'c01',channel:'witness'}]);
+assert.deepEqual(runtime.explore(opened,packet,skip).occurredOnlyWith, []);
+const changed = runtime.explore(opened, packet, choice, [intervention]);
+assert.deepEqual(changed.occurredOnlyWith, ['e02']);
+assert.deepEqual(changed.occurredOnlyWithout, ['e03']);
+assert.deepEqual(changed.frontier, []);
+assert.equal(JSON.stringify(packet),prior);
+assert.ok(!JSON.stringify(changed).includes('Фонарь'));
+assert.throws(() => runtime.explore(opened,packet,choice,[{...intervention,at:end}]),/завершённой/);
 const decision = {result:'Лодочник унёс фонарь.', cause:'Уходит сам.', change:'Пристань осталась без огня.',
   acts:['Лодочник забирает свой фонарь.'], disclosures:[{id:'c01',channel:'witness',access:'Шики рядом'}]};
 const locked = runtime.lock(opened, packet, skip, decision);
 assert.ok(!JSON.stringify(locked.writer).includes(plan.truth));
+assert.deepEqual(runtime.lock(opened,packet,choice,{...decision,interventions:[intervention]}).dramaturgy, changed);
+assert.ok(!('dramaturgy' in locked.writer));
+assert.ok(!locked.seed.includes('dramaturgy'));
+const earlier = {...skip,at:start};
+const once = runtime.lock(opened,packet,earlier,decision);
+const observed = runtime.submit(once,{gm:"Виден фонарь.",evidence:{c01:"фонарь"}},null,gate);
+const following = runtime.project({...packet,story:{as_of:packet.cursor}},[{turn:observed,sha:"a".repeat(40)}]);
+assert.ok(!following.story);
+const after = {...choice,id:following.next_id,review:{predecessor:following.cursor}};
+assert.deepEqual(runtime.explore(opened,following,after).routes, []);
 assert.throws(() => runtime.lock(opened, packet, skip, {...decision, disclosures:[{id:'c01',channel:'document',access:'Бумага'}]}), /канала раскрытия/);
 const gm = 'Фонарь унёс лодочник.';
 const draft = {gm,evidence:{c01:gm}};

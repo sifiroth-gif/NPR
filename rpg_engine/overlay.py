@@ -47,7 +47,7 @@ def project(packet, records):
     if packet.get("fold_errors") or packet.get("state_errors"):
         for field in ("dice", "chakra", "must", "must_ids", "turn_file", "scene_context", "state_sources",
                       "medical", "deepseek_advice", "must_pending", "news_id", "news_offer", "scene_review", "present",
-                      "confirmed_current_facts"):
+                      "story", "confirmed_current_facts"):
             result.pop(field, None)
         if result.get("capabilities"):
             result["capabilities"].pop("scene_hint", None)
@@ -198,6 +198,7 @@ def project(packet, records):
     # B2: never carry old mutable context or a scene-derived topic across a
     # pending receipt. Permanent registry entries are not mutable state.
     result.pop("scene_context", None)
+    result.pop("story", None)
     result.pop("state_sources", None)
     result.pop("medical", None)  # no claim about unresolved clinical consequences
     if chapter and chapter["progress"]["closed"]:

@@ -15,7 +15,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from . import authorial, cognition, directives, dread, inquiry, lore, medical, will, fusion, narrative
+from . import authorial, cognition, directives, dread, inquiry, literary_gm, lore, medical, will, fusion, narrative
 
 PATH = "recovery/NEXT.json"
 from .limits import NEXT_HARD as HARD_BYTES, NEXT_TARGET as TARGET_BYTES  # noqa: E402
@@ -417,7 +417,7 @@ def build(hot, brief, checks, entries, always_present=(), rules=None, happened=N
         pack["inventory"] = loadout
     if scene or (extra or {}).get("capabilities"):
         pack["scene_context"] = {"as_of": scene.get("as_of"), "source": "recovery/HOT.json#scene",
-                                 **{key: scene[key] for key in ("situation", "positions", "pressure")
+                                 **{key: scene[key] for key in ("situation", "positions", "pressure", "pressure_from")
                                     if scene.get(key)}}
     if (extra or {}).get("capabilities"):
         from .preflight import RULE as preflight_rule, ADAPTIVE_RULE
@@ -679,6 +679,7 @@ def _attach_episode_sources(state_dir, pack, last_played):
         rows.pop(0)
     if not rows:
         context.pop("episode_sources", None)
+    return episode
 
 
 def attach_narrative(pack, chapter):
@@ -713,7 +714,14 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
                 context["prose"] = prose
                 if _size(pack) > TARGET_BYTES:
                     context.pop("prose")
-    _attach_episode_sources(state_dir, pack, last_played)
+    episode = _attach_episode_sources(state_dir, pack, last_played)
+    # Optional navigation always yields to primary evidence and existing budgets.
+    if _size(pack) < TARGET_BYTES:
+        story = literary_gm.compose(hot, pack, episode)
+        if story:
+            pack["story"] = story
+            if _size(pack) > TARGET_BYTES:
+                pack.pop("story")
     _write(state_dir, pack)
     return pack
 
@@ -727,6 +735,7 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
         pack = {"schema": "npr-next/1"}
     pack["cursor"] = cursor
     pack[kind] = list(errors)
+    pack.pop("story", None)
     if pack.get("scene_context"):
         pack["scene_context"].pop("prose", None)
         pack["scene_context"].pop("shiki", None)

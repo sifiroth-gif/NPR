@@ -174,7 +174,7 @@
     result.cursor = cursor;
     result.next_id = expected;
     result.lag = {at, recorded_turn: cursor};
-    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "medical", "fight", "gemma_draft", "deepseek_advice", "qwen_advice", "reaction_window"])
+    for (const field of ["dice", "chakra", "must", "must_ids", "must_pending", "due", "present", "fences", "news_offer", "scene_context", "story", "medical", "fight", "gemma_draft", "deepseek_advice", "qwen_advice", "reaction_window"])
       delete result[field];
     if (reactionWindow) result.reaction_window = copy(reactionWindow);
     if (progress.closed) delete result.narrative;
@@ -262,6 +262,33 @@
     return result;
   }
 
+  // Private, read-only comparison on the same horizon. Only explicit signals
+  // are removed in the counterfactual. No new rolls, moves or time advances.
+  function contrast(opened, packet, turn, world) {
+    const changed = world.marks.some(mark => mark.id.startsWith("s"));
+    const baseline = changed ? run(opened, packet, turn, []) : world;
+    const eventTimes = run => new Map(run.passed.map(e => [e.id, run.history[e.id]]));
+    const actual = eventTimes(world), otherwise = eventTimes(baseline);
+    const difference = (left, right) => [...left.keys()].filter(id => !right.has(id));
+    const enabled = (row, facts) => row.needs.every(id => facts[id]) && !row.blocks.some(id => facts[id]);
+    const pending = changed && !world.closed && !baseline.closed ? read(opened).events
+      .filter(row => !world.history[row.id] && !baseline.history[row.id]) : [];
+    // Guard changes are only possibilities. A deadline or another intervention
+    // may still prevent even a currently enabled event.
+    const frontier = pending
+      .filter(row => enabled(row, world.history) !== enabled(row, baseline.history))
+      .map(row => ({id: row.id, enabled: enabled(row, world.history)}));
+    return {
+      occurredOnlyWith: difference(actual, otherwise),
+      occurredOnlyWithout: difference(otherwise, actual),
+      retimed: [...actual.keys()].filter(id => otherwise.has(id) && actual.get(id) !== otherwise.get(id))
+        .map(id => ({id, at: actual.get(id), otherwise: otherwise.get(id)})),
+      frontier,
+      // Leads to inspect, never an assertion of perception or an automatic disclosure.
+      routes: world.available.map(({event, id, channel}) => ({event, id, channel}))
+    };
+  }
+
   function lock(opened, packet, turn, decision, probe = false) {
     require(turn && !Object.hasOwn(turn, "gm") && !Object.hasOwn(turn, "coverage")
       && !Object.hasOwn(turn, "narrative") && isText(turn.player) && turn.d && isText(turn.place)
@@ -290,6 +317,7 @@
     const seed = JSON.stringify({turn, writer, reactionWindow, receipt: {basis: opened.basis, marks: world.marks,
       seen: [...revealed], skip: rhythm.skip, closed: world.closed}});
     return {writer: copy(writer), seed, seal: digest(seed),
+      dramaturgy: contrast(opened, packet, turn, world),
       events: world.passed.map(row => ({id: row.id, at: world.history[row.id], interrupt: row.interrupt === true}))};
   }
 
@@ -310,5 +338,9 @@
     return turn;
   }
 
-  return {open, run, perspective, pace, project, lock, submit, digest};
+  function explore(opened, packet, turn, interventions = []) {
+    return contrast(opened, packet, turn, run(opened, packet, turn, interventions));
+  }
+
+  return {open, run, explore, perspective, pace, project, lock, submit, digest};
 })
