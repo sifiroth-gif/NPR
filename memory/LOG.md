@@ -39,4 +39,3 @@
 - s48.text.029: Итачи Учиха (`npc/itachi`), план сюжета
 - s48.text.028: Итачи Учиха (`npc/itachi`)
 - s48.text.027: Итачи Учиха (`npc/itachi`), вещь `inv_communicator`
-- s48.text.024: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
