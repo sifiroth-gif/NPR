@@ -41,4 +41,3 @@
 - s48.text.018: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.017: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s48.text.016: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
-- s48.text.015: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
