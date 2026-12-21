@@ -7,6 +7,14 @@ LOCK=RLock()
 MAX_BYTES=64*1024*1024
 SYS_PLAN="""Ты мастер текстовой RPG. Игрок управляет сознательными решениями своего героя. Мир и NPC самостоятельны. Сохраняй канон и причинность. Определи только необходимые проверки ДО получения результатов. Верни один JSON: {"checks":[{"id":"check1","reason":"основание","formula":"1d20","stat":"название характеристики или пустая строка","skill":"название навыка или пустая строка","modifier":0,"target":12,"hidden":false}]}. Для обычного действия checks=[]; никаких бросков ради бросков. Используй имена характеристик/навыков из листа. Формула NdS с необязательным +K/-K, 1..20 кубов, 2..1000 граней. Модификатор ситуации -20..20. Учитывай установленные правила. Не выдавай сцену, не вычисляй случайный результат."""
 SYS_WRITE="""Ты самостоятельный литературный мастер RPG. Пиши цельную сцену, не стенограмму. Не принимай сознательных решений и не придумывай реплик героя за игрока; его автоматические реакции, ощущения, мысли, NPC и мир изображай художественно. Сохраняй индивидуальность, знания, канон, темп. Выпавшие кости уже определены телефоном. Не меняй их и не бросай заново. Скрытые проверки не называй в прозе. Не объявляй необратимое попадание, пока игрок не получил окно реакции, если правила требуют его. Не выдавай невидимые факты. Ответ строго JSON: {"scene":"художественная проза", "delta":{"minutes":0,"location":"","resources":{},"stats":{},"skills":{},"items_add":[],"items_remove":[],"facts":[],"npc":{},"conditions_add":[],"conditions_remove":[]}}. Числовые ресурсы, stats и skills — изменения (плюс/минус), только существующие ключи, ресурсы не ниже нуля и не выше максимума. Пустое location оставляет прежнее место. items_add/remove — строки предметов, удаление только имеющихся. npc — словарь имён и новых сведений. facts — новые устойчивые факты для памяти. minutes — неотрицательное целое; не ускоряй время без основания. При внеигровом вопросе ответь прямо, delta пустая. Не включай скрытые факты в видимую сцену. Не вставляй markdown вокруг JSON."""
+# These are NPR's own generic presets, not D&D. Modifiers are not raw scores.
+PRESETS={
+    "novice":{"stat_max":3,"stat_budget":8,"skill_max":2,"skill_budget":6,"resource_max":100},
+    "experienced":{"stat_max":5,"stat_budget":15,"skill_max":4,"skill_budget":12,"resource_max":300},
+    "legendary":{"stat_max":8,"stat_budget":25,"skill_max":6,"skill_budget":20,"resource_max":1000},
+}
+SYS_STORY="""Ты драматург и создатель живого мира. До первой сцены разработай закрытый, условный сюжетный план для долгой RPG. Используй выбранные игроком жанр, правила, героя, его связи и мотивацию. Не переписывай его биографию и не навязывай решение героя. Создай самостоятельных действующих лиц с целями и ограничениями, причинно связанные конфликты, интригу, тайны, возможные открытия, события вне поля зрения, линии разного масштаба. Не планируй гарантированную развязку. Следующий шаг каждого NPC зависит от обстоятельств, а не от согласия героя. Выбери уместные литературные приёмы (напряжение, контраст, ожидание, психологизм), не превращай каждую сцену в кризис. Ответ строго JSON: {"premise":"центральная коллизия и обещание жанра","world":"дополнения к миру, фракции, причинность и тайны","actors":[{"name":"имя","goal":"цель","means":"ресурсы и ограничения","relationship":"отношение к герою или конфликту"}],"threads":[{"id":"line1","question":"открытый драматический вопрос","stakes":"что на кону","next_move":"условное действие самостоятельных участников","condition":"когда и при каких условиях оно возможно","review_at":60}],"opening":"исходная ситуация, не готовая сцена"}. 2–5 линий, 2–8 действующих лиц. review_at — игровая минута, на которой мастер обязан переоценить линию (не гарантированная дата события). Все времена не меньше текущего игрового времени. Учитывай масштаб мира и не создавай искусственно срочных конфликтов. Секреты остаются закрытыми."""
+SYS_WRITE += """ Если в контексте есть закрытый сюжетный план: используй его как живую причинную модель, не раскрывай игроку его текст. Развивай NPC и события самостоятельно. Сюжет не обязан двигаться на каждом ходе, но по достижении review_at линии в pending_story_review оцени, произошёл ли её условный шаг, изменились ли обстоятельства, закрылась ли линия. Для каждой такой линии обязательно верни в delta.story_updates запись {"id":"line1","state":"active|resolved|abandoned","next_move":"следующее условное действие","condition":"условие","review_at":120,"reason":"конкретное изменение или почему событие ещё не произошло"}. Можно обновлять другие линии при значимых событиях. review_at активной линии должен быть позднее нового игрового времени. Не назначай событие просто потому, что наступил срок. Закрытая линия не воскресает произвольно. Если возникает новая причинно обоснованная линия, delta.story_add содержит 0–2 записи в исходном формате. Не используй эти поля в ответе вне игры. При первом ходе учитывай opening. Сцена и закрытая дельта должны согласовываться."""
 def fail(s): raise ValueError(s)
 def need(p,s):
     if not p: fail(s)
@@ -44,23 +52,44 @@ def table(x,lo=-100,hi=100):
     return {txt(k,60):integer(v,lo,hi) for k,v in x.items()}
 def stringlist(x,maxcount=100):
     return [txt(v,240) for v in arr(x,maxcount)]
+def validate_build(hero,preset,initial=True):
+    limits=PRESETS[preset]
+    stats=table(hero.get("stats",{}),0,limits["stat_max"])
+    skills=table(hero.get("skills",{}),0,limits["skill_max"])
+    need(1<=len(stats)<=12 and len(skills)<=24,"build_count")
+    if initial:
+        need(sum(stats.values())<=limits["stat_budget"],"stat_budget")
+        need(sum(skills.values())<=limits["skill_budget"],"skill_budget")
+    need(len(hero.get("resources",{}))<=12,"resource_limit")
+    for v in obj(hero.get("resources",{})).values():
+        v=obj(v);m=integer(v["max"],1,limits["resource_max"]);integer(v["value"],0,m)
+    return stats,skills
 def create(root,p):
     hero=obj(p["hero"]);resources={}
+    preset=p.get("preset","novice");need(preset in PRESETS,"unknown_preset")
+    stats,skills=validate_build(hero,preset)
+    story_mode=p.get("story_mode","guided");need(story_mode in ("guided","reactive"),"story_mode")
     for k,v in obj(hero.get("resources",{})).items():
         v=obj(v);m=integer(v["max"],1,1000000);resources[txt(k,60)]={"value":integer(v["value"],0,m),"max":m}
     need(len(resources)<=40,"resource_limit")
     c={"schema":3,"id":uuid.uuid4().hex,"title":txt(p["title"],100),"genre":txt(p.get("genre",""),120,True),
       "world":txt(p.get("world",""),16000,True),"rules":txt(p.get("rules",""),12000,True),
       "initial":txt(p.get("initial",""),8000,True),"location":txt(p.get("location",""),240,True),
-      "hero":{"name":txt(hero["name"],100),"bio":txt(hero.get("bio",""),10000,True),"stats":table(hero.get("stats",{})),
-              "skills":table(hero.get("skills",{})),"resources":resources,"inventory":stringlist(hero.get("inventory",[])),
+      "hero":{"name":txt(hero["name"],100),"bio":txt(hero.get("bio",""),10000,True),"stats":stats,
+              "skills":skills,"resources":resources,"inventory":stringlist(hero.get("inventory",[])),
               "conditions":[]},
-      "minutes":0,"facts":[],"npc":{},"turns":[],"pending":None,"revision":0,"updated":time.time()}
+      "minutes":0,"facts":[],"npc":{},"turns":[],"pending":None,"revision":0,"updated":time.time(),
+      "preset":preset,"story_mode":story_mode,"story":None,
+      "world_details":{k:txt(p.get("world_details",{}).get(k,""),3000,True) for k in ("era","places","society","magic","tension","tone")},
+      "hero_details":{k:txt(hero.get("details",{}).get(k,""),2000,True) for k in ("age","origin","occupation","appearance","personality","motivation","relationships","abilities")}}
     save(root,c);return c
 def public(c):
-    v=clone(c);p=v.pop("pending",None)
+    v=clone(c);p=v.pop("pending",None);story=v.pop("story",None);v["story_ready"]=bool(story);v["story_mode"]=c.get("story_mode","reactive")
     v["pending_action"]=p["action"] if p else "";v["pending_kind"]=p["kind"] if p else "play"
-    for t in v["turns"]:t["checks"]=[q for q in t.get("checks",[]) if not q["hidden"]]
+    for t in v["turns"]:
+        t["checks"]=[q for q in t.get("checks",[]) if not q["hidden"]]
+        if isinstance(t.get("delta"),dict):
+            t["delta"].pop("story_updates",None);t["delta"].pop("story_add",None)
     return v
 def listing(root):
     result=[]
@@ -87,6 +116,7 @@ def recall(c,q,root=None,all_history=False):
     return [{"n":t["n"],"player":t["player"][:1200],"scene":t["scene"][:3000]} for t in selected[:6]]
 def context(c,p,root=None):
     world={k:c[k] for k in ("title","genre","world","rules","initial","location","hero","minutes","facts","npc")}
+    for k in ("preset","world_details","hero_details"):world[k]=c.get(k,{})
     if len(world["facts"])>120:
         words=terms(p["action"]);older=world["facts"][:-60]
         world["facts"]=sorted(older,key=lambda f:len(terms(f)&words),reverse=True)[:60]+world["facts"][-60:]
@@ -94,10 +124,12 @@ def context(c,p,root=None):
         words=terms(p["action"]);world["npc"]=dict(sorted(world["npc"].items(),key=lambda kv:len(terms(kv[0]+" "+kv[1])&words),reverse=True)[:40])
     return {"campaign":world,
             "recent":[{"n":t["n"],"player":t["player"][:2400],"scene":t["scene"][-5000:]} for t in c["turns"][-4:]],
-            "recall":recall(c,p["action"],root),"player":p["action"],"kind":p["kind"],"checks":p.get("results",[])}
+            "recall":recall(c,p["action"],root),"player":p["action"],"kind":p["kind"],"checks":p.get("results",[]),
+            "story":c.get("story") if p["kind"]=="play" else None,"pending_story_review":due_lines(c) if p["kind"]=="play" else []}
 def prompt(c,p,root=None):
-    return {"id":p["id"],"phase":"write" if "results" in p else "plan",
-       "system":SYS_WRITE if "results" in p else SYS_PLAN,"user":json.dumps(context(c,p,root),ensure_ascii=False)}
+    phase="story" if p["kind"]=="play" and c.get("story_mode")=="guided" and c.get("story") is None else "write" if "results" in p else "plan"
+    return {"id":p["id"],"phase":phase,"system":{"story":SYS_STORY,"plan":SYS_PLAN,"write":SYS_WRITE}[phase],
+       "user":json.dumps(context(c,p,root),ensure_ascii=False)}
 def begin(root,cid,action,kind="play"):
     c=load(root,cid);action=txt(action);need(kind in ("play","ooc"),"kind")
     p=c["pending"]
@@ -113,9 +145,55 @@ def parse_json(raw):
         raw=re.sub(r"^"+re.escape(fence)+r"(?:json)?\s*","",raw,flags=re.I)
         raw=re.sub(r"\s*"+re.escape(fence)+r"$","",raw)
     return obj(json.loads(raw))
+def line(raw,now):
+    raw=obj(raw);need(set(raw)=={"id","question","stakes","next_move","condition","review_at"},"story_line_fields")
+    key=txt(raw["id"],60);need(re.fullmatch(r"[a-zA-Z0-9_-]+",key),"story_line_id")
+    return {"id":key,"question":txt(raw["question"],800),"stakes":txt(raw["stakes"],800),
+            "next_move":txt(raw["next_move"],1200),"condition":txt(raw["condition"],800),
+            "review_at":integer(raw["review_at"],now,now+525600),"state":"active","history":[]}
+def validate_story(raw,now):
+    raw=obj(raw);need(set(raw)=={"premise","world","actors","threads","opening"},"story_schema")
+    actors=[]
+    for a in arr(raw["actors"],8):
+        a=obj(a);need(set(a)=={"name","goal","means","relationship"},"story_actor_fields")
+        actors.append({k:txt(a[k],100 if k=="name" else 1200) for k in a})
+    need(2<=len(actors) and len({a["name"] for a in actors})==len(actors),"story_actors")
+    threads=[line(t,now) for t in arr(raw["threads"],5)]
+    need(2<=len(threads) and len({t["id"] for t in threads})==len(threads),"story_threads")
+    return {"premise":txt(raw["premise"],2000),"world":txt(raw["world"],8000),"actors":actors,
+            "threads":threads,"opening":txt(raw["opening"],2000)}
+def story(root,cid,nonce,raw):
+    c=load(root,cid);p=c["pending"]
+    need(p and p["id"]==nonce and p["revision"]==c["revision"],"pending_conflict")
+    need(p["kind"]=="play" and c.get("story_mode")=="guided","story_mode")
+    if c.get("story") is not None:return prompt(c,p,root)
+    c["story"]=validate_story(parse_json(raw),c["minutes"]);save(root,c)
+    return prompt(c,p,root)
+def due_lines(c):
+    story=c.get("story")
+    return [t["id"] for t in story["threads"] if t["state"]=="active" and t["review_at"]<=c["minutes"]] if story else []
+def update_story(c,d,old_due):
+    story=c.get("story")
+    if not story:
+        need(not d.get("story_updates") and not d.get("story_add"),"story_uninitialized");return
+    by_id={t["id"]:t for t in story["threads"]};seen=set()
+    for u in arr(d.get("story_updates",[]),20):
+        u=obj(u);need(set(u)=={"id","state","next_move","condition","review_at","reason"},"story_update_fields")
+        key=u["id"];need(key in by_id and key not in seen and by_id[key]["state"]=="active","story_update_id");seen.add(key)
+        t=by_id[key];state=u["state"];need(state in ("active","resolved","abandoned"),"story_state")
+        reason=txt(u["reason"],1200)
+        t["history"].append({"at":c["minutes"],"reason":reason,"previous_next":t["next_move"]})
+        t["state"]=state;t["next_move"]=txt(u["next_move"],1200,state!="active")
+        t["condition"]=txt(u["condition"],800,state!="active")
+        t["review_at"]=integer(u["review_at"],c["minutes"]+(1 if state=="active" else 0),c["minutes"]+525600)
+    need(set(old_due)<=seen,"story_review_required")
+    for raw in arr(d.get("story_add",[]),2):
+        t=line(raw,c["minutes"]);need(t["id"] not in by_id,"story_line_id");by_id[t["id"]]=t;story["threads"].append(t)
+    need(len(story["threads"])<=100,"story_thread_limit")
 def plan(root,cid,nonce,raw):
     c=load(root,cid);p=c["pending"];need(p and p["id"]==nonce and p["revision"]==c["revision"],"pending_conflict")
     if "results" in p:return prompt(c,p,root)
+    need(c.get("story_mode")!="guided" or c.get("story") is not None,"story_required")
     q=parse_json(raw);need(set(q)=={"checks"},"check_schema")
     specs=[];ids=set();h=c["hero"]
     for r in arr(q["checks"],6):
@@ -135,15 +213,18 @@ def plan(root,cid,nonce,raw):
         results.append(spec|{"rolls":rolls,"total":total,"success":total>=spec["target"],"critical":"max" if n==1 and rolls[0]==s else "min" if n==1 and rolls[0]==1 else ""})
     p["results"]=results;save(root,c);return prompt(c,p,root)
 def delta(c,d):
-    d=obj(d);need(set(d)<={"minutes","location","resources","stats","skills","items_add","items_remove","facts","npc","conditions_add","conditions_remove"},"delta_fields")
-    h=c["hero"];c["minutes"]+=integer(d.get("minutes",0),0,10080)
+    d=obj(d);need(set(d)<={"minutes","location","resources","stats","skills","items_add","items_remove","facts","npc","conditions_add","conditions_remove","story_updates","story_add"},"delta_fields")
+    old_due=due_lines(c);h=c["hero"];c["minutes"]+=integer(d.get("minutes",0),0,10080)
     if d.get("location"):c["location"]=txt(d["location"],240)
     for k,x in obj(d.get("resources",{})).items():
         need(k in h["resources"],"unknown_resource");r=h["resources"][k]
         r["value"]=integer(r["value"]+integer(x,-1000000,1000000),0,r["max"])
     for kind in ("stats","skills"):
         for k,x in obj(d.get(kind,{})).items():
-            need(k in h[kind],"unknown_stat_or_skill");h[kind][k]=integer(h[kind][k]+integer(x,-20,20),-100,100)
+            need(k in h[kind],"unknown_stat_or_skill")
+            limits=PRESETS.get(c.get("preset"))
+            lo,hi=(0,limits["stat_max" if kind=="stats" else "skill_max"]) if limits else (-100,100)
+            h[kind][k]=integer(h[kind][k]+integer(x,-20,20),lo,hi)
     for k in stringlist(d.get("items_remove",[])):
         need(k in h["inventory"],"item_missing");h["inventory"].remove(k)
     h["inventory"]+=stringlist(d.get("items_add",[]));need(len(h["inventory"])<=1000,"inventory_limit")
@@ -155,6 +236,7 @@ def delta(c,d):
         if f not in c["facts"]:c["facts"].append(f)
     for k,v in obj(d.get("npc",{})).items():c["npc"][txt(k,100)]=txt(v,1600)
     need(len(c["facts"])<=5000 and len(c["npc"])<=1000,"memory_limit")
+    update_story(c,d,old_due)
 def finish(root,cid,nonce,raw):
     c=load(root,cid)
     if c["turns"] and c["turns"][-1]["id"]==nonce:return public(c)
@@ -173,6 +255,9 @@ def restore(root,data):
     c=clone(c);c["id"]=uuid.uuid4().hex;c["updated"]=time.time()
     need(isinstance(c.get("hero"),dict) and isinstance(c.get("revision"),int),"save_format")
     h=c["hero"];txt(h["name"],100);table(h["stats"]);table(h["skills"]);stringlist(h["inventory"],1000)
+    if c.get("preset") in PRESETS:validate_build(h,c["preset"],False)
+    if c.get("story") is not None:
+        st=obj(c["story"]);need(isinstance(st.get("threads"),list) and isinstance(st.get("actors"),list),"story_schema")
     for i,t in enumerate(c["turns"]):
         need(t["n"]==i+1,"turn_order");txt(t["player"]);txt(t["scene"],20000);need(isinstance(t.get("checks"),list),"check_schema")
     # Validate the complete public shape before writing the imported copy.
@@ -193,6 +278,7 @@ def dispatch(root,op,raw="{}"):
         elif op=="create":r=public(create(root,p))
         elif op=="get":r=public(load(root,cid))
         elif op=="begin":r=begin(root,cid,p["action"],p.get("kind","play"))
+        elif op=="story":r=story(root,cid,p["nonce"],p["raw"])
         elif op=="plan":r=plan(root,cid,p["nonce"],p["raw"])
         elif op=="finish":r=finish(root,cid,p["nonce"],p["raw"])
         elif op=="discard":r=discard(root,cid)
