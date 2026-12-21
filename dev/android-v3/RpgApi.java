@@ -75,7 +75,7 @@ final class RpgApi {
         String host=new URI(normalized).getHost();
         boolean modernOpenAI="api.openai.com".equals(host)&&(model.startsWith("gpt-5")||model.matches("o[134].*"));
         JSONObject body=new JSONObject().put("model",model.trim()).put("messages",messages)
-            .put(modernOpenAI?"max_completion_tokens":"max_tokens",Math.max(256,Math.min(limit,8192))).put("stream",false);
+            .put(modernOpenAI?"max_completion_tokens":"max_tokens",Math.max(256,Math.min(limit,32768))).put("stream",false);
         if(json&&("api.deepseek.com".equals(host)||"api.openai.com".equals(host)))body.put("response_format",new JSONObject().put("type","json_object"));
         // Keep the request minimal for providers with different capabilities.
         // JSON is requested in the instructions; not all endpoints support response_format.
@@ -83,7 +83,7 @@ final class RpgApi {
         JSONArray choices=response.optJSONArray("choices");
         if(choices==null||choices.length()==0)throw new IOException("empty_choices");
         JSONObject choice=choices.getJSONObject(0);
-        if("length".equals(choice.optString("finish_reason")))throw new IOException("truncated_output");
+        if("length".equals(choice.optString("finish_reason")))throw new IOException("truncated_output_"+limit);
         JSONObject msg=choice.optJSONObject("message");if(msg==null)throw new IOException("empty_message");
         Object content=msg.opt("content");String result="";
         if(content instanceof String)result=(String)content;
@@ -105,11 +105,12 @@ final class RpgApi {
         if(m.contains("http_404"))return "404: неверный адрес API или идентификатор модели.";
         if(m.contains("http_402"))return "402: проверь баланс или доступ к выбранной модели.";
         if(m.contains("http_429"))return "429: лимит запросов или исчерпана квота.";
-        if(m.contains("http_400"))return "400: сервер отклонил параметры запроса. Проверь точное имя модели.";
+        if(m.contains("context_length")||m.contains("context_window"))return "Контекст запроса превышает окно модели. Нужна модель с большим контекстом или меньший объём данных.";
+        if(m.contains("http_400"))return "400: сервер отклонил запрос. Проверь идентификатор модели и допустимый предел токенов в настройках ведущего.";
         if(m.matches(".*http_5\\d\\d.*"))return "Сервис ведущего временно недоступен ("+m+").";
         if(m.contains("bad_endpoint"))return "Укажи корректный HTTPS-адрес API без параметров.";
         if(m.contains("no_model"))return "Выбери модель.";
-        if(m.contains("truncated_output"))return "Ответ модели обрезан. Выбери модель с большим лимитом.";
+        if(m.contains("truncated_output"))return "Модель достигла предела ответа. Увеличь бюджет генерации в разделе «Ведущий» (если модель его поддерживает) или заполняй поля небольшими группами. Сохранённые данные не изменены.";
         if(m.contains("empty_content"))return "Сервер ответил, но модель не вернула текст.";
         if(m.contains("empty_models"))return "Список моделей пуст. Введи точное имя модели вручную.";
         return "Операция не выполнена: "+e.getClass().getSimpleName()+(m.matches("[a-z_0-9]{1,60}")?" ("+m+")":"");
