@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.089: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `karin_evening_together`
 - s48.text.088: Мугами Карин (`npc/karin`)
 - s48.text.087: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s48.text.086: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
@@ -40,4 +41,3 @@
 - s48.text.032: Итачи Учиха (`npc/itachi`)
 - s48.text.031: Итачи Учиха (`npc/itachi`)
 - s48.text.030: Итачи Учиха (`npc/itachi`)
-- s48.text.029: Итачи Учиха (`npc/itachi`), план сюжета
