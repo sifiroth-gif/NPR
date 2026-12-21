@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.094: линия `throwing_training`
 - s48.text.093: линия `throwing_training`, бой
 - s48.text.092: вещь `market_kunai_s37_062`, линия `throwing_training`, бой
 - s48.text.091: вещь `market_kunai_s37_062`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`, вещь `inv_footwear`, линия `throwing_training`
@@ -41,4 +42,3 @@
 - s48.text.037: Сэкино Рёхэй (`npc/sekino_ryohei`), план сюжета
 - s48.text.036: Итачи Учиха (`npc/itachi`), Сэкино Рёхэй (`npc/sekino_ryohei`), план сюжета
 - s48.text.035: Итачи Учиха (`npc/itachi`), Ивата (`npc/fuchi_foreman_ivata`), план сюжета
-- s48.text.034: Итачи Учиха (`npc/itachi`), Ивата (`npc/fuchi_foreman_ivata`), Инженер технической службы (`npc/fuchi_engineer`), Сотрудница госпиталя (`npc/fuchi_hospital_sampler`)
