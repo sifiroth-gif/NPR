@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.039: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `inv_senkage_mantle`, вещь `shisui_right_eye_s49`, линия `danzo_visit`
 - s49.text.038: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
 - s49.text.037: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), вещь `inv_communicator`, линия `danzo_visit`
 - s49.text.036: Итачи Учиха (`npc/itachi`), линия `danzo_visit`
@@ -60,4 +61,3 @@
 - s48.text.083: Мугами Юи (`npc/mugami_yui`)
 - s48.text.082: линия `exam_yui_28_09`
 - s48.text.081: линия `exam_yui_28_09`
-- s48.text.080: линия `throwing_training`

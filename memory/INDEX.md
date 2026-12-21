@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s49.text.038`
+# Карта мира NPR · на ходе `s49.text.039`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -465,12 +465,12 @@
 - `exam_yui_28_09` — Экзамен Юи 28 сентября на общих основаниях; продолжает учиться. Одолж… · `threads/exam_yui_28_09`
 - `throwing_training` — 18.09.1305 07:22: утренние занятия завершены, обсуждён успешный опыт … · `threads/throwing_training`
 - `karin_evening_together` — Шики согласился на совместный вечер вдвоём вне дома. Карин сама выбер… · `threads/karin_evening_together`
-- `danzo_visit` — Итачи предупреждён о задержке. Допуск к лечению заболеваний и монитор… · `threads/danzo_visit`
+- `danzo_visit` — Операция завершена 19:13. Структурные цели лечения достигнуты: сердце… · `threads/danzo_visit`
 
 ## Давние линии (44, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (332)
+## Вещи (333)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -773,6 +773,7 @@
 - `shiki_wraps` · `items/shiki_wraps`
 - `shiki_yamato_coin_s19` · `items/shiki_yamato_coin_s19`
 - `shima_food_s16` · `items/shima_food_s16`
+- `shisui_right_eye_s49` · `items/shisui_right_eye_s49`
 - `shrine_hiraishin_coin_s20` · `items/shrine_hiraishin_coin_s20`
 - `shrine_keeper_signal_coin_s22` · `items/shrine_keeper_signal_coin_s22`
 - `shrine_signal_marks_s21` · `items/shrine_signal_marks_s21`
