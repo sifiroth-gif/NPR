@@ -122,9 +122,39 @@ class UltraModels(api.Models):
         return self._invoke("write", prompt, data, api.WRITER, lookup=memory_lookup)
 
     def probe(self):
-        value = self._invoke("probe", "Return exactly NPR_ULTRA_OK through record_probe.",
-                             {"test": "NPR_ULTRA_OK"}, PROBE)
-        api.require(value.get("marker") == "NPR_ULTRA_OK", "Unexpected probe marker")
+        # A plain minimal completion isolates availability from tool support.
+        key = os.getenv("OPENROUTER_API_KEY")
+        if not key:
+            raise api.ProviderUnavailable("probe", "missing OPENROUTER_API_KEY")
+        body = {"model": MODEL, "messages": [{"role": "user", "content": "Reply with exactly NPR_ULTRA_OK"}],
+                "max_tokens": 1024, "provider": {"only": ["nvidia"], "allow_fallbacks": False,
+                                               "max_price": api.ZERO_PRICE}}
+        req = urllib.request.Request(URL, api.dumps(body).encode("utf-8"),
+                    {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+        try:
+            with self.opener.open(req, timeout=90) as reply:
+                response = api.object_response(reply.read(api.MAX_REPLY + 1))
+        except urllib.error.HTTPError as error:
+            try:
+                detail = json.loads(error.read(8192)).get("error", {})
+                # Only expose diagnostic data for this harmless probe.
+                message = str(detail.get("message", ""))
+                metadata = detail.get("metadata") or {}
+                message += " " + str(metadata.get("raw", ""))[:500]
+                message = message.replace(key, "[redacted]")[:650]
+            except (ValueError, TypeError, AttributeError):
+                message = ""
+            raise api.ProviderUnavailable("probe", f"http {error.code}: {message}") from None
+        except (urllib.error.URLError, TimeoutError, OSError):
+            raise api.ProviderUnavailable("probe", "transport timeout or failure") from None
+        actual = response.get("model", "")
+        if actual not in {MODEL, "nvidia/nemotron-3-ultra-550b-a55b-20260604:free"}:
+            raise api.ProviderUnavailable("probe", "unexpected model identity: " + str(actual)[:140])
+        usage = response.get("usage") or {}
+        if usage.get("cost") is not None and Decimal(str(usage["cost"])) != 0:
+            raise api.ProviderUnavailable("probe", "nonzero usage on free route")
+        message = response["choices"][0]["message"].get("content") or ""
+        api.require("NPR_ULTRA_OK" in message, "Unexpected probe marker")
         return {"status": "advice", "roles": ROLES,
                 "advice": {"status": "answered", "model": MODEL, "marker": "NPR_ULTRA_OK"}}
 
