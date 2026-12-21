@@ -39,7 +39,18 @@ final class RpgApi {
                 try(OutputStream o=c.getOutputStream()){o.write(bytes);}
             }else c.setRequestMethod("GET");
             int status=c.getResponseCode();
-            if(status<200||status>=300)throw new IOException("http_"+status);
+            if(status<200||status>=300){
+                // Keep only a machine-readable provider code, never its raw body.
+                String tag="";
+                try(InputStream in=c.getErrorStream()){
+                    if(in!=null){ByteArrayOutputStream o=new ByteArrayOutputStream();byte[] b=new byte[2048];int n;
+                        while((n=in.read(b))!=-1&&o.size()<8192)o.write(b,0,n);
+                        JSONObject err=new JSONObject(new String(o.toByteArray(),StandardCharsets.UTF_8)).optJSONObject("error");
+                        if(err!=null){String v=err.optString("code","");if(v.matches("[a-zA-Z0-9_-]{1,60}"))tag="_"+v;}
+                    }
+                }catch(Exception ignored){}
+                throw new IOException("http_"+status+tag);
+            }
             try(InputStream in=c.getInputStream();ByteArrayOutputStream out=new ByteArrayOutputStream()){
                 byte[] buffer=new byte[16384];int n;
                 while((n=in.read(buffer))!=-1){if(out.size()+n>CAP)throw new IOException("response_too_large");out.write(buffer,0,n);}
@@ -60,11 +71,15 @@ final class RpgApi {
         if(model.trim().isEmpty())throw new IOException("no_model");
         JSONArray messages=new JSONArray().put(new JSONObject().put("role","system").put("content",system))
             .put(new JSONObject().put("role","user").put("content",user));
+        String normalized=base(endpoint);
+        String host=new URI(normalized).getHost();
+        boolean modernOpenAI="api.openai.com".equals(host)&&(model.startsWith("gpt-5")||model.matches("o[134].*"));
         JSONObject body=new JSONObject().put("model",model.trim()).put("messages",messages)
-            .put("max_tokens",Math.max(256,Math.min(limit,8192))).put("stream",false);
+            .put(modernOpenAI?"max_completion_tokens":"max_tokens",Math.max(256,Math.min(limit,8192))).put("stream",false);
+        if(json&&("api.deepseek.com".equals(host)||"api.openai.com".equals(host)))body.put("response_format",new JSONObject().put("type","json_object"));
         // Keep the request minimal for providers with different capabilities.
         // JSON is requested in the instructions; not all endpoints support response_format.
-        JSONObject response=request(base(endpoint)+"/chat/completions",key,body);
+        JSONObject response=request(normalized+"/chat/completions",key,body);
         JSONArray choices=response.optJSONArray("choices");
         if(choices==null||choices.length()==0)throw new IOException("empty_choices");
         JSONObject choice=choices.getJSONObject(0);
