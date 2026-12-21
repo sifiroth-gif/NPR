@@ -10,9 +10,9 @@
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 63 ход(ов), s01–s46
 - Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 61 ход(ов), s08–s26
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 58 ход(ов), s09–s44
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 57 ход(ов), s46–s49
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 57 ход(ов), s15–s19
-- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 56 ход(ов), s46–s49
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
 - Кумогакуре, госпиталь · `places/kumogakure-gospital` · 52 ход(ов), s26–s28
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
