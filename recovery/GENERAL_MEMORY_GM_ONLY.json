@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.020",
+  "cursor": "s49.text.021",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.020",
+          "seen": "s49.text.021",
           "state": "Дополнительный анамнез со слов Данзо: ежедневно гуляет во дворе, прежние упражнения сократил за последние два года, с зимы уменьшил длительность прогулок; при ходьбе иногда одышка, вынужден останавливаться. Локальная боль в правом плечевом поясе и болезненные "
         },
         {
@@ -1699,8 +1699,7 @@
       ],
       "sources": [
         "recovery/cast/danzo.json",
-        "recovery/HOT.json",
-        "s49.text.020"
+        "recovery/HOT.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -4417,7 +4416,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4425,13 +4424,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:23:00",
-          "excerpt": "зрительным обследованием было невозможно. Данзо заметил перемену в выражении его лица. — Вы меня обследуете? Накамура приподнял голову. — Шимура-сан, если вы желаете получить медицинскую консультацию, я могу узнать у врача, как это лучше организовать. — Одну м",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.018"
         },
         {
           "at": "0028-09-18T11:26:00",
@@ -4446,6 +4438,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.020"
+        },
+        {
+          "at": "0028-09-18T11:31:00",
+          "excerpt": "сить врача, — ***терпеливо повторил Данзо.*** — Вам, очевидно, будет интереснее обсуждать всё это с ним. Накамура, возвращаясь на своё место, улыбнулся. — Я успел записать только про сердце, Шимура-сан. Дальше господин Сэнкагэ превзошёл мои возможности. Шики с",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.021"
         }
       ],
       "projections": [
@@ -10961,14 +10960,13 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура",
-        "nakamura_fire_prison"
+        "Накамура"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 41,
+      "mention_count": 42,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -10976,13 +10974,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:23:00",
-          "excerpt": "зрительным обследованием было невозможно. Данзо заметил перемену в выражении его лица. — Вы меня обследуете? Накамура приподнял голову. — Шимура-сан, если вы желаете получить медицинскую консультацию, я могу узнать у врача, как это лучше организовать. — Одну м",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.018"
         },
         {
           "at": "0028-09-18T11:26:00",
@@ -10997,12 +10988,19 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.020"
+        },
+        {
+          "at": "0028-09-18T11:31:00",
+          "excerpt": "сить врача, — ***терпеливо повторил Данзо.*** — Вам, очевидно, будет интереснее обсуждать всё это с ним. Накамура, возвращаясь на своё место, улыбнулся. — Я успел записать только про сердце, Шимура-сан. Дальше господин Сэнкагэ превзошёл мои возможности. Шики с",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.021"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.020",
+          "seen": "s49.text.021",
           "state": "У двери комнаты для свиданий, передал через дежурного просьбу пригласить врача из медицинской части."
         },
         {
@@ -11012,8 +11010,7 @@
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
-        "recovery/HOT.json",
-        "s49.text.020"
+        "recovery/HOT.json"
       ]
     },
     "nao": {
@@ -19938,7 +19935,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.020",
+        "s49.text.021",
         "s49.text.005",
         "s49.text.006",
         "s49.text.007",
@@ -19953,7 +19950,8 @@
         "s49.text.016",
         "s49.text.017",
         "s49.text.018",
-        "s49.text.019"
+        "s49.text.019",
+        "s49.text.020"
       ]
     },
     "place:4f0ad7ebe456b364": {
@@ -40736,7 +40734,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.020",
+          "seen": "s49.text.021",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43130,11 +43128,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики согласился лично лечить Данзо, изложил гипотезы и варианты дополнительной диагностики. Данзо попросил пригласить врача учреждения; просьба передана, врач ещё не прибыл. Лечение не начато. Обещания передать слова Тобираме и прислать фотографию остаются."
+          "state": "Шики согласился лечить Данзо. Врач вызван, пока не прибыл. Данзо вспомнил помощь после боя в Стране Железа. Обещания передать слова Тобираме и прислать фотографию остаются."
         }
       ],
       "sources": [
-        "s49.text.020"
+        "s49.text.021"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -45010,5 +45008,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4764
+  "source_turns_indexed": 4765
 }
