@@ -1,4 +1,4 @@
-name: NPR RPG v2 compilation repair
+name: NPR RPG v2 dependency recovery and build
 on:
   push:
     branches: [experiment/deepseek-android-20261221]
@@ -10,68 +10,7 @@ concurrency:
   group: deepseek-android-task-20261221
   cancel-in-progress: false
 jobs:
-  develop:
-    if: github.ref == 'refs/heads/experiment/deepseek-android-20261221'
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          path: npr
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          repository: sifiroth-gif/NPR-GM
-          ref: dc34cdcfd67964fe0bb2655341aa6901bd168f47
-          path: gm
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - uses: actions/download-artifact@v4
-        with:
-          name: DeepSeek-RPG-v2-source-and-report
-          path: previous
-          run-id: 50754189114
-          github-token: ${{ github.token }}
-      - uses: actions/download-artifact@v4
-        with:
-          name: DeepSeek-RPG-v2-build-log
-          path: previous
-          run-id: 50754189114
-          github-token: ${{ github.token }}
-      - name: Restore previous implementation without executing it
-        run: |
-          git -C gm apply --check "$GITHUB_WORKSPACE/previous/android-client.patch"
-          git -C gm apply "$GITHUB_WORKSPACE/previous/android-client.patch"
-      - name: Repair confirmed missing IOException import and retain existing patch
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-          p=Path("gm/android-client/src/org/nprgm/client/Rules.java")
-          source=p.read_text()
-          if not re.search(r"(?m)^import java\.io\.(?:IOException|\*);",source):
-              source,n=re.subn(r"(?m)^(package [\w.]+;)$",r"\1\n\nimport java.io.IOException;",source,count=1)
-              assert n==1, "Missing package anchor"
-              p.write_text(source)
-          assert "import java.io.IOException;" in source or "import java.io.*;" in source
-          PY
-          mkdir -p output
-          cp previous/DEEPSEEK_REPORT.json output/
-          git -C gm add -- android-client
-          git -C gm diff --cached --binary > output/android-client.patch
-          test -s output/android-client.patch
-          printf '%s\n' 'Applied exact v2 candidate; added missing java.io.IOException import. No model regeneration.' > output/REPAIR.txt
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: NPR-RPG-v2-repaired-source
-          path: output/
-          if-no-files-found: warn
-          retention-days: 7
   build:
-    needs: develop
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -84,6 +23,8 @@ jobs:
         with:
           name: NPR-RPG-v2-repaired-source
           path: output
+          run-id: 50755020963
+          github-token: ${{ github.token }}
       - name: Apply generated source patch
         run: |
           git apply --check output/android-client.patch
@@ -108,6 +49,25 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Resolve pinned Gradle dependencies before native compilation
+        run: |
+          set -euo pipefail
+          cd android-client
+          mkdir -p ../output
+          # Chaquopy's pinned plugin is in Maven Central. Retry only
+          # configuration/dependency resolution, not source compilation.
+          for attempt in 1 2 3; do
+            if gradle --no-daemon --refresh-dependencies help 2>&1 | tee ../output/GRADLE-RESOLVE.log; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            sleep 10
+          done
+      - name: Check Java compilation before native build
+        run: |
+          set -o pipefail
+          cd android-client
+          gradle --no-daemon compileReleaseJavaWithJavac 2>&1 | tee ../output/JAVA-COMPILE.log
       - name: Existing tests and native Android build
         run: |
           set -o pipefail
@@ -115,8 +75,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: NPR-RPG-v2-repaired-build-log
-          path: output/BUILD.log
+          name: NPR-RPG-v2-recovery-build-log
+          path: output/*.log
           if-no-files-found: warn
           retention-days: 7
       - uses: actions/upload-artifact@v4
