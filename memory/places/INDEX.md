@@ -40,8 +40,8 @@
 - Страна Молнии, Черепаший остров · `places/strana-molnii-cherepashiy-ostrov` · 25 ход(ов), s25–s26
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
 - Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 24 ход(ов), s27–s28
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 24 ход(ов), s49–s49
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 23 ход(ов), s05–s39
-- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 23 ход(ов), s49–s49
 - Конохагакуре, подземный изолятор · `places/konokhagakure-podzemnyy-izolyator` · 22 ход(ов), s16–s18
 - Страна Рек, святилище Отца змей · `places/strana-rek-svyatilishche-ottsa-zmey` · 22 ход(ов), s20–s29
 - Страна Рек, верховья Сирана · `places/strana-rek-verkhovya-sirana` · 22 ход(ов), s09–s10
