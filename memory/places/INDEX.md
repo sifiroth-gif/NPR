@@ -144,6 +144,7 @@
 - Мьёбоку, сад у дома Фукасаку и Симы · `places/meboku-sad-u-doma-fukasaku-i-simy` · 7 ход(ов), s16–s16
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
 - Рьючидо, логово Манды · `places/ryuchido-logovo-mandy` · 7 ход(ов), s29–s41
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 7 ход(ов), s49–s49
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
 - Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 7 ход(ов), s28–s28
 - Страна Земли, старый обогатительный корпус · `places/strana-zemli-staryy-obogatitelnyy-korpus` · 7 ход(ов), s44–s44
@@ -190,7 +191,6 @@
 - Страна Огня, Конохагакуре · `places/strana-ognya-konokhagakure` · 5 ход(ов), s23–s23
 - Страна Огня, мастерская «Хокурё» · `places/strana-ognya-masterskaya-khokure` · 5 ход(ов), s40–s40
 - Страна Огня, северная дорога у старой лесопилки · `places/strana-ognya-severnaya-doroga-u-staroy-lesopilki` · 5 ход(ов), s41–s41
-- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 5 ход(ов), s49–s49
 - Страна Рек, берег реки вдали от дома Мугами · `places/strana-rek-bereg-reki-vdali-ot-doma-mugami` · 5 ход(ов), s41–s41
 - Страна Рек, подземное убежище Орочимару · `places/strana-rek-podzemnoe-ubezhishche-orochimaru` · 5 ход(ов), s23–s23
 - Страна Рек, тропа вдоль реки возле дома братьев Учиха · `places/strana-rek-tropa-vdol-reki-vozle-doma-bratev-uchikha` · 5 ход(ов), s24–s24

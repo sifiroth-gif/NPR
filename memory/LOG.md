@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.010: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
+- s49.text.009: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.008: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.007: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.006: Данзо Шимура (`npc/danzo`), вещь `fuchikage_hat`, линия `danzo_visit`
@@ -41,5 +43,3 @@
 - s48.text.054: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s48.text.053: Тобирама Сенджу (`npc/tobirama`)
 - s48.text.052: Тобирама Сенджу (`npc/tobirama`)
-- s48.text.051: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
-- s48.text.050: Наруто Узумаки (`npc/naruto`)
