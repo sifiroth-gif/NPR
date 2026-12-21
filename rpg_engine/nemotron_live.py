@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import urllib.request
+import urllib.error
 from decimal import Decimal
 from time import monotonic
 
@@ -47,8 +48,8 @@ class UltraModels(api.Models):
                 "model": MODEL, "messages": messages, "stream": False,
                 "provider": {"only": ["nvidia"], "allow_fallbacks": False,
                              "max_price": api.ZERO_PRICE, "require_parameters": True},
-                "reasoning": {"exclude": True, "max_tokens": 4096 if stage != "probe" else 128},
-                "max_tokens": 18000 if stage != "probe" else 512,
+                "reasoning": {"exclude": True, "max_tokens": 4096} if stage != "probe" else {"exclude": True, "enabled": False},
+                "max_tokens": 18000 if stage != "probe" else 3200,
                 "tools": [{"type": "function", "function": {"name": name,
                            "description": desc, "parameters": schema}}
                           for name, desc, schema, _ in options],
@@ -58,7 +59,23 @@ class UltraModels(api.Models):
             req = urllib.request.Request(URL, api.dumps(body).encode("utf-8"),
                        {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
             tick = monotonic()
-            response = self._send(req, "keeper")
+            if stage == "probe":
+                # The probe contains only a harmless marker; surface a bounded
+                # provider diagnostic without ever logging keys or game data.
+                try:
+                    with self.opener.open(req, timeout=60) as reply:
+                        response = api.object_response(reply.read(api.MAX_REPLY + 1))
+                except urllib.error.HTTPError as error:
+                    try:
+                        detail = json.loads(error.read(4096)).get("error", {})
+                        message = str(detail.get("message", "")).replace(key, "[redacted]")[:280]
+                    except (ValueError, TypeError, AttributeError):
+                        message = ""
+                    raise api.ProviderUnavailable(stage, f"http {error.code}: {message}") from None
+                except (urllib.error.URLError, TimeoutError, OSError):
+                    raise api.ProviderUnavailable(stage, "transport timeout or failure") from None
+            else:
+                response = self._send(req, "keeper")
             if response.get("model") not in {MODEL, "nvidia/nemotron-3-ultra-550b-a55b-20260604:free"}:
                 raise api.ProviderUnavailable(stage, "unexpected model identity")
             usage = response.get("usage") or {}
