@@ -244,8 +244,8 @@ public final class RpgActivity extends Activity {
             r.addView(b,new LinearLayout.LayoutParams(dp(44),dp(48)));
             Button plus=new Button(this);plus.setText("+");plus.setMinWidth(0);plus.setPadding(0,0,0,0);r.addView(plus,new LinearLayout.LayoutParams(dp(40),dp(48)));
             minus.setOnClickListener(v->{if(amount(b)>0)b.setText(""+(amount(b)-1));budgets();});
-            plus.setOnClickListener(v->{int max=list==statRows?statMax():skillMax(),budget=list==statRows?statLimit():skillLimit();
-                if(amount(b)>=max||spent(list)>=budget){note("Больше очков для этой характеристики или набора нет.",true);return;}
+            plus.setOnClickListener(v->{int cap=list==statRows?statMax():skillMax(),budget=list==statRows?statLimit():skillLimit();
+                if(amount(b)>=cap||spent(list)>=budget){note("Больше очков для этой характеристики или набора нет.",true);return;}
                 b.setText(""+(amount(b)+1));budgets();});
         }else{boundedNumber(b,this::resourceMax);r.addView(b,new LinearLayout.LayoutParams(0,dp(48),1.4f));}
         EditText m=null;
