@@ -52,37 +52,54 @@ def table(x,lo=-100,hi=100):
     return {txt(k,60):integer(v,lo,hi) for k,v in x.items()}
 def stringlist(x,maxcount=100):
     return [txt(v,240) for v in arr(x,maxcount)]
+# Creation limits are also sent to the wizard, not inferred from model output.
+CREATION_TEXT={"title":100,"genre":120,"world":16000,"rules":12000,"initial":8000,"location":240,"name":100,"bio":10000}
+WORLD_KEYS=("era","places","society","magic","tension","tone")
+HERO_KEYS=("age","origin","occupation","appearance","personality","motivation","relationships","abilities")
+def creation_text(value,field,limit,empty=True):
+    try:return txt(value,limit,empty)
+    except ValueError:fail("creation_text:"+field+":"+str(limit))
 def validate_build(hero,preset,initial=True):
+    need(preset in PRESETS,"unknown_preset")
     limits=PRESETS[preset]
-    stats=table(hero.get("stats",{}),0,limits["stat_max"])
-    skills=table(hero.get("skills",{}),0,limits["skill_max"])
+    try:stats=table(hero.get("stats",{}),0,limits["stat_max"])
+    except (ValueError,TypeError):fail("creation_stats:"+str(limits["stat_max"]))
+    try:skills=table(hero.get("skills",{}),0,limits["skill_max"])
+    except (ValueError,TypeError):fail("creation_skills:"+str(limits["skill_max"]))
     need(1<=len(stats)<=12 and len(skills)<=24,"build_count")
     if initial:
         need(sum(stats.values())<=limits["stat_budget"],"stat_budget")
         need(sum(skills.values())<=limits["skill_budget"],"skill_budget")
-    need(len(hero.get("resources",{}))<=12,"resource_limit")
-    for v in obj(hero.get("resources",{})).values():
-        v=obj(v);m=integer(v["max"],1,limits["resource_max"]);integer(v["value"],0,m)
+    need(len(obj(hero.get("resources",{})))<=12,"resource_limit")
+    for k,v in obj(hero.get("resources",{})).items():
+        try:
+            txt(k,60);v=obj(v);m=integer(v["max"],1,limits["resource_max"]);integer(v["value"],0,m)
+        except (ValueError,TypeError,KeyError):fail("creation_resources:"+str(limits["resource_max"]))
     return stats,skills
-def create(root,p):
-    hero=obj(p["hero"]);resources={}
-    preset=p.get("preset","novice");need(preset in PRESETS,"unknown_preset")
-    stats,skills=validate_build(hero,preset)
+def build_campaign(p):
+    p=obj(p);hero=obj(p["hero"]);resources={}
+    preset=p.get("preset","novice");stats,skills=validate_build(hero,preset)
     story_mode=p.get("story_mode","guided");need(story_mode in ("guided","reactive"),"story_mode")
     for k,v in obj(hero.get("resources",{})).items():
-        v=obj(v);m=integer(v["max"],1,1000000);resources[txt(k,60)]={"value":integer(v["value"],0,m),"max":m}
-    need(len(resources)<=40,"resource_limit")
-    c={"schema":3,"id":uuid.uuid4().hex,"title":txt(p["title"],100),"genre":txt(p.get("genre",""),120,True),
-      "world":txt(p.get("world",""),16000,True),"rules":txt(p.get("rules",""),12000,True),
-      "initial":txt(p.get("initial",""),8000,True),"location":txt(p.get("location",""),240,True),
-      "hero":{"name":txt(hero["name"],100),"bio":txt(hero.get("bio",""),10000,True),"stats":stats,
-              "skills":skills,"resources":resources,"inventory":stringlist(hero.get("inventory",[])),
-              "conditions":[]},
-      "minutes":0,"facts":[],"npc":{},"turns":[],"pending":None,"revision":0,"updated":time.time(),
-      "preset":preset,"story_mode":story_mode,"story":None,
-      "world_details":{k:txt(p.get("world_details",{}).get(k,""),3000,True) for k in ("era","places","society","magic","tension","tone")},
-      "hero_details":{k:txt(hero.get("details",{}).get(k,""),2000,True) for k in ("age","origin","occupation","appearance","personality","motivation","relationships","abilities")}}
-    save(root,c);return c
+        resources[txt(k,60)]={"value":v["value"],"max":v["max"]}
+    try:inventory=stringlist(hero.get("inventory",[]))
+    except (ValueError,TypeError):fail("creation_inventory")
+    wd=obj(p.get("world_details",{}));hd=obj(hero.get("details",{}))
+    c={"schema":3,"id":uuid.uuid4().hex,
+       **{k:creation_text(p.get(k,""),k,CREATION_TEXT[k],k!="title") for k in ("title","genre","world","rules","initial","location")},
+       "hero":{"name":creation_text(hero.get("name",""),"name",CREATION_TEXT["name"],False),
+               "bio":creation_text(hero.get("bio",""),"bio",CREATION_TEXT["bio"]),
+               "stats":stats,"skills":skills,"resources":resources,"inventory":inventory,"conditions":[]},
+       "minutes":0,"facts":[],"npc":{},"turns":[],"pending":None,"revision":0,"updated":time.time(),
+       "preset":preset,"story_mode":story_mode,"story":None,
+       "world_details":{k:creation_text(wd.get(k,""),"world_"+k,3000) for k in WORLD_KEYS},
+       "hero_details":{k:creation_text(hd.get(k,""),"hero_"+k,2000) for k in HERO_KEYS}}
+    return c
+def create(root,p):
+    c=build_campaign(p)
+    # Prepare the public view before committing so a serialization error cannot
+    # create a campaign that the UI reports as failed.
+    public(c);save(root,c);return c
 def public(c):
     v=clone(c);p=v.pop("pending",None);story=v.pop("story",None);v["story_ready"]=bool(story);v["story_mode"]=c.get("story_mode","reactive")
     v["pending_action"]=p["action"] if p else "";v["pending_kind"]=p["kind"] if p else "play"
@@ -276,6 +293,7 @@ def dispatch(root,op,raw="{}"):
         p=json.loads(raw);cid=p.get("id")
         if op=="list":r=listing(root)
         elif op=="create":r=public(create(root,p))
+        elif op=="validate_create":build_campaign(p);r={"valid":True}
         elif op=="get":r=public(load(root,cid))
         elif op=="begin":r=begin(root,cid,p["action"],p.get("kind","play"))
         elif op=="story":r=story(root,cid,p["nonce"],p["raw"])
@@ -293,3 +311,19 @@ def dispatch(root,op,raw="{}"):
         elif op=="install_memory":r=rpg_memory.install(root)
         else:fail("operation_unknown")
         return json.dumps(r,ensure_ascii=False)
+
+def dispatch_safe(root,op,raw="{}"):
+    """Android bridge: stable diagnostic codes, never raw save content or keys."""
+    try:
+        return json.dumps({"ok":True,"value":json.loads(dispatch(root,op,raw))},ensure_ascii=False)
+    except ValueError as exc:
+        code=str(exc)
+        if isinstance(exc,json.JSONDecodeError):code="invalid_json"
+        elif not re.fullmatch(r"[a-z0-9_]+(?::[a-z0-9_]+){0,3}",code):code="validation_error"
+    except OSError as exc:
+        code="storage_error:"+str(exc.errno if isinstance(exc.errno,int) and exc.errno>=0 else 0)
+    except (TypeError,KeyError,AttributeError,IndexError):
+        code="engine_data_shape"
+    except Exception as exc:
+        code="engine_internal:"+type(exc).__name__
+    return json.dumps({"ok":False,"code":code},ensure_ascii=False)
