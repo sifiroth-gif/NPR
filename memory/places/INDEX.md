@@ -383,6 +383,7 @@
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 1 ход(ов), s46–s46
+- Футигакурэ, тренировочная площадка · `places/futigakure-trenirovochnaya-ploshchadka` · 1 ход(ов), s48–s48
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47

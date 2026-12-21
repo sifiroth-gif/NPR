@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.091: вещь `market_kunai_s37_062`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`, вещь `inv_footwear`, линия `throwing_training`
 - s48.text.090: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
 - s48.text.089: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `karin_evening_together`
 - s48.text.088: Мугами Карин (`npc/karin`)
@@ -40,4 +41,3 @@
 - s48.text.035: Итачи Учиха (`npc/itachi`), Ивата (`npc/fuchi_foreman_ivata`), план сюжета
 - s48.text.034: Итачи Учиха (`npc/itachi`), Ивата (`npc/fuchi_foreman_ivata`), Инженер технической службы (`npc/fuchi_engineer`), Сотрудница госпиталя (`npc/fuchi_hospital_sampler`)
 - s48.text.032: Итачи Учиха (`npc/itachi`)
-- s48.text.031: Итачи Учиха (`npc/itachi`)

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.090",
+  "cursor": "s48.text.091",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2998,11 +2998,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s46.text.027"
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s46.text.027"
+        "s48.text.091"
       ]
     },
     "fuchikage_hat": {
@@ -5390,11 +5390,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s48.text.091"
       ]
     },
     "inv_inner_clothes": {
@@ -5456,11 +5456,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.026",
-          "turn": "s48.text.009"
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s48.text.009"
+        "s48.text.091"
       ]
     },
     "inv_senkage_mantle": {
@@ -5493,11 +5493,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s48.text.009"
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s48.text.009"
+        "s48.text.091"
       ]
     },
     "inv_strap": {
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 591,
+      "mention_count": 592,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-17T19:51:00",
-          "excerpt": "днял чашку. Над её краем виднелись его красные глаза; возле наружных уголков собрались мелкие морщинки. Итачи опустил голову. Некоторое время он с необыкновенным вниманием рассматривал чаинки на дне своей чашки. — Приходите, Тобирама-сан. Заодно покажу вам пло",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.078"
         },
         {
           "at": "0028-09-17T19:52:00",
@@ -5750,18 +5743,29 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.080"
+        },
+        {
+          "at": "0028-09-18T06:30:00",
+          "excerpt": "лощадка, Шики уже испытывал то особенное нетерпение, которое возникает перед хорошей физической работой. Итачи пришёл раньше. На одном из деревянных столбов, предназначенных для метания, он закреплял круглую мишень. Тобирама, стоявший неподалёку, нагнулся и по",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.091"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.079",
+          "seen": "s48.text.091",
+          "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
+        },
+        {
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -6607,19 +6611,10 @@
           "state": "После душа легла рядом с мужем, утомлена, готовится спать.",
           "voice": "Живая конкретная речь, быстрые реакции, иногда колкость и самоирония; с друзьями разговорнее, с пациентами собраннее, с Сэйной уважительнее, с Шики свободнее. Нежность естественна, не обязательна; ругань и спор только по реальному поводу. Не повторять «любимый",
           "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
-        },
-        {
-          "fears": "Принуждение и ценность исключительно как источник исцеления; утрата близких, беспомощность, отвержение; не сводить любое раздражение к травме.",
-          "role": "Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся клинике во время отсутствия мужа.",
-          "stance": "Любовь и доверие к Шики совместимы с автономией, собственным мнением и принятием помощи; может спокойно соглашаться. Привязанность к Саске исторична, не автоматическая ревность и не текущий любовный треугольник без нового события.",
-          "state": "После душа легла рядом с мужем, утомлена, готовится спать.",
-          "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "recovery/HOT.json",
-        "s48.text.090"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -9276,7 +9271,7 @@
       "id": "market_kunai_s37_062",
       "kind": "item",
       "label": "Кунаи",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0001-07-01T15:29:00",
@@ -9284,13 +9279,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.019"
-        },
-        {
-          "at": "0028-04-16T15:31:00",
-          "excerpt": "знаешь, всё совсем другое. Мне и там хочется остаться. На площадке Боруто уже собирал разбросанные тренировочные кунаи. Мицуки помогал ему искать один из них в высокой траве возле деревьев. Юи посмотрела на отца. — Я хотела спросить: тебе было трудно впервые р",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.073"
         },
         {
           "at": "0028-09-13T17:02:30",
@@ -9305,16 +9293,24 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.079"
+        },
+        {
+          "at": "0028-09-18T06:30:00",
+          "excerpt": "есту и, наткнувшись на край подушки, снова затихла. Умывшись и одевшись, Шики взял из домашнего запаса кунаи для тренировки. Мантия осталась дома. На улице было свежо. Ночной холод ещё держался у земли, и вдоль реки над водой лежали клочья тумана. С каждым шаг",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.091"
         }
       ],
       "projections": [
         {
           "holder": "shiki",
-          "since": "s37.text.062"
+          "since": "s37.text.062",
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s37.text.062"
+        "s48.text.091"
       ]
     },
     "market_pouches_s37_062": {
@@ -9434,7 +9430,7 @@
       "id": "market_shuriken_s37_062",
       "kind": "item",
       "label": "Сюрикены",
-      "mention_count": 17,
+      "mention_count": 18,
       "mentions": [
         {
           "at": "0001-07-07T07:22:00",
@@ -9442,13 +9438,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.096"
-        },
-        {
-          "at": "0028-08-20T09:42:00",
-          "excerpt": "движений плавучий помост. — Знаете, Мугами-сан, — *продолжил Боруто,* — когда мы с Сарадой учились метать сюрикены, она могла целый час бросать в одну и ту же мишень. А я минут через десять начинал думать, как попасть в неё из-за дерева. Или как сбить одним сю",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.031"
         },
         {
           "at": "0028-09-17T19:49:00",
@@ -9463,6 +9452,13 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.079"
+        },
+        {
+          "at": "0028-09-18T06:30:00",
+          "excerpt": "выпрямился. — Доброе утро. ***Он отряхнул ладони и отошёл в сторону, освобождая линию броска.*** — Я принёс сюрикены, как обещал. Начнём с того, что ты уже умеешь. Мне интересно посмотреть, как ты сейчас меняешь траекторию куная. В принесённом свёртке тихо звя",
+          "source": "archive/session-048-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s48.text.091"
         }
       ],
       "projections": [
@@ -10824,8 +10820,7 @@
     "mugami_yui": {
       "aliases": [
         "mugami yui",
-        "Мугами Юи",
-        "mugami_yui"
+        "Мугами Юи"
       ],
       "facts": [],
       "id": "mugami_yui",
@@ -10873,8 +10868,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/mugami_yui.json",
-        "s48.text.090"
+        "recovery/cast/mugami_yui.json"
       ]
     },
     "naemnik_u_shakhty": {
@@ -22051,6 +22045,24 @@
         "s04.text.053"
       ]
     },
+    "place:6353018b5f35cc44": {
+      "aliases": [
+        "place:6353018b5f35cc44",
+        "Футигакурэ, тренировочная площадка",
+        "Футигакурэ",
+        "тренировочная площадка"
+      ],
+      "facts": [],
+      "id": "place:6353018b5f35cc44",
+      "kind": "place",
+      "label": "Футигакурэ, тренировочная площадка",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s48.text.091"
+      ]
+    },
     "place:63870fb6be4cae32": {
       "aliases": [
         "place:63870fb6be4cae32",
@@ -28011,8 +28023,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s48.text.090",
-        "s44.text.007"
+        "s44.text.007",
+        "s48.text.090"
       ]
     },
     "place:9f2f94c0248cfe8f": {
@@ -40566,7 +40578,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.090",
+          "seen": "s48.text.091",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40700,11 +40712,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s43.text.026"
+          "since": "s43.text.026",
+          "turn": "s48.text.091"
         }
       ],
       "sources": [
-        "s43.text.026"
+        "s48.text.091"
       ]
     },
     "shiki_hiraishin_earth_mill_door": {
@@ -42993,11 +43006,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Итачи будет на тренировочной площадке 18.09.1305 к 06:30; тренировка с Шики по изменению траектории кунаев в полёте согласована утром до работы. Тобирама приглашён посетить площадку."
+          "state": "18.09 к 06:30 Шики, Итачи и Тобирама собрались на тренировочной площадке. Итачи подготовил мишень, Шики принёс кунаи. Предстоит первая демонстрация текущего навыка."
         }
       ],
       "sources": [
-        "s48.text.080"
+        "s48.text.091"
       ]
     },
     "tika": {
@@ -43187,14 +43200,19 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.080",
+          "seen": "s48.text.091",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json"
       ]
     },
     "torgovka": {
@@ -44481,7 +44499,7 @@
     },
     {
       "from": "market_kunai_s37_062",
-      "source": "s37.text.062",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44586,7 +44604,7 @@
     },
     {
       "from": "fuchikage_haori",
-      "source": "s46.text.027",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44600,7 +44618,7 @@
     },
     {
       "from": "shiki_fuchigakure_protector",
-      "source": "s43.text.026",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44726,21 +44744,21 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s48.text.009",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_footwear",
-      "source": "s47.text.032",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_protector",
-      "source": "s48.text.009",
+      "source": "s48.text.091",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44803,5 +44821,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4733
+  "source_turns_indexed": 4734
 }
