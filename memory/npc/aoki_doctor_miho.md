@@ -1,6 +1,6 @@
 # Накамура Михо · `aoki_doctor_miho`
 
-псевдонимы: exam_commission_secretary_nakamura, Накамура, Михо
+псевдонимы: exam_commission_secretary_nakamura, Михо
 вид: npc · впервые: s44.text.077 · последний раз: s44.text.081 · вне сцены
 
 ## Постоянное

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.004",
+  "cursor": "s49.text.005",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,12 +1690,17 @@
       ],
       "projections": [
         {
-          "seen": "s40.text.033",
-          "state": "12-летний срок Железа завершён в конце 1299, передан Стране Огня в 1300 для исполнения пожизненного приговора 1289. Помилования не было. По сведениям Шизунэ, в 1304 обследован по просьбе тюремного врача, жив на тот момент, возрастные изменения; точное состояни"
+          "seen": "s49.text.005",
+          "state": "В комнате для свиданий, сидит, дрожание левой кисти и ослабленная неравномерная циркуляция чакры наблюдаемы Шики."
+        },
+        {
+          "state": "В комнате для свиданий, сидит, дрожание левой кисти и ослабленная неравномерная циркуляция чакры наблюдаемы Шики."
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "recovery/HOT.json",
+        "s49.text.005"
       ]
     },
     "dark_young_guide_s23": {
@@ -4412,7 +4417,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4420,13 +4425,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-14T06:38:00",
-          "excerpt": "У меня для этого даже слов подходящих нет. Из коридора вышла Сати, держа в руках телефонную записку. — Накамура-сан, заведующий спрашивает, когда сможет забрать больных. Михо резко обернулась. — Когда я разрешу. Передай ему именно так. Сестра хотела что-то доб",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.081"
         },
         {
           "at": "0028-09-18T08:24:00",
@@ -4441,6 +4439,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.004"
+        },
+        {
+          "at": "0028-09-18T11:00:00",
+          "excerpt": "ужащая закончила опись, и Шики поправил мантию на освободившихся плечах, убрал удостоверение в карман. Накамура повёл его дальше. В коридорах стояла прохлада. Из одного помещения доносилось монотонное гудение вентиляции, из другого — голоса людей, занятых убор",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.005"
         }
       ],
       "projections": [
@@ -5294,11 +5299,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "inv_cases": {
@@ -5316,11 +5321,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "inv_coat": {
@@ -5368,11 +5373,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.032",
-          "turn": "s49.text.004"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.004"
+        "s49.text.005"
       ]
     },
     "inv_footwear": {
@@ -5434,11 +5439,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "inv_protector": {
@@ -5515,11 +5520,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "inv_sumi": {
@@ -5537,11 +5542,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "iron_north_watch_commander_s25": {
@@ -10956,13 +10961,14 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура"
+        "Накамура",
+        "nakamura_fire_prison"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -10970,13 +10976,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-14T06:38:00",
-          "excerpt": "У меня для этого даже слов подходящих нет. Из коридора вышла Сати, держа в руках телефонную записку. — Накамура-сан, заведующий спрашивает, когда сможет забрать больных. Михо резко обернулась. — Когда я разрешу. Передай ему именно так. Сестра хотела что-то доб",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.081"
         },
         {
           "at": "0028-09-18T08:24:00",
@@ -10991,23 +10990,30 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.004"
+        },
+        {
+          "at": "0028-09-18T11:00:00",
+          "excerpt": "ужащая закончила опись, и Шики поправил мантию на освободившихся плечах, убрал удостоверение в карман. Накамура повёл его дальше. В коридорах стояла прохлада. Из одного помещения доносилось монотонное гудение вентиляции, из другого — голоса людей, занятых убор",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.005"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.004",
-          "state": "В приёмной, проверка удостоверения завершена, ожидает сдачи вещей."
+          "seen": "s49.text.005",
+          "state": "Сопровождает встречу, сидит сбоку от стола с папкой."
         },
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "state": "В приёмной, проверка удостоверения завершена, ожидает сдачи вещей."
+          "state": "Сопровождает встречу, сидит сбоку от стола с папкой."
         }
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
         "recovery/HOT.json",
-        "s49.text.004"
+        "s49.text.005"
       ]
     },
     "nao": {
@@ -19914,6 +19920,25 @@
       "projections": [],
       "sources": [
         "s10.text.036"
+      ]
+    },
+    "place:4eeb1f4e089f59f0": {
+      "aliases": [
+        "place:4eeb1f4e089f59f0",
+        "Страна Огня, столичное исправительное учреждение, комната для свиданий",
+        "Страна Огня",
+        "столичное исправительное учреждение",
+        "комната для свиданий"
+      ],
+      "facts": [],
+      "id": "place:4eeb1f4e089f59f0",
+      "kind": "place",
+      "label": "Страна Огня, столичное исправительное учреждение, комната для свиданий",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s49.text.005"
       ]
     },
     "place:4f0ad7ebe456b364": {
@@ -40696,7 +40721,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.004",
+          "seen": "s49.text.005",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40723,11 +40748,11 @@
         {
           "holder": "shiki",
           "since": "s35.text.002",
-          "turn": "s49.text.002"
+          "turn": "s49.text.005"
         }
       ],
       "sources": [
-        "s49.text.002"
+        "s49.text.005"
       ]
     },
     "shiki_civilian_outfit_s35": {
@@ -43090,11 +43115,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики прибыл в учреждение в 10:52, удостоверение проверено. Накамура сообщил о согласии Данзо на встречу после уведомления об имени посетителя. До посещения необходимо сдать снаряжение и коммуникатор; ещё не сданы."
+          "state": "Встреча состоялась в 11:00. Накамура присутствует, Данзо узнал Шики и увидел облачение Сэнкагэ. Разговор начался, Шики ещё не изложил цель визита. Снаряжение и коммуникатор временно сданы."
         }
       ],
       "sources": [
-        "s49.text.004"
+        "s49.text.005"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -44599,7 +44624,7 @@
     },
     {
       "from": "shiki_carried_gear_s35",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44907,42 +44932,42 @@
     },
     {
       "from": "inv_belts",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_strap",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_pouches",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_cases",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_sumi",
-      "source": "s49.text.002",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_communicator",
-      "source": "s49.text.004",
+      "source": "s49.text.005",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44970,5 +44995,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4748
+  "source_turns_indexed": 4749
 }

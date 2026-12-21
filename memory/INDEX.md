@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s49.text.004`
+# Карта мира NPR · на ходе `s49.text.005`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,6 +6,7 @@
 - места · `places/INDEX` (621) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (453)
+- Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo` · в сцене
 - Накамура — Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики. · `npc/hell_inmate_nakamura`
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Тобирама Сенджу (Тобирама, Сенджу) — Белые волосы, несколько поредевшие на висках, красные глаза… · `npc/tobirama`
@@ -35,7 +36,7 @@
 - Тёдзюро — Шестой Мидзукагэ Киригакуре. · `npc/chojuro`
 - Сэкигути Нобухиро (Сэкигути, Нобухиро) — Бывший начальник секретного медицинского подразделения Кири, разыскиваемый · `npc/sekiguchi_nobuhiro`
 - Идзумия Сэйго (Идзумия, Сэйго) — Бывший тюнин Кири, разыскиваемый по контракту · `npc/izumiya_seigo`
-- Накамура Михо (Накамура, Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
+- Накамура Михо (Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
 - Кэй — Пострадавший работник торгового дома Аоки · `npc/aoki_patient_kei`
 - Араи Рё (Араи) — Пленный выживший исполнитель второго отряда · `npc/glassmaker_captive_arai`
 - Хаяма Кэйдзо (Хаяма, Кэйдзо) — Преемник Минаги: принял обязательства МД-091 полностью на прежних условиях 09.0… · `npc/hayama_keizo`
@@ -100,7 +101,6 @@
 - Джирайя —  · `npc/jiraiya`
 - Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen`
 - Шизунэ — Темноволосая женщина в тёмном кимоно, медицинские отчёты. · `npc/shizune`
-- Данзо Шимура (Данзо, Шимура) — чиновник скрытых операций (на 1283, экзамен) · `npc/danzo`
 - Дежурная медсестра госпиталя Конохи — Сотрудница приёмной. · `npc/leaf_hospital_reception_s40`
 - Мацуда — Работница металлообрабатывающего участка «Хокурё», пользователь ортеза левого п… · `npc/hokuryo_worker_matsuda`
 - Морияма Дзюн (Морияма) — Морияма Дзюн, служащий поставщика «Сэйхо»; предъявил удостоверение, распоряжени… · `npc/service_agent`
@@ -464,7 +464,7 @@
 - `exam_yui_28_09` — Экзамен Юи 28 сентября на общих основаниях; продолжает учиться. Одолж… · `threads/exam_yui_28_09`
 - `throwing_training` — 18.09.1305 07:22: утренние занятия завершены, обсуждён успешный опыт … · `threads/throwing_training`
 - `karin_evening_together` — Шики согласился на совместный вечер вдвоём вне дома. Карин сама выбер… · `threads/karin_evening_together`
-- `danzo_visit` — Шики прибыл в учреждение в 10:52, удостоверение проверено. Накамура с… · `threads/danzo_visit`
+- `danzo_visit` — Встреча состоялась в 11:00. Накамура присутствует, Данзо узнал Шики и… · `threads/danzo_visit`
 
 ## Давние линии (44, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/unknown_buyer_mask`, `threads/v7`
