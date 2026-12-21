@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.099: линия `throwing_training`, бой
 - s48.text.098: линия `throwing_training`
 - s48.text.097: линия `throwing_training`
 - s48.text.096: линия `throwing_training`, бой
