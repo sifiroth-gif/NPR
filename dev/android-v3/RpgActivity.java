@@ -73,7 +73,7 @@ public final class RpgActivity extends Activity {
     JSONObject j(Object... kv){try{JSONObject o=new JSONObject();for(int i=0;i<kv.length;i+=2)o.put((String)kv[i],kv[i+1]);return o;}catch(JSONException e){throw new IllegalArgumentException(e);}}
     String s(JSONObject o,String k){return o.optString(k,"");}
     void frame(int p,String title,String sub,boolean nav){
-        page=p;composer=null;buttons.clear();shell=col();shell.setBackgroundColor(BG);
+        page=p;composer=null;buttons.clear();if(p==1)getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);else getWindow().clearFlags(WindowManager.LayoutParams.FLAG_SECURE);shell=col();shell.setBackgroundColor(BG);
         shell.setPadding(dp(18),dp(12),dp(18),dp(8));
         if(Build.VERSION.SDK_INT>=35)shell.setOnApplyWindowInsetsListener((v,i)->{
             android.graphics.Insets a=i.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout()|WindowInsets.Type.ime());
@@ -209,10 +209,11 @@ public final class RpgActivity extends Activity {
         });
         btn(footer,"Назад",false,()->{try{saveForm.run();wizardHero();}catch(Exception e){note("Проверь заполнение характеристик.",true);}});
     }
-    boolean ready(){return profile.getBoolean("tested",false)&&(!"local".equals(profile.getString("mode",""))||!localUri().isEmpty());}
+    boolean ready(){return profile.getBoolean("tested",false)&&(!"local".equals(profile.getString("mode",""))||(!localUri().isEmpty()&&localUri().equals(profile.getString("tested_uri",""))));}
     String localUri(){return getSharedPreferences("MainActivity",MODE_PRIVATE).getString("uri","");}
     String localName(){return getSharedPreferences("MainActivity",MODE_PRIVATE).getString("name","Локальный GGUF");}
     void connection(){
+        if(composer!=null)draftText=val(composer);
         frame(1,"Ведущий","Один мастер — сменная модель. Механика и память остаются на телефоне.",true);
         LinearLayout status=card(body);label(status,ready()?"Соединение проверено":"Мастер не подключён",19,ready()?ACCENT:TEXT,true);
         if(ready())label(status,profile.getString("label",""),14,MUTED,false);
@@ -255,7 +256,7 @@ public final class RpgActivity extends Activity {
             String u=localUri();if(u.isEmpty()){note("Сначала установи или выбери GGUF.",true);return;}
             task("Тест локальной модели…",()->{
                 String answer=localChat("Краткий тест.","Ответь NPR_OK",256);
-                profile.edit().putString("mode","local").putString("label",localName()).putBoolean("tested",true).commit();return answer;
+                profile.edit().putString("mode","local").putString("label",localName()).putString("tested_uri",localUri()).putBoolean("tested",true).commit();return answer;
             },r->{connection();note("Локальная модель ответила и выбрана.",false);});
         });
         if(!active.isEmpty())btn(footer,"Вернуться в игру",false,()->openGame(active));
@@ -284,7 +285,7 @@ public final class RpgActivity extends Activity {
         }
         return localChat(system,user,Math.min(limit,2048));
     }
-    void openGame(String id){active=id;task("Открытие кампании…",()->result("get",j("id",id)),c->{current=c;draftText=s(c,"pending_action");draftKind=s(c,"pending_kind");game(c);});}
+    void openGame(String id){boolean same=id.equals(active);active=id;task("Открытие кампании…",()->result("get",j("id",id)),c->{current=c;if(!same||!s(c,"pending_action").isEmpty()){draftText=s(c,"pending_action");draftKind=s(c,"pending_kind");}game(c);});}
     void game(JSONObject c){
         current=c;active=s(c,"id");JSONObject h=c.optJSONObject("hero");
         frame(4,s(c,"title"),s(h,"name")+(s(c,"location").isEmpty()?"":"  ·  "+s(c,"location")),false);
@@ -296,7 +297,11 @@ public final class RpgActivity extends Activity {
         while(keys.hasNext()){String k=keys.next();JSONObject v=resources.optJSONObject(k);if(state.length()>0)state.append("   ·   ");state.append(k).append(" ").append(v.optInt("value")).append("/").append(v.optInt("max"));}
         if(state.length()>0)label(header,state.toString(),13,ACCENT,false);
         JSONArray turns=c.optJSONArray("turns");
-        if(turns.length()==0){LinearLayout intro=card(body);label(intro,"Начало истории",20,ACCENT,true);String start=s(c,"initial");label(intro,start.isEmpty()?"Кампания создана. Введи первое действие героя или попроси мастера открыть сцену.":start,17,TEXT,false);}
+        if(turns.length()==0){LinearLayout intro=card(body);label(intro,"Начало истории",20,ACCENT,true);String start=s(c,"initial");label(intro,start.isEmpty()?"Кампания создана. Начни историю или введи первое действие.":start,17,TEXT,false);
+            if(s(c,"pending_action").isEmpty())btn(intro,"Начать историю",true,()->{
+                String a="Открой первую сцену кампании. Не принимай решений за моего персонажа.";
+                if(ready())send(active,a,"play");else task("Сохранение начала истории…",()->result("begin",j("id",active,"action",a,"kind","play")),p->connection());});
+        }
         else{
             if(turns.length()>12)btn(body,"Открыть всю хронику",false,()->history(c));
             for(int i=Math.max(0,turns.length()-12);i<turns.length();i++){
@@ -316,25 +321,33 @@ public final class RpgActivity extends Activity {
         final Switch mode=new Switch(this);mode.setText("Обращение к мастеру вне игры");mode.setTextColor(MUTED);mode.setChecked("ooc".equals(draftKind));compose.addView(mode);
         String pending=s(c,"pending_action");
         composer=field(compose,"","Что ты делаешь или говоришь?",pending.isEmpty()?draftText:pending,2);
-        if(!pending.isEmpty())label(compose,"Незавершённая заявка сохранена. Повтор не меняет уже выпавшие кости.",12,ACCENT,false);
+        if(!pending.isEmpty()){composer.setEnabled(false);mode.setEnabled(false);label(compose,"Незавершённая заявка сохранена. Повтор не меняет уже выпавшие кости.",12,ACCENT,false);}
         btn(compose,pending.isEmpty()?"Отправить ход":"Повторить отправку",true,()->{
             draftText=val(composer);draftKind=mode.isChecked()?"ooc":"play";
-            if(!ready()){connection();note("Сначала проверь ведущего. Введённая заявка сохранена на экране игры.",false);return;}
-            if(draftText.isEmpty()){note("Введи действие или реплику.",true);return;}send(active,draftText,draftKind);
+            if(draftText.isEmpty()){note("Введи действие или реплику.",true);return;}
+            if(!ready()){final String id=active,a=draftText,k=draftKind;
+                task("Сохранение заявки…",()->result("begin",j("id",id,"action",a,"kind",k)),p->{connection();note("Заявка сохранена. Подключи ведущего и вернись к игре.",false);});return;}
+            send(active,draftText,draftKind);
         });
         if(!pending.isEmpty())btn(compose,"Отменить незавершённую заявку",false,()->task("Проверка заявки…",()->result("discard",j("id",active)),v->{draftText="";game(v);}));
         scroll.post(()->scroll.fullScroll(View.FOCUS_DOWN));
     }
     void send(String id,String action,String kind){
         task("Мастер оценивает действие. Телефон сохраняет состояние…",()->{
-            JSONObject packet=result("begin",j("id",id,"action",action,"kind",kind));String nonce=s(packet,"id");
-            if("plan".equals(s(packet,"phase"))){
-                String checks=ask(packet,1800);
-                packet=result("plan",j("id",id,"nonce",nonce,"raw",checks));
-            }
-            String scene=ask(packet,4096);
-            return result("finish",j("id",id,"nonce",nonce,"raw",scene));
-        },c->{draftText="";draftKind="play";game(c);});
+            try{
+                JSONObject packet=result("begin",j("id",id,"action",action,"kind",kind));String nonce=s(packet,"id");
+                if("plan".equals(s(packet,"phase"))){
+                    String checks=ask(packet,1800);
+                    packet=result("plan",j("id",id,"nonce",nonce,"raw",checks));
+                }
+                String scene=ask(packet,4096);
+                return j("state",result("finish",j("id",id,"nonce",nonce,"raw",scene)),"error","");
+            }catch(Exception e){return j("state",result("get",j("id",id)),"error",error(e));}
+        },response->{
+            JSONObject c=response.optJSONObject("state");
+            if(s(response,"error").isEmpty()){draftText="";draftKind="play";game(c);}
+            else{draftText=s(c,"pending_action");draftKind=s(c,"pending_kind");game(c);note(s(response,"error"),true);}
+        });
     }
     void sheet(JSONObject c){
         JSONObject h=c.optJSONObject("hero");frame(5,s(h,"name"),"Лист персонажа · текущее состояние",false);
