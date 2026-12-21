@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.058: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_footwear`, линия `karin_evening_together`
 - s49.text.057: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s49.text.056: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`, линия `karin_evening_together`
 - s49.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`
@@ -61,4 +62,3 @@
 - s49.text.001: вещь `market_kunai_s37_062`, вещь `inv_communicator`, линия `danzo_visit`
 - s48.text.101: вещь `market_kunai_s37_062`
 - s48.text.100: вещь `market_kunai_s37_062`, линия `throwing_training`
-- s48.text.099: линия `throwing_training`, бой
