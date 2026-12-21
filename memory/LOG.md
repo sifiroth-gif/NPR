@@ -2,6 +2,11 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.037: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), вещь `inv_communicator`, линия `danzo_visit`
+- s49.text.036: Итачи Учиха (`npc/itachi`), линия `danzo_visit`
+- s49.text.035: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
+- s49.text.034: nakamura_fire_prison (`npc/nakamura_fire_prison`), Курода Масао (`npc/kuroda_masao_prison_doctor`), вещь `inv_communicator`, линия `danzo_visit`
+- s49.text.033: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
 - s49.text.032: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
 - s49.text.031: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
 - s49.text.030: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
@@ -56,5 +61,3 @@
 - s48.text.081: линия `exam_yui_28_09`
 - s48.text.080: линия `throwing_training`
 - s48.text.079: линия `throwing_training`
-- s48.text.078: линия `throwing_training`
-- s48.text.077: линия `throwing_training`
