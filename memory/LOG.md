@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.097: линия `throwing_training`
 - s48.text.096: линия `throwing_training`, бой
 - s48.text.095: линия `throwing_training`, бой
 - s48.text.094: линия `throwing_training`
@@ -41,4 +42,3 @@
 - s48.text.041: Наруто Узумаки (`npc/naruto`)
 - s48.text.040: Наруто Узумаки (`npc/naruto`)
 - s48.text.038: план сюжета
-- s48.text.037: Сэкино Рёхэй (`npc/sekino_ryohei`), план сюжета
