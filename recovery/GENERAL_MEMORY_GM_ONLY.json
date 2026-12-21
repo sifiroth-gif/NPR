@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.011",
+  "cursor": "s49.text.012",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.011",
+          "seen": "s49.text.012",
           "state": "Сидит, после кашля воспользовался платком, который дал Накамура; сохраняет внимание к разговору."
         },
         {
@@ -1700,7 +1700,7 @@
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s49.text.011"
+        "s49.text.012"
       ]
     },
     "dark_young_guide_s23": {
@@ -4417,7 +4417,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4425,13 +4425,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:05:00",
-          "excerpt": "вызвался первым. Сенсэй оставил нас обоих в живых и сам пошёл навстречу противнику. Голос его сделался тише. Накамура, сидевший сбоку, поднял глаза. — Я долгие годы пытался понять, чего мне тогда недоставало. И полагал, что впоследствии сумел стать человеком, ",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.009"
         },
         {
           "at": "0028-09-18T11:08:00",
@@ -4446,6 +4439,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.011"
+        },
+        {
+          "at": "0028-09-18T11:11:00",
+          "excerpt": "много подавшись вперёд.*** Данзо вскинул бровь. Шики впервые за этот разговор обратился к нему на «ты». Накамура тихо отодвинул свой стул, освобождая проход к двери. Он не любил вмешиваться в беседы заключённых, пока в этом не возникало действительной необходи",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.012"
         }
       ],
       "projections": [
@@ -10961,13 +10961,14 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура"
+        "Накамура",
+        "nakamura_fire_prison"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 33,
+      "mention_count": 34,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -10975,13 +10976,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:05:00",
-          "excerpt": "вызвался первым. Сенсэй оставил нас обоих в живых и сам пошёл навстречу противнику. Голос его сделался тише. Накамура, сидевший сбоку, поднял глаза. — Я долгие годы пытался понять, чего мне тогда недоставало. И полагал, что впоследствии сумел стать человеком, ",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.009"
         },
         {
           "at": "0028-09-18T11:08:00",
@@ -10996,12 +10990,19 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.011"
+        },
+        {
+          "at": "0028-09-18T11:11:00",
+          "excerpt": "много подавшись вперёд.*** Данзо вскинул бровь. Шики впервые за этот разговор обратился к нему на «ты». Накамура тихо отодвинул свой стул, освобождая проход к двери. Он не любил вмешиваться в беседы заключённых, пока в этом не возникало действительной необходи",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.012"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.011",
+          "seen": "s49.text.012",
           "state": "Сопровождает встречу, сидит сбоку от стола с папкой."
         },
         {
@@ -11011,7 +11012,8 @@
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s49.text.012"
       ]
     },
     "nao": {
@@ -19936,13 +19938,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.011",
+        "s49.text.012",
         "s49.text.005",
         "s49.text.006",
         "s49.text.007",
         "s49.text.008",
         "s49.text.009",
-        "s49.text.010"
+        "s49.text.010",
+        "s49.text.011"
       ]
     },
     "place:4f0ad7ebe456b364": {
@@ -40725,7 +40728,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.011",
+          "seen": "s49.text.012",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43119,11 +43122,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики оценил Данзо как отличного стратега, указал на очарованность паранойей. Данзо раскрыл логику своего недоверия и прямо признал желание смерти Шики."
+          "state": "Шики подтвердил знание о прежнем намерении Данзо, перешёл на «ты» и предложил обсудить самое важное, по его мнению, событие в мире. Данзо готов слушать."
         }
       ],
       "sources": [
-        "s49.text.011"
+        "s49.text.012"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -44999,5 +45002,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4755
+  "source_turns_indexed": 4756
 }

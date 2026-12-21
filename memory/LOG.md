@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.012: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
 - s49.text.011: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.010: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.009: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
@@ -42,4 +43,3 @@
 - s48.text.057: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Боруто Узумаки (`npc/boruto`), план сюжета
 - s48.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Куроцучи (`npc/kurotsuchi`), план сюжета
 - s48.text.054: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
-- s48.text.053: Тобирама Сенджу (`npc/tobirama`)
