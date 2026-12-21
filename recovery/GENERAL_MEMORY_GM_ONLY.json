@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s48.text.101",
+  "cursor": "s49.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5368,11 +5368,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.032",
-          "turn": "s48.text.027"
+          "turn": "s49.text.001"
         }
       ],
       "sources": [
-        "s48.text.027"
+        "s49.text.001"
       ]
     },
     "inv_footwear": {
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 602,
+      "mention_count": 603,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-18T07:19:00",
-          "excerpt": "*Понедельник, 18 сентября 1305 года · 07:19** *Футигакурэ, тренировочная площадка* По указанию Шики Итачи и Тобирама расставили четыре деревянные мишени. Две находились перед ним, одна левее, другая правее; за ними, ближе к ограде, стояли ещё две. Передние кру",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.099"
         },
         {
           "at": "0028-09-18T07:22:00",
@@ -5750,22 +5743,25 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.101"
+        },
+        {
+          "at": "0028-09-18T07:46:00",
+          "excerpt": "гим углом, и лодка пошла. — Вот, — ***с удовлетворением заметил Сенджу, допивая чай.*** — Догадались. Итачи обернулся, но лодка уже скрылась за оконной рамой. Он подозвал хозяйку, расплатился за троих и поднялся из-за стола. — Если понадоблюсь, я в резиденции.",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.001"
         }
       ],
       "projections": [
         {
           "seen": "s48.text.101",
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
-        },
-        {
-          "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -9306,11 +9302,11 @@
         {
           "holder": "shiki",
           "since": "s37.text.062",
-          "turn": "s48.text.101"
+          "turn": "s49.text.001"
         }
       ],
       "sources": [
-        "s48.text.101"
+        "s49.text.001"
       ]
     },
     "market_pouches_s37_062": {
@@ -22802,6 +22798,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s49.text.001",
         "s48.text.101"
       ]
     },
@@ -40605,7 +40602,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.101",
+          "seen": "s49.text.001",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -42956,6 +42953,27 @@
         "recovery/cast/tetsu.json"
       ]
     },
+    "thread:danzo_visit": {
+      "aliases": [
+        "thread:danzo visit",
+        "danzo visit",
+        "danzo_visit"
+      ],
+      "facts": [],
+      "id": "thread:danzo_visit",
+      "kind": "thread",
+      "label": "danzo visit",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "Через Наруто получен ответ Страны Огня: посещение разрешено 18.09 с 11 до 15 в присутствии сотрудника учреждения, возможен другой согласованный день. Данзо жив, состояние здоровья не уточнено. Шики ещё не назначил время; Наруто готов связать его с ответственным."
+        }
+      ],
+      "sources": [
+        "s49.text.001"
+      ]
+    },
     "thread:exam_yui_28_09": {
       "aliases": [
         "thread:exam yui 28 09",
@@ -43206,7 +43224,7 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.101",
+          "seen": "s49.text.001",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
@@ -44505,7 +44523,7 @@
     },
     {
       "from": "market_kunai_s37_062",
-      "source": "s48.text.101",
+      "source": "s49.text.001",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44806,7 +44824,7 @@
     },
     {
       "from": "inv_communicator",
-      "source": "s48.text.027",
+      "source": "s49.text.001",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44827,5 +44845,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4744
+  "source_turns_indexed": 4745
 }

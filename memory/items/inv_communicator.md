@@ -2,10 +2,10 @@
 
 - name: Личный коммуникатор Шики
 - holder: shiki
-- where: in:inv_inner_clothes
-- state: В кармане свободных брюк с прошлого хода s47.text.033. Уточнение учёта, не новое действие.
+- where: held
+- state: Открыто входящее сообщение Наруто.
 - since: s47.text.032
-- turn: s48.text.027
+- turn: s49.text.001
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
@@ -13,3 +13,4 @@
 - s47.text.033: was: where: home:у стены, повыше, рядом с остальным снаряжением; now: where: held; state: Взял с места хранения, отправил сообщение Тобираме и Итачи, аппарат при Шики за столом.
 - s47.text.034: was: where: held; now: where: in:inv_inner_clothes; state: В кармане свободных брюк с прошлого хода s47.text.033. Уточнение учёта, не новое действие.
 - s48.text.027: was: holder: shiki; now: holder: shiki
+- s49.text.001: was: where: in:inv_inner_clothes; now: where: held; state: Открыто входящее сообщение Наруто.

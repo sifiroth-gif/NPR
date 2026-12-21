@@ -11,18 +11,18 @@
     "fuchi_earth_hostages_receipt_1305_09_13",
     "fuchi_izumiya_receipt"
   ],
-  "cursor": "s48.text.101",
+  "cursor": "s49.text.001",
   "focus_byte_limit": 6600,
   "focus_bytes": 5509,
-  "index_entities": 1713,
-  "index_source_records": 4744,
-  "indexed_cursor": "s48.text.101",
+  "index_entities": 1714,
+  "index_source_records": 4745,
+  "indexed_cursor": "s49.text.001",
   "kinds": {
     "entity": 2,
     "item": 59,
     "npc": 427,
     "place": 1222,
-    "thread": 3
+    "thread": 4
   },
   "missing_critical": [],
   "notes": [
@@ -478,6 +478,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:danzo_visit",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:exam_yui_28_09",
       "kind": "thread"
     },
@@ -495,9 +501,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 77,
-  "self_query_at_5": 77,
-  "self_query_count": 77,
+  "self_query_at_1": 78,
+  "self_query_at_5": 78,
+  "self_query_count": 78,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
