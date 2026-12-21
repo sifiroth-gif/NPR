@@ -69,6 +69,7 @@
 - Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 16 ход(ов), s39–s39
 - Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 16 ход(ов), s49–s49
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
@@ -77,7 +78,6 @@
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
 - Страна Молнии, каменистое плато северного направления фронта · `places/strana-molnii-kamenistoe-plato-severnogo-napravleniya-fronta` · 15 ход(ов), s28–s28
 - Страна Молнии, передовая линия Союза шиноби · `places/strana-molnii-peredovaya-liniya-soyuza-shinobi` · 15 ход(ов), s28–s28
-- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 15 ход(ов), s49–s49
 - Страна Рек, предгорная деревня · `places/strana-rek-predgornaya-derevnya` · 15 ход(ов), s20–s20
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
