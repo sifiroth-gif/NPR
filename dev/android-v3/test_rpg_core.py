@@ -110,3 +110,42 @@ class StoryTest(unittest.TestCase):
         packet=g.begin(self.root,cid,"train");packet=g.plan(self.root,cid,packet["id"],'{"checks":[]}')
         with self.assertRaises(ValueError):g.finish(self.root,cid,packet["id"],'{"scene":"train","delta":{"stats":{"Perception":1}}}')
         self.assertEqual(g.load(self.root,cid)["hero"]["stats"]["Perception"],3)
+
+
+class AndroidCreationBridgeTest(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.root=self.temp.name
+        self.base={"title":"Новая история","genre":"Фэнтези","preset":"legendary",
+            "world":"Мир","world_details":{"era":"Средневековье"},
+            "hero":{"name":"Герой","bio":"История героя","details":{"age":"42"},
+            "stats":{"Сила":8,"Воля":8,"Ловкость":8},"skills":{},
+            "resources":{"Здоровье":{"value":400,"max":400}},"inventory":[]}}
+    def tearDown(self):self.temp.cleanup()
+    def call(self,op,data):
+        return json.loads(g.dispatch_safe(self.root,op,json.dumps(data,ensure_ascii=False)))
+    def test_legendary_health_400_through_actual_bridge(self):
+        self.assertTrue(self.call("validate_create",self.base)["ok"])
+        self.assertEqual(self.call("list",{})["value"],[])
+        result=self.call("create",self.base)
+        self.assertTrue(result["ok"],result)
+        c=result["value"];self.assertEqual(c["hero"]["resources"]["Здоровье"],{"value":400,"max":400})
+        self.assertEqual(self.call("get",{"id":c["id"]})["value"],c)
+    def test_field_specific_errors_no_partial_save(self):
+        for field in ("title","name","location"):
+            p=g.clone(self.base)
+            if field=="name":p["hero"][field]="Я"*101
+            else:p[field]="Я"*(241 if field=="location" else 101)
+            result=self.call("create",p)
+            self.assertFalse(result["ok"])
+            self.assertEqual(result["code"],"creation_text:"+field+":"+str(240 if field=="location" else 100))
+        self.assertEqual(self.call("list",{})["value"],[])
+    def test_resource_error_is_not_generic_python_exception(self):
+        p=g.clone(self.base);p["hero"]["resources"]["Здоровье"]["max"]=399
+        self.assertEqual(self.call("create",p),{"ok":False,"code":"creation_resources:1000"})
+    def test_malformed_input_and_storage_failure_are_safe(self):
+        self.assertEqual(self.call("create",{}),{"ok":False,"code":"engine_data_shape"})
+        from unittest.mock import patch
+        with patch.object(g,"save",side_effect=OSError(28,"private path")):
+            result=self.call("create",self.base)
+        self.assertEqual(result,{"ok":False,"code":"storage_error:28"})
+        self.assertEqual(self.call("list",{})["value"],[])
