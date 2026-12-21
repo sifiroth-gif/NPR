@@ -4,7 +4,7 @@ import rpg_core as g
 class CoreTest(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.root=self.temp.name
-        self.c=g.create(self.root,{"title":"Test","world":"Test world","initial":"Door","hero":{"name":"A","stats":{"Perception":3},"skills":{"Search":2},"resources":{"HP":{"value":10,"max":10}},"inventory":["key"]}})
+        self.c=g.create(self.root,{"title":"Test","story_mode":"reactive","world":"Test world","initial":"Door","hero":{"name":"A","stats":{"Perception":3},"skills":{"Search":2},"resources":{"HP":{"value":10,"max":10}},"inventory":["key"]}})
         self.id=self.c["id"]
     def tearDown(self):self.temp.cleanup()
     def start(self,action="search",hidden=False):
@@ -67,3 +67,46 @@ class CoreTest(unittest.TestCase):
         self.assertEqual(c["turns"][0]["checks"],[])
     def test_path_guard(self):
         with self.assertRaises(ValueError):g.load(self.root,"../other")
+
+class StoryTest(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.root=self.temp.name
+        self.base={"title":"Test","hero":{"name":"A","stats":{"Perception":3,"Will":2},"skills":{"Search":2},"resources":{"HP":{"value":10,"max":10}}}}
+    def tearDown(self):self.temp.cleanup()
+    def test_preset_rejects_excess_value_and_budget(self):
+        for stats in ({"Perception":999999},{"P":3,"W":3,"S":3},{"P":-1}):
+            p=g.clone(self.base);p["hero"]["stats"]=stats
+            with self.assertRaises(ValueError):g.create(self.root,p)
+        p=g.clone(self.base);p["hero"]["resources"]["HP"]={"value":999999,"max":999999}
+        with self.assertRaises(ValueError):g.create(self.root,p)
+        p=g.clone(self.base);p["hero"]["skills"]={"S":3}
+        with self.assertRaises(ValueError):g.create(self.root,p)
+        p=g.clone(self.base);p["preset"]="legendary";p["hero"]["stats"]={"P":8,"W":8,"S":8}
+        self.assertEqual(g.create(self.root,p)["preset"],"legendary")
+    def test_hidden_story_persistence_and_due_review(self):
+        c=g.create(self.root,self.base);cid=c["id"]
+        p=g.begin(self.root,cid,"wait");self.assertEqual(p["phase"],"story")
+        with self.assertRaises(ValueError):g.plan(self.root,cid,p["id"],'{"checks":[]}')
+        with self.assertRaises(ValueError):g.story(self.root,cid,p["id"],'{}')
+        st={"premise":"Test premise","world":"Secret world","opening":"A door",
+            "actors":[{"name":"N","goal":"find door","means":"map","relationship":"neutral"},{"name":"M","goal":"close door","means":"key","relationship":"opposed"}],
+            "threads":[{"id":"one","question":"What opens?","stakes":"door","next_move":"search","condition":"if a map exists","review_at":0},
+            {"id":"two","question":"What closes?","stakes":"key","next_move":"wait","condition":"if N acts","review_at":60}]}
+        p=g.story(self.root,cid,p["id"],json.dumps(st));self.assertEqual(p["phase"],"plan")
+        self.assertEqual(g.story(self.root,cid,p["id"],'{}'),p)
+        self.assertNotIn("story",g.public(g.load(self.root,cid)))
+        p=g.plan(self.root,cid,p["id"],'{"checks":[]}')
+        self.assertEqual(json.loads(p["user"])["pending_story_review"],["one"])
+        with self.assertRaises(ValueError):g.finish(self.root,cid,p["id"],'{"scene":"Wait","delta":{"minutes":1}}')
+        self.assertEqual(g.load(self.root,cid)["minutes"],0)
+        self.assertEqual(g.begin(self.root,cid,"wait"),p)
+        update={"id":"one","state":"active","next_move":"look for map","condition":"if travel possible","review_at":60,"reason":"N has no map yet"}
+        c=g.finish(self.root,cid,p["id"],json.dumps({"scene":"Wait","delta":{"minutes":1,"story_updates":[update]}}))
+        self.assertTrue(c["story_ready"])
+        self.assertNotIn("story_updates",c["turns"][-1]["delta"])
+        self.assertEqual(g.load(self.root,cid)["story"]["threads"][0]["review_at"],60)
+    def test_progression_cap(self):
+        p=g.clone(self.base);p["story_mode"]="reactive";c=g.create(self.root,p);cid=c["id"]
+        packet=g.begin(self.root,cid,"train");packet=g.plan(self.root,cid,packet["id"],'{"checks":[]}')
+        with self.assertRaises(ValueError):g.finish(self.root,cid,packet["id"],'{"scene":"train","delta":{"stats":{"Perception":1}}}')
+        self.assertEqual(g.load(self.root,cid)["hero"]["stats"]["Perception"],3)
