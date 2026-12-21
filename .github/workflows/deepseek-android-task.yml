@@ -1,4 +1,4 @@
-name: DeepSeek isolated Android development
+name: NPR RPG v2 compilation repair
 on:
   push:
     branches: [experiment/deepseek-android-20261221]
@@ -30,29 +30,43 @@ jobs:
           python-version: '3.11'
       - uses: actions/download-artifact@v4
         with:
-          name: DeepSeek-Android-source-and-report
+          name: DeepSeek-RPG-v2-source-and-report
           path: previous
-          run-id: 50749766978
+          run-id: 50754189114
           github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
-          name: DeepSeek-Android-build-log
+          name: DeepSeek-RPG-v2-build-log
           path: previous
-          run-id: 50749766978
+          run-id: 50754189114
           github-token: ${{ github.token }}
       - name: Restore previous implementation without executing it
         run: |
           git -C gm apply --check "$GITHUB_WORKSPACE/previous/android-client.patch"
           git -C gm apply "$GITHUB_WORKSPACE/previous/android-client.patch"
-      - name: Delegate full RPG redesign to DeepSeek
-        env:
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          NPR_DEEPSEEK_ROUNDS: "12"
-        run: python npr/dev/android-deepseek/agent.py gm npr output previous
+      - name: Repair confirmed missing IOException import and retain existing patch
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path("gm/android-client/src/org/nprgm/client/Rules.java")
+          source=p.read_text()
+          if not re.search(r"(?m)^import java\.io\.(?:IOException|\*);",source):
+              source,n=re.subn(r"(?m)^(package [\w.]+;)$",r"\1\n\nimport java.io.IOException;",source,count=1)
+              assert n==1, "Missing package anchor"
+              p.write_text(source)
+          assert "import java.io.IOException;" in source or "import java.io.*;" in source
+          PY
+          mkdir -p output
+          cp previous/DEEPSEEK_REPORT.json output/
+          git -C gm add -- android-client
+          git -C gm diff --cached --binary > output/android-client.patch
+          test -s output/android-client.patch
+          printf '%s\n' 'Applied exact v2 candidate; added missing java.io.IOException import. No model regeneration.' > output/REPAIR.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: DeepSeek-RPG-v2-source-and-report
+          name: NPR-RPG-v2-repaired-source
           path: output/
           if-no-files-found: warn
           retention-days: 7
@@ -68,7 +82,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: DeepSeek-RPG-v2-source-and-report
+          name: NPR-RPG-v2-repaired-source
           path: output
       - name: Apply generated source patch
         run: |
@@ -101,7 +115,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: DeepSeek-RPG-v2-build-log
+          name: NPR-RPG-v2-repaired-build-log
           path: output/BUILD.log
           if-no-files-found: warn
           retention-days: 7
