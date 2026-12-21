@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.054",
+  "cursor": "s49.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3020,11 +3020,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s49.text.044"
+          "turn": "s49.text.055"
         }
       ],
       "sources": [
-        "s49.text.044"
+        "s49.text.055"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 620,
+      "mention_count": 621,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-18T19:59:00",
-          "excerpt": "рила… — Сидит, — отозвался Тобирама. — В смысле? — Отдыхает. Мы его сегодня больше работать не заставим. Итачи посмотрел на Сенджу, и уголки его губ едва заметно приподнялись. — Ну и хорошо, — ***с облегчением выдохнул Наруто.*** — Приезжай как-нибудь в другой",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.052"
         },
         {
           "at": "0028-09-18T20:00:00",
@@ -5750,14 +5743,18 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.054"
+        },
+        {
+          "at": "0028-09-18T20:14:00",
+          "excerpt": "инать пойду домой. Шики поднялся, перебросил через плечо перевязь с медицинской сумкой и надел шляпу. Итачи дождался его у двери. Тобирама погасил свет. На крыльце резиденции Шики глубоко вдохнул. Вечерний воздух был влажным и прохладным. Пока они спускались к",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.055"
         }
       ],
       "projections": [
         {
-          "seen": "s49.text.054",
-          "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
-        },
-        {
+          "seen": "s49.text.055",
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         }
       ],
@@ -5765,8 +5762,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s49.text.054"
+        "s49.text.055"
       ]
     },
     "itachi_puppet": {
@@ -11141,8 +11137,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json",
-        "s49.text.054"
+        "recovery/cast/naruto.json"
       ]
     },
     "neji": {
@@ -12360,7 +12355,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.054",
         "s49.text.045",
         "s49.text.046",
         "s49.text.047",
@@ -12369,7 +12363,8 @@
         "s49.text.050",
         "s49.text.051",
         "s49.text.052",
-        "s49.text.053"
+        "s49.text.053",
+        "s49.text.054"
       ]
     },
     "place:0463703b47866685": {
@@ -31397,6 +31392,24 @@
         "s21.text.066"
       ]
     },
+    "place:c0eab050b1077392": {
+      "aliases": [
+        "place:c0eab050b1077392",
+        "Футигакурэ, набережная у поворота к дому Шики",
+        "Футигакурэ",
+        "набережная у поворота к дому Шики"
+      ],
+      "facts": [],
+      "id": "place:c0eab050b1077392",
+      "kind": "place",
+      "label": "Футигакурэ, набережная у поворота к дому Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s49.text.055"
+      ]
+    },
     "place:c0ebd8ab930e175d": {
       "aliases": [
         "place:c0ebd8ab930e175d",
@@ -40828,17 +40841,17 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.054",
-          "state": "Сидит, после пятичасовой операции прежде всего когнитивно утомлён; сохраняется остаточная мышечная усталость, сознание ясное, нет новых повреждений или дурноты. Хочется тишины и умственного отдыха."
+          "seen": "s49.text.055",
+          "state": "Идёт самостоятельно, после прогулки ощущает некоторое облегчение когнитивной усталости, остаточная мышечная усталость сохраняется, сознание ясное."
         },
         {
-          "state": "Сидит, после пятичасовой операции прежде всего когнитивно утомлён; сохраняется остаточная мышечная усталость, сознание ясное, нет новых повреждений или дурноты. Хочется тишины и умственного отдыха."
+          "state": "Идёт самостоятельно, после прогулки ощущает некоторое облегчение когнитивной усталости, остаточная мышечная усталость сохраняется, сознание ясное."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s49.text.054"
+        "s49.text.055"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -40856,11 +40869,11 @@
         {
           "holder": "shiki",
           "since": "s35.text.002",
-          "turn": "s49.text.047"
+          "turn": "s49.text.055"
         }
       ],
       "sources": [
-        "s49.text.047"
+        "s49.text.055"
       ]
     },
     "shiki_civilian_outfit_s35": {
@@ -43509,20 +43522,15 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.054",
+          "seen": "s49.text.055",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
-          "wants": "Установить обстоятельства возвращения и угрозы."
-        },
-        {
-          "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
         "recovery/cast/tobirama.json",
-        "recovery/HOT.json",
-        "s49.text.054"
+        "s49.text.055"
       ]
     },
     "torgovka": {
@@ -44767,7 +44775,7 @@
     },
     {
       "from": "shiki_carried_gear_s35",
-      "source": "s49.text.047",
+      "source": "s49.text.055",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44921,7 +44929,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s49.text.044",
+      "source": "s49.text.055",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45145,5 +45153,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4798
+  "source_turns_indexed": 4799
 }

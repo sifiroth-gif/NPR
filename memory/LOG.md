@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`
 - s49.text.054: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.053: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.052: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
@@ -61,4 +62,3 @@
 - s48.text.099: линия `throwing_training`, бой
 - s48.text.098: линия `throwing_training`
 - s48.text.097: линия `throwing_training`
-- s48.text.096: линия `throwing_training`, бой
