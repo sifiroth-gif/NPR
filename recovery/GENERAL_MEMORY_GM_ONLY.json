@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.044",
+  "cursor": "s49.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1695,8 +1695,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json",
-        "s49.text.044"
+        "recovery/cast/danzo.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -5722,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 610,
+      "mention_count": 612,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5732,37 +5731,42 @@
           "turn": "s09.text.023"
         },
         {
-          "at": "0028-09-18T13:56:00",
-          "excerpt": "#по комсуникатору# Итачи, ты тут? **Понедельник, 18 сентября 1305 года · 13:56** *Страна Огня. Столичное исправительное учреждение, медицинская часть* — Итачи, ты тут? В коммуникаторе несколько се",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.035"
-        },
-        {
-          "at": "0028-09-18T13:57:00",
-          "excerpt": "чего требовалось бы твоё присутствие. С переселенцами занимаюсь я. Тобирама здесь. Работай спокойно.* Итачи немного помолчал. — *Сам-то ты в порядке?* Шики уловил в его голосе хорошо знакомую настороженность. Прошло всего три дня с той операции, после которой ",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.036"
-        },
-        {
           "at": "0028-09-18T13:58:00",
           "excerpt": "Он беспокоится о вас, — ***негромко произнёс Данзо.*** Старик лежал, не поворачивая головы. В отношении Итачи ему прежде приходилось рассчитывать совершенно иные вещи: пределы преданности, способность исполнить приказ, вероятность неповиновения. Теперь он услы",
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.037"
+        },
+        {
+          "at": "0028-09-18T19:44:00",
+          "excerpt": "— Ты это говорил и двадцать минут назад. Шики вышел из кабинета. В канцелярии горела настольная лампа. Итачи сидел за столом, придерживая локтем раскрытую папку. Тобирама, уже собравшийся уходить, стоял возле окна со скрещёнными на груди руками. Увидев Шики, С",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.045"
+        },
+        {
+          "at": "0028-09-18T19:45:00",
+          "excerpt": "зиденция Сэнкагэ, канцелярия* — Да. А вы почему ещё здесь? Что-то очень срочное? — Нет, — ***ответил Итачи.*** — Заканчиваю письмо по переселению семей. Хотел, чтобы его отправили с утренней почтой. — А я зашёл за ним, — ***сказал Тобирама.*** — Собирались поу",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.046"
         }
       ],
       "projections": [
         {
-          "seen": "s49.text.037",
+          "seen": "s49.text.046",
+          "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
+        },
+        {
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s49.text.046"
       ]
     },
     "itachi_puppet": {
@@ -10986,8 +10990,7 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура",
-        "nakamura_fire_prison"
+        "Накамура"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
@@ -11032,8 +11035,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/nakamura_fire_prison.json",
-        "s49.text.044"
+        "recovery/cast/nakamura_fire_prison.json"
       ]
     },
     "nao": {
@@ -12339,6 +12341,26 @@
       "projections": [],
       "sources": [
         "s08.text.087"
+      ]
+    },
+    "place:045d76167c59983f": {
+      "aliases": [
+        "place:045d76167c59983f",
+        "Футигакурэ, резиденция Сэнкагэ, канцелярия",
+        "Футигакурэ",
+        "резиденция Сэнкагэ",
+        "канцелярия"
+      ],
+      "facts": [],
+      "id": "place:045d76167c59983f",
+      "kind": "place",
+      "label": "Футигакурэ, резиденция Сэнкагэ, канцелярия",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s49.text.046",
+        "s49.text.045"
       ]
     },
     "place:0463703b47866685": {
@@ -14524,7 +14546,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.044",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -14547,7 +14568,8 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047"
+        "s46.text.047",
+        "s46.text.048"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -40797,7 +40819,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.044",
+          "seen": "s49.text.046",
           "state": "Вернулся Хирайшином в кабинет Футигакурэ, сознание ясное; болезненная мышечная усталость спины сохраняется, движения возможны."
         },
         {
@@ -40806,8 +40828,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s49.text.044"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -43478,14 +43499,20 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.001",
+          "seen": "s49.text.046",
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json",
+        "s49.text.046"
       ]
     },
     "torgovka": {
@@ -45108,5 +45135,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4788
+  "source_turns_indexed": 4790
 }
