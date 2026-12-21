@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.049: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), линия `danzo_visit`
 - s49.text.048: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), линия `danzo_visit`
 - s49.text.047: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, линия `danzo_visit`
 - s49.text.046: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
@@ -61,4 +62,3 @@
 - s48.text.093: линия `throwing_training`, бой
 - s48.text.092: вещь `market_kunai_s37_062`, линия `throwing_training`, бой
 - s48.text.091: вещь `market_kunai_s37_062`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`, вещь `inv_footwear`, линия `throwing_training`
-- s48.text.090: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
