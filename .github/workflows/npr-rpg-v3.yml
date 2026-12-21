@@ -1,0 +1,158 @@
+name: NPR RPG v3 - new product validation
+on:
+  push:
+    branches: [experiment/deepseek-android-20261221]
+    paths: ['.github/workflows/npr-rpg-v3.yml', 'dev/android-v3/**']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: npr-rpg-v3
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: npr
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: sifiroth-gif/NPR-GM
+          ref: dc34cdcfd67964fe0bb2655341aa6901bd168f47
+          path: gm
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: NPR-RPG-v2-repaired-source
+          path: previous
+          run-id: 50755020963
+          github-token: ${{ github.token }}
+      - name: Assemble actual v3 source
+        run: |
+          set -euo pipefail
+          git -C gm apply --check "$GITHUB_WORKSPACE/previous/android-client.patch"
+          git -C gm apply "$GITHUB_WORKSPACE/previous/android-client.patch"
+          mkdir -p output
+          cp npr/dev/android-v3/Rpg*.java gm/android-client/src/org/nprgm/client/
+          cp npr/dev/android-v3/rpg_*.py gm/android-client/src/main/python/
+          cp npr/dev/android-v3/test_rpg_core.py gm/android-client/tests/
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          p=Path("gm/android-client/AndroidManifest.xml")
+          ns="http://schemas.android.com/apk/res/android"
+          ET.register_namespace("android",ns)
+          a=lambda n:"{"+ns+"}"+n
+          tree=ET.parse(p)
+          app=tree.find("application");app.set(a("label"),"NPR RPG")
+          for activity in app.findall("activity"):
+              name=activity.attrib[a("name")]
+              activity.set(a("name"),"org.nprgm.client"+name if name.startswith(".") else name)
+              activity.set(a("exported"),"false")
+              for f in activity.findall("intent-filter"):activity.remove(f)
+          activity=ET.SubElement(app,"activity",{a("name"):"org.nprgm.client.RpgActivity",a("exported"):"true",a("configChanges"):"orientation|screenSize|keyboardHidden",a("windowSoftInputMode"):"adjustResize"})
+          f=ET.SubElement(activity,"intent-filter")
+          ET.SubElement(f,"action",{a("name"):"android.intent.action.MAIN"})
+          ET.SubElement(f,"category",{a("name"):"android.intent.category.LAUNCHER"})
+          tree.write(p,encoding="utf-8",xml_declaration=True)
+          p=Path("gm/android-client/build.gradle");s=p.read_text()
+          s=s.replace("applicationId 'org.nprgm.client'","applicationId 'org.nprgm.rpg'").replace("versionCode 5","versionCode 6").replace("versionName '0.6.0'","versionName '3.0.0'")
+          assert "applicationId 'org.nprgm.rpg'" in s
+          p.write_text(s)
+          p=Path("gm/android-client/src/org/nprgm/client/MainActivity.java");s=p.read_text()
+          anchor='page=getPreferences(0).getInt("page",0);'
+          assert anchor in s
+          s=s.replace(anchor,'page=getIntent().getBooleanExtra("open_models",false)?1:getPreferences(0).getInt("page",0);')
+          # Shared verified GM, not activity-specific plaintext credentials.
+          a=s.index(' String gmMode(){');b=s.index(' String generate(',a)
+          s=s[:a]+''' SharedPreferences verifiedProfile(){return getSharedPreferences("rpg-v3-gm",MODE_PRIVATE);}
+           String gmMode(){return verifiedProfile().getBoolean("tested",false)&&verifiedProfile().getBoolean("consent",false)?verifiedProfile().getString("mode","local"):"local";}
+           String apiBase(){return verifiedProfile().getString("base","");}
+           String apiModel(){return verifiedProfile().getString("model","");}
+           String apiKey()throws Exception{return RpgVault.read(verifiedProfile());}
+          '''+s[b:]
+          s=s.replace("ApiClient.chat(apiBase(),apiModel(),apiKey(),system,user,limit(),temp())","RpgApi.chat(apiBase(),apiModel(),apiKey(),system,user,limit(),false)")
+          a=s.index('  title("Ведущий (GM)")');b=s.index('  title("Локальная генерация")',a)
+          s=s[:a]+'  title("Дополнительные настройки");caption("Подключение и проверка ведущего находятся в основном приложении NPR RPG.");\n'+s[b:]
+          p.write_text(s)
+          p=Path("gm/android-client/src/org/nprgm/client/OriginalActivity.java");s=p.read_text()
+          anchor='android.content.SharedPreferences prefs=getPreferences(0);\n        gmMode=prefs.getString("gm_mode","local");apiBase=prefs.getString("api_base","");\n        apiModel=prefs.getString("api_model","");apiKey=prefs.getString("api_key","");'
+          assert anchor in s
+          s=s.replace(anchor,'''android.content.SharedPreferences prefs=getSharedPreferences("rpg-v3-gm",MODE_PRIVATE);
+                  gmMode=prefs.getBoolean("tested",false)&&prefs.getBoolean("consent",false)?prefs.getString("mode","local"):"local";
+                  apiBase=prefs.getString("base","");apiModel=prefs.getString("model","");
+                  try{apiKey=RpgVault.read(prefs);}catch(Exception e){gmMode="local";}''')
+          s=s.replace("ApiClient.chat(apiBase,apiModel,apiKey,Campaign.clean(system),Campaign.clean(user),2048,0.3f)","RpgApi.chat(apiBase,apiModel,apiKey,Campaign.clean(system),Campaign.clean(user),4096,true)")
+          p.write_text(s)
+          PY
+          git -C gm add -- android-client
+          git -C gm diff --cached --binary > output/android-v3.patch
+          git -C gm diff --cached --stat
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Execute regression tests before building
+        run: |
+          set -o pipefail
+          PYTHONPATH=gm/android-client/src/main/python python -m unittest discover -s gm/android-client/tests -p "test_*.py" -v 2>&1 | tee output/TESTS.log
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: SDK and NDK
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_SDK_ROOT:-${ANDROID_HOME:?SDK required}}"
+          if [ ! -f "$sdk/platforms/android-35/android.jar" ] || [ ! -x "$sdk/build-tools/35.0.0/aapt2" ] || [ ! -f "$sdk/ndk/28.2.13676358/build/cmake/android.toolchain.cmake" ]; then
+            manager="$(find "$sdk/cmdline-tools" -type f -path '*/bin/sdkmanager' -print | sort -V | tail -1)"
+            test -n "$manager"
+            "$manager" --sdk_root="$sdk" "platforms;android-35" "build-tools;35.0.0" "ndk;28.2.13676358"
+          fi
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Resolve dependencies and compile Java first
+        run: |
+          set -euo pipefail
+          cd gm/android-client
+          for i in 1 2 3; do
+            if gradle --no-daemon help 2>&1 | tee ../../output/GRADLE.log; then break; fi
+            if [ "$i" = 3 ]; then exit 1; fi
+            sleep 10
+          done
+          gradle --no-daemon compileReleaseJavaWithJavac 2>&1 | tee ../../output/JAVA.log
+      - name: Build signed ARM64 APK
+        run: |
+          set -o pipefail
+          bash gm/android-client/build.sh 2>&1 | tee output/BUILD.log
+      - name: Verify and rename actual APK
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_SDK_ROOT:-${ANDROID_HOME:?SDK required}}"
+          bt="$sdk/build-tools/35.0.0"
+          mkdir -p output/apk
+          cp gm/android-client/dist/NPR-GM-Client-0.6.apk output/apk/NPR-RPG-v3.apk
+          "$bt/apksigner" verify --verbose output/apk/NPR-RPG-v3.apk
+          "$bt/aapt2" dump badging output/apk/NPR-RPG-v3.apk | tee output/BADGING.log
+          grep -q "name='org.nprgm.rpg'" output/BADGING.log
+          grep -q "org.nprgm.client.RpgActivity" output/BADGING.log
+          (cd output/apk && sha256sum NPR-RPG-v3.apk > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: NPR-RPG-v3-validation-and-source
+          path: |
+            output/*.log
+            output/android-v3.patch
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: NPR-RPG-v3-candidate-APK
+          path: output/apk/
+          if-no-files-found: error
+          retention-days: 7
