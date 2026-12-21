@@ -48,6 +48,7 @@
 - Футигакурэ, небольшая харчевня у реки · `places/futigakure-nebolshaya-kharchevnya-u-reki` · 21 ход(ов), s48–s48
 - Остров Сигэ, процедурная санитарной станции · `places/ostrov-sige-protsedurnaya-sanitarnoy-stantsii` · 21 ход(ов), s45–s45
 - Рьючидо, внутреннее святилище Хакудзя-сэннин · `places/ryuchido-vnutrennee-svyatilishche-khakudzya-sennin` · 21 ход(ов), s10–s41
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 21 ход(ов), s49–s49
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 20 ход(ов), s32–s32
@@ -55,7 +56,6 @@
 - Страна Травы, заброшенный сторожевой домик у юго-западного ответвления старой дороги · `places/strana-travy-zabroshennyy-storozhevoy-domik-u-yugo-zapadnogo` · 20 ход(ов), s13–s13
 - Ад, долина белого пепла · `places/ad-dolina-belogo-pepla` · 19 ход(ов), s34–s34
 - Страна Огня, Долина Завершения · `places/strana-ognya-dolina-zaversheniya` · 19 ход(ов), s09–s10
-- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 19 ход(ов), s49–s49
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 19 ход(ов), s44–s44
 - Сунагакуре, западный квартал · `places/sunagakure-zapadnyy-kvartal` · 19 ход(ов), s18–s18

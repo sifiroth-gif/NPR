@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.024: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
+- s49.text.023: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
 - s49.text.022: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
 - s49.text.021: линия `danzo_visit`
 - s49.text.020: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
