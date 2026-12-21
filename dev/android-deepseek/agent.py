@@ -28,8 +28,12 @@ def read(name):
     p=resolve(name)
     if not p.is_file(): return {"path":name,"error":"not found"}
     data=p.read_text(encoding="utf-8")
-    if len(data)>100000: raise ValueError("File too large; request other source")
-    return {"path":name,"sha256":sha256(data.encode()).hexdigest(),"text":data}
+    digest=sha256(data.encode()).hexdigest()
+    if len(data)>100000:
+        # Long historical documents are context, not source to edit.
+        # Keep current instructions and the latest checkpoint, with an explicit gap.
+        return {"path":name,"sha256":digest,"text":data[:42000]+"\n[Middle omitted: oversized file]\n"+data[-24000:],"truncated":True,"total_chars":len(data)}
+    return {"path":name,"sha256":digest,"text":data}
 def apply_edit(edit):
     p=resolve(edit["path"],True)
     if edit.get("op")=="create":
@@ -48,7 +52,12 @@ files=[str(p.relative_to(root)) for p in (root/"android-client").rglob("*") if p
 engine=[str(p.relative_to(npr)) for p in (npr/"rpg_engine").glob("*.py")]
 initial=["android-client/README.md","docs/NEXT.md","android-client/src/org/nprgm/client/MainActivity.java","android-client/src/org/nprgm/client/Campaign.java","android-client/src/org/nprgm/client/OriginalActivity.java","android-client/src/main/python/npr_mobile.py","android-client/AndroidManifest.xml","android-client/build.gradle"]
 system="""You are DeepSeek, an autonomous senior Android engineer. Implement the owner's TASK.md in the existing repository. You have a bounded file editing interface, no shell. JSON only. Respond with object {"analysis_summary":"brief concrete diagnosis","read":["paths"],"edits":[{"op":"replace","path":"...","old":"exact unique source fragment","new":"replacement"},{"op":"create","path":"...","text":"complete file"}],"done":false,"limitations":"honest status"}. You may issue multiple edits and file reads per round. Read actual source first. Never fake compilation or physical tests; CI separately runs unchanged build.sh. Existing tests protected. Keep edits small and exact. Read files using NPR/ prefix for read-only engine sources. No secrets, arbitrary code execution tools, live campaign data or network transfer of private sources. Prioritize a working implementation over broad plans. On last round finish coherent edits. If scope remains incomplete say exactly what remains."""
-state={"task":task,"source_files":files,"npr_engine_files":engine,"source": [read(f) for f in initial]}
+sources=[]
+for name in initial:
+    try:sources.append(read(name))
+    except (ValueError,KeyError,OSError) as e:sources.append({"path":name,"error":str(e)[:200]})
+state={"task":task,"source_files":files,"npr_engine_files":engine,"source":sources}
+print("Initial context loaded:",len(sources),"files; bytes",len(json.dumps(state,ensure_ascii=False).encode()),flush=True)
 log=[]
 # Maximum five actual model requests; no other model or unbounded retry.
 for i in range(5):
