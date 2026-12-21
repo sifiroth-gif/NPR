@@ -2,6 +2,7 @@
 import json, os, re, secrets, tempfile, time, uuid
 from pathlib import Path
 from threading import RLock
+import rpg_memory
 LOCK=RLock()
 MAX_BYTES=64*1024*1024
 SYS_PLAN="""Ты мастер текстовой RPG. Игрок управляет сознательными решениями своего героя. Мир и NPC самостоятельны. Сохраняй канон и причинность. Определи только необходимые проверки ДО получения результатов. Верни один JSON: {"checks":[{"id":"check1","reason":"основание","formula":"1d20","stat":"название характеристики или пустая строка","skill":"название навыка или пустая строка","modifier":0,"target":12,"hidden":false}]}. Для обычного действия checks=[]; никаких бросков ради бросков. Используй имена характеристик/навыков из листа. Формула NdS с необязательным +K/-K, 1..20 кубов, 2..1000 граней. Модификатор ситуации -20..20. Учитывай установленные правила. Не выдавай сцену, не вычисляй случайный результат."""
@@ -70,19 +71,33 @@ def listing(root):
         except (ValueError,OSError,KeyError,TypeError):continue
     return sorted(result,key=lambda r:r["updated"],reverse=True)
 def terms(s):return set(re.findall(r"\w{3,}",s.lower()))
-def recall(c,q):
+def recall(c,q,root=None,all_history=False):
     words=terms(q);ranks=[]
-    for t in c["turns"][:-6]:
+    past=c["turns"] if all_history else c["turns"][:-6]
+    for t in past:
         n=len(words&terms(t["player"]+" "+t["scene"]))
         if n:ranks.append((n,t["n"],t))
-    return [{"n":t["n"],"player":t["player"][:1200],"scene":t["scene"][:3000]} for _,_,t in sorted(ranks,key=lambda a:(a[0],a[1]),reverse=True)[:5]]
-def context(c,p):
-    return {"campaign":{k:c[k] for k in ("title","genre","world","rules","initial","location","hero","minutes","facts","npc")},
-            "recent":[{"n":t["n"],"player":t["player"],"scene":t["scene"]} for t in c["turns"][-6:]],
-            "recall":recall(c,p["action"]),"player":p["action"],"kind":p["kind"],"checks":p.get("results",[])}
-def prompt(c,p):
+    lexical=[t for _,_,t in sorted(ranks,key=lambda a:(a[0],a[1]),reverse=True)[:5]]
+    semantic=rpg_memory.rank(root,c["id"],past,q) if root is not None else []
+    selected=[];seen=set()
+    for i in range(max(len(lexical),len(semantic))):
+        for group in (semantic,lexical):
+            if i<len(group) and group[i]["id"] not in seen:
+                t=group[i];seen.add(t["id"]);selected.append(t)
+    return [{"n":t["n"],"player":t["player"][:1200],"scene":t["scene"][:3000]} for t in selected[:6]]
+def context(c,p,root=None):
+    world={k:c[k] for k in ("title","genre","world","rules","initial","location","hero","minutes","facts","npc")}
+    if len(world["facts"])>120:
+        words=terms(p["action"]);older=world["facts"][:-60]
+        world["facts"]=sorted(older,key=lambda f:len(terms(f)&words),reverse=True)[:60]+world["facts"][-60:]
+    if len(world["npc"])>40:
+        words=terms(p["action"]);world["npc"]=dict(sorted(world["npc"].items(),key=lambda kv:len(terms(kv[0]+" "+kv[1])&words),reverse=True)[:40])
+    return {"campaign":world,
+            "recent":[{"n":t["n"],"player":t["player"][:2400],"scene":t["scene"][-5000:]} for t in c["turns"][-4:]],
+            "recall":recall(c,p["action"],root),"player":p["action"],"kind":p["kind"],"checks":p.get("results",[])}
+def prompt(c,p,root=None):
     return {"id":p["id"],"phase":"write" if "results" in p else "plan",
-       "system":SYS_WRITE if "results" in p else SYS_PLAN,"user":json.dumps(context(c,p),ensure_ascii=False)}
+       "system":SYS_WRITE if "results" in p else SYS_PLAN,"user":json.dumps(context(c,p,root),ensure_ascii=False)}
 def begin(root,cid,action,kind="play"):
     c=load(root,cid);action=txt(action);need(kind in ("play","ooc"),"kind")
     p=c["pending"]
@@ -91,7 +106,7 @@ def begin(root,cid,action,kind="play"):
         p={"id":uuid.uuid4().hex,"revision":c["revision"],"action":action,"kind":kind}
         if kind=="ooc":p["results"]=[]
         c["pending"]=p;save(root,c)
-    return prompt(c,p)
+    return prompt(c,p,root)
 def parse_json(raw):
     raw=txt(raw,100000);fence=chr(96)*3
     if raw.startswith(fence):
@@ -100,7 +115,7 @@ def parse_json(raw):
     return obj(json.loads(raw))
 def plan(root,cid,nonce,raw):
     c=load(root,cid);p=c["pending"];need(p and p["id"]==nonce and p["revision"]==c["revision"],"pending_conflict")
-    if "results" in p:return prompt(c,p)
+    if "results" in p:return prompt(c,p,root)
     q=parse_json(raw);need(set(q)=={"checks"},"check_schema")
     specs=[];ids=set();h=c["hero"]
     for r in arr(q["checks"],6):
@@ -118,7 +133,7 @@ def plan(root,cid,nonce,raw):
     for spec,n,s in specs:
         rolls=[secrets.randbelow(s)+1 for _ in range(n)];total=sum(rolls)+spec["modifier"]
         results.append(spec|{"rolls":rolls,"total":total,"success":total>=spec["target"],"critical":"max" if n==1 and rolls[0]==s else "min" if n==1 and rolls[0]==1 else ""})
-    p["results"]=results;save(root,c);return prompt(c,p)
+    p["results"]=results;save(root,c);return prompt(c,p,root)
 def delta(c,d):
     d=obj(d);need(set(d)<={"minutes","location","resources","stats","skills","items_add","items_remove","facts","npc","conditions_add","conditions_remove"},"delta_fields")
     h=c["hero"];c["minutes"]+=integer(d.get("minutes",0),0,10080)
@@ -160,7 +175,17 @@ def restore(root,data):
     h=c["hero"];txt(h["name"],100);table(h["stats"]);table(h["skills"]);stringlist(h["inventory"],1000)
     for i,t in enumerate(c["turns"]):
         need(t["n"]==i+1,"turn_order");txt(t["player"]);txt(t["scene"],20000);need(isinstance(t.get("checks"),list),"check_schema")
-    save(root,c);return public(c)
+    # Validate the complete public shape before writing the imported copy.
+    for k in ("title","genre","world","rules","initial","location"):txt(c[k],20000,True)
+    integer(c["minutes"],0,10**12);need(c["revision"]==len(c["turns"]),"revision_mismatch")
+    for k,r in obj(h["resources"]).items():
+        txt(k,60);obj(r);integer(r["value"],0,integer(r["max"],1,1000000))
+    stringlist(h["conditions"],1000);stringlist(c["facts"],5000);obj(c["npc"])
+    need(c.get("pending") is None or isinstance(c["pending"],dict),"pending_invalid")
+    if c.get("pending"):
+        pending=c["pending"];txt(pending["action"]);need(pending["revision"]==c["revision"],"pending_conflict")
+        need(pending["kind"] in ("play","ooc"),"pending_invalid")
+    v=public(c);save(root,c);return v
 def dispatch(root,op,raw="{}"):
     with LOCK:
         p=json.loads(raw);cid=p.get("id")
@@ -171,9 +196,14 @@ def dispatch(root,op,raw="{}"):
         elif op=="plan":r=plan(root,cid,p["nonce"],p["raw"])
         elif op=="finish":r=finish(root,cid,p["nonce"],p["raw"])
         elif op=="discard":r=discard(root,cid)
-        elif op=="delete":path(root,cid).unlink();r={"ok":True}
+        elif op=="delete":
+            path(root,cid).unlink()
+            (Path(root)/".memory"/(cid+".json")).unlink(missing_ok=True)
+            r={"ok":True}
         elif op=="backup":r=load(root,cid)
         elif op=="restore":r=restore(root,p["data"])
-        elif op=="search":r=recall(load(root,cid),p["query"])
+        elif op=="search":r=recall(load(root,cid),p["query"],root,True)
+        elif op=="memory_status":r={"installed":rpg_memory.available(root)}
+        elif op=="install_memory":r=rpg_memory.install(root)
         else:fail("operation_unknown")
         return json.dumps(r,ensure_ascii=False)
