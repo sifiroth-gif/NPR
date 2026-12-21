@@ -1,6 +1,6 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s49.text.021",
+ "cursor": "s49.text.022",
  "fold_errors": [],
  "checks": [
   {
@@ -12,6 +12,16 @@
    "turn": "s49.text.020",
    "kind": "read",
    "text": "«Аки» вернулся в сцену, а его страница `npc/pinned_woman` не открыта (поле read хода). Открой её до следующей реплики: облик, что знает, что говорил (`npc/pinned_woman.talk`). Игрок давние описания забывает (s09.text.074): коротко напомни, кто это и как выглядит, — через узнавание Шики."
+  },
+  {
+   "turn": "s49.text.022",
+   "kind": "name",
+   "text": "kuroda_masao_prison_doctor: часть имени (Курода) совпадает с kuroda_mayu"
+  },
+  {
+   "turn": "s49.text.022",
+   "kind": "name",
+   "text": "kuroda_masao_prison_doctor: часть имени (Курода) совпадает с kuroda_shin"
   }
  ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
