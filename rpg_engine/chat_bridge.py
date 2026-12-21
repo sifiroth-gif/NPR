@@ -362,6 +362,10 @@ def _save_live(state, pins_dir, capsule, accepted, models, emit):
 
 def execute_dialogue(body, state, pins_dir, pins, emit, models=None, *, live=True):
     """GPT supplies prose and projection; local engine admits without a model."""
+    if body.get("model") == "nemotron-3-ultra":
+        require(live, "Ultra live mode requires the live transport")
+        from .nemotron_live import play
+        return play(body, state, pins_dir, pins, emit, models=models)
     from time import monotonic
     from .overlay import blob_sha
     start = monotonic()
@@ -531,6 +535,10 @@ def execute_consultation(body, state, pins_dir, pins, emit, models=None):
     require(set(body) == {"basis", "target", "query", "turns", "actors"}, "Invalid consultation")
     if body["basis"] != blob_sha(gitio._turn(state, "HEAD")):
         raise gitio.Conflict("Consultation basis changed")
+    if body["target"] == "nemotron_probe":
+        require(body["query"] == "NPR_ULTRA_OK" and not body["turns"] and not body["actors"], "Invalid Ultra probe")
+        from .nemotron_live import UltraModels
+        return UltraModels(emit).probe()
     ctx = _context(state, pins_dir, pins, local_only=True)
     request = {key: body[key] for key in ("target", "query", "turns", "actors")}
     if request["target"] == "memory":
@@ -741,7 +749,12 @@ def _plain_worker(chat, state, ref, raw, request, seal):
             result["repair_trace"] = [f"{Path(frame.filename).name}:{frame.name}:{frame.lineno}"
                                       for frame in traceback.extract_tb(error.__traceback__)[-8:]]
     _fold_output(result.get("status") == "saved")
-    envelope = {"nonce": nonce, "roles": ROLES, **result, "request_sha256": digest}
+    roles = ROLES
+    if body.get("model") == "nemotron-3-ultra" or body.get("target") == "nemotron_probe":
+        from .nemotron_live import ROLES as roles
+    elif op in ("resume", "discard_draft"):
+        roles = prior.get("roles", ROLES)
+    envelope = {"nonce": nonce, "roles": roles, **result, "request_sha256": digest}
     saved_files[RESULT] = envelope
     started = monotonic()
     _send(chat, ref, raw, saved_files)
