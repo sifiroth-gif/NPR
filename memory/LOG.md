@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.008: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
+- s49.text.007: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.006: Данзо Шимура (`npc/danzo`), вещь `fuchikage_hat`, линия `danzo_visit`
 - s49.text.005: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `shiki_carried_gear_s35`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_communicator`, линия `danzo_visit`
 - s49.text.004: nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `shiki_senkage_identity`, вещь `inv_communicator`, линия `danzo_visit`
@@ -41,5 +43,3 @@
 - s48.text.052: Тобирама Сенджу (`npc/tobirama`)
 - s48.text.051: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), план сюжета
 - s48.text.050: Наруто Узумаки (`npc/naruto`)
-- s48.text.049: Наруто Узумаки (`npc/naruto`)
-- s48.text.048: Наруто Узумаки (`npc/naruto`)
