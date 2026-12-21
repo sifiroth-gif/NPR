@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.012",
+  "cursor": "s49.text.013",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.012",
+          "seen": "s49.text.013",
           "state": "Сидит, после кашля воспользовался платком, который дал Накамура; сохраняет внимание к разговору."
         },
         {
@@ -1700,7 +1700,7 @@
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s49.text.012"
+        "s49.text.013"
       ]
     },
     "dark_young_guide_s23": {
@@ -4417,7 +4417,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4425,13 +4425,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:08:00",
-          "excerpt": "очти незаметное среди глубоких морщин. — «История ещё рассудит нас», — ***произнёс он.*** — Да. Помню. Накамура взглянул на обоих собеседников. Ему, судя по всему, эта фраза была незнакома. А Шики вдруг с необычайной отчётливостью увидел заснеженный двор резид",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.010"
         },
         {
           "at": "0028-09-18T11:10:00",
@@ -4446,6 +4439,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.012"
+        },
+        {
+          "at": "0028-09-18T11:13:00",
+          "excerpt": "вало где-то за стенами учреждения. — Маленькое, говорите? — ***сухо переспросил старик.*** Он долго молчал. Накамура открыл папку и сделал короткую запись о необходимости уточнить у тюремного врача назначенное Данзо обезболивание. За всё время посещения он уже",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.013"
         }
       ],
       "projections": [
@@ -10968,7 +10968,7 @@
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 34,
+      "mention_count": 35,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -10976,13 +10976,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T11:08:00",
-          "excerpt": "очти незаметное среди глубоких морщин. — «История ещё рассудит нас», — ***произнёс он.*** — Да. Помню. Накамура взглянул на обоих собеседников. Ему, судя по всему, эта фраза была незнакома. А Шики вдруг с необычайной отчётливостью увидел заснеженный двор резид",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.010"
         },
         {
           "at": "0028-09-18T11:10:00",
@@ -10997,12 +10990,19 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.012"
+        },
+        {
+          "at": "0028-09-18T11:13:00",
+          "excerpt": "вало где-то за стенами учреждения. — Маленькое, говорите? — ***сухо переспросил старик.*** Он долго молчал. Накамура открыл папку и сделал короткую запись о необходимости уточнить у тюремного врача назначенное Данзо обезболивание. За всё время посещения он уже",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.013"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.012",
+          "seen": "s49.text.013",
           "state": "Сопровождает встречу, сидит сбоку от стола с папкой."
         },
         {
@@ -11013,7 +11013,7 @@
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
         "recovery/HOT.json",
-        "s49.text.012"
+        "s49.text.013"
       ]
     },
     "nao": {
@@ -19938,14 +19938,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.012",
+        "s49.text.013",
         "s49.text.005",
         "s49.text.006",
         "s49.text.007",
         "s49.text.008",
         "s49.text.009",
         "s49.text.010",
-        "s49.text.011"
+        "s49.text.011",
+        "s49.text.012"
       ]
     },
     "place:4f0ad7ebe456b364": {
@@ -40728,7 +40729,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.012",
+          "seen": "s49.text.013",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43122,11 +43123,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики подтвердил знание о прежнем намерении Данзо, перешёл на «ты» и предложил обсудить самое важное, по его мнению, событие в мире. Данзо готов слушать."
+          "state": "Шики указал на сотрудничество как важнейшее изменение мира. Данзо высказал условие устойчивости союза при расхождении интересов и допустил, что собственная политика способствовала изоляции Листа."
         }
       ],
       "sources": [
-        "s49.text.012"
+        "s49.text.013"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -45002,5 +45003,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4756
+  "source_turns_indexed": 4757
 }
