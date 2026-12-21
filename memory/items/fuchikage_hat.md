@@ -2,15 +2,14 @@
 
 - name: Нефритовая шляпа Сэнкагэ
 - holder: shiki
-- where: worn
-- state: Надета перед выходом из резиденции.
+- where: shiki
+- state: Снята при входе, в руках.
 - since: s43.text.024
 - why: s47.text.027: снял шляпу; s47.text.032: убрал на полку.
-- turn: s49.text.055
+- turn: s49.text.056
 - count: 1
 
 ## Изменения по ходам
-- s46.text.068: holder: shiki; where: на голове Шики; state: Надета.
 - s46.text.070: holder: shiki; where: в руках Шики; state: Снята.
 - s46.text.071: was: holder: shiki; where: вешалка в кабинете Сэнкагэ; state: Повешена Шики, не надета.; now: holder: shiki; where: стол в библиотеке академии Конохи; state: Снята, лежит рядом с Шики.
 - s47.text.001: was: holder: shiki; where: стол в библиотеке академии Конохи; state: Снята, лежит рядом с Шики.; now: holder: shiki; where: на голове Шики; state: Надета.
@@ -25,3 +24,4 @@
 - s49.text.025: was: where: Страна Огня:комната для свиданий, спинка стула Шики; now: where: Страна Огня:медицинская часть исправительного учреждения, свободный стул
 - s49.text.044: was: where: Страна Огня:медицинская часть исправительного учреждения, свободный стул; now: where: shiki; state: В руке Шики.
 - s49.text.055: was: where: shiki; now: where: worn; state: Надета перед выходом из резиденции.
+- s49.text.056: was: where: worn; now: where: shiki; state: Снята при входе, в руках.
