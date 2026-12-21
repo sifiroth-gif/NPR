@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.039",
+  "cursor": "s49.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.039",
+          "seen": "s49.text.041",
           "state": "После операции .039: временный аутологичный внешний контур устранён, самостоятельное кровообращение устойчиво. В обследованных артериях восстановлена проходимость и структура стенок, устранены выявленные патологические кальцификаты и атеросклеротические измене"
         },
         {
@@ -1699,8 +1699,7 @@
       ],
       "sources": [
         "recovery/cast/danzo.json",
-        "recovery/HOT.json",
-        "s49.text.039"
+        "recovery/HOT.json"
       ]
     },
     "dark_young_guide_s23": {
@@ -4417,7 +4416,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4425,13 +4424,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T13:58:00",
-          "excerpt": "отово, — сообщил Курода. Он придвинул табурет к аппаратуре. На экране бежала линия сердечного ритма Данзо. Накамура сел у двери, стараясь не занимать рабочего пространства врачей. **Ход Шики.** Шики заверил Итачи, что в порядке, обещал рассказать позднее и зав",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.037"
         },
         {
           "at": "0028-09-18T14:01:00",
@@ -4446,6 +4438,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.039"
+        },
+        {
+          "at": "0028-09-18T19:17:00",
+          "excerpt": "только вам, но и собственному телу. Не уверен, что второе окажется легче. Курода снял очки и потёр переносицу. Накамура тем временем принёс из соседнего помещения стакан воды и поставил его на край стола возле Шики. **Ход Шики.** Утомлённый Шики сел, переложил",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.040"
         }
       ],
       "projections": [
@@ -5498,11 +5497,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s49.text.039"
+          "turn": "s49.text.041"
         }
       ],
       "sources": [
-        "s49.text.039"
+        "s49.text.041"
       ]
     },
     "inv_strap": {
@@ -8217,8 +8216,7 @@
     "kuroda_masao_prison_doctor": {
       "aliases": [
         "kuroda masao prison doctor",
-        "Курода Масао",
-        "kuroda_masao_prison_doctor"
+        "Курода Масао"
       ],
       "facts": [],
       "id": "kuroda_masao_prison_doctor",
@@ -8236,7 +8234,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.039",
+          "seen": "s49.text.041",
           "state": "Подготовил мониторинг Данзо, закрепил электроды и манжету."
         },
         {
@@ -8245,8 +8243,7 @@
       ],
       "sources": [
         "recovery/cast/kuroda_masao_prison_doctor.json",
-        "recovery/HOT.json",
-        "s49.text.039"
+        "recovery/HOT.json"
       ]
     },
     "kuroda_mayu": {
@@ -10996,14 +10993,13 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура",
-        "nakamura_fire_prison"
+        "Накамура"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 53,
+      "mention_count": 54,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -11011,13 +11007,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T13:58:00",
-          "excerpt": "отово, — сообщил Курода. Он придвинул табурет к аппаратуре. На экране бежала линия сердечного ритма Данзо. Накамура сел у двери, стараясь не занимать рабочего пространства врачей. **Ход Шики.** Шики заверил Итачи, что в порядке, обещал рассказать позднее и зав",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.037"
         },
         {
           "at": "0028-09-18T14:01:00",
@@ -11032,12 +11021,19 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.039"
+        },
+        {
+          "at": "0028-09-18T19:17:00",
+          "excerpt": "только вам, но и собственному телу. Не уверен, что второе окажется легче. Курода снял очки и потёр переносицу. Накамура тем временем принёс из соседнего помещения стакан воды и поставил его на край стола возле Шики. **Ход Шики.** Утомлённый Шики сел, переложил",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.040"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.039",
+          "seen": "s49.text.041",
           "state": "Присутствовал при операции после согласования порядка передачи донорского глаза. Обеспечил охрану хранения глаза до прибытия представителя Конохи."
         },
         {
@@ -11047,8 +11043,7 @@
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
-        "recovery/HOT.json",
-        "s49.text.039"
+        "recovery/HOT.json"
       ]
     },
     "nao": {
@@ -37284,7 +37279,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.039",
+        "s49.text.041",
         "s49.text.025",
         "s49.text.026",
         "s49.text.027",
@@ -37298,7 +37293,9 @@
         "s49.text.035",
         "s49.text.036",
         "s49.text.037",
-        "s49.text.038"
+        "s49.text.038",
+        "s49.text.039",
+        "s49.text.040"
       ]
     },
     "place:fca1ee54509ebcf0": {
@@ -40808,17 +40805,17 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.039",
-          "state": "Операция завершена, собственные отростки убраны, сознание ясное; выраженная мышечная усталость и болезненное напряжение спины после длительного направленного воздействия, руки слушаются. Обычная собственная физиология сохранена. Исследованные генетические матр"
+          "seen": "s49.text.041",
+          "state": "Встал со стула; сохраняются выраженная мышечная усталость и тупая боль в спине, сознание ясное."
         },
         {
-          "state": "Операция завершена, собственные отростки убраны, сознание ясное; выраженная мышечная усталость и болезненное напряжение спины после длительного направленного воздействия, руки слушаются. Обычная собственная физиология сохранена. Исследованные генетические матр"
+          "state": "Встал со стула; сохраняются выраженная мышечная усталость и тупая боль в спине, сознание ясное."
         }
       ],
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s49.text.039"
+        "s49.text.041"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -41584,9 +41581,14 @@
           "turn": "s20.text.003"
         }
       ],
-      "projections": [],
+      "projections": [
+        {
+          "holder": "kuroda_masao_prison_doctor",
+          "since": "s49.text.040"
+        }
+      ],
       "sources": [
-        "s49.text.039"
+        "s49.text.040"
       ]
     },
     "shizune": {
@@ -43227,11 +43229,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Операция завершена 19:13. Структурные цели лечения достигнуты: сердце, сосуды, неврома, атрофия, остаточные чужие клетки, собственный правый глаз. Рука не выращивалась. Данзо под наблюдением, долговременная функция ещё не испытана. Глаз Шисуи неповреждённым помещён на охраняемое хранение до передачи Конохе; самой передачи ещё не"
+          "state": "Операция завершена, Данзо под наблюдением. Курода принёс большое зеркало по просьбе Шики для предполагаемого упражнения; упражнение ещё не показано. Глаз Шисуи хранится под охраной до передачи Конохе. Обещания передать слова Тобираме и прислать фотографию остаются."
         }
       ],
       "sources": [
-        "s49.text.039"
+        "s49.text.041"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -45023,7 +45025,7 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s49.text.039",
+      "source": "s49.text.041",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45104,8 +45106,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shisui_right_eye_s49",
+      "source": "s49.text.040",
+      "status": "projected",
+      "to": "kuroda_masao_prison_doctor",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4783
+  "source_turns_indexed": 4785
 }

@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.041: вещь `inv_senkage_mantle`, линия `danzo_visit`
+- s49.text.040: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), вещь `inv_senkage_mantle`, вещь `shisui_right_eye_s49`, линия `danzo_visit`
 - s49.text.039: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `inv_senkage_mantle`, вещь `shisui_right_eye_s49`, линия `danzo_visit`
 - s49.text.038: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
 - s49.text.037: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), вещь `inv_communicator`, линия `danzo_visit`
@@ -59,5 +61,3 @@
 - s48.text.086: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s48.text.085: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`
 - s48.text.083: Мугами Юи (`npc/mugami_yui`)
-- s48.text.082: линия `exam_yui_28_09`
-- s48.text.081: линия `exam_yui_28_09`
