@@ -155,6 +155,47 @@ public final class RpgActivity extends Activity {
         raw=raw.trim();String f=new String(new char[]{96,96,96});if(raw.startsWith(f)){int n=raw.indexOf('\n');if(n>=0)raw=raw.substring(n+1);if(raw.endsWith(f))raw=raw.substring(0,raw.length()-3);}
         return new JSONObject(raw);
     }
+    // Each batch requests only missing fields; earlier successful batches remain usable
+    // even if the provider refuses or truncates a later request.
+    JSONObject suggestInBatches(JSONObject idea,String detailKey,String[] primary,String[] detail,String role)throws Exception{
+        JSONObject working=new JSONObject(idea.toString());
+        JSONObject nested=working.optJSONObject(detailKey);
+        if(nested==null){nested=j();working.put(detailKey,nested);}
+        JSONObject patch=j(),detailPatch=j();patch.put(detailKey,detailPatch);
+        ArrayList<String> missing=new ArrayList<>();
+        for(String k:primary)if(s(working,k).isEmpty())missing.add(k);
+        for(String k:detail)if(s(nested,k).isEmpty())missing.add(detailKey+"."+k);
+        int completed=0;String problem="";
+        for(int i=0;i<missing.size();i+=3){
+            List<String> group=missing.subList(i,Math.min(i+3,missing.size()));
+            JSONObject input=j("known",working,"requested_fields",new JSONArray(group));
+            String sys=role+" Заполни ТОЛЬКО запрошенные поля. Верни плоский JSON, ключи точно как в requested_fields, включая точки. "
+                +"Каждое значение — содержательная русская строка примерно 1–3 предложения, до 500 символов. "
+                +"Не повторяй известные данные и не добавляй других ключей. Согласуй предложения с уже заданными сведениями.";
+            try{
+                JSONObject p=proposed(ask(j("system",sys,"user",input.toString()),1800));
+                for(String k:group){
+                    Object raw=p.opt(k);
+                    if(!(raw instanceof String))throw new IOException("missing_suggestion");
+                    String v=((String)raw).trim();
+                    if(v.isEmpty()||v.length()>2000)throw new IOException("invalid_suggestion");
+                }
+                for(String k:group){
+                    String v=p.getString(k).trim();
+                    if(k.startsWith(detailKey+".")){String d=k.substring(detailKey.length()+1);nested.put(d,v);detailPatch.put(d,v);}
+                    else{working.put(k,v);patch.put(k,v);}
+                    completed++;
+                }
+            }catch(Exception e){problem=error(e);break;}
+        }
+        patch.put("_completed",completed).put("_remaining",missing.size()-completed).put("_problem",problem);
+        return patch;
+    }
+    void suggestionNotice(JSONObject p){
+        int n=p.optInt("_completed"),left=p.optInt("_remaining");
+        if(left==0)note(n==0?"Все поля уже заполнены.":"Заполнено полей: "+n+". Проверь и отредактируй предложения.",false);
+        else note("Заполнено: "+n+". Осталось: "+left+". "+s(p,"_problem")+" Повторный запуск запросит только пустые поля.",true);
+    }
     void wizardWorld(){
         wizardTop("Создай свой мир","Мастер может дополнить твою идею. Все поля доступны для редактирования.",1);
         LinearLayout c=card(body);
@@ -170,11 +211,10 @@ public final class RpgActivity extends Activity {
             if(!ready()){note("Сначала подключи ведущего в разделе «Ведущий». Можно заполнить мир самостоятельно.",true);return;}
             if(val(world).isEmpty()&&val(name).isEmpty()){note("Введи хотя бы идею мира или название.",true);return;}
             JSONObject idea=j("title",val(name),"genre",val(genre),"world",val(world),"location",val(place),"initial",val(start),"world_details",collect(WORLD_KEYS,ws));
-            String sys="Ты создатель мира литературной RPG. Развивай замысел игрока, не противоречь заполненным полям. Предложи только видимые, общедоступные сведения, без будущих сюжетных спойлеров. Верни JSON: title, world, location, initial и world_details (era, places, society, magic, tension, tone). Значения — короткие русские строки; world_details — объект. Не решай действия героя.";
-            task("Мастер разрабатывает устройство мира…",()->proposed(ask(j("system",sys,"user",idea.toString()),3000)),p->{
+            task("Мастер разрабатывает мир по частям…",()->suggestInBatches(idea,"world_details",new String[]{"title","world","location","initial"},WORLD_KEYS,"Ты создаёшь устройство мира литературной RPG. Развивай идею игрока без спойлеров и противоречий."),p->{
                 fillBlank(name,s(p,"title"));fillBlank(world,s(p,"world"));fillBlank(place,s(p,"location"));fillBlank(start,s(p,"initial"));JSONObject d=p.optJSONObject("world_details");
                 if(d!=null)for(int i=0;i<ws.length;i++)fillBlank(ws[i],s(d,WORLD_KEYS[i]));
-                note("Предложения добавлены в пустые поля. Проверь и отредактируй их.",false);
+                suggestionNotice(p);
             });
         });
         btn(footer,"Далее · персонаж",true,()->{
@@ -196,10 +236,9 @@ public final class RpgActivity extends Activity {
         btn(c,"Предложить детали персонажа",false,()->{
             if(!ready()){note("Для предложений подключи ведущего заранее.",true);return;}
             JSONObject idea=j("world",s(wizard,"world"),"genre",s(wizard,"genre"),"world_details",wizard.optJSONObject("world_details"),"name",val(name),"bio",val(bio),"details",collect(HERO_KEYS,hs));
-            String sys="Ты помогаешь создать психологически достоверного персонажа для текстовой RPG. Не переопределяй заданные игроком факты. Предложи индивидуальную биографию, противоречивые мотивы, связи и разумные ограничения. Верни JSON с name, bio, details (age, origin, occupation, appearance, personality, motivation, relationships, abilities). Это предложения, игрок сохраняет право выбора.";
-            task("Мастер предлагает детали героя…",()->proposed(ask(j("system",sys,"user",idea.toString()),2800)),p->{
+            task("Мастер создаёт героя по частям…",()->suggestInBatches(idea,"details",new String[]{"name","bio"},HERO_KEYS,"Ты разрабатываешь психологически достоверного персонажа. Не меняй заданные игроком факты."),p->{
                 fillBlank(name,s(p,"name"));fillBlank(bio,s(p,"bio"));JSONObject d=p.optJSONObject("details");if(d!=null)for(int i=0;i<hs.length;i++)fillBlank(hs[i],s(d,HERO_KEYS[i]));
-                note("Добавлены только предложения для пустых полей.",false);
+                suggestionNotice(p);
             });
         });
         Runnable save=()->{try{h.put("name",val(name)).put("bio",val(bio)).put("details",collect(HERO_KEYS,hs));}catch(Exception e){throw new IllegalArgumentException(e);}};
@@ -317,16 +356,23 @@ public final class RpgActivity extends Activity {
             String b=val(endpoint),k=val(key);
             task("Запрос списка моделей…",()->RpgApi.models(b,k),ids->new AlertDialog.Builder(this).setTitle("Модель ведущего").setItems(ids,(d,i)->model.setText(ids[i])).setNegativeButton("Отмена",null).show());
         });
+        gap(api,10);label(api,"Бюджет ответа (токены)",14,MUTED,true);
+        int[] budgets={2048,4096,8192,16384,32768};
+        String[] budgetNames={"2 048 — малый","4 096 — умеренный","8 192 — стандарт","16 384 — большой","32 768 — расширенный"};
+        Spinner budget=new Spinner(this);budget.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,budgetNames));api.addView(budget);
+        int selectedBudget=2;for(int i=0;i<budgets.length;i++)if(budgets[i]==profile.getInt("output_budget",8192))selectedBudget=i;budget.setSelection(selectedBudget);
+        label(api,"Это верхний предел одного ответа, включая рассуждения, если провайдер учитывает их. Выбирай допустимое для своей модели значение. Повторный запрос может расходовать токены.",13,MUTED,false);
+        btn(api,"Сохранить бюджет ответа",false,()->{profile.edit().putInt("output_budget",budgets[budget.getSelectedItemPosition()]).apply();note("Бюджет сохранён. Повторная проверка API не нужна.",false);});
         CheckBox consent=new CheckBox(this);consent.setTextColor(TEXT);consent.setText("Разрешаю отправлять контекст этой игры выбранному API");consent.setChecked(profile.getBoolean("consent",false));api.addView(consent);
         btn(api,"Проверить и подключить",true,()->{
             if(!consent.isChecked()){note("Подтверди передачу контекста выбранному сервису.",true);return;}
-            String b=val(endpoint),m=val(model),k=val(key);
+            String b=val(endpoint),m=val(model),k=val(key);int selectedCap=budgets[budget.getSelectedItemPosition()];
             if(m.isEmpty()){note("Сначала выбери модель.",true);return;}
             task("Проверка API: ждём реального ответа модели…",()->{
                 String normalized=RpgApi.base(b);String reply=RpgApi.chat(normalized,m,k,"Ответь кратко.","Ответь NPR_OK",1024,false);
                 if(reply.trim().isEmpty())throw new IOException("empty_content");
                 RpgVault.store(profile,k);
-                if(!profile.edit().putString("base",normalized).putString("model",m).putString("mode","api").putString("label",m).putBoolean("tested",true).putBoolean("consent",true).commit())throw new IOException("preferences");
+                if(!profile.edit().putString("base",normalized).putString("model",m).putString("mode","api").putString("label",m).putInt("output_budget",selectedCap).putBoolean("tested",true).putBoolean("consent",true).commit())throw new IOException("preferences");
                 return reply;
             },reply->{connection();note("API проверен: модель действительно ответила. Ведущий готов к игре.",false);});
         });
@@ -361,7 +407,18 @@ public final class RpgActivity extends Activity {
         String system=s(packet,"system"),user=s(packet,"user");
         if("api".equals(profile.getString("mode",""))){
             if(!profile.getBoolean("consent",false))throw new IOException("consent_required");
-            return RpgApi.chat(profile.getString("base",""),profile.getString("model",""),RpgVault.read(profile),system,user,limit,true);
+            String endpoint=profile.getString("base",""),model=profile.getString("model",""),key=RpgVault.read(profile);
+            int cap=Math.max(2048,Math.min(profile.getInt("output_budget",8192),32768));
+            int initial=Math.min(cap,Math.max(256,limit));
+            try{return RpgApi.chat(endpoint,model,key,system,user,initial,true);}
+            catch(IOException e){
+                String message=e.getMessage()==null?"":e.getMessage();
+                // Only output exhaustion warrants automatic retry; never retry quota,
+                // auth or context failures. Keep the same input and saved dice.
+                if(!message.startsWith("truncated_output_")||initial>=cap)throw e;
+                int next=Math.min(cap,Math.max(initial+1024,initial*2));
+                return RpgApi.chat(endpoint,model,key,system,user,next,true);
+            }
         }
         return localChat(system,user,Math.min(limit,2048));
     }
