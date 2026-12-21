@@ -35,10 +35,10 @@
 - Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 27 ход(ов), s48–s48
 - Конохагакуре, Академия шиноби · `places/konokhagakure-akademiya-shinobi` · 26 ход(ов), s01–s46
 - Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 26 ход(ов), s05–s39
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 26 ход(ов), s49–s49
 - Страна Звука, Кагэн · `places/strana-zvuka-kagen` · 26 ход(ов), s09–s09
 - Конохагакуре, тренировочный полигон №10 · `places/konokhagakure-trenirovochnyy-poligon-n10` · 25 ход(ов), s18–s18
 - Страна Молнии, Черепаший остров · `places/strana-molnii-cherepashiy-ostrov` · 25 ход(ов), s25–s26
-- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 25 ход(ов), s49–s49
 - Страна Звука, комплекс Кагэн · `places/strana-zvuka-kompleks-kagen` · 25 ход(ов), s08–s09
 - Черепаший остров, дом Шики и Карин · `places/cherepashiy-ostrov-dom-shiki-i-karin` · 24 ход(ов), s27–s28
 - Кусагакуре, резиденция главы · `places/kusagakure-rezidentsiya-glavy` · 23 ход(ов), s05–s39

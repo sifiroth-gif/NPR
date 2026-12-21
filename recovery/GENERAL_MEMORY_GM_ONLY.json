@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.028",
+  "cursor": "s49.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.028",
+          "seen": "s49.text.029",
           "state": "Диагностика 18.09 12:04–13:32: коронарный атеросклероз, наиболее выраженное сужение передней межжелудочковой ветви; вероятная стабильная стенокардия напряжения. Гипертоническое поражение сердца, концентрическая гипертрофия ЛЖ и интерстициальный фиброз, вероятн"
         },
         {
@@ -1700,7 +1700,7 @@
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s49.text.028"
+        "s49.text.029"
       ]
     },
     "dark_young_guide_s23": {
@@ -8236,13 +8236,13 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.028"
+          "seen": "s49.text.029"
         }
       ],
       "sources": [
         "recovery/cast/kuroda_masao_prison_doctor.json",
         "recovery/HOT.json",
-        "s49.text.028"
+        "s49.text.029"
       ]
     },
     "kuroda_mayu": {
@@ -10992,7 +10992,8 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура"
+        "Накамура",
+        "nakamura_fire_prison"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
@@ -11032,7 +11033,7 @@
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.028",
+          "seen": "s49.text.029",
           "state": "Сопроводил участников в медицинскую часть, присутствует при консультации."
         },
         {
@@ -11042,7 +11043,8 @@
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s49.text.029"
       ]
     },
     "nao": {
@@ -37278,10 +37280,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.028",
+        "s49.text.029",
         "s49.text.025",
         "s49.text.026",
-        "s49.text.027"
+        "s49.text.027",
+        "s49.text.028"
       ]
     },
     "place:fca1ee54509ebcf0": {
@@ -40791,7 +40794,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.028",
+          "seen": "s49.text.029",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -43185,11 +43188,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Расширенная диагностика завершена. Подтверждены структурные сердечно-сосудистые изменения, вероятная стенокардия и диастолическая дисфункция, неврома, фантомная боль, саркопения и локальные остатки клеток Первого. Возможна разработка аутологичной реконструкции руки; основное лечение пока не начато, функциональные кардиологически"
+          "state": "Итоговые диагнозы расширенного обследования сообщены вслух в .029; Курода записал, Данзо спросил о тяжести состояния сердца. Функциональные кардиологические показатели требуют уточнения, лечение и реконструкция не начаты. Обещания передать слова Тобираме и прислать фотографию остаются."
         }
       ],
       "sources": [
-        "s49.text.028"
+        "s49.text.029"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -45065,5 +45068,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4772
+  "source_turns_indexed": 4773
 }
