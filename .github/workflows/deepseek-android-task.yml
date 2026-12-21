@@ -1,0 +1,96 @@
+name: DeepSeek isolated Android development
+on:
+  push:
+    branches: [experiment/deepseek-android-20261221]
+    paths: ['.github/workflows/deepseek-android-task.yml']
+permissions:
+  contents: read
+concurrency:
+  group: deepseek-android-task-20261221
+  cancel-in-progress: false
+jobs:
+  develop:
+    if: github.ref == 'refs/heads/experiment/deepseek-android-20261221'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: npr
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: sifiroth-gif/NPR-GM
+          ref: dc34cdcfd67964fe0bb2655341aa6901bd168f47
+          path: gm
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Delegate bounded implementation to DeepSeek
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python npr/dev/android-deepseek/agent.py gm npr output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: DeepSeek-Android-source-and-report
+          path: output/
+          if-no-files-found: warn
+          retention-days: 7
+  build:
+    needs: develop
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: sifiroth-gif/NPR-GM
+          ref: dc34cdcfd67964fe0bb2655341aa6901bd168f47
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: DeepSeek-Android-source-and-report
+          path: output
+      - name: Apply generated source patch
+        run: |
+          git apply --check output/android-client.patch
+          git apply output/android-client.patch
+          git diff --stat
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: SDK and NDK
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_SDK_ROOT:-${ANDROID_HOME:?SDK required}}"
+          if [ ! -f "$sdk/platforms/android-35/android.jar" ] || [ ! -x "$sdk/build-tools/35.0.0/aapt2" ] || [ ! -f "$sdk/ndk/28.2.13676358/build/cmake/android.toolchain.cmake" ]; then
+            manager="$(find "$sdk/cmdline-tools" -type f -path '*/bin/sdkmanager' -print | sort -V | tail -1)"
+            test -n "$manager"
+            "$manager" --sdk_root="$sdk" "platforms;android-35" "build-tools;35.0.0" "ndk;28.2.13676358"
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Existing tests and native Android build
+        run: |
+          set -o pipefail
+          bash android-client/build.sh 2>&1 | tee output/BUILD.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: DeepSeek-Android-build-log
+          path: output/BUILD.log
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: NPR-Android-DeepSeek-candidate-APK
+          path: android-client/dist/
+          if-no-files-found: error
+          retention-days: 7
