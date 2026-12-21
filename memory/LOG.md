@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.052: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
+- s49.text.051: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Наруто Узумаки (`npc/naruto`), линия `danzo_visit`
 - s49.text.050: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), линия `danzo_visit`
 - s49.text.049: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), линия `danzo_visit`
 - s49.text.048: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), линия `danzo_visit`
@@ -60,5 +62,3 @@
 - s48.text.096: линия `throwing_training`, бой
 - s48.text.095: линия `throwing_training`, бой
 - s48.text.094: линия `throwing_training`
-- s48.text.093: линия `throwing_training`, бой
-- s48.text.092: вещь `market_kunai_s37_062`, линия `throwing_training`, бой

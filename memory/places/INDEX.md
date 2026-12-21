@@ -105,6 +105,7 @@
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 10 ход(ов), s46–s49
 - Футигакурэ, тренировочная площадка · `places/futigakure-trenirovochnaya-ploshchadka` · 10 ход(ов), s48–s48
 - Конохагакуре, арена экзамена · `places/konokhagakure-arena-ekzamena` · 10 ход(ов), s42–s42
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
@@ -123,7 +124,6 @@
 - Футигакурэ, берег реки за дальним причалом · `places/futigakure-bereg-reki-za-dalnim-prichalom` · 8 ход(ов), s46–s46
 - Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 8 ход(ов), s43–s44
 - Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 8 ход(ов), s48–s48
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 8 ход(ов), s46–s49
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
