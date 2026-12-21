@@ -3,9 +3,9 @@
 - name: Личный коммуникатор Шики
 - holder: shiki
 - where: in:inv_inner_clothes
-- state: Убран в карман.
+- state: При Шики, ещё не сдан.
 - since: s47.text.032
-- turn: s49.text.002
+- turn: s49.text.004
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
@@ -15,3 +15,5 @@
 - s48.text.027: was: holder: shiki; now: holder: shiki
 - s49.text.001: was: where: in:inv_inner_clothes; now: where: held; state: Открыто входящее сообщение Наруто.
 - s49.text.002: was: where: held; now: where: in:inv_inner_clothes; state: Убран в карман.
+- s49.text.003: was: where: in:inv_inner_clothes; now: where: held; state: Получены сведения о месте встречи и времени посещения.
+- s49.text.004: was: where: held; now: where: in:inv_inner_clothes; state: При Шики, ещё не сдан.

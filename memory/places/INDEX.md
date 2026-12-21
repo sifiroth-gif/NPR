@@ -12,8 +12,8 @@
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 58 ход(ов), s09–s44
 - Конохагакуре, Центральная башня · `places/konokhagakure-tsentralnaya-bashnya` · 57 ход(ов), s01–s01
 - Северная граница Страны Рек, подземное убежище Орочимару · `places/severnaya-granitsa-strany-rek-podzemnoe-ubezhishche-orochima` · 57 ход(ов), s15–s19
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 56 ход(ов), s46–s49
 - Страна Огня, восточная гавань · `places/strana-ognya-vostochnaya-gavan` · 56 ход(ов), s13–s18
-- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 55 ход(ов), s46–s48
 - Кумогакуре, госпиталь · `places/kumogakure-gospital` · 52 ход(ов), s26–s28
 - Страна Воды, Киригакуре · `places/strana-vody-kirigakure` · 52 ход(ов), s18–s19
 - Кусагакуре, Центральный госпиталь · `places/kusagakure-tsentralnyy-gospital` · 50 ход(ов), s02–s08
@@ -527,6 +527,7 @@
 - Страна Огня, производственная мастерская «Хокурё» · `places/strana-ognya-proizvodstvennaya-masterskaya-khokure` · 1 ход(ов), s40–s40
 - Страна Огня, развилка лесных дорог западного направления · `places/strana-ognya-razvilka-lesnykh-dorog-zapadnogo-napravleniya` · 1 ход(ов), s19–s19
 - Страна Огня, северо-восточная граница · `places/strana-ognya-severo-vostochnaya-granitsa` · 1 ход(ов), s25–s25
+- Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 1 ход(ов), s49–s49
 - Страна Огня, восточный торговый тракт · `places/strana-ognya-vostochnyy-torgovyy-trakt` · 1 ход(ов), s16–s16
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
 - Страна Рек, берег у склада возле старой переправы · `places/strana-rek-bereg-u-sklada-vozle-staroy-perepravy` · 1 ход(ов), s42–s42

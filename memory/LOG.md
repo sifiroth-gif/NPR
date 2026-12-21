@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.004: nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `shiki_senkage_identity`, вещь `inv_communicator`, линия `danzo_visit`
+- s49.text.003: вещь `inv_communicator`, линия `danzo_visit`
 - s49.text.002: вещь `market_kunai_s37_062`, вещь `inv_communicator`, вещь `shiki_carried_gear_s35`, вещь `shiki_medical_kit`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_protector`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, линия `danzo_visit`
 - s49.text.001: вещь `market_kunai_s37_062`, вещь `inv_communicator`, линия `danzo_visit`
 - s48.text.101: вещь `market_kunai_s37_062`
@@ -41,5 +43,3 @@
 - s48.text.048: Наруто Узумаки (`npc/naruto`)
 - s48.text.047: Наруто Узумаки (`npc/naruto`)
 - s48.text.046: Наруто Узумаки (`npc/naruto`)
-- s48.text.045: Наруто Узумаки (`npc/naruto`)
-- s48.text.044: Наруто Узумаки (`npc/naruto`)

@@ -1,7 +1,18 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s49.text.002",
+ "cursor": "s49.text.004",
  "fold_errors": [],
- "checks": [],
+ "checks": [
+  {
+   "turn": "s49.text.004",
+   "kind": "name",
+   "text": "nakamura_fire_prison: часть имени (Накамура) совпадает с aoki_doctor_miho"
+  },
+  {
+   "turn": "s49.text.004",
+   "kind": "name",
+   "text": "nakamura_fire_prison: имя «Накамура» уже носит hell_inmate_nakamura"
+  }
+ ],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
