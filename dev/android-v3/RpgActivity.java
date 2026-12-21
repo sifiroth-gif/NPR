@@ -106,8 +106,66 @@ public final class RpgActivity extends Activity {
             catch(Throwable e){String m=error(e);runOnUiThread(()->{if(destroyed)return;lock(false);note(m,true);});}
         });
     }
+    int creationLimit(String field){
+        switch(field){
+            case "title":case "name":return 100;
+            case "genre":return 120;
+            case "location":return 240;
+            case "world":return 16000;
+            case "rules":return 12000;
+            case "initial":return 8000;
+            case "bio":return 10000;
+            default:return field.startsWith("world_details.")?3000:2000;
+        }
+    }
+    String creationLabel(String k){
+        switch(k){
+            case "title":return "Название кампании";
+            case "name":return "Имя героя";
+            case "genre":return "Жанр";
+            case "location":return "Начальное место";
+            case "world":return "Главная идея мира";
+            case "rules":return "Правила кампании";
+            case "initial":return "Начальная ситуация";
+            case "bio":return "История героя";
+        }
+        for(int i=0;i<WORLD_KEYS.length;i++)if(k.equals("world_"+WORLD_KEYS[i]))return WORLD_LABELS[i];
+        for(int i=0;i<HERO_KEYS.length;i++)if(k.equals("hero_"+HERO_KEYS[i]))return HERO_LABELS[i];
+        return "Текстовое поле";
+    }
+    void checkField(String key,EditText field)throws IOException{
+        int max=creationLimit(key);String v=val(field);
+        if(v.codePointCount(0,v.length())>max||v.indexOf(0)>=0||
+            ((key.equals("title")||key.equals("name"))&&v.isEmpty())){
+            field.setError("Проверь заполнение: максимум "+max+" символов.");
+            field.requestFocus();
+            String code=key.startsWith("world_details.")?"world_"+key.substring(14):
+                key.startsWith("details.")?"hero_"+key.substring(8):key;
+            throw new IOException("creation_text:"+code+":"+max);
+        }
+    }
+    SharedPreferences wizardDraft(){return getSharedPreferences("rpg-v3-wizard",MODE_PRIVATE);}
+    void rememberWizard(int stage){wizardDraft().edit().putString("data",wizard.toString()).putInt("stage",stage).apply();}
+    void resumeWizard(){
+        try{
+            wizard=new JSONObject(wizardDraft().getString("data",""));
+            int stage=wizardDraft().getInt("stage",1);
+            if(stage==3)wizardMechanics();else if(stage==2)wizardHero();else wizardWorld();
+        }catch(Exception e){note("Черновик недоступен. Можно начать новую кампанию.",true);}
+    }
     String error(Throwable e){
         String m=e.getMessage()==null?"":e.getMessage();
+        if(m.contains("creation_text:")){
+            String[] parts=m.substring(m.indexOf("creation_text:")).split(":");
+            if(parts.length>=3&&parts[2].matches("[0-9]+"))return "Поле «"+creationLabel(parts[1])+"»: максимум "+parts[2]+" символов. Проверь заполнение.";
+        }
+        if(m.contains("creation_stats:"))return "Недопустимая характеристика или её название. Проверь предел выбранного масштаба.";
+        if(m.contains("creation_skills:"))return "Недопустимый навык или его название. Проверь предел выбранного масштаба.";
+        if(m.contains("creation_resources:"))return "Ресурс: текущее значение должно быть от нуля до максимума; максимум ограничен масштабом героя.";
+        if(m.contains("creation_inventory"))return "Инвентарь: не более 100 предметов, название каждого — до 240 символов.";
+        if(m.contains("storage_error:"))return "Не удалось записать кампанию на устройство. Проверь свободное место. Код: "+m.replace("engine:","");
+        if(m.contains("engine_data_shape"))return "Ошибка структуры данных кампании (engine_data_shape). Черновик сохранён.";
+        if(m.startsWith("engine:")&&!m.contains("story_")&&!m.contains("budget")&&!m.contains("build_count")&&!m.contains("pending_")&&!m.contains("resolved_checks")&&!m.contains("unknown_stat")&&!m.contains("unknown_skill")&&!m.contains("delta_")&&!m.contains("check_")&&!m.contains("number_out_of_range")&&!m.contains("unknown_resource")&&!m.contains("scene_schema")&&!m.contains("item_missing"))return "Движок отклонил операцию. Код: "+m.substring(7);
         if(m.contains("resolved_checks_cannot_discard"))return "Кости уже выпали. Повтори отправку: результат сохранён, повторного броска не будет.";
         if(m.contains("pending_other_action"))return "Есть незавершённый ход. Верни его текст или отмени заявку до броска.";
         if(m.contains("story_"))return "Мастер вернул неполный сюжетный план или не пересмотрел наступившую сюжетную линию. Повтори ход: состояние и броски сохранены.";
@@ -117,12 +175,14 @@ public final class RpgActivity extends Activity {
     }
     String py(String op,JSONObject data)throws Exception{
         synchronized(RpgActivity.class){if(!Python.isStarted())Python.start(new AndroidPlatform(getApplicationContext()));}
-        return Python.getInstance().getModule("rpg_core").callAttr("dispatch",root.getAbsolutePath(),op,data.toString()).toString();
+        JSONObject response=new JSONObject(Python.getInstance().getModule("rpg_core").callAttr("dispatch_safe",root.getAbsolutePath(),op,data.toString()).toString());
+        if(!response.optBoolean("ok"))throw new IOException("engine:"+response.optString("code","unknown"));
+        return response.get("value").toString();
     }
     JSONObject result(String op,JSONObject data)throws Exception{return new JSONObject(py(op,data));}
     void library(){
         active="";current=null;draftText="";frame(0,"Твои кампании","Новая история начинается здесь.",true);
-        btn(body,"＋  Новая кампания",true,this::startWizard);gap(body,8);
+        btn(body,"＋  Новая кампания",true,this::startWizard);if(wizardDraft().contains("data"))btn(body,"Продолжить создание кампании",false,this::resumeWizard);gap(body,8);
         label(body,ready()?"Ведущий: "+profile.getString("label","подключён"):"Ведущий не настроен — можно создать кампанию без него.",13,MUTED,false);gap(body,12);
         final LinearLayout list=col();body.addView(list);
         task("Загрузка локальной библиотеки…",()->new JSONArray(py("list",j())),a->{
@@ -137,7 +197,7 @@ public final class RpgActivity extends Activity {
         wizard=j("title","","genre","Фэнтези","world","","initial","","location","","preset","novice","story_mode","guided","world_details",j(),"rules",
             "Универсальная система: d20 + характеристика + навык + обстоятельства ≥ сложность. Обычная сложность 10–15. Бросок только при неопределённости. Игрок управляет намерениями героя. Мастер отвечает за мир.",
             "hero",j("name","","bio","","details",j(),"stats",j("Сила",0,"Ловкость",0,"Восприятие",0,"Интеллект",0,"Воля",0,"Обаяние",0),"skills",j(),"resources",j("Здоровье",j("value",20,"max",20)),"inventory",new JSONArray()));
-        wizardWorld();
+        rememberWizard(1);wizardWorld();
     }
     void wizardTop(String title,String sub,int n){
         step=n;frame(3,title,sub,false);
@@ -168,9 +228,10 @@ public final class RpgActivity extends Activity {
         int completed=0;String problem="";
         for(int i=0;i<missing.size();i+=3){
             List<String> group=missing.subList(i,Math.min(i+3,missing.size()));
-            JSONObject input=j("known",working,"requested_fields",new JSONArray(group));
+            JSONObject constraints=j();for(String k:group)constraints.put(k,Math.min(creationLimit(k),500));
+            JSONObject input=j("known",working,"requested_fields",new JSONArray(group),"max_chars_by_field",constraints);
             String sys=role+" Заполни ТОЛЬКО запрошенные поля. Верни плоский JSON, ключи точно как в requested_fields, включая точки. "
-                +"Каждое значение — содержательная русская строка примерно 1–3 предложения, до 500 символов. "
+                +"Соблюдай max_chars_by_field. Название и имя — только название и имя, без описания. Остальные поля — содержательные русские строки. "
                 +"Не повторяй известные данные и не добавляй других ключей. Согласуй предложения с уже заданными сведениями.";
             try{
                 JSONObject p=proposed(ask(j("system",sys,"user",input.toString()),1800));
@@ -178,7 +239,7 @@ public final class RpgActivity extends Activity {
                     Object raw=p.opt(k);
                     if(!(raw instanceof String))throw new IOException("missing_suggestion");
                     String v=((String)raw).trim();
-                    if(v.isEmpty()||v.length()>2000)throw new IOException("invalid_suggestion");
+                    if(v.isEmpty()||v.codePointCount(0,v.length())>constraints.getInt(k))throw new IOException("invalid_suggestion_length:"+k.replace(".","_"));
                 }
                 for(String k:group){
                     String v=p.getString(k).trim();
@@ -230,7 +291,11 @@ public final class RpgActivity extends Activity {
         btn(c,"Настроить бюджет ответа",false,this::chooseOutputBudget);
         btn(footer,"Далее · персонаж",true,()->{
             if(val(name).isEmpty()){note("Укажи название кампании.",true);return;}
-            try{wizard.put("title",val(name)).put("genre",val(genre)).put("world",val(world)).put("location",val(place)).put("initial",val(start)).put("world_details",collect(WORLD_KEYS,ws));wizardHero();}
+            try{
+                wizard.put("title",val(name)).put("genre",val(genre)).put("world",val(world)).put("location",val(place)).put("initial",val(start)).put("world_details",collect(WORLD_KEYS,ws));rememberWizard(1);
+                checkField("title",name);checkField("genre",genre);checkField("world",world);checkField("location",place);checkField("initial",start);
+                for(int i=0;i<ws.length;i++)checkField("world_details."+WORLD_KEYS[i],ws[i]);
+                rememberWizard(2);wizardHero();}
             catch(Exception e){note(error(e),true);}
         });
         btn(footer,"Отмена",false,this::library);
@@ -256,9 +321,9 @@ public final class RpgActivity extends Activity {
         Runnable save=()->{try{h.put("name",val(name)).put("bio",val(bio)).put("details",collect(HERO_KEYS,hs));}catch(Exception e){throw new IllegalArgumentException(e);}};
         btn(footer,"Далее · механика",true,()->{
             if(val(name).isEmpty()){note("Укажи имя героя.",true);return;}
-            try{save.run();wizardMechanics();}catch(Exception e){note(error(e),true);}
+            try{save.run();rememberWizard(2);checkField("name",name);checkField("bio",bio);for(int i=0;i<hs.length;i++)checkField("details."+HERO_KEYS[i],hs[i]);rememberWizard(3);wizardMechanics();}catch(Exception e){note(error(e),true);}
         });
-        btn(footer,"Назад",false,()->{save.run();wizardWorld();});
+        btn(footer,"Назад",false,()->{save.run();rememberWizard(1);wizardWorld();});
     }
     String preset(){return wizard==null?"novice":wizard.optString("preset","novice");}
     int statMax(){return preset().equals("legendary")?8:preset().equals("experienced")?5:3;}
@@ -334,11 +399,11 @@ public final class RpgActivity extends Activity {
             h.put("stats",readRows(statRows,false)).put("skills",readRows(skillRows,false)).put("resources",readRows(resourceRows,true)).put("inventory",inv);wizard.put("rules",val(rules));
         }catch(Exception e){throw new IllegalArgumentException(e);}};
         btn(footer,"Создать кампанию",true,()->{
-            try{saveForm.run();JSONObject data=new JSONObject(wizard.toString());
-                task("Создание локальной кампании…",()->result("create",data),c->{active=s(c,"id");current=c;draftText="";draftKind="play";game(c);});}
+            try{saveForm.run();rememberWizard(3);checkField("rules",rules);JSONObject data=new JSONObject(wizard.toString());
+                task("Создание локальной кампании…",()->{result("validate_create",data);return result("create",data);},c->{wizardDraft().edit().clear().apply();active=s(c,"id");current=c;draftText="";draftKind="play";game(c);});}
             catch(Exception e){note("Проверь названия, остаток очков и допустимые максимумы ресурсов.",true);}
         });
-        btn(footer,"Назад",false,()->{try{saveForm.run();wizardHero();}catch(Exception e){note("Проверь заполнение характеристик.",true);}});
+        btn(footer,"Назад",false,()->{try{saveForm.run();rememberWizard(2);wizardHero();}catch(Exception e){note("Проверь заполнение характеристик.",true);}});
     }
     boolean ready(){return profile.getBoolean("tested",false)&&(!"local".equals(profile.getString("mode",""))||(!localUri().isEmpty()&&localUri().equals(profile.getString("tested_uri",""))));}
     String localUri(){return getSharedPreferences("MainActivity",MODE_PRIVATE).getString("uri","");}
