@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.001",
+  "cursor": "s49.text.002",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3020,11 +3020,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s48.text.014"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s48.text.014"
+        "s49.text.002"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5294,11 +5294,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "inv_cases": {
@@ -5316,11 +5316,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "inv_coat": {
@@ -5368,11 +5368,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.032",
-          "turn": "s49.text.001"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s49.text.001"
+        "s49.text.002"
       ]
     },
     "inv_footwear": {
@@ -5434,11 +5434,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "inv_protector": {
@@ -5456,11 +5456,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.026",
-          "turn": "s48.text.091"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s48.text.091"
+        "s49.text.002"
       ]
     },
     "inv_senkage_mantle": {
@@ -5493,11 +5493,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s48.text.091"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s48.text.091"
+        "s49.text.002"
       ]
     },
     "inv_strap": {
@@ -5515,11 +5515,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "inv_sumi": {
@@ -5537,11 +5537,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "iron_north_watch_commander_s25": {
@@ -5721,7 +5721,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 603,
+      "mention_count": 604,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5729,13 +5729,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-18T07:22:00",
-          "excerpt": "ё ещё разглядывая мишени.*** — Зато теперь понятно, зачем ты возился со столкновениями, — ***отозвался Итачи, глядя на дальний круг.*** — С одними кунаями такого не устроишь. Тобирама взялся за край деревянного круга и повернул его к солнцу. Лёд уже утратил пе",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.100"
         },
         {
           "at": "0028-09-18T07:30:00",
@@ -5750,18 +5743,29 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.001"
+        },
+        {
+          "at": "0028-09-18T08:15:00",
+          "excerpt": "пор, когда такое облачение казалось принадлежностью совершенно чужого ему мира! В коридоре послышался голос Итачи, обсуждавшего с кем-то утреннюю почту. Через открытую дверь он заметил Шики и остановился. — Тобирама сообщил, что ты уезжаешь. ***Итачи окинул вз",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.002"
         }
       ],
       "projections": [
         {
-          "seen": "s48.text.101",
+          "seen": "s49.text.002",
+          "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
+        },
+        {
           "state": "Ужинает с Шики и Тобирамой в харчевне у реки."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -9267,7 +9271,7 @@
       "id": "market_kunai_s37_062",
       "kind": "item",
       "label": "Кунаи",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0001-07-01T15:29:00",
@@ -9275,13 +9279,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.019"
-        },
-        {
-          "at": "0028-09-18T06:35:00",
-          "excerpt": "о исключительно сюрикенами? — Нет. Просто с ними мне удобнее. ***Итачи выпрямился и вынул кунай из мишени.*** — Кунаи тоже годятся. Шики, у тебя уже есть всё необходимое для одиночного отклонения. С двойным ты тоже разобрался, хотя результат пока не всегда тот",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.092"
         },
         {
           "at": "0028-09-18T07:04:00",
@@ -9296,17 +9293,24 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.097"
+        },
+        {
+          "at": "0028-09-18T08:15:00",
+          "excerpt": "отлучусь в страну огня. Буду после 15:00. #иду домой что б одеться в форму кагэ и полную экиперовку кунаи оставить дома# **Понедельник, 18 сентября 1305 года · 08:15** *Футигакурэ. Резиденция Сэнкагэ* — Я сегодня отлучусь в Страну Огня, — ***сказал Шики, убира",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.002"
         }
       ],
       "projections": [
         {
           "holder": "shiki",
           "since": "s37.text.062",
-          "turn": "s49.text.001"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s49.text.001"
+        "s49.text.002"
       ]
     },
     "market_pouches_s37_062": {
@@ -17386,6 +17390,24 @@
         "s15.text.005"
       ]
     },
+    "place:3704b4069794914a": {
+      "aliases": [
+        "place:3704b4069794914a",
+        "Футигакурэ, резиденция Сэнкагэ, кабинет",
+        "Футигакурэ",
+        "резиденция Сэнкагэ"
+      ],
+      "facts": [],
+      "id": "place:3704b4069794914a",
+      "kind": "place",
+      "label": "Футигакурэ, резиденция Сэнкагэ, кабинет",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s49.text.002"
+      ]
+    },
     "place:372a1c7328fb3e6e": {
       "aliases": [
         "place:372a1c7328fb3e6e",
@@ -22798,8 +22820,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.001",
-        "s48.text.101"
+        "s48.text.101",
+        "s49.text.001"
       ]
     },
     "place:6b829a0c0690053b": {
@@ -40602,7 +40624,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.001",
+          "seen": "s49.text.002",
           "state": "За столом, приёмник у уха; ответил Наруто, что просто отвечал на его вопросы. Ждёт его слова."
         },
         {
@@ -40629,11 +40651,11 @@
         {
           "holder": "shiki",
           "since": "s35.text.002",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "shiki_civilian_outfit_s35": {
@@ -40960,11 +40982,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.027",
-          "turn": "s47.text.032"
+          "turn": "s49.text.002"
         }
       ],
       "sources": [
-        "s47.text.032"
+        "s49.text.002"
       ]
     },
     "shiki_minato_coin_s39": {
@@ -42967,11 +42989,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Через Наруто получен ответ Страны Огня: посещение разрешено 18.09 с 11 до 15 в присутствии сотрудника учреждения, возможен другой согласованный день. Данзо жив, состояние здоровья не уточнено. Шики ещё не назначил время; Наруто готов связать его с ответственным."
+          "state": "Шики готовится к разрешённому посещению Данзо: сообщил Тобираме, что отлучится в Страну Огня и вернётся после 15:00; Итачи уведомлён. Полное облачение Сэнкагэ надето. Время встречи пока не согласовано с Наруто."
         }
       ],
       "sources": [
-        "s49.text.001"
+        "s49.text.002"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -43228,15 +43250,10 @@
           "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
-        },
-        {
-          "state": "Ужинает с Шики и Итачи; рассказал о нынешнем интересе к пространственно-временным техникам, предложил поговорить о научной работе Шики.",
-          "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "recovery/HOT.json"
+        "recovery/cast/tobirama.json"
       ]
     },
     "torgovka": {
@@ -44481,7 +44498,7 @@
     },
     {
       "from": "shiki_carried_gear_s35",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44523,7 +44540,7 @@
     },
     {
       "from": "market_kunai_s37_062",
-      "source": "s49.text.001",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44635,7 +44652,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s48.text.014",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44768,7 +44785,7 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s48.text.091",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44782,56 +44799,56 @@
     },
     {
       "from": "inv_protector",
-      "source": "s48.text.091",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_belts",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_strap",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_pouches",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_cases",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_sumi",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_communicator",
-      "source": "s49.text.001",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "shiki_medical_kit",
-      "source": "s47.text.032",
+      "source": "s49.text.002",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -44845,5 +44862,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4745
+  "source_turns_indexed": 4746
 }
