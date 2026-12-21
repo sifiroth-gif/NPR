@@ -359,7 +359,7 @@ public final class RpgActivity extends Activity {
         }
         for(String k:new String[]{"inventory","conditions"}){LinearLayout cc=card(body);label(cc,k.equals("inventory")?"Инвентарь":"Состояние",20,TEXT,true);JSONArray a=h.optJSONArray(k);if(a==null||a.length()==0)label(cc,"Нет записей",14,MUTED,false);else for(int i=0;i<a.length();i++)label(cc,a.optString(i),16,TEXT,false);}
         LinearLayout settings=card(body);label(settings,"Кампания",20,TEXT,true);label(settings,"Прошло игровых минут: "+c.optLong("minutes"),14,MUTED,false);label(settings,s(c,"rules"),15,TEXT,false);
-        btn(settings,"Хроника",false,()->history(c));btn(settings,"Экспорт сохранения",false,()->export(c));btn(settings,"Удалить кампанию",false,()->delete(c));
+        btn(settings,"Хроника",false,()->history(c));btn(settings,"Поиск по истории",false,()->searchHistory(c));btn(settings,"Экспорт сохранения",false,()->export(c));btn(settings,"Удалить кампанию",false,()->delete(c));
         btn(footer,"Вернуться в игру",true,()->game(c));
     }
     void history(JSONObject c){
@@ -368,10 +368,25 @@ public final class RpgActivity extends Activity {
         for(int i=0;i<a.length();i++){JSONObject t=a.optJSONObject(i);LinearLayout cc=card(body);label(cc,"Ход "+t.optInt("n"),13,ACCENT,true);label(cc,s(t,"player"),14,MUTED,false);gap(cc,6);label(cc,s(t,"scene"),16,TEXT,false);}
         btn(footer,"Назад к игре",true,()->game(c));
     }
+    void searchHistory(JSONObject c){
+        frame(7,"Поиск в памяти",s(c,"title"),false);
+        EditText query=field(body,"Запрос","Имя, предмет, событие или смысл…","",1);
+        LinearLayout found=col();body.addView(found);
+        btn(footer,"Найти",true,()->{
+            String q=val(query);if(q.isEmpty()){note("Введи поисковый запрос.",true);return;}
+            task("Поиск по сохранённой истории…",()->new JSONArray(py("search",j("id",s(c,"id"),"query",q))),a->{
+                found.removeAllViews();if(a.length()==0)label(found,"Совпадений пока нет.",15,MUTED,false);
+                for(int i=0;i<a.length();i++){JSONObject t=a.optJSONObject(i);LinearLayout cc=card(found);label(cc,"Ход "+t.optInt("n"),13,ACCENT,true);label(cc,s(t,"player"),14,MUTED,false);label(cc,s(t,"scene"),16,TEXT,false);}
+            });
+        });
+        btn(footer,"Назад",false,()->sheet(c));
+    }
     void tools(){
         frame(2,"Перенос и инструменты","GitHub не требуется для новых игр.",true);
         LinearLayout c=card(body);label(c,"Резервная копия NPR RPG",20,TEXT,true);label(c,"Восстанови сохранённую кампанию версии 3 с устройства. Архив содержит и закрытые данные ведущего.",14,MUTED,false);
         btn(c,"Импортировать сохранение",true,()->{Intent i=new Intent(Intent.ACTION_OPEN_DOCUMENT);i.setType("application/json");i.addCategory(Intent.CATEGORY_OPENABLE);startActivityForResult(i,IMPORT);});
+        LinearLayout mem=card(body);label(mem,"Смысловая память · E5",20,TEXT,true);label(mem,"Отдельный локальный энкодер для поиска в полной истории. Пока он не установлен, действует поиск по словам.",14,MUTED,false);
+        btn(mem,"Установить / проверить E5",false,()->task("Загрузка закреплённой E5 и проверка ONNX. Нужен интернет только при установке…",()->result("install_memory",j()),x->note("E5 установлена и прошла проверочный запуск.",false)));
         LinearLayout legacy=card(body);label(legacy,"Оригинальный NPR и старые кампании",20,TEXT,true);
         label(legacy,"Отдельный прежний клиент: GitHub, импорт Шики, E5 и старые ZIP-сохранения. Новая универсальная игра не использует оригинальные правила Шики.",14,MUTED,false);
         btn(legacy,"Открыть инструменты NPR",false,()->startActivity(new Intent(this,MainActivity.class)));
@@ -393,6 +408,6 @@ public final class RpgActivity extends Activity {
     }
     @Override protected void onResume(){super.onResume();if(backFromCatalog){backFromCatalog=false;connection();}}
     @Override public void onBackPressed(){if(busy){note("Операция выполняется. Данные не будут потеряны при закрытии приложения.",false);return;}
-        if(page==5||page==6){game(current);return;}if(page==1&&!active.isEmpty()){openGame(active);return;}if(page==3){if(step==3)wizardHero();else if(step==2)wizardWorld();else library();return;}if(page!=0)library();else super.onBackPressed();}
+        if(page==5||page==6||page==7){game(current);return;}if(page==1&&!active.isEmpty()){openGame(active);return;}if(page==3){if(step==3)wizardHero();else if(step==2)wizardWorld();else library();return;}if(page!=0)library();else super.onBackPressed();}
     @Override protected void onDestroy(){destroyed=true;worker.shutdown();super.onDestroy();}
 }
