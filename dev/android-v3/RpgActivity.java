@@ -38,6 +38,7 @@ public final class RpgActivity extends Activity {
     JSONObject current,wizard;
     EditText composer;
     ArrayList<EditText[]> statRows,skillRows,resourceRows;
+    TextView statBudgetLabel,skillBudgetLabel;
     @Override public void onCreate(Bundle saved){
         super.onCreate(saved);getWindow().setStatusBarColor(BG);getWindow().setNavigationBarColor(BG);
         getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
@@ -109,6 +110,8 @@ public final class RpgActivity extends Activity {
         String m=e.getMessage()==null?"":e.getMessage();
         if(m.contains("resolved_checks_cannot_discard"))return "Кости уже выпали. Повтори отправку: результат сохранён, повторного броска не будет.";
         if(m.contains("pending_other_action"))return "Есть незавершённый ход. Верни его текст или отмени заявку до броска.";
+        if(m.contains("story_"))return "Мастер вернул неполный сюжетный план или не пересмотрел наступившую сюжетную линию. Повтори ход: состояние и броски сохранены.";
+        if(m.contains("stat_budget")||m.contains("skill_budget")||m.contains("build_count"))return "Превышен бюджет очков или число характеристик. Измени лист персонажа.";
         if(m.contains("unknown_stat")||m.contains("unknown_skill")||m.contains("delta_")||m.contains("check_")||m.contains("number_out_of_range")||m.contains("unknown_resource")||m.contains("scene_schema")||m.contains("JSONDecodeError")||m.contains("item_missing"))return "Ведущий вернул некорректную механику. Ход не изменён. Повтори с сохранёнными бросками.";
         return RpgApi.reason(e);
     }
@@ -131,70 +134,147 @@ public final class RpgActivity extends Activity {
         });
     }
     void startWizard(){
-        wizard=j("title","","genre","Фэнтези","world","","initial","","location","","rules",
+        wizard=j("title","","genre","Фэнтези","world","","initial","","location","","preset","novice","story_mode","guided","world_details",j(),"rules",
             "Универсальная система: d20 + характеристика + навык + обстоятельства ≥ сложность. Обычная сложность 10–15. Бросок только при неопределённости. Игрок управляет намерениями героя. Мастер отвечает за мир.",
-            "hero",j("name","","bio","","stats",j("Сила",0,"Ловкость",0,"Восприятие",0,"Интеллект",0,"Воля",0,"Обаяние",0),"skills",j(),"resources",j("Здоровье",j("value",20,"max",20)),"inventory",new JSONArray()));
+            "hero",j("name","","bio","","details",j(),"stats",j("Сила",0,"Ловкость",0,"Восприятие",0,"Интеллект",0,"Воля",0,"Обаяние",0),"skills",j(),"resources",j("Здоровье",j("value",20,"max",20)),"inventory",new JSONArray()));
         wizardWorld();
     }
     void wizardTop(String title,String sub,int n){
         step=n;frame(3,title,sub,false);
         label(header,"ШАГ "+n+" ИЗ 3",12,ACCENT,true);
     }
+    String[] WORLD_KEYS={"era","places","society","magic","tension","tone"};
+    String[] WORLD_LABELS={"Эпоха и технологии","География и важные места","Общество и фракции","Законы мира, магия и необычное","Центральное противоречие мира","Тон и литературные ориентиры"};
+    String[] WORLD_HINTS={"Средневековье, современность, далёкое будущее…","Города, государства, путь героя…","Кто обладает властью? Какие группы в конфликте?","Что возможно и что невозможно?","Какое изменение нарушает привычный порядок?","Психологическая драма, мистика, приключение…"};
+    String[] HERO_KEYS={"age","origin","occupation","appearance","personality","motivation","relationships","abilities"};
+    String[] HERO_LABELS={"Возраст и жизненный этап","Происхождение","Занятие и социальная роль","Внешность и физическое состояние","Характер и мировоззрение","Цели, потребности и противоречия","Связи, близкие, соперники","Способности, ограничения и уязвимости"};
+    String[] HERO_HINTS={"Возраст, зрелость, жизненный опыт…","Семья, родина, культура…","Профессия, статус, обучение…","Телосложение, особенности, здоровье…","Привычки, убеждения, отношение к миру…","Чего хочет герой? Что его сдерживает?","Значимые люди и история отношений…","Что умеет герой и чего не умеет?"};
+    JSONObject collect(String[] keys,EditText[] fields){JSONObject o=j();try{for(int i=0;i<keys.length;i++)o.put(keys[i],val(fields[i]));}catch(Exception e){throw new IllegalArgumentException(e);}return o;}
+    void fillBlank(EditText e,String proposed){if(val(e).isEmpty()&&!proposed.isEmpty())e.setText(proposed);}
+    JSONObject proposed(String raw)throws Exception{
+        raw=raw.trim();String f=new String(new char[]{96,96,96});if(raw.startsWith(f)){int n=raw.indexOf('\n');if(n>=0)raw=raw.substring(n+1);if(raw.endsWith(f))raw=raw.substring(0,raw.length()-3);}
+        return new JSONObject(raw);
+    }
     void wizardWorld(){
-        wizardTop("Создай свой мир","Жанр, сеттинг и отправная точка.",1);
+        wizardTop("Создай свой мир","Мастер может дополнить твою идею. Все поля доступны для редактирования.",1);
         LinearLayout c=card(body);
         EditText name=field(c,"Название кампании","Например, Город под дождём",s(wizard,"title"),1);
         EditText genre=field(c,"Жанр","Фэнтези, хоррор, фантастика…",s(wizard,"genre"),1);
-        EditText world=field(c,"Мир","Как устроен мир? Важные места, люди, эпоха.",s(wizard,"world"),4);
+        EditText world=field(c,"Главная идея мира","О чём эта история? Как устроен мир?",s(wizard,"world"),4);
         EditText place=field(c,"Начальное место","Где находится герой?",s(wizard,"location"),1);
         EditText start=field(c,"Начальная ситуация","Что происходило до начала игры?",s(wizard,"initial"),3);
+        JSONObject details=wizard.optJSONObject("world_details");if(details==null)details=j();
+        LinearLayout extra=card(body);label(extra,"Устройство мира",20,TEXT,true);
+        EditText[] ws=new EditText[WORLD_KEYS.length];for(int i=0;i<ws.length;i++)ws[i]=field(extra,WORLD_LABELS[i],WORLD_HINTS[i],s(details,WORLD_KEYS[i]),2);
+        btn(c,"Дополнить мир с помощью мастера",false,()->{
+            if(!ready()){note("Сначала подключи ведущего в разделе «Ведущий». Можно заполнить мир самостоятельно.",true);return;}
+            if(val(world).isEmpty()&&val(name).isEmpty()){note("Введи хотя бы идею мира или название.",true);return;}
+            JSONObject idea=j("title",val(name),"genre",val(genre),"world",val(world),"location",val(place),"initial",val(start),"world_details",collect(WORLD_KEYS,ws));
+            String sys="Ты создатель мира литературной RPG. Развивай замысел игрока, не противоречь заполненным полям. Предложи только видимые, общедоступные сведения, без будущих сюжетных спойлеров. Верни JSON: title, world, location, initial и world_details (era, places, society, magic, tension, tone). Значения — короткие русские строки; world_details — объект. Не решай действия героя.";
+            task("Мастер разрабатывает устройство мира…",()->proposed(ask(j("system",sys,"user",idea.toString()),3000)),p->{
+                fillBlank(name,s(p,"title"));fillBlank(world,s(p,"world"));fillBlank(place,s(p,"location"));fillBlank(start,s(p,"initial"));JSONObject d=p.optJSONObject("world_details");
+                if(d!=null)for(int i=0;i<ws.length;i++)fillBlank(ws[i],s(d,WORLD_KEYS[i]));
+                note("Предложения добавлены в пустые поля. Проверь и отредактируй их.",false);
+            });
+        });
         btn(footer,"Далее · персонаж",true,()->{
             if(val(name).isEmpty()){note("Укажи название кампании.",true);return;}
-            try{wizard.put("title",val(name)).put("genre",val(genre)).put("world",val(world)).put("location",val(place)).put("initial",val(start));wizardHero();}
+            try{wizard.put("title",val(name)).put("genre",val(genre)).put("world",val(world)).put("location",val(place)).put("initial",val(start)).put("world_details",collect(WORLD_KEYS,ws));wizardHero();}
             catch(Exception e){note(error(e),true);}
         });
         btn(footer,"Отмена",false,this::library);
     }
     void wizardHero(){
-        wizardTop("Создай персонажа","Опиши человека, которым будешь играть.",2);
+        wizardTop("Создай персонажа","Определи личность, историю, связи и границы возможностей героя.",2);
         JSONObject h=wizard.optJSONObject("hero");
         LinearLayout c=card(body);
         EditText name=field(c,"Имя","Имя героя",s(h,"name"),1);
-        EditText bio=field(c,"Личность и биография","Возраст, внешность, происхождение, характер, мотивация, способности…",s(h,"bio"),6);
+        EditText bio=field(c,"История героя","Переломные события, опыт, предыстория…",s(h,"bio"),4);
+        JSONObject details=h.optJSONObject("details");if(details==null)details=j();
+        LinearLayout extra=card(body);label(extra,"Личность и отношения",20,TEXT,true);
+        EditText[] hs=new EditText[HERO_KEYS.length];for(int i=0;i<hs.length;i++)hs[i]=field(extra,HERO_LABELS[i],HERO_HINTS[i],s(details,HERO_KEYS[i]),2);
+        btn(c,"Предложить детали персонажа",false,()->{
+            if(!ready()){note("Для предложений подключи ведущего заранее.",true);return;}
+            JSONObject idea=j("world",s(wizard,"world"),"genre",s(wizard,"genre"),"world_details",wizard.optJSONObject("world_details"),"name",val(name),"bio",val(bio),"details",collect(HERO_KEYS,hs));
+            String sys="Ты помогаешь создать психологически достоверного персонажа для текстовой RPG. Не переопределяй заданные игроком факты. Предложи индивидуальную биографию, противоречивые мотивы, связи и разумные ограничения. Верни JSON с name, bio, details (age, origin, occupation, appearance, personality, motivation, relationships, abilities). Это предложения, игрок сохраняет право выбора.";
+            task("Мастер предлагает детали героя…",()->proposed(ask(j("system",sys,"user",idea.toString()),2800)),p->{
+                fillBlank(name,s(p,"name"));fillBlank(bio,s(p,"bio"));JSONObject d=p.optJSONObject("details");if(d!=null)for(int i=0;i<hs.length;i++)fillBlank(hs[i],s(d,HERO_KEYS[i]));
+                note("Добавлены только предложения для пустых полей.",false);
+            });
+        });
+        Runnable save=()->{try{h.put("name",val(name)).put("bio",val(bio)).put("details",collect(HERO_KEYS,hs));}catch(Exception e){throw new IllegalArgumentException(e);}};
         btn(footer,"Далее · механика",true,()->{
             if(val(name).isEmpty()){note("Укажи имя героя.",true);return;}
-            try{h.put("name",val(name)).put("bio",val(bio));wizardMechanics();}catch(Exception e){note(error(e),true);}
+            try{save.run();wizardMechanics();}catch(Exception e){note(error(e),true);}
         });
-        btn(footer,"Назад",false,()->{try{h.put("name",val(name)).put("bio",val(bio));}catch(Exception ignored){}wizardWorld();});
+        btn(footer,"Назад",false,()->{save.run();wizardWorld();});
+    }
+    String preset(){return wizard==null?"novice":wizard.optString("preset","novice");}
+    int statMax(){return preset().equals("legendary")?8:preset().equals("experienced")?5:3;}
+    int statLimit(){return preset().equals("legendary")?25:preset().equals("experienced")?15:8;}
+    int skillMax(){return preset().equals("legendary")?6:preset().equals("experienced")?4:2;}
+    int skillLimit(){return preset().equals("legendary")?20:preset().equals("experienced")?12:6;}
+    int resourceMax(){return preset().equals("legendary")?1000:preset().equals("experienced")?300:100;}
+    int amount(EditText e){try{return Integer.parseInt(val(e));}catch(Exception x){return 0;}}
+    int spent(ArrayList<EditText[]> rows){int n=0;if(rows!=null)for(EditText[] f:rows)n+=amount(f[1]);return n;}
+    void budgets(){
+        if(statBudgetLabel!=null)statBudgetLabel.setText("Очки: "+spent(statRows)+" / "+statLimit()+"  ·  максимум "+statMax()+" на характеристику");
+        if(skillBudgetLabel!=null)skillBudgetLabel.setText("Очки: "+spent(skillRows)+" / "+skillLimit()+"  ·  максимум "+skillMax()+" на навык");
+    }
+    void boundedNumber(EditText e,java.util.function.IntSupplier max){
+        e.setFilters(new android.text.InputFilter[]{(src,start,end,dst,dstart,dend)->{
+            String next=dst.subSequence(0,dstart).toString()+src.subSequence(start,end)+dst.subSequence(dend,dst.length());
+            if(next.isEmpty())return null;
+            try{int v=Integer.parseInt(next);return v>=0&&v<=max.getAsInt()?null:"";}catch(Exception x){return "";}
+        }});
     }
     void numberRows(LinearLayout parent,JSONObject values,boolean resource,ArrayList<EditText[]> result){
         Iterator<String> keys=values.keys();while(keys.hasNext()){String k=keys.next();if(resource){JSONObject r=values.optJSONObject(k);addNumberRow(parent,result,k,r.optString("value"),r.optString("max"),true);}else addNumberRow(parent,result,k,values.optString(k),"",false);}
-        btn(parent,resource?"＋ Ресурс":"＋ Добавить",false,()->addNumberRow(parent,result,"","0",resource?"10":"",resource));
+        btn(parent,resource?"＋ Ресурс":"＋ Добавить",false,()->{int max=resource?12:result==statRows?12:24;if(result.size()>=max){note("Достигнут предел строк для выбранной механики.",true);return;}addNumberRow(parent,result,"","0",resource?"10":"",resource);budgets();});
     }
     void addNumberRow(LinearLayout parent,ArrayList<EditText[]> list,String name,String value,String max,boolean resource){
         LinearLayout r=row();parent.addView(r,Math.max(0,parent.getChildCount()-(parent.getChildCount()>0&&parent.getChildAt(parent.getChildCount()-1) instanceof Button?1:0)));
         EditText a=new EditText(this),b=new EditText(this);a.setHint("Название");a.setText(name);b.setHint(resource?"Сейчас":"Мод.");b.setText(value);
-        a.setSingleLine(true);b.setSingleLine(true);b.setInputType(InputType.TYPE_CLASS_NUMBER|InputType.TYPE_NUMBER_FLAG_SIGNED);
+        a.setSingleLine(true);b.setSingleLine(true);b.setInputType(InputType.TYPE_CLASS_NUMBER);
         for(EditText e:new EditText[]{a,b}){e.setTextColor(TEXT);e.setHintTextColor(MUTED);e.setTextSize(15);e.setBackground(bg(BG,8,LINE));e.setPadding(dp(8),dp(10),dp(8),dp(10));}
-        r.addView(a,new LinearLayout.LayoutParams(0,dp(48),3));r.addView(b,new LinearLayout.LayoutParams(0,dp(48),1.4f));
+        r.addView(a,new LinearLayout.LayoutParams(0,dp(48),3));
+        if(!resource){
+            b.setKeyListener(null);b.setGravity(Gravity.CENTER);b.setFocusable(false);
+            Button minus=new Button(this);minus.setText("−");minus.setMinWidth(0);minus.setPadding(0,0,0,0);r.addView(minus,new LinearLayout.LayoutParams(dp(40),dp(48)));
+            r.addView(b,new LinearLayout.LayoutParams(dp(44),dp(48)));
+            Button plus=new Button(this);plus.setText("+");plus.setMinWidth(0);plus.setPadding(0,0,0,0);r.addView(plus,new LinearLayout.LayoutParams(dp(40),dp(48)));
+            minus.setOnClickListener(v->{if(amount(b)>0)b.setText(""+(amount(b)-1));budgets();});
+            plus.setOnClickListener(v->{int max=list==statRows?statMax():skillMax(),budget=list==statRows?statLimit():skillLimit();
+                if(amount(b)>=max||spent(list)>=budget){note("Больше очков для этой характеристики или набора нет.",true);return;}
+                b.setText(""+(amount(b)+1));budgets();});
+        }else{boundedNumber(b,this::resourceMax);r.addView(b,new LinearLayout.LayoutParams(0,dp(48),1.4f));}
         EditText m=null;
-        if(resource){m=new EditText(this);m.setText(max);m.setHint("Макс.");m.setTextColor(TEXT);m.setHintTextColor(MUTED);m.setTextSize(15);m.setSingleLine(true);m.setInputType(InputType.TYPE_CLASS_NUMBER);m.setBackground(bg(BG,8,LINE));m.setPadding(dp(8),dp(10),dp(8),dp(10));r.addView(m,new LinearLayout.LayoutParams(0,dp(48),1.4f));}
+        if(resource){m=new EditText(this);m.setText(max);m.setHint("Макс.");m.setTextColor(TEXT);m.setHintTextColor(MUTED);m.setTextSize(15);m.setSingleLine(true);m.setInputType(InputType.TYPE_CLASS_NUMBER);boundedNumber(m,this::resourceMax);m.setBackground(bg(BG,8,LINE));m.setPadding(dp(8),dp(10),dp(8),dp(10));r.addView(m,new LinearLayout.LayoutParams(0,dp(48),1.4f));}
         final EditText[] fields=resource?new EditText[]{a,b,m}:new EditText[]{a,b};list.add(fields);
-        TextView remove=new TextView(this);remove.setText(" × ");remove.setTextSize(24);remove.setTextColor(ACCENT);remove.setGravity(Gravity.CENTER);r.addView(remove,new LinearLayout.LayoutParams(dp(42),dp(48)));remove.setOnClickListener(v->{list.remove(fields);parent.removeView(r);});gap(parent,4);
+        TextView remove=new TextView(this);remove.setText(" × ");remove.setTextSize(24);remove.setTextColor(ACCENT);remove.setGravity(Gravity.CENTER);r.addView(remove,new LinearLayout.LayoutParams(dp(42),dp(48)));remove.setOnClickListener(v->{list.remove(fields);parent.removeView(r);budgets();});gap(parent,4);
     }
     JSONObject readRows(ArrayList<EditText[]> rows,boolean resource)throws Exception{
         JSONObject o=new JSONObject();for(EditText[] f:rows){String key=val(f[0]);if(key.isEmpty())throw new IOException("empty_name");if(o.has(key))throw new IOException("duplicate_name");int value=Integer.parseInt(val(f[1]));
-            if(resource){int max=Integer.parseInt(val(f[2]));if(value<0||max<1||value>max)throw new IOException("resource_range");o.put(key,j("value",value,"max",max));}else{if(value<-100||value>100)throw new IOException("modifier_range");o.put(key,value);}
-        }return o;
+            if(resource){int max=Integer.parseInt(val(f[2]));if(value<0||max<1||value>max||max>resourceMax())throw new IOException("resource_range");o.put(key,j("value",value,"max",max));}else{if(value<0||value>(rows==statRows?statMax():skillMax()))throw new IOException("modifier_range");o.put(key,value);}
+        }if(!resource&&(spent(rows)>(rows==statRows?statLimit():skillLimit())||(rows==statRows&&rows.isEmpty())))throw new IOException("point_budget");return o;
     }
     void wizardMechanics(){
-        wizardTop("Лист и правила","Характеристики — модификаторы проверки. Меняй набор под свой мир.",3);
+        wizardTop("Лист и правила","Распредели ограниченные очки. Мастер применяет их при проверках.",3);
+        statBudgetLabel=null;skillBudgetLabel=null;statRows=null;skillRows=null;
         JSONObject h=wizard.optJSONObject("hero");
-        LinearLayout rulesCard=card(body);label(rulesCard,"Правила кампании",20,TEXT,true);
+        LinearLayout rulesCard=card(body);label(rulesCard,"Масштаб героя",20,TEXT,true);
+        String[] presetIds={"novice","experienced","legendary"};String[] presetNames={"Начинающий · 8/6 очков","Опытный · 15/12 очков","Легендарный · 25/20 очков"};
+        Spinner power=new Spinner(this);power.setAdapter(new ArrayAdapter<>(this,android.R.layout.simple_spinner_dropdown_item,presetNames));rulesCard.addView(power);
+        int p0=Arrays.asList(presetIds).indexOf(preset());power.setSelection(Math.max(0,p0));
+        power.setOnItemSelectedListener(new android.widget.AdapterView.OnItemSelectedListener(){
+            public void onNothingSelected(android.widget.AdapterView<?> a){}
+            public void onItemSelected(android.widget.AdapterView<?> a,View v,int pos,long id){try{wizard.put("preset",presetIds[pos]);budgets();}catch(Exception ignored){}}
+        });
+        label(rulesCard,"Правила кампании",20,TEXT,true);
         EditText rules=field(rulesCard,"","Укажи кубы, сложность, бой, развитие…",s(wizard,"rules"),5);
         LinearLayout stats=card(body);label(stats,"Характеристики",20,TEXT,true);
-        label(stats,"Название  ·  Модификатор",12,MUTED,false);statRows=new ArrayList<>();numberRows(stats,h.optJSONObject("stats"),false,statRows);
-        LinearLayout skills=card(body);label(skills,"Навыки",20,TEXT,true);skillRows=new ArrayList<>();numberRows(skills,h.optJSONObject("skills"),false,skillRows);
+        statBudgetLabel=label(stats,"",13,ACCENT,true);statRows=new ArrayList<>();numberRows(stats,h.optJSONObject("stats"),false,statRows);
+        LinearLayout skills=card(body);label(skills,"Навыки",20,TEXT,true);skillBudgetLabel=label(skills,"",13,ACCENT,true);skillRows=new ArrayList<>();numberRows(skills,h.optJSONObject("skills"),false,skillRows);budgets();
         LinearLayout resources=card(body);label(resources,"Ресурсы",20,TEXT,true);label(resources,"Название  ·  Сейчас  ·  Максимум",12,MUTED,false);resourceRows=new ArrayList<>();numberRows(resources,h.optJSONObject("resources"),true,resourceRows);
         LinearLayout items=card(body);label(items,"Инвентарь",20,TEXT,true);StringBuilder existing=new StringBuilder();JSONArray old=h.optJSONArray("inventory");for(int i=0;i<old.length();i++)existing.append(old.optString(i)).append("\n");
         EditText inventory=field(items,"","Один предмет на строку",existing.toString().trim(),3);
@@ -205,7 +285,7 @@ public final class RpgActivity extends Activity {
         btn(footer,"Создать кампанию",true,()->{
             try{saveForm.run();JSONObject data=new JSONObject(wizard.toString());
                 task("Создание локальной кампании…",()->result("create",data),c->{active=s(c,"id");current=c;draftText="";draftKind="play";game(c);});}
-            catch(Exception e){note("Проверь названия, целые числа и максимумы ресурсов.",true);}
+            catch(Exception e){note("Проверь названия, остаток очков и допустимые максимумы ресурсов.",true);}
         });
         btn(footer,"Назад",false,()->{try{saveForm.run();wizardHero();}catch(Exception e){note("Проверь заполнение характеристик.",true);}});
     }
@@ -296,6 +376,7 @@ public final class RpgActivity extends Activity {
         JSONObject resources=h.optJSONObject("resources");Iterator<String> keys=resources.keys();StringBuilder state=new StringBuilder();
         while(keys.hasNext()){String k=keys.next();JSONObject v=resources.optJSONObject(k);if(state.length()>0)state.append("   ·   ");state.append(k).append(" ").append(v.optInt("value")).append("/").append(v.optInt("max"));}
         if(state.length()>0)label(header,state.toString(),13,ACCENT,false);
+        if("guided".equals(s(c,"story_mode")))label(header,c.optBoolean("story_ready")?"Сюжетная модель подготовлена":"Мастер разработает мир и сюжет перед первой сценой",12,MUTED,false);
         JSONArray turns=c.optJSONArray("turns");
         if(turns.length()==0){LinearLayout intro=card(body);label(intro,"Начало истории",20,ACCENT,true);String start=s(c,"initial");label(intro,start.isEmpty()?"Кампания создана. Начни историю или введи первое действие.":start,17,TEXT,false);
             if(s(c,"pending_action").isEmpty())btn(intro,"Начать историю",true,()->{
@@ -336,6 +417,7 @@ public final class RpgActivity extends Activity {
         task("Мастер оценивает действие. Телефон сохраняет состояние…",()->{
             try{
                 JSONObject packet=result("begin",j("id",id,"action",action,"kind",kind));String nonce=s(packet,"id");
+                if("story".equals(s(packet,"phase"))){String story=ask(packet,5000);packet=result("story",j("id",id,"nonce",nonce,"raw",story));}
                 if("plan".equals(s(packet,"phase"))){
                     String checks=ask(packet,1800);
                     packet=result("plan",j("id",id,"nonce",nonce,"raw",checks));
@@ -352,6 +434,7 @@ public final class RpgActivity extends Activity {
     void sheet(JSONObject c){
         JSONObject h=c.optJSONObject("hero");frame(5,s(h,"name"),"Лист персонажа · текущее состояние",false);
         LinearLayout bio=card(body);label(bio,"Личность",20,TEXT,true);label(bio,s(h,"bio"),16,MUTED,false);
+        JSONObject hd=c.optJSONObject("hero_details");if(hd!=null)for(int i=0;i<HERO_KEYS.length;i++){String value=s(hd,HERO_KEYS[i]);if(!value.isEmpty()){gap(bio,8);label(bio,HERO_LABELS[i],13,ACCENT,true);label(bio,value,15,TEXT,false);}}
         for(String kind:new String[]{"stats","skills","resources"}){
             LinearLayout card=card(body);label(card,kind.equals("stats")?"Характеристики":kind.equals("skills")?"Навыки":"Ресурсы",20,TEXT,true);
             JSONObject o=h.optJSONObject(kind);Iterator<String> keys=o.keys();if(!keys.hasNext())label(card,"Не заданы",14,MUTED,false);
