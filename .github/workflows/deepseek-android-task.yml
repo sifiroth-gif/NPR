@@ -2,7 +2,7 @@ name: DeepSeek isolated Android development
 on:
   push:
     branches: [experiment/deepseek-android-20261221]
-    paths: ['.github/workflows/deepseek-android-task.yml']
+    paths: ['.github/workflows/deepseek-android-task.yml', 'dev/android-deepseek/**']
 permissions:
   contents: read
 concurrency:
