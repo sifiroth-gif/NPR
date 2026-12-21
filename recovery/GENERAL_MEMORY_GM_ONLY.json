@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.037",
+  "cursor": "s49.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,7 +1690,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.037",
+          "seen": "s49.text.038",
           "state": "Диагностика 18.09 12:04–13:32: коронарный атеросклероз, наиболее выраженное сужение передней межжелудочковой ветви; вероятная стабильная стенокардия напряжения. Гипертоническое поражение сердца, концентрическая гипертрофия ЛЖ и интерстициальный фиброз, вероятн"
         },
         {
@@ -1700,7 +1700,7 @@
       "sources": [
         "recovery/cast/danzo.json",
         "recovery/HOT.json",
-        "s49.text.037"
+        "s49.text.038"
       ]
     },
     "dark_young_guide_s23": {
@@ -4417,7 +4417,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4425,13 +4425,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T13:50:00",
-          "excerpt": "ки. — Я предпочёл бы, чтобы после вашего лечения во мне не осталось ничего чужого. Дверь открылась. Вернувшийся Накамура заметил, что все трое смотрят на него. — Начальник учреждения разрешил господину Мугами остаться до завершения лечения. Доктор Курода, меди",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.033"
         },
         {
           "at": "0028-09-18T13:55:00",
@@ -4446,6 +4439,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.037"
+        },
+        {
+          "at": "0028-09-18T14:01:00",
+          "excerpt": "что принадлежал человеку, умершему молодым. Странно было видеть их на одном лице. — Да, Мугами. Согласен. Накамура приподнялся со стула. — Изъятый глаз мы сохраним под ответственностью медицинской части до передачи представителю Конохи. Я свяжусь с руководство",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.038"
         }
       ],
       "projections": [
@@ -5766,8 +5766,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s49.text.037"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -8218,7 +8217,8 @@
     "kuroda_masao_prison_doctor": {
       "aliases": [
         "kuroda masao prison doctor",
-        "Курода Масао"
+        "Курода Масао",
+        "kuroda_masao_prison_doctor"
       ],
       "facts": [],
       "id": "kuroda_masao_prison_doctor",
@@ -8236,7 +8236,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.037",
+          "seen": "s49.text.038",
           "state": "Подготовил мониторинг Данзо, закрепил электроды и манжету."
         },
         {
@@ -8245,7 +8245,8 @@
       ],
       "sources": [
         "recovery/cast/kuroda_masao_prison_doctor.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s49.text.038"
       ]
     },
     "kuroda_mayu": {
@@ -10995,13 +10996,14 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура"
+        "Накамура",
+        "nakamura_fire_prison"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 51,
+      "mention_count": 52,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -11009,13 +11011,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T13:50:00",
-          "excerpt": "ки. — Я предпочёл бы, чтобы после вашего лечения во мне не осталось ничего чужого. Дверь открылась. Вернувшийся Накамура заметил, что все трое смотрят на него. — Начальник учреждения разрешил господину Мугами остаться до завершения лечения. Доктор Курода, меди",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.033"
         },
         {
           "at": "0028-09-18T13:55:00",
@@ -11030,12 +11025,19 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.037"
+        },
+        {
+          "at": "0028-09-18T14:01:00",
+          "excerpt": "что принадлежал человеку, умершему молодым. Странно было видеть их на одном лице. — Да, Мугами. Согласен. Накамура приподнялся со стула. — Изъятый глаз мы сохраним под ответственностью медицинской части до передачи представителю Конохи. Я свяжусь с руководство",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.038"
         }
       ],
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.037",
+          "seen": "s49.text.038",
           "state": "По просьбе Шики принёс и передал его коммуникатор, разрешил воспользоваться им; остальное снаряжение на хранении."
         },
         {
@@ -11045,7 +11047,8 @@
       ],
       "sources": [
         "recovery/cast/nakamura_fire_prison.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s49.text.038"
       ]
     },
     "nao": {
@@ -37281,7 +37284,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.037",
+        "s49.text.038",
         "s49.text.025",
         "s49.text.026",
         "s49.text.027",
@@ -37293,7 +37296,8 @@
         "s49.text.033",
         "s49.text.034",
         "s49.text.035",
-        "s49.text.036"
+        "s49.text.036",
+        "s49.text.037"
       ]
     },
     "place:fca1ee54509ebcf0": {
@@ -40803,7 +40807,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.037",
+          "seen": "s49.text.038",
           "state": "В s49.text.033 возобновил сокращения собственного сердца в грудной клетке, обратил морфогенез временного внешнего сердца. Кровообращение вновь обеспечивается внутренним сердцем, наружный орган и чёрные разветвления исчезли, сознание сохранено, непосредственных"
         },
         {
@@ -43197,11 +43201,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Итачи предупреждён о задержке, разговор завершён. Разрешение на лечение заболеваний и мониторинг готовы, лечение ещё не начато. Судьба донорского глаза требует решения; обещания Данзо передать слова Тобираме и прислать фотографию остаются."
+          "state": "Итачи предупреждён о задержке. Допуск к лечению заболеваний и мониторинг готовы. Данзо согласился на извлечение чужого глаза и выращивание своего; Накамура согласует передачу Конохе, Курода готовит хранение. Вмешательство ещё не начато. Обещания передать слова Тобираме и прислать фотографию остаются."
         }
       ],
       "sources": [
-        "s49.text.037"
+        "s49.text.038"
       ]
     },
     "thread:exam_yui_28_09": {
@@ -45077,5 +45081,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4781
+  "source_turns_indexed": 4782
 }
