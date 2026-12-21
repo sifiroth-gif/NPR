@@ -191,6 +191,16 @@ public final class RpgActivity extends Activity {
         patch.put("_completed",completed).put("_remaining",missing.size()-completed).put("_problem",problem);
         return patch;
     }
+    void chooseOutputBudget(){
+        if(!"api".equals(profile.getString("mode",""))){note("Настройка относится к API-ведущему. Локальная GGUF-модель использует собственные ограничения.",true);return;}
+        int[] limits={2048,4096,8192,16384,32768};
+        String[] names={"2 048","4 096","8 192","16 384","32 768"};
+        int selected=2;for(int i=0;i<limits.length;i++)if(limits[i]==profile.getInt("output_budget",8192))selected=i;
+        new AlertDialog.Builder(this).setTitle("Предел ответа в токенах")
+            .setSingleChoiceItems(names,selected,(d,i)->{profile.edit().putInt("output_budget",limits[i]).apply();d.dismiss();
+                note("Бюджет ответа: "+limits[i]+" токенов. Повторный запуск заполнит только пустые поля.",false);})
+            .setNegativeButton("Отмена",null).show();
+    }
     void suggestionNotice(JSONObject p){
         int n=p.optInt("_completed"),left=p.optInt("_remaining");
         if(left==0)note(n==0?"Все поля уже заполнены.":"Заполнено полей: "+n+". Проверь и отредактируй предложения.",false);
@@ -217,6 +227,7 @@ public final class RpgActivity extends Activity {
                 suggestionNotice(p);
             });
         });
+        btn(c,"Настроить бюджет ответа",false,this::chooseOutputBudget);
         btn(footer,"Далее · персонаж",true,()->{
             if(val(name).isEmpty()){note("Укажи название кампании.",true);return;}
             try{wizard.put("title",val(name)).put("genre",val(genre)).put("world",val(world)).put("location",val(place)).put("initial",val(start)).put("world_details",collect(WORLD_KEYS,ws));wizardHero();}
@@ -241,6 +252,7 @@ public final class RpgActivity extends Activity {
                 suggestionNotice(p);
             });
         });
+        btn(c,"Настроить бюджет ответа",false,this::chooseOutputBudget);
         Runnable save=()->{try{h.put("name",val(name)).put("bio",val(bio)).put("details",collect(HERO_KEYS,hs));}catch(Exception e){throw new IllegalArgumentException(e);}};
         btn(footer,"Далее · механика",true,()->{
             if(val(name).isEmpty()){note("Укажи имя героя.",true);return;}
@@ -416,7 +428,7 @@ public final class RpgActivity extends Activity {
                 // Only output exhaustion warrants automatic retry; never retry quota,
                 // auth or context failures. Keep the same input and saved dice.
                 if(!message.startsWith("truncated_output_")||initial>=cap)throw e;
-                int next=Math.min(cap,Math.max(initial+1024,initial*2));
+                int next=cap;
                 return RpgApi.chat(endpoint,model,key,system,user,next,true);
             }
         }
