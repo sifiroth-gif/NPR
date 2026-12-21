@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s48.text.101: вещь `market_kunai_s37_062`
+- s48.text.100: вещь `market_kunai_s37_062`, линия `throwing_training`
 - s48.text.099: линия `throwing_training`, бой
 - s48.text.098: линия `throwing_training`
 - s48.text.097: линия `throwing_training`
@@ -41,5 +43,3 @@
 - s48.text.044: Наруто Узумаки (`npc/naruto`)
 - s48.text.043: Наруто Узумаки (`npc/naruto`)
 - s48.text.042: Наруто Узумаки (`npc/naruto`)
-- s48.text.041: Наруто Узумаки (`npc/naruto`)
-- s48.text.040: Наруто Узумаки (`npc/naruto`)
