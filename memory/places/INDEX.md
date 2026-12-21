@@ -153,6 +153,7 @@
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 6 ход(ов), s46–s49
 - Конохагакуре, кабинет Шестого Хокагэ · `places/konokhagakure-kabinet-shestogo-khokage` · 6 ход(ов), s29–s29
 - Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 6 ход(ов), s41–s41
 - Конохагакуре, кладбище · `places/konokhagakure-kladbishche` · 6 ход(ов), s18–s29
@@ -209,7 +210,6 @@
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 4 ход(ов), s46–s49
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
 - Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19

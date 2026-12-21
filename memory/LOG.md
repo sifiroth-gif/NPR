@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.048: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), линия `danzo_visit`
+- s49.text.047: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, линия `danzo_visit`
 - s49.text.046: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.045: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.044: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`, вещь `inv_senkage_mantle`, линия `danzo_visit`
@@ -60,5 +62,3 @@
 - s48.text.092: вещь `market_kunai_s37_062`, линия `throwing_training`, бой
 - s48.text.091: вещь `market_kunai_s37_062`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `fuchikage_haori`, вещь `shiki_fuchigakure_protector`, вещь `inv_footwear`, линия `throwing_training`
 - s48.text.090: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s48.text.089: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `karin_evening_together`
-- s48.text.088: Мугами Карин (`npc/karin`)
