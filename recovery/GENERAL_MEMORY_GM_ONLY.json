@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.028",
+  "cursor": "s50.text.029",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 652,
+      "mention_count": 653,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T15:56:00",
-          "excerpt": "#руку Итачи на плечо хирайшин к наруто# **Вторник, 19 сентября 1305 года · 15:56** *Конохагакуре. Кабинет Хокаге.* Шики положил ладонь на плечо Итачи. Чакра замкнула контур переноса, о",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.026"
         },
         {
           "at": "0028-09-19T16:02:00",
@@ -5800,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.028"
+        },
+        {
+          "at": "0028-09-19T16:05:00",
+          "excerpt": "ённым. Он заботился о сохранности тканей, о том, чтобы не нарушить целостность глазного яблока. А ведь Итачи сейчас говорил о похоронах. Итачи придётся прийти за останками друга в медицинское учреждение, где они будут числиться среди прочего биологического мат",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.029"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.028",
+          "seen": "s50.text.029",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5816,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.028"
+        "s50.text.029"
       ]
     },
     "itachi_puppet": {
@@ -11206,7 +11206,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.028",
+          "seen": "s50.text.029",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11216,7 +11216,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.028"
+        "s50.text.029"
       ]
     },
     "neji": {
@@ -21887,9 +21887,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.028",
+        "s50.text.029",
         "s50.text.026",
-        "s50.text.027"
+        "s50.text.027",
+        "s50.text.028"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -40508,7 +40509,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.028",
+          "seen": "s50.text.029",
           "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         },
         {
@@ -40518,7 +40519,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.028"
+        "s50.text.029"
       ]
     },
     "sayu": {
@@ -41318,7 +41319,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.028",
+          "seen": "s50.text.029",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41327,7 +41328,8 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.029"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42084,7 +42086,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 134,
+      "mention_count": 135,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -42092,13 +42094,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-04-12T14:46:00",
-          "excerpt": "й лавки её окликнула торговка, которая, как выяснилось, уже несколько месяцев собиралась поблагодарить Шизунэ за лечение мужа. Цунадэ выслушала её, расспросила о его здоровье и обещала передать благодарность. Дальше они шли вдоль невысоких домов, над которыми ",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.049"
         },
         {
           "at": "0028-09-19T11:18:00",
@@ -42113,6 +42108,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.026"
+        },
+        {
+          "at": "0028-09-19T16:05:00",
+          "excerpt": "го материала. Наруто провёл ладонью по краю письменного стола. — Итачи, я передам его тебе. Как только Шизунэ подтвердит, что получила его. Сам решишь, где его похоронить. А насчёт уничтожения мы договорились. — Я хотел бы сам присутствовать при этом, — ***отв",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.029"
         }
       ],
       "projections": [
@@ -45565,5 +45567,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4889
+  "source_turns_indexed": 4890
 }
