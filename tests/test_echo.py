@@ -15,7 +15,7 @@ def _hot(turn="s09.text.083", situation="Караван у старого вод
 class EchoTest(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp())
-        # Calendar age must come from a dated played source, not the session ID.
+        # Echo uses dated played sources for chronology, not a minimum age.
         index = {"records": [{"id": "s08.text.050", "kind": "played", "at": "0009-12-01T12:00:00",
                                "headline": "", "preview": ""}]}
         mocked = patch.object(echo, "_history_index", return_value=index)
@@ -48,6 +48,26 @@ class EchoTest(unittest.TestCase):
         self.assertEqual(hot["fold"]["echo"]["used_count"], 1)
         hot["cursor"]["id"] = "s09.text.089"
         self.assertIsNone(echo.pick(self.root, hot), "не чаще раза в GAP ходов")
+
+    def test_recent_source_is_eligible_without_age_threshold(self):
+        hot = _hot(turn="s08.text.051")
+        hot["cursor"]["at"] = "0009-12-01T12:01:00"
+        got = echo.pick(self.root, hot)
+        self.assertIsNotNone(got)
+        self.assertEqual(got["from"], "s08.text.050")
+
+    def test_current_or_future_source_cannot_echo(self):
+        current = _hot(turn="s08.text.050")
+        current["cursor"]["at"] = "0009-12-01T12:00:00"
+        self.assertIsNone(echo.pick(self.root, current))
+        future = _hot(turn="s08.text.049")
+        future["cursor"]["at"] = "0009-12-01T11:59:00"
+        self.assertIsNone(echo.pick(self.root, future))
+
+    def test_same_time_earlier_turn_can_echo(self):
+        hot = _hot(turn="s08.text.051")
+        hot["cursor"]["at"] = "0009-12-01T12:00:00"
+        self.assertIsNotNone(echo.pick(self.root, hot))
 
     def test_echo_counts_only_as_event(self):
         """Эхо — событие, не слово (s13, 24.11.2026): память и речь Шики — упоминание; весть — событие."""
