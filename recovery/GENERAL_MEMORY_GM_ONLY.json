@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.020",
+  "cursor": "s50.text.022",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 645,
+      "mention_count": 646,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T11:35:00",
-          "excerpt": "нога у нее? Я беспокоюсь насчёт СДС **Вторник, 19 сентября 1305 года · 11:35** *Футигакурэ. Кабинет Итачи* Шики снова набрал Карин. Радость от того, что Эми пришла в сознание, несколько потеснила его врачебную тревогу, но не избавила от неё. — Хорошо. А как у ",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.110"
         },
         {
           "at": "0028-09-19T11:37:00",
@@ -5800,6 +5793,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.112"
+        },
+        {
+          "at": "0028-09-19T15:18:00",
+          "excerpt": "осто сидеть здесь. Перед глазами всё ещё стояла багровая сетка жилок на зелёных кувшинчиках. До встречи с Итачи и Наруто оставалось около сорока минут. **Ход Шики.** Шики осмотрел кувшинчатые растения, запомнил ориентиры обеих популяций, вернулся в кабинет. Об",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.022"
         }
       ],
       "projections": [
@@ -6680,8 +6680,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s50.text.020"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -12482,6 +12481,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.022",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -32740,6 +32740,24 @@
         "s05.text.036"
       ]
     },
+    "place:caa28883631480b2": {
+      "aliases": [
+        "place:caa28883631480b2",
+        "Футигакурэ, болота за речной окраиной",
+        "Футигакурэ",
+        "болота за речной окраиной"
+      ],
+      "facts": [],
+      "id": "place:caa28883631480b2",
+      "kind": "place",
+      "label": "Футигакурэ, болота за речной окраиной",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.021"
+      ]
+    },
     "place:caa4a6c4e6c4c490": {
       "aliases": [
         "place:caa4a6c4e6c4c490",
@@ -41261,7 +41279,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.020",
+          "seen": "s50.text.022",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41271,7 +41289,7 @@
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s50.text.020"
+        "s50.text.022"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -45508,5 +45526,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4881
+  "source_turns_indexed": 4883
 }
