@@ -4,10 +4,11 @@
 - name: Рамэн мисо с дополнительной свининой
 - holder: naruto
 - where: Конохагакуре:стол Хокаге
-- state: Бульон смешан с лапшой, Наруто начал есть.
-- count: 1
-- turn: s50.text.039
+- state: Порция полностью съедена.
+- count: 0
+- turn: s50.text.043
 
 ## Изменения по ходам
 - s50.text.037: now: name: Рамэн мисо с дополнительной свининой; holder: shiki; where: held; state: Горячая порция на вынос для Наруто, бульон отдельно, оплачена.; count: 1
 - s50.text.039: was: holder: shiki; where: held; now: holder: naruto; where: Конохагакуре:стол Хокаге; state: Бульон смешан с лапшой, Наруто начал есть.
+- s50.text.043: was: holder: naruto; where: Конохагакуре:стол Хокаге; now: state: Порция полностью съедена.; count: 0

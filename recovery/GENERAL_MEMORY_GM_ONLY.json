@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.042",
+  "cursor": "s50.text.043",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -11258,7 +11258,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.042",
+          "seen": "s50.text.043",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11268,7 +11268,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.042"
+        "s50.text.043"
       ]
     },
     "neji": {
@@ -21977,7 +21977,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.042",
+        "s50.text.043",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
@@ -21987,7 +21987,8 @@
         "s50.text.038",
         "s50.text.039",
         "s50.text.040",
-        "s50.text.041"
+        "s50.text.041",
+        "s50.text.042"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -38757,11 +38758,11 @@
         {
           "holder": "naruto",
           "since": "s50.text.037",
-          "turn": "s50.text.039"
+          "turn": "s50.text.043"
         }
       ],
       "sources": [
-        "s50.text.039"
+        "s50.text.043"
       ]
     },
     "ramen_shiki_s50_037": {
@@ -41493,7 +41494,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.042",
+          "seen": "s50.text.043",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45740,7 +45741,7 @@
     },
     {
       "from": "ramen_naruto_s50_037",
-      "source": "s50.text.039",
+      "source": "s50.text.043",
       "status": "projected",
       "to": "naruto",
       "type": "held_by"
@@ -45754,5 +45755,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4903
+  "source_turns_indexed": 4904
 }
