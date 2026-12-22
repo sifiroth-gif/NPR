@@ -390,6 +390,7 @@
 - Футигакурэ, госпиталь · `places/futigakure-gospital` · 1 ход(ов), s50–s50
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48
+- Футигакурэ, лапшичная возле госпиталя · `places/futigakure-lapshichnaya-vozle-gospitalya` · 1 ход(ов), s50–s50
 - Футигакурэ, набережная у поворота к дому Шики · `places/futigakure-naberezhnaya-u-povorota-k-domu-shiki` · 1 ход(ов), s49–s49
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
