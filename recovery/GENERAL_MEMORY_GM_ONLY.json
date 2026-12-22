@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.056",
+  "cursor": "s50.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5851,7 +5851,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 664,
+      "mention_count": 665,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5859,13 +5859,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T19:18:00",
-          "excerpt": "рил о своём бывшем ученике. Было трудно даже представить себе эту встречу. Несколько минут спустя позвонил Итачи. — Мугами, добрый вечер. На другом конце связи слышались голоса, негромкое позвякивание посуды. Итачи куда-то отошёл, и стало тише. — Я останусь у ",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.054"
         },
         {
           "at": "0028-09-19T19:18:00",
@@ -5880,11 +5873,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.056"
+        },
+        {
+          "at": "0028-09-19T19:20:00",
+          "excerpt": "Да слышал Итачи. Позвони как будете собираться идти **Вторник, 19 сентября 1305 года · 19:20** *Футигакурэ. Дом семьи Мугами.* — Да, слышал, Итачи. Позвони, как будете собираться идти. —",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.057"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.056",
+          "seen": "s50.text.057",
           "state": "С Саске покинул госпиталь, намерен посетить прежнее место тренировок; урна Шисуи у него."
         }
       ],
@@ -5892,7 +5892,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "s50.text.056"
+        "s50.text.057"
       ]
     },
     "itachi_puppet": {
@@ -29517,9 +29517,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.056",
+        "s50.text.057",
         "s50.text.054",
-        "s50.text.055"
+        "s50.text.055",
+        "s50.text.056"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -40606,8 +40607,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json",
-        "s50.text.056"
+        "recovery/cast/sakura.json"
       ]
     },
     "sarada": {
@@ -41579,7 +41579,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.056",
+          "seen": "s50.text.057",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45840,5 +45840,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4917
+  "source_turns_indexed": 4918
 }
