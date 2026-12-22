@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.032",
+  "cursor": "s50.text.034",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 656,
+      "mention_count": 657,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T16:08:00",
-          "excerpt": "окаге.* Наруто встал, обогнул стол и взял телефон. Саске, услышав, что он звонит Шизунэ, тоже встал. Итачи остался сидеть. — Шизунэ, это я. Скажи, вам уже доставили глаз? Из трубки донёсся её голос; Шики не разобрал слов. — Отлично. Не вскрывали? — Наруто высл",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.030"
         },
         {
           "at": "0028-09-19T16:24:00",
@@ -5800,23 +5793,25 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.032"
+        },
+        {
+          "at": "0028-09-19T17:10:00",
+          "excerpt": "ься, набери меня. Если хочешь сегодня остаться в Конохе, тоже скажи. Омут не разрушится за пару дней. Итачи опустил взгляд на урну. Большим пальцем он осторожно провёл по краю крышки. — Я, пожалуй, останусь до завтра. — У нас переночуешь, — ***сказал Саске, уб",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.033"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.032",
-          "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
-        },
-        {
-          "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
+          "seen": "s50.text.033",
+          "state": "С Саске покинул госпиталь, намерен посетить прежнее место тренировок; урна Шисуи у него."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s50.text.032"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -11206,7 +11201,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.031",
+          "seen": "s50.text.033",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         }
       ],
@@ -13166,6 +13161,24 @@
         "s27.text.036",
         "s27.text.037",
         "s27.text.038"
+      ]
+    },
+    "place:08fdd373c707cfab": {
+      "aliases": [
+        "place:08fdd373c707cfab",
+        "Конохагакуре, Ичираку рамэн",
+        "Конохагакуре",
+        "Ичираку рамэн"
+      ],
+      "facts": [],
+      "id": "place:08fdd373c707cfab",
+      "kind": "place",
+      "label": "Конохагакуре, Ичираку рамэн",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.034"
       ]
     },
     "place:0919b66b3c44cb16": {
@@ -21886,7 +21899,8 @@
         "s50.text.027",
         "s50.text.028",
         "s50.text.029",
-        "s50.text.030"
+        "s50.text.030",
+        "s50.text.033"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -40543,17 +40557,12 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.032",
-          "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
-        },
-        {
-          "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
+          "seen": "s50.text.033",
+          "state": "С Итачи в Конохе, намерены посетить прежнее место тренировок."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s50.text.032"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -41353,7 +41362,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.032",
+          "seen": "s50.text.034",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41362,7 +41371,8 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.034"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42119,7 +42129,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 138,
+      "mention_count": 139,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -42127,13 +42137,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-09-19T16:08:00",
-          "excerpt": "охагакуре. Кабинет Хокаге.* Наруто встал, обогнул стол и взял телефон. Саске, услышав, что он звонит Шизунэ, тоже встал. Итачи остался сидеть. — Шизунэ, это я. Скажи, вам уже доставили глаз? Из трубки донёсся её голос; Шики не разобрал слов. — Отлично. Не вскр",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.030"
         },
         {
           "at": "0028-09-19T16:24:00",
@@ -42148,6 +42151,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.032"
+        },
+        {
+          "at": "0028-09-19T17:10:00",
+          "excerpt": "Он взглянул на пустое пространство за плечом вошедшего друга, затем подвинул к краю стола бумаги, освобождая место. — Шизунэ написала, что всё прошло как договорились. Как там Итачи? Наруто говорил уже без той официальной сосредоточенности, с которой обсуждал ",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.033"
         }
       ],
       "projections": [
@@ -42157,8 +42167,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json",
-        "s50.text.032"
+        "recovery/cast/shizune.json"
       ]
     },
     "shrine_dweller_s20": {
@@ -44626,7 +44635,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 430,
+      "mention_count": 431,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -44634,13 +44643,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0028-04-16T18:34:00",
-          "excerpt": "я этого даже не нужно никого призывать. Из галереи донёсся шум осыпавшихся камней. Сирамэ повернула голову. Коюки появилась в проходе с таким трудом, что пришлось остановиться на пороге святилища и переместить несколько колец своего тела, прежде чем удалось ос",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.094"
         },
         {
           "at": "0028-04-16T18:40:00",
@@ -44655,6 +44657,13 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.025"
+        },
+        {
+          "at": "0028-09-19T17:10:00",
+          "excerpt": "Наруто привёл его сюда вместе с Джирайей. Тогда Аямэ, ещё совсем молодая, с любопытством наклонилась над Коюки, приняв её за обыкновенную белую змею. Как же она удивилась, когда та попросила мяса без лапши! Воспоминание вызвало у Шики улыбку, на этот раз лёгку",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.034"
         }
       ],
       "projections": [
@@ -45601,5 +45610,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4893
+  "source_turns_indexed": 4895
 }

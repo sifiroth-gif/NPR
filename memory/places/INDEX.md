@@ -5,7 +5,7 @@
 - Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 399 ход(ов), s30–s36
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 259 ход(ов), s20–s26
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
-- Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 76 ход(ов), s15–s50
+- Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 77 ход(ов), s15–s50
 - Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 71 ход(ов), s44–s49
 - Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 66 ход(ов), s14–s19
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 65 ход(ов), s01–s50
@@ -412,6 +412,7 @@
 - Конохагакуре, дом Наруто · `places/konokhagakure-dom-naruto` · 1 ход(ов), s15–s15
 - Конохагакуре, Двор пострадавшей гостиницы · `places/konokhagakure-dvor-postradavshey-gostinitsy` · 1 ход(ов), s01–s01
 - Конохагакуре, Горящая гостиница · `places/konokhagakure-goryashchaya-gostinitsa` · 1 ход(ов), s01–s01
+- Конохагакуре, Ичираку рамэн · `places/konokhagakure-ichiraku-ramen` · 1 ход(ов), s50–s50
 - Конохагакуре, крыльцо дома Учиха · `places/konokhagakure-kryltso-doma-uchikha` · 1 ход(ов), s41–s41
 - Конохагакуре, Медицинский учебный полигон · `places/konokhagakure-meditsinskiy-uchebnyy-poligon` · 1 ход(ов), s01–s01
 - Конохагакуре, площадь близ главных ворот · `places/konokhagakure-ploshchad-bliz-glavnykh-vorot` · 1 ход(ов), s41–s41
