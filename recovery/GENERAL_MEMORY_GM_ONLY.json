@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.023",
+  "cursor": "s50.text.024",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -971,22 +971,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s50.text.023:0": {
-      "aliases": [
-        "canon:s50.text.023:0",
-        "Поправка игрока после s50.text.022: Шики при обычном движении по болотам опирался на воду контролем чакры, в кабинет вернулся чистым и сухим. Описанные в .021–022 загрязнение и про"
-      ],
-      "facts": [],
-      "id": "canon:s50.text.023:0",
-      "kind": "canon",
-      "label": "Поправка игрока после s50.text.022: Шики при обычном движении по болотам опирался на воду контролем чакры, в кабинет вернулся чистым и сухим. Описанные в .021–022 загрязнение и про",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s50.text.023"
       ]
     },
     "captain_x": {
@@ -5787,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 647,
+      "mention_count": 648,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5795,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T12:08:00",
-          "excerpt": "я пойду к себе. Разберу всё, что пришло, и всё, что откладывал. — Увидимся после обеда, — ***ответил Итачи, не поднимая головы.*** В собственном кабинете Шики обнаружил, что за время его отсутствия на столе прибавилось всего несколько листов. Когда-то ему прих",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.112"
         },
         {
           "at": "0028-09-19T15:18:00",
@@ -5816,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.023"
+        },
+        {
+          "at": "0028-09-19T15:54:00",
+          "excerpt": "***Шики понизил голос,*** — я думаю, что телам умерших нужен покой, а не хранение в каком-либо виде. Итачи опустил протянутую руку. — Похоронить? За дверью кто-то остановился, перекинулся несколькими словами с проходившим мимо сотрудником и пошёл дальше. Итачи",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.024"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.023",
+          "seen": "s50.text.024",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5832,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.023"
+        "s50.text.024"
       ]
     },
     "itachi_puppet": {
@@ -12502,7 +12486,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.023",
+        "s50.text.024",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -12510,7 +12494,8 @@
         "s49.text.116",
         "s49.text.117",
         "s50.text.001",
-        "s50.text.022"
+        "s50.text.022",
+        "s50.text.023"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -41301,7 +41286,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.023",
+          "seen": "s50.text.024",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41310,7 +41295,8 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.024"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -45547,5 +45533,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4884
+  "source_turns_indexed": 4885
 }
