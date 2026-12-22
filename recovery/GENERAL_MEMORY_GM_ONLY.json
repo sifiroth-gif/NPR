@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.112",
+  "cursor": "s49.text.113",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1695,8 +1695,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json",
-        "s49.text.112"
+        "recovery/cast/danzo.json"
       ]
     },
     "danzo_photo_letter_s49": {
@@ -8283,8 +8282,7 @@
     "kuroda_masao_prison_doctor": {
       "aliases": [
         "kuroda masao prison doctor",
-        "Курода Масао",
-        "kuroda_masao_prison_doctor"
+        "Курода Масао"
       ],
       "facts": [],
       "id": "kuroda_masao_prison_doctor",
@@ -8307,8 +8305,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kuroda_masao_prison_doctor.json",
-        "s49.text.112"
+        "recovery/cast/kuroda_masao_prison_doctor.json"
       ]
     },
     "kuroda_mayu": {
@@ -11058,8 +11055,7 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура",
-        "nakamura_fire_prison"
+        "Накамура"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
@@ -11104,8 +11100,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/nakamura_fire_prison.json",
-        "s49.text.112"
+        "recovery/cast/nakamura_fire_prison.json"
       ]
     },
     "nao": {
@@ -12486,6 +12481,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s49.text.113",
         "s49.text.112"
       ]
     },
@@ -39484,7 +39480,7 @@
       "id": "rybak",
       "kind": "npc",
       "label": "Рыбак",
-      "mention_count": 15,
+      "mention_count": 16,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -39492,13 +39488,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
-        },
-        {
-          "at": "0028-09-12T10:40:00",
-          "excerpt": "стались капли тумана. Тика держал свёрнутый лист бумаги. — У западного поста оставили это, — *произнёс он.* — Принёс местный рыбак. Его заставили передать. На бумаге не было ни печати, ни герба. Угловатым почерком были написаны требования: Футигакурэ должна от",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.062"
         },
         {
           "at": "0028-09-19T07:04:00",
@@ -39513,6 +39502,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.086"
+        },
+        {
+          "at": "0028-09-19T13:12:00",
+          "excerpt": "овек сильно берёг одну ногу. Тика провёл пальцем вдоль начерченной линии. — Дальше мы след потеряли, но наш рыбак знал, что выше есть место, где люди спускаются к воде за дровами. Там и расспросили местных. Сегодня утром двое мужчин подобрали Оду у берега. Ког",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.113"
         }
       ],
       "projections": [
@@ -40742,12 +40738,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s49.text.105",
-          "state": "На одной из пристаней выше по течению, опрашивает свидетелей."
+          "seen": "s49.text.113",
+          "state": "В госпитале, разговаривает с найденным пассажиром Эми Кэнъити Одой."
         }
       ],
       "sources": [
-        "recovery/cast/sekino.json"
+        "recovery/cast/sekino.json",
+        "s49.text.113"
       ]
     },
     "sekino_ryohei": {
@@ -41171,7 +41168,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.112",
+          "seen": "s49.text.113",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41181,7 +41178,7 @@
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s49.text.112"
+        "s49.text.113"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -43646,7 +43643,8 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин"
+        "Тика Сихоин",
+        "tika_shihoin"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -43687,15 +43685,24 @@
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
           "role": "Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в человеческом теле.",
-          "seen": "s49.text.105",
+          "seen": "s49.text.113",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Отправился из резиденции с тремя патрульными на поиск пассажира Эми Савады, для начала к Сэкино.",
+          "state": "Вернулся в резиденцию, в кабинете Шики, одежда в засохшей глине после поисков, держит блокнот со схемой берега.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
+          "wants": "Самому выбирать, где жить и как применять свои знания и телесную подготовку. Добровольно отправился с Шики после прощания с Сой Фон."
+        },
+        {
+          "fears": "Утрата свободы действий; попадание под чужой контроль.",
+          "role": "Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в человеческом теле.",
+          "stance": "Дружеская прямота, сохраняет самостоятельность.",
+          "state": "Вернулся в резиденцию, в кабинете Шики, одежда в засохшей глине после поисков, держит блокнот со схемой берега.",
           "wants": "Самому выбирать, где жить и как применять свои знания и телесную подготовку. Добровольно отправился с Шики после прощания с Сой Фон."
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json"
+        "recovery/cast/tika_shihoin.json",
+        "recovery/HOT.json",
+        "s49.text.113"
       ]
     },
     "tikhiy_porog_seller": {
@@ -45454,5 +45461,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4856
+  "source_turns_indexed": 4857
 }
