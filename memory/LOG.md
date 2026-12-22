@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.050: Мугами Рику (`npc/mugami_riku`), вещь `inv_coat`, вещь `inv_senkage_mantle`
 - s50.text.049: Мугами Рику (`npc/mugami_riku`)
 - s50.text.048: Мугами Рику (`npc/mugami_riku`)
 - s50.text.047: Тобирама Сенджу (`npc/tobirama`), Мугами Рику (`npc/mugami_riku`)
@@ -56,4 +57,3 @@
 - s49.text.110: Мугами Карин (`npc/karin`)
 - s49.text.109: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
 - s49.text.108: Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), Мугами Карин (`npc/karin`)
-- s49.text.107: Итачи Учиха (`npc/itachi`)

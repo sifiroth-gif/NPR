@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.049",
+  "cursor": "s50.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5445,11 +5445,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s49.text.117"
+          "turn": "s50.text.050"
         }
       ],
       "sources": [
-        "s49.text.117"
+        "s50.text.050"
       ]
     },
     "inv_communicator": {
@@ -5600,11 +5600,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s49.text.117"
+          "turn": "s50.text.050"
         }
       ],
       "sources": [
-        "s49.text.117"
+        "s50.text.050"
       ]
     },
     "inv_strap": {
@@ -10959,7 +10959,7 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s50.text.049",
+          "seen": "s50.text.050",
           "state": "Завершил работу с лодкой к девяти, оставил запасную деревянную деталь на кухонном подоконнике до завтра, попрощался с отцом и пошёл готовиться ко сну.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
@@ -18691,6 +18691,24 @@
         "s13.text.084",
         "s13.text.085",
         "s13.text.086"
+      ]
+    },
+    "place:3f312e80f11a1f4e": {
+      "aliases": [
+        "place:3f312e80f11a1f4e",
+        "Футигакурэ, дом семьи Мугами, двор",
+        "Футигакурэ",
+        "дом семьи Мугами"
+      ],
+      "facts": [],
+      "id": "place:3f312e80f11a1f4e",
+      "kind": "place",
+      "label": "Футигакурэ, дом семьи Мугами, двор",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.050"
       ]
     },
     "place:400ba71c88a7ca3f": {
@@ -37868,7 +37886,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.049",
         "s46.text.020",
         "s46.text.021",
         "s47.text.030",
@@ -37888,7 +37905,8 @@
         "s48.text.005",
         "s48.text.006",
         "s48.text.007",
-        "s48.text.008"
+        "s48.text.008",
+        "s50.text.049"
       ]
     },
     "place:fc31185ea0cf46a7": {
@@ -39230,7 +39248,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.049"
+        "s50.text.050"
       ]
     },
     "rin_nohara": {
@@ -41535,7 +41553,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.049",
+          "seen": "s50.text.050",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45677,14 +45695,14 @@
     },
     {
       "from": "inv_coat",
-      "source": "s49.text.117",
+      "source": "s50.text.050",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s49.text.117",
+      "source": "s50.text.050",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45796,5 +45814,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4910
+  "source_turns_indexed": 4911
 }
