@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.060",
+  "cursor": "s50.text.061",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,13 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.060",
+          "seen": "s50.text.061",
           "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "s50.text.060"
+        "s50.text.061"
       ]
     },
     "captain_x": {
@@ -6923,7 +6923,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 21,
+      "mention_count": 22,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6931,13 +6931,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T07:07:00",
-          "excerpt": "расскажу, как поговорили. **Ход Шики.** Шики посоветовал Наруто прямо сказать правду и спросил, сможет ли он дать Каваки свободу выбора. Наруто подтвердил право отказаться от проживания у него, но не готов сейчас позволить подростку покинуть Коноху и жить одно",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.085"
         },
         {
           "at": "0028-09-19T17:45:00",
@@ -6952,6 +6945,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.060"
+        },
+        {
+          "at": "0028-09-19T20:15:00",
+          "excerpt": "— ***возмутился Боруто.*** — Я сам ему тогда обед носил! Он шумно выдохнул в микрофон. — Помните, как Каваки сказал, что за ним придут? Он тогда ещё про контейнер говорил. До этого он на всех огрызался, а тут совсем по-другому говорил. Он ведь действительно бо",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.061"
         }
       ],
       "projections": [
@@ -29517,13 +29517,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.060",
+        "s50.text.061",
         "s50.text.054",
         "s50.text.055",
         "s50.text.056",
         "s50.text.057",
         "s50.text.058",
-        "s50.text.059"
+        "s50.text.059",
+        "s50.text.060"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -41582,7 +41583,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.060",
+          "seen": "s50.text.061",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -43984,27 +43985,6 @@
         "s50.text.032"
       ]
     },
-    "thread:karin_evening_together": {
-      "aliases": [
-        "thread:karin evening together",
-        "karin evening together",
-        "karin_evening_together"
-      ],
-      "facts": [],
-      "id": "thread:karin_evening_together",
-      "kind": "thread",
-      "label": "karin evening together",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "state": "Совместный вечер согласован на среду 20.09. Карин уже выбрала место, хранит его и новое платье в тайне, собирается зайти за Шики около 18:00. Просит его к этому времени переодеться в красивую гражданскую одежду. Дети места не знают."
-        }
-      ],
-      "sources": [
-        "s49.text.061"
-      ]
-    },
     "tika": {
       "aliases": [
         "tika"
@@ -45843,5 +45823,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4921
+  "source_turns_indexed": 4922
 }
