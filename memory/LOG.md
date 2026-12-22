@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.028: Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
 - s50.text.027: Итачи Учиха (`npc/itachi`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`)
 - s50.text.026: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), вещь `shiki_hiraishin_naruto_coin_s43`
 - s50.text.025: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), вещь `shiki_hiraishin_naruto_coin_s43`
@@ -58,4 +59,3 @@
 - s49.text.088: Тобирама Сенджу (`npc/tobirama`)
 - s49.text.087: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), вещь `market_kunai_s37_062`, вещь `fuchikage_hat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`
 - s49.text.086: Наруто Узумаки (`npc/naruto`), sekino (`npc/sekino`), вещь `found_green_boat_s49`
-- s49.text.085: Наруто Узумаки (`npc/naruto`)

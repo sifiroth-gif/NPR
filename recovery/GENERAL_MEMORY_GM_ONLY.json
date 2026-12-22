@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.027",
+  "cursor": "s50.text.028",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 651,
+      "mention_count": 652,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T15:55:00",
-          "excerpt": "Кабинет Сэнкагэ.* — Будем говорить все вместе. Шики достал коммуникатор. Пока устанавливалась связь, Итачи откинулся на спинку стула. Снаружи, на пристани, протяжно загудела грузовая лодка. — Наруто, ты у себя? Монета при тебе? Мы готовы прибыть. Только я буду",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.025"
         },
         {
           "at": "0028-09-19T15:56:00",
@@ -5800,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.027"
+        },
+        {
+          "at": "0028-09-19T16:04:00",
+          "excerpt": "мя молчал. Потом подался вперёд и опёрся предплечьем о колено. — Значит, теперь у него два обычных глаза. Итачи взглянул на брата. — Саске… — Да нет, я просто пытаюсь это представить. Столько лет ему был нужен именно этот глаз. Саске потёр переносицу. Взгляд е",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.028"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.027",
+          "seen": "s50.text.028",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5816,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.027"
+        "s50.text.028"
       ]
     },
     "itachi_puppet": {
@@ -11206,7 +11206,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.027",
+          "seen": "s50.text.028",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11216,7 +11216,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.027"
+        "s50.text.028"
       ]
     },
     "neji": {
@@ -21887,8 +21887,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.027",
-        "s50.text.026"
+        "s50.text.028",
+        "s50.text.026",
+        "s50.text.027"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -40507,7 +40508,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.027",
+          "seen": "s50.text.028",
           "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         },
         {
@@ -40517,7 +40518,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.027"
+        "s50.text.028"
       ]
     },
     "sayu": {
@@ -41317,7 +41318,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.027",
+          "seen": "s50.text.028",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45564,5 +45565,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4888
+  "source_turns_indexed": 4889
 }
