@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.004: Мугами Карин (`npc/karin`)
 - s50.text.003: Мугами Карин (`npc/karin`)
 - s50.text.002: Мугами Карин (`npc/karin`), вещь `inv_communicator`, бой
 - s50.text.001: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s49.text.064: Мугами Карин (`npc/karin`)
 - s49.text.063: Мугами Карин (`npc/karin`)
 - s49.text.062: Мугами Карин (`npc/karin`)
-- s49.text.061: Мугами Карин (`npc/karin`), линия `karin_evening_together`
