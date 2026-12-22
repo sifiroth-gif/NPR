@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.046",
+  "cursor": "s50.text.047",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5828,7 +5828,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 660,
+      "mention_count": 661,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5836,13 +5836,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T17:32:00",
-          "excerpt": "бульона половинку яйца и посмотрел на Шики. — А у тебя как? Ты ведь теперь тоже глава деревни. Помогает то, что Итачи рядом? **Ход Шики.** Шики поставил порции и смешал свой рамэн, спросил Наруто о делегировании. Наруто начал есть, рассказал о помощи Шикамару,",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.039"
         },
         {
           "at": "0028-09-19T17:34:00",
@@ -5857,6 +5850,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.045"
+        },
+        {
+          "at": "0028-09-19T17:50:00",
+          "excerpt": "мате вернулся домой #прохожу в момент выполнения действий продолжаю разговор# я нужен в резиденции? Итачи решил остаться до завтра в конохе **Вторник, 19 сентября 1305 года · 17:50** *Футигакурэ. Дом семьи Мугами.* Тобирама ответил после второго гудка. — Слуша",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.047"
         }
       ],
       "projections": [
@@ -10959,14 +10959,21 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s49.text.077",
+          "seen": "s50.text.047",
           "state": "Завершил работу с лодкой к девяти, оставил запасную деревянную деталь на кухонном подоконнике до завтра, попрощался с отцом и пошёл готовиться ко сну.",
           "voice": "Молчаливее сестры, наблюдательный.",
+          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
+        },
+        {
+          "fears": "Не установлены.",
+          "role": "Младший сын",
+          "state": "Завершил работу с лодкой к девяти, оставил запасную деревянную деталь на кухонном подоконнике до завтра, попрощался с отцом и пошёл готовиться ко сну.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json"
+        "recovery/cast/mugami_riku.json",
+        "recovery/HOT.json"
       ]
     },
     "mugami_yui": {
@@ -26525,6 +26532,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.047",
         "s44.text.020",
         "s48.text.082",
         "s48.text.083",
@@ -39208,6 +39216,21 @@
         "recovery/cast/residence_courier_v7.json"
       ]
     },
+    "riku": {
+      "aliases": [
+        "riku"
+      ],
+      "facts": [],
+      "id": "riku",
+      "kind": "npc",
+      "label": "riku",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.047"
+      ]
+    },
     "rin_nohara": {
       "aliases": [
         "rin nohara",
@@ -41510,7 +41533,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.046",
+          "seen": "s50.text.047",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44120,14 +44143,15 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.116",
+          "seen": "s50.text.047",
           "state": "Вышел из кабинета Шики с собственной папкой и двумя документами по его компетенции.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "s50.text.047"
       ]
     },
     "torgovka": {
@@ -45771,5 +45795,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4907
+  "source_turns_indexed": 4908
 }
