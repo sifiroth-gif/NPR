@@ -25,9 +25,9 @@
 - Кусагакуре, частная клиника Кирисавы Сэйны · `places/kusagakure-chastnaya-klinika-kirisavy-seyny` · 42 ход(ов), s08–s39
 - Страна Огня, старое убежище Учиха · `places/strana-ognya-staroe-ubezhishche-uchikha` · 41 ход(ов), s20–s20
 - Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 41 ход(ов), s43–s43
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 40 ход(ов), s46–s50
 - Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 40 ход(ов), s39–s41
 - Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 40 ход(ов), s49–s49
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 39 ход(ов), s46–s50
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 33 ход(ов), s19–s37

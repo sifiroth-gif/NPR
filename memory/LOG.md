@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.023: Итачи Учиха (`npc/itachi`), поправки игрока: 1
 - s50.text.021: бой
 - s50.text.020: Мугами Карин (`npc/karin`), бой
 - s50.text.019: Мугами Карин (`npc/karin`)
@@ -58,4 +59,3 @@
 - s49.text.083: Тика Сихоин (`npc/tika_shihoin`)
 - s49.text.082: Тика Сихоин (`npc/tika_shihoin`)
 - s49.text.081: Тика Сихоин (`npc/tika_shihoin`)
-- s49.text.080: Тика Сихоин (`npc/tika_shihoin`)

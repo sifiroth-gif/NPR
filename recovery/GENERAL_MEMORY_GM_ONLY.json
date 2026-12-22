@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.022",
+  "cursor": "s50.text.023",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -971,6 +971,22 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
+      ]
+    },
+    "canon:s50.text.023:0": {
+      "aliases": [
+        "canon:s50.text.023:0",
+        "Поправка игрока после s50.text.022: Шики при обычном движении по болотам опирался на воду контролем чакры, в кабинет вернулся чистым и сухим. Описанные в .021–022 загрязнение и про"
+      ],
+      "facts": [],
+      "id": "canon:s50.text.023:0",
+      "kind": "canon",
+      "label": "Поправка игрока после s50.text.022: Шики при обычном движении по болотам опирался на воду контролем чакры, в кабинет вернулся чистым и сухим. Описанные в .021–022 загрязнение и про",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.023"
       ]
     },
     "captain_x": {
@@ -5771,7 +5787,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 646,
+      "mention_count": 647,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5795,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T11:37:00",
-          "excerpt": "месте, но нужно наблюдать. Спасибо **Вторник, 19 сентября 1305 года · 11:37** *Футигакурэ. Кабинет Итачи* — Основные токсические очаги я убрал ещё на месте, но нужно наблюдать. Спасибо. — Угу. Передам хирургу, чтобы он учёл объём твоего вмешательства. Если буд",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.111"
         },
         {
           "at": "0028-09-19T12:08:00",
@@ -5800,18 +5809,30 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.022"
+        },
+        {
+          "at": "0028-09-19T15:53:00",
+          "excerpt": "дел там над крошечным кувшинчиком и следил за муравьём. Послышался стук в дверь, и на пороге появился Итачи. — У нас ещё несколько минут до встречи. Он вошёл, убирая коммуникатор в карман. От дневной работы на среднем пальце правой руки осталось маленькое черн",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.023"
         }
       ],
       "projections": [
         {
-          "seen": "s49.text.111",
+          "seen": "s50.text.023",
+          "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
+        },
+        {
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s50.text.023"
       ]
     },
     "itachi_puppet": {
@@ -12481,14 +12502,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.022",
+        "s50.text.023",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
         "s49.text.115",
         "s49.text.116",
         "s49.text.117",
-        "s50.text.001"
+        "s50.text.001",
+        "s50.text.022"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -41279,7 +41301,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.022",
+          "seen": "s50.text.023",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41288,8 +41310,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s50.text.022"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -45526,5 +45547,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4883
+  "source_turns_indexed": 4884
 }
