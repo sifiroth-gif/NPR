@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.049: Мугами Рику (`npc/mugami_riku`)
+- s50.text.048: Мугами Рику (`npc/mugami_riku`)
 - s50.text.047: Тобирама Сенджу (`npc/tobirama`), Мугами Рику (`npc/mugami_riku`)
 - s50.text.045: Наруто Узумаки (`npc/naruto`)
 - s50.text.044: Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), вещь `ramen_shiki_s50_037`
@@ -55,5 +57,3 @@
 - s49.text.109: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
 - s49.text.108: Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), Мугами Карин (`npc/karin`)
 - s49.text.107: Итачи Учиха (`npc/itachi`)
-- s49.text.106: Итачи Учиха (`npc/itachi`), Наруто Узумаки (`npc/naruto`)
-- s49.text.105: Итачи Учиха (`npc/itachi`), Тика Сихоин (`npc/tika_shihoin`), sekino (`npc/sekino`)
