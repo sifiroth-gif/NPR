@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.111: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
 - s49.text.110: Мугами Карин (`npc/karin`)
 - s49.text.109: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
 - s49.text.108: Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s49.text.054: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.053: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.052: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
-- s49.text.051: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Наруто Узумаки (`npc/naruto`), линия `danzo_visit`
