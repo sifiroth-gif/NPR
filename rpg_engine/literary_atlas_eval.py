@@ -64,8 +64,11 @@ def main():
     try:
         report={'lexical':evaluate(db)}
         if args.hybrid:
-            from . import meaning
-            enc=meaning.encoder(); model=meaning.MODEL_ID
+            try:
+                from . import meaning
+                enc=meaning.encoder(); model=meaning.MODEL_ID
+            except ImportError:
+                enc=None; model=None
             ready=db.execute('SELECT count(*) FROM vectors WHERE model=?',(model,)).fetchone()[0]
             total=db.execute('SELECT count(*) FROM chunks').fetchone()[0]
             if enc is not None and ready:
