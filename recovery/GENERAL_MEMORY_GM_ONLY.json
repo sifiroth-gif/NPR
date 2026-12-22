@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.036",
+  "cursor": "s50.text.037",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -691,13 +691,14 @@
     "ayame_ichiraku": {
       "aliases": [
         "ayame ichiraku",
-        "Аямэ"
+        "Аямэ",
+        "ayame_ichiraku"
       ],
       "facts": [],
       "id": "ayame_ichiraku",
       "kind": "npc",
       "label": "Аямэ",
-      "mention_count": 8,
+      "mention_count": 9,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -705,13 +706,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0023-03-31T10:59:06",
-          "excerpt": "ия, нейрофизиология. Морита уже собиралась последовать за носилками, но остановилась и обернулась. **Аямэ Морита:** — Так вы ещё и преподавать у нас будете? Она произнесла это с неожиданной живостью. Затем достала из нагрудного кармана маленькую записную книжк",
-          "source": "archive/session-032-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s32.text.129"
         },
         {
           "at": "0028-09-19T17:10:00",
@@ -726,21 +720,24 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.036"
+        },
+        {
+          "at": "0028-09-19T17:21:00",
+          "excerpt": "ста рё и положил деньги на стойку. — Мы виделись восемнадцать лет назад. Я был со змеёй. Мугами Шики. Аямэ перестала пересчитывать деньги. — Со змеёй… Беленькой такой? Она подняла голову, и глаза её округлились. — Которая разговаривала! Я ведь ей тогда мясо на",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.037"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.036",
-          "state": "Работает за стойкой Ичираку; приготовила два заказа Шики, ожидает оплату."
-        },
-        {
+          "seen": "s50.text.037",
           "state": "Работает за стойкой Ичираку; приготовила два заказа Шики, ожидает оплату."
         }
       ],
       "sources": [
         "recovery/cast/ayame_ichiraku.json",
-        "recovery/HOT.json",
-        "s50.text.036"
+        "s50.text.037"
       ]
     },
     "ayame_morita_iv": {
@@ -12062,6 +12059,24 @@
         "s45.text.001"
       ]
     },
+    "place:0036b18033947f14": {
+      "aliases": [
+        "place:0036b18033947f14",
+        "Конохагакуре, улица у Ичираку рамэн",
+        "Конохагакуре",
+        "улица у Ичираку рамэн"
+      ],
+      "facts": [],
+      "id": "place:0036b18033947f14",
+      "kind": "place",
+      "label": "Конохагакуре, улица у Ичираку рамэн",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.037"
+      ]
+    },
     "place:008777951953c52a": {
       "aliases": [
         "place:008777951953c52a",
@@ -13233,9 +13248,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.036",
         "s50.text.034",
-        "s50.text.035"
+        "s50.text.035",
+        "s50.text.036"
       ]
     },
     "place:0919b66b3c44cb16": {
@@ -38712,6 +38727,50 @@
         "recovery/cast/rain_drain_worker_s16.json"
       ]
     },
+    "ramen_naruto_s50_037": {
+      "aliases": [
+        "ramen naruto s50 037",
+        "Рамэн мисо с дополнительной свининой"
+      ],
+      "facts": [],
+      "id": "ramen_naruto_s50_037",
+      "kind": "item",
+      "label": "Рамэн мисо с дополнительной свининой",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s50.text.037",
+          "turn": "s50.text.037"
+        }
+      ],
+      "sources": [
+        "s50.text.037"
+      ]
+    },
+    "ramen_shiki_s50_037": {
+      "aliases": [
+        "ramen shiki s50 037",
+        "Очень острый рамэн"
+      ],
+      "facts": [],
+      "id": "ramen_shiki_s50_037",
+      "kind": "item",
+      "label": "Очень острый рамэн",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s50.text.037",
+          "turn": "s50.text.037"
+        }
+      ],
+      "sources": [
+        "s50.text.037"
+      ]
+    },
     "ravine_voice_s23": {
       "aliases": [
         "ravine voice s23",
@@ -41419,7 +41478,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.036",
+          "seen": "s50.text.037",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44691,7 +44750,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 432,
+      "mention_count": 433,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -44699,13 +44758,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0028-08-20T08:55:00",
-          "excerpt": "и говорю. Из-под навеса донёсся шум. К столам приближалась огромная белая змея. Несколько незнакомых гостей встали, пропуская её. Коюки легко подняла переднюю часть туловища над скамьёй, отыскала Шики и вытянула к нему голову. — Ты теперь живёшь здесь? — *спро",
-          "source": "archive/session-043-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s43.text.025"
         },
         {
           "at": "0028-09-19T17:10:00",
@@ -44720,6 +44772,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.036"
+        },
+        {
+          "at": "0028-09-19T17:21:00",
+          "excerpt": "Шики оплатил 300 рё, представился Аямэ и напомнил о встрече 18 лет назад с говорящей белой змеёй. Аямэ вспомнила Коюки, попросила передать Наруто привет. Шики вышел из Ичираку с двумя упакованными порциями.",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.037"
         }
       ],
       "projections": [
@@ -45663,8 +45722,22 @@
       "status": "projected",
       "to": "Канцелярия Футигакурэ",
       "type": "held_by"
+    },
+    {
+      "from": "ramen_naruto_s50_037",
+      "source": "s50.text.037",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "ramen_shiki_s50_037",
+      "source": "s50.text.037",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4897
+  "source_turns_indexed": 4898
 }

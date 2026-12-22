@@ -427,6 +427,7 @@
 - Конохагакуре, у резиденции Хокагэ · `places/konokhagakure-u-rezidentsii-khokage` · 1 ход(ов), s40–s40
 - Конохагакуре, улица у дома Минато и Кушины · `places/konokhagakure-ulitsa-u-doma-minato-i-kushiny` · 1 ход(ов), s39–s39
 - Конохагакуре, улица у главных ворот · `places/konokhagakure-ulitsa-u-glavnykh-vorot` · 1 ход(ов), s41–s41
+- Конохагакуре, улица у Ичираку рамэн · `places/konokhagakure-ulitsa-u-ichiraku-ramen` · 1 ход(ов), s50–s50
 - Конохагакуре, улица у кафе возле госпиталя · `places/konokhagakure-ulitsa-u-kafe-vozle-gospitalya` · 1 ход(ов), s41–s41
 - Конохагакуре, улица у небольшого речного моста · `places/konokhagakure-ulitsa-u-nebolshogo-rechnogo-mosta` · 1 ход(ов), s19–s19
 - Конохагакуре, Восточный квартал · `places/konokhagakure-vostochnyy-kvartal` · 1 ход(ов), s01–s01
