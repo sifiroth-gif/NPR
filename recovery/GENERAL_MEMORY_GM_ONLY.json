@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.025",
+  "cursor": "s50.text.026",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 649,
+      "mention_count": 650,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T15:53:00",
-          "excerpt": "дел там над крошечным кувшинчиком и следил за муравьём. Послышался стук в дверь, и на пороге появился Итачи. — У нас ещё несколько минут до встречи. Он вошёл, убирая коммуникатор в карман. От дневной работы на среднем пальце правой руки осталось маленькое черн",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.023"
         },
         {
           "at": "0028-09-19T15:54:00",
@@ -5800,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.025"
+        },
+        {
+          "at": "0028-09-19T15:56:00",
+          "excerpt": "#руку Итачи на плечо хирайшин к наруто# **Вторник, 19 сентября 1305 года · 15:56** *Конохагакуре. Кабинет Хокаге.* Шики положил ладонь на плечо Итачи. Чакра замкнула контур переноса, о",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.026"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.025",
+          "seen": "s50.text.026",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5816,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.025"
+        "s50.text.026"
       ]
     },
     "itachi_puppet": {
@@ -11206,13 +11206,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.025",
+          "seen": "s50.text.026",
+          "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
+        },
+        {
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "s50.text.025"
+        "recovery/HOT.json",
+        "s50.text.026"
       ]
     },
     "neji": {
@@ -12487,7 +12491,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.025",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -12497,7 +12500,8 @@
         "s50.text.001",
         "s50.text.022",
         "s50.text.023",
-        "s50.text.024"
+        "s50.text.024",
+        "s50.text.025"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -21865,6 +21869,25 @@
         "s27.text.024",
         "s27.text.025",
         "s27.text.026"
+      ]
+    },
+    "place:5d4d58e3f3a8376a": {
+      "aliases": [
+        "place:5d4d58e3f3a8376a",
+        "Конохагакуре, резиденция Хокаге, кабинет Хокаге",
+        "Конохагакуре",
+        "резиденция Хокаге",
+        "кабинет Хокаге"
+      ],
+      "facts": [],
+      "id": "place:5d4d58e3f3a8376a",
+      "kind": "place",
+      "label": "Конохагакуре, резиденция Хокаге, кабинет Хокаге",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.026"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -41288,7 +41311,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.025",
+          "seen": "s50.text.026",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41545,11 +41568,11 @@
         {
           "holder": "naruto",
           "since": "s43.text.097",
-          "turn": "s50.text.025"
+          "turn": "s50.text.026"
         }
       ],
       "sources": [
-        "s50.text.025"
+        "s50.text.026"
       ]
     },
     "shiki_hiraishin_sakura_coin_s43": {
@@ -42054,7 +42077,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 133,
+      "mention_count": 134,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -42062,13 +42085,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-04-12T13:53:00",
-          "excerpt": "на отвела аппарат подальше от глаз, наконец нашла нужную дату и внесла запись. За дверью послышался голос Шизунэ, объяснявшей кому-то назначение лекарства. Цунадэ прислушалась, улыбнулась и убрала коммуникатор. — А сегодня я совершенно свободна. Пойдём, прогул",
-          "source": "archive/session-040-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s40.text.040"
         },
         {
           "at": "0028-04-12T14:46:00",
@@ -42083,6 +42099,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.106"
+        },
+        {
+          "at": "0028-09-19T15:56:00",
+          "excerpt": "воя. — Саске ещё нет, — ***сказал Наруто, пододвигая к столу свободный стул.*** — Давайте пока устроимся. Шизунэ я попросил сообщить, когда глаз окажется у неё. Пусть пока хранится у неё. Не хочу, чтобы его носили из кабинета в кабинет. Итачи подошёл к окну. Н",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.026"
         }
       ],
       "projections": [
@@ -45339,7 +45362,7 @@
     },
     {
       "from": "shiki_hiraishin_naruto_coin_s43",
-      "source": "s50.text.025",
+      "source": "s50.text.026",
       "status": "projected",
       "to": "naruto",
       "type": "held_by"
@@ -45535,5 +45558,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4886
+  "source_turns_indexed": 4887
 }
