@@ -32,8 +32,8 @@
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 33 ход(ов), s19–s37
 - Конохагакуре, кабинет Хокагэ · `places/konokhagakure-kabinet-khokage` · 31 ход(ов), s16–s43
 - Рьючидо, внутреннее святилище · `places/ryuchido-vnutrennee-svyatilishche` · 30 ход(ов), s10–s20
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 29 ход(ов), s46–s49
 - Страна Железа, зал Совета пяти Кагэ · `places/strana-zheleza-zal-soveta-pyati-kage` · 29 ход(ов), s25–s25
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 28 ход(ов), s46–s49
 - Футигакурэ, главное здание · `places/futigakure-glavnoe-zdanie` · 27 ход(ов), s48–s48
 - Конохагакуре, Академия шиноби · `places/konokhagakure-akademiya-shinobi` · 26 ход(ов), s01–s46
 - Кусагакуре, родительский дом Мугами · `places/kusagakure-roditelskiy-dom-mugami` · 26 ход(ов), s05–s39
