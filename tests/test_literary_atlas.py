@@ -76,6 +76,20 @@ class LiteraryAtlasTests(unittest.TestCase):
         self.atlas.write_text(json.dumps(data),encoding='utf-8'); self.build()
         self.assertEqual(a.status(self.db)['vectors']['fake'],total)
         self.assertEqual(a.vectorize(self.db,enc,'fake')['encoded'],1)
+    def test_partial_semantic_is_opt_in(self):
+        import struct
+        first=self.db.execute("SELECT id FROM chunks WHERE channel='text' ORDER BY id LIMIT 1").fetchone()[0]
+        with self.db:
+            self.db.execute('INSERT INTO vectors VALUES (?,?,?)',(first,'fake',struct.pack('<2f',1.,0.)))
+        coverage=a.semantic_coverage(self.db,'fiction','fake','text')['text']
+        self.assertEqual(coverage['ready'],1); self.assertGreater(coverage['total'],1)
+        calls=[]
+        def enc(texts):
+            calls.extend(texts); return [[1.,0.] for t in texts]
+        a.search(self.db,'врач',enc=enc,model='fake',channel='text')
+        self.assertEqual(calls,[])
+        a.search(self.db,'врач',enc=enc,model='fake',channel='text',allow_partial=True)
+        self.assertEqual(calls,['query: врач'])
     def test_pdf_bounds(self):
         self.assertEqual(a.bounds('one\fsecond\f',{'pages':[2,2]}),(4,11))
 
