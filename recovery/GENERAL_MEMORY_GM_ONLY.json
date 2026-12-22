@@ -41929,35 +41929,6 @@
         "recovery/cast/shirokoplechiy_sinigami.json"
       ]
     },
-    "shisui_right_eye_s49": {
-      "aliases": [
-        "shisui right eye s49",
-        "Правый глаз Шисуи Учиха"
-      ],
-      "facts": [],
-      "id": "shisui_right_eye_s49",
-      "kind": "item",
-      "label": "Правый глаз Шисуи Учиха",
-      "mention_count": 1,
-      "mentions": [
-        {
-          "at": "0010-05-23T12:10:00",
-          "excerpt": "ельной мускулатуры. **Итачи Учиха:** — Об одном из этих глаз я могу рассказать тебе совершенно определённо. Правый глаз Шисуи Учиха. Данзо отнял его ещё до гибели клана. Имя он произнёс иначе. В голосе появилась едва различимая хрипота. Учиха повернулся к Шики",
-          "source": "archive/session-020-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s20.text.003"
-        }
-      ],
-      "projections": [
-        {
-          "holder": "kuroda_masao_prison_doctor",
-          "since": "s49.text.040"
-        }
-      ],
-      "sources": [
-        "s49.text.040"
-      ]
-    },
     "shizune": {
       "aliases": [
         "shizune",
@@ -45430,13 +45401,6 @@
       "source": "s49.text.004",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "shisui_right_eye_s49",
-      "source": "s49.text.040",
-      "status": "projected",
-      "to": "kuroda_masao_prison_doctor",
       "type": "held_by"
     },
     {
