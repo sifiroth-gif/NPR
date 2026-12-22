@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.114",
+  "cursor": "s49.text.115",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -4462,7 +4462,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4470,13 +4470,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T19:17:00",
-          "excerpt": "только вам, но и собственному телу. Не уверен, что второе окажется легче. Курода снял очки и потёр переносицу. Накамура тем временем принёс из соседнего помещения стакан воды и поставил его на край стола возле Шики. **Ход Шики.** Утомлённый Шики сел, переложил",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.040"
         },
         {
           "at": "0028-09-18T19:28:00",
@@ -4491,6 +4484,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.044"
+        },
+        {
+          "at": "0028-09-19T13:28:00",
+          "excerpt": "отложил для него. — Мне тоже ответил Наруто. С посещением тюрьмы препятствий со стороны управления нет. Накамура должен ещё согласовать время с Данзо. Я попросил сперва узнать, хочет ли тот вообще меня видеть. Тобирама сел. Из окна падал боковой свет; в нём ос",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.115"
         }
       ],
       "projections": [
@@ -11061,7 +11061,7 @@
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 56,
+      "mention_count": 57,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -11069,13 +11069,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T19:17:00",
-          "excerpt": "только вам, но и собственному телу. Не уверен, что второе окажется легче. Курода снял очки и потёр переносицу. Накамура тем временем принёс из соседнего помещения стакан воды и поставил его на край стола возле Шики. **Ход Шики.** Утомлённый Шики сел, переложил",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.040"
         },
         {
           "at": "0028-09-18T19:28:00",
@@ -11090,6 +11083,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.044"
+        },
+        {
+          "at": "0028-09-19T13:28:00",
+          "excerpt": "отложил для него. — Мне тоже ответил Наруто. С посещением тюрьмы препятствий со стороны управления нет. Накамура должен ещё согласовать время с Данзо. Я попросил сперва узнать, хочет ли тот вообще меня видеть. Тобирама сел. Из окна падал боковой свет; в нём ос",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.115"
         }
       ],
       "projections": [
@@ -11201,12 +11201,13 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.106",
+          "seen": "s49.text.115",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "s49.text.115"
       ]
     },
     "neji": {
@@ -12481,9 +12482,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.114",
+        "s49.text.115",
         "s49.text.112",
-        "s49.text.113"
+        "s49.text.113",
+        "s49.text.114"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -41168,7 +41170,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.114",
+          "seen": "s49.text.115",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41178,7 +41180,7 @@
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s49.text.114"
+        "s49.text.115"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -43592,11 +43594,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Данзо под наблюдением. 19.09 Курода подготовил предварительное заключение и обоснование реконструкции руки; личное ходатайство Данзо закончено, документы у Накамуры, разрешения нет. Фото Футигакурэ отправлено утренней почтой. Передача глаза Шисуи Конохе согласована на сегодня, фактическое получение не подтверждено; Итачи и Шики "
+          "state": "Данзо под наблюдением, медицинское заключение и обоснование реконструкции руки, личное ходатайство у Накамуры; разрешения на руку нет. Фото Футигакурэ отправлено утренней почтой. Передача глаза Шисуи Конохе согласована на сегодня, фактическое получение не подтверждено; Итачи и Шики договорились о встрече с Наруто около 16:00, Ит"
         }
       ],
       "sources": [
-        "s49.text.112"
+        "s49.text.115"
       ]
     },
     "thread:karin_evening_together": {
@@ -43643,8 +43645,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -43693,8 +43694,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s49.text.114"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tikhiy_porog_seller": {
@@ -43809,14 +43809,20 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.095",
+          "seen": "s49.text.115",
           "state": "В резиденции, закончил утреннее исследование, забрал две зарисовки Итачи в блокнот.",
           "voice": "Сдержанный, прямой.",
+          "wants": "Установить обстоятельства возвращения и угрозы."
+        },
+        {
+          "state": "В резиденции, закончил утреннее исследование, забрал две зарисовки Итачи в блокнот.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "recovery/HOT.json",
+        "s49.text.115"
       ]
     },
     "torgovka": {
@@ -45453,5 +45459,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4858
+  "source_turns_indexed": 4859
 }

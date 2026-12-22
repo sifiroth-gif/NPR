@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.115: Тобирама Сенджу (`npc/tobirama`), Наруто Узумаки (`npc/naruto`), линия `danzo_visit`
 - s49.text.114: Тика Сихоин (`npc/tika_shihoin`)
 - s49.text.113: Тика Сихоин (`npc/tika_shihoin`), sekino (`npc/sekino`)
 - s49.text.112: Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
@@ -60,4 +61,3 @@
 - s49.text.058: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_footwear`, линия `karin_evening_together`
 - s49.text.057: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s49.text.056: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`, линия `karin_evening_together`
-- s49.text.055: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`
