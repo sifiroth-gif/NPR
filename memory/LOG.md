@@ -57,4 +57,3 @@
 - s49.text.095: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`)
 - s49.text.094: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
 - s49.text.093: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`)
-- s49.text.092: Тобирама Сенджу (`npc/tobirama`)
