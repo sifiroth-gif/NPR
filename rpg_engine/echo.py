@@ -21,7 +21,7 @@ from pathlib import Path
 from . import aging, history_access, identity
 from .heuristic_history import stem, tokens
 
-GAP = 6            # не чаще раза в шесть ходов
+GAP = 4            # не чаще раза в четыре хода (решение игрока 22.12.2026)
 COOLDOWN = 120     # одну нить — не раньше чем через 120 ходов
 FRESH = 25         # дополнительная защита от недавних ходов
 MIN_AGE_DAYS = 60  # Эхо — месяцы и годы по игровому календарю, не по числу ходов
