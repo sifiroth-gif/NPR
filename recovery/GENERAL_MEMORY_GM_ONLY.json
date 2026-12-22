@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.040",
+  "cursor": "s50.text.041",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -697,7 +697,7 @@
       "id": "ayame_ichiraku",
       "kind": "npc",
       "label": "Аямэ",
-      "mention_count": 9,
+      "mention_count": 10,
       "mentions": [
         {
           "at": "0010-04-23T16:17:00",
@@ -705,13 +705,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.145"
-        },
-        {
-          "at": "0028-09-19T17:10:00",
-          "excerpt": "вался звоном посуды. Шики вспомнил, как много лет назад Наруто привёл его сюда вместе с Джирайей. Тогда Аямэ, ещё совсем молодая, с любопытством наклонилась над Коюки, приняв её за обыкновенную белую змею. Как же она удивилась, когда та попросила мяса без лапш",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.034"
         },
         {
           "at": "0028-09-19T17:20:00",
@@ -726,6 +719,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.037"
+        },
+        {
+          "at": "0028-09-19T17:38:00",
+          "excerpt": "Кабинет Хокаге.* Шики подцепил палочками лапшу. Острота бульона оказалась вполне достойной обещания Аямэ: жар распространился по языку, добрался до нёба, а за ним проступил насыщенный вкус мяса и жареного перца. — Ну, сегодня вытащил женщину из-под завала в ре",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.041"
         }
       ],
       "projections": [
@@ -11251,7 +11251,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.040",
+          "seen": "s50.text.041",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11261,7 +11261,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.040"
+        "s50.text.041"
       ]
     },
     "neji": {
@@ -21970,7 +21970,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.040",
+        "s50.text.041",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
@@ -21978,7 +21978,8 @@
         "s50.text.030",
         "s50.text.033",
         "s50.text.038",
-        "s50.text.039"
+        "s50.text.039",
+        "s50.text.040"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -38770,11 +38771,11 @@
         {
           "holder": "shiki",
           "since": "s50.text.037",
-          "turn": "s50.text.039"
+          "turn": "s50.text.041"
         }
       ],
       "sources": [
-        "s50.text.039"
+        "s50.text.041"
       ]
     },
     "ravine_voice_s23": {
@@ -41484,7 +41485,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.040",
+          "seen": "s50.text.041",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45738,12 +45739,12 @@
     },
     {
       "from": "ramen_shiki_s50_037",
-      "source": "s50.text.039",
+      "source": "s50.text.041",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4901
+  "source_turns_indexed": 4902
 }
