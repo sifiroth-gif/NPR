@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.052: Мугами Карин (`npc/karin`)
+- s50.text.051: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Мугами Рику (`npc/mugami_riku`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`
 - s50.text.050: Мугами Рику (`npc/mugami_riku`), вещь `inv_coat`, вещь `inv_senkage_mantle`
 - s50.text.049: Мугами Рику (`npc/mugami_riku`)
 - s50.text.048: Мугами Рику (`npc/mugami_riku`)
@@ -55,5 +57,3 @@
 - s49.text.112: Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
 - s49.text.111: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
 - s49.text.110: Мугами Карин (`npc/karin`)
-- s49.text.109: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
-- s49.text.108: Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), Мугами Карин (`npc/karin`)
