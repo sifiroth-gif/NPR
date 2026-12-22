@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s49.text.111",
+  "cursor": "s49.text.112",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1690,12 +1690,13 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.095",
+          "seen": "s49.text.112",
           "state": "Вне сцены, по утреннему сообщению Куроды: АД128/74, ЧСС66 синусовый ритм, ночью не предъявлял боли в груди или области ампутации, почти всю ночь спал без пробуждений от боли по собственным словам. Утром самостоятельно встал, умылся, позавтракал, при ходьбе по "
         }
       ],
       "sources": [
-        "recovery/cast/danzo.json"
+        "recovery/cast/danzo.json",
+        "s49.text.112"
       ]
     },
     "danzo_photo_letter_s49": {
@@ -5771,7 +5772,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 644,
+      "mention_count": 645,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5780,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T11:32:00",
-          "excerpt": "его поиски отправил Тику с отрядом **Вторник, 19 сентября 1305 года · 11:32** *Футигакурэ. Кабинет Итачи* — На его поиски я отправил Тику с отрядом. — Хорошо. Погоди немного, я ей скажу. Голос Карин отдалился. Шики слышал, как она обращается к пациентке, гораз",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.109"
         },
         {
           "at": "0028-09-19T11:35:00",
@@ -5800,23 +5794,25 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.111"
+        },
+        {
+          "at": "0028-09-19T12:08:00",
+          "excerpt": "я пойду к себе. Разберу всё, что пришло, и всё, что откладывал. — Увидимся после обеда, — ***ответил Итачи, не поднимая головы.*** В собственном кабинете Шики обнаружил, что за время его отсутствия на столе прибавилось всего несколько листов. Когда-то ему прих",
+          "source": "archive/session-049-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s49.text.112"
         }
       ],
       "projections": [
         {
           "seen": "s49.text.111",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
-        },
-        {
-          "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s49.text.111"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -6685,8 +6681,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s49.text.111"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -8288,7 +8283,8 @@
     "kuroda_masao_prison_doctor": {
       "aliases": [
         "kuroda masao prison doctor",
-        "Курода Масао"
+        "Курода Масао",
+        "kuroda_masao_prison_doctor"
       ],
       "facts": [],
       "id": "kuroda_masao_prison_doctor",
@@ -8306,12 +8302,13 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.095",
+          "seen": "s49.text.112",
           "state": "Вне сцены, утренний обход Данзо выполнен, продолжает наблюдение; медицинское обоснование планирует к полудню."
         }
       ],
       "sources": [
-        "recovery/cast/kuroda_masao_prison_doctor.json"
+        "recovery/cast/kuroda_masao_prison_doctor.json",
+        "s49.text.112"
       ]
     },
     "kuroda_mayu": {
@@ -11061,7 +11058,8 @@
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
-        "Накамура"
+        "Накамура",
+        "nakamura_fire_prison"
       ],
       "facts": [],
       "id": "nakamura_fire_prison",
@@ -11101,12 +11099,13 @@
       "projections": [
         {
           "role": "Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики.",
-          "seen": "s49.text.044",
+          "seen": "s49.text.112",
           "state": "Присутствовал при операции после согласования порядка передачи донорского глаза. Обеспечил охрану хранения глаза до прибытия представителя Конохи."
         }
       ],
       "sources": [
-        "recovery/cast/nakamura_fire_prison.json"
+        "recovery/cast/nakamura_fire_prison.json",
+        "s49.text.112"
       ]
     },
     "nao": {
@@ -12469,6 +12468,25 @@
         "s01.text.008",
         "s01.text.009",
         "s01.text.010"
+      ]
+    },
+    "place:04ad579f89ddcfcf": {
+      "aliases": [
+        "place:04ad579f89ddcfcf",
+        "Футигакурэ, резиденция Сэнкагэ, кабинет Сэнкагэ",
+        "Футигакурэ",
+        "резиденция Сэнкагэ",
+        "кабинет Сэнкагэ"
+      ],
+      "facts": [],
+      "id": "place:04ad579f89ddcfcf",
+      "kind": "place",
+      "label": "Футигакурэ, резиденция Сэнкагэ, кабинет Сэнкагэ",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s49.text.112"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -37391,14 +37409,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s49.text.111",
         "s49.text.104",
         "s49.text.105",
         "s49.text.106",
         "s49.text.107",
         "s49.text.108",
         "s49.text.109",
-        "s49.text.110"
+        "s49.text.110",
+        "s49.text.111"
       ]
     },
     "place:fa9d3577f65c5856": {
@@ -41153,7 +41171,7 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.111",
+          "seen": "s49.text.112",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41163,7 +41181,7 @@
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s49.text.111"
+        "s49.text.112"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -43577,11 +43595,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Шики передал Тобираме слова Данзо, сообщил обоим советникам о лечении, добровольном извлечении глаза Шисуи и его хранении. Итачи связался с Наруто и попросил не использовать останки как оружие. Наруто 19.09 организует приём глаза и обсудит судьбу с Итачи, до разговора не принимает решения об использовании. Тобирама запросил визи"
+          "state": "Данзо под наблюдением. 19.09 Курода подготовил предварительное заключение и обоснование реконструкции руки; личное ходатайство Данзо закончено, документы у Накамуры, разрешения нет. Фото Футигакурэ отправлено утренней почтой. Передача глаза Шисуи Конохе согласована на сегодня, фактическое получение не подтверждено; Итачи и Шики "
         }
       ],
       "sources": [
-        "s49.text.051"
+        "s49.text.112"
       ]
     },
     "thread:karin_evening_together": {
@@ -45436,5 +45454,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4855
+  "source_turns_indexed": 4856
 }
