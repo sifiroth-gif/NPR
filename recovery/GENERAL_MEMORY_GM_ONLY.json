@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.029",
+  "cursor": "s50.text.030",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 653,
+      "mention_count": 654,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T16:02:00",
-          "excerpt": "ю трубку и попросил до окончания встречи никого к нему не направлять. Шики успел устроиться в кресле; Итачи оставался у окна. Издали, со двора резиденции, доносились голоса детей. Один из них отчаянно требовал, чтобы ему вернули мяч. Вошёл Саске. Он поздоровал",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.027"
         },
         {
           "at": "0028-09-19T16:04:00",
@@ -5800,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.029"
+        },
+        {
+          "at": "0028-09-19T16:08:00",
+          "excerpt": "окаге.* Наруто встал, обогнул стол и взял телефон. Саске, услышав, что он звонит Шизунэ, тоже встал. Итачи остался сидеть. — Шизунэ, это я. Скажи, вам уже доставили глаз? Из трубки донёсся её голос; Шики не разобрал слов. — Отлично. Не вскрывали? — Наруто высл",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.030"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.029",
+          "seen": "s50.text.030",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5816,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.029"
+        "s50.text.030"
       ]
     },
     "itachi_puppet": {
@@ -11206,7 +11206,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.029",
+          "seen": "s50.text.030",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11216,7 +11216,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.029"
+        "s50.text.030"
       ]
     },
     "neji": {
@@ -21887,10 +21887,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.029",
+        "s50.text.030",
         "s50.text.026",
         "s50.text.027",
-        "s50.text.028"
+        "s50.text.028",
+        "s50.text.029"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -40509,7 +40510,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.029",
+          "seen": "s50.text.030",
           "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         },
         {
@@ -40519,7 +40520,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.029"
+        "s50.text.030"
       ]
     },
     "sayu": {
@@ -41319,7 +41320,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.029",
+          "seen": "s50.text.030",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41329,7 +41330,7 @@
       "sources": [
         "recovery/cast/shiki.json",
         "recovery/HOT.json",
-        "s50.text.029"
+        "s50.text.030"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42086,7 +42087,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 135,
+      "mention_count": 136,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -42094,13 +42095,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-09-19T11:18:00",
-          "excerpt": "ключу громкую связь. — Итачи, я договорился. Из тюрьмы сегодня могут передать глаз нашему представителю. Шизунэ займётся приёмом и хранением. Я ей отдельно сказал, чтобы никаких исследований пока не проводили. Последние слова Наруто произнёс несколько тороплив",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.106"
         },
         {
           "at": "0028-09-19T15:56:00",
@@ -42115,6 +42109,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.029"
+        },
+        {
+          "at": "0028-09-19T16:08:00",
+          "excerpt": "охагакуре. Кабинет Хокаге.* Наруто встал, обогнул стол и взял телефон. Саске, услышав, что он звонит Шизунэ, тоже встал. Итачи остался сидеть. — Шизунэ, это я. Скажи, вам уже доставили глаз? Из трубки донёсся её голос; Шики не разобрал слов. — Отлично. Не вскр",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.030"
         }
       ],
       "projections": [
@@ -45567,5 +45568,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4890
+  "source_turns_indexed": 4891
 }
