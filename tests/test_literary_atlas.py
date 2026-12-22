@@ -42,6 +42,40 @@ class LiteraryAtlasTests(unittest.TestCase):
         total=a.status(self.db)['chunks']; self.assertEqual(a.vectorize(self.db,enc,'fake')['encoded'],total)
         self.assertEqual(a.vectorize(self.db,enc,'fake')['encoded'],0)
         self.assertEqual(a.search(self.db,'компетентность',enc=enc,model='fake')[0]['channel'],'atlas')
+    def test_channels(self):
+        query='врач компетентность'
+        self.assertTrue(a.search(self.db,query,channel='text'))
+        self.assertTrue(a.search(self.db,query,channel='atlas'))
+        for channel in ('text','atlas'):
+            self.assertTrue(all(x['channel']==channel for x in a.search(self.db,query,channel=channel)))
+        def enc(texts): return [[1.,1.] for t in texts]
+        a.vectorize(self.db,enc,'fake')
+        for channel in ('text','atlas'):
+            self.assertTrue(all(x['channel']==channel for x in a.search(self.db,query,enc=enc,model='fake',channel=channel)))
+        with self.assertRaises(ValueError): a.search(self.db,query,channel='unknown')
+    def test_budget_resume(self):
+        def enc(texts): return [[1.,2.] for t in texts]
+        total=a.status(self.db)['chunks']
+        self.assertGreater(total,2)
+        self.assertEqual(a.vectorize(self.db,enc,'fake',budget=0),{'status':'partial','encoded':0,'remaining':total})
+        self.assertEqual(a.vectorize(self.db,enc,'fake',budget=2),{'status':'partial','encoded':2,'remaining':total-2})
+        self.assertEqual(a.vectorize(self.db,enc,'fake'),{'status':'ready','encoded':total-2,'remaining':0})
+        with self.assertRaises(ValueError): a.vectorize(self.db,enc,'fake',budget=-1)
+    def test_annotation_update_preserves_unchanged_vectors(self):
+        def enc(texts): return [[1.,2.] for t in texts]
+        a.vectorize(self.db,enc,'fake')
+        total=a.status(self.db)['chunks']
+        before={r['id']:r['vec'] for r in self.db.execute('SELECT * FROM vectors')}
+        data=json.loads(self.atlas.read_text())
+        entries=data['sources']['book']['entries']
+        entries.append({'lines':[1,3],'title':'Другое наблюдение','note':'Свет и дом.'})
+        self.atlas.write_text(json.dumps(data),encoding='utf-8'); self.build()
+        self.assertEqual({r['id']:r['vec'] for r in self.db.execute('SELECT * FROM vectors')},before)
+        self.assertEqual(a.vectorize(self.db,enc,'fake')['encoded'],1)
+        entries[0]['note']='Измененное описание.'
+        self.atlas.write_text(json.dumps(data),encoding='utf-8'); self.build()
+        self.assertEqual(a.status(self.db)['vectors']['fake'],total)
+        self.assertEqual(a.vectorize(self.db,enc,'fake')['encoded'],1)
     def test_pdf_bounds(self):
         self.assertEqual(a.bounds('one\fsecond\f',{'pages':[2,2]}),(4,11))
 
