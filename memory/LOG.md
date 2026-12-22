@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.020: Мугами Карин (`npc/karin`), бой
 - s50.text.019: Мугами Карин (`npc/karin`)
 - s50.text.018: Мугами Карин (`npc/karin`)
 - s50.text.017: Мугами Карин (`npc/karin`)
@@ -59,4 +60,3 @@
 - s49.text.080: Тика Сихоин (`npc/tika_shihoin`)
 - s49.text.079: Тика Сихоин (`npc/tika_shihoin`), вещь `market_kunai_s37_062`, бой
 - s49.text.078: Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), вещь `inv_coat`, вещь `inv_footwear`, вещь `market_kunai_s37_062`
-- s49.text.077: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
