@@ -123,7 +123,13 @@ def vectorize(db, enc, model, batch=16, budget=None):
     remaining=db.execute('SELECT count(*) FROM chunks c LEFT JOIN vectors v ON c.id=v.id AND v.model=? WHERE v.id IS NULL',(model,)).fetchone()[0]
     return {'status':'partial' if remaining else 'ready','encoded':count,'remaining':remaining}
 
-def search(db, query, kind='fiction', limit=8, enc=None, model=None, *, channel=None):
+def semantic_coverage(db, kind, model, channel=None):
+    """Report separate coverage for original passages and authored annotations."""
+    return {r[0]:{'total':r[1],'ready':r[2]} for r in db.execute(
+        'SELECT c.channel,count(*),count(v.id) FROM chunks c JOIN sources s ON s.name=c.source LEFT JOIN vectors v ON c.id=v.id AND v.model=? WHERE s.kind=? AND (? IS NULL OR c.channel=?) GROUP BY c.channel',
+        (model,kind,channel,channel))}
+
+def search(db, query, kind='fiction', limit=8, enc=None, model=None, *, channel=None, allow_partial=False):
     if kind not in ('fiction','science') or not 1<=limit<=100 or channel not in (None,'text','atlas'): raise ValueError('invalid search scope')
     terms=[t for t in dict.fromkeys(re.findall(r'[^\W_]+',normalize(query))) if len(t)>2 and t not in STOP]
     if not terms: return []
@@ -135,10 +141,13 @@ def search(db, query, kind='fiction', limit=8, enc=None, model=None, *, channel=
         if channel is not None and channel!=('text' if column=='body' else 'atlas'): continue
         lex=db.execute('SELECT w.id FROM words w JOIN chunks c ON c.id=w.id JOIN sources s ON s.name=c.source WHERE words MATCH ? AND s.kind=? ORDER BY bm25(words),w.id LIMIT ?', (column+' : ('+expr+')',kind,max(100,limit*10)))
         merge((r[0] for r in lex),1.10 if column=='notes' else 1.0)
-    if enc is not None and model:
+    coverage=semantic_coverage(db,kind,model,channel) if enc is not None and model else {}
+    eligible={c for c,r in coverage.items() if r['ready'] and (allow_partial or r['ready']==r['total'])}
+    if eligible:
         q=enc(['query: '+query])[0]; qnorm=math.sqrt(sum(x*x for x in q)) or 1
         semantic={'text':[],'atlas':[]}
         for r in db.execute('SELECT v.id,v.vec,c.channel FROM vectors v JOIN chunks c ON c.id=v.id JOIN sources s ON s.name=c.source WHERE v.model=? AND s.kind=? AND (? IS NULL OR c.channel=?)',(model,kind,channel,channel)):
+            if r[2] not in eligible: continue
             v=struct.unpack(f'<{len(r[1])//4}f',r[1])
             if len(v)!=len(q): raise ValueError('embedding dimension mismatch')
             score=sum(a*b for a,b in zip(v,q))/((math.sqrt(sum(x*x for x in v)) or 1)*qnorm)
@@ -192,7 +201,7 @@ def status(db):
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--db',required=True,type=Path); sub=p.add_subparsers(dest='command',required=True)
     b=sub.add_parser('build'); b.add_argument('root',type=Path); b.add_argument('--atlas',type=Path)
-    e=sub.add_parser('embed'); e.add_argument('--budget',type=int); sub.add_parser('status'); s=sub.add_parser('search'); s.add_argument('query'); s.add_argument('--kind',choices=['fiction','science'],default='fiction'); s.add_argument('--limit',type=int,default=8); s.add_argument('--channel',choices=['all','text','atlas'],default='all')
+    e=sub.add_parser('embed'); e.add_argument('--budget',type=int); sub.add_parser('status'); s=sub.add_parser('search'); s.add_argument('query'); s.add_argument('--kind',choices=['fiction','science'],default='fiction'); s.add_argument('--limit',type=int,default=8); s.add_argument('--channel',choices=['all','text','atlas'],default='all'); s.add_argument('--allow-partial-semantic',action='store_true')
     r=sub.add_parser('read'); r.add_argument('id'); r.add_argument('--context',type=int,default=3000)
     pin_cmd=sub.add_parser('pin'); pin_cmd.add_argument('scope'); pin_cmd.add_argument('ids',nargs='*')
     a=sub.add_parser('active'); a.add_argument('scope'); a.add_argument('--context',type=int,default=3000)
@@ -211,6 +220,10 @@ def main():
         else:
             total=db.execute('SELECT count(*) FROM chunks').fetchone()[0]
             ready=db.execute('SELECT count(*) FROM vectors WHERE model=?',(model,)).fetchone()[0] if model else 0
-            out={'mode':'hybrid' if enc is not None and ready else 'lexical','vectors':ready,'chunks':total,'channel':args.channel,'results':search(db,args.query,args.kind,args.limit,enc,model,channel=None if args.channel=='all' else args.channel)}
+            channel=None if args.channel=='all' else args.channel
+            coverage=semantic_coverage(db,args.kind,model,channel)
+            used=[c for c,r in coverage.items() if enc is not None and r['ready'] and (args.allow_partial_semantic or r['ready']==r['total'])]
+            complete=bool(coverage) and all(r['ready']==r['total'] for r in coverage.values())
+            out={'mode':'hybrid' if used and complete else 'hybrid-limited' if used else 'lexical','vectors':ready,'chunks':total,'channel':args.channel,'coverage':coverage,'semantic_channels':used,'results':search(db,args.query,args.kind,args.limit,enc,model,channel=channel,allow_partial=args.allow_partial_semantic)}
     print(json.dumps(out,ensure_ascii=False,indent=2)); db.close()
 if __name__=='__main__': main()
