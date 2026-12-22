@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.035",
+  "cursor": "s50.text.036",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -686,6 +686,61 @@
       ],
       "sources": [
         "recovery/cast/ay.json"
+      ]
+    },
+    "ayame_ichiraku": {
+      "aliases": [
+        "ayame ichiraku",
+        "Аямэ"
+      ],
+      "facts": [],
+      "id": "ayame_ichiraku",
+      "kind": "npc",
+      "label": "Аямэ",
+      "mention_count": 8,
+      "mentions": [
+        {
+          "at": "0010-04-23T16:17:00",
+          "excerpt": "## Ичираку Под белыми полотняными занавесками клубился пар. За стойкой Теучи снимал крышку с большого котла, а Аямэ раскладывала по глубоким чашам нарезанную свинину, зелёный лук и половинки варёных яиц. **Теучи:** — О, Наруто! Как обычно? **Наруто:** — Двойну",
+          "source": "archive/session-015-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s15.text.145"
+        },
+        {
+          "at": "0023-03-31T10:59:06",
+          "excerpt": "ия, нейрофизиология. Морита уже собиралась последовать за носилками, но остановилась и обернулась. **Аямэ Морита:** — Так вы ещё и преподавать у нас будете? Она произнесла это с неожиданной живостью. Затем достала из нагрудного кармана маленькую записную книжк",
+          "source": "archive/session-032-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s32.text.129"
+        },
+        {
+          "at": "0028-09-19T17:10:00",
+          "excerpt": "вался звоном посуды. Шики вспомнил, как много лет назад Наруто привёл его сюда вместе с Джирайей. Тогда Аямэ, ещё совсем молодая, с любопытством наклонилась над Коюки, приняв её за обыкновенную белую змею. Как же она удивилась, когда та попросила мяса без лапш",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.034"
+        },
+        {
+          "at": "0028-09-19T17:20:00",
+          "excerpt": "у для Наруто, он насколько я знаю все ещё постоянный клиент, а мне поострее, прям серьезно поострее Аямэ-сан **Вторник, 19 сентября 1305 года · 17:20** *Конохагакуре. Ичираку рамэн.* — Две порции. Одну для Наруто. Насколько я знаю, он всё ещё ваш постоянный кл",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.036"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s50.text.036",
+          "state": "Работает за стойкой Ичираку; приготовила два заказа Шики, ожидает оплату."
+        },
+        {
+          "state": "Работает за стойкой Ичираку; приготовила два заказа Шики, ожидает оплату."
+        }
+      ],
+      "sources": [
+        "recovery/cast/ayame_ichiraku.json",
+        "recovery/HOT.json",
+        "s50.text.036"
       ]
     },
     "ayame_morita_iv": {
@@ -13178,8 +13233,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.035",
-        "s50.text.034"
+        "s50.text.036",
+        "s50.text.034",
+        "s50.text.035"
       ]
     },
     "place:0919b66b3c44cb16": {
@@ -41363,7 +41419,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.035",
+          "seen": "s50.text.036",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44635,7 +44691,7 @@
       "id": "western_nest_young_courier",
       "kind": "npc",
       "label": "Коюки",
-      "mention_count": 431,
+      "mention_count": 432,
       "mentions": [
         {
           "at": "0010-04-12T16:22:00",
@@ -44643,13 +44699,6 @@
           "source": "archive/session-014-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s14.text.053"
-        },
-        {
-          "at": "0028-04-16T18:40:00",
-          "excerpt": "ь. — Передавай привет Карин и детям, — *попросила она*. — И скажи Рику, что я скоро приду! — *крикнула Коюки из прохода*. Шики воспользовался Хирайшином. *** *Страна Рек. Дом семьи Мугами.* В открытые двери террасы тянуло вечерней прохладой. Из кухни пахло жар",
-          "source": "archive/session-041-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s41.text.095"
         },
         {
           "at": "0028-08-20T08:55:00",
@@ -44664,6 +44713,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.034"
+        },
+        {
+          "at": "0028-09-19T17:20:00",
+          "excerpt": "гда она улыбалась. Шики теперь без труда узнавал в ней ту молодую женщину, которая когда-то поставила перед Коюки блюдце с мясом. Восемнадцать лет. Его удивило, что он помнил даже выражение её лица в тот момент. Она бросила взгляд на плиту, где уже кипела вода",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.036"
         }
       ],
       "projections": [
@@ -45610,5 +45666,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4896
+  "source_turns_indexed": 4897
 }

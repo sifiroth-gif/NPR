@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.036: Аямэ (`npc/ayame_ichiraku`)
 - s50.text.033: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Наруто Узумаки (`npc/naruto`)
 - s50.text.032: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), линия `danzo_visit`
 - s50.text.031: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Шизунэ (`npc/shizune`), Наруто Узумаки (`npc/naruto`)
@@ -56,4 +57,3 @@
 - s49.text.096: вещь `danzo_photo_letter_s49`
 - s49.text.095: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`)
 - s49.text.094: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
-- s49.text.093: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`)
