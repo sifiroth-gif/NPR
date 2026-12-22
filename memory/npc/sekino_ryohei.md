@@ -32,4 +32,4 @@
 Ход целиком: `archive/turns/sNN/<id>.md`.
 
 ## Индивидуальная речь
-- 1 явно атрибутированных фрагментов: `memory/npc/sekino_ryohei.voice.md`.
+- 2 явно атрибутированных фрагментов: `memory/npc/sekino_ryohei.voice.md`.

@@ -2,15 +2,14 @@
 
 - name: Нефритовая шляпа Сэнкагэ
 - holder: shiki
-- where: home:полка в прихожей
-- state: Убрана на полку.
+- where: worn
+- state: Надето при обычном утреннем сборе на работу.
 - since: s43.text.024
 - why: s47.text.027: снял шляпу; s47.text.032: убрал на полку.
-- turn: s49.text.058
+- turn: s49.text.087
 - count: 1
 
 ## Изменения по ходам
-- s46.text.071: was: holder: shiki; where: вешалка в кабинете Сэнкагэ; state: Повешена Шики, не надета.; now: holder: shiki; where: стол в библиотеке академии Конохи; state: Снята, лежит рядом с Шики.
 - s47.text.001: was: holder: shiki; where: стол в библиотеке академии Конохи; state: Снята, лежит рядом с Шики.; now: holder: shiki; where: на голове Шики; state: Надета.
 - s47.text.004: was: holder: shiki; where: на голове Шики; state: Надета.; now: holder: shiki; where: край рабочего стола в кабинете Сэнкагэ; state: Снята.
 - s48.text.009: was: where: home:полка у входа; now: where: worn; state: Надето утром по ранее заявленному плану выхода на работу.
@@ -25,3 +24,4 @@
 - s49.text.055: was: where: shiki; now: where: worn; state: Надета перед выходом из резиденции.
 - s49.text.056: was: where: worn; now: where: shiki; state: Снята при входе, в руках.
 - s49.text.058: was: where: shiki; now: where: home:полка в прихожей; state: Убрана на полку.
+- s49.text.087: was: where: home:полка в прихожей; now: where: worn; state: Надето при обычном утреннем сборе на работу.

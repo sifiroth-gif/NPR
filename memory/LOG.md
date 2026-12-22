@@ -2,6 +2,52 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s49.text.105: Итачи Учиха (`npc/itachi`), Тика Сихоин (`npc/tika_shihoin`), sekino (`npc/sekino`)
+- s49.text.104: Итачи Учиха (`npc/itachi`), sekino (`npc/sekino`), Мугами Карин (`npc/karin`)
+- s49.text.102: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
+- s49.text.101: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
+- s49.text.100: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
+- s49.text.099: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
+- s49.text.098: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`)
+- s49.text.097: Итачи Учиха (`npc/itachi`), sekino (`npc/sekino`), Кисамэ Хошигаки (`npc/kisame`), вещь `found_green_boat_s49`
+- s49.text.096: вещь `danzo_photo_letter_s49`
+- s49.text.095: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`)
+- s49.text.094: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
+- s49.text.093: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`)
+- s49.text.092: Тобирама Сенджу (`npc/tobirama`)
+- s49.text.091: Тобирама Сенджу (`npc/tobirama`)
+- s49.text.090: Тобирама Сенджу (`npc/tobirama`)
+- s49.text.089: Тобирама Сенджу (`npc/tobirama`)
+- s49.text.088: Тобирама Сенджу (`npc/tobirama`)
+- s49.text.087: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Мугами Карин (`npc/karin`), вещь `market_kunai_s37_062`, вещь `fuchikage_hat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`
+- s49.text.086: Наруто Узумаки (`npc/naruto`), sekino (`npc/sekino`), вещь `found_green_boat_s49`
+- s49.text.085: Наруто Узумаки (`npc/naruto`)
+- s49.text.084: Наруто Узумаки (`npc/naruto`), вещь `market_kunai_s37_062`
+- s49.text.083: Тика Сихоин (`npc/tika_shihoin`)
+- s49.text.082: Тика Сихоин (`npc/tika_shihoin`)
+- s49.text.081: Тика Сихоин (`npc/tika_shihoin`)
+- s49.text.080: Тика Сихоин (`npc/tika_shihoin`)
+- s49.text.079: Тика Сихоин (`npc/tika_shihoin`), вещь `market_kunai_s37_062`, бой
+- s49.text.078: Мугами Карин (`npc/karin`), Тика Сихоин (`npc/tika_shihoin`), вещь `inv_coat`, вещь `inv_footwear`, вещь `market_kunai_s37_062`
+- s49.text.077: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
+- s49.text.076: Мугами Карин (`npc/karin`)
+- s49.text.075: Мугами Карин (`npc/karin`)
+- s49.text.074: Мугами Карин (`npc/karin`)
+- s49.text.073: Мугами Карин (`npc/karin`)
+- s49.text.072: Мугами Карин (`npc/karin`)
+- s49.text.071: Мугами Карин (`npc/karin`)
+- s49.text.070: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
+- s49.text.069: Мугами Рику (`npc/mugami_riku`)
+- s49.text.068: Мугами Рику (`npc/mugami_riku`)
+- s49.text.067: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
+- s49.text.066: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
+- s49.text.065: Мугами Карин (`npc/karin`)
+- s49.text.064: Мугами Карин (`npc/karin`)
+- s49.text.063: Мугами Карин (`npc/karin`)
+- s49.text.062: Мугами Карин (`npc/karin`)
+- s49.text.061: Мугами Карин (`npc/karin`), линия `karin_evening_together`
+- s49.text.060: Мугами Карин (`npc/karin`)
+- s49.text.059: Мугами Карин (`npc/karin`), линия `karin_evening_together`
 - s49.text.058: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_footwear`, линия `karin_evening_together`
 - s49.text.057: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s49.text.056: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`, линия `karin_evening_together`
@@ -15,50 +61,3 @@
 - s49.text.048: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), линия `danzo_visit`
 - s49.text.047: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`), вещь `shiki_carried_gear_s35`, линия `danzo_visit`
 - s49.text.046: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
-- s49.text.045: Итачи Учиха (`npc/itachi`), Тобирама Сенджу (`npc/tobirama`)
-- s49.text.044: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `shiki_carried_gear_s35`, вещь `fuchikage_hat`, вещь `inv_senkage_mantle`, линия `danzo_visit`
-- s49.text.043: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.042: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
-- s49.text.041: вещь `inv_senkage_mantle`, линия `danzo_visit`
-- s49.text.040: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), вещь `inv_senkage_mantle`, вещь `shisui_right_eye_s49`, линия `danzo_visit`
-- s49.text.039: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `inv_senkage_mantle`, вещь `shisui_right_eye_s49`, линия `danzo_visit`
-- s49.text.038: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.037: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), вещь `inv_communicator`, линия `danzo_visit`
-- s49.text.036: Итачи Учиха (`npc/itachi`), линия `danzo_visit`
-- s49.text.035: Итачи Учиха (`npc/itachi`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.034: nakamura_fire_prison (`npc/nakamura_fire_prison`), Курода Масао (`npc/kuroda_masao_prison_doctor`), вещь `inv_communicator`, линия `danzo_visit`
-- s49.text.033: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.032: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
-- s49.text.031: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
-- s49.text.030: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.029: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.028: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
-- s49.text.027: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Каваки (`npc/kawaki`), линия `danzo_visit`
-- s49.text.026: Курода Масао (`npc/kuroda_masao_prison_doctor`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.025: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `fuchikage_hat`, линия `danzo_visit`
-- s49.text.024: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.023: Данзо Шимура (`npc/danzo`), Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.022: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Курода Масао (`npc/kuroda_masao_prison_doctor`), линия `danzo_visit`
-- s49.text.021: линия `danzo_visit`
-- s49.text.020: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.019: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.018: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.017: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.016: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.015: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.014: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.013: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.012: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), линия `danzo_visit`
-- s49.text.011: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.010: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.009: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.008: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.007: Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.006: Данзо Шимура (`npc/danzo`), вещь `fuchikage_hat`, линия `danzo_visit`
-- s49.text.005: Данзо Шимура (`npc/danzo`), nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `shiki_carried_gear_s35`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_communicator`, линия `danzo_visit`
-- s49.text.004: nakamura_fire_prison (`npc/nakamura_fire_prison`), вещь `shiki_senkage_identity`, вещь `inv_communicator`, линия `danzo_visit`
-- s49.text.003: вещь `inv_communicator`, линия `danzo_visit`
-- s49.text.002: вещь `market_kunai_s37_062`, вещь `inv_communicator`, вещь `shiki_carried_gear_s35`, вещь `shiki_medical_kit`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_protector`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, линия `danzo_visit`
-- s49.text.001: вещь `market_kunai_s37_062`, вещь `inv_communicator`, линия `danzo_visit`
-- s48.text.101: вещь `market_kunai_s37_062`
-- s48.text.100: вещь `market_kunai_s37_062`, линия `throwing_training`
