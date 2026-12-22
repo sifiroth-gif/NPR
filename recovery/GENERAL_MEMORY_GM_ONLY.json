@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.041",
+  "cursor": "s50.text.042",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3061,7 +3061,7 @@
       "id": "fuchi_treasurer",
       "kind": "npc",
       "label": "Сугияма Масато",
-      "mention_count": 1,
+      "mention_count": 2,
       "mentions": [
         {
           "at": "0028-09-16T08:22:00",
@@ -3069,6 +3069,13 @@
           "source": "archive/session-046-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s46.text.029"
+        },
+        {
+          "at": "0028-09-19T17:40:00",
+          "excerpt": "твенный заработок почему-то представлялся ему обстоятельством почти несущественным. А уже спустя полтора часа Сугияма Масато разложил перед ним в кабинете шесть платёжных подтверждений. Сто девяносто четыре миллиона семьсот пятьдесят тысяч — сумма, из которой ",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.042"
         }
       ],
       "projections": [
@@ -11251,7 +11258,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.041",
+          "seen": "s50.text.042",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11261,7 +11268,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.041"
+        "s50.text.042"
       ]
     },
     "neji": {
@@ -21970,7 +21977,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.041",
+        "s50.text.042",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
@@ -21979,7 +21986,8 @@
         "s50.text.033",
         "s50.text.038",
         "s50.text.039",
-        "s50.text.040"
+        "s50.text.040",
+        "s50.text.041"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -41485,7 +41493,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.041",
+          "seen": "s50.text.042",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45746,5 +45754,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4902
+  "source_turns_indexed": 4903
 }
