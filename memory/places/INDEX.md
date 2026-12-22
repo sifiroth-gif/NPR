@@ -82,6 +82,7 @@
 - Страна Рек, предгорная деревня · `places/strana-rek-predgornaya-derevnya` · 15 ход(ов), s20–s20
 - Страна Травы, северный тракт · `places/strana-travy-severnyy-trakt` · 15 ход(ов), s12–s13
 - Страна Железа, административная резиденция Мифунэ · `places/strana-zheleza-administrativnaya-rezidentsiya-mifune` · 15 ход(ов), s25–s25
+- Футигакурэ, лапшичная возле госпиталя · `places/futigakure-lapshichnaya-vozle-gospitalya` · 14 ход(ов), s50–s50
 - Киригакуре, резиденция Мидзукагэ · `places/kirigakure-rezidentsiya-midzukage` · 14 ход(ов), s42–s42
 - Северная граница Страны Рек, тренировочная площадка убежища Орочимару · `places/severnaya-granitsa-strany-rek-trenirovochnaya-ploshchadka-ub` · 14 ход(ов), s15–s15
 - Страна Огня, пункт выплаты наград · `places/strana-ognya-punkt-vyplaty-nagrad` · 14 ход(ов), s15–s15
@@ -95,7 +96,6 @@
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
-- Футигакурэ, лапшичная возле госпиталя · `places/futigakure-lapshichnaya-vozle-gospitalya` · 12 ход(ов), s50–s50
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
