@@ -21,10 +21,8 @@ from pathlib import Path
 from . import aging, history_access, identity
 from .heuristic_history import stem, tokens
 
-GAP = 4            # не чаще раза в четыре хода (решение игрока 22.12.2026)
+GAP = 6            # интервал предложений, не давность первоисточника
 COOLDOWN = 120     # одну нить — не раньше чем через 120 ходов
-FRESH = 25         # дополнительная защита от недавних ходов
-MIN_AGE_DAYS = 60  # Эхо — месяцы и годы по игровому календарю, не по числу ходов
 MIN_SHARED = 2     # минимум общих значимых основ
 MIN_SCORE = 7.0    # сумма редкости общих основ: созвучие, а не совпадение служебных слов
 NAME = re.compile(r"(?<=[\s(«\"])([А-ЯЁ][а-яё]{3,}|[А-ЯЁA-Z]-?\d+)")
@@ -33,7 +31,7 @@ COMMON = frozenset(stem(w) for w in (
     "которые нужно сейчас своей своих своим своего свою очень более менее всего всех также "
     "человек людей можно нельзя когда тогда снова опять почти около рядом перед кроме деревни "
     "деревня страна страны стране ходом ходов игрок ведущий").split())
-RULE = ("Давнее, созвучное сцене, — верни событием, доступным Шики: встреча, поступок, весть, возвращение знакомого, "
+RULE = ("Значимое прошлое без минимальной давности, созвучное сцене, — верни событием, доступным Шики: встреча, поступок, весть, возвращение знакомого, "
         "вещь или последствие прежнего решения, перемена отношений. Упоминание, имя или воспоминание исполнением не "
         "считаются (код проверяет). Нет повода — отложи до правдоподобного события; связь не объявляй.")
 # Эхо — событие, не слово (игрок, s13.text.008–009, 24.11.2026): засчитывается, когда давняя нить
@@ -56,7 +54,7 @@ NEAR_BONUS = 4.0   # надбавка ближайшему; дальше — п�
 
 
 def _when(value):
-    """Игровая календарная дата; неизвестный источник не считается давним."""
+    """Игровая календарная дата для проверки хронологии источника."""
     match = re.search(r"(?<!\d)\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2})?)?", str(value or ""))
     if not match:
         return None
@@ -98,11 +96,25 @@ def _dated_turns(index):
     return result
 
 
-def _old_source(candidate, today, dated):
+def _prior_source(candidate, today, dated, cursor):
+    """Известное сыгранное прошлое, без порога по дням или ходам.
+
+    Не возвращать текущий ход и не допускать будущий источник. При одинаковом
+    игровом времени порядок берётся из идентификаторов, а не возраста.
+    """
     source = str(candidate[2] or "")
+    if _turn_of(source) == _turn_of(cursor):
+        return False
     when = _when(source) or dated.get(source) or dated.get(_turn_of(source))
-    age = _age_days(today, when)
-    return age if age is not None and age >= MIN_AGE_DAYS else None
+    if today is None or when is None or when > today:
+        return False
+    if when < today:
+        return True
+    def order(value):
+        m = re.fullmatch(r"s(\d+)\.(?:text|played)\.(\d+)", _turn_of(value))
+        return tuple(map(int, m.groups())) if m else None
+    old, current = order(source), order(cursor)
+    return old is not None and current is not None and old < current
 
 
 def _stems(text):
@@ -139,24 +151,23 @@ def _about_present(candidate, present):
 
 
 def _candidates(state_dir, hot, index=None):
-    now = aging._ordinal((hot.get("cursor") or {}).get("id")) or 0
     for key, row in aging.load(state_dir, "threads.jsonl").items():
         value = row.get("value") or {}
         yield ("линия", f"thread:{key}", value.get("turn") or value.get("last_known"),
                f"{key}: {value.get('state') if isinstance(value, dict) else value}", 1.0)
     for key, value in (hot.get("threads") or {}).items():
         mark = (value or {}).get("turn") if isinstance(value, dict) else None
-        if now - (aging._ordinal(mark) or now) >= FRESH:
+        if mark:
             yield ("линия", f"thread:{key}", mark, f"{key}: {(value or {}).get('state')}", 1.0)
     for key, row in aging.load(state_dir, "things.jsonl").items():
         value = row.get("value")
         yield ("вещь", f"thing:{key}", (value or {}).get("turn") if isinstance(value, dict) else None,
                f"{key}: {json.dumps(value, ensure_ascii=False)[:300]}", 0.6)
-    yield from _history(state_dir, hot, now, index=index)
+    yield from _history(state_dir, index=index)
 
 
-def _history(state_dir, hot, now, index=None):
-    """Эпизоды прошлых сессий из датированного исторического индекса."""
+def _history(state_dir, index=None):
+    """Сыгранные эпизоды из датированного исторического индекса."""
     if index is None:
         index = _history_index(state_dir)
     if not index:
@@ -165,9 +176,6 @@ def _history(state_dir, hot, now, index=None):
         if row.get("kind") != "played":
             continue
         rid = str(row.get("id") or "")
-        turn = aging._ordinal(rid) or aging._ordinal(row.get("source"))
-        if turn is not None and now - turn < FRESH * 2:
-            continue
         yield ("эпизод", f"history:{rid}", rid, f"{row.get('headline')} {row.get('preview')}", 0.8)
 
 
@@ -259,11 +267,8 @@ def pick(state_dir, hot, texts=(), turns=None):
     if now is None:
         return None
     state = hot.setdefault("fold", {}).setdefault("echo", {})
-    if state.get("age_policy") != "calendar-60d/1":
-        # Старое предложение могло быть "давним" лишь по числу ходов.
-        # При смене правила не блокируем ближайшую настоящую давнюю нить.
-        state["current"], state["last"], state["at"] = None, None, None
-        state["age_policy"] = "calendar-60d/1"
+    # Новая политика не обнуляет текущую подсказку, cooldown или статистику.
+    state["age_policy"] = "prior-source/no-minimum-age"
     if state.get("method") != "event":     # до 25.11.2026 «использовано» считалось по словам — счёт заново
         state["before_event"] = {"offered": state.get("offered", 0), "used_by_words": state.get("used_count", 0)}
         state["offered"], state["used_count"], state["mentioned_count"] = (1 if state.get("current") else 0), 0, 0
@@ -298,7 +303,7 @@ def pick(state_dir, hot, texts=(), turns=None):
     used = state.setdefault("used", {})
     pool = [c for c in _candidates(state_dir, hot, index=index)
             if now - used.get(c[1], -10**6) >= COOLDOWN
-            and _old_source(c, today, dated) is not None
+            and _prior_source(c, today, dated, cursor)
             and not _about_present(c, present)]
     found_all = [_stems(c[3]) for c in pool]
     df = {}
@@ -318,10 +323,7 @@ def pick(state_dir, hot, texts=(), turns=None):
         if kind == "эпизод" and not ({stem(w.casefold()) for w in NAME.findall(" " + text)} & set(shared)):
             continue
         rarity = {s: math.log((total + 1) / (df.get(s, 0) + 1)) * (1.5 if s in names else 1.0) for s in shared}
-        # При сопоставимой тематической связи предпочтительнее годы, а не недели.
-        age_days = _old_source((kind, key, source, text, weight), today, dated) or 0
-        age_bonus = min(2.0, (age_days / 365) * 2.0)
-        score = (sum(rarity.values()) + (0.5 if kind == "линия" else 0)) * weight + bonus + age_bonus
+        score = (sum(rarity.values()) + (0.5 if kind == "линия" else 0)) * weight + bonus
         if score < MIN_SCORE or max(rarity.values()) < math.log((total + 1) / 4):
             continue
         if best is None or score > best[0]:
@@ -351,6 +353,7 @@ def pick(state_dir, hot, texts=(), turns=None):
 # NPC просочились в прозу. Эхо выше нарочно молчит о присутствующих («это сама сцена»), а NEXT.knows —
 # лишь сжатые метки. Здесь — эпизоды, которые этот человек прожил рядом с Шики, созвучные нынешней сцене
 # по редким словам и (если есть смысловой слой) по смыслу: его память берётся из них, а не из догадки.
+PAST_MIN_AGE_DAYS = 60  # отдельный от Эхо поиск личной исторической памяти NPC
 PAST_TURNS = 4       # давних эпизодов на присутствующего (игрок, 24.11.2026: «давай 4 эпизода по теме»)
 PAST_SCENE = 12      # последние ходы — нынешняя сцена, не прошлое
 PAST_CHARS = 190
@@ -457,7 +460,7 @@ def present_past(state_dir, hot, skip=()):
     rows = [r for r in index.get("records") or [] if r.get("kind") == "played"
             and not str(r.get("source") or "").startswith("recovery/")
             and _session(r) is not None and _session(r) < session
-            and (_age_days(today, _when(r.get("at"))) or -1) >= MIN_AGE_DAYS]
+            and (_age_days(today, _when(r.get("at"))) or -1) >= PAST_MIN_AGE_DAYS]
     idf = lambda base: math.log((total + 1) / (int(df.get(base, 0)) + 1))
     keys, present_names = _present(hot)
     topic = _topic(_stems(context_text), present_names | {stem("шики"), stem("мугами")}, df)
