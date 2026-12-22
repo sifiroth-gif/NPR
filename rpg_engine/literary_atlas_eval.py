@@ -58,10 +58,28 @@ def evaluate(db, enc=None, model=None):
         'limitation':'Hand-picked diagnostic cases; not an independent relevance benchmark or a measure of prose quality.'}
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--db',type=Path,required=True); p.add_argument('--hybrid',action='store_true'); args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--db',type=Path,required=True); p.add_argument('--hybrid',action='store_true')
+    p.add_argument('--compare',action='store_true')
+    p.add_argument('--baseline',type=Path)
+    p.add_argument('--complete-v4',type=Path)
+    args=p.parse_args()
     if not args.db.is_file(): p.error('Index not found')
     db=sqlite3.connect(args.db.resolve().as_uri()+'?mode=ro',uri=True); db.row_factory=sqlite3.Row
     try:
+        if args.compare:
+            from contextlib import ExitStack, closing
+            from . import meaning
+            enc=meaning.encoder()
+            if enc is None: p.error('E5 required for comparison')
+            with ExitStack() as stack:
+                def load(path):
+                    if path is None: return None
+                    c=stack.enter_context(closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)))
+                    c.row_factory=sqlite3.Row
+                    return c
+                print(json.dumps(compare(db,enc,meaning.MODEL_ID,load(args.baseline),load(args.complete_v4)),
+                                 ensure_ascii=False,indent=2))
+                return
         report={'lexical':evaluate(db)}
         if args.hybrid:
             try:
@@ -76,5 +94,60 @@ def main():
             else: report['hybrid']={'status':'unavailable','vectors':ready,'total':total}
         print(json.dumps(report,ensure_ascii=False,indent=2))
     finally: db.close()
+
+
+
+
+# Method questions, with no titles, proper names or targets. Calibration, not a held-out test.
+TASKS = {
+    "pressure": "Гнетущая атмосфера медленно входит в знакомую комнату, никто не называет тревогу",
+    "values": "Нравственный конфликт между благодарностью спасителю и отказом признать его правоту",
+    "loss": "Переживание утраты, тело умершего, последнее поручение и забота о живых",
+    "kinship": "Семейная близость, смешное за общим столом и страх предстоящей разлуки",
+    "joy": "Радость открытия, когда знакомая вещь вдруг становится понятной ребёнку",
+    "inquiry": "Исследовательское приключение, проверка догадки о чужой истории по материальным следам",
+    "scale": "Эпический конфликт народов меняет привычную географию и судьбу отдельного человека",
+    "limit": "Космический ужас, наблюдаемые следы опровергают человеческое объяснение",
+    "ensemble": "Ансамблевый диалог, несколько собеседников по-разному понимают одну просьбу",
+    "combat": "Динамическая боевая сцена, удар меняет опору и возможность вмешаться товарищу",
+    "s45": "Спасение одного помешало прийти на помощь другу, слабость изменила роли, радость встречи и вина",
+    "s50": "Кому принадлежит право распорядиться останками друга, если память, долг и польза расходятся",
+}
+
+
+def compare(db, enc, model, base=None, complete=None):
+    """Optional V4 / completed V4 / current / graph ablation, on private copies.
+
+    Only locators leave the reader. Methods and quality require a human reading.
+    """
+    from . import literary_graph as graph
+    def compact(row):
+        return [row["source"], row["channel"], row["line_start"], row["line_end"], row["id"]]
+    def stage(conn, q):
+        return [compact(x) for x in a.search(conn, q, limit=4, enc=enc, model=model)]
+    stages = {"v4": base, "complete_v4": complete, "current": db}
+    result = {"coverage": {k: a.semantic_coverage(c, "fiction", model)
+                           for k, c in stages.items() if c is not None}, "cases": {}}
+    for key, query in TASKS.items():
+        rec = {"query": query}
+        for name, conn in stages.items():
+            if conn is not None:
+                rec[name] = stage(conn, query)
+        nav = graph.explore(db, query, enc, model)
+        rec["paths"] = [{k: p[k] for k in ("from", "to", "relation", "examples", "study")}
+                        for p in nav["paths"]]
+        rec["graph"] = [compact(a.read(db, e["id"], 0)) for e in list(nav["examples"].values())[:4]]
+        rec["proposed"] = [p["id"] for p in nav["proposals"]]
+        result["cases"][key] = rec
+    for name in (*stages, "graph"):
+        hits = [rec[name] for rec in result["cases"].values() if name in rec]
+        if hits:
+            result[name] = {"queries": len(hits), "slots": sum(map(len, hits)),
+                            "unique_spans": len({r[-1] for rows in hits for r in rows}),
+                            "titles": len({r[0] for rows in hits for r in rows}),
+                            "original_channel": sum(r[1] == "text" for rows in hits for r in rows)}
+    return result
+
+
 
 if __name__=='__main__': main()

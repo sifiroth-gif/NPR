@@ -5,7 +5,7 @@ matches locate sources, never establish interest, knowledge or an event.
 """
 from __future__ import annotations
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 import re
 
 from . import authorial
@@ -48,6 +48,49 @@ def _returns(episode, player):
     pairs = {(ids[0], ids[-1]) for ids in matches.values() if len(ids) > 1}
     return [list(pair) for pair in sorted(pairs, key=lambda p: (
         authorial._pair(p[1]), authorial._pair(p[0])), reverse=True)[:3]]
+
+
+def _across_place(episode):
+    """Look just beyond the compact Episode's location cut, without widening it.
+
+    Only public dated prose from Episode's filtered records. Two shared stems
+    are a reading lead, never evidence of continuity or NPC knowledge.
+    """
+    start = min(map(authorial._pair, episode.recent))
+    earlier = sorted((i for i in episode.records if (0, 0) < authorial._pair(i) < start),
+                     key=authorial._pair, reverse=True)
+    if not earlier:
+        return []
+    def words(gm):
+        prose = authorial.published_scene(gm)
+        if not prose:
+            return set()
+        return _terms("\n".join(prose.splitlines()[3:]))
+
+    current = {i: words(gm) for i, gm in episode.recent.items()}
+    previous = {}
+    here = episode.records[next(iter(episode.recent))].get("place")
+    for ident in earlier[:16]:
+        record = episode.records[ident]
+        if record.get("kind") in ("ooc", "technical", "void"):
+            continue
+        if not previous and (not here or not record.get("place") or record["place"] == here):
+            return []
+        if terms := words(record.get("gm")):
+            previous[ident] = terms
+    freq = Counter(w for group in (current, previous) for terms in group.values() for w in terms)
+    scored = []
+    for old, terms in previous.items():
+        for new, now in current.items():
+            overlap = terms & now
+            if len(overlap) >= 2:
+                scored.append((sum(1 / freq[w] for w in sorted(overlap)), old, new))
+    result = {}
+    for _, old, new in sorted(scored, reverse=True):
+        result.setdefault(old, new)
+        if len(result) == 4:
+            break
+    return [[old, result[old]] for old in sorted(result, key=authorial._pair)]
 
 
 def _ids(values):
@@ -131,6 +174,8 @@ def compose(world, packet, episode=None, *, player=None):
         returns = _returns(episode, player)
         if returns:
             result["returns"] = returns
+        if across := _across_place(episode):
+            result["across_place"] = across
     if not result:
         return {}
     return {"as_of": cursor, **result}

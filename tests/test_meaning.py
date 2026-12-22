@@ -1,8 +1,10 @@
 import json
+import os
 import tempfile
 import unittest
 import zlib
 from pathlib import Path
+from unittest.mock import patch
 
 from rpg_engine import heuristic_history, meaning, recall_request
 from rpg_engine.heuristic_history import stem, tokens
@@ -87,7 +89,10 @@ class MeaningTest(unittest.TestCase):
         self.assertEqual(back, [127, -64, 0])
 
     def test_off_without_model_and_incremental_update(self):
-        self.assertEqual(meaning.update(ROOT, self.state, enc=None)["status"], "off")
+        # A local release run may have the real E5 bundle installed.
+        with patch.dict(os.environ):
+            os.environ.pop(meaning.ENV, None)
+            self.assertEqual(meaning.update(ROOT, self.state, enc=None)["status"], "off")
         first = meaning.update(ROOT, self.state, enc=self.enc, budget=100)
         self.assertEqual(first["status"], "updated")
         self.assertGreaterEqual(first["encoded"], len(TURNS))

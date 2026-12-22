@@ -186,3 +186,33 @@ def pack(data):
         live["current_scene"] = scene
     packed = {"literary_reference": reference, **live}
     return deduplicate(packed) if isinstance(shared, dict) else packed
+
+
+def reading_sources(packet):
+    """For private literary exploration only. Emit IDs, never project prose or plans.
+
+    The current author can open the references first and formulate a different
+    question. This does not alter pack(), a provider request or campaign state.
+    """
+    from .authorial import _pair
+    cursor = packet.get("cursor")
+    ceiling = _pair(cursor)
+    if (ceiling == (0, 0) or packet.get("fold_errors") or packet.get("state_errors")
+            or (packet.get("lag") or {}).get("recorded_turn", cursor) != cursor
+            or (packet.get("lag_status") or {}).get("write_allowed") is False):
+        return {}
+    scene, story = packet.get("scene_context") or {}, packet.get("story") or {}
+    groups = {"cursor": [cursor]}
+    if scene.get("as_of") == cursor:
+        groups["episode"] = [s.get("id") for s in scene.get("episode_sources", ()) if isinstance(s, dict)]
+    if story.get("as_of") == cursor:
+        for key in ("across_place", "returns"):
+            groups[key] = [i for pair in story.get(key, ()) if isinstance(pair, list) for i in pair]
+        groups["threads"] = [t.get("turn") for t in story.get("threads", ())
+                             if isinstance(t, dict) and t.get("via") in ("updated", "present", "words")]
+    echo = packet.get("echo")
+    if isinstance(echo, dict) and _pair(echo.get("from")) < ceiling:
+        groups["echo"] = [echo.get("from")]
+    return {k: ids for k, values in groups.items()
+            if (ids := list(dict.fromkeys(i for i in values if isinstance(i, str)
+                         and (0, 0) < _pair(i) <= ceiling)))}

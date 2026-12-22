@@ -40,8 +40,8 @@ def probe(path, enc):
         raise ValueError("Unknown atlas schema")
     rows = []
     for source, info in obj["sources"].items():
-        kind = "fiction" if source in atlas.BOOKS else "science" if source in atlas.PAPERS else None
-        if kind is None:
+        kind = "fiction" if source in atlas.BOOKS else "science" if source in atlas.PAPERS else info.get("kind")
+        if kind not in ("fiction", "science"):
             raise ValueError("Unknown source: " + source)
         for entry in info["entries"]:
             rows.append((source, kind, entry["title"], entry["note"]))
