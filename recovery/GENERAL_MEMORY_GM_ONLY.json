@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.030",
+  "cursor": "s50.text.031",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5771,7 +5771,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 654,
+      "mention_count": 655,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5779,13 +5779,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T16:04:00",
-          "excerpt": "мя молчал. Потом подался вперёд и опёрся предплечьем о колено. — Значит, теперь у него два обычных глаза. Итачи взглянул на брата. — Саске… — Да нет, я просто пытаюсь это представить. Столько лет ему был нужен именно этот глаз. Саске потёр переносицу. Взгляд е",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.028"
         },
         {
           "at": "0028-09-19T16:05:00",
@@ -5800,11 +5793,18 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.030"
+        },
+        {
+          "at": "0028-09-19T16:24:00",
+          "excerpt": "тветил. Наруто стоял возле письменного стола, всё ещё держа в руке телефон, а в дверях уже ждал Саске. Итачи же не торопил его. Шики ощутил, как напряглась нижняя челюсть, и лишь после долгого выдоха смог разомкнуть губы. — Да, — ***тихо произнёс Шики.*** Он п",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.031"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.030",
+          "seen": "s50.text.031",
           "state": "В кабинете, работает с жилищными ведомостями, сообщил Шики, что до обеда останется здесь и займётся жильём самостоятельно."
         },
         {
@@ -5816,7 +5816,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.030"
+        "s50.text.031"
       ]
     },
     "itachi_puppet": {
@@ -11206,17 +11206,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.030",
-          "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
-        },
-        {
+          "seen": "s50.text.031",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         }
       ],
       "sources": [
         "recovery/cast/naruto.json",
-        "recovery/HOT.json",
-        "s50.text.030"
+        "s50.text.031"
       ]
     },
     "neji": {
@@ -21887,11 +21883,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.030",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
-        "s50.text.029"
+        "s50.text.029",
+        "s50.text.030"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -31691,6 +31687,25 @@
         "s12.text.088"
       ]
     },
+    "place:c03879eb8e32fd07": {
+      "aliases": [
+        "place:c03879eb8e32fd07",
+        "Конохагакуре, госпиталь, отдельная комната служебного крыла",
+        "Конохагакуре",
+        "госпиталь",
+        "отдельная комната служебного крыла"
+      ],
+      "facts": [],
+      "id": "place:c03879eb8e32fd07",
+      "kind": "place",
+      "label": "Конохагакуре, госпиталь, отдельная комната служебного крыла",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.031"
+      ]
+    },
     "place:c039c6302045cd0b": {
       "aliases": [
         "place:c039c6302045cd0b",
@@ -40510,7 +40525,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.030",
+          "seen": "s50.text.031",
           "state": "Вернулся с Боруто и едой, намерен отвести мальчика домой после еды."
         },
         {
@@ -40520,7 +40535,7 @@
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.030"
+        "s50.text.031"
       ]
     },
     "sayu": {
@@ -41320,7 +41335,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.030",
+          "seen": "s50.text.031",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41329,8 +41344,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s50.text.030"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -42087,7 +42101,7 @@
       "id": "shizune",
       "kind": "npc",
       "label": "Шизунэ",
-      "mention_count": 136,
+      "mention_count": 137,
       "mentions": [
         {
           "at": "0010-04-23T12:23:00",
@@ -42095,13 +42109,6 @@
           "source": "archive/session-015-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s15.text.125"
-        },
-        {
-          "at": "0028-09-19T15:56:00",
-          "excerpt": "воя. — Саске ещё нет, — ***сказал Наруто, пододвигая к столу свободный стул.*** — Давайте пока устроимся. Шизунэ я попросил сообщить, когда глаз окажется у неё. Пусть пока хранится у неё. Не хочу, чтобы его носили из кабинета в кабинет. Итачи подошёл к окну. Н",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.026"
         },
         {
           "at": "0028-09-19T16:05:00",
@@ -42116,16 +42123,28 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.030"
+        },
+        {
+          "at": "0028-09-19T16:24:00",
+          "excerpt": "внимательно следил за тем, как мать заполняет бумагу, и всякий раз, когда её ручка останавливалась, заглядывал в лицо. Шизунэ встретила их у прохода в служебное крыло. На ней был белый халат поверх тёмной одежды. Она поздоровалась со всеми троими и отвела их в",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.031"
         }
       ],
       "projections": [
         {
-          "seen": "s40.text.039",
+          "seen": "s50.text.031",
+          "state": "Вернулась к работе после краткого осмотра Шики Цунадэ."
+        },
+        {
           "state": "Вернулась к работе после краткого осмотра Шики Цунадэ."
         }
       ],
       "sources": [
-        "recovery/cast/shizune.json"
+        "recovery/cast/shizune.json",
+        "recovery/HOT.json",
+        "s50.text.031"
       ]
     },
     "shrine_dweller_s20": {
@@ -45568,5 +45587,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4891
+  "source_turns_indexed": 4892
 }
