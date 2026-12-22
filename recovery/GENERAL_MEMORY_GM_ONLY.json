@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.044",
+  "cursor": "s50.text.045",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5828,7 +5828,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 659,
+      "mention_count": 660,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5836,13 +5836,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T17:10:00",
-          "excerpt": "ься, набери меня. Если хочешь сегодня остаться в Конохе, тоже скажи. Омут не разрушится за пару дней. Итачи опустил взгляд на урну. Большим пальцем он осторожно провёл по краю крышки. — Я, пожалуй, останусь до завтра. — У нас переночуешь, — ***сказал Саске, уб",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.033"
         },
         {
           "at": "0028-09-19T17:32:00",
@@ -5857,6 +5850,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.040"
+        },
+        {
+          "at": "0028-09-19T17:47:00",
+          "excerpt": "Понял. Наруто, попрошу тебя избавиться от мусора после еды. Не обессудь...Итачи решил остаться у Саскэ, поэтому я наверно пойду, а ещё передай боруто, что-то он не хвастается мне контролем чакры или пыл тренировок поутих? **Вторник, 19 сентября 1305 года",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.045"
         }
       ],
       "projections": [
@@ -6937,8 +6937,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kawaki.json",
-        "s50.text.044"
+        "recovery/cast/kawaki.json"
       ]
     },
     "keigo_shibata": {
@@ -11259,7 +11258,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.044",
+          "seen": "s50.text.045",
           "state": "Сегодня предложил Каваки добровольный визит в семью; Каваки спросил, кто будет дома, и взял время подумать. Согласия на визит и проживание пока нет. Сейчас беседует с Шики в кабинете."
         },
         {
@@ -11269,7 +11268,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.044"
+        "s50.text.045"
       ]
     },
     "neji": {
@@ -21978,7 +21977,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.044",
+        "s50.text.045",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
@@ -21990,7 +21989,8 @@
         "s50.text.040",
         "s50.text.041",
         "s50.text.042",
-        "s50.text.043"
+        "s50.text.043",
+        "s50.text.044"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -41496,7 +41496,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.044",
+          "seen": "s50.text.045",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45757,5 +45757,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4905
+  "source_turns_indexed": 4906
 }
