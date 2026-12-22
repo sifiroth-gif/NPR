@@ -27,7 +27,7 @@
 - Страна Рек, Футигакурэ · `places/strana-rek-futigakure` · 41 ход(ов), s43–s43
 - Конохагакуре, дом Минато и Кушины · `places/konokhagakure-dom-minato-i-kushiny` · 40 ход(ов), s39–s41
 - Страна Огня, столичное исправительное учреждение · `places/strana-ognya-stolichnoe-ispravitelnoe-uchrezhdenie` · 40 ход(ов), s49–s49
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 37 ход(ов), s46–s49
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 38 ход(ов), s46–s50
 - Кусагакуре, Дом Мугами Шики · `places/kusagakure-dom-mugami-shiki` · 35 ход(ов), s02–s08
 - Страна Рек, дом братьев Учиха · `places/strana-rek-dom-bratev-uchikha` · 35 ход(ов), s24–s25
 - Страна Травы, Кусагакуре · `places/strana-travy-kusagakure` · 33 ход(ов), s19–s37
@@ -387,6 +387,7 @@
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Футигакурэ, дом Мугами · `places/futigakure-dom-mugami` · 1 ход(ов), s49–s49
 - Футигакурэ, двор у охраняемого места содержания пятерых · `places/futigakure-dvor-u-okhranyaemogo-mesta-soderzhaniya-pyaterykh` · 1 ход(ов), s48–s48
+- Футигакурэ, госпиталь · `places/futigakure-gospital` · 1 ход(ов), s50–s50
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48
 - Футигакурэ, набережная у поворота к дому Шики · `places/futigakure-naberezhnaya-u-povorota-k-domu-shiki` · 1 ход(ов), s49–s49

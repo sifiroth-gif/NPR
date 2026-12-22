@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.002: Мугами Карин (`npc/karin`), вещь `inv_communicator`, бой
+- s50.text.001: Мугами Карин (`npc/karin`)
 - s49.text.117: Мугами Карин (`npc/karin`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, вещь `inv_protector`, вещь `inv_strap`, вещь `inv_cases`, вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `inv_communicator`
 - s49.text.116: Тобирама Сенджу (`npc/tobirama`)
 - s49.text.115: Тобирама Сенджу (`npc/tobirama`), Наруто Узумаки (`npc/naruto`), линия `danzo_visit`
@@ -59,5 +61,3 @@
 - s49.text.062: Мугами Карин (`npc/karin`)
 - s49.text.061: Мугами Карин (`npc/karin`), линия `karin_evening_together`
 - s49.text.060: Мугами Карин (`npc/karin`)
-- s49.text.059: Мугами Карин (`npc/karin`), линия `karin_evening_together`
-- s49.text.058: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `inv_footwear`, линия `karin_evening_together`
