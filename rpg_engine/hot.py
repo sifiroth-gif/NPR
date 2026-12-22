@@ -189,8 +189,13 @@ def validate_turn(turn):
     from . import player_gate
     if isinstance(turn.get("review"), dict) and turn["review"].get("agent_protocol") == "npr-agents/1":
         from . import agent_memory, agency
-        agency.validate(turn)
-        agent_memory.verify(turn)
+        # Admission failures must reach collect_turns as a TurnError, not
+        # escape before the rejected-batch branch can publish CHECKS and NEXT.
+        try:
+            agency.validate(turn)
+            agent_memory.verify(turn)
+        except ValueError as exc:
+            raise TurnError(f"{turn['id']}: {exc}") from exc
     elif player_gate.required(turn):
         verdict = player_gate.inspect(turn)
         if not verdict["ok"]:

@@ -350,6 +350,42 @@ class HotFilesTest(unittest.TestCase):
         (self.root / hot.TURN_PATH).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         self.commit(data["id"])
 
+    def test_bad_agency_receipt_publishes_refusal_and_amend_recovers(self):
+        from rpg_engine.agent_api import sha_text
+        from rpg_engine.player_gate import units
+        player, gm = "Хорошо #дальше по игре#", "— Хорошо."
+        self.assertEqual(len(units(player)), 1)
+        bad = turn(45, "0006-10-01T07:14:00", player=player, gm=gm, d={"scene": {}},
+                   review={"predecessor": "s04.text.044", "agent_protocol": "npr-agents/1",
+                           "agency": {"units": ["spoken", "done"],
+                                      "player_sha": sha_text(player), "scene_sha": sha_text(gm)}})
+        self.put(bad)
+        report = hot.fold(self.root)
+        self.assertEqual(report["status"], "rejected")
+        self.assertEqual(report["cursor"], "s04.text.044")
+        self.assertEqual(report["applied"], [])
+        self.assertTrue(any("s04.text.045" in e and "Review did not account" in e
+                            for e in report["errors"]))
+        self.assertTrue(json.loads((self.root / hot.CHECKS_PATH).read_text())["fold_errors"])
+        self.assertTrue(json.loads((self.root / "recovery/NEXT.json").read_text())["fold_errors"])
+        self.commit("published refusal")
+        repaired = json.loads(json.dumps(bad))
+        repaired["amend"] = True
+        repaired["review"]["agency"]["units"] = ["spoken"]
+        self.put(repaired)
+        result = hot.fold(self.root)
+        self.assertEqual(result["errors"], [])
+        self.assertEqual(result["applied"], ["s04.text.045"])
+        self.assertEqual(repaired["player"], player)
+        self.assertEqual(repaired["gm"], gm)
+
+    def test_pacing_only_has_zero_agency_units_and_meta_is_not_a_unit(self):
+        from rpg_engine.player_gate import units
+        self.assertEqual(units("Дальше по игре "), [])
+        self.assertEqual(units("#дальше по игре#"), [])
+        self.assertEqual(len(units("Хорошо #мастеру: перечитай правила#")), 1)
+        self.assertEqual(len(units("Мастеру: уточнение.\nПо игре: да #смотрю#")), 2)
+
     def test_invalid_version_is_replaced_by_explicit_amend_in_git_history(self):
         bad = turn(45, "0006-10-01T07:14:00", d={"scene": "invalid"})
         self.put(bad)
