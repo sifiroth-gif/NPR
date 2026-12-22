@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.037",
+  "cursor": "s50.text.039",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -691,8 +691,7 @@
     "ayame_ichiraku": {
       "aliases": [
         "ayame ichiraku",
-        "Аямэ",
-        "ayame_ichiraku"
+        "Аямэ"
       ],
       "facts": [],
       "id": "ayame_ichiraku",
@@ -736,8 +735,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/ayame_ichiraku.json",
-        "s50.text.037"
+        "recovery/cast/ayame_ichiraku.json"
       ]
     },
     "ayame_morita_iv": {
@@ -5823,7 +5821,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 657,
+      "mention_count": 658,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5831,13 +5829,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T16:24:00",
-          "excerpt": "тветил. Наруто стоял возле письменного стола, всё ещё держа в руке телефон, а в дверях уже ждал Саске. Итачи же не торопил его. Шики ощутил, как напряглась нижняя челюсть, и лишь после долгого выдоха смог разомкнуть губы. — Да, — ***тихо произнёс Шики.*** Он п",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.031"
         },
         {
           "at": "0028-09-19T16:56:00",
@@ -5852,6 +5843,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.033"
+        },
+        {
+          "at": "0028-09-19T17:32:00",
+          "excerpt": "бульона половинку яйца и посмотрел на Шики. — А у тебя как? Ты ведь теперь тоже глава деревни. Помогает то, что Итачи рядом? **Ход Шики.** Шики поставил порции и смешал свой рамэн, спросил Наруто о делегировании. Наруто начал есть, рассказал о помощи Шикамару,",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.039"
         }
       ],
       "projections": [
@@ -11253,12 +11251,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.033",
+          "seen": "s50.text.039",
+          "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
+        },
+        {
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         }
       ],
       "sources": [
-        "recovery/cast/naruto.json"
+        "recovery/cast/naruto.json",
+        "recovery/HOT.json",
+        "s50.text.039"
       ]
     },
     "neji": {
@@ -21967,12 +21970,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.039",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
         "s50.text.029",
         "s50.text.030",
-        "s50.text.033"
+        "s50.text.033",
+        "s50.text.038"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -38740,13 +38745,13 @@
       "mentions": [],
       "projections": [
         {
-          "holder": "shiki",
+          "holder": "naruto",
           "since": "s50.text.037",
-          "turn": "s50.text.037"
+          "turn": "s50.text.039"
         }
       ],
       "sources": [
-        "s50.text.037"
+        "s50.text.039"
       ]
     },
     "ramen_shiki_s50_037": {
@@ -38764,11 +38769,11 @@
         {
           "holder": "shiki",
           "since": "s50.text.037",
-          "turn": "s50.text.037"
+          "turn": "s50.text.039"
         }
       ],
       "sources": [
-        "s50.text.037"
+        "s50.text.039"
       ]
     },
     "ravine_voice_s23": {
@@ -41478,7 +41483,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.037",
+          "seen": "s50.text.039",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45725,19 +45730,19 @@
     },
     {
       "from": "ramen_naruto_s50_037",
-      "source": "s50.text.037",
+      "source": "s50.text.039",
       "status": "projected",
-      "to": "shiki",
+      "to": "naruto",
       "type": "held_by"
     },
     {
       "from": "ramen_shiki_s50_037",
-      "source": "s50.text.037",
+      "source": "s50.text.039",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4898
+  "source_turns_indexed": 4900
 }
