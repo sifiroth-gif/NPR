@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.059",
+  "cursor": "s50.text.060",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,12 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s48.text.057",
+          "seen": "s50.text.060",
           "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "s50.text.060"
       ]
     },
     "captain_x": {
@@ -6760,8 +6761,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/karin.json",
-        "s50.text.059"
+        "recovery/cast/karin.json"
       ]
     },
     "kase": {
@@ -6923,7 +6923,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 20,
+      "mention_count": 21,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6931,13 +6931,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T07:04:00",
-          "excerpt": "Не разбудил? — ***раздался в аппарате голос Хокагэ.*** — Слушай, я ведь обещал держать тебя в курсе насчёт Каваки. На той стороне что-то звякнуло. Наруто заговорил чуть громче: — Химавари, чашку сюда поставь… Спасибо, солнышко. Послышался удаляющийся детский г",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.084"
         },
         {
           "at": "0028-09-19T07:07:00",
@@ -6952,6 +6945,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.044"
+        },
+        {
+          "at": "0028-09-19T20:14:00",
+          "excerpt": "а мгновение стали громче посторонние голоса, затем щёлкнул дверная защёлка. — Папа нам тут рассказал про Каваки. Хочет пригласить его к нам домой. Хима, конечно, уже обрадовалась. А я с ним ещё толком не знаком. В последних словах слышалась досада. Помолчав, Б",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.060"
         }
       ],
       "projections": [
@@ -29517,12 +29517,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.059",
+        "s50.text.060",
         "s50.text.054",
         "s50.text.055",
         "s50.text.056",
         "s50.text.057",
-        "s50.text.058"
+        "s50.text.058",
+        "s50.text.059"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -41581,7 +41582,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.059",
+          "seen": "s50.text.060",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45842,5 +45843,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4920
+  "source_turns_indexed": 4921
 }
