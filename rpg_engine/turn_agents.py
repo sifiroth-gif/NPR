@@ -267,8 +267,12 @@ class Turn:
         from .writer_memory import WriterMemory
         from . import literary_gm
         story = literary_gm.compose(self.ctx.world, nxt, self.ctx.episode, player=self.player)
+        from . import authorial, scene_premise
+        premise = (scene_premise.seed({**nxt, "story": story})
+                   if authorial._pair(nxt.get("next_id")) >= (50, 57) else {})
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
                 **({"story": story} if story else {}),
+                **({"literary_premise": premise} if premise else {}),
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
                 "scene": self.ctx.nxt.get("scene_context"),

@@ -722,6 +722,12 @@ def write(state_dir, hot, brief, checks, always_present=(), happened=None, echoe
             pack["story"] = story
             if _size(pack) > TARGET_BYTES:
                 pack.pop("story")
+    if authorial._pair(pack.get("next_id")) >= (50, 57) and _size(pack) < TARGET_BYTES:
+        from . import scene_premise
+        if seed := scene_premise.seed(pack):
+            pack["literary_premise"] = seed
+            if _size(pack) > TARGET_BYTES:
+                pack.pop("literary_premise")
     _write(state_dir, pack)
     return pack
 
@@ -736,6 +742,7 @@ def write_blocked(state_dir, cursor, errors, *, kind="fold_errors", rule):
     pack["cursor"] = cursor
     pack[kind] = list(errors)
     pack.pop("story", None)
+    pack.pop("literary_premise", None)
     if pack.get("scene_context"):
         pack["scene_context"].pop("prose", None)
         pack["scene_context"].pop("shiki", None)
