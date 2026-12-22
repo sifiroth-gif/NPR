@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.056: Итачи Учиха (`npc/itachi`), Сакура Харуно (`npc/sakura`)
+- s50.text.055: Итачи Учиха (`npc/itachi`)
+- s50.text.054: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s50.text.053: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s50.text.052: Мугами Карин (`npc/karin`)
 - s50.text.051: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Мугами Рику (`npc/mugami_riku`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`
@@ -54,6 +57,3 @@
 - s49.text.116: Тобирама Сенджу (`npc/tobirama`)
 - s49.text.115: Тобирама Сенджу (`npc/tobirama`), Наруто Узумаки (`npc/naruto`), линия `danzo_visit`
 - s49.text.114: Тика Сихоин (`npc/tika_shihoin`)
-- s49.text.113: Тика Сихоин (`npc/tika_shihoin`), sekino (`npc/sekino`)
-- s49.text.112: Курода Масао (`npc/kuroda_masao_prison_doctor`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Данзо Шимура (`npc/danzo`), линия `danzo_visit`
-- s49.text.111: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`)
