@@ -106,6 +106,7 @@
 - Восточное море, корабль Киригакуре · `places/vostochnoe-more-korabl-kirigakure` · 11 ход(ов), s18–s18
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
+- Футигакурэ, лапшичная возле госпиталя · `places/futigakure-lapshichnaya-vozle-gospitalya` · 10 ход(ов), s50–s50
 - Футигакурэ, тренировочная площадка · `places/futigakure-trenirovochnaya-ploshchadka` · 10 ход(ов), s48–s48
 - Конохагакуре, арена экзамена · `places/konokhagakure-arena-ekzamena` · 10 ход(ов), s42–s42
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
@@ -138,7 +139,6 @@
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 7 ход(ов), s35–s35
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
-- Футигакурэ, лапшичная возле госпиталя · `places/futigakure-lapshichnaya-vozle-gospitalya` · 7 ход(ов), s50–s50
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
 - Кусагакуре, частный врачебный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-vrachebnyy-kabinet-kirisavy-seyny` · 7 ход(ов), s08–s08
