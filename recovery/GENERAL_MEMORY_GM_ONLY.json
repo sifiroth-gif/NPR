@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.039",
+  "cursor": "s50.text.040",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5821,7 +5821,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 658,
+      "mention_count": 659,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5829,13 +5829,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T16:56:00",
-          "excerpt": "арман халата и вернулась к столу. — Через несколько минут за нами придут. Вы можете пойти все вместе. Итачи едва заметно кивнул. Саске, до сих пор стоявший рядом с ним, отошёл к окну. Под ним виднелись крыши невысоких больничных пристроек. На одной из них в ши",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.032"
         },
         {
           "at": "0028-09-19T17:10:00",
@@ -5850,6 +5843,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.039"
+        },
+        {
+          "at": "0028-09-19T17:34:00",
+          "excerpt": "О да, а ещё я не забираю работу у подчинённых....ну и тобирама, они с Итачи очень помогают **Вторник, 19 сентября 1305 года · 17:34** *Конохагакуре. Кабинет Хокаге.* — О да. А ещё я не забираю работу у подчинённых… Ну и Тобирама. Они с Итачи очень",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.040"
         }
       ],
       "projections": [
@@ -11251,7 +11251,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.039",
+          "seen": "s50.text.040",
           "state": "Завершил утренний разговор с Шики; намерение предложить Каваки добровольный визит в семью сохраняется, пока не исполнено."
         },
         {
@@ -11261,7 +11261,7 @@
       "sources": [
         "recovery/cast/naruto.json",
         "recovery/HOT.json",
-        "s50.text.039"
+        "s50.text.040"
       ]
     },
     "neji": {
@@ -21970,14 +21970,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.039",
+        "s50.text.040",
         "s50.text.026",
         "s50.text.027",
         "s50.text.028",
         "s50.text.029",
         "s50.text.030",
         "s50.text.033",
-        "s50.text.038"
+        "s50.text.038",
+        "s50.text.039"
       ]
     },
     "place:5d8aad94b8564366": {
@@ -41483,7 +41484,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.039",
+          "seen": "s50.text.040",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45744,5 +45745,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4900
+  "source_turns_indexed": 4901
 }
