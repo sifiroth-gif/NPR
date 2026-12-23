@@ -139,6 +139,7 @@
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 7 ход(ов), s35–s35
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
+- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 7 ход(ов), s50–s50
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
 - Кусагакуре, частный врачебный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-vrachebnyy-kabinet-kirisavy-seyny` · 7 ход(ов), s08–s08
@@ -156,7 +157,6 @@
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
 - Футигакурэ, тренировочная площадка у реки · `places/futigakure-trenirovochnaya-ploshchadka-u-reki` · 6 ход(ов), s49–s49
-- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 6 ход(ов), s50–s50
 - Конохагакуре, кабинет Шестого Хокагэ · `places/konokhagakure-kabinet-shestogo-khokage` · 6 ход(ов), s29–s29
 - Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 6 ход(ов), s41–s41
 - Конохагакуре, кладбище · `places/konokhagakure-kladbishche` · 6 ход(ов), s18–s29
