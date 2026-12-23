@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.110",
+  "cursor": "s50.text.111",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.110",
-          "state": "За столом в доме Учиха, ест суп после тренировки."
+          "seen": "s50.text.111",
+          "state": "На тренировочной площадке с Шики, готовит самостоятельную демонстрацию Ветра."
         },
         {
-          "state": "За столом в доме Учиха, ест суп после тренировки."
+          "state": "На тренировочной площадке с Шики, готовит самостоятельную демонстрацию Ветра."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.110"
+        "s50.text.111"
       ]
     },
     "captain_x": {
@@ -5834,7 +5834,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 684,
+      "mention_count": 685,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5842,13 +5842,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:54:00",
-          "excerpt": "дупредила она братьев.*** Саске, уже протянувший руку за рисом, с достоинством взял вместо него чашку. Итачи рассмеялся. Шики давно не слышал у него такого смеха — негромкого, но свободного, с коротким вдохом в конце. Даже Саске, посмотрев на брата, не удержал",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.106"
         },
         {
           "at": "0028-09-20T12:02:00",
@@ -5863,22 +5856,26 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.109"
+        },
+        {
+          "at": "0028-09-20T12:31:00",
+          "excerpt": "лица выслушивал возражения Боруто. Когда Боруто доел, он отнёс миску к раковине и торопливо поблагодарил Сакуру. Итачи остался с братом и Сакурой; их разговор вернулся к завтрашним планам. На пороге Боруто несколько раз оглянулся, дожидаясь, пока Шики обуется.",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.111"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.110",
-          "state": "Дома у Саске, переоделся в чистую рубашку брата."
-        },
-        {
-          "state": "Дома у Саске, переоделся в чистую рубашку брата."
+          "seen": "s50.text.111",
+          "state": "Остался дома у Саске и Сакуры."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "s50.text.111"
       ]
     },
     "itachi_puppet": {
@@ -11744,7 +11741,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 431,
+      "mention_count": 432,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -11752,13 +11749,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-09-18T11:59:00",
-          "excerpt": "Да уж моя пропажа лишила меня репутации #с усмешкой# Курода слышали про тело Орочимару? А про восстановление тела Обито Учиха? **Понедельник, 18 сентября 1305 года · 11:59** *Страна Огня. Столичное исправительное учреждение, медицинская часть* — Да уж, м",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.026"
         },
         {
           "at": "0028-09-18T12:03:00",
@@ -11773,6 +11763,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.077"
+        },
+        {
+          "at": "0028-09-20T12:31:00",
+          "excerpt": "Шики с удовольствием слушал эту неожиданно серьёзную защиту Боруто. Шики вспомнил собственные занятия с Саске у Орочимару. Как же неприятно бывало обнаружить, что этот серьёзный мальчишка опять прав. Сейчас Саске с тем же выражением лица выслушивал возражения ",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.111"
         }
       ],
       "projections": [
@@ -12749,12 +12746,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.110",
         "s50.text.094",
         "s50.text.098",
         "s50.text.107",
         "s50.text.108",
-        "s50.text.109"
+        "s50.text.109",
+        "s50.text.110"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -19424,6 +19421,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.111",
         "s16.text.018"
       ]
     },
@@ -40801,17 +40799,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.110",
-          "state": "Угощает Боруто супом и водой."
-        },
-        {
-          "state": "Угощает Боруто супом и водой."
+          "seen": "s50.text.111",
+          "state": "Дома, Боруто поел и поблагодарил её."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json",
-        "s50.text.110"
+        "s50.text.111"
       ]
     },
     "sarada": {
@@ -40978,16 +40972,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.110",
-          "state": "Закончил обед, моет посуду дома."
-        },
-        {
-          "state": "Закончил обед, моет посуду дома."
+          "seen": "s50.text.111",
+          "state": "Дома с Итачи и Сакурой."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "s50.text.111"
       ]
     },
     "sayu": {
@@ -41787,7 +41778,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.110",
+          "seen": "s50.text.111",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46027,5 +46018,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4971
+  "source_turns_indexed": 4972
 }

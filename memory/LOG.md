@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.111: Боруто Узумаки (`npc/boruto`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.110: Боруто Узумаки (`npc/boruto`), Сакура Харуно (`npc/sakura`)
 - s50.text.109: Итачи Учиха (`npc/itachi`), masaru (`npc/masaru`), Боруто Узумаки (`npc/boruto`)
 - s50.text.108: Боруто Узумаки (`npc/boruto`), Саске Учиха (`npc/sasuke`)
@@ -51,4 +52,3 @@
 - s50.text.054: Тобирама Сенджу (`npc/tobirama`), Итачи Учиха (`npc/itachi`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s50.text.053: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s50.text.052: Мугами Карин (`npc/karin`)
-- s50.text.051: Мугами Карин (`npc/karin`), Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), nakamura_fire_prison (`npc/nakamura_fire_prison`), Мугами Рику (`npc/mugami_riku`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`
