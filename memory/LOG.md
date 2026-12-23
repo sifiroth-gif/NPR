@@ -61,4 +61,3 @@
 - s50.text.090: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.089: Тика Сихоин (`npc/tika_shihoin`), вещь `inv_sumi`
 - s50.text.088: Тика Сихоин (`npc/tika_shihoin`)
-- s50.text.087: Тика Сихоин (`npc/tika_shihoin`)
