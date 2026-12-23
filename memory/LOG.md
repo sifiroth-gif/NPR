@@ -49,4 +49,3 @@
 - s50.text.025: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), вещь `shiki_hiraishin_naruto_coin_s43`
 - s50.text.024: Итачи Учиха (`npc/itachi`)
 - s50.text.023: Итачи Учиха (`npc/itachi`), поправки игрока: 1
-- s50.text.021: бой
