@@ -59,4 +59,4 @@
 Ход целиком: `archive/turns/sNN/<id>.md`.
 
 ## Индивидуальная речь
-- 36 явно атрибутированных фрагментов: `memory/npc/kuroishi_visitor.voice.md`.
+- 37 явно атрибутированных фрагментов: `memory/npc/kuroishi_visitor.voice.md`.
