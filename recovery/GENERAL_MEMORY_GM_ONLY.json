@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.105",
+  "cursor": "s50.text.106",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5829,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 681,
+      "mention_count": 682,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:36:00",
-          "excerpt": "т тарелки, поставил её и взял у жены половник. — Садись. Он неловко придвинул кастрюлю единственной рукой, и Итачи придержал её за ручку. Братья справились без слов. Сакура с облегчением опустилась на стул и откинула с лица розовые волосы. Шики поймал себя на ",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.103"
         },
         {
           "at": "0028-09-20T11:38:00",
@@ -5858,15 +5851,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.105"
+        },
+        {
+          "at": "0028-09-20T11:54:00",
+          "excerpt": "дупредила она братьев.*** Саске, уже протянувший руку за рисом, с достоинством взял вместо него чашку. Итачи рассмеялся. Шики давно не слышал у него такого смеха — негромкого, но свободного, с коротким вдохом в конце. Даже Саске, посмотрев на брата, не удержал",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.106"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.105",
-          "state": "За обедом у Саске, с согласия Шики останется до завтра."
+          "seen": "s50.text.106",
+          "state": "Закончил обед у Саске, сидит рядом с Шики за чаем, остаётся до завтра."
         },
         {
-          "state": "За обедом у Саске, с согласия Шики останется до завтра."
+          "state": "Закончил обед у Саске, сидит рядом с Шики за чаем, остаётся до завтра."
         }
       ],
       "sources": [
@@ -5874,7 +5874,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.105"
+        "s50.text.106"
       ]
     },
     "itachi_puppet": {
@@ -9780,12 +9780,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s50.text.105"
+          "seen": "s50.text.106"
         }
       ],
       "sources": [
         "recovery/cast/masaru.json",
-        "s50.text.105"
+        "s50.text.106"
       ]
     },
     "masked1": {
@@ -18003,13 +18003,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.105",
+        "s50.text.106",
         "s50.text.099",
         "s50.text.100",
         "s50.text.101",
         "s50.text.102",
         "s50.text.103",
-        "s50.text.104"
+        "s50.text.104",
+        "s50.text.105"
       ]
     },
     "place:381934c904991f37": {
@@ -40793,16 +40794,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.105",
-          "state": "Обедает дома с мужем, Итачи и Шики."
+          "seen": "s50.text.106",
+          "state": "Завершила обед, отложила рис для Сарады, принесла чайник."
         },
         {
-          "state": "Обедает дома с мужем, Итачи и Шики."
+          "state": "Завершила обед, отложила рис для Сарады, принесла чайник."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.106"
       ]
     },
     "sarada": {
@@ -40969,17 +40971,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.105",
-          "state": "За обедом у себя дома, обе руки сохранены, утраты конечности не было."
+          "seen": "s50.text.106",
+          "state": "Закончил обед, моет посуду дома."
         },
         {
-          "state": "За обедом у себя дома, обе руки сохранены, утраты конечности не было."
+          "state": "Закончил обед, моет посуду дома."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.105"
+        "s50.text.106"
       ]
     },
     "sayu": {
@@ -41779,7 +41781,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.105",
+          "seen": "s50.text.106",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46019,5 +46021,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4966
+  "source_turns_indexed": 4967
 }
