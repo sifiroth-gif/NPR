@@ -214,6 +214,7 @@
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
+- Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 4 ход(ов), s51–s51
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
@@ -250,7 +251,6 @@
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
-- Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 3 ход(ов), s51–s51
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
 - Футигакурэ, улица возле госпиталя · `places/futigakure-ulitsa-vozle-gospitalya` · 3 ход(ов), s50–s50
