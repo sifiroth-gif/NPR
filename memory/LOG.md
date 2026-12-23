@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.064: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.063: Боруто Узумаки (`npc/boruto`)
 - s50.text.062: Боруто Узумаки (`npc/boruto`)
 - s50.text.061: Боруто Узумаки (`npc/boruto`)
@@ -56,4 +57,3 @@
 - s50.text.007: Мугами Карин (`npc/karin`)
 - s50.text.006: Мугами Карин (`npc/karin`)
 - s50.text.005: Мугами Карин (`npc/karin`)
-- s50.text.004: Мугами Карин (`npc/karin`)

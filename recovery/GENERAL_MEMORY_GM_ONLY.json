@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.063",
+  "cursor": "s50.text.064",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1020,8 +1020,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "s50.text.063"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -5852,7 +5851,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 665,
+      "mention_count": 666,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5860,13 +5859,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T19:18:00",
-          "excerpt": "Во сколько Итачи? **Вторник, 19 сентября 1305 года · 19:18** *Футигакурэ. Дом семьи Мугами.* — Во сколько, Итачи? — Думаю, в одиннадцать. Саске утром узнает насчёт места. Как только будет",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.055"
         },
         {
           "at": "0028-09-19T19:19:00",
@@ -5881,18 +5873,26 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.057"
+        },
+        {
+          "at": "0028-09-20T08:40:00",
+          "excerpt": "Влага, выступившая за ночь на тяжёлой ткани, подсыхала на солнце. На коммуникатор пришло сообщение от Итачи. «Саске получил разрешение. Похороним Шисуи у ручья, в одиннадцать. Сакура оставила твою монету дома. Позвоню перед выходом». До встречи Тобирамы с Данз",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.064"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.057",
-          "state": "С Саске покинул госпиталь, намерен посетить прежнее место тренировок; урна Шисуи у него."
+          "seen": "s50.text.064",
+          "state": "У Саске; разрешение на погребение Шисуи у ручья получено, время 11:00."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "s50.text.064"
       ]
     },
     "itachi_puppet": {
@@ -29517,7 +29517,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.063",
         "s50.text.054",
         "s50.text.055",
         "s50.text.056",
@@ -29526,7 +29525,8 @@
         "s50.text.059",
         "s50.text.060",
         "s50.text.061",
-        "s50.text.062"
+        "s50.text.062",
+        "s50.text.063"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -37933,6 +37933,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.064",
         "s46.text.020",
         "s46.text.021",
         "s47.text.030",
@@ -40608,12 +40609,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.056",
+          "seen": "s50.text.064",
           "state": "Попрощалась с Шики после выписки, осталась в госпитале."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json"
+        "recovery/cast/sakura.json",
+        "s50.text.064"
       ]
     },
     "sarada": {
@@ -40780,12 +40782,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.033",
+          "seen": "s50.text.064",
           "state": "С Итачи в Конохе, намерены посетить прежнее место тренировок."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "s50.text.064"
       ]
     },
     "sayu": {
@@ -41585,7 +41588,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.063",
+          "seen": "s50.text.064",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45825,5 +45828,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4924
+  "source_turns_indexed": 4925
 }
