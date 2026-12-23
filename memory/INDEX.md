@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s50.text.144`
+# Карта мира NPR · на ходе `s50.text.145`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -471,7 +471,7 @@
 ## Давние линии (47, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (340)
+## Вещи (341)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -734,6 +734,7 @@
 - `shiki_communicator_s28` · `items/shiki_communicator_s28`
 - `shiki_debt_arata_s35` · `items/shiki_debt_arata_s35`
 - `shiki_educational_library` · `items/shiki_educational_library`
+- `shiki_evening_suit_s50` · `items/shiki_evening_suit_s50`
 - `shiki_finances` · `items/shiki_finances`
 - `shiki_fuchi_hiraishin_network` · `items/shiki_fuchi_hiraishin_network`
 - `shiki_fuchi_return_coin` · `items/shiki_fuchi_return_coin`

@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.145: вещь `inv_pouches`, вещь `inv_sumi`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `shiki_evening_suit_s50`
 - s50.text.144: Боруто Узумаки (`npc/boruto`)
 - s50.text.143: Боруто Узумаки (`npc/boruto`)
 - s50.text.142: Боруто Узумаки (`npc/boruto`)
@@ -61,4 +62,3 @@
 - s50.text.088: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.087: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.086: Тика Сихоин (`npc/tika_shihoin`), вещь `inv_sumi`
-- s50.text.085: Тика Сихоин (`npc/tika_shihoin`)

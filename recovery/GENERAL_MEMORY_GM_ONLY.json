@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.144",
+  "cursor": "s50.text.145",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1020,8 +1020,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "s50.text.144"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -3108,11 +3107,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s50.text.126"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.126"
+        "s50.text.145"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5426,11 +5425,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.069"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.069"
+        "s50.text.145"
       ]
     },
     "inv_communicator": {
@@ -5500,11 +5499,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.069"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.069"
+        "s50.text.145"
       ]
     },
     "inv_pouches": {
@@ -5522,11 +5521,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.126"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.126"
+        "s50.text.145"
       ]
     },
     "inv_protector": {
@@ -5581,11 +5580,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s50.text.116"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.116"
+        "s50.text.145"
       ]
     },
     "inv_strap": {
@@ -5625,11 +5624,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.126"
+          "turn": "s50.text.145"
         }
       ],
       "sources": [
-        "s50.text.126"
+        "s50.text.145"
       ]
     },
     "inv_sumi_old_scabbard": {
@@ -19416,7 +19415,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.144",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -19439,7 +19437,8 @@
         "s50.text.129",
         "s50.text.130",
         "s50.text.131",
-        "s50.text.132"
+        "s50.text.132",
+        "s50.text.133"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -19556,6 +19555,25 @@
       "projections": [],
       "sources": [
         "s03.text.067"
+      ]
+    },
+    "place:4648d6d296d318c5": {
+      "aliases": [
+        "place:4648d6d296d318c5",
+        "Футигакурэ, торговая улица, у магазина одежды",
+        "Футигакурэ",
+        "торговая улица",
+        "у магазина одежды"
+      ],
+      "facts": [],
+      "id": "place:4648d6d296d318c5",
+      "kind": "place",
+      "label": "Футигакурэ, торговая улица, у магазина одежды",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.145"
       ]
     },
     "place:465bfc78f65aeef2": {
@@ -41793,7 +41811,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.144",
+          "seen": "s50.text.145",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41869,6 +41887,27 @@
       ],
       "sources": [
         "s35.text.080"
+      ]
+    },
+    "shiki_evening_suit_s50": {
+      "aliases": [
+        "shiki evening suit s50",
+        "Вечерний тёмно-синий костюм, светлая рубашка и чёрные туфли"
+      ],
+      "facts": [],
+      "id": "shiki_evening_suit_s50",
+      "kind": "item",
+      "label": "Вечерний тёмно-синий костюм, светлая рубашка и чёрные туфли",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s50.text.145"
+        }
+      ],
+      "sources": [
+        "s50.text.145"
       ]
     },
     "shiki_fuchi_hiraishin_network": {
@@ -45810,7 +45849,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s50.text.126",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45929,21 +45968,21 @@
     },
     {
       "from": "inv_inner_clothes",
-      "source": "s50.text.069",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_coat",
-      "source": "s50.text.069",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s50.text.116",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45978,7 +46017,7 @@
     },
     {
       "from": "inv_pouches",
-      "source": "s50.text.126",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45992,7 +46031,7 @@
     },
     {
       "from": "inv_sumi",
-      "source": "s50.text.126",
+      "source": "s50.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46059,8 +46098,15 @@
       "status": "projected",
       "to": "boruto",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_evening_suit_s50",
+      "source": "s50.text.145",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5005
+  "source_turns_indexed": 5006
 }
