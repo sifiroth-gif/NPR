@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.137: Боруто Узумаки (`npc/boruto`), вещь `shiki_hiraishin_boruto_coin_s50`
 - s50.text.136: Боруто Узумаки (`npc/boruto`), вещь `shiki_hiraishin_boruto_coin_s50`
 - s50.text.135: Боруто Узумаки (`npc/boruto`)
 - s50.text.134: Боруто Узумаки (`npc/boruto`)
