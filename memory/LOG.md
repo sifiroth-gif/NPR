@@ -59,4 +59,3 @@
 - s50.text.093: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), вещь `inv_sumi`
 - s50.text.092: вещь `inv_sumi`, вещь `inv_sumi_old_scabbard`, вещь `nahar_harness`
 - s50.text.091: Тика Сихоин (`npc/tika_shihoin`)
-- s50.text.090: Тика Сихоин (`npc/tika_shihoin`)
