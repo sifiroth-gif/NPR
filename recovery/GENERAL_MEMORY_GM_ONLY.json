@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.091",
+  "cursor": "s50.text.092",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5655,23 +5655,44 @@
     "inv_sumi": {
       "aliases": [
         "inv sumi",
-        "Суми («Сажа») в ножнах"
+        "Нахар (бывший Суми), перманентная кусаригама"
       ],
       "facts": [],
       "id": "inv_sumi",
       "kind": "item",
-      "label": "Суми («Сажа») в ножнах",
+      "label": "Нахар (бывший Суми), перманентная кусаригама",
       "mention_count": 0,
       "mentions": [],
       "projections": [
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.089"
+          "turn": "s50.text.092"
         }
       ],
       "sources": [
-        "s50.text.089"
+        "s50.text.092"
+      ]
+    },
+    "inv_sumi_old_scabbard": {
+      "aliases": [
+        "inv sumi old scabbard",
+        "Прежние ножны Суми"
+      ],
+      "facts": [],
+      "id": "inv_sumi_old_scabbard",
+      "kind": "item",
+      "label": "Прежние ножны Суми",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s50.text.092"
+        }
+      ],
+      "sources": [
+        "s50.text.092"
       ]
     },
     "iron_north_watch_commander_s25": {
@@ -11132,6 +11153,27 @@
         "recovery/cast/nagae_rokuto.json"
       ]
     },
+    "nahar_harness": {
+      "aliases": [
+        "nahar harness",
+        "Поясной подвес Нахара с креплением цепи и защитным чехлом лезвия"
+      ],
+      "facts": [],
+      "id": "nahar_harness",
+      "kind": "item",
+      "label": "Поясной подвес Нахара с креплением цепи и защитным чехлом лезвия",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "shiki",
+          "since": "s50.text.092"
+        }
+      ],
+      "sources": [
+        "s50.text.092"
+      ]
+    },
     "nakamura_fire_prison": {
       "aliases": [
         "nakamura fire prison",
@@ -13439,6 +13481,24 @@
         "s49.text.100",
         "s49.text.101",
         "s49.text.102"
+      ]
+    },
+    "place:0b09cfcda9118161": {
+      "aliases": [
+        "place:0b09cfcda9118161",
+        "Футигакурэ, торговая улица у оружейной лавки",
+        "Футигакурэ",
+        "торговая улица у оружейной лавки"
+      ],
+      "facts": [],
+      "id": "place:0b09cfcda9118161",
+      "kind": "place",
+      "label": "Футигакурэ, торговая улица у оружейной лавки",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.092"
       ]
     },
     "place:0b32d526e4299fdf": {
@@ -22671,7 +22731,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.091",
         "s48.text.091",
         "s48.text.092",
         "s48.text.093",
@@ -22687,7 +22746,8 @@
         "s50.text.087",
         "s50.text.088",
         "s50.text.089",
-        "s50.text.090"
+        "s50.text.090",
+        "s50.text.091"
       ]
     },
     "place:63870fb6be4cae32": {
@@ -39623,7 +39683,7 @@
       "id": "road_armorer_s16",
       "kind": "npc",
       "label": "Оружейник",
-      "mention_count": 5,
+      "mention_count": 6,
       "mentions": [
         {
           "at": "0010-03-25T16:29:00",
@@ -39631,13 +39691,6 @@
           "source": "archive/session-012-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s12.text.091"
-        },
-        {
-          "at": "0010-05-04T15:12:00",
-          "excerpt": "цев к предплечьям. Он уже протянул руку, чтобы оценить их толщину, но остановился, не коснувшись кожи. **Оружейник:** — Тогда сталь вам ни к чему. Он достал из деревянного ящика пару длинных чёрных котэ из тонкой мягкой кожи с эластичными тканевыми вставками н",
-          "source": "archive/session-016-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s16.text.138"
         },
         {
           "at": "0010-05-04T15:23:00",
@@ -39652,6 +39705,13 @@
           "source": "archive/session-016-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s16.text.140"
+        },
+        {
+          "at": "0028-09-20T10:27:00",
+          "excerpt": "к в груди. — Он всё время трогает меня в разных местах, — ***сообщил Нахар.*** — А теперь опять там же. Зачем? Оружейник как раз примерял защитный кожаный чехол к серповидному лезвию. Остальное оружие оставалось открытым. Подходящий поясной подвес нашёлся сред",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.092"
         }
       ],
       "projections": [
@@ -41628,7 +41688,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.091",
+          "seen": "s50.text.092",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44053,8 +44113,7 @@
     "tika_shihoin": {
       "aliases": [
         "tika shihoin",
-        "Тика Сихоин",
-        "tika_shihoin"
+        "Тика Сихоин"
       ],
       "facts": [],
       "id": "tika_shihoin",
@@ -44103,8 +44162,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tika_shihoin.json",
-        "s50.text.091"
+        "recovery/cast/tika_shihoin.json"
       ]
     },
     "tikhiy_porog_seller": {
@@ -45807,7 +45865,7 @@
     },
     {
       "from": "inv_sumi",
-      "source": "s50.text.089",
+      "source": "s50.text.092",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45867,8 +45925,22 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "inv_sumi_old_scabbard",
+      "source": "s50.text.092",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
+    },
+    {
+      "from": "nahar_harness",
+      "source": "s50.text.092",
+      "status": "projected",
+      "to": "shiki",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4952
+  "source_turns_indexed": 4953
 }
