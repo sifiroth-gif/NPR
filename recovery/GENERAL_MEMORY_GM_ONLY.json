@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.061",
+  "cursor": "s50.text.063",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,13 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.061",
+          "seen": "s50.text.063",
           "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "s50.text.061"
+        "s50.text.063"
       ]
     },
     "captain_x": {
@@ -6923,7 +6923,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 22,
+      "mention_count": 23,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6931,13 +6931,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T17:45:00",
-          "excerpt": "оить всё расследование на одном только сходстве. Наруто потянулся к кружке, сделал несколько глотков. — А с Каваки я сегодня поговорил. Предложил ему прийти к нам в гости. Он спросил, кто будет дома. Я рассказал про Хинату, Боруто и Химавари. Пока не согласилс",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.044"
         },
         {
           "at": "0028-09-19T20:14:00",
@@ -6952,6 +6945,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.061"
+        },
+        {
+          "at": "0028-09-19T20:16:00",
+          "excerpt": "аньше она тоже спрашивала, только как-то по-другому. Помолчав, Боруто заговорил живее: — Ладно. Я завтра к Каваки зайду. Только не надо папе говорить, что я вам звонил. Я с ним сам поговорю. **Ход Шики.** Шики поставил под сомнение связь Момошики с преследоват",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.062"
         }
       ],
       "projections": [
@@ -29517,14 +29517,16 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.061",
+        "s50.text.063",
         "s50.text.054",
         "s50.text.055",
         "s50.text.056",
         "s50.text.057",
         "s50.text.058",
         "s50.text.059",
-        "s50.text.060"
+        "s50.text.060",
+        "s50.text.061",
+        "s50.text.062"
       ]
     },
     "place:a8f7a063313307ce": {
@@ -41583,7 +41585,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.061",
+          "seen": "s50.text.063",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45823,5 +45825,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4922
+  "source_turns_indexed": 4924
 }
