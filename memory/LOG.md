@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.086: Тика Сихоин (`npc/tika_shihoin`), вещь `inv_sumi`
 - s50.text.085: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.084: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.083: Тика Сихоин (`npc/tika_shihoin`)
@@ -48,4 +49,3 @@
 - s50.text.029: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s50.text.028: Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
 - s50.text.027: Итачи Учиха (`npc/itachi`), Наруто Узумаки (`npc/naruto`), Саске Учиха (`npc/sasuke`)
-- s50.text.026: Наруто Узумаки (`npc/naruto`), Итачи Учиха (`npc/itachi`), вещь `shiki_hiraishin_naruto_coin_s43`
