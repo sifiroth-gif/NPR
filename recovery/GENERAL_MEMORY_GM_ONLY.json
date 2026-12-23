@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.098",
+  "cursor": "s50.text.099",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5829,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 674,
+      "mention_count": 675,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:08:00",
-          "excerpt": "реда, 20 сентября 1305 года · 11:08** *Конохагакуре. Лесной ручей.* Саске принялся расчищать землю. Итачи снял с урны ткань, аккуратно сложил её и положил на колени. — Давай я, — ***сказал он брату, когда лопата упёрлась в корень.*** — Подержи лучше урну. Я сп",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.096"
         },
         {
           "at": "0028-09-20T11:15:00",
@@ -5858,15 +5851,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.098"
+        },
+        {
+          "at": "0028-09-20T11:32:00",
+          "excerpt": "хоронили останки друга, — ***мысленно объяснил Шики Нахару.*** — Того, который был в маленьком сосуде? Итачи вернулся с чистыми, ещё влажными руками. Сакура потянулась за чайником, но он успел взять его первым. — Занимайся обедом. Я сам разолью. — Тогда и Саск",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.099"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.098",
-          "state": "Дома у Саске, пошёл мыть руки после погребения."
+          "seen": "s50.text.099",
+          "state": "Дома у Саске, вымыл руки, разлил чай себе и остальным."
         },
         {
-          "state": "Дома у Саске, пошёл мыть руки после погребения."
+          "state": "Дома у Саске, вымыл руки, разлил чай себе и остальным."
         }
       ],
       "sources": [
@@ -5874,7 +5874,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.098"
+        "s50.text.099"
       ]
     },
     "itachi_puppet": {
@@ -12726,8 +12726,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.098",
-        "s50.text.094"
+        "s50.text.094",
+        "s50.text.098"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -17966,6 +17966,24 @@
       "projections": [],
       "sources": [
         "s06.text.028"
+      ]
+    },
+    "place:37aafff976ceda43": {
+      "aliases": [
+        "place:37aafff976ceda43",
+        "Конохагакуре, дом семьи Учиха, кухня",
+        "Конохагакуре",
+        "дом семьи Учиха"
+      ],
+      "facts": [],
+      "id": "place:37aafff976ceda43",
+      "kind": "place",
+      "label": "Конохагакуре, дом семьи Учиха, кухня",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.099"
       ]
     },
     "place:381934c904991f37": {
@@ -40749,17 +40767,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.098",
-          "state": "Дома, готовит обед, встретила Итачи, Саске и Шики."
+          "seen": "s50.text.099",
+          "state": "Готовит обед, Итачи взялся разлить чай."
         },
         {
-          "state": "Дома, готовит обед, встретила Итачи, Саске и Шики."
+          "state": "Готовит обед, Итачи взялся разлить чай."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s50.text.098"
+        "s50.text.099"
       ]
     },
     "sarada": {
@@ -40926,17 +40944,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.098",
-          "state": "Дома, убирает лопату после погребения."
+          "seen": "s50.text.099",
+          "state": "Вернулся к кухонному столу, сел рядом с Итачи."
         },
         {
-          "state": "Дома, убирает лопату после погребения."
+          "state": "Вернулся к кухонному столу, сел рядом с Итачи."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.098"
+        "s50.text.099"
       ]
     },
     "sayu": {
@@ -41736,7 +41754,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.098",
+          "seen": "s50.text.099",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45976,5 +45994,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4959
+  "source_turns_indexed": 4960
 }

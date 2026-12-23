@@ -251,6 +251,7 @@
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
 - Футигакурэ, улица возле госпиталя · `places/futigakure-ulitsa-vozle-gospitalya` · 3 ход(ов), s50–s50
 - Киригакурэ, кабинет Мидзукагэ · `places/kirigakure-kabinet-midzukage` · 3 ход(ов), s44–s44
+- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 3 ход(ов), s50–s50
 - Конохагакуре, Ичираку рамэн · `places/konokhagakure-ichiraku-ramen` · 3 ход(ов), s50–s50
 - Конохагакуре, лесной ручей · `places/konokhagakure-lesnoy-ruchey` · 3 ход(ов), s50–s50
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
@@ -298,7 +299,6 @@
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
-- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 2 ход(ов), s50–s50
 - Конохагакуре, двор приюта Ноно · `places/konokhagakure-dvor-priyuta-nono` · 2 ход(ов), s40–s40
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский читальный зал восточного госпиталя · `places/konokhagakure-meditsinskiy-chitalnyy-zal-vostochnogo-gospita` · 2 ход(ов), s01–s01
