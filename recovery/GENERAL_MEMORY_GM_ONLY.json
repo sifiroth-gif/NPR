@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.143",
+  "cursor": "s50.text.144",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.143",
-          "state": "Отдыхает после двух спаррингов и опытов, кисть устала, травм нет; записывает наблюдения."
-        },
-        {
-          "state": "Отдыхает после двух спаррингов и опытов, кисть устала, травм нет; записывает наблюдения."
+          "seen": "s50.text.144",
+          "state": "Покинул тренировочную площадку без травм; собирается навестить Каваки."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s50.text.143"
+        "s50.text.144"
       ]
     },
     "captain_x": {
@@ -6905,7 +6901,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 26,
+      "mention_count": 27,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6913,13 +6909,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-20T12:02:00",
-          "excerpt": "ших, подойдёт ли ему рубашка Саске. Боруто ждал ответа. Шики невольно улыбнулся: вчера вечером, когда они говорили о Каваки, голос мальчика звучал совсем иначе. **Ход Шики.** Сакура предложила Итачи переодеться из-за испачканной манжеты; Саске разрешил взять р",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.107"
         },
         {
           "at": "0028-09-20T12:03:00",
@@ -6934,6 +6923,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.122"
+        },
+        {
+          "at": "0028-09-20T12:59:00",
+          "excerpt": "о растущего организма: всего недавно Боруто обедал, а теперь, истратив силы, уже думал о еде. — Я ещё к Каваки сегодня собирался зайти. Надо узнать, как он там, — ***сказал мальчик, закидывая сумку на плечо.*** — А завтра я вам позвоню насчёт тренировки. Он сд",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.144"
         }
       ],
       "projections": [
@@ -19420,7 +19416,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.143",
+        "s50.text.144",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -41797,7 +41793,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.143",
+          "seen": "s50.text.144",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46066,5 +46062,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5004
+  "source_turns_indexed": 5005
 }
