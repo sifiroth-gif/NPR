@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.115",
+  "cursor": "s50.text.116",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.115",
-          "state": "Начал учебный спарринг с Шики, первая атака тайдзюцу в процессе."
+          "seen": "s50.text.116",
+          "state": "Учебный спарринг: первый удар промахнулся, начал второй."
         },
         {
-          "state": "Начал учебный спарринг с Шики, первая атака тайдзюцу в процессе."
+          "state": "Учебный спарринг: первый удар промахнулся, начал второй."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.115"
+        "s50.text.116"
       ]
     },
     "captain_x": {
@@ -5585,12 +5585,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s50.text.069"
+          "turn": "s50.text.116"
         }
       ],
       "sources": [
-        "s50.text.069",
-        "s50.text.115"
+        "s50.text.116"
       ]
     },
     "inv_strap": {
@@ -19421,12 +19420,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.115",
+        "s50.text.116",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
         "s50.text.113",
-        "s50.text.114"
+        "s50.text.114",
+        "s50.text.115"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -41780,7 +41780,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.115",
+          "seen": "s50.text.116",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45908,7 +45908,7 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s50.text.069",
+      "source": "s50.text.116",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46020,5 +46020,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4976
+  "source_turns_indexed": 4977
 }
