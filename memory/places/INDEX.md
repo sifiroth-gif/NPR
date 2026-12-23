@@ -63,6 +63,7 @@
 - Ад, внутренний периметр · `places/ad-vnutrenniy-perimetr` · 17 ход(ов), s32–s33
 - Футигакурэ, тренировочная площадка · `places/futigakure-trenirovochnaya-ploshchadka` · 17 ход(ов), s48–s50
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 17 ход(ов), s15–s41
+- Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 17 ход(ов), s16–s50
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
@@ -76,7 +77,6 @@
 - Страна Травы, северные предгорья у границы со Страной Водопадов · `places/strana-travy-severnye-predgorya-u-granitsy-so-stranoy-vodopa` · 16 ход(ов), s13–s13
 - Сунагакуре, гостевой корпус · `places/sunagakure-gostevoy-korpus` · 16 ход(ов), s12–s12
 - Конохагакуре, арена экзамена на чунина · `places/konokhagakure-arena-ekzamena-na-chunina` · 15 ход(ов), s42–s43
-- Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 15 ход(ов), s16–s50
 - Кусагакуре, Управление печатей · `places/kusagakure-upravlenie-pechatey` · 15 ход(ов), s03–s08
 - Полигон №44, Лес смерти · `places/poligon-n44-les-smerti` · 15 ход(ов), s01–s01
 - Страна Молнии, каменистое плато северного направления фронта · `places/strana-molnii-kamenistoe-plato-severnogo-napravleniya-fronta` · 15 ход(ов), s28–s28

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.124",
+  "cursor": "s50.text.126",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.124",
-          "state": "Сидит у сумки, почти высох после водяной тюрьмы; воротник и корни волос немного влажные."
+          "seen": "s50.text.126",
+          "state": "Стоит возле сумки, полностью сух; обсуждает опыт занятий с Хьюга перед вторым спаррингом."
         },
         {
-          "state": "Сидит у сумки, почти высох после водяной тюрьмы; воротник и корни волос немного влажные."
+          "state": "Стоит возле сумки, полностью сух; обсуждает опыт занятий с Хьюга перед вторым спаррингом."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.124"
+        "s50.text.126"
       ]
     },
     "captain_x": {
@@ -3112,11 +3112,11 @@
         {
           "holder": "shiki",
           "since": "s43.text.024",
-          "turn": "s50.text.069"
+          "turn": "s50.text.126"
         }
       ],
       "sources": [
-        "s50.text.069"
+        "s50.text.126"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5526,11 +5526,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.118"
+          "turn": "s50.text.126"
         }
       ],
       "sources": [
-        "s50.text.118"
+        "s50.text.126"
       ]
     },
     "inv_protector": {
@@ -5629,11 +5629,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.093"
+          "turn": "s50.text.126"
         }
       ],
       "sources": [
-        "s50.text.093"
+        "s50.text.126"
       ]
     },
     "inv_sumi_old_scabbard": {
@@ -19420,7 +19420,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.124",
+        "s50.text.126",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -19434,7 +19434,9 @@
         "s50.text.120",
         "s50.text.121",
         "s50.text.122",
-        "s50.text.123"
+        "s50.text.123",
+        "s50.text.124",
+        "s50.text.125"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -41788,7 +41790,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.124",
+          "seen": "s50.text.126",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45783,7 +45785,7 @@
     },
     {
       "from": "fuchikage_hat",
-      "source": "s50.text.069",
+      "source": "s50.text.126",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45951,7 +45953,7 @@
     },
     {
       "from": "inv_pouches",
-      "source": "s50.text.118",
+      "source": "s50.text.126",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45965,7 +45967,7 @@
     },
     {
       "from": "inv_sumi",
-      "source": "s50.text.093",
+      "source": "s50.text.126",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46028,5 +46030,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4985
+  "source_turns_indexed": 4987
 }
