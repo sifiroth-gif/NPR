@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.106",
+  "cursor": "s50.text.107",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,12 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.063",
-          "state": "Вернулся с едой, передал её отцу, согласился пойти домой и взять еду матери."
+          "seen": "s50.text.107",
+          "state": "На тренировочной площадке Конохи, звонит Шики."
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json"
+        "recovery/cast/boruto.json",
+        "s50.text.107"
       ]
     },
     "captain_x": {
@@ -5829,7 +5830,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 682,
+      "mention_count": 683,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5838,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:38:00",
-          "excerpt": "л перед братом тарелку и, прежде чем отойти, придвинул к себе маленькое блюдце с нарезанными помидорами. Итачи взглянул на него и улыбнулся. — Ты до сих пор их любишь? — А что с ними должно было случиться? — Ничего. Просто я не знал. Саске подцепил палочками л",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.104"
         },
         {
           "at": "0028-09-20T11:39:00",
@@ -5858,15 +5852,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.106"
+        },
+        {
+          "at": "0028-09-20T12:02:00",
+          "excerpt": "Дальше по игре **Среда, 20 сентября 1305 года · 12:02** *Конохагакуре. Дом семьи Учиха.* Итачи обнаружил на манжете пятно земли. Он попробовал стереть его большим пальцем, отчего пятно только побледнело и стало шире. — Дай сюда, — ***сказала Сакура, заметив ег",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.107"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.106",
-          "state": "Закончил обед у Саске, сидит рядом с Шики за чаем, остаётся до завтра."
+          "seen": "s50.text.107",
+          "state": "У Саске, в соседней комнате с Сакурой, подбирает чистую рубашку."
         },
         {
-          "state": "Закончил обед у Саске, сидит рядом с Шики за чаем, остаётся до завтра."
+          "state": "У Саске, в соседней комнате с Сакурой, подбирает чистую рубашку."
         }
       ],
       "sources": [
@@ -5874,7 +5875,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.106"
+        "s50.text.107"
       ]
     },
     "itachi_puppet": {
@@ -6905,7 +6906,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 23,
+      "mention_count": 24,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6913,13 +6914,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T20:14:00",
-          "excerpt": "а мгновение стали громче посторонние голоса, затем щёлкнул дверная защёлка. — Папа нам тут рассказал про Каваки. Хочет пригласить его к нам домой. Хима, конечно, уже обрадовалась. А я с ним ещё толком не знаком. В последних словах слышалась досада. Помолчав, Б",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.060"
         },
         {
           "at": "0028-09-19T20:15:00",
@@ -6934,6 +6928,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.062"
+        },
+        {
+          "at": "0028-09-20T12:02:00",
+          "excerpt": "ших, подойдёт ли ему рубашка Саске. Боруто ждал ответа. Шики невольно улыбнулся: вчера вечером, когда они говорили о Каваки, голос мальчика звучал совсем иначе. **Ход Шики.** Сакура предложила Итачи переодеться из-за испачканной манжеты; Саске разрешил взять р",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.107"
         }
       ],
       "projections": [
@@ -9784,8 +9785,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/masaru.json",
-        "s50.text.106"
+        "recovery/cast/masaru.json"
       ]
     },
     "masked1": {
@@ -12746,6 +12746,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.107",
         "s50.text.094",
         "s50.text.098"
       ]
@@ -18003,14 +18004,14 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.106",
         "s50.text.099",
         "s50.text.100",
         "s50.text.101",
         "s50.text.102",
         "s50.text.103",
         "s50.text.104",
-        "s50.text.105"
+        "s50.text.105",
+        "s50.text.106"
       ]
     },
     "place:381934c904991f37": {
@@ -40794,17 +40795,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.106",
-          "state": "Завершила обед, отложила рис для Сарады, принесла чайник."
+          "seen": "s50.text.107",
+          "state": "Дома, помогает Итачи найти чистую рубашку."
         },
         {
-          "state": "Завершила обед, отложила рис для Сарады, принесла чайник."
+          "state": "Дома, помогает Итачи найти чистую рубашку."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s50.text.106"
+        "s50.text.107"
       ]
     },
     "sarada": {
@@ -40971,7 +40972,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.106",
+          "seen": "s50.text.107",
           "state": "Закончил обед, моет посуду дома."
         },
         {
@@ -40980,8 +40981,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s50.text.106"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -41781,7 +41781,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.106",
+          "seen": "s50.text.107",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46021,5 +46021,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4967
+  "source_turns_indexed": 4968
 }
