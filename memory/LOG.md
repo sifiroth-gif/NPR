@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.124: Боруто Узумаки (`npc/boruto`)
 - s50.text.123: Боруто Узумаки (`npc/boruto`)
 - s50.text.122: Боруто Узумаки (`npc/boruto`)
 - s50.text.121: Боруто Узумаки (`npc/boruto`), бой
@@ -51,4 +52,3 @@
 - s50.text.069: вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_footwear`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_sumi`, вещь `fuchikage_hat`
 - s50.text.066: Кисамэ Хошигаки (`npc/kisame`), вещь `fuchikage_hat`
 - s50.text.065: Кисамэ Хошигаки (`npc/kisame`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_footwear`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_sumi`, вещь `fuchikage_hat`
-- s50.text.064: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
