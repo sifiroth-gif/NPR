@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.118: Боруто Узумаки (`npc/boruto`), вещь `inv_pouches`, бой
 - s50.text.117: Боруто Узумаки (`npc/boruto`), бой
 - s50.text.116: Боруто Узумаки (`npc/boruto`), вещь `inv_senkage_mantle`, бой
 - s50.text.115: Боруто Узумаки (`npc/boruto`), вещь `inv_senkage_mantle`, бой
@@ -51,4 +52,3 @@
 - s50.text.061: Боруто Узумаки (`npc/boruto`)
 - s50.text.060: Боруто Узумаки (`npc/boruto`)
 - s50.text.059: Мугами Карин (`npc/karin`)
-- s50.text.058: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)

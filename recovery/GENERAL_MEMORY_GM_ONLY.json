@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.117",
+  "cursor": "s50.text.118",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.117",
-          "state": "Учебный спарринг: перешёл к ниндзюцу, создал двух теневых клонов, готовит Ветер."
+          "seen": "s50.text.118",
+          "state": "Учебный спарринг: Ветер не достиг Шики, оба клона рассеялись, оригинал разворачивается."
         },
         {
-          "state": "Учебный спарринг: перешёл к ниндзюцу, создал двух теневых клонов, готовит Ветер."
+          "state": "Учебный спарринг: Ветер не достиг Шики, оба клона рассеялись, оригинал разворачивается."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.117"
+        "s50.text.118"
       ]
     },
     "captain_x": {
@@ -5526,11 +5526,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.051"
+          "turn": "s50.text.118"
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.118"
       ]
     },
     "inv_protector": {
@@ -19420,14 +19420,15 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.117",
+        "s50.text.118",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
         "s50.text.113",
         "s50.text.114",
         "s50.text.115",
-        "s50.text.116"
+        "s50.text.116",
+        "s50.text.117"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -41781,7 +41782,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.117",
+          "seen": "s50.text.118",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45944,7 +45945,7 @@
     },
     {
       "from": "inv_pouches",
-      "source": "s50.text.051",
+      "source": "s50.text.118",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46021,5 +46022,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4978
+  "source_turns_indexed": 4979
 }
