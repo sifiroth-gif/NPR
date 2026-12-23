@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.023: вещь `shiki_evening_suit_s50`
 - s51.text.022: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s51.text.011: вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `nahar_harness`, вещь `shiki_evening_suit_s50`
 - s51.text.006: поправки игрока: 1
@@ -44,4 +45,3 @@
 - s50.text.111: Боруто Узумаки (`npc/boruto`), Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.110: Боруто Узумаки (`npc/boruto`), Сакура Харуно (`npc/sakura`)
 - s50.text.109: Итачи Учиха (`npc/itachi`), masaru (`npc/masaru`), Боруто Узумаки (`npc/boruto`)
-- s50.text.108: Боруто Узумаки (`npc/boruto`), Саске Учиха (`npc/sasuke`)
