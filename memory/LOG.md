@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.074: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.073: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.070: вещь `inv_sumi`
 - s50.text.069: вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_footwear`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_sumi`, вещь `fuchikage_hat`
@@ -53,4 +54,3 @@
 - s50.text.017: Мугами Карин (`npc/karin`)
 - s50.text.016: Мугами Карин (`npc/karin`)
 - s50.text.015: Мугами Карин (`npc/karin`)
-- s50.text.014: Мугами Карин (`npc/karin`)
