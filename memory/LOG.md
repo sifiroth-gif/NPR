@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.076: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.075: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.074: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.073: Тика Сихоин (`npc/tika_shihoin`)
@@ -53,4 +54,3 @@
 - s50.text.019: Мугами Карин (`npc/karin`)
 - s50.text.018: Мугами Карин (`npc/karin`)
 - s50.text.017: Мугами Карин (`npc/karin`)
-- s50.text.016: Мугами Карин (`npc/karin`)
