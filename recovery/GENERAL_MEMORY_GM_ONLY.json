@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.135",
+  "cursor": "s50.text.136",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.135",
-          "state": "На площадке, основная пыль удалена, обсуждает цели спарринга."
+          "seen": "s50.text.136",
+          "state": "Держит маркированную монету, обсуждает время будущих тренировок."
         },
         {
-          "state": "На площадке, основная пыль удалена, обсуждает цели спарринга."
+          "state": "Держит маркированную монету, обсуждает время будущих тренировок."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.135"
+        "s50.text.136"
       ]
     },
     "captain_x": {
@@ -19420,7 +19420,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.135",
+        "s50.text.136",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -41797,7 +41797,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.135",
+          "seen": "s50.text.136",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41937,6 +41937,27 @@
       ],
       "sources": [
         "s48.text.091"
+      ]
+    },
+    "shiki_hiraishin_boruto_coin_s50": {
+      "aliases": [
+        "shiki hiraishin boruto coin s50",
+        "Монета с индивидуальной меткой Хирайшина Шики"
+      ],
+      "facts": [],
+      "id": "shiki_hiraishin_boruto_coin_s50",
+      "kind": "item",
+      "label": "Монета с индивидуальной меткой Хирайшина Шики",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "boruto",
+          "since": "s50.text.136"
+        }
+      ],
+      "sources": [
+        "s50.text.136"
       ]
     },
     "shiki_hiraishin_earth_mill_door": {
@@ -46034,8 +46055,15 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "shiki_hiraishin_boruto_coin_s50",
+      "source": "s50.text.136",
+      "status": "projected",
+      "to": "boruto",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4996
+  "source_turns_indexed": 4997
 }
