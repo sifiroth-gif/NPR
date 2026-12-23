@@ -53,4 +53,3 @@
 - s50.text.101: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.100: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.099: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
-- s50.text.098: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
