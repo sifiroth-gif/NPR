@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.097",
+  "cursor": "s50.text.098",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5829,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 673,
+      "mention_count": 674,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T10:43:00",
-          "excerpt": "Лесной ручей.* — Пойдём, — ***ответил Шики.*** На улицах было многолюдно, и братья шли не торопясь. Итачи нёс свёрток перед собой, Саске — небольшую садовую лопату. На перекрёстках им приходилось останавливаться, пропуская прохожих; однажды Саске свернул в сто",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.095"
         },
         {
           "at": "0028-09-20T11:08:00",
@@ -5858,15 +5851,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.097"
+        },
+        {
+          "at": "0028-09-20T11:31:00",
+          "excerpt": "иха.* Шики убрал коммуникатор в карман и догнал братьев. На обратном пути Саске нёс лопату на плече. Итачи шёл рядом с ним, держа в руке сложенную ткань, в которую утром была завёрнута урна. Выйдя из-под деревьев на солнечную улицу, он расстегнул воротник. Сас",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.098"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.097",
-          "state": "У тропы возле могилы Шисуи, ждёт Шики."
+          "seen": "s50.text.098",
+          "state": "Дома у Саске, пошёл мыть руки после погребения."
         },
         {
-          "state": "У тропы возле могилы Шисуи, ждёт Шики."
+          "state": "Дома у Саске, пошёл мыть руки после погребения."
         }
       ],
       "sources": [
@@ -5874,7 +5874,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.097"
+        "s50.text.098"
       ]
     },
     "itachi_puppet": {
@@ -12726,6 +12726,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.098",
         "s50.text.094"
       ]
     },
@@ -40748,12 +40749,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.064",
-          "state": "Попрощалась с Шики после выписки, осталась в госпитале."
+          "seen": "s50.text.098",
+          "state": "Дома, готовит обед, встретила Итачи, Саске и Шики."
+        },
+        {
+          "state": "Дома, готовит обед, встретила Итачи, Саске и Шики."
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json"
+        "recovery/cast/sakura.json",
+        "recovery/HOT.json",
+        "s50.text.098"
       ]
     },
     "sarada": {
@@ -40920,17 +40926,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.097",
-          "state": "У ручья, вымыл лопату и руку, собирается домой."
+          "seen": "s50.text.098",
+          "state": "Дома, убирает лопату после погребения."
         },
         {
-          "state": "У ручья, вымыл лопату и руку, собирается домой."
+          "state": "Дома, убирает лопату после погребения."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.097"
+        "s50.text.098"
       ]
     },
     "sayu": {
@@ -41730,7 +41736,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.097",
+          "seen": "s50.text.098",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44326,8 +44332,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "s50.text.097"
+        "recovery/cast/tobirama.json"
       ]
     },
     "torgovka": {
@@ -45971,5 +45976,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4958
+  "source_turns_indexed": 4959
 }
