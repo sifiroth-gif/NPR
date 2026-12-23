@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.006: поправки игрока: 1
 - s51.text.003: вещь `inv_protector`
 - s51.text.001: вещь `shiki_evening_suit_s50`, линия `civilian_resettlement_logistics`
 - s50.text.145: вещь `inv_pouches`, вещь `inv_sumi`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `shiki_evening_suit_s50`
@@ -58,4 +59,3 @@
 - s50.text.094: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
 - s50.text.093: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), вещь `inv_sumi`
 - s50.text.092: вещь `inv_sumi`, вещь `inv_sumi_old_scabbard`, вещь `nahar_harness`
-- s50.text.091: Тика Сихоин (`npc/tika_shihoin`)
