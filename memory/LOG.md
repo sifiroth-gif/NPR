@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.065: Кисамэ Хошигаки (`npc/kisame`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_footwear`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_sumi`, вещь `fuchikage_hat`
 - s50.text.064: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.063: Боруто Узумаки (`npc/boruto`)
 - s50.text.062: Боруто Узумаки (`npc/boruto`)
@@ -56,4 +57,3 @@
 - s50.text.008: Мугами Карин (`npc/karin`)
 - s50.text.007: Мугами Карин (`npc/karin`)
 - s50.text.006: Мугами Карин (`npc/karin`)
-- s50.text.005: Мугами Карин (`npc/karin`)

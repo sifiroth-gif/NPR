@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.064",
+  "cursor": "s50.text.065",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3154,7 +3154,8 @@
         }
       ],
       "sources": [
-        "s49.text.117"
+        "s49.text.117",
+        "s50.text.065"
       ]
     },
     "fuchikage_office_hiraishin": {
@@ -5428,7 +5429,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "inv_cases": {
@@ -5472,7 +5474,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "inv_communicator": {
@@ -5524,7 +5527,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "inv_inner_clothes": {
@@ -5546,7 +5550,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "inv_pouches": {
@@ -5590,7 +5595,8 @@
         }
       ],
       "sources": [
-        "s49.text.117"
+        "s49.text.117",
+        "s50.text.065"
       ]
     },
     "inv_senkage_mantle": {
@@ -5627,7 +5633,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "inv_strap": {
@@ -5671,7 +5678,8 @@
         }
       ],
       "sources": [
-        "s50.text.051"
+        "s50.text.051",
+        "s50.text.065"
       ]
     },
     "iron_north_watch_commander_s25": {
@@ -5851,7 +5859,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 666,
+      "mention_count": 667,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5859,13 +5867,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-19T19:19:00",
-          "excerpt": "она. Если тебе нужна, оставлю завтра дома, — ***сказала Сакура уже ближе к коммуникатору.*** — Слышал? — ***Итачи снова взял телефон.*** — Договоримся утром. Если у тебя дела затянутся, предупреди меня. **Ход Шики.** Шики сообщил Итачи о встрече Тобирамы с Дан",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.056"
         },
         {
           "at": "0028-09-19T19:20:00",
@@ -5880,6 +5881,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.064"
+        },
+        {
+          "at": "0028-09-20T08:53:00",
+          "excerpt": "с Сихоином. Помнишь, сколько времени мы потеряли, пока добирались до той женщины под завалом? А а ведь сила у нас с Итачи была. — ***Он поднял верёвку.*** — А этот человек знает реку лучше меня. Представляешь, какая неприятность для бывшего шиноби Тумана? Рыба",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.065"
         }
       ],
       "projections": [
@@ -5891,8 +5899,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s50.text.064"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -7722,7 +7729,7 @@
       "id": "kiri_port_guard_senior",
       "kind": "npc",
       "label": "Шиноби Тумана",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0006-09-19T11:09:00",
@@ -7730,13 +7737,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.076"
-        },
-        {
-          "at": "0028-04-17T11:02:00",
-          "excerpt": "зле двери. — Хорошо устроились, — *он с усмешкой посмотрел на Тёдзюро*. — Мне, значит, предстоит снова стать шиноби Тумана, а ему вы даже отдельное удостоверение придумали. — Ходзуки-сан, — *Тёдзюро совершенно серьёзно поправил очки*, — если вы предпочитаете н",
-          "source": "archive/session-042-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s42.text.030"
         },
         {
           "at": "0028-09-16T14:18:00",
@@ -7751,6 +7751,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.027"
+        },
+        {
+          "at": "0028-09-20T08:53:00",
+          "excerpt": "ла. — ***Он поднял верёвку.*** — А этот человек знает реку лучше меня. Представляешь, какая неприятность для бывшего шиноби Тумана? Рыбак смущённо усмехнулся. — Да какая там неприятность… — Большая! — ***Кисамэ рассмеялся и поднялся со ступени.*** — В общем, х",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.065"
         }
       ],
       "projections": [
@@ -8037,12 +8044,13 @@
       ],
       "projections": [
         {
-          "seen": "s49.text.102",
-          "state": "Помог вынести носилки на дорогу к повозке, у транспортной группы."
+          "seen": "s50.text.065",
+          "state": "У резиденции, готовит практическое занятие по спасению людей на воде совместно с местным патрулём."
         }
       ],
       "sources": [
-        "recovery/cast/kisame.json"
+        "recovery/cast/kisame.json",
+        "s50.text.065"
       ]
     },
     "konan": {
@@ -12580,6 +12588,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.065",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -37933,7 +37942,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.064",
         "s46.text.020",
         "s46.text.021",
         "s47.text.030",
@@ -37954,7 +37962,8 @@
         "s48.text.006",
         "s48.text.007",
         "s48.text.008",
-        "s50.text.049"
+        "s50.text.049",
+        "s50.text.064"
       ]
     },
     "place:fc31185ea0cf46a7": {
@@ -39899,7 +39908,7 @@
       "id": "rybak",
       "kind": "npc",
       "label": "Рыбак",
-      "mention_count": 16,
+      "mention_count": 17,
       "mentions": [
         {
           "at": "0010-05-17T21:27:00",
@@ -39907,13 +39916,6 @@
           "source": "archive/session-018-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s18.text.146"
-        },
-        {
-          "at": "0028-09-19T07:04:00",
-          "excerpt": "еникам; затем его заглушил шум воды под деревянными сходнями. У причала начиналась утренняя торговля. Рыбак, сидя на перевёрнутом ящике, потрошил рыбу, а его жена раскладывала товар на прилавке, покрытом мокрой мешковиной. По улице разносился запах свежей выпе",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.084"
         },
         {
           "at": "0028-09-19T07:17:00",
@@ -39928,6 +39930,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.113"
+        },
+        {
+          "at": "0028-09-20T08:53:00",
+          "excerpt": "тупенях резиденции сидел Кисамэ. На коленях у Хошигаки лежала бухта мокрой верёвки. Рядом стоял знакомый рыбак из местного патруля, одетый в выцветшую короткую куртку, с закатанными выше локтей рукавами. — Нет, Хошигаки-сан, вот здесь перехватить надо. Давайте",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.065"
         }
       ],
       "projections": [
@@ -40614,8 +40623,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json",
-        "s50.text.064"
+        "recovery/cast/sakura.json"
       ]
     },
     "sarada": {
@@ -40787,8 +40795,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s50.text.064"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -41588,7 +41595,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.064",
+          "seen": "s50.text.065",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45828,5 +45835,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4925
+  "source_turns_indexed": 4926
 }
