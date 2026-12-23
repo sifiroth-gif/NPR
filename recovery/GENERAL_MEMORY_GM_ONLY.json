@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.092",
+  "cursor": "s50.text.094",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5667,11 +5667,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.092"
+          "turn": "s50.text.093"
         }
       ],
       "sources": [
-        "s50.text.092"
+        "s50.text.093"
       ]
     },
     "inv_sumi_old_scabbard": {
@@ -5872,7 +5872,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 668,
+      "mention_count": 670,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5882,37 +5882,42 @@
           "turn": "s09.text.023"
         },
         {
-          "at": "0028-09-20T08:40:00",
-          "excerpt": "Влага, выступившая за ночь на тяжёлой ткани, подсыхала на солнце. На коммуникатор пришло сообщение от Итачи. «Саске получил разрешение. Похороним Шисуи у ручья, в одиннадцать. Сакура оставила твою монету дома. Позвоню перед выходом». До встречи Тобирамы с Данз",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.064"
-        },
-        {
-          "at": "0028-09-20T08:53:00",
-          "excerpt": "с Сихоином. Помнишь, сколько времени мы потеряли, пока добирались до той женщины под завалом? А а ведь сила у нас с Итачи была. — ***Он поднял верёвку.*** — А этот человек знает реку лучше меня. Представляешь, какая неприятность для бывшего шиноби Тумана? Рыба",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.065"
-        },
-        {
           "at": "0028-09-20T09:27:00",
           "excerpt": "мотрел на меч. Он вспомнил, как Самэхада шевелилась под бинтами, как Кисамэ обращался к ней посреди разговора с Итачи, не испытывая ни малейшей неловкости. Но ведь Самэхада была живой уже тогда, когда Шики впервые её увидел. А Суми когда-то был всего лишь выко",
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.070"
+        },
+        {
+          "at": "0028-09-20T10:28:00",
+          "excerpt": "#по коммуникатору# Итачи я могу прийти сейчас **Среда, 20 сентября 1305 года · 10:28** *Футигакурэ. Торговая улица.* Шики достал коммуникатор. При движении правой руки мантия скользнула по рукояти",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.093"
+        },
+        {
+          "at": "0028-09-20T10:28:00",
+          "excerpt": "ним — край стола, на котором лежала знакомая монета. — Как быстро! — ***поражённо выдохнул Нахар.*** Итачи стоял у стола в тёмной одежде. Он как раз заворачивал урну с прахом Шисуи в кусок ткани; Саске, придерживая свободный конец, помогал ему завязать узел. —",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.094"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.064",
-          "state": "У Саске; разрешение на погребение Шисуи у ручья получено, время 11:00."
+          "seen": "s50.text.094",
+          "state": "Дома у Саске, держит урну Шисуи в ткани, собирается к ручью."
+        },
+        {
+          "state": "Дома у Саске, держит урну Шисуи в ткани, собирается к ручью."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json"
+        "recovery/cast/itachi.json",
+        "recovery/HOT.json",
+        "s50.text.094"
       ]
     },
     "itachi_puppet": {
@@ -12747,6 +12752,24 @@
       "projections": [],
       "sources": [
         "s03.text.066"
+      ]
+    },
+    "place:05209032ac7436de": {
+      "aliases": [
+        "place:05209032ac7436de",
+        "Конохагакуре, дом семьи Учиха",
+        "Конохагакуре",
+        "дом семьи Учиха"
+      ],
+      "facts": [],
+      "id": "place:05209032ac7436de",
+      "kind": "place",
+      "label": "Конохагакуре, дом семьи Учиха",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.094"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -23060,6 +23083,24 @@
       "projections": [],
       "sources": [
         "s01.text.126"
+      ]
+    },
+    "place:66c27947a79cd2dd": {
+      "aliases": [
+        "place:66c27947a79cd2dd",
+        "Футигакурэ, торговая улица",
+        "Футигакурэ",
+        "торговая улица"
+      ],
+      "facts": [],
+      "id": "place:66c27947a79cd2dd",
+      "kind": "place",
+      "label": "Футигакурэ, торговая улица",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.093"
       ]
     },
     "place:66db932531b57997": {
@@ -40883,12 +40924,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.064",
-          "state": "С Итачи в Конохе, намерены посетить прежнее место тренировок."
+          "seen": "s50.text.094",
+          "state": "Дома, пошёл в прихожую за обувью перед погребением Шисуи."
+        },
+        {
+          "state": "Дома, пошёл в прихожую за обувью перед погребением Шисуи."
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json"
+        "recovery/cast/sasuke.json",
+        "recovery/HOT.json",
+        "s50.text.094"
       ]
     },
     "sayu": {
@@ -41688,7 +41734,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.092",
+          "seen": "s50.text.094",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45865,7 +45911,7 @@
     },
     {
       "from": "inv_sumi",
-      "source": "s50.text.092",
+      "source": "s50.text.093",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -45942,5 +45988,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4953
+  "source_turns_indexed": 4955
 }
