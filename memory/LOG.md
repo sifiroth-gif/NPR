@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.102: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.101: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.100: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.099: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
@@ -50,4 +51,3 @@
 - s50.text.045: Наруто Узумаки (`npc/naruto`)
 - s50.text.044: Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), вещь `ramen_shiki_s50_037`
 - s50.text.043: Наруто Узумаки (`npc/naruto`), вещь `ramen_naruto_s50_037`
-- s50.text.042: Наруто Узумаки (`npc/naruto`)
