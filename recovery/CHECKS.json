@@ -1,18 +1,7 @@
 {
  "schema": "npr-checks/1",
- "cursor": "s50.text.094",
+ "cursor": "s50.text.095",
  "fold_errors": [],
- "checks": [
-  {
-   "turn": "s50.text.092",
-   "kind": "things",
-   "text": "inv_sumi_old_scabbard: новый предмет без why — откуда он взялся"
-  },
-  {
-   "turn": "s50.text.092",
-   "kind": "things",
-   "text": "nahar_harness: новый предмет без why — откуда он взялся"
-  }
- ],
+ "checks": [],
  "rule": "Сцена уже показана игроку. Расхождение исправляется следующим ходом (d.things, d.cast, amend), а не молчаливым переписыванием сыгранного."
 }
