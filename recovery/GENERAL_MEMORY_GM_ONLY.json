@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.121",
+  "cursor": "s50.text.122",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.121",
-          "state": "После спарринга, осмысляет первую ошибку, на исходной позиции, руки опущены."
+          "seen": "s50.text.122",
+          "state": "Обсуждает с Шики ошибки спарринга, осознал недостаточность своих сведений о боевых возможностях учителя."
         },
         {
-          "state": "После спарринга, осмысляет первую ошибку, на исходной позиции, руки опущены."
+          "state": "Обсуждает с Шики ошибки спарринга, осознал недостаточность своих сведений о боевых возможностях учителя."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.121"
+        "s50.text.122"
       ]
     },
     "captain_x": {
@@ -6905,7 +6905,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6913,13 +6913,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T20:16:00",
-          "excerpt": "аньше она тоже спрашивала, только как-то по-другому. Помолчав, Боруто заговорил живее: — Ладно. Я завтра к Каваки зайду. Только не надо папе говорить, что я вам звонил. Я с ним сам поговорю. **Ход Шики.** Шики поставил под сомнение связь Момошики с преследоват",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.062"
         },
         {
           "at": "0028-09-20T12:02:00",
@@ -6934,6 +6927,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.108"
+        },
+        {
+          "at": "0028-09-20T12:42:00",
+          "excerpt": "учились. Он говорил, что вы его учили быстро двигаться, а он вас — мечу. И ещё вы врач. Я видел, как вы с Каваки разговаривали в больнице. На последней фразе Боруто запнулся. Шики заметил, что мальчик смотрит уже не на его лицо, а на руки. — А вот как вы сража",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.122"
         }
       ],
       "projections": [
@@ -19420,7 +19420,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.121",
+        "s50.text.122",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -19431,7 +19431,8 @@
         "s50.text.117",
         "s50.text.118",
         "s50.text.119",
-        "s50.text.120"
+        "s50.text.120",
+        "s50.text.121"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -41785,7 +41786,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.121",
+          "seen": "s50.text.122",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46025,5 +46026,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4982
+  "source_turns_indexed": 4983
 }
