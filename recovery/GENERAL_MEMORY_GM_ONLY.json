@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.099",
+  "cursor": "s50.text.100",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5829,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 675,
+      "mention_count": 676,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:15:00",
-          "excerpt": "Дальше по игре **Среда, 20 сентября 1305 года · 11:15** *Конохагакуре. Лесной ручей.* Итачи поднялся, и Саске, уже взявший лопату, вдруг положил её обратно. — Погоди. Мы же не оставим так? Он спустился к воде и выбрал среди камней один, плоский, светло-серый. ",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.097"
         },
         {
           "at": "0028-09-20T11:31:00",
@@ -5858,15 +5851,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.099"
+        },
+        {
+          "at": "0028-09-20T11:33:00",
+          "excerpt": "ку повалил пар, и она, отвернув лицо, перемешала содержимое деревянной ложкой. — Саске, достань тарелки. Итачи поднялся вместе с братом. — Где они у вас? — В верхнем шкафу. Большие слева. Шики отпил чаю. Ему было немного странно наблюдать, как Итачи осваиваетс",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.100"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.099",
-          "state": "Дома у Саске, вымыл руки, разлил чай себе и остальным."
+          "seen": "s50.text.100",
+          "state": "Помогает брату накрывать стол."
         },
         {
-          "state": "Дома у Саске, вымыл руки, разлил чай себе и остальным."
+          "state": "Помогает брату накрывать стол."
         }
       ],
       "sources": [
@@ -5874,7 +5874,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.099"
+        "s50.text.100"
       ]
     },
     "itachi_puppet": {
@@ -17983,6 +17983,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.100",
         "s50.text.099"
       ]
     },
@@ -40767,17 +40768,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.099",
-          "state": "Готовит обед, Итачи взялся разлить чай."
+          "seen": "s50.text.100",
+          "state": "Готовит обед, попросила Саске достать тарелки."
         },
         {
-          "state": "Готовит обед, Итачи взялся разлить чай."
+          "state": "Готовит обед, попросила Саске достать тарелки."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
         "recovery/HOT.json",
-        "s50.text.099"
+        "s50.text.100"
       ]
     },
     "sarada": {
@@ -40944,17 +40945,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.099",
-          "state": "Вернулся к кухонному столу, сел рядом с Итачи."
+          "seen": "s50.text.100",
+          "state": "Накрывает стол, спросил Шики о прежнем мече."
         },
         {
-          "state": "Вернулся к кухонному столу, сел рядом с Итачи."
+          "state": "Накрывает стол, спросил Шики о прежнем мече."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.099"
+        "s50.text.100"
       ]
     },
     "sayu": {
@@ -41754,7 +41755,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.099",
+          "seen": "s50.text.100",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45994,5 +45995,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4960
+  "source_turns_indexed": 4961
 }
