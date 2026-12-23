@@ -113,6 +113,7 @@
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
 - Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 10 ход(ов), s22–s22
+- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 9 ход(ов), s50–s50
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19
@@ -125,7 +126,6 @@
 - Футигакурэ, берег реки за дальним причалом · `places/futigakure-bereg-reki-za-dalnim-prichalom` · 8 ход(ов), s46–s46
 - Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 8 ход(ов), s43–s44
 - Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 8 ход(ов), s48–s48
-- Конохагакуре, дом семьи Учиха · `places/konokhagakure-dom-semi-uchikha` · 8 ход(ов), s50–s50
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
