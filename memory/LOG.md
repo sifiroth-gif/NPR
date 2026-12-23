@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s50.text.133: Боруто Узумаки (`npc/boruto`)
 - s50.text.132: Боруто Узумаки (`npc/boruto`)
 - s50.text.131: Боруто Узумаки (`npc/boruto`), бой
 - s50.text.130: Боруто Узумаки (`npc/boruto`)
@@ -55,4 +56,3 @@
 - s50.text.076: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.075: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.074: Тика Сихоин (`npc/tika_shihoin`)
-- s50.text.073: Тика Сихоин (`npc/tika_shihoin`)
