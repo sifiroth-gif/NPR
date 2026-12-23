@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.095",
+  "cursor": "s50.text.096",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1769,27 +1769,6 @@
       ],
       "sources": [
         "recovery/cast/danzo.json"
-      ]
-    },
-    "danzo_photo_letter_s49": {
-      "aliases": [
-        "danzo photo letter s49",
-        "Конверт с фотографией Футигакурэ для Данзо"
-      ],
-      "facts": [],
-      "id": "danzo_photo_letter_s49",
-      "kind": "item",
-      "label": "Конверт с фотографией Футигакурэ для Данзо",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "Канцелярия Футигакурэ",
-          "since": "s49.text.096"
-        }
-      ],
-      "sources": [
-        "s49.text.096"
       ]
     },
     "dark_young_guide_s23": {
@@ -5872,7 +5851,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 671,
+      "mention_count": 672,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5880,13 +5859,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T10:28:00",
-          "excerpt": "#по коммуникатору# Итачи я могу прийти сейчас **Среда, 20 сентября 1305 года · 10:28** *Футигакурэ. Торговая улица.* Шики достал коммуникатор. При движении правой руки мантия скользнула по рукояти",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.093"
         },
         {
           "at": "0028-09-20T10:28:00",
@@ -5901,15 +5873,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.095"
+        },
+        {
+          "at": "0028-09-20T11:08:00",
+          "excerpt": "реда, 20 сентября 1305 года · 11:08** *Конохагакуре. Лесной ручей.* Саске принялся расчищать землю. Итачи снял с урны ткань, аккуратно сложил её и положил на колени. — Давай я, — ***сказал он брату, когда лопата упёрлась в корень.*** — Подержи лучше урну. Я сп",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.096"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.095",
-          "state": "У ручья, на коленях рядом с урной Шисуи, до погребения."
+          "seen": "s50.text.096",
+          "state": "У могилы Шисуи у ручья после погребения."
         },
         {
-          "state": "У ручья, на коленях рядом с урной Шисуи, до погребения."
+          "state": "У могилы Шисуи у ручья после погребения."
         }
       ],
       "sources": [
@@ -5917,7 +5896,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.095"
+        "s50.text.096"
       ]
     },
     "itachi_puppet": {
@@ -29011,6 +28990,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s50.text.096",
         "s50.text.095"
       ]
     },
@@ -40943,17 +40923,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.095",
-          "state": "У ручья рядом с братом, принёс лопату и предложил возвышенный участок."
+          "seen": "s50.text.096",
+          "state": "У могилы Шисуи рядом с Итачи."
         },
         {
-          "state": "У ручья рядом с братом, принёс лопату и предложил возвышенный участок."
+          "state": "У могилы Шисуи рядом с Итачи."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.095"
+        "s50.text.096"
       ]
     },
     "sayu": {
@@ -41753,7 +41733,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.095",
+          "seen": "s50.text.096",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44148,11 +44128,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Данзо под наблюдением, медицинское заключение и обоснование реконструкции руки, личное ходатайство у Накамуры; разрешения на руку нет. Фото Футигакурэ отправлено утренней почтой. Глаз Шисуи передан Конохе, Шизунэ приняла его без исследований, Наруто согласился на уничтожение; 19.09 в 16:56 кремация выполнена при Итачи, Саске и Ш"
+          "state": "Данзо под наблюдением; заключение и ходатайство о реконструкции руки у Накамуры, разрешения пока нет. Фото Футигакурэ отправлено. Глаз Шисуи уничтожен без исследования 19.09, урна погребена братьями Учиха у ручья 20.09 в присутствии Шики (s50.text.096). Визит Тобирамы к Данзо назначен на 20.09 10:00, результат пока не сообщён Ши"
         }
       ],
       "sources": [
-        "s50.text.032"
+        "s50.text.096"
       ]
     },
     "tika": {
@@ -45971,13 +45951,6 @@
       "type": "held_by"
     },
     {
-      "from": "danzo_photo_letter_s49",
-      "source": "s49.text.096",
-      "status": "projected",
-      "to": "Канцелярия Футигакурэ",
-      "type": "held_by"
-    },
-    {
       "from": "ramen_naruto_s50_037",
       "source": "s50.text.043",
       "status": "projected",
@@ -46007,5 +45980,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4956
+  "source_turns_indexed": 4957
 }
