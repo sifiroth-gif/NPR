@@ -53,4 +53,3 @@
 - s50.text.020: Мугами Карин (`npc/karin`), бой
 - s50.text.019: Мугами Карин (`npc/karin`)
 - s50.text.018: Мугами Карин (`npc/karin`)
-- s50.text.017: Мугами Карин (`npc/karin`)
