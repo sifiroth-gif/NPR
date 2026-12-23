@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.107",
+  "cursor": "s50.text.108",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,13 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.107",
-          "state": "На тренировочной площадке Конохи, звонит Шики."
+          "seen": "s50.text.108",
+          "state": "На тренировочной площадке Конохи, собирается идти к дому Саске, связь с Шики открыта."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "s50.text.107"
+        "s50.text.108"
       ]
     },
     "captain_x": {
@@ -5863,7 +5863,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.107",
+          "seen": "s50.text.108",
           "state": "У Саске, в соседней комнате с Сакурой, подбирает чистую рубашку."
         },
         {
@@ -5874,8 +5874,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s50.text.107"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -6906,7 +6905,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 24,
+      "mention_count": 25,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6914,13 +6913,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-19T20:15:00",
-          "excerpt": "— ***возмутился Боруто.*** — Я сам ему тогда обед носил! Он шумно выдохнул в микрофон. — Помните, как Каваки сказал, что за ним придут? Он тогда ещё про контейнер говорил. До этого он на всех огрызался, а тут совсем по-другому говорил. Он ведь действительно бо",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.061"
         },
         {
           "at": "0028-09-19T20:16:00",
@@ -6935,6 +6927,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.107"
+        },
+        {
+          "at": "0028-09-20T12:03:00",
+          "excerpt": "Шики различил звук затягиваемой молнии. Шики невольно улыбнулся: вчера вечером Боруто едва удавалось говорить о Каваки без раздражения, а теперь он даже не мог спокойно стоять на месте. **Ход Шики.** Шики сообщил Боруто, что находится у Саске. Боруто знает дор",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.108"
         }
       ],
       "projections": [
@@ -12746,9 +12745,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.107",
+        "s50.text.108",
         "s50.text.094",
-        "s50.text.098"
+        "s50.text.098",
+        "s50.text.107"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -40795,7 +40795,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.107",
+          "seen": "s50.text.108",
           "state": "Дома, помогает Итачи найти чистую рубашку."
         },
         {
@@ -40804,8 +40804,7 @@
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json",
-        "s50.text.107"
+        "recovery/HOT.json"
       ]
     },
     "sarada": {
@@ -40972,7 +40971,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.107",
+          "seen": "s50.text.108",
           "state": "Закончил обед, моет посуду дома."
         },
         {
@@ -40981,7 +40980,8 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.108"
       ]
     },
     "sayu": {
@@ -41781,7 +41781,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.107",
+          "seen": "s50.text.108",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46021,5 +46021,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4968
+  "source_turns_indexed": 4969
 }
