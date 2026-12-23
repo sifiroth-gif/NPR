@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.108",
+  "cursor": "s50.text.109",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,13 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.108",
-          "state": "На тренировочной площадке Конохи, собирается идти к дому Саске, связь с Шики открыта."
+          "seen": "s50.text.109",
+          "state": "Пришёл к дому Учиха, выпил воды, хочет показать Шики успех тренировки во дворе."
+        },
+        {
+          "state": "Пришёл к дому Учиха, выпил воды, хочет показать Шики успех тренировки во дворе."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "s50.text.108"
+        "recovery/HOT.json",
+        "s50.text.109"
       ]
     },
     "captain_x": {
@@ -5830,7 +5834,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 683,
+      "mention_count": 684,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5838,13 +5842,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T11:39:00",
-          "excerpt": "семьи Учиха.* — Хорошо. Я разберусь, только скажи, где документы по переселенцам, — ***ответил Шики Итачи.*** Итачи привычным движением свёл кончики палочек и положил их поперёк тарелки. — В моём кабинете, в верхнем ящике стола. Папка с надписью «Страна Земли»",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.105"
         },
         {
           "at": "0028-09-20T11:54:00",
@@ -5859,22 +5856,30 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.107"
+        },
+        {
+          "at": "0028-09-20T12:13:00",
+          "excerpt": "Оставьте документы на столе. Я буду после 14:00». Пока он убирал коммуникатор, из соседней комнаты вышел Итачи в чистой рубашке Саске. Рукава оказались немного длиннее, и он на ходу подворачивал манжеты. — Тебе идёт, — ***заметила Сакура, оглядев его.*** Итачи",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.109"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.108",
-          "state": "У Саске, в соседней комнате с Сакурой, подбирает чистую рубашку."
+          "seen": "s50.text.109",
+          "state": "Дома у Саске, переоделся в чистую рубашку брата."
         },
         {
-          "state": "У Саске, в соседней комнате с Сакурой, подбирает чистую рубашку."
+          "state": "Дома у Саске, переоделся в чистую рубашку брата."
         }
       ],
       "sources": [
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.109"
       ]
     },
     "itachi_puppet": {
@@ -9780,11 +9785,12 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s50.text.106"
+          "seen": "s50.text.109"
         }
       ],
       "sources": [
-        "recovery/cast/masaru.json"
+        "recovery/cast/masaru.json",
+        "s50.text.109"
       ]
     },
     "masked1": {
@@ -12745,10 +12751,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.108",
+        "s50.text.109",
         "s50.text.094",
         "s50.text.098",
-        "s50.text.107"
+        "s50.text.107",
+        "s50.text.108"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -40795,7 +40802,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.108",
+          "seen": "s50.text.109",
           "state": "Дома, помогает Итачи найти чистую рубашку."
         },
         {
@@ -40971,7 +40978,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.108",
+          "seen": "s50.text.109",
           "state": "Закончил обед, моет посуду дома."
         },
         {
@@ -40980,8 +40987,7 @@
       ],
       "sources": [
         "recovery/cast/sasuke.json",
-        "recovery/HOT.json",
-        "s50.text.108"
+        "recovery/HOT.json"
       ]
     },
     "sayu": {
@@ -41781,7 +41787,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.108",
+          "seen": "s50.text.109",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46021,5 +46027,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4969
+  "source_turns_indexed": 4970
 }
