@@ -1,29 +1,29 @@
 {
   "current_focus": [
     "shiki",
-    "place:4648d6d296d318c5",
+    "place:04ad579f89ddcfcf",
+    "fuchi_foreman_ivata",
     "alliance_intel_mimics_s25",
     "bleach_guest_id",
     "bleach_legal_folder",
     "fuchi_aoki_medical_receipt",
     "fuchi_earth_hostages_receipt_1305_09_13",
     "fuchi_izumiya_receipt",
-    "fuchikage_haori",
-    "fuchikage_hat"
+    "fuchikage_haori"
   ],
-  "cursor": "s50.text.145",
+  "cursor": "s51.text.001",
   "focus_byte_limit": 6600,
-  "focus_bytes": 3464,
-  "index_entities": 1761,
-  "index_source_records": 5006,
-  "indexed_cursor": "s50.text.145",
+  "focus_bytes": 3822,
+  "index_entities": 1762,
+  "index_source_records": 5007,
+  "indexed_cursor": "s51.text.001",
   "kinds": {
     "clock": 1,
     "entity": 2,
     "item": 65,
     "npc": 433,
     "place": 1259,
-    "thread": 1
+    "thread": 2
   },
   "missing_critical": [],
   "notes": [
@@ -485,14 +485,20 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:civilian_resettlement_logistics",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:danzo_visit",
       "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

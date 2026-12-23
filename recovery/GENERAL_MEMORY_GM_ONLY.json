@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.145",
+  "cursor": "s51.text.001",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2874,7 +2874,7 @@
       "id": "fuchi_foreman_ivata",
       "kind": "npc",
       "label": "Ивата",
-      "mention_count": 4,
+      "mention_count": 5,
       "mentions": [
         {
           "at": "0028-09-17T11:29:00",
@@ -2882,13 +2882,6 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.033"
-        },
-        {
-          "at": "0028-09-17T11:42:00",
-          "excerpt": "ншетом под локтем — тыкал в чертёж концом графитного карандаша. На пальцах у него остались серые следы. Ивата стоял напротив, широкий, в закатанном кафтане, и слушал, сложив руки на груди; на рукавах его всё ещё держалась утренняя глина. — Вот магистраль, — **",
-          "source": "archive/session-048-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s48.text.034"
         },
         {
           "at": "0028-09-17T12:06:00",
@@ -2903,6 +2896,13 @@
           "source": "archive/session-049-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s49.text.108"
+        },
+        {
+          "at": "0028-09-20T14:26:00",
+          "excerpt": "за столом секретаря. Между ними лежала развёрнутая жилищная ведомость. — Нет, Масару-сан, — ***говорил Ивата, водя по листу толстым пальцем.*** — Если у него трое детей, то зачем ему комната над лавкой? Туда кровати не влезут. Вот сюда его пиши, на нижний этаж",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.001"
         }
       ],
       "projections": [
@@ -5829,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 686,
+      "mention_count": 687,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5837,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T12:13:00",
-          "excerpt": "Оставьте документы на столе. Я буду после 14:00». Пока он убирал коммуникатор, из соседней комнаты вышел Итачи в чистой рубашке Саске. Рукава оказались немного длиннее, и он на ходу подворачивал манжеты. — Тебе идёт, — ***заметила Сакура, оглядев его.*** Итачи",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.109"
         },
         {
           "at": "0028-09-20T12:31:00",
@@ -5858,6 +5851,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.137"
+        },
+        {
+          "at": "0028-09-20T14:26:00",
+          "excerpt": "во в обычном порядке; Ивата отвечал за готовность жилья, Масару — за окончательные ответы семей и пассажирские списки. Итачи получит копии по возвращении. Шики проводил взглядом уходивших людей. Впервые за неделю дело перестало выглядеть как обещание, данное в",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.001"
         }
       ],
       "projections": [
@@ -12597,6 +12597,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s51.text.001",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -12619,8 +12620,7 @@
         "s50.text.073",
         "s50.text.074",
         "s50.text.075",
-        "s50.text.076",
-        "s50.text.082"
+        "s50.text.076"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -41789,7 +41789,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.145",
+          "seen": "s51.text.001",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41881,11 +41881,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s50.text.145"
+          "since": "s50.text.145",
+          "turn": "s51.text.001"
         }
       ],
       "sources": [
-        "s50.text.145"
+        "s51.text.001"
       ]
     },
     "shiki_fuchi_hiraishin_network": {
@@ -44213,6 +44214,27 @@
         "recovery/cast/tetsu.json"
       ]
     },
+    "thread:civilian_resettlement_logistics": {
+      "aliases": [
+        "thread:civilian resettlement logistics",
+        "civilian resettlement logistics",
+        "civilian_resettlement_logistics"
+      ],
+      "facts": [],
+      "id": "thread:civilian_resettlement_logistics",
+      "kind": "thread",
+      "label": "civilian resettlement logistics",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "state": "Предложения 11 семьям/34 людям согласованы Масару и Иватой и переданы канцелярии. Предварительные перевозки 23 и 25 сентября; вторая после приёмки верхнего этажа, обе после добровольного окончательного согласия семей. Ивата отвечает за жильё, Масару за ответы и списки, казначейство за обычные расходы. Итачи получит копии по возв"
+        }
+      ],
+      "sources": [
+        "s51.text.001"
+      ]
+    },
     "thread:danzo_visit": {
       "aliases": [
         "thread:danzo visit",
@@ -46072,12 +46094,12 @@
     },
     {
       "from": "shiki_evening_suit_s50",
-      "source": "s50.text.145",
+      "source": "s51.text.001",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5006
+  "source_turns_indexed": 5007
 }
