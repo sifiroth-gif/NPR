@@ -1,20 +1,20 @@
-# Сессия 49 закрыта
+# Сессия 50 закрыта
 
-- Сыграно ходов: 117, внеигровых: 0; последний — s49.text.117.
-- Дословный архив: `archive/session-049.md`; передача: `campaigns/shiki/continuity/SESSION_049_TO_050_HANDOFF.json`.
+- Сыграно ходов: 145, внеигровых: 0; последний — s50.text.145.
+- Дословный архив: `archive/session-050.md`; передача: `campaigns/shiki/continuity/SESSION_050_TO_051_HANDOFF.json`.
 - Выгрузки чата: нет.
-- Разгружено из оперативной памяти: {'things': 1, 'npc_plan_details': 1, 'npc_plans': 1, 'obligations_inactive': 2}; HOT 136537 байт.
-- Следующий ход: s50.text.001.
+- Разгружено из оперативной памяти: {'things': 1, 'npc_plan_details': 1, 'npc_plans': 2, 'obligations_inactive': 2}; HOT 137206 байт.
+- Следующий ход: s51.text.001.
 
 ## Память до → после (байт)
 
-- HOT.json: 137053 → 136537.
-- GM_ONLY.json: 1609273 → 1607512.
-- GM_BRIEF.json: 40628 → 40830.
-- NEXT.json: 32366 → 32361.
+- HOT.json: 137280 → 137206.
+- GM_ONLY.json: 1621386 → 1618861.
+- GM_BRIEF.json: 37306 → 37508.
+- NEXT.json: 32792 → 32798.
 
 ## Межсессионная консолидация
 
-- Отчёт: `archive/session-049-intelligence.GM_ONLY.json`.
+- Отчёт: `archive/session-050-intelligence.GM_ONLY.json`.
 - Подтверждённых источниками записей: 205; неразрешённых: 1; точных групп: 0.
-- Замечаний к рассмотрению автором: 34.
+- Замечаний к рассмотрению автором: 43.

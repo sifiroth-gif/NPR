@@ -39060,28 +39060,6 @@
         "recovery/cast/rain_drain_worker_s16.json"
       ]
     },
-    "ramen_naruto_s50_037": {
-      "aliases": [
-        "ramen naruto s50 037",
-        "Рамэн мисо с дополнительной свининой"
-      ],
-      "facts": [],
-      "id": "ramen_naruto_s50_037",
-      "kind": "item",
-      "label": "Рамэн мисо с дополнительной свининой",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "naruto",
-          "since": "s50.text.037",
-          "turn": "s50.text.043"
-        }
-      ],
-      "sources": [
-        "s50.text.043"
-      ]
-    },
     "ramen_shiki_s50_037": {
       "aliases": [
         "ramen shiki s50 037",
@@ -46062,13 +46040,6 @@
       "source": "s49.text.004",
       "status": "projected",
       "to": "shiki",
-      "type": "held_by"
-    },
-    {
-      "from": "ramen_naruto_s50_037",
-      "source": "s50.text.043",
-      "status": "projected",
-      "to": "naruto",
       "type": "held_by"
     },
     {
