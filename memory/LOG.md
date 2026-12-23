@@ -54,4 +54,3 @@
 - s50.text.100: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.099: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)
 - s50.text.098: Сакура Харуно (`npc/sakura`), Саске Учиха (`npc/sasuke`), Итачи Учиха (`npc/itachi`)
-- s50.text.097: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), линия `danzo_visit`
