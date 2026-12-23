@@ -184,6 +184,7 @@
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
 - Киригакуре, тренировочный комплекс мечников · `places/kirigakure-trenirovochnyy-kompleks-mechnikov` · 5 ход(ов), s42–s42
 - Конохагакуре, торговая улица · `places/konokhagakure-torgovaya-ulitsa` · 5 ход(ов), s01–s19
+- Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 5 ход(ов), s16–s50
 - Конохагакуре, закрытый тренировочный полигон · `places/konokhagakure-zakrytyy-trenirovochnyy-poligon` · 5 ход(ов), s15–s15
 - Кусагакуре, личный кабинет Кирисавы Сэйны · `places/kusagakure-lichnyy-kabinet-kirisavy-seyny` · 5 ход(ов), s05–s05
 - Кусагакуре, подземное хранилище УВБ · `places/kusagakure-podzemnoe-khranilishche-uvb` · 5 ход(ов), s08–s08
@@ -216,7 +217,6 @@
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
-- Конохагакуре, тренировочная площадка · `places/konokhagakure-trenirovochnaya-ploshchadka` · 4 ход(ов), s16–s50
 - Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19
 - Конохагакурэ, улицы восстановленного жилого квартала · `places/konokhagakure-ulitsy-vosstanovlennogo-zhilogo-kvartala` · 4 ход(ов), s29–s29
 - Кусагакуре, северный проезд УВБ у повозки · `places/kusagakure-severnyy-proezd-uvb-u-povozki` · 4 ход(ов), s05–s05
