@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.120",
+  "cursor": "s50.text.121",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.120",
-          "state": "Освобождён из водяной тюрьмы, без травм; сохнет в тёплом воздушном потоке, обсуждает ошибки спарринга."
+          "seen": "s50.text.121",
+          "state": "После спарринга, осмысляет первую ошибку, на исходной позиции, руки опущены."
         },
         {
-          "state": "Освобождён из водяной тюрьмы, без травм; сохнет в тёплом воздушном потоке, обсуждает ошибки спарринга."
+          "state": "После спарринга, осмысляет первую ошибку, на исходной позиции, руки опущены."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.120"
+        "s50.text.121"
       ]
     },
     "captain_x": {
@@ -9538,7 +9538,7 @@
       "id": "market_senbon_s37_062",
       "kind": "item",
       "label": "Сенбоны",
-      "mention_count": 50,
+      "mention_count": 51,
       "mentions": [
         {
           "at": "0001-07-01T17:27:00",
@@ -9546,13 +9546,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.027"
-        },
-        {
-          "at": "0028-04-08T17:43:00",
-          "excerpt": "| Куплено | Количество | Цена, рё | |---|---:|---:| | Кунаи | 12 | 14 000 | | Сюрикены | 40 | 12 000 | | Сенбоны | 60 | 6 000 | | Катушки проволоки | 3 | 18 000 | | Дымовые шашки | 12 | 6 000 | | Взрывные печати | 8 | 16 000 | | Чистые листы для фуиндзюцу | 20",
-          "source": "archive/session-037-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s37.text.062"
         },
         {
           "at": "0028-04-21T16:30:26",
@@ -9567,6 +9560,13 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.099"
+        },
+        {
+          "at": "0028-09-20T12:41:00",
+          "excerpt": "ук, Шики вновь стоял перед ним. Мальчик заморгал. — Я двигался просто телом, — ***сказал Шики, убирая сенбоны.*** — Но ты ошибся в самом начале. Как думаешь, в чём? Боруто несколько секунд смотрел на его сандалии. Затем перевёл взгляд на следы, оставшиеся возл",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.121"
         }
       ],
       "projections": [
@@ -19420,7 +19420,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.120",
+        "s50.text.121",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -19430,7 +19430,8 @@
         "s50.text.116",
         "s50.text.117",
         "s50.text.118",
-        "s50.text.119"
+        "s50.text.119",
+        "s50.text.120"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -41784,7 +41785,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.120",
+          "seen": "s50.text.121",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46024,5 +46025,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4981
+  "source_turns_indexed": 4982
 }
