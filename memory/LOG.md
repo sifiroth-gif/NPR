@@ -56,4 +56,3 @@
 - s50.text.011: Мугами Карин (`npc/karin`)
 - s50.text.010: Мугами Карин (`npc/karin`)
 - s50.text.008: Мугами Карин (`npc/karin`)
-- s50.text.007: Мугами Карин (`npc/karin`)
