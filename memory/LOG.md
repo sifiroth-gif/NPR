@@ -56,6 +56,3 @@
 - s50.text.097: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Тобирама Сенджу (`npc/tobirama`), линия `danzo_visit`
 - s50.text.096: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), линия `danzo_visit`
 - s50.text.095: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
-- s50.text.094: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`)
-- s50.text.093: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), вещь `inv_sumi`
-- s50.text.092: вещь `inv_sumi`, вещь `inv_sumi_old_scabbard`, вещь `nahar_harness`

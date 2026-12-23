@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.006",
+  "cursor": "s51.text.009",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1021,22 +1021,6 @@
       ],
       "sources": [
         "recovery/cast/boruto.json"
-      ]
-    },
-    "canon:s51.text.006:0": {
-      "aliases": [
-        "canon:s51.text.006:0",
-        "Арата подарил Рику модель корабля, но не изготовил её (прямая поправка Шики s51.text.006; утверждение Рику об авторстве Араты в s51.text.005 ошибочно)."
-      ],
-      "facts": [],
-      "id": "canon:s51.text.006:0",
-      "kind": "canon",
-      "label": "Арата подарил Рику модель корабля, но не изготовил её (прямая поправка Шики s51.text.006; утверждение Рику об авторстве Араты в s51.text.005 ошибочно).",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [],
-      "sources": [
-        "s51.text.006"
       ]
     },
     "captain_x": {
@@ -10995,7 +10979,7 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s51.text.006",
+          "seen": "s51.text.009",
           "state": "Дома, в своей комнате за расчётами.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
@@ -34699,9 +34683,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.006",
+        "s51.text.009",
         "s51.text.004",
-        "s51.text.005"
+        "s51.text.005",
+        "s51.text.006",
+        "s51.text.007",
+        "s51.text.008"
       ]
     },
     "place:da6bfdd9d01e2b29": {
@@ -41852,7 +41839,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.006",
+          "seen": "s51.text.009",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46164,5 +46151,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5012
+  "source_turns_indexed": 5015
 }
