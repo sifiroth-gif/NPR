@@ -46,5 +46,3 @@
 - s50.text.108: Боруто Узумаки (`npc/boruto`), Саске Учиха (`npc/sasuke`)
 - s50.text.107: Итачи Учиха (`npc/itachi`), Сакура Харуно (`npc/sakura`), Боруто Узумаки (`npc/boruto`)
 - s50.text.106: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`), masaru (`npc/masaru`)
-- s50.text.105: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), masaru (`npc/masaru`)
-- s50.text.104: Итачи Учиха (`npc/itachi`), Саске Учиха (`npc/sasuke`), Сакура Харуно (`npc/sakura`)

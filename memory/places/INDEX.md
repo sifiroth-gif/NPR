@@ -127,6 +127,7 @@
 - Футигакурэ, берег реки за дальним причалом · `places/futigakure-bereg-reki-za-dalnim-prichalom` · 8 ход(ов), s46–s46
 - Футигакурэ, кабинет Футикагэ · `places/futigakure-kabinet-futikage` · 8 ход(ов), s43–s44
 - Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 8 ход(ов), s48–s48
+- Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 8 ход(ов), s51–s51
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
@@ -157,7 +158,6 @@
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
-- Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 6 ход(ов), s51–s51
 - Футигакурэ, тренировочная площадка у реки · `places/futigakure-trenirovochnaya-ploshchadka-u-reki` · 6 ход(ов), s49–s49
 - Конохагакуре, кабинет Шестого Хокагэ · `places/konokhagakure-kabinet-shestogo-khokage` · 6 ход(ов), s29–s29
 - Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 6 ход(ов), s41–s41
