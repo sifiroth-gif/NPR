@@ -60,4 +60,3 @@
 - s50.text.092: вещь `inv_sumi`, вещь `inv_sumi_old_scabbard`, вещь `nahar_harness`
 - s50.text.091: Тика Сихоин (`npc/tika_shihoin`)
 - s50.text.090: Тика Сихоин (`npc/tika_shihoin`)
-- s50.text.089: Тика Сихоин (`npc/tika_shihoin`), вещь `inv_sumi`

@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.003",
+  "cursor": "s51.text.004",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -10979,14 +10979,21 @@
         {
           "fears": "Не установлены.",
           "role": "Младший сын",
-          "seen": "s50.text.058",
+          "seen": "s51.text.004",
           "state": "Дома, в своей комнате за расчётами.",
           "voice": "Молчаливее сестры, наблюдательный.",
+          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
+        },
+        {
+          "fears": "Не установлены.",
+          "role": "Младший сын",
+          "state": "Дома, в своей комнате за расчётами.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json"
+        "recovery/cast/mugami_riku.json",
+        "recovery/HOT.json"
       ]
     },
     "mugami_yui": {
@@ -34660,6 +34667,25 @@
         "s29.text.043"
       ]
     },
+    "place:da3b715c1c833a5e": {
+      "aliases": [
+        "place:da3b715c1c833a5e",
+        "Футигакурэ, дом семьи Мугами, двор у крыльца",
+        "Футигакурэ",
+        "дом семьи Мугами",
+        "двор у крыльца"
+      ],
+      "facts": [],
+      "id": "place:da3b715c1c833a5e",
+      "kind": "place",
+      "label": "Футигакурэ, дом семьи Мугами, двор у крыльца",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s51.text.004"
+      ]
+    },
     "place:da6bfdd9d01e2b29": {
       "aliases": [
         "place:da6bfdd9d01e2b29",
@@ -41808,7 +41834,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.003",
+          "seen": "s51.text.004",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46120,5 +46146,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5009
+  "source_turns_indexed": 5010
 }
