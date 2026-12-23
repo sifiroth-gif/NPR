@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.010",
+  "cursor": "s51.text.011",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5381,11 +5381,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.069"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.069"
+        "s51.text.011"
       ]
     },
     "inv_cases": {
@@ -5425,11 +5425,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.145"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.145"
+        "s51.text.011"
       ]
     },
     "inv_communicator": {
@@ -5477,11 +5477,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.069"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.069"
+        "s51.text.011"
       ]
     },
     "inv_inner_clothes": {
@@ -5499,11 +5499,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.145"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.145"
+        "s51.text.011"
       ]
     },
     "inv_pouches": {
@@ -5521,11 +5521,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.145"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.145"
+        "s51.text.011"
       ]
     },
     "inv_protector": {
@@ -5624,11 +5624,11 @@
         {
           "holder": "shiki",
           "since": "s19.text.046",
-          "turn": "s50.text.145"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.145"
+        "s51.text.011"
       ]
     },
     "inv_sumi_old_scabbard": {
@@ -6730,15 +6730,23 @@
           "body": "На обоих предплечьях восстановлена нормальная кожа, старые рубцы от укусов устранены s24.112; иных изменений тела не установлено.",
           "fears": "Принуждение и ценность исключительно как источник исцеления; утрата близких, беспомощность, отвержение; не сводить любое раздражение к травме.",
           "role": "Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся клинике во время отсутствия мужа.",
-          "seen": "s50.text.059",
+          "seen": "s51.text.011",
           "stance": "Любовь и доверие к Шики совместимы с автономией, собственным мнением и принятием помощи; может спокойно соглашаться. Привязанность к Саске исторична, не автоматическая ревность и не текущий любовный треугольник без нового события.",
           "state": "Вернулась домой после прогулки с Шики, переодевается.",
           "voice": "Живая конкретная речь, быстрые реакции, иногда колкость и самоирония; с друзьями разговорнее, с пациентами собраннее, с Сэйной уважительнее, с Шики свободнее. Нежность естественна, не обязательна; ругань и спор только по реальному поводу. Не повторять «любимый",
           "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
+        },
+        {
+          "fears": "Принуждение и ценность исключительно как источник исцеления; утрата близких, беспомощность, отвержение; не сводить любое раздражение к травме.",
+          "role": "Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся клинике во время отсутствия мужа.",
+          "stance": "Любовь и доверие к Шики совместимы с автономией, собственным мнением и принятием помощи; может спокойно соглашаться. Привязанность к Саске исторична, не автоматическая ревность и не текущий любовный треугольник без нового события.",
+          "state": "Вернулась домой после прогулки с Шики, переодевается.",
+          "wants": "Сегодня побыть с мужем и детьми. Позже наедине хочет узнать, что с ним случилось. Ей есть что показать ему и как коллеге."
         }
       ],
       "sources": [
-        "recovery/cast/karin.json"
+        "recovery/cast/karin.json",
+        "recovery/HOT.json"
       ]
     },
     "kase": {
@@ -10983,17 +10991,10 @@
           "state": "Дома, в своей комнате за расчётами.",
           "voice": "Молчаливее сестры, наблюдательный.",
           "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
-        },
-        {
-          "fears": "Не установлены.",
-          "role": "Младший сын",
-          "state": "Дома, в своей комнате за расчётами.",
-          "wants": "Хочет собрать деревянную модель с отцом и узнать, будет ли она плавать. Подошёл с этим сам."
         }
       ],
       "sources": [
-        "recovery/cast/mugami_riku.json",
-        "recovery/HOT.json"
+        "recovery/cast/mugami_riku.json"
       ]
     },
     "mugami_yui": {
@@ -11150,11 +11151,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s50.text.092"
+          "since": "s50.text.092",
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s50.text.092"
+        "s51.text.011"
       ]
     },
     "nakamura_fire_prison": {
@@ -28898,6 +28900,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s51.text.011",
         "s44.text.007",
         "s48.text.090"
       ]
@@ -34683,13 +34686,13 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.010",
         "s51.text.004",
         "s51.text.005",
         "s51.text.006",
         "s51.text.007",
         "s51.text.008",
-        "s51.text.009"
+        "s51.text.009",
+        "s51.text.010"
       ]
     },
     "place:da6bfdd9d01e2b29": {
@@ -41840,7 +41843,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.010",
+          "seen": "s51.text.011",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -41921,23 +41924,23 @@
     "shiki_evening_suit_s50": {
       "aliases": [
         "shiki evening suit s50",
-        "Вечерний тёмно-синий костюм, светлая рубашка и чёрные туфли"
+        "Вечерний графитовый костюм восточного покроя с чёрными туфлями"
       ],
       "facts": [],
       "id": "shiki_evening_suit_s50",
       "kind": "item",
-      "label": "Вечерний тёмно-синий костюм, светлая рубашка и чёрные туфли",
+      "label": "Вечерний графитовый костюм восточного покроя с чёрными туфлями",
       "mention_count": 0,
       "mentions": [],
       "projections": [
         {
           "holder": "shiki",
           "since": "s50.text.145",
-          "turn": "s51.text.001"
+          "turn": "s51.text.011"
         }
       ],
       "sources": [
-        "s51.text.001"
+        "s51.text.011"
       ]
     },
     "shiki_fuchi_hiraishin_network": {
@@ -46019,14 +46022,14 @@
     },
     {
       "from": "inv_inner_clothes",
-      "source": "s50.text.145",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     },
     {
       "from": "inv_coat",
-      "source": "s50.text.145",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46040,7 +46043,7 @@
     },
     {
       "from": "inv_footwear",
-      "source": "s50.text.069",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46054,7 +46057,7 @@
     },
     {
       "from": "inv_belts",
-      "source": "s50.text.069",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46068,7 +46071,7 @@
     },
     {
       "from": "inv_pouches",
-      "source": "s50.text.145",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46082,7 +46085,7 @@
     },
     {
       "from": "inv_sumi",
-      "source": "s50.text.145",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46131,7 +46134,7 @@
     },
     {
       "from": "nahar_harness",
-      "source": "s50.text.092",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46145,12 +46148,12 @@
     },
     {
       "from": "shiki_evening_suit_s50",
-      "source": "s51.text.001",
+      "source": "s51.text.011",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5016
+  "source_turns_indexed": 5017
 }
