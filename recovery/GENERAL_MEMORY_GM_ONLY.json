@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.111",
+  "cursor": "s50.text.112",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.111",
-          "state": "На тренировочной площадке с Шики, готовит самостоятельную демонстрацию Ветра."
+          "seen": "s50.text.112",
+          "state": "На тренировочной площадке с Шики, показал упражнение управления слабым потоком Ветра."
         },
         {
-          "state": "На тренировочной площадке с Шики, готовит самостоятельную демонстрацию Ветра."
+          "state": "На тренировочной площадке с Шики, показал упражнение управления слабым потоком Ветра."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.111"
+        "s50.text.112"
       ]
     },
     "captain_x": {
@@ -5874,8 +5874,7 @@
       "sources": [
         "s20.text.049",
         "s20.text.044",
-        "recovery/cast/itachi.json",
-        "s50.text.111"
+        "recovery/cast/itachi.json"
       ]
     },
     "itachi_puppet": {
@@ -19421,8 +19420,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.111",
-        "s16.text.018"
+        "s50.text.112",
+        "s16.text.018",
+        "s50.text.111"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -40804,8 +40804,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sakura.json",
-        "s50.text.111"
+        "recovery/cast/sakura.json"
       ]
     },
     "sarada": {
@@ -40977,8 +40976,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/sasuke.json",
-        "s50.text.111"
+        "recovery/cast/sasuke.json"
       ]
     },
     "sayu": {
@@ -41778,7 +41776,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.111",
+          "seen": "s50.text.112",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46018,5 +46016,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4972
+  "source_turns_indexed": 4973
 }
