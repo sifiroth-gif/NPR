@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.090",
+  "cursor": "s50.text.091",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -22671,7 +22671,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.090",
+        "s50.text.091",
         "s48.text.091",
         "s48.text.092",
         "s48.text.093",
@@ -22686,7 +22686,8 @@
         "s50.text.086",
         "s50.text.087",
         "s50.text.088",
-        "s50.text.089"
+        "s50.text.089",
+        "s50.text.090"
       ]
     },
     "place:63870fb6be4cae32": {
@@ -39086,7 +39087,7 @@
       "id": "recipient6",
       "kind": "entity",
       "label": "Реципиент № 6",
-      "mention_count": 66,
+      "mention_count": 67,
       "mentions": [
         {
           "at": "0001-07-28T18:22:00",
@@ -39094,13 +39095,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.011"
-        },
-        {
-          "at": "0028-09-13T18:00:15",
-          "excerpt": "ики подтвердили, что требования платы за безопасность продолжают поступать. Но самого Стекольщика после шестого сентября достоверно никто не видел. Шиноби Ивы, услышав прозвище, подошёл к столу. — Северные выработки? У нас есть план этих шахт. Ещё до закрытия ",
-          "source": "archive/session-044-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s44.text.057"
         },
         {
           "at": "0028-09-16T18:08:00",
@@ -39115,6 +39109,13 @@
           "source": "archive/session-047-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s47.text.018"
+        },
+        {
+          "at": "0028-09-20T09:59:00",
+          "excerpt": "ика! Утром. У меня время есть только часов в пять-шесть утра. Сихоин обернулся у выхода. — В половине шестого! Здесь же, — ***крикнул он в ответ.*** — Принесу тебе ещё и учебную кусаригаму. Будет с чем сравнивать. Он махнул рукой и скрылся за оградой. — Мы зав",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.091"
         }
       ],
       "projections": [],
@@ -41627,7 +41628,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.090",
+          "seen": "s50.text.091",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44094,16 +44095,16 @@
         {
           "fears": "Утрата свободы действий; попадание под чужой контроль.",
           "role": "Основатель II отряда. Вместе с Кумои добровольно прибыл в родной мир Шики в человеческом теле.",
-          "seen": "s50.text.090",
+          "seen": "s50.text.091",
           "stance": "Дружеская прямота, сохраняет самостоятельность.",
-          "state": "Ушёл с тренировочной площадки в сторону резиденции.",
+          "state": "Ушёл с площадки к резиденции.",
           "voice": "Короткие прямые фразы, хищная ирония; говорит, сохраняя боевую позицию.",
           "wants": "Самому выбирать, где жить и как применять свои знания и телесную подготовку. Добровольно отправился с Шики после прощания с Сой Фон."
         }
       ],
       "sources": [
         "recovery/cast/tika_shihoin.json",
-        "s50.text.090"
+        "s50.text.091"
       ]
     },
     "tikhiy_porog_seller": {
@@ -45869,5 +45870,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4951
+  "source_turns_indexed": 4952
 }
