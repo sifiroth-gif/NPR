@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.096",
+  "cursor": "s50.text.097",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -2757,28 +2757,6 @@
       ],
       "sources": [
         "recovery/cast/fire_west_border_senior.json"
-      ]
-    },
-    "found_green_boat_s49": {
-      "aliases": [
-        "found green boat s49",
-        "Найденная зелёная лодка"
-      ],
-      "facts": [],
-      "id": "found_green_boat_s49",
-      "kind": "item",
-      "label": "Найденная зелёная лодка",
-      "mention_count": 0,
-      "mentions": [],
-      "projections": [
-        {
-          "holder": "unknown",
-          "since": "s49.text.086",
-          "turn": "s49.text.097"
-        }
-      ],
-      "sources": [
-        "s49.text.097"
       ]
     },
     "front_unknown": {
@@ -5851,7 +5829,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 672,
+      "mention_count": 673,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5859,13 +5837,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-20T10:28:00",
-          "excerpt": "ним — край стола, на котором лежала знакомая монета. — Как быстро! — ***поражённо выдохнул Нахар.*** Итачи стоял у стола в тёмной одежде. Он как раз заворачивал урну с прахом Шисуи в кусок ткани; Саске, придерживая свободный конец, помогал ему завязать узел. —",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.094"
         },
         {
           "at": "0028-09-20T10:43:00",
@@ -5880,15 +5851,22 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.096"
+        },
+        {
+          "at": "0028-09-20T11:15:00",
+          "excerpt": "Дальше по игре **Среда, 20 сентября 1305 года · 11:15** *Конохагакуре. Лесной ручей.* Итачи поднялся, и Саске, уже взявший лопату, вдруг положил её обратно. — Погоди. Мы же не оставим так? Он спустился к воде и выбрал среди камней один, плоский, светло-серый. ",
+          "source": "archive/session-050-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s50.text.097"
         }
       ],
       "projections": [
         {
-          "seen": "s50.text.096",
-          "state": "У могилы Шисуи у ручья после погребения."
+          "seen": "s50.text.097",
+          "state": "У тропы возле могилы Шисуи, ждёт Шики."
         },
         {
-          "state": "У могилы Шисуи у ручья после погребения."
+          "state": "У тропы возле могилы Шисуи, ждёт Шики."
         }
       ],
       "sources": [
@@ -5896,7 +5874,7 @@
         "s20.text.044",
         "recovery/cast/itachi.json",
         "recovery/HOT.json",
-        "s50.text.096"
+        "s50.text.097"
       ]
     },
     "itachi_puppet": {
@@ -28888,6 +28866,25 @@
         "s24.text.051"
       ]
     },
+    "place:9fc1943323b989bb": {
+      "aliases": [
+        "place:9fc1943323b989bb",
+        "Конохагакуре, лесной ручей, тропа у места погребения Шисуи",
+        "Конохагакуре",
+        "лесной ручей",
+        "тропа у места погребения Шисуи"
+      ],
+      "facts": [],
+      "id": "place:9fc1943323b989bb",
+      "kind": "place",
+      "label": "Конохагакуре, лесной ручей, тропа у места погребения Шисуи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s50.text.097"
+      ]
+    },
     "place:9ffc64ff69edb6a9": {
       "aliases": [
         "place:9ffc64ff69edb6a9",
@@ -28990,8 +28987,8 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.096",
-        "s50.text.095"
+        "s50.text.095",
+        "s50.text.096"
       ]
     },
     "place:a1c767308cc92196": {
@@ -40923,17 +40920,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.096",
-          "state": "У могилы Шисуи рядом с Итачи."
+          "seen": "s50.text.097",
+          "state": "У ручья, вымыл лопату и руку, собирается домой."
         },
         {
-          "state": "У могилы Шисуи рядом с Итачи."
+          "state": "У ручья, вымыл лопату и руку, собирается домой."
         }
       ],
       "sources": [
         "recovery/cast/sasuke.json",
         "recovery/HOT.json",
-        "s50.text.096"
+        "s50.text.097"
       ]
     },
     "sayu": {
@@ -41733,7 +41730,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.096",
+          "seen": "s50.text.097",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44128,11 +44125,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "Данзо под наблюдением; заключение и ходатайство о реконструкции руки у Накамуры, разрешения пока нет. Фото Футигакурэ отправлено. Глаз Шисуи уничтожен без исследования 19.09, урна погребена братьями Учиха у ручья 20.09 в присутствии Шики (s50.text.096). Визит Тобирамы к Данзо назначен на 20.09 10:00, результат пока не сообщён Ши"
+          "state": "Данзо под наблюдением; заключение и ходатайство о реконструкции руки у Накамуры, разрешения пока нет. Фото Футигакурэ отправлено. Глаз Шисуи уничтожен без исследования 19.09, урна погребена братьями Учиха у ручья 20.09 в присутствии Шики (s50.text.096); могила отмечена камнем. Встреча Тобирамы с Данзо 20.09 в 10:00 сорвалась (ав"
         }
       ],
       "sources": [
-        "s50.text.096"
+        "s50.text.097"
       ]
     },
     "tika": {
@@ -44322,14 +44319,15 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.054",
-          "state": "Вышел из кабинета Шики с собственной папкой и двумя документами по его компетенции.",
+          "seen": "s50.text.097",
+          "state": "Встреча с Данзо не состоялась, выясняет обстоятельства.",
           "voice": "Сдержанный, прямой.",
           "wants": "Установить обстоятельства возвращения и угрозы."
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json"
+        "recovery/cast/tobirama.json",
+        "s50.text.097"
       ]
     },
     "torgovka": {
@@ -45944,13 +45942,6 @@
       "type": "held_by"
     },
     {
-      "from": "found_green_boat_s49",
-      "source": "s49.text.097",
-      "status": "projected",
-      "to": "unknown",
-      "type": "held_by"
-    },
-    {
       "from": "ramen_naruto_s50_037",
       "source": "s50.text.043",
       "status": "projected",
@@ -45980,5 +45971,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4957
+  "source_turns_indexed": 4958
 }

@@ -252,6 +252,7 @@
 - Футигакурэ, улица возле госпиталя · `places/futigakure-ulitsa-vozle-gospitalya` · 3 ход(ов), s50–s50
 - Киригакурэ, кабинет Мидзукагэ · `places/kirigakure-kabinet-midzukage` · 3 ход(ов), s44–s44
 - Конохагакуре, Ичираку рамэн · `places/konokhagakure-ichiraku-ramen` · 3 ход(ов), s50–s50
+- Конохагакуре, лесной ручей · `places/konokhagakure-lesnoy-ruchey` · 3 ход(ов), s50–s50
 - Конохагакуре, Медицинское крыло · `places/konokhagakure-meditsinskoe-krylo` · 3 ход(ов), s02–s02
 - Конохагакуре, Открытый тренировочный полигон у западного склона · `places/konokhagakure-otkrytyy-trenirovochnyy-poligon-u-zapadnogo-sk` · 3 ход(ов), s01–s02
 - Конохагакуре, приют Ноно · `places/konokhagakure-priyut-nono` · 3 ход(ов), s40–s40
@@ -299,7 +300,6 @@
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
 - Конохагакуре, двор приюта Ноно · `places/konokhagakure-dvor-priyuta-nono` · 2 ход(ов), s40–s40
 - Конохагакуре, Гостиница «Белая цапля» · `places/konokhagakure-gostinitsa-belaya-tsaplya` · 2 ход(ов), s01–s01
-- Конохагакуре, лесной ручей · `places/konokhagakure-lesnoy-ruchey` · 2 ход(ов), s50–s50
 - Конохагакуре, Медицинский читальный зал восточного госпиталя · `places/konokhagakure-meditsinskiy-chitalnyy-zal-vostochnogo-gospita` · 2 ход(ов), s01–s01
 - Конохагакуре, Медицинский учебный кабинет восточного госпиталя · `places/konokhagakure-meditsinskiy-uchebnyy-kabinet-vostochnogo-gosp` · 2 ход(ов), s01–s01
 - Конохагакуре, Полигон №44 · `places/konokhagakure-poligon-n44` · 2 ход(ов), s01–s01
