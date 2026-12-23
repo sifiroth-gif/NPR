@@ -10,7 +10,6 @@
 - count: 1
 
 ## Изменения по ходам
-- s48.text.009: was: where: home:полка у входа; now: where: worn; state: Надето утром по ранее заявленному плану выхода на работу.
 - s48.text.010: was: where: worn; now: where: office:край стола; state: Снята и лежит на краю стола кабинета согласно s48.text.009.; why: Сверка с дословной сценой s48.text.009; не новое снятие.
 - s48.text.011: was: holder: shiki; where: office:край стола; now: holder: shiki; where: worn
 - s48.text.012: was: where: worn; now: where: held; state: Снята, Шики держит её в руке.; why: Прямая заявка игрока.
@@ -25,3 +24,4 @@
 - s49.text.087: was: where: home:полка в прихожей; now: where: worn; state: Надето при обычном утреннем сборе на работу.
 - s49.text.117: was: where: worn; now: where: home:прихожая; state: Оставлена дома после утреннего переодевания в .103.; why: Уточнение пропущенного описания переодевания s49.text.103 по вопросу игрока, не новая смена одежды.
 - s50.text.065: where: worn; state: Надето при облачении Сэнкагэ перед выходом из дома.
+- s50.text.066: where: held; state: Снял шляпу в кабинете.
