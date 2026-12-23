@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s50.text.109",
+  "cursor": "s50.text.110",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.109",
-          "state": "Пришёл к дому Учиха, выпил воды, хочет показать Шики успех тренировки во дворе."
+          "seen": "s50.text.110",
+          "state": "За столом в доме Учиха, ест суп после тренировки."
         },
         {
-          "state": "Пришёл к дому Учиха, выпил воды, хочет показать Шики успех тренировки во дворе."
+          "state": "За столом в доме Учиха, ест суп после тренировки."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s50.text.109"
+        "s50.text.110"
       ]
     },
     "captain_x": {
@@ -5867,7 +5867,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.109",
+          "seen": "s50.text.110",
           "state": "Дома у Саске, переоделся в чистую рубашку брата."
         },
         {
@@ -5878,8 +5878,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s50.text.109"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -9789,8 +9788,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/masaru.json",
-        "s50.text.109"
+        "recovery/cast/masaru.json"
       ]
     },
     "masked1": {
@@ -12751,11 +12749,12 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s50.text.109",
+        "s50.text.110",
         "s50.text.094",
         "s50.text.098",
         "s50.text.107",
-        "s50.text.108"
+        "s50.text.108",
+        "s50.text.109"
       ]
     },
     "place:052801eeeeaf5cb5": {
@@ -40802,16 +40801,17 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.109",
-          "state": "Дома, помогает Итачи найти чистую рубашку."
+          "seen": "s50.text.110",
+          "state": "Угощает Боруто супом и водой."
         },
         {
-          "state": "Дома, помогает Итачи найти чистую рубашку."
+          "state": "Угощает Боруто супом и водой."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s50.text.110"
       ]
     },
     "sarada": {
@@ -40978,7 +40978,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.109",
+          "seen": "s50.text.110",
           "state": "Закончил обед, моет посуду дома."
         },
         {
@@ -41787,7 +41787,7 @@
       ],
       "projections": [
         {
-          "seen": "s50.text.109",
+          "seen": "s50.text.110",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46027,5 +46027,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 4970
+  "source_turns_indexed": 4971
 }
