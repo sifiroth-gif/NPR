@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.006: Тобирама Сенджу (`npc/tobirama`)
 - s52.text.005: Сакура Харуно (`npc/sakura`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.004: Сакура Харуно (`npc/sakura`)
 - s52.text.002: Сакура Харуно (`npc/sakura`)
@@ -59,4 +60,3 @@
 - s51.text.037: Масару (`npc/masaru`), линия `civilian_resettlement_logistics`
 - s51.text.036: Нахар (бывший Суми) (`npc/nahar`), Тобирама Сенджу (`npc/tobirama`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `nahar_harness`, линия `danzo_visit`
 - s51.text.035: Нахар (бывший Суми) (`npc/nahar`), вещь `inv_coat`, вещь `inv_sumi`, вещь `nahar_harness`
-- s51.text.034: Тика Сихоин (`npc/tika_shihoin`)
