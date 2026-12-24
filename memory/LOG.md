@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.043: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_communicator`
+- s52.text.042: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.041: Нахар (бывший Суми) (`npc/nahar`), Канэда Сэйдзо (`npc/ame_kaneda_seizo`), вещь `inv_sumi`
 - s52.text.040: Нахар (бывший Суми) (`npc/nahar`), Канэда Сэйдзо (`npc/ame_kaneda_seizo`)
 - s52.text.039: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
@@ -59,5 +61,3 @@
 - s51.text.074: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s51.text.073: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s51.text.072: Неизвестный тонкий пришелец (`npc/momoshiki`), Боруто Узумаки (`npc/boruto`), бой
-- s51.text.071: Неизвестный тонкий пришелец (`npc/momoshiki`), Боруто Узумаки (`npc/boruto`), бой
-- s51.text.070: Неизвестный тонкий пришелец (`npc/momoshiki`), Боруто Узумаки (`npc/boruto`)
