@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.024: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`)
 - s52.text.023: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), вещь `inv_yui_anatomy_orochimaru_s52`, бой
 - s52.text.022: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`)
 - s52.text.021: Орочимару (`npc/orochimaru`)
@@ -60,4 +61,3 @@
 - s51.text.055: Боруто Узумаки (`npc/boruto`), вещь `inv_senkage_mantle`
 - s51.text.054: Боруто Узумаки (`npc/boruto`)
 - s51.text.053: Боруто Узумаки (`npc/boruto`)
-- s51.text.052: Боруто Узумаки (`npc/boruto`)
