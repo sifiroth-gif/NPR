@@ -178,6 +178,7 @@
 - Страна Рек, старое подземное убежище · `places/strana-rek-staroe-podzemnoe-ubezhishche` · 6 ход(ов), s41–s41
 - Страна Травы, восточный торговый тракт к Стране Огня · `places/strana-travy-vostochnyy-torgovyy-trakt-k-strane-ognya` · 6 ход(ов), s15–s15
 - Страна Железа, лестница в нижних коридорах резиденции Совета · `places/strana-zheleza-lestnitsa-v-nizhnikh-koridorakh-rezidentsii-s` · 6 ход(ов), s25–s25
+- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 6 ход(ов), s51–s51
 - Южная граница Страны Дождя, сухое возвышение у реки · `places/yuzhnaya-granitsa-strany-dozhdya-sukhoe-vozvyshenie-u-reki` · 6 ход(ов), s17–s17
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
@@ -208,7 +209,6 @@
 - Страна Травы, заброшенный сушильный двор на подходе к подпольным торговым складам · `places/strana-travy-zabroshennyy-sushilnyy-dvor-na-podkhode-k-podpo` · 5 ход(ов), s12–s12
 - Страна Травы, Застава «Ивовый брод» · `places/strana-travy-zastava-ivovyy-brod` · 5 ход(ов), s02–s02
 - Сунагакуре, северный жилой квартал · `places/sunagakure-severnyy-zhiloy-kvartal` · 5 ход(ов), s18–s18
-- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 5 ход(ов), s51–s51
 - За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 5 ход(ов), s24–s24
 - Ад, глубинная полость · `places/ad-glubinnaya-polost` · 4 ход(ов), s31–s31
 - Ад, у открытого пограничного прохода · `places/ad-u-otkrytogo-pogranichnogo-prokhoda` · 4 ход(ов), s33–s33
