@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.029: Конан (`npc/konan`), Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`)
+- s52.text.028: Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`), Конан (`npc/konan`)
 - s52.text.027: Нахар (бывший Суми) (`npc/nahar`), Орочимару (`npc/orochimaru`)
 - s52.text.026: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.025: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`
@@ -59,5 +61,3 @@
 - s51.text.060: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s51.text.059: Мугами Рику (`npc/mugami_riku`)
 - s51.text.058: Накамура Михо (`npc/aoki_doctor_miho`), вещь `inv_senkage_mantle`
-- s51.text.057: Боруто Узумаки (`npc/boruto`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_senkage_mantle`, бой
-- s51.text.056: Боруто Узумаки (`npc/boruto`)
