@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.079: Нахар (бывший Суми) (`npc/nahar`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.078: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.077: Мугами Карин (`npc/karin`)
 - s52.text.076: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
@@ -61,4 +62,3 @@
 - s52.text.022: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`)
 - s52.text.021: Орочимару (`npc/orochimaru`)
 - s52.text.020: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`)
-- s52.text.019: Орочимару (`npc/orochimaru`)
