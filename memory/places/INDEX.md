@@ -296,6 +296,7 @@
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
 - Ад, каменная впадина кузниц · `places/ad-kamennaya-vpadina-kuznits` · 2 ход(ов), s35–s35
 - Ад, кузницы · `places/ad-kuznitsy` · 2 ход(ов), s35–s35
+- Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 2 ход(ов), s52–s52
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
@@ -395,7 +396,6 @@
 - Ад, каменный уступ у разрушенного моста · `places/ad-kamennyy-ustup-u-razrushennogo-mosta` · 1 ход(ов), s36–s36
 - Амэгакурэ, мемориальный сад · `places/amegakure-memorialnyy-sad` · 1 ход(ов), s28–s28
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
-- Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 1 ход(ов), s52–s52
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
 - Футигакурэ, болота за речной окраиной · `places/futigakure-bolota-za-rechnoy-okrainoy` · 1 ход(ов), s50–s50

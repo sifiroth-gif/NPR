@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.030: Конан (`npc/konan`)
 - s52.text.029: Конан (`npc/konan`), Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`)
 - s52.text.028: Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`), Конан (`npc/konan`)
 - s52.text.027: Нахар (бывший Суми) (`npc/nahar`), Орочимару (`npc/orochimaru`)
@@ -60,4 +61,3 @@
 - s51.text.061: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Сэкино Рёхэй (`npc/sekino_ryohei`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`)
 - s51.text.060: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s51.text.059: Мугами Рику (`npc/mugami_riku`)
-- s51.text.058: Накамура Михо (`npc/aoki_doctor_miho`), вещь `inv_senkage_mantle`
