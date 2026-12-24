@@ -66,12 +66,12 @@
 - Конохагакуре, главные ворота · `places/konokhagakure-glavnye-vorota` · 17 ход(ов), s15–s41
 - Конохагакуре, Западный тренировочный полигон · `places/konokhagakure-zapadnyy-trenirovochnyy-poligon` · 17 ход(ов), s02–s16
 - Кумогакуре, гостевые апартаменты Шики и Карин · `places/kumogakure-gostevye-apartamenty-shiki-i-karin` · 17 ход(ов), s26–s27
+- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 17 ход(ов), s52–s52
 - Страна Рек, нижнее ущелье · `places/strana-rek-nizhnee-ushchele` · 17 ход(ов), s16–s20
 - Страна Рек, старая переправа · `places/strana-rek-staraya-pereprava` · 17 ход(ов), s43–s43
 - За границей проёма святилища Отца змей, древний город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-gorod` · 17 ход(ов), s23–s23
 - Конохагакуре, старая тренировочная площадка за академией · `places/konokhagakure-staraya-trenirovochnaya-ploshchadka-za-akademi` · 16 ход(ов), s41–s41
 - Кусагакуре, лечебница Кирисавы · `places/kusagakure-lechebnitsa-kirisavy` · 16 ход(ов), s39–s39
-- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 16 ход(ов), s52–s52
 - Севернее Горного кладбища, подземное убежище Кабуто · `places/severnee-gornogo-kladbishcha-podzemnoe-ubezhishche-kabuto` · 16 ход(ов), s28–s28
 - Страна Мороза, ущелье Белой Сосны · `places/strana-moroza-ushchele-beloy-sosny` · 16 ход(ов), s22–s22
 - Страна Рек, портовая контора · `places/strana-rek-portovaya-kontora` · 16 ход(ов), s38–s39
