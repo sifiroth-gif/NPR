@@ -184,6 +184,7 @@
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
+- Амэгакурэ, академия · `places/amegakure-akademiya` · 5 ход(ов), s52–s52
 - Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 5 ход(ов), s52–s52
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
@@ -214,7 +215,6 @@
 - За пределами человеческого мира, внутри первичной плоти Уббо-Сатлы · `places/za-predelami-chelovecheskogo-mira-vnutri-pervichnoy-ploti-ub` · 5 ход(ов), s24–s24
 - Ад, глубинная полость · `places/ad-glubinnaya-polost` · 4 ход(ов), s31–s31
 - Ад, у открытого пограничного прохода · `places/ad-u-otkrytogo-pogranichnogo-prokhoda` · 4 ход(ов), s33–s33
-- Амэгакурэ, академия · `places/amegakure-akademiya` · 4 ход(ов), s52–s52
 - Амэгакурэ, промышленная подземная галерея у фундамента центрального сооружения · `places/amegakure-promyshlennaya-podzemnaya-galereya-u-fundamenta-ts` · 4 ход(ов), s17–s17
 - Амэгакурэ, скрытая усыпальница Нагато и Яхико · `places/amegakure-skrytaya-usypalnitsa-nagato-i-yakhiko` · 4 ход(ов), s27–s27
 - Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 4 ход(ов), s28–s52
