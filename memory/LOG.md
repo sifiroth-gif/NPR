@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.067: Неизвестный тонкий пришелец (`npc/momoshiki`), Боруто Узумаки (`npc/boruto`)
+- s51.text.066: Неизвестный тонкий пришелец (`npc/momoshiki`), Боруто Узумаки (`npc/boruto`)
 - s51.text.065: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`)
 - s51.text.064: Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`)
 - s51.text.063: Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`)
@@ -42,4 +44,3 @@
 - s51.text.023: вещь `shiki_evening_suit_s50`
 - s51.text.022: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s51.text.011: вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `nahar_harness`, вещь `shiki_evening_suit_s50`
-- s51.text.006: поправки игрока: 1

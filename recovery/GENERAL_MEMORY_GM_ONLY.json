@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.065",
+  "cursor": "s51.text.067",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,17 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.065",
-          "state": "Внутреннее пространство: видит Шики и фигуру, опознал противника из операции спасения отца."
+          "seen": "s51.text.067",
+          "state": "Во внутреннем пространстве рядом с Шики, потрясён заявлением Момошики о будущем исчезновении собственной личности, говорит, что тот лжёт."
         },
         {
-          "state": "Внутреннее пространство: видит Шики и фигуру, опознал противника из операции спасения отца."
+          "state": "Во внутреннем пространстве рядом с Шики, потрясён заявлением Момошики о будущем исчезновении собственной личности, говорит, что тот лжёт."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
         "recovery/HOT.json",
-        "s51.text.065"
+        "s51.text.067"
       ]
     },
     "captain_x": {
@@ -10852,7 +10852,7 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s51.text.065",
+          "seen": "s51.text.067",
           "state": "Наблюдаемая фигура во внутреннем пространстве Боруто; опознан Шики и Боруто по встречам, самостоятельно обратился к Шики. Онтологическая природа наблюдаемого присутствия пока неизвестна Шики."
         },
         {
@@ -10862,7 +10862,7 @@
       "sources": [
         "recovery/cast/momoshiki.json",
         "recovery/HOT.json",
-        "s51.text.065"
+        "s51.text.067"
       ]
     },
     "morioka_escort_leader": {
@@ -33335,7 +33335,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.065"
+        "s51.text.067",
+        "s51.text.065",
+        "s51.text.066"
       ]
     },
     "place:c9e7d62d5d92c00c": {
@@ -42094,7 +42096,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.065",
+          "seen": "s51.text.067",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -43852,7 +43854,7 @@
       "id": "sushchestvo",
       "kind": "npc",
       "label": "Существо",
-      "mention_count": 204,
+      "mention_count": 205,
       "mentions": [
         {
           "at": "0001-07-07T21:52:54",
@@ -43860,13 +43862,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.125"
-        },
-        {
-          "at": "0028-09-20T09:45:00",
-          "excerpt": "При слове «родители» его отростки перестали двигаться. — Значит, Нахар. Что ж, приятно познакомиться. Существо приподнялось над собственными кольцами. Мелкие пластинки вдоль шеи приподнялись, и из глубины его тела донёсся низкий переливчатый звук. Шики ощутил ",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.079"
         },
         {
           "at": "0028-09-20T09:46:00",
@@ -43881,6 +43876,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.089"
+        },
+        {
+          "at": "0028-09-22T11:41:00",
+          "excerpt": "яшнего обследования маленькая отметина приобрела для него столь определённую связь с другим существом. Только это существо, в отличие от Курамы, вовсе не выглядело пленником. Момошики снова обратился к Шики: — Ты отнял у меня Киншики. Но на этот раз тебе нечег",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.066"
         }
       ],
       "projections": [
@@ -46413,5 +46415,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5071
+  "source_turns_indexed": 5073
 }

@@ -286,6 +286,7 @@
 - Страна Рек, старое святилище на северной границе · `places/strana-rek-staroe-svyatilishche-na-severnoy-granitse` · 3 ход(ов), s15–s15
 - Страна Ветра, грузовая станция Хакусэки · `places/strana-vetra-gruzovaya-stantsiya-khakuseki` · 3 ход(ов), s09–s09
 - Вне мира шиноби, открытое бушующее море мира Кассогты · `places/vne-mira-shinobi-otkrytoe-bushuyushchee-more-mira-kassogty` · 3 ход(ов), s28–s28
+- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 3 ход(ов), s51–s51
 - Внутреннее пространство Наруто, внутри клетки Курамы · `places/vnutrennee-prostranstvo-naruto-vnutri-kletki-kuramy` · 3 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у рыбацкой пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-rybatsk` · 3 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, древний каменный город · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-drevniy-kamenny` · 3 ход(ов), s23–s23
@@ -621,7 +622,6 @@
 - Тайная лаборатория Шики, северо-западнее Кусагакуре · `places/taynaya-laboratoriya-shiki-severo-zapadnee-kusagakure` · 1 ход(ов), s04–s04
 - Вход в прежнюю подземную лабораторию Орочимару · `places/vkhod-v-prezhnyuyu-podzemnuyu-laboratoriyu-orochimaru` · 1 ход(ов), s23–s23
 - Вне мира шиноби, чёрные прибрежные скалы · `places/vne-mira-shinobi-chernye-pribrezhnye-skaly` · 1 ход(ов), s28–s28
-- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 1 ход(ов), s51–s51
 - Внутреннее пространство Наруто перед вратами Девятихвостого, внешнее время неподвижно · `places/vnutrennee-prostranstvo-naruto-pered-vratami-devyatikhvostog` · 1 ход(ов), s12–s12
 - Внутреннее пространство Наруто, перед запертой решёткой · `places/vnutrennee-prostranstvo-naruto-pered-zapertoy-reshetkoy` · 1 ход(ов), s12–s12
 - Внутреннее пространство Наруто, снаружи мост Тэнти · `places/vnutrennee-prostranstvo-naruto-snaruzhi-most-tenti` · 1 ход(ов), s12–s12
