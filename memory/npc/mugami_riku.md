@@ -99,4 +99,4 @@
 Ход целиком: `archive/turns/sNN/<id>.md`.
 
 ## Индивидуальная речь
-- 130 явно атрибутированных фрагментов: `memory/npc/mugami_riku.voice.md`.
+- 131 явно атрибутированных фрагментов: `memory/npc/mugami_riku.voice.md`.
