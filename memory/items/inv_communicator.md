@@ -2,10 +2,10 @@
 
 - name: Личный коммуникатор Шики
 - holder: shiki
-- where: shiki
-- state: Убран в карман после обмена контактами.
+- where: held
+- state: В руке Шики, текущий звонок дежурному внутренней безопасности.
 - since: s47.text.032
-- turn: s52.text.044
+- turn: s52.text.049
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
@@ -24,3 +24,4 @@
 - s50.text.002: was: where: held; now: where: shiki; state: В кармане Шики после завершённого звонка.
 - s52.text.043: was: where: shiki; now: where: held; state: В руке Шики после обмена контактами с Канэдой Сэйдзо.
 - s52.text.044: was: where: held; now: where: shiki; state: Убран в карман после обмена контактами.
+- s52.text.049: was: where: shiki; now: where: held; state: В руке Шики, текущий звонок дежурному внутренней безопасности.

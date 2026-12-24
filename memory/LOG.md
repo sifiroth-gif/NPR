@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.049: вещь `inv_communicator`
+- s52.text.048: Нахар (бывший Суми) (`npc/nahar`)
+- s52.text.047: Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.046: iwata (`npc/iwata`), Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.045: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`), Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.044: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_communicator`
@@ -58,6 +61,3 @@
 - s51.text.080: Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`)
 - s51.text.079: Боруто Узумаки (`npc/boruto`), Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.078: Боруто Узумаки (`npc/boruto`)
-- s51.text.077: Боруто Узумаки (`npc/boruto`)
-- s51.text.076: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
-- s51.text.075: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
