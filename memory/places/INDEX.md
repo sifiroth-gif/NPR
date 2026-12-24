@@ -7,7 +7,7 @@
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
 - Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 110 ход(ов), s44–s51
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 85 ход(ов), s15–s50
-- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 66 ход(ов), s46–s51
+- Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 67 ход(ов), s46–s51
 - Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 66 ход(ов), s14–s19
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 65 ход(ов), s46–s51
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 65 ход(ов), s01–s50

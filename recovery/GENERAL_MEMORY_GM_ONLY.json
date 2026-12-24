@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.045",
+  "cursor": "s51.text.046",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5850,7 +5850,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 694,
+      "mention_count": 695,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5858,13 +5858,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-21T12:10:00",
-          "excerpt": "айший аналог из нашего мира — Самэхада. Но он в каком-то смысле часть моей души, ставшая духом оружия. Итачи уже собирался сложить письмо. Он так и оставил его лежать раскрытым, придерживая большим пальцем уголок бумаги. — Самэхада, значит… Он наклонился немно",
-          "source": "archive/session-051-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s51.text.043"
         },
         {
           "at": "0028-09-21T12:12:00",
@@ -5879,11 +5872,18 @@
           "source": "archive/session-051-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s51.text.045"
+        },
+        {
+          "at": "0028-09-21T13:18:00",
+          "excerpt": "ой сноровкой, с какой хозяин поправляет ошейник животному, не переставая беседовать с гостями. — А знаешь, Итачи-сан, что она делала, когда ты уезжал? — ***продолжал Кисамэ.*** — Каждый раз, когда я проходил мимо твоего кабинета, тянула меня к двери. Видимо, п",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.046"
         }
       ],
       "projections": [
         {
-          "seen": "s51.text.045",
+          "seen": "s51.text.046",
           "state": "В кабинете Шики вместе с Кисамэ; договорился с Иватой о встрече утром 22.09 по работе Исиды."
         },
         {
@@ -5894,8 +5894,7 @@
         "s20.text.049",
         "s20.text.044",
         "recovery/cast/itachi.json",
-        "recovery/HOT.json",
-        "s51.text.045"
+        "recovery/HOT.json"
       ]
     },
     "itachi_puppet": {
@@ -8040,17 +8039,17 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.045",
-          "state": "В кабинете Шики, держит Самэхаду рядом, интересуется Нахаром."
+          "seen": "s51.text.046",
+          "state": "Присел, удерживает Самэхаду у колена, заинтересован Нахаром."
         },
         {
-          "state": "В кабинете Шики, держит Самэхаду рядом, интересуется Нахаром."
+          "state": "Присел, удерживает Самэхаду у колена, заинтересован Нахаром."
         }
       ],
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s51.text.045"
+        "s51.text.046"
       ]
     },
     "konan": {
@@ -11206,7 +11205,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s51.text.045",
+          "seen": "s51.text.046",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "На поясном подвесе Шики, клинок защищён, цепь собрана.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11222,7 +11221,7 @@
       "sources": [
         "recovery/cast/nahar.json",
         "recovery/HOT.json",
-        "s51.text.045"
+        "s51.text.046"
       ]
     },
     "nahar_harness": {
@@ -15017,7 +15016,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.045",
+        "s51.text.046",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42044,7 +42043,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.045",
+          "seen": "s51.text.046",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46363,5 +46362,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5051
+  "source_turns_indexed": 5052
 }
