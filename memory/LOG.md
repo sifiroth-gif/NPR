@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.013: Орочимару (`npc/orochimaru`)
+- s52.text.012: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.011: Орочимару (`npc/orochimaru`)
 - s52.text.010: Орочимару (`npc/orochimaru`)
 - s52.text.009: Орочимару (`npc/orochimaru`)
@@ -59,5 +61,3 @@
 - s51.text.044: Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.043: Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.042: Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`), вещь `ishida_work_authorization_s51`
-- s51.text.041: Итачи Учиха (`npc/itachi`)
-- s51.text.040: Сугияма Масато (`npc/fuchi_treasurer`), Итачи Учиха (`npc/itachi`), вещь `fuchi_budget_1305_09_21`
