@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.040: Сугияма Масато (`npc/fuchi_treasurer`), Итачи Учиха (`npc/itachi`), вещь `fuchi_budget_1305_09_21`
 - s51.text.039: Масару (`npc/masaru`), Сугияма Масато (`npc/fuchi_treasurer`), вещь `fuchi_budget_1305_09_21`
 - s51.text.037: Масару (`npc/masaru`), линия `civilian_resettlement_logistics`
 - s51.text.036: Нахар (бывший Суми) (`npc/nahar`), Тобирама Сенджу (`npc/tobirama`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `nahar_harness`, линия `danzo_visit`
@@ -39,4 +40,3 @@
 - s50.text.128: Боруто Узумаки (`npc/boruto`), бой
 - s50.text.127: Боруто Узумаки (`npc/boruto`), бой
 - s50.text.126: Боруто Узумаки (`npc/boruto`), вещь `inv_pouches`, вещь `inv_sumi`, вещь `fuchikage_hat`
-- s50.text.125: Боруто Узумаки (`npc/boruto`)
