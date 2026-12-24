@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.005: Сакура Харуно (`npc/sakura`), Нахар (бывший Суми) (`npc/nahar`)
+- s52.text.004: Сакура Харуно (`npc/sakura`)
 - s52.text.002: Сакура Харуно (`npc/sakura`)
 - s52.text.001: Сакура Харуно (`npc/sakura`)
 - s51.text.088: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
@@ -58,5 +60,3 @@
 - s51.text.036: Нахар (бывший Суми) (`npc/nahar`), Тобирама Сенджу (`npc/tobirama`), вещь `inv_coat`, вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `nahar_harness`, линия `danzo_visit`
 - s51.text.035: Нахар (бывший Суми) (`npc/nahar`), вещь `inv_coat`, вещь `inv_sumi`, вещь `nahar_harness`
 - s51.text.034: Тика Сихоин (`npc/tika_shihoin`)
-- s51.text.033: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`)
-- s51.text.032: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `nahar_harness`
