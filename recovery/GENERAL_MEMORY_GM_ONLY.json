@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.057",
+  "cursor": "s51.text.058",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -295,13 +295,14 @@
     "aoki_doctor_miho": {
       "aliases": [
         "aoki doctor miho",
-        "Накамура Михо"
+        "Накамура Михо",
+        "aoki_doctor_miho"
       ],
       "facts": [],
       "id": "aoki_doctor_miho",
       "kind": "npc",
       "label": "Накамура Михо",
-      "mention_count": 13,
+      "mention_count": 14,
       "mentions": [
         {
           "at": "0001-07-03T08:02:00",
@@ -309,13 +310,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.082"
-        },
-        {
-          "at": "0001-07-07T11:15:00",
-          "excerpt": "тыскать Кабуто Якуши. Не угрожал. Не требовал. Отчего-то это не делало просьбу менее настораживающей. **Накамура Михо\\:** — Я передам сообщение немедленно. Но срочная доставка по личным вопросам не предусмотрена. Она вытащила из регистрационного журнала карточ",
-          "source": "archive/session-001-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s01.text.113"
         },
         {
           "at": "0001-07-07T11:19:00",
@@ -330,17 +324,25 @@
           "source": "archive/session-044-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s44.text.077"
+        },
+        {
+          "at": "0028-09-21T18:49:00",
+          "excerpt": "ив ткань над подвесом Нахара. На столе, поверх закрытой бюджетной папки, лежала записка из госпиталя. «Накамура Михо, лечебное отделение торгового дома Аоки. Договорилась о подмене с районным врачом. Приедет в субботу, 23 сентября, для ознакомления с работой г",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.058"
         }
       ],
       "projections": [
         {
           "role": "Врач лечебного отделения торгового дома Аоки",
-          "seen": "s44.text.081",
-          "state": "Получила приглашение, записала Футигакурэ в книжку; намерена организовать визит после стабилизации пациентов."
+          "seen": "s51.text.058",
+          "state": "Договорилась о подмене районным врачом, связалась с госпиталем и намерена приехать 23.09 на ознакомительный визит; время согласует медслужба."
         }
       ],
       "sources": [
-        "recovery/cast/aoki_doctor_miho.json"
+        "recovery/cast/aoki_doctor_miho.json",
+        "s51.text.058"
       ]
     },
     "aoki_patient_kei": {
@@ -1020,8 +1022,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/boruto.json",
-        "s51.text.057"
+        "recovery/cast/boruto.json"
       ]
     },
     "captain_x": {
@@ -1406,24 +1407,18 @@
     "clock:kara_search_revised": {
       "aliases": [
         "clock:kara search revised",
-        "После отсутствия адреса Каваки прекратить прежнюю поисковую операцию; сверить независимые сведения о перемещениях и решить вопрос о новой операции.",
+        "kara search revised",
         "kara_search_revised"
       ],
       "facts": [],
       "id": "clock:kara_search_revised",
       "kind": "clock",
-      "label": "После отсутствия адреса Каваки прекратить прежнюю поисковую операцию; сверить независимые сведения о перемещениях и решить вопрос о новой операции.",
+      "label": "kara search revised",
       "mention_count": 0,
       "mentions": [],
-      "projections": [
-        {
-          "due": "0028-09-21T18:00:00",
-          "owner": "kara",
-          "what": "После отсутствия адреса Каваки прекратить прежнюю поисковую операцию; сверить независимые сведения о перемещениях и решить вопрос о новой операции."
-        }
-      ],
+      "projections": [],
       "sources": [
-        "recovery/GM_ONLY.json"
+        "s51.text.058"
       ]
     },
     "cloud_intelligence_chief_s26": {
@@ -4521,7 +4516,7 @@
       "id": "hell_inmate_nakamura",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -4529,13 +4524,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T19:43:00",
-          "excerpt": "агретой лампами медицинской комнате воздух казался особенно приятным. Шики шёл медленнее своего спутника; Накамура заметил это и сам умерил шаг. В приёмной ему вернули медицинскую сумку, ремни, футляры, подсумки и Суми. Прилаживая ножны к пояснице, Шики ощутил",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.044"
         },
         {
           "at": "0028-09-19T13:28:00",
@@ -4550,6 +4538,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.054"
+        },
+        {
+          "at": "0028-09-21T18:49:00",
+          "excerpt": "ив ткань над подвесом Нахара. На столе, поверх закрытой бюджетной папки, лежала записка из госпиталя. «Накамура Михо, лечебное отделение торгового дома Аоки. Договорилась о подмене с районным врачом. Приедет в субботу, 23 сентября, для ознакомления с работой г",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.058"
         }
       ],
       "projections": [
@@ -5602,11 +5597,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s51.text.057"
+          "turn": "s51.text.058"
         }
       ],
       "sources": [
-        "s51.text.057"
+        "s51.text.058"
       ]
     },
     "inv_strap": {
@@ -11197,7 +11192,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s51.text.057",
+          "seen": "s51.text.058",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "На поясном подвесе Шики, клинок защищён, цепь собрана.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11212,8 +11207,7 @@
       ],
       "sources": [
         "recovery/cast/nahar.json",
-        "recovery/HOT.json",
-        "s51.text.057"
+        "recovery/HOT.json"
       ]
     },
     "nahar_harness": {
@@ -11247,7 +11241,7 @@
       "id": "nakamura_fire_prison",
       "kind": "npc",
       "label": "Накамура",
-      "mention_count": 58,
+      "mention_count": 59,
       "mentions": [
         {
           "at": "0001-07-03T07:44:00",
@@ -11255,13 +11249,6 @@
           "source": "archive/session-001-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s01.text.081"
-        },
-        {
-          "at": "0028-09-18T19:43:00",
-          "excerpt": "агретой лампами медицинской комнате воздух казался особенно приятным. Шики шёл медленнее своего спутника; Накамура заметил это и сам умерил шаг. В приёмной ему вернули медицинскую сумку, ремни, футляры, подсумки и Суми. Прилаживая ножны к пояснице, Шики ощутил",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.044"
         },
         {
           "at": "0028-09-19T13:28:00",
@@ -11276,6 +11263,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.054"
+        },
+        {
+          "at": "0028-09-21T18:49:00",
+          "excerpt": "ив ткань над подвесом Нахара. На столе, поверх закрытой бюджетной папки, лежала записка из госпиталя. «Накамура Михо, лечебное отделение торгового дома Аоки. Договорилась о подмене с районным врачом. Приедет в субботу, 23 сентября, для ознакомления с работой г",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.058"
         }
       ],
       "projections": [
@@ -15008,6 +15002,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s51.text.058",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -15030,8 +15025,7 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047",
-        "s46.text.048"
+        "s46.text.047"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -19523,7 +19517,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.057",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -19546,7 +19539,8 @@
         "s50.text.129",
         "s50.text.130",
         "s50.text.131",
-        "s50.text.132"
+        "s50.text.132",
+        "s50.text.133"
       ]
     },
     "place:45632aacf0acf6e0": {
@@ -42042,7 +42036,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.057",
+          "seen": "s51.text.058",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46235,7 +46229,7 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s51.text.057",
+      "source": "s51.text.058",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46361,5 +46355,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5063
+  "source_turns_indexed": 5064
 }
