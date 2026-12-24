@@ -143,6 +143,7 @@
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 7 ход(ов), s35–s35
+- Амэгакурэ, академия · `places/amegakure-akademiya` · 7 ход(ов), s52–s52
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
@@ -184,7 +185,6 @@
 - За границей проёма святилища Отца змей, северное побережье · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-severnoe-pobere` · 6 ход(ов), s23–s23
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
-- Амэгакурэ, академия · `places/amegakure-akademiya` · 5 ход(ов), s52–s52
 - Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 5 ход(ов), s52–s52
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
