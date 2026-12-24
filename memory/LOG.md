@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.032: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`)
+- s52.text.031: Конан (`npc/konan`), Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.030: Конан (`npc/konan`)
 - s52.text.029: Конан (`npc/konan`), Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`)
 - s52.text.028: Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`), Конан (`npc/konan`)
@@ -59,5 +61,3 @@
 - s51.text.063: Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`)
 - s51.text.062: Сакура Харуно (`npc/sakura`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Наруто Узумаки (`npc/naruto`)
 - s51.text.061: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Сэкино Рёхэй (`npc/sekino_ryohei`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`)
-- s51.text.060: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
-- s51.text.059: Мугами Рику (`npc/mugami_riku`)
