@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.061: Мугами Карин (`npc/karin`), Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Сэкино Рёхэй (`npc/sekino_ryohei`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`)
 - s51.text.060: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s51.text.059: Мугами Рику (`npc/mugami_riku`)
 - s51.text.058: Накамура Михо (`npc/aoki_doctor_miho`), вещь `inv_senkage_mantle`
@@ -39,4 +40,3 @@
 - s51.text.011: вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `nahar_harness`, вещь `shiki_evening_suit_s50`
 - s51.text.006: поправки игрока: 1
 - s51.text.003: вещь `inv_protector`
-- s51.text.001: вещь `shiki_evening_suit_s50`, линия `civilian_resettlement_logistics`
