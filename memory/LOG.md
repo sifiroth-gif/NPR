@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.088: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
+- s51.text.087: Нахар (бывший Суми) (`npc/nahar`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s51.text.086: Нахар (бывший Суми) (`npc/nahar`), Сакура Харуно (`npc/sakura`), Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`)
 - s51.text.085: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.084: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Нахар (бывший Суми) (`npc/nahar`)
@@ -59,4 +61,3 @@
 - s51.text.031: Мугами Карин (`npc/karin`)
 - s51.text.030: Нахар (бывший Суми) (`npc/nahar`), Мугами Карин (`npc/karin`)
 - s51.text.029: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
-- s51.text.028: Мугами Карин (`npc/karin`)
