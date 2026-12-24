@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s52.text.049",
+  "cursor": "s52.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5546,11 +5546,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.032",
-          "turn": "s52.text.049"
+          "turn": "s52.text.050"
         }
       ],
       "sources": [
-        "s52.text.049"
+        "s52.text.050"
       ]
     },
     "inv_footwear": {
@@ -5758,11 +5758,11 @@
         {
           "holder": "shiki",
           "since": "s52.text.025",
-          "turn": "s52.text.045"
+          "turn": "s52.text.050"
         }
       ],
       "sources": [
-        "s52.text.045"
+        "s52.text.050"
       ]
     },
     "iron_north_watch_commander_s25": {
@@ -11288,7 +11288,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s52.text.049",
+          "seen": "s52.text.050",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "Понял причину, по которой Шики не спросил о зале; уточнил, что имел в виду вечера или воскресенье, не время следующей группы. Усомнился в необходимости именно этого зала, предпочитает свободное пространство леса для самостоятельных упражнений. Просьба о посред",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -12876,7 +12876,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s52.text.049",
         "s49.text.112",
         "s49.text.113",
         "s49.text.114",
@@ -12899,7 +12898,8 @@
         "s50.text.073",
         "s50.text.074",
         "s50.text.075",
-        "s50.text.076"
+        "s50.text.076",
+        "s50.text.082"
       ]
     },
     "place:04af601b56a6f8df": {
@@ -36219,6 +36219,24 @@
         "s37.text.026"
       ]
     },
+    "place:e39914ae345b3d16": {
+      "aliases": [
+        "place:e39914ae345b3d16",
+        "Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности",
+        "Футигакурэ",
+        "вход в закрытую тренировочную площадку внутренней службы безопасности"
+      ],
+      "facts": [],
+      "id": "place:e39914ae345b3d16",
+      "kind": "place",
+      "label": "Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s52.text.050"
+      ]
+    },
     "place:e3daf7e3bb5be33f": {
       "aliases": [
         "place:e3daf7e3bb5be33f",
@@ -42567,7 +42585,7 @@
       ],
       "projections": [
         {
-          "seen": "s52.text.049",
+          "seen": "s52.text.050",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46774,7 +46792,7 @@
     },
     {
       "from": "inv_communicator",
-      "source": "s52.text.049",
+      "source": "s52.text.050",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46844,7 +46862,7 @@
     },
     {
       "from": "inv_yui_anatomy_orochimaru_s52",
-      "source": "s52.text.045",
+      "source": "s52.text.050",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46858,5 +46876,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5143
+  "source_turns_indexed": 5144
 }

@@ -411,6 +411,7 @@
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47
+- Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности · `places/futigakure-vkhod-v-zakrytuyu-trenirovochnuyu-ploshchadku-vnu` · 1 ход(ов), s52–s52
 - Футигакурэ, заболоченная окраина · `places/futigakure-zabolochennaya-okraina` · 1 ход(ов), s50–s50
 - Футигакурэ, жилой корпус у причала · `places/futigakure-zhiloy-korpus-u-prichala` · 1 ход(ов), s48–s48
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26

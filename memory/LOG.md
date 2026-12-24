@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.050: вещь `inv_communicator`, вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.049: вещь `inv_communicator`
 - s52.text.048: Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.047: Нахар (бывший Суми) (`npc/nahar`)
@@ -60,4 +61,3 @@
 - s51.text.081: Каваки (`npc/kawaki`)
 - s51.text.080: Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`)
 - s51.text.079: Боруто Узумаки (`npc/boruto`), Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
-- s51.text.078: Боруто Узумаки (`npc/boruto`)
