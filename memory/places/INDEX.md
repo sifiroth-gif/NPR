@@ -273,6 +273,7 @@
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
 - Окрестности Футигакурэ, берег у старой водоотводной кладки · `places/okrestnosti-futigakure-bereg-u-staroy-vodootvodnoy-kladki` · 3 ход(ов), s49–s49
+- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 3 ход(ов), s52–s52
 - Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 3 ход(ов), s44–s44
@@ -509,7 +510,6 @@
 - Окрестности Футигакурэ, выше старой переправы · `places/okrestnosti-futigakure-vyshe-staroy-perepravy` · 1 ход(ов), s49–s49
 - Остров Сигэ, лестничный пролёт санитарной станции · `places/ostrov-sige-lestnichnyy-prolet-sanitarnoy-stantsii` · 1 ход(ов), s44–s44
 - Остров Сигэ, вестибюль санитарной станции · `places/ostrov-sige-vestibyul-sanitarnoy-stantsii` · 1 ход(ов), s44–s44
-- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 1 ход(ов), s52–s52
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08
 - Передовой пост Сунагакуре, сухая долина на дороге к Стране Ветра · `places/peredovoy-post-sunagakure-sukhaya-dolina-na-doroge-k-strane-` · 1 ход(ов), s11–s11
 - Полевой штаб дивизии Какаши · `places/polevoy-shtab-divizii-kakashi` · 1 ход(ов), s28–s28
