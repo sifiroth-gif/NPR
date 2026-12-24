@@ -411,6 +411,7 @@
 - Футигакурэ, торговая улица у оружейной лавки · `places/futigakure-torgovaya-ulitsa-u-oruzheynoy-lavki` · 1 ход(ов), s50–s50
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44
+- Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 1 ход(ов), s52–s52
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47
 - Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности · `places/futigakure-vkhod-v-zakrytuyu-trenirovochnuyu-ploshchadku-vnu` · 1 ход(ов), s52–s52
 - Футигакурэ, заболоченная окраина · `places/futigakure-zabolochennaya-okraina` · 1 ход(ов), s50–s50
