@@ -227,6 +227,7 @@
 - Кусагакуре, Восточный смотровой колодец · `places/kusagakure-vostochnyy-smotrovoy-kolodets` · 4 ход(ов), s03–s03
 - Мьёбоку, источник жабьего масла · `places/meboku-istochnik-zhabego-masla` · 4 ход(ов), s16–s16
 - Мьёбокудзан, долина у входа · `places/mebokudzan-dolina-u-vkhoda` · 4 ход(ов), s22–s22
+- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 4 ход(ов), s52–s52
 - Рьючидо, глубинные пещеры · `places/ryuchido-glubinnye-peshchery` · 4 ход(ов), s29–s29
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 4 ход(ов), s23–s39
 - Страна Рек, берег реки у дома семьи Мугами · `places/strana-rek-bereg-reki-u-doma-semi-mugami` · 4 ход(ов), s29–s40
@@ -273,7 +274,6 @@
 - Кусагакуре, северный коллектор старого водоотвода · `places/kusagakure-severnyy-kollektor-starogo-vodootvoda` · 3 ход(ов), s02–s03
 - Кусагакуре, вход восточного коллектора · `places/kusagakure-vkhod-vostochnogo-kollektora` · 3 ход(ов), s19–s19
 - Окрестности Футигакурэ, берег у старой водоотводной кладки · `places/okrestnosti-futigakure-bereg-u-staroy-vodootvodnoy-kladki` · 3 ход(ов), s49–s49
-- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 3 ход(ов), s52–s52
 - Штаб Объединённых сил шиноби · `places/shtab-obedinennykh-sil-shinobi` · 3 ход(ов), s28–s28
 - Страна Дождя, безлюдный речной берег за пределами Амэгакурэ · `places/strana-dozhdya-bezlyudnyy-rechnoy-bereg-za-predelami-amegaku` · 3 ход(ов), s17–s17
 - Страна Горячих Источников, лечебное отделение торгового дома Аоки · `places/strana-goryachikh-istochnikov-lechebnoe-otdelenie-torgovogo-` · 3 ход(ов), s44–s44

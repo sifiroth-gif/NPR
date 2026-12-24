@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.010: Орочимару (`npc/orochimaru`)
 - s52.text.009: Орочимару (`npc/orochimaru`)
 - s52.text.008: Орочимару (`npc/orochimaru`)
 - s52.text.007: Сакура Харуно (`npc/sakura`), Орочимару (`npc/orochimaru`)
