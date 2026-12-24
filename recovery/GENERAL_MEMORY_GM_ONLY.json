@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.056",
+  "cursor": "s51.text.057",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -1015,17 +1015,13 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.056",
-          "state": "Вернулся к тренировочным столбам, раскрыл ладонь; чакровое упражнение ещё не начал."
-        },
-        {
-          "state": "Вернулся к тренировочным столбам, раскрыл ладонь; чакровое упражнение ещё не начал."
+          "seen": "s51.text.057",
+          "state": "Завершил занятие, без травм, заметно утомлён и запас чакры снижен; забрал записи и оба меча, намерен домой, потом к Каваки."
         }
       ],
       "sources": [
         "recovery/cast/boruto.json",
-        "recovery/HOT.json",
-        "s51.text.056"
+        "s51.text.057"
       ]
     },
     "captain_x": {
@@ -5606,11 +5602,11 @@
         {
           "holder": "shiki",
           "since": "s47.text.031",
-          "turn": "s51.text.036"
+          "turn": "s51.text.057"
         }
       ],
       "sources": [
-        "s51.text.036"
+        "s51.text.057"
       ]
     },
     "inv_strap": {
@@ -6926,7 +6922,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 27,
+      "mention_count": 28,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6934,13 +6930,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-20T12:03:00",
-          "excerpt": "Шики различил звук затягиваемой молнии. Шики невольно улыбнулся: вчера вечером Боруто едва удавалось говорить о Каваки без раздражения, а теперь он даже не мог спокойно стоять на месте. **Ход Шики.** Шики сообщил Боруто, что находится у Саске. Боруто знает дор",
-          "source": "archive/session-050-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s50.text.108"
         },
         {
           "at": "0028-09-20T12:42:00",
@@ -6955,6 +6944,13 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.144"
+        },
+        {
+          "at": "0028-09-21T18:46:00",
+          "excerpt": "у меня получается. И поэтому я показываю всё раньше, чем надо. Шики посмотрел на него. — На тренировке показывай. В поединке думай о противнике. — Ага. Боруто убрал бумаги и уложил деревянные мечи в сумку, оставив их рукояти снаружи. — Я ещё Каваки обещал зайт",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.057"
         }
       ],
       "projections": [
@@ -11201,7 +11197,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s51.text.056",
+          "seen": "s51.text.057",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "На поясном подвесе Шики, клинок защищён, цепь собрана.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11216,7 +11212,8 @@
       ],
       "sources": [
         "recovery/cast/nahar.json",
-        "recovery/HOT.json"
+        "recovery/HOT.json",
+        "s51.text.057"
       ]
     },
     "nahar_harness": {
@@ -19526,7 +19523,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.056",
+        "s51.text.057",
         "s16.text.018",
         "s50.text.111",
         "s50.text.112",
@@ -42045,7 +42042,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.056",
+          "seen": "s51.text.057",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46238,7 +46235,7 @@
     },
     {
       "from": "inv_senkage_mantle",
-      "source": "s51.text.036",
+      "source": "s51.text.057",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
@@ -46364,5 +46361,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5062
+  "source_turns_indexed": 5063
 }
