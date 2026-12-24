@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.047",
+  "cursor": "s51.text.048",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5850,7 +5850,7 @@
       "id": "itachi",
       "kind": "entity",
       "label": "Итачи Учиха",
-      "mention_count": 696,
+      "mention_count": 697,
       "mentions": [
         {
           "at": "0007-10-09T23:08:00",
@@ -5858,13 +5858,6 @@
           "source": "archive/session-009-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s09.text.023"
-        },
-        {
-          "at": "0028-09-21T13:16:00",
-          "excerpt": "21 сентября 1305 года · 13:16** *Футигакурэ. Кабинет Сэнкагэ.* Кисамэ появился после обеда вместе с Итачи. Ещё из коридора был слышен его голос: — Да пусть сначала покажут мне помещения. Откуда я знаю, сколько там охраны нужно? — Завтра утром Ивата будет свобо",
-          "source": "archive/session-051-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s51.text.045"
         },
         {
           "at": "0028-09-21T13:18:00",
@@ -5879,11 +5872,18 @@
           "source": "archive/session-051-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s51.text.047"
+        },
+        {
+          "at": "0028-09-21T13:22:00",
+          "excerpt": "Я в детстве куда больше удивлялся тому, что другие так плохо плавают. — А слияние с Самэхадой? — ***спросил Итачи, подняв голову от бумаг.*** — Это другое. С ней я действительно меняюсь. Но ведь ты помнишь меня и без неё, Итачи-сан. Ничего человеческого она у ",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.048"
         }
       ],
       "projections": [
         {
-          "seen": "s51.text.047",
+          "seen": "s51.text.048",
           "state": "В кабинете Шики вместе с Кисамэ; договорился с Иватой о встрече утром 22.09 по работе Исиды."
         },
         {
@@ -8039,7 +8039,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.047",
+          "seen": "s51.text.048",
           "state": "В кабинете Шики, рассказал о письме ученика и планах пригласить его в Футигакурэ."
         },
         {
@@ -8049,7 +8049,7 @@
       "sources": [
         "recovery/cast/kisame.json",
         "recovery/HOT.json",
-        "s51.text.047"
+        "s51.text.048"
       ]
     },
     "konan": {
@@ -8454,8 +8454,7 @@
     "kuroda_shin": {
       "aliases": [
         "kuroda shin",
-        "Курода Син",
-        "kuroda_shin"
+        "Курода Син"
       ],
       "facts": [],
       "id": "kuroda_shin",
@@ -8479,8 +8478,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/kuroda_shin.json",
-        "s51.text.047"
+        "recovery/cast/kuroda_shin.json"
       ]
     },
     "kuroishi_hasumi": {
@@ -11207,7 +11205,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s51.text.047",
+          "seen": "s51.text.048",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "На поясном подвесе Шики, клинок защищён, цепь собрана.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -15017,7 +15015,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.047",
+        "s51.text.048",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -42044,7 +42042,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.047",
+          "seen": "s51.text.048",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46363,5 +46361,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5053
+  "source_turns_indexed": 5054
 }
