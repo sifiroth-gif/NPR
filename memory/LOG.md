@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.002: Сакура Харуно (`npc/sakura`)
+- s52.text.001: Сакура Харуно (`npc/sakura`)
 - s51.text.088: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.087: Нахар (бывший Суми) (`npc/nahar`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
 - s51.text.086: Нахар (бывший Суми) (`npc/nahar`), Сакура Харуно (`npc/sakura`), Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`)
@@ -58,6 +60,3 @@
 - s51.text.034: Тика Сихоин (`npc/tika_shihoin`)
 - s51.text.033: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.032: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `nahar_harness`
-- s51.text.031: Мугами Карин (`npc/karin`)
-- s51.text.030: Нахар (бывший Суми) (`npc/nahar`), Мугами Карин (`npc/karin`)
-- s51.text.029: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
