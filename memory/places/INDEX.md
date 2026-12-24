@@ -54,10 +54,10 @@
 - Кусагакуре, подземный комплекс УВБ · `places/kusagakure-podzemnyy-kompleks-uvb` · 20 ход(ов), s05–s08
 - Кусагакуре, Центральное управление · `places/kusagakure-tsentralnoe-upravlenie` · 20 ход(ов), s07–s11
 - Общество душ, Западный Руконгай · `places/obshchestvo-dush-zapadnyy-rukongay` · 20 ход(ов), s32–s32
+- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 20 ход(ов), s52–s52
 - Страна Рек, Седьмой колодец · `places/strana-rek-sedmoy-kolodets` · 20 ход(ов), s10–s10
 - Страна Травы, заброшенный сторожевой домик у юго-западного ответвления старой дороги · `places/strana-travy-zabroshennyy-storozhevoy-domik-u-yugo-zapadnogo` · 20 ход(ов), s13–s13
 - Ад, долина белого пепла · `places/ad-dolina-belogo-pepla` · 19 ход(ов), s34–s34
-- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 19 ход(ов), s52–s52
 - Страна Огня, Долина Завершения · `places/strana-ognya-dolina-zaversheniya` · 19 ход(ов), s09–s10
 - Страна Рек, убежище Акацуки · `places/strana-rek-ubezhishche-akatsuki` · 19 ход(ов), s11–s11
 - Страна Земли, северные выработки · `places/strana-zemli-severnye-vyrabotki` · 19 ход(ов), s44–s44
