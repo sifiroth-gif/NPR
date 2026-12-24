@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.086: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
 - s52.text.085: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_protector`, вещь `inv_sumi`
 - s52.text.084: Мугами Карин (`npc/karin`)
 - s52.text.082: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s52.text.029: Конан (`npc/konan`), Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`)
 - s52.text.028: Караульный внешних ворот Амэгакурэ (`npc/ame_gate_guard_s52`), Дежурный шиноби Амэгакурэ (`npc/ame_duty_escort_s52`), Конан (`npc/konan`)
 - s52.text.027: Нахар (бывший Суми) (`npc/nahar`), Орочимару (`npc/orochimaru`)
-- s52.text.026: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), вещь `inv_yui_anatomy_orochimaru_s52`
