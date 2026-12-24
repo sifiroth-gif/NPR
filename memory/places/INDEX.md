@@ -250,6 +250,7 @@
 - Западная граница Страны Огня, заброшенная переправа · `places/zapadnaya-granitsa-strany-ognya-zabroshennaya-pereprava` · 4 ход(ов), s23–s23
 - Ад, убежище за разрушенным мостом · `places/ad-ubezhishche-za-razrushennym-mostom` · 3 ход(ов), s36–s36
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
+- Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 3 ход(ов), s28–s52
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
@@ -297,7 +298,6 @@
 - Ад, кузницы · `places/ad-kuznitsy` · 2 ход(ов), s35–s35
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
-- Амэгакурэ, внешние ворота · `places/amegakure-vneshnie-vorota` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
 - Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
