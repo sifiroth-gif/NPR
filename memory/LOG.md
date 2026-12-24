@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.016: Орочимару (`npc/orochimaru`)
 - s52.text.015: Орочимару (`npc/orochimaru`)
 - s52.text.014: Орочимару (`npc/orochimaru`)
 - s52.text.013: Орочимару (`npc/orochimaru`)
@@ -60,4 +61,3 @@
 - s51.text.047: Кисамэ Хошигаки (`npc/kisame`), Курода Син (`npc/kuroda_shin`)
 - s51.text.046: Кисамэ Хошигаки (`npc/kisame`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.045: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Нахар (бывший Суми) (`npc/nahar`)
-- s51.text.044: Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
