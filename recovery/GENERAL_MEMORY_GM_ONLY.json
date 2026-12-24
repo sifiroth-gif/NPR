@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s51.text.081",
+  "cursor": "s51.text.082",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6898,7 +6898,7 @@
       "id": "kawaki",
       "kind": "npc",
       "label": "Каваки",
-      "mention_count": 36,
+      "mention_count": 37,
       "mentions": [
         {
           "at": "0028-09-12T13:09:00",
@@ -6906,13 +6906,6 @@
           "source": "archive/session-043-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s43.text.084"
-        },
-        {
-          "at": "0028-09-22T11:41:30",
-          "excerpt": "*** — Там был Момошики. Наруто, уже направлявшийся к кушетке, остановился. — Где? — Во мне. Сэнсэй его вытащил. Каваки спустился с подоконника. — Момошики? — ***переспросил он.*** — Да подождите вы! — ***Боруто вдруг повысил голос.*** — Ему плохо! Сакура присе",
-          "source": "archive/session-051-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s51.text.079"
         },
         {
           "at": "0028-09-22T11:42:00",
@@ -6927,21 +6920,28 @@
           "source": "archive/session-051-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s51.text.081"
+        },
+        {
+          "at": "0028-09-22T11:42:00",
+          "excerpt": "личия души и сознания ооцуцуки# **Пятница, 22 сентября 1305 года · 11:42** *Внутреннее пространство Каваки.* Шики сосредоточился на узле Кармы. Он не стал касаться его отростками. В случае Боруто для обнаружения Момошики этого и не потребовалось: самостоятельн",
+          "source": "archive/session-051-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s51.text.082"
         }
       ],
       "projections": [
         {
-          "seen": "s51.text.081",
-          "state": "Во внутреннем пространстве показывает левую ладонь, спрашивает о назначении сосуда и результате наблюдения."
+          "seen": "s51.text.082",
+          "state": "Во внутреннем пространстве, терпеливо дождался окончания бесконтактного осмотра, смотрит на ладонь; результат ещё не сообщён ему словами."
         },
         {
-          "state": "Во внутреннем пространстве показывает левую ладонь, спрашивает о назначении сосуда и результате наблюдения."
+          "state": "Во внутреннем пространстве, терпеливо дождался окончания бесконтактного осмотра, смотрит на ладонь; результат ещё не сообщён ему словами."
         }
       ],
       "sources": [
         "recovery/cast/kawaki.json",
         "recovery/HOT.json",
-        "s51.text.081"
+        "s51.text.082"
       ]
     },
     "keigo_shibata": {
@@ -20078,8 +20078,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s51.text.081",
-        "s51.text.080"
+        "s51.text.082",
+        "s51.text.080",
+        "s51.text.081"
       ]
     },
     "place:4b1f54d32334d872": {
@@ -42120,7 +42121,7 @@
       ],
       "projections": [
         {
-          "seen": "s51.text.081",
+          "seen": "s51.text.082",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46439,5 +46440,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5087
+  "source_turns_indexed": 5088
 }
