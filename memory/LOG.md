@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.093: Мугами Карин (`npc/karin`)
+- s52.text.092: Мугами Карин (`npc/karin`)
+- s52.text.091: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.090: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
 - s52.text.089: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.088: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
@@ -58,6 +61,3 @@
 - s52.text.036: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.035: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.034: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`, вещь `ame_academy_route_s52`
-- s52.text.033: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`)
-- s52.text.032: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`)
-- s52.text.031: Конан (`npc/konan`), Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
