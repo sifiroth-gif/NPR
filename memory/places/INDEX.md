@@ -297,6 +297,7 @@
 - За пределами человеческого мира, вход в Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-vkhod-v-les-chernoy-kozy` · 3 ход(ов), s23–s24
 - Ад, каменная впадина кузниц · `places/ad-kamennaya-vpadina-kuznits` · 2 ход(ов), s35–s35
 - Ад, кузницы · `places/ad-kuznitsy` · 2 ход(ов), s35–s35
+- Амэгакурэ, академия · `places/amegakure-akademiya` · 2 ход(ов), s52–s52
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
@@ -394,7 +395,6 @@
 - За пределами человеческого мира, нижний Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-nizhniy-les-chernoy-kozy` · 2 ход(ов), s24–s24
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
 - Ад, каменный уступ у разрушенного моста · `places/ad-kamennyy-ustup-u-razrushennogo-mosta` · 1 ход(ов), s36–s36
-- Амэгакурэ, академия · `places/amegakure-akademiya` · 1 ход(ов), s52–s52
 - Амэгакурэ, крытая торговая галерея над водохранилищем · `places/amegakure-krytaya-torgovaya-galereya-nad-vodokhranilishchem` · 1 ход(ов), s52–s52
 - Амэгакурэ, мемориальный сад · `places/amegakure-memorialnyy-sad` · 1 ход(ов), s28–s28
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
