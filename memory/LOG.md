@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.058: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), вещь `inv_yui_letter_oro_s52`
+- s52.text.057: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.056: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s52.text.055: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.054: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `inv_yui_anatomy_orochimaru_s52`
@@ -59,5 +61,3 @@
 - s52.text.001: Сакура Харуно (`npc/sakura`)
 - s51.text.088: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.087: Нахар (бывший Суми) (`npc/nahar`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`)
-- s51.text.086: Нахар (бывший Суми) (`npc/nahar`), Сакура Харуно (`npc/sakura`), Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`)
-- s51.text.085: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Нахар (бывший Суми) (`npc/nahar`)
