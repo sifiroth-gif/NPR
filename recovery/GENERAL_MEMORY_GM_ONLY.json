@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s52.text.006",
+  "cursor": "s52.text.007",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5008,6 +5008,94 @@
       ],
       "sources": [
         "recovery/cast/hisato_shrine_s20.json"
+      ]
+    },
+    "hokage_genetic_sample_hashirama_s23": {
+      "aliases": [
+        "hokage genetic sample hashirama s23",
+        "Генетический образец — Хаширама Сенджу"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_hashirama_s23",
+      "kind": "item",
+      "label": "Генетический образец — Хаширама Сенджу",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
+      ]
+    },
+    "hokage_genetic_sample_hiruzen_s23": {
+      "aliases": [
+        "hokage genetic sample hiruzen s23",
+        "Генетический образец — Хирузен Сарутоби"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_hiruzen_s23",
+      "kind": "item",
+      "label": "Генетический образец — Хирузен Сарутоби",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
+      ]
+    },
+    "hokage_genetic_sample_minato_s23": {
+      "aliases": [
+        "hokage genetic sample minato s23",
+        "Генетический образец — Минато Намикадзе"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_minato_s23",
+      "kind": "item",
+      "label": "Генетический образец — Минато Намикадзе",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.003"
+        }
+      ],
+      "sources": [
+        "s24.text.003"
+      ]
+    },
+    "hokage_genetic_sample_tobirama_s23": {
+      "aliases": [
+        "hokage genetic sample tobirama s23",
+        "Генетический образец — Тобирама Сенджу"
+      ],
+      "facts": [],
+      "id": "hokage_genetic_sample_tobirama_s23",
+      "kind": "item",
+      "label": "Генетический образец — Тобирама Сенджу",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "orochimaru",
+          "since": "s23.text.200",
+          "turn": "s24.text.005"
+        }
+      ],
+      "sources": [
+        "s24.text.005"
       ]
     },
     "hokage_reception_voice": {
@@ -11173,7 +11261,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s52.text.006",
+          "seen": "s52.text.007",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "При Шики, мысленно выразил интерес к противодействию мечника цепи и собственному управлению натяжением цепи в будущем спарринге.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11798,7 +11886,7 @@
       "id": "orochimaru",
       "kind": "npc",
       "label": "Орочимару",
-      "mention_count": 432,
+      "mention_count": 433,
       "mentions": [
         {
           "at": "0001-08-07T12:12:00",
@@ -11806,13 +11894,6 @@
           "source": "archive/session-002-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s02.text.046"
-        },
-        {
-          "at": "0028-09-18T12:03:00",
-          "excerpt": "Тело Орочимару, то в котором он сейчас полность воссоздано мной. Обито, половина тела раздавлена камнями, один глаз утрачен, далее реконструирован с помощью тканей хаширамы и белого Зет",
-          "source": "archive/session-049-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s49.text.027"
         },
         {
           "at": "0028-09-20T09:44:00",
@@ -11827,16 +11908,28 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.111"
+        },
+        {
+          "at": "0028-09-22T12:56:00",
+          "excerpt": "ура #максимально быстро в страну рисовых полей можно шагом в бездну Шики там был, хочу поговорить с Орочимару# **Пятница, 22 сентября 1305 года · 12:34–12:56** *Конохагакуре. Госпиталь.* — Понял, хорошо, — ***ответил Шики.*** Он завершил связь. — Я пойду, Саку",
+          "source": "archive/session-052-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s52.text.007"
         }
       ],
       "projections": [
         {
-          "seen": "s43.text.023",
-          "state": "Прислал Шики адрес своего исследовательского дома в Отагакуре, северная окраина у старого канала, с отметкой на карте. Согласился предупреждать о визите, дата не определена."
+          "seen": "s52.text.007",
+          "state": "Находится в своём исследовательском доме на северной окраине Отагакуре. Сам встретил Шики у двери, заметил изменение внешности и экипировки после августовской встречи, пригласил войти."
+        },
+        {
+          "state": "Находится в своём исследовательском доме на северной окраине Отагакуре. Сам встретил Шики у двери, заметил изменение внешности и экипировки после августовской встречи, пригласил войти."
         }
       ],
       "sources": [
-        "recovery/cast/orochimaru.json"
+        "recovery/cast/orochimaru.json",
+        "recovery/HOT.json",
+        "s52.text.007"
       ]
     },
     "orochimaru_scout_snake": {
@@ -15717,7 +15810,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s52.text.006",
         "s51.text.062",
         "s51.text.063",
         "s51.text.064",
@@ -15732,7 +15824,8 @@
         "s52.text.002",
         "s52.text.003",
         "s52.text.004",
-        "s52.text.005"
+        "s52.text.005",
+        "s52.text.006"
       ]
     },
     "place:1f89f4b911373863": {
@@ -35670,6 +35763,25 @@
         "s12.text.083"
       ]
     },
+    "place:e24fc9f9a87d7759": {
+      "aliases": [
+        "place:e24fc9f9a87d7759",
+        "Отагакуре, северная окраина, исследовательский дом Орочимару, у входа",
+        "Отагакуре",
+        "северная окраина",
+        "исследовательский дом Орочимару"
+      ],
+      "facts": [],
+      "id": "place:e24fc9f9a87d7759",
+      "kind": "place",
+      "label": "Отагакуре, северная окраина, исследовательский дом Орочимару, у входа",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s52.text.007"
+      ]
+    },
     "place:e2611646fcdaf297": {
       "aliases": [
         "place:e2611646fcdaf297",
@@ -41151,16 +41263,13 @@
       ],
       "projections": [
         {
-          "seen": "s52.text.006",
-          "state": "Продолжает заполнять карту в смотровой. Знает о желании Шики тренироваться с Саске; советует сегодня воздержаться от спарринга, в дальнейшем договориться с Саске напрямую."
-        },
-        {
-          "state": "Продолжает заполнять карту в смотровой. Знает о желании Шики тренироваться с Саске; советует сегодня воздержаться от спарринга, в дальнейшем договориться с Саске напрямую."
+          "seen": "s52.text.007",
+          "state": "Шики покинул смотровую самостоятельно. Сакура осталась заполнять карту, обещала сообщить результаты исследования."
         }
       ],
       "sources": [
         "recovery/cast/sakura.json",
-        "recovery/HOT.json"
+        "s52.text.007"
       ]
     },
     "sarada": {
@@ -42139,7 +42248,7 @@
       ],
       "projections": [
         {
-          "seen": "s52.text.006",
+          "seen": "s52.text.007",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -44800,8 +44909,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/tobirama.json",
-        "s52.text.006"
+        "recovery/cast/tobirama.json"
       ]
     },
     "torgovka": {
@@ -46456,8 +46564,36 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_hashirama_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_tobirama_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_minato_s23",
+      "source": "s24.text.003",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
+    },
+    {
+      "from": "hokage_genetic_sample_hiruzen_s23",
+      "source": "s24.text.005",
+      "status": "projected",
+      "to": "orochimaru",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5100
+  "source_turns_indexed": 5101
 }

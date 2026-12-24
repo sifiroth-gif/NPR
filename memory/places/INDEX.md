@@ -509,6 +509,7 @@
 - Окрестности Футигакурэ, выше старой переправы · `places/okrestnosti-futigakure-vyshe-staroy-perepravy` · 1 ход(ов), s49–s49
 - Остров Сигэ, лестничный пролёт санитарной станции · `places/ostrov-sige-lestnichnyy-prolet-sanitarnoy-stantsii` · 1 ход(ов), s44–s44
 - Остров Сигэ, вестибюль санитарной станции · `places/ostrov-sige-vestibyul-sanitarnoy-stantsii` · 1 ход(ов), s44–s44
+- Отагакуре, северная окраина · `places/otagakure-severnaya-okraina` · 1 ход(ов), s52–s52
 - Отогакуре, подземный вход Кагэн · `places/otogakure-podzemnyy-vkhod-kagen` · 1 ход(ов), s08–s08
 - Передовой пост Сунагакуре, сухая долина на дороге к Стране Ветра · `places/peredovoy-post-sunagakure-sukhaya-dolina-na-doroge-k-strane-` · 1 ход(ов), s11–s11
 - Полевой штаб дивизии Какаши · `places/polevoy-shtab-divizii-kakashi` · 1 ход(ов), s28–s28
