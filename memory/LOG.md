@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.047: Кисамэ Хошигаки (`npc/kisame`), Курода Син (`npc/kuroda_shin`)
 - s51.text.046: Кисамэ Хошигаки (`npc/kisame`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.045: Итачи Учиха (`npc/itachi`), Кисамэ Хошигаки (`npc/kisame`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.044: Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
@@ -39,4 +40,3 @@
 - s50.text.135: Боруто Узумаки (`npc/boruto`)
 - s50.text.134: Боруто Узумаки (`npc/boruto`)
 - s50.text.133: Боруто Узумаки (`npc/boruto`)
-- s50.text.132: Боруто Узумаки (`npc/boruto`)
