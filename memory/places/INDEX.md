@@ -137,6 +137,7 @@
 - Страна Огня, северо-восточные предгорья · `places/strana-ognya-severo-vostochnye-predgorya` · 8 ход(ов), s25–s25
 - Страна Рек, широкая речная отмель возле дома Мугами · `places/strana-rek-shirokaya-rechnaya-otmel-vozle-doma-mugami` · 8 ход(ов), s37–s37
 - Сунагакуре, центральный госпиталь · `places/sunagakure-tsentralnyy-gospital` · 8 ход(ов), s11–s11
+- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 8 ход(ов), s51–s51
 - Внутреннее пространство Наруто, снаружи охраняемый дом у пристани · `places/vnutrennee-prostranstvo-naruto-snaruzhi-okhranyaemyy-dom-u-p` · 8 ход(ов), s23–s23
 - Восточное побережье Страны Огня, охраняемый дом у пристани · `places/vostochnoe-poberezhe-strany-ognya-okhranyaemyy-dom-u-pristan` · 8 ход(ов), s23–s23
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
@@ -155,7 +156,6 @@
 - Страна Земли, старый обогатительный корпус · `places/strana-zemli-staryy-obogatitelnyy-korpus` · 7 ход(ов), s44–s44
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
 - Сунагакуре, западная мастерская кукловодов · `places/sunagakure-zapadnaya-masterskaya-kuklovodov` · 7 ход(ов), s18–s18
-- Внутреннее пространство Боруто, физически госпиталь Конохи · `places/vnutrennee-prostranstvo-boruto-fizicheski-gospital-konokhi` · 7 ход(ов), s51–s51
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
