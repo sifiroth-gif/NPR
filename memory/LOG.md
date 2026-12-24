@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.090: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
 - s52.text.089: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.088: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
 - s52.text.087: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
@@ -60,4 +61,3 @@
 - s52.text.033: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.032: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`)
 - s52.text.031: Конан (`npc/konan`), Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
-- s52.text.030: Конан (`npc/konan`)
