@@ -221,6 +221,7 @@
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
+- Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 4 ход(ов), s52–s52
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
 - Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19
@@ -306,7 +307,6 @@
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
-- Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 2 ход(ов), s52–s52
 - Футигакурэ, закрытая тренировочная площадка внутренней службы безопасности · `places/futigakure-zakrytaya-trenirovochnaya-ploshchadka-vnutrenney-` · 2 ход(ов), s52–s52
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
