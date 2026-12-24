@@ -61,4 +61,3 @@
 - s52.text.026: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.025: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.024: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`)
-- s52.text.023: Орочимару (`npc/orochimaru`), Мидзуно (`npc/oto_lab_mizuno`), Кондо (`npc/oto_lab_senior`), вещь `inv_yui_anatomy_orochimaru_s52`, бой
