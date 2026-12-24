@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.045: Конан (`npc/konan`), Нахар (бывший Суми) (`npc/nahar`), Итачи Учиха (`npc/itachi`), iwata (`npc/iwata`), вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.044: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_communicator`
 - s52.text.043: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_communicator`
 - s52.text.042: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`)
@@ -60,4 +61,3 @@
 - s51.text.076: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s51.text.075: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
 - s51.text.074: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
-- s51.text.073: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`), бой
