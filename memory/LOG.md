@@ -2,6 +2,10 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.054: Боруто Узумаки (`npc/boruto`)
+- s51.text.053: Боруто Узумаки (`npc/boruto`)
+- s51.text.052: Боруто Узумаки (`npc/boruto`)
+- s51.text.051: Сэкино Рёхэй (`npc/sekino_ryohei`), Боруто Узумаки (`npc/boruto`)
 - s51.text.050: Сэкино Рёхэй (`npc/sekino_ryohei`)
 - s51.text.049: Кисамэ Хошигаки (`npc/kisame`), Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.048: Кисамэ Хошигаки (`npc/kisame`)
@@ -36,7 +40,3 @@
 - s50.text.142: Боруто Узумаки (`npc/boruto`)
 - s50.text.141: Боруто Узумаки (`npc/boruto`)
 - s50.text.140: Боруто Узумаки (`npc/boruto`)
-- s50.text.139: Боруто Узумаки (`npc/boruto`)
-- s50.text.138: Боруто Узумаки (`npc/boruto`)
-- s50.text.137: Боруто Узумаки (`npc/boruto`), вещь `shiki_hiraishin_boruto_coin_s50`
-- s50.text.136: Боруто Узумаки (`npc/boruto`), вещь `shiki_hiraishin_boruto_coin_s50`
