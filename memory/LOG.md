@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.065: Боруто Узумаки (`npc/boruto`), Неизвестный тонкий пришелец (`npc/momoshiki`)
 - s51.text.064: Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`)
 - s51.text.063: Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`)
 - s51.text.062: Сакура Харуно (`npc/sakura`), Боруто Узумаки (`npc/boruto`), Каваки (`npc/kawaki`), Наруто Узумаки (`npc/naruto`)
