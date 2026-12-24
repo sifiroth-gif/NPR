@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.084: Сакура Харуно (`npc/sakura`), Наруто Узумаки (`npc/naruto`), Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.083: Каваки (`npc/kawaki`), Боруто Узумаки (`npc/boruto`), Наруто Узумаки (`npc/naruto`), Сакура Харуно (`npc/sakura`)
 - s51.text.082: Каваки (`npc/kawaki`)
 - s51.text.081: Каваки (`npc/kawaki`)
