@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.056: Боруто Узумаки (`npc/boruto`)
+- s51.text.055: Боруто Узумаки (`npc/boruto`), вещь `inv_senkage_mantle`
 - s51.text.054: Боруто Узумаки (`npc/boruto`)
 - s51.text.053: Боруто Узумаки (`npc/boruto`)
 - s51.text.052: Боруто Узумаки (`npc/boruto`)
@@ -38,5 +40,3 @@
 - s50.text.144: Боруто Узумаки (`npc/boruto`)
 - s50.text.143: Боруто Узумаки (`npc/boruto`)
 - s50.text.142: Боруто Узумаки (`npc/boruto`)
-- s50.text.141: Боруто Узумаки (`npc/boruto`)
-- s50.text.140: Боруто Узумаки (`npc/boruto`)
