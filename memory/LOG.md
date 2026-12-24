@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.072: Мугами Карин (`npc/karin`)
+- s52.text.071: Мугами Карин (`npc/karin`)
+- s52.text.070: Мугами Карин (`npc/karin`)
 - s52.text.069: Мугами Карин (`npc/karin`)
 - s52.text.068: Мугами Карин (`npc/karin`)
 - s52.text.067: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
@@ -59,6 +62,3 @@
 - s52.text.015: Орочимару (`npc/orochimaru`)
 - s52.text.014: Орочимару (`npc/orochimaru`)
 - s52.text.013: Орочимару (`npc/orochimaru`)
-- s52.text.012: Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`
-- s52.text.011: Орочимару (`npc/orochimaru`)
-- s52.text.010: Орочимару (`npc/orochimaru`)
