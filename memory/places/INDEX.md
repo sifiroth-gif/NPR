@@ -252,6 +252,7 @@
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
+- Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
 - Футигакурэ, улица возле госпиталя · `places/futigakure-ulitsa-vozle-gospitalya` · 3 ход(ов), s50–s50
 - Киригакурэ, кабинет Мидзукагэ · `places/kirigakure-kabinet-midzukage` · 3 ход(ов), s44–s44
@@ -299,7 +300,6 @@
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
-- Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 2 ход(ов), s51–s51
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01

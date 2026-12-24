@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s51.text.034: Тика Сихоин (`npc/tika_shihoin`)
 - s51.text.033: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`)
 - s51.text.032: Тика Сихоин (`npc/tika_shihoin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `nahar_harness`
 - s51.text.031: Мугами Карин (`npc/karin`)
@@ -40,4 +41,3 @@
 - s50.text.122: Боруто Узумаки (`npc/boruto`)
 - s50.text.121: Боруто Узумаки (`npc/boruto`), бой
 - s50.text.120: Боруто Узумаки (`npc/boruto`), бой
-- s50.text.119: Боруто Узумаки (`npc/boruto`), бой
