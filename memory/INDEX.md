@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s52.text.096`
+# Карта мира NPR · на ходе `s52.text.097`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,10 +6,10 @@
 - места · `places/INDEX` (651) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (464)
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
+- Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
 - Мугами Юи — Старшая дочь · `npc/mugami_yui`
-- Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar`
 - Каваки — Тёмные волосы, выбритые светлые виски, знак IX под левым гл… · `npc/kawaki`
 - Наруто Узумаки (Наруто, Узумаки) — генин, участник (на 1283, экзамен) · `npc/naruto`
 - iwata —  · `npc/iwata`
@@ -474,7 +474,7 @@
 ## Давние линии (49, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/civilian_resettlement_logistics`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (346)
+## Вещи (347)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -565,6 +565,7 @@
 - `inv_strap` · `items/inv_strap`
 - `inv_sumi` · `items/inv_sumi`
 - `inv_sumi_old_scabbard` · `items/inv_sumi_old_scabbard`
+- `inv_training_bag_s52` · `items/inv_training_bag_s52`
 - `inv_yui_anatomy_orochimaru_s52` · `items/inv_yui_anatomy_orochimaru_s52`
 - `inv_yui_letter_oro_s52` · `items/inv_yui_letter_oro_s52`
 - `iron_kagero_friendship_agreement` · `items/iron_kagero_friendship_agreement`
