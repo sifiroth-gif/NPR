@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.113: Мугами Карин (`npc/karin`)
 - s52.text.112: Мугами Карин (`npc/karin`)
 - s52.text.111: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_protector`, вещь `inv_senkage_mantle`, вещь `inv_coat`, вещь `inv_strap`, вещь `inv_belts`
 - s52.text.110: Мугами Юи (`npc/mugami_yui`), вещь `inv_footwear`
@@ -60,4 +61,3 @@
 - s52.text.056: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s52.text.055: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.054: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `inv_yui_anatomy_orochimaru_s52`
-- s52.text.053: вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `inv_yui_anatomy_orochimaru_s52`
