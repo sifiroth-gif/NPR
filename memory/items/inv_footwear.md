@@ -2,10 +2,10 @@
 
 - name: Тёмные сандалии и обмотки голеней
 - holder: shiki
-- where: home:прихожая
-- state: Сандалии сняты.
+- where: worn
+- state: Сандалии надеты.
 - since: s19.text.046
-- turn: s52.text.129
+- turn: s52.text.134
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 
 ## Изменения по ходам
@@ -23,3 +23,4 @@
 - s52.text.118: was: where: home:прихожая; now: where: worn; state: Сандалии надеты для тренировки.; why: Выход из дома.
 - s52.text.119: now: where: worn; state: Сандалии и обмотки надеты.; why: Штатное снаряжение.
 - s52.text.129: now: where: home:прихожая; state: Сандалии сняты.; why: Возвращение домой.
+- s52.text.134: now: where: worn; state: Сандалии надеты.; why: Экипировка.

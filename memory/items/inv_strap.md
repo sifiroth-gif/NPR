@@ -2,10 +2,10 @@
 
 - name: Диагональная перевязь с пряжками
 - holder: shiki
-- where: home:место хранения экипировки
-- state: Перевязь снята.
+- where: worn
+- state: Перевязь надета.
 - since: s19.text.046
-- turn: s52.text.129
+- turn: s52.text.134
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
@@ -20,3 +20,4 @@
 - s52.text.111: was: where: worn; now: where: home:спальня; state: Перевязь снята.; why: Домашняя одежда.
 - s52.text.119: now: where: worn; state: Диагональная перевязь надета.; why: Штатное снаряжение.
 - s52.text.129: now: where: home:место хранения экипировки; state: Перевязь снята.; why: Переодевание.
+- s52.text.134: now: where: worn; state: Перевязь надета.; why: Экипировка.

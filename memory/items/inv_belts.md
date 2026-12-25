@@ -2,10 +2,10 @@
 
 - name: Поясные ремни и подвесы
 - holder: shiki
-- where: home:место хранения экипировки
-- state: Ремни сняты.
+- where: worn
+- state: Ремни надеты.
 - since: s19.text.046
-- turn: s52.text.129
+- turn: s52.text.134
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 
 ## Изменения по ходам
@@ -23,3 +23,4 @@
 - s52.text.111: was: where: worn; now: where: home:спальня; state: Штатные ремни сняты.; why: Домашняя одежда.
 - s52.text.119: now: where: worn; state: Ремни и подвесы надеты.; why: Штатное снаряжение.
 - s52.text.129: now: where: home:место хранения экипировки; state: Ремни сняты.; why: Переодевание.
+- s52.text.134: now: where: worn; state: Ремни надеты.; why: Экипировка.
