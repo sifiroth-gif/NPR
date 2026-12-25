@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.155: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.154: Мугами Карин (`npc/karin`)
 - s52.text.153: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`
 - s52.text.152: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
@@ -59,4 +60,3 @@
 - s52.text.098: Мугами Юи (`npc/mugami_yui`)
 - s52.text.097: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_coat`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_protector`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `inv_senkage_mantle`, вещь `fuchikage_hat`, вещь `inv_training_bag_s52`
 - s52.text.096: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), вещь `inv_yui_letter_oro_s52`
-- s52.text.095: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`
