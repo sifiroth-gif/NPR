@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.126: Цунадэ (`npc/tsunade`)
 - s52.text.125: Цунадэ (`npc/tsunade`)
 - s52.text.124: Цунадэ (`npc/tsunade`)
 - s52.text.123: Цунадэ (`npc/tsunade`)
@@ -60,4 +61,3 @@
 - s52.text.069: Мугами Карин (`npc/karin`)
 - s52.text.068: Мугами Карин (`npc/karin`)
 - s52.text.067: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s52.text.066: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
