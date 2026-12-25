@@ -565,6 +565,7 @@
 - Страна Огня, западная дорога из восточной гавани · `places/strana-ognya-zapadnaya-doroga-iz-vostochnoy-gavani` · 1 ход(ов), s14–s14
 - Страна Рек, берег у склада возле старой переправы · `places/strana-rek-bereg-u-sklada-vozle-staroy-perepravy` · 1 ход(ов), s42–s42
 - Страна Рек, береговая тропинка к дому Мугами · `places/strana-rek-beregovaya-tropinka-k-domu-mugami` · 1 ход(ов), s41–s41
+- Страна Рек, безымянное каменистое плато · `places/strana-rek-bezymyannoe-kamenistoe-plato` · 1 ход(ов), s52–s52
 - Страна Рек, дорога из Нижнего Сирана к дому Мугами · `places/strana-rek-doroga-iz-nizhnego-sirana-k-domu-mugami` · 1 ход(ов), s38–s38
 - Страна Рек, дорога к Мьёбокудзану · `places/strana-rek-doroga-k-mebokudzanu` · 1 ход(ов), s22–s22
 - Страна Рек, дорога к южному перевалу · `places/strana-rek-doroga-k-yuzhnomu-perevalu` · 1 ход(ов), s12–s12
