@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.151: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_riku_sailboat_project_s52`
 - s52.text.150: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
 - s52.text.149: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), вещь `inv_riku_sailboat_project_s52`
 - s52.text.148: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), Мугами Рику (`npc/mugami_riku`)
@@ -59,4 +60,3 @@
 - s52.text.094: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
 - s52.text.093: Мугами Карин (`npc/karin`)
 - s52.text.092: Мугами Карин (`npc/karin`)
-- s52.text.091: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`)
