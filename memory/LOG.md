@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.107: Накамура Михо (`npc/aoki_doctor_miho`), Мугами Карин (`npc/karin`)
 - s52.text.106: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`)
 - s52.text.105: Накамура Михо (`npc/aoki_doctor_miho`), Мугами Карин (`npc/karin`)
 - s52.text.104: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`)
@@ -60,4 +61,3 @@
 - s52.text.050: вещь `inv_communicator`, вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.049: вещь `inv_communicator`
 - s52.text.048: Нахар (бывший Суми) (`npc/nahar`)
-- s52.text.047: Нахар (бывший Суми) (`npc/nahar`)
