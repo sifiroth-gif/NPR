@@ -260,6 +260,7 @@
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
+- Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 3 ход(ов), s52–s52
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
@@ -309,7 +310,6 @@
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
-- Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 2 ход(ов), s52–s52
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Футигакурэ, закрытая тренировочная площадка внутренней службы безопасности · `places/futigakure-zakrytaya-trenirovochnaya-ploshchadka-vnutrenney-` · 2 ход(ов), s52–s52
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
