@@ -5,12 +5,11 @@
 - where: worn
 - state: На лбу.
 - since: s43.text.026
-- turn: s52.text.134
+- turn: s52.text.135
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
 ## Изменения по ходам
-- s48.text.085: where: home:прихожая; state: Снят.
 - s48.text.091: was: where: worn; now: where: home:прихожая; state: Снят накануне, не надет утром.
 - s49.text.002: was: where: home:прихожая; now: where: worn; state: Протектор на плече.
 - s49.text.058: was: where: worn; now: where: home:место хранения экипировки; state: Снят.
@@ -25,3 +24,4 @@
 - s52.text.119: now: where: worn; state: На лбу, длинные нефритовые ленты за спиной.; why: Штатное снаряжение.
 - s52.text.129: now: where: home:спальня; state: Снят.; why: Переодевание.
 - s52.text.134: now: where: worn; state: На лбу.; why: Экипировка.
+- s52.text.135: now: where: worn; state: На лбу.; why: Переодевание.
