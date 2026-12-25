@@ -258,6 +258,7 @@
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
+- Футигакурэ, библиотека · `places/futigakure-biblioteka` · 3 ход(ов), s52–s52
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
@@ -304,7 +305,6 @@
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
-- Футигакурэ, библиотека · `places/futigakure-biblioteka` · 2 ход(ов), s52–s52
 - Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
