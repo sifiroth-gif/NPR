@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.111: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_protector`, вещь `inv_senkage_mantle`, вещь `inv_coat`, вещь `inv_strap`, вещь `inv_belts`
 - s52.text.110: Мугами Юи (`npc/mugami_yui`), вещь `inv_footwear`
 - s52.text.109: Мугами Юи (`npc/mugami_yui`), Нахар (бывший Суми) (`npc/nahar`), вещь `fuchikage_hat`, вещь `inv_training_bag_s52`, бой
 - s52.text.108: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `fuchikage_hat`, вещь `inv_training_bag_s52`, бой
@@ -60,4 +61,3 @@
 - s52.text.054: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.053: вещь `inv_senkage_mantle`, вещь `inv_sumi`, вещь `inv_yui_anatomy_orochimaru_s52`
 - s52.text.052: Нахар (бывший Суми) (`npc/nahar`), Каваки (`npc/kawaki`), Наруто Узумаки (`npc/naruto`), бой
-- s52.text.051: Нахар (бывший Суми) (`npc/nahar`), вещь `inv_yui_anatomy_orochimaru_s52`, вещь `inv_senkage_mantle`, вещь `inv_sumi`, бой
