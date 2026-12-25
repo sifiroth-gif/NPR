@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.140: iwata (`npc/iwata`)
 - s52.text.139: iwata (`npc/iwata`)
 - s52.text.138: iwata (`npc/iwata`)
 - s52.text.137: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s52.text.084: Мугами Карин (`npc/karin`)
 - s52.text.082: Мугами Карин (`npc/karin`)
 - s52.text.081: Мугами Юи (`npc/mugami_yui`)
-- s52.text.080: Мугами Юи (`npc/mugami_yui`)
