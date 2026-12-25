@@ -225,6 +225,7 @@
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
+- Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 4 ход(ов), s52–s52
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
 - Конохагакуре, улица у резиденции Хокагэ · `places/konokhagakure-ulitsa-u-rezidentsii-khokage` · 4 ход(ов), s19–s19
@@ -260,7 +261,6 @@
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
-- Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 3 ход(ов), s52–s52
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
 - Футигакурэ, улица у моста · `places/futigakure-ulitsa-u-mosta` · 3 ход(ов), s47–s47
