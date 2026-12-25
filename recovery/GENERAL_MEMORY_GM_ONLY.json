@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s52.text.144",
+  "cursor": "s52.text.146",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3123,6 +3123,32 @@
         "recovery/cast/fuchi_secretary.json"
       ]
     },
+    "fuchi_shipyard_chief": {
+      "aliases": [
+        "fuchi shipyard chief",
+        "fuchi_shipyard_chief"
+      ],
+      "facts": [],
+      "id": "fuchi_shipyard_chief",
+      "kind": "npc",
+      "label": "fuchi_shipyard_chief",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "seen": "s52.text.146",
+          "state": "25.09.1305 вечером в конторе разбирал требование рабочего Ноды об оплате воскресной смены. Сказал, что смена не согласована с ним; назначил разговор Ноде и мастеру на завтра. Принял прибывшего Шики, предложил стул, пока не знает цели визита."
+        },
+        {
+          "state": "25.09.1305 вечером в конторе разбирал требование рабочего Ноды об оплате воскресной смены. Сказал, что смена не согласована с ним; назначил разговор Ноде и мастеру на завтра. Принял прибывшего Шики, предложил стул, пока не знает цели визита."
+        }
+      ],
+      "sources": [
+        "recovery/cast/fuchi_shipyard_chief.json",
+        "recovery/HOT.json",
+        "s52.text.146"
+      ]
+    },
     "fuchi_treasurer": {
       "aliases": [
         "fuchi treasurer",
@@ -5655,11 +5681,12 @@
       "projections": [
         {
           "holder": "shiki",
-          "since": "s52.text.144"
+          "since": "s52.text.144",
+          "turn": "s52.text.145"
         }
       ],
       "sources": [
-        "s52.text.144"
+        "s52.text.145"
       ]
     },
     "inv_senkage_mantle": {
@@ -11353,7 +11380,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s52.text.144",
+          "seen": "s52.text.146",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "Во второй половине дня ненадолго возобновил зрительное восприятие Шики, заметил проект для Рику, напомнил о самостоятельности сына. Самостоятельно отказался от дальнейшей тренировки сегодня; ослабил сенсорное присутствие, не отключился полностью.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11368,8 +11395,7 @@
       ],
       "sources": [
         "recovery/cast/nahar.json",
-        "recovery/HOT.json",
-        "s52.text.144"
+        "recovery/HOT.json"
       ]
     },
     "nahar_harness": {
@@ -28443,8 +28469,9 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s52.text.142",
         "s52.text.144",
-        "s52.text.142"
+        "s52.text.145"
       ]
     },
     "place:916de094a67affc1": {
@@ -35602,6 +35629,24 @@
       "projections": [],
       "sources": [
         "s20.text.092"
+      ]
+    },
+    "place:d9b04466076b37e5": {
+      "aliases": [
+        "place:d9b04466076b37e5",
+        "Футигакурэ, судостроительная верфь, контора",
+        "Футигакурэ",
+        "судостроительная верфь"
+      ],
+      "facts": [],
+      "id": "place:d9b04466076b37e5",
+      "kind": "place",
+      "label": "Футигакурэ, судостроительная верфь, контора",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s52.text.146"
       ]
     },
     "place:d9e438c0e402604d": {
@@ -42965,7 +43010,7 @@
       ],
       "projections": [
         {
-          "seen": "s52.text.144",
+          "seen": "s52.text.146",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -42974,8 +43019,7 @@
       ],
       "sources": [
         "recovery/cast/shiki.json",
-        "recovery/HOT.json",
-        "s52.text.144"
+        "recovery/HOT.json"
       ]
     },
     "shiki_carried_gear_s35": {
@@ -47271,12 +47315,12 @@
     },
     {
       "from": "inv_riku_sailboat_project_s52",
-      "source": "s52.text.144",
+      "source": "s52.text.145",
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5238
+  "source_turns_indexed": 5240
 }
