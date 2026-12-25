@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s52.text.141",
+  "cursor": "s52.text.142",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -6096,8 +6096,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/iwata.json",
-        "s52.text.141"
+        "recovery/cast/iwata.json"
       ]
     },
     "izuhara_kasane": {
@@ -11333,7 +11332,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s52.text.141",
+          "seen": "s52.text.142",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "После возвращения домой отказался сегодня заниматься и смотреть через Шики, самостоятельно отключил полный сенсорный поток. Внутренний голос доступен.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -15325,7 +15324,6 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s52.text.141",
         "s46.text.018",
         "s46.text.019",
         "s46.text.027",
@@ -15348,7 +15346,8 @@
         "s46.text.044",
         "s46.text.045",
         "s46.text.046",
-        "s46.text.047"
+        "s46.text.047",
+        "s46.text.048"
       ]
     },
     "place:1a475cfee4b007d1": {
@@ -28405,6 +28404,24 @@
       "projections": [],
       "sources": [
         "s04.text.065"
+      ]
+    },
+    "place:9150faa0fef8692a": {
+      "aliases": [
+        "place:9150faa0fef8692a",
+        "Футигакурэ, библиотека",
+        "Футигакурэ",
+        "библиотека"
+      ],
+      "facts": [],
+      "id": "place:9150faa0fef8692a",
+      "kind": "place",
+      "label": "Футигакурэ, библиотека",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s52.text.142"
       ]
     },
     "place:916de094a67affc1": {
@@ -42906,7 +42923,7 @@
       ],
       "projections": [
         {
-          "seen": "s52.text.141",
+          "seen": "s52.text.142",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -47211,5 +47228,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5235
+  "source_turns_indexed": 5236
 }
