@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.128: Цунадэ (`npc/tsunade`), Джирайя (`npc/jiraiya`), Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `shiki_carried_gear_s35`
 - s52.text.127: Цунадэ (`npc/tsunade`), Джирайя (`npc/jiraiya`), Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, бой
 - s52.text.126: Цунадэ (`npc/tsunade`)
 - s52.text.125: Цунадэ (`npc/tsunade`)
@@ -60,4 +61,3 @@
 - s52.text.071: Мугами Карин (`npc/karin`)
 - s52.text.070: Мугами Карин (`npc/karin`)
 - s52.text.069: Мугами Карин (`npc/karin`)
-- s52.text.068: Мугами Карин (`npc/karin`)
