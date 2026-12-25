@@ -30,8 +30,9 @@ RULES = {
     "AGENTS.md": 9100,
     "campaigns/shiki/GM_CORE.md": 23400,
     "skills/dark-literary-gm/SKILL.md": 11700,
-    "campaigns/shiki/SHIKI.md": 19500,
-    "campaigns/shiki/ref/TECHNIQUES.md": 39000,
+    # 25.12.2026: расширяем бюджет канона и техник, не вытесняя действительные сведения.
+    "campaigns/shiki/SHIKI.md": 24000,
+    "campaigns/shiki/ref/TECHNIQUES.md": 48000,
     "campaigns/shiki/ref/NEMERA.md": 10400,
     "skills/dark-literary-gm/references/horror-masters.md": 7800,
     "campaigns/shiki/BOOT.md": 3120,
@@ -48,7 +49,7 @@ ACT_CLOSE = "закрыть сессию (SESSION_CLOSE.json)"
 ACT_TRIM = "разгрузить прошлые сессии (MEMORY_TRIM.json; текущая сессия остаётся)"
 ACT_RAISE = "поднять предел (хранитель)"
 ACT_CHAT = "открыть новый чат: сессия продолжится с NEXT.next_id, правила перечитаются"
-CHAT_TURNS = 50          # ходов в одном чате ведущего, после которых правила вымываются (s10.text.093)
+CHAT_TURNS = 50          # рекомендательный порог смены чата, не блокировка и не предел сессии
 ACT_RULE = "заменить правило или перенести в ref/"
 
 
@@ -85,7 +86,7 @@ def check(state_dir, hot, *, hot_bytes, secret_bytes, engine=ENGINE):
     chat = (hot.get("fold") or {}).get("chat") or {}
     if int(chat.get("turns") or 0) >= CHAT_TURNS * WARN:
         items.append({"key": "chat", "what": f"чат ведущего идёт {chat['turns']} ходов (с {chat.get('since')}): "
-                                             "правила со старта вымываются, вёрстка и канон теряются",
+                                             "рекомендация открыть новый чат для снижения риска потери контекста; игра не блокируется",
                       "acts": [ACT_CHAT], "over": chat["turns"] > CHAT_TURNS})
     path = state_dir / STATE
     try:
