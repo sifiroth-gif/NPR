@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.116: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s52.text.115: Мугами Карин (`npc/karin`)
 - s52.text.114: Мугами Карин (`npc/karin`)
 - s52.text.113: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s52.text.059: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_yui_letter_oro_s52`
 - s52.text.058: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), вещь `inv_yui_letter_oro_s52`
 - s52.text.057: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s52.text.056: Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
