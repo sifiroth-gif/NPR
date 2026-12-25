@@ -5,7 +5,7 @@
 - Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 399 ход(ов), s30–s36
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 259 ход(ов), s20–s26
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
-- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 148 ход(ов), s44–s52
+- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 149 ход(ов), s44–s52
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 85 ход(ов), s15–s50
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 81 ход(ов), s01–s52
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 79 ход(ов), s46–s52
