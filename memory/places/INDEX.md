@@ -399,6 +399,7 @@
 - За пределами человеческого мира, открытая граница врат Нуга и Йеба · `places/za-predelami-chelovecheskogo-mira-otkrytaya-granitsa-vrat-nu` · 2 ход(ов), s23–s23
 - Ад, каменный уступ у разрушенного моста · `places/ad-kamennyy-ustup-u-razrushennogo-mosta` · 1 ход(ов), s36–s36
 - Амэгакурэ, крытая торговая галерея над водохранилищем · `places/amegakure-krytaya-torgovaya-galereya-nad-vodokhranilishchem` · 1 ход(ов), s52–s52
+- Амэгакурэ, крытый мост над водохранилищем у академии · `places/amegakure-krytyy-most-nad-vodokhranilishchem-u-akademii` · 1 ход(ов), s52–s52
 - Амэгакурэ, мемориальный сад · `places/amegakure-memorialnyy-sad` · 1 ход(ов), s28–s28
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
