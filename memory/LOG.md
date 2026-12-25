@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s52.text.120: Нахар (бывший Суми) (`npc/nahar`), бой
 - s52.text.119: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `shiki_carried_gear_s35`, бой
 - s52.text.118: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_footwear`
 - s52.text.117: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
@@ -60,4 +61,3 @@
 - s52.text.063: вещь `inv_yui_letter_oro_s52`
 - s52.text.062: Мугами Карин (`npc/karin`), вещь `inv_yui_letter_oro_s52`
 - s52.text.061: Мугами Карин (`npc/karin`)
-- s52.text.060: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_yui_letter_oro_s52`
