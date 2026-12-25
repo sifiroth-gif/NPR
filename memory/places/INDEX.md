@@ -154,6 +154,7 @@
 - Полигон №44, Центральная башня · `places/poligon-n44-tsentralnaya-bashnya` · 7 ход(ов), s01–s01
 - Рьючидо, логово Манды · `places/ryuchido-logovo-mandy` · 7 ход(ов), s29–s41
 - Страна Огня, западные провинции · `places/strana-ognya-zapadnye-provintsii` · 7 ход(ов), s16–s17
+- Страна Рек, безымянное каменистое плато · `places/strana-rek-bezymyannoe-kamenistoe-plato` · 7 ход(ов), s52–s52
 - Страна Рек, новый дом Мугами · `places/strana-rek-novyy-dom-mugami` · 7 ход(ов), s28–s28
 - Страна Земли, старый обогатительный корпус · `places/strana-zemli-staryy-obogatitelnyy-korpus` · 7 ход(ов), s44–s44
 - Страна Железа, колонная галерея под залом Совета пяти Кагэ · `places/strana-zheleza-kolonnaya-galereya-pod-zalom-soveta-pyati-kag` · 7 ход(ов), s25–s25
@@ -236,7 +237,6 @@
 - Рьючидо, глубинные пещеры · `places/ryuchido-glubinnye-peshchery` · 4 ход(ов), s29–s29
 - Страна Огня, главные ворота Конохагакуре · `places/strana-ognya-glavnye-vorota-konokhagakure` · 4 ход(ов), s23–s39
 - Страна Рек, берег реки у дома семьи Мугами · `places/strana-rek-bereg-reki-u-doma-semi-mugami` · 4 ход(ов), s29–s40
-- Страна Рек, безымянное каменистое плато · `places/strana-rek-bezymyannoe-kamenistoe-plato` · 4 ход(ов), s52–s52
 - Страна Рек, лечебница семьи Мугами · `places/strana-rek-lechebnitsa-semi-mugami` · 4 ход(ов), s37–s38
 - Страна Рек, новый дом семьи Мугами · `places/strana-rek-novyy-dom-semi-mugami` · 4 ход(ов), s28–s28
 - Страна Рек, резиденция даймё · `places/strana-rek-rezidentsiya-dayme` · 4 ход(ов), s42–s42
