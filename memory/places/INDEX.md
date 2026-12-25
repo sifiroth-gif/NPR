@@ -304,6 +304,7 @@
 - Амэгакурэ, центральная улица · `places/amegakure-tsentralnaya-ulitsa` · 2 ход(ов), s28–s28
 - Амэгакурэ, верхний ярус башни · `places/amegakure-verkhniy-yarus-bashni` · 2 ход(ов), s28–s28
 - Футигакурэ · `places/futigakure` · 2 ход(ов), s43–s43
+- Футигакурэ, библиотека · `places/futigakure-biblioteka` · 2 ход(ов), s52–s52
 - Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
@@ -405,7 +406,6 @@
 - Амэгакурэ, под настилом промышленной пристани · `places/amegakure-pod-nastilom-promyshlennoy-pristani` · 1 ход(ов), s17–s17
 - Амэгакурэ, верхний ярус башни Конан · `places/amegakure-verkhniy-yarus-bashni-konan` · 1 ход(ов), s28–s28
 - Читальный зал госпиталя · `places/chitalnyy-zal-gospitalya` · 1 ход(ов), s01–s01
-- Футигакурэ, библиотека · `places/futigakure-biblioteka` · 1 ход(ов), s52–s52
 - Футигакурэ, дом Мугами · `places/futigakure-dom-mugami` · 1 ход(ов), s49–s49
 - Футигакурэ, двор у охраняемого места содержания пятерых · `places/futigakure-dvor-u-okhranyaemogo-mesta-soderzhaniya-pyaterykh` · 1 ход(ов), s48–s48
 - Футигакурэ, госпиталь · `places/futigakure-gospital` · 1 ход(ов), s50–s50
