@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.007: Мугами Карин (`npc/karin`)
 - s53.text.006: Мугами Карин (`npc/karin`)
 - s53.text.005: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s53.text.004: вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_sumi`, вещь `inv_communicator`
@@ -59,4 +60,3 @@
 - s52.text.106: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`)
 - s52.text.105: Накамура Михо (`npc/aoki_doctor_miho`), Мугами Карин (`npc/karin`)
 - s52.text.104: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`)
-- s52.text.103: Накамура Михо (`npc/aoki_doctor_miho`), Мугами Карин (`npc/karin`)
