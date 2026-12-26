@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.010: Мугами Карин (`npc/karin`), iwata (`npc/iwata`), Итачи Учиха (`npc/itachi`), линия `drainage_old_collector`
 - s53.text.009: Мугами Карин (`npc/karin`)
 - s53.text.008: Мугами Карин (`npc/karin`)
 - s53.text.007: Мугами Карин (`npc/karin`)
@@ -59,4 +60,3 @@
 - s52.text.109: Мугами Юи (`npc/mugami_yui`), Нахар (бывший Суми) (`npc/nahar`), вещь `fuchikage_hat`, вещь `inv_training_bag_s52`, бой
 - s52.text.108: Канэда Сэйдзо (`npc/ame_kaneda_seizo`), Нахар (бывший Суми) (`npc/nahar`), вещь `fuchikage_hat`, вещь `inv_training_bag_s52`, бой
 - s52.text.107: Накамура Михо (`npc/aoki_doctor_miho`), Мугами Карин (`npc/karin`)
-- s52.text.106: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`)
