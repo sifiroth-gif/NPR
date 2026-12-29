@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.073: Мугами Юи (`npc/mugami_yui`)
+- s53.text.072: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), линия `riku_workbench`
 - s53.text.071: Мугами Рику (`npc/mugami_riku`)
 - s53.text.070: Мугами Рику (`npc/mugami_riku`)
 - s53.text.069: Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_riku_sailboat_project_s52`, вещь `inv_riku_sakamoto_drawing_s53`, линия `riku_workbench`
@@ -59,5 +61,3 @@
 - s53.text.016: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
 - s53.text.015: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, линия `drainage_old_collector`
 - s53.text.014: Нахар (бывший Суми) (`npc/nahar`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), вещь `inv_sumi`, линия `drainage_old_collector`
-- s53.text.013: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Нахар (бывший Суми) (`npc/nahar`), iwata (`npc/iwata`), Итачи Учиха (`npc/itachi`), линия `drainage_old_collector`
-- s53.text.012: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `inv_communicator`, вещь `inv_protector`, вещь `inv_coat`, линия `drainage_old_collector`
