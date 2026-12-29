@@ -623,6 +623,14 @@ class Turn:
         if not self.legacy_keeper:
             writer_input["shared_game_context"] = project_context.snapshot(self.ctx)
             writer_input["routine_continuation"] = routine
+            from . import author_attention
+            # Actual performed player units only; author-only associations
+            # cannot change admission, arbitration or NPC knowledge.
+            attention = author_attention.for_scene(
+                ROOT, cursor=self.ctx.nxt["cursor"], scene=packet,
+                player=" ".join(row["source"] for row in performed), people=people)
+            if attention:
+                context["author_attention"] = attention
             if echo := memory.echo():
                 writer_input["echo"] = echo
         self._time("writer_context", writer_start)
