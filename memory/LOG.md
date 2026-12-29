@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.067: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), линия `medical_school_accreditation`
 - s53.text.066: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s53.text.065: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s53.text.064: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s53.text.010: Мугами Карин (`npc/karin`), iwata (`npc/iwata`), Итачи Учиха (`npc/itachi`), линия `drainage_old_collector`
 - s53.text.009: Мугами Карин (`npc/karin`)
 - s53.text.008: Мугами Карин (`npc/karin`)
-- s53.text.007: Мугами Карин (`npc/karin`)

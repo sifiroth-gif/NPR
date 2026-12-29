@@ -11,18 +11,18 @@
     "bleach_legal_folder",
     "fuchi_aoki_medical_receipt"
   ],
-  "cursor": "s53.text.066",
+  "cursor": "s53.text.067",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4245,
-  "index_entities": 1857,
-  "index_source_records": 5316,
-  "indexed_cursor": "s53.text.066",
+  "focus_bytes": 4338,
+  "index_entities": 1858,
+  "index_source_records": 5317,
+  "indexed_cursor": "s53.text.067",
   "kinds": {
     "entity": 2,
     "item": 86,
     "npc": 450,
     "place": 1314,
-    "thread": 5
+    "thread": 6
   },
   "missing_critical": [],
   "notes": [
@@ -496,6 +496,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:medical_school_accreditation",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:riku_workbench",
       "kind": "thread"
     },
@@ -507,9 +513,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 79,
-  "self_query_at_5": 79,
-  "self_query_count": 79,
+  "self_query_at_1": 80,
+  "self_query_at_5": 80,
+  "self_query_count": 80,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
