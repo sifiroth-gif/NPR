@@ -421,6 +421,7 @@
 - Футигакурэ, открытая учебная площадка · `places/futigakure-otkrytaya-uchebnaya-ploshchadka` · 1 ход(ов), s52–s52
 - Футигакурэ, речной причал · `places/futigakure-rechnoy-prichal` · 1 ход(ов), s53–s53
 - Футигакурэ, речной причал возле устья старого коллектора · `places/futigakure-rechnoy-prichal-vozle-ustya-starogo-kollektora` · 1 ход(ов), s53–s53
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 1 ход(ов), s53–s53
 - Футигакурэ, торговая улица у оружейной лавки · `places/futigakure-torgovaya-ulitsa-u-oruzheynoy-lavki` · 1 ход(ов), s50–s50
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44

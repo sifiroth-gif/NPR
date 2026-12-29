@@ -1,16 +1,17 @@
-# Карта мира NPR · на ходе `s53.text.050`
+# Карта мира NPR · на ходе `s53.text.051`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
-- места · `places/INDEX` (666) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
+- места · `places/INDEX` (667) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (469)
+## Персонажи (470)
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
-- Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary` · в сцене
-- Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer` · в сцене
+- Окада Мио — Около одиннадцати лет, выцветшее синее платье, школьная тет… · `npc/okada_mio` · в сцене
+- Окада Фуми (Фуми) — Невысокая женщина с широким усталым лицом, гладко зачёсанны… · `npc/okada_fumi` · в сцене
+- Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer`
 - Кадзи Тосихару (Кадзи, Тосихару) —  · `npc/kaji_toshiharu`
-- Окада Фуми (Окада) —  · `npc/okada_fumi`
+- Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary`
 - Сумиэ — Женщина, в северных выработках носила ватник; сейчас кофта,… · `npc/mine_sumie`
 - Масару — Сотрудник, отвечающий за ответы переселенцев и пассажирские списки. · `npc/masaru`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
@@ -351,7 +352,7 @@
 - kusa_border_pursuer —  · `npc/kusa_border_pursuer`
 - Касэ — боец восточного заслона Нори; 26.09 Шики вынул у него осколок из правого предпл… · `npc/kase`
 - Курода Маю — Молекулярный биолог, ответственная за дежурную профильную лабораторию молекуляр… · `npc/kuroda_mayu`
-- Сэно Фуми (Сэно, Фуми) — торговка у сельской развилки Кусы · `npc/road_villager_fumi`
+- Сэно Фуми (Сэно) — торговка у сельской развилки Кусы · `npc/road_villager_fumi`
 - Неустановленный наблюдатель у западного шлюза — Скрытое наблюдение за встречей Аракавы; принадлежность пока не установлена. · `npc/sluice_hidden_watcher`
 - Хирано Сэйдзи (Хирано) — Мужчина за сорок, короткие седые волосы, впалые щёки, хромо… · `npc/hirano_seiji`
 - Курихара Наото (Курихара, Наото) — Худощавый мужчина около сорока; короткие волосы с сединой, … · `npc/kurihara_naoto`
@@ -481,7 +482,7 @@
 - `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
 - `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ оставила в приё… · `threads/civilian_resettlement_logistics`
-- `fuchi_okada_housing` — 26.09 17:38 местные документы участка 17 изучены (s53.050). Государст… · `threads/fuchi_okada_housing`
+- `fuchi_okada_housing` — 26.09 18:31 Шики отказался от дополнительного запроса, установил отсу… · `threads/fuchi_okada_housing`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
