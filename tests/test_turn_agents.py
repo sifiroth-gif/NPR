@@ -340,7 +340,10 @@ class TurnTests(unittest.TestCase):
         self.assertIn("Автор интерактивного романа", prompt)
         self.assertIn("Реплики Шики принадлежат игроку", prompt)
         self.assertIn(agent_prompts.SILENT, prompt)
-        from rpg_engine import project_context
+        from rpg_engine import author_direction, project_context
+        direction = author_direction.context(project_context.ROOT)
+        self.assertIn("npr-author-direction/1", direction)
+        self.assertIn(direction, prompt)
         for path in project_context.paths(flow.ctx.nxt):
             self.assertIn(f"=== {path} ===", prompt)
             self.assertIn((project_context.ROOT / path).read_text(encoding="utf-8"), prompt)

@@ -1,6 +1,6 @@
 """Full shared campaign context, independent of the current role."""
 from pathlib import Path
-from . import agent_memory, hot
+from . import agent_memory, author_direction, hot
 
 ROOT = Path(__file__).resolve().parents[1]
 RULE_PATHS = (
@@ -58,10 +58,13 @@ def paths(nxt):
 
 
 def instructions(nxt, root=ROOT):
-    """Stable source-labelled prefix, not links or summaries."""
-    return "\n\n".join([SHARED_SCOPE, *(
-        f"=== {name} ===\n{(root / name).read_text(encoding='utf-8')}"
-        for name in paths(nxt))])
+    """Stable rules plus the current, non-normative author perspective."""
+    parts = [SHARED_SCOPE]
+    for name in paths(nxt):
+        parts.append(f"=== {name} ===\n{(root / name).read_text(encoding='utf-8')}")
+        if name == "campaigns/shiki/GM_CORE.md":
+            parts.append(author_direction.context(root))
+    return "\n\n".join(parts)
 
 
 def snapshot(ctx):
