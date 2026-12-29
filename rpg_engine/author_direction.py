@@ -132,6 +132,31 @@ def current(data, memory, *, scope=None):
     ]
 
 
+def at_cursor(data, memory, cursor, *, scope="writing"):
+    """Current directions whose explicit game evidence is within the cursor.
+
+    This is not a reconstruction of the author's historical personality.
+    Non-game sources can describe a current author. Historical replay must
+    pin a historical author revision separately.
+    """
+    validate(data, memory)
+    notes = {n["id"]: n for n in memory["notes"]}
+    entries = []
+    for entry in data["entries"]:
+        if scope is not None and entry["scope"] != scope:
+            continue
+        if entry["revisions"][-1]["state"] not in CURRENT:
+            continue
+        sources = []
+        for revision in entry["revisions"]:
+            sources.extend(revision["sources"])
+            for link in revision["experience"]:
+                sources.extend(experience.note_sources(notes[link["id"]], link["revision"]))
+        if experience.game_sources_within(sources, cursor):
+            entries.append(entry)
+    return copy.deepcopy({"schema": SCHEMA, "entries": entries})
+
+
 def recall(data, ident, memory):
     for entry in validate(data, memory)["entries"]:
         if entry["id"] == ident:

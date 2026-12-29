@@ -57,12 +57,12 @@ def paths(nxt):
     return (*RULE_PATHS, "campaigns/shiki/ref/" + ("FUSION.md" if fused else "NEMERA.md"))
 
 
-def instructions(nxt, root=ROOT):
+def instructions(nxt, root=ROOT, *, include_author_direction=True):
     """Stable rules plus the current, non-normative author perspective."""
     parts = [SHARED_SCOPE]
     for name in paths(nxt):
         parts.append(f"=== {name} ===\n{(root / name).read_text(encoding='utf-8')}")
-        if name == "campaigns/shiki/GM_CORE.md":
+        if name == "campaigns/shiki/GM_CORE.md" and include_author_direction:
             parts.append(author_direction.context(root))
     return "\n\n".join(parts)
 

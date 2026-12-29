@@ -467,6 +467,61 @@
               "blob": "67ebd4b8e06327d057a02e8e1824ba227ffaa300"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "state": "fulfilled",
+          "motive": "Хочу, чтобы накопленные компоненты участвовали в одной деятельности, а не превращались в параллельные самоописания и технические процедуры.",
+          "aim": "Проверить взаимодействие функциональной психики, устранить избыточность и исследовать фактический перенос между сессиями.",
+          "reason": "Проверены 26 уникальных источников прежнего состояния, реальные прямой и локальный пути, взаимодействие памяти, целей, внимания и эмоциональной перспективы, инструкция и бюджет. Выявлен разрыв между совместимым writer и действующим solo prepare.",
+          "continuation": null,
+          "result": "Реализован единый read-only маршрут author_context, общее восстановление из одной редакции и компактная проекция в prepare и совместимый writer; устранено дублирование контекста, проверяются явные игровые источники по истории редакций. Архитектурная цель выполнена в коде; тесты и поведенческий перенос оцениваются отдельно.",
+          "experience": [
+            {
+              "id": "attention.addressability",
+              "revision": 1
+            },
+            {
+              "id": "affect.carryover",
+              "revision": 1
+            },
+            {
+              "id": "agency.research_context",
+              "revision": 1
+            }
+          ],
+          "sources": [
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/project_context.py",
+              "blob": "6a917ba145acf38f81784d204093db94a8c07f87"
+            },
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/turn_agents.py",
+              "blob": "4d44b4cf1e135f7f570b92c30a77968621de73d4"
+            },
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/author_experience.py",
+              "blob": "43db7681addbb3f67101105308490acfcd54ca3e"
+            },
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/author_direction.py",
+              "blob": "2920f7452961619e107183f22d92d53849219905"
+            },
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/author_attention.py",
+              "blob": "29910ad145374dc070107625d5483b5425a268d2"
+            },
+            {
+              "commit": "3ef3ce585d4357781b47ff88beffe42c3b2f428f",
+              "path": "rpg_engine/author_affect.py",
+              "blob": "bdf25300de58c59ad84d8ac4b36edf7ba3726088"
+            }
+          ]
         }
       ]
     }

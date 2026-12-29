@@ -326,41 +326,37 @@ class TurnTests(unittest.TestCase):
         self.assertIn("courier", turn["d"]["clocks"])
         hot.validate_turn(turn)
 
-    def test_author_affect_delivered_only_as_writer_context(self):
+    def test_integrated_author_perspective_only_in_literary_context(self):
         from unittest.mock import patch
-        from rpg_engine import author_affect
+        from rpg_engine import author_context
         models = Models()
         flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
         flow.prepare_dialogue(AT)
-        candidate = {"notice": "Perspective only", "background": [],
-                     "relationship": [], "carryover": [{"id": "example"}]}
-        with patch.object(author_affect, "for_scene", return_value=candidate) as recall:
+        candidate = {"schema": author_context.SCHEMA, "notes": {"example": {}}}
+        with patch.object(author_context, "for_scene", return_value=candidate) as recall:
             with patch.object(models, "call", wraps=models.call) as call:
                 turn = flow.write(outcome="Шики кивнул.")
         recall.assert_called_once()
         _, _, _, payload = call.call_args.args
-        self.assertEqual(payload["literary_memory"]["author_affect"], candidate)
-        self.assertNotIn("author_affect", turn)
-        self.assertNotIn("author_affect", payload["shared_game_context"])
+        self.assertEqual(payload["literary_memory"]["author_perspective"], candidate)
+        self.assertNotIn("author_perspective", turn)
+        self.assertNotIn("author_perspective", payload["shared_game_context"])
+        self.assertNotIn("author_attention", payload["literary_memory"])
+        self.assertNotIn("author_affect", payload["literary_memory"])
         self.assertEqual(turn["gm"], GM)
 
-    def test_author_attention_delivered_only_as_writer_context(self):
+    def test_solo_prepare_delivers_perspective_without_unperformed_player_text(self):
         from unittest.mock import patch
-        from rpg_engine import author_attention
+        from rpg_engine import author_context
         models = Models()
         flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
-        flow.prepare_dialogue(AT)
-        candidate = {"notice": "Association only", "focus": [{"id": "example"}],
-                     "peripheral": [], "semantic": "not_requested"}
-        with patch.object(author_attention, "for_scene", return_value=candidate) as recall:
-            with patch.object(models, "call", wraps=models.call) as call:
-                turn = flow.write(outcome="Шики кивнул.")
-        recall.assert_called_once()
-        _, _, _, payload = call.call_args.args
-        self.assertEqual(payload["literary_memory"]["author_attention"], candidate)
-        self.assertNotIn("author_attention", turn)
-        self.assertNotIn("author_attention", payload["shared_game_context"])
-        self.assertEqual(turn["gm"], GM)
+        candidate = {"schema": author_context.SCHEMA, "notes": {}}
+        with patch.object(author_context, "for_scene", return_value=candidate) as recall:
+            packet = flow.prepare(recall="local")
+        self.assertEqual(packet["author_perspective"], candidate)
+        self.assertEqual(recall.call_args.kwargs.get("player", ""), "")
+        self.assertNotIn("author_perspective", flow.data)
+        self.assertEqual(models.stages, [])
 
     def test_live_writer_receives_shared_rules_state_skill_examples_and_ages(self):
         from unittest.mock import patch
@@ -376,10 +372,10 @@ class TurnTests(unittest.TestCase):
         self.assertIn("Автор интерактивного романа", prompt)
         self.assertIn("Реплики Шики принадлежат игроку", prompt)
         self.assertIn(agent_prompts.SILENT, prompt)
-        from rpg_engine import author_direction, project_context
-        direction = author_direction.context(project_context.ROOT)
-        self.assertIn("npr-author-direction/1", direction)
-        self.assertIn(direction, prompt)
+        from rpg_engine import author_context, project_context
+        self.assertEqual(payload["literary_memory"]["author_perspective"]["schema"],
+                         author_context.SCHEMA)
+        self.assertNotIn("=== Авторская направленность (DIRECTION.json) ===", prompt)
         for path in project_context.paths(flow.ctx.nxt):
             self.assertIn(f"=== {path} ===", prompt)
             self.assertIn((project_context.ROOT / path).read_text(encoding="utf-8"), prompt)

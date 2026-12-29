@@ -54,17 +54,6 @@ def load(path=PATH, *, memory=None):
     return validate(json.loads(path.read_text(encoding="utf-8")), memory)
 
 
-def _within(note, ceiling):
-    # Non-game sources can ground author self-description. Game sources
-    # cannot come from a later accepted turn. This is not a source verifier.
-    for source in note["sources"] + note["revisions"][-1]["sources"]:
-        if source["path"].startswith("archive/turns/"):
-            turn = attention._source_turn(source)
-            if turn is None or attention._ordinal(turn) > ceiling:
-                return False
-    return True
-
-
 def project(data, memory, *, cursor, cues=(), scope="writing"):
     """Read current meanings. No automatic decay, appraisal or update.
 
@@ -86,7 +75,7 @@ def project(data, memory, *, cursor, cues=(), scope="writing"):
             continue
         note = notes[row["note"]]
         latest = note["revisions"][-1]
-        if latest["status"] != "working" or not _within(note, ceiling):
+        if latest["status"] != "working" or not experience.game_sources_within(experience.note_sources(note), cursor):
             continue
         kind = row["kind"]
         matches = sorted(cues.intersection([row["note"], *row["cues"]]))

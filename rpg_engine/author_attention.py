@@ -13,21 +13,8 @@ from . import author_direction as direction
 from . import author_experience as experience
 from . import heuristic_history, meaning
 
-TURN = re.compile(r"s(\d+)\.text\.(\d+)\Z")
-SOURCE = re.compile(r"archive/turns/s(\d+)/(s\d+\.text\.\d+)\.md\Z")
-
-
-def _ordinal(value):
-    match = TURN.fullmatch(value) if isinstance(value, str) else None
-    return tuple(map(int, match.groups())) if match else None
-
-
-def _source_turn(source):
-    m = SOURCE.fullmatch(source["path"])
-    if m is None:
-        return None
-    turn = m.group(2)
-    return turn if int(m.group(1)) == _ordinal(turn)[0] else None
+_ordinal = experience.game_ordinal
+_source_turn = experience.game_source_turn
 
 
 def _terms(text):
@@ -44,7 +31,7 @@ def _documents(memory, cursor):
         latest = note["revisions"][-1]
         if latest["status"] != "working":
             continue
-        sources = note["sources"] + latest["sources"]
+        sources = experience.note_sources(note)
         turns = [_source_turn(s) for s in sources]
         # Research and mixed-scope notes remain accessible by ID, but are
         # deliberately not injected as literary associations.
@@ -83,7 +70,7 @@ def search(memory, aims, query, *, cursor, anchors=(), limit=3, enc=None):
     if not isinstance(query, str):
         raise ValueError("query must be text")
     docs = _documents(memory, cursor)
-    active = direction.current(aims, memory, scope="writing")
+    active = direction.current(direction.at_cursor(aims, memory, cursor), memory, scope="writing")
     interests = {}
     for row in active:
         if row["state"] in ("interest", "chosen"):
@@ -174,25 +161,24 @@ def search(memory, aims, query, *, cursor, anchors=(), limit=3, enc=None):
                           "semantic": semantic_status})
 
 
-def for_scene(root, *, cursor, scene, player, people):
-    """Small optional author-only context on the existing local writer route.
+def scene_query(scene, player, people):
+    """Only accepted/performed material supplied by caller, not pending plans."""
+    previous = scene.get("preceding_scene") or {}
+    same = previous.get("relation") == "same_scene"
+    names = [str(p.get("name") or "") for p in people.values() if isinstance(p, dict)]
+    query = "\n".join([str(scene.get("place") or ""), str(scene.get("setting") or ""),
+                       str(player or ""), *names,
+                       str(previous.get("text") or "")[-1800:] if same else ""])
+    return query, [previous.get("turn")] if same else []
 
-    Automatic route uses lexical and source channels. No encoder startup,
-    model download, or memory mutation on a game turn.
-    """
+
+def for_scene(root, *, cursor, scene, player, people):
+    """Compatibility access to attention alone; integrated runtime uses author_context."""
     try:
         path = Path(root) / direction.RELATIVE_PATH
         memory = experience.load(path.with_name("EXPERIENCE.json"))
         aims = direction.load(path, memory=memory)
-        previous = scene.get("preceding_scene") or {}
-        same = previous.get("relation") == "same_scene"
-        anchors = [previous.get("turn")] if same else []
-        # Don't carry an unrelated former location's prose into a new scene.
-        names = [str(p.get("name") or "") for p in people.values()
-                 if isinstance(p, dict)]
-        query = "\n".join([str(scene.get("place") or ""), str(scene.get("setting") or ""),
-                           str(player or ""), *names,
-                           str(previous.get("text") or "")[-1800:] if same else ""])
+        query, anchors = scene_query(scene, player, people)
         result = search(memory, aims, query, cursor=cursor, anchors=anchors)
         if not result["focus"]:
             return None

@@ -38,6 +38,41 @@ def _sources(sources, *, required=False):
                  and "\\" not in path and p.as_posix() != ".", "source path")
 
 
+TURN = re.compile(r"s(\d+)\.text\.(\d+)\Z")
+GAME_SOURCE = re.compile(r"archive/turns/s(\d+)/(s\d+\.text\.\d+)\.md\Z")
+
+
+def game_ordinal(value):
+    match = TURN.fullmatch(value) if isinstance(value, str) else None
+    return tuple(map(int, match.groups())) if match else None
+
+
+def game_source_turn(source):
+    match = GAME_SOURCE.fullmatch(source["path"])
+    if match is None:
+        return None
+    turn = match.group(2)
+    return turn if int(match.group(1)) == game_ordinal(turn)[0] else None
+
+
+def note_sources(note, revision=None):
+    """Cumulative explicit evidence through a chosen semantic revision."""
+    upto = len(note["revisions"]) if revision is None else revision
+    return note["sources"] + [s for r in note["revisions"][:upto] for s in r["sources"]]
+
+
+def game_sources_within(sources, cursor):
+    """Check explicit archive addresses only, not the content of other files."""
+    ceiling = game_ordinal(cursor)
+    _require(ceiling is not None, "valid cursor required")
+    for source in sources:
+        if source["path"].startswith("archive/turns/"):
+            turn = game_source_turn(source)
+            if turn is None or game_ordinal(turn) > ceiling:
+                return False
+    return True
+
+
 def source_matches(source, raw):
     """Check exact UTF-8/binary bytes against a Git SHA-1 blob ID."""
     _sources([source], required=True)

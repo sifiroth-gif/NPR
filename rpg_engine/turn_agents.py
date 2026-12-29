@@ -267,7 +267,20 @@ class Turn:
         from .writer_memory import WriterMemory
         from . import literary_gm
         story = literary_gm.compose(self.ctx.world, nxt, self.ctx.episode, player=self.player)
+        # Actual solo prepare route: only accepted scene material here.
+        # The player's proposed actions have not yet been arbitrated.
+        from . import author_context
+        cast = self.ctx.world.get("cast") or {}
+        people = {i: {"name": cast[i].get("name", "")} for i in scene.get("present", [])
+                  if i in cast and isinstance(cast[i], dict)}
+        previous = (self.sources.get(nxt["cursor"]) or {}).get("gm")
+        author_scene = {"place": nxt["place"], "setting": scene.get("situation") or "",
+                        "preceding_scene": {"turn": nxt["cursor"], "text": previous or "",
+                                            "relation": "same_scene"}}
+        author = author_context.for_scene(ROOT, cursor=nxt["cursor"],
+                                          scene=author_scene, people=people)
         return {"roles": ROLES, "cursor": nxt["cursor"], "next_id": nxt["next_id"],
+                "author_perspective": author,
                 **({"story": story} if story else {}),
                 "at": nxt["lag"]["at"], "place": nxt["place"], "present": scene.get("present", []),
                 "continuity": self.ctx.episode.body,
@@ -548,7 +561,7 @@ class Turn:
             skill = (authorial.SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
             system = prompts.WRITE + "\n\n" + author + "\n\n" + skill
         else:
-            system = project_context.instructions(self.ctx.nxt) + "\n\n=== Текущая задача: писатель ===\n" + prompts.WRITE
+            system = project_context.instructions(self.ctx.nxt, include_author_direction=False) + "\n\n=== Текущая задача: писатель ===\n" + prompts.WRITE
         interlocutors = [actor for actor in actors if actor not in ("shiki", "player")]
         focus = literary_focus or ("embodied" if packet.get("treatment") else
                                    "ensemble" if len(interlocutors) > 1 else
@@ -623,19 +636,10 @@ class Turn:
         if not self.legacy_keeper:
             writer_input["shared_game_context"] = project_context.snapshot(self.ctx)
             writer_input["routine_continuation"] = routine
-            from . import author_attention
-            # Actual performed player units only; author-only associations
-            # cannot change admission, arbitration or NPC knowledge.
-            attention = author_attention.for_scene(
+            from . import author_context
+            context["author_perspective"] = author_context.for_scene(
                 ROOT, cursor=self.ctx.nxt["cursor"], scene=packet,
                 player=" ".join(row["source"] for row in performed), people=people)
-            if attention:
-                context["author_attention"] = attention
-            from . import author_affect
-            affect = author_affect.for_scene(
-                ROOT, cursor=self.ctx.nxt["cursor"], associations=attention)
-            if affect:
-                context["author_affect"] = affect
             if echo := memory.echo():
                 writer_input["echo"] = echo
         self._time("writer_context", writer_start)
