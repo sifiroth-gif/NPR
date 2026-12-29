@@ -337,8 +337,8 @@ class TurnTests(unittest.TestCase):
             turn = flow.write(outcome="Шики кивнул.")
         _, stage, prompt, payload = call.call_args.args
         self.assertEqual(stage, "write")
-        self.assertIn("Автор интерактивной полифонической драмы", prompt)
-        self.assertIn("Заявленную речь литературно воплощай", prompt)
+        self.assertIn("Автор интерактивного романа", prompt)
+        self.assertIn("Реплики Шики принадлежат игроку", prompt)
         self.assertIn(agent_prompts.SILENT, prompt)
         from rpg_engine import project_context
         for path in project_context.paths(flow.ctx.nxt):

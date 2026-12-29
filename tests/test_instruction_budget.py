@@ -26,7 +26,9 @@ class InstructionBudgetTest(unittest.TestCase):
         for role in ("GPT", "DeepSeek", "E5", "NPR"):
             self.assertIn(role, arch)
         self.assertIn("Никакого Nemotron в игровом цикле", arch)
-        self.assertIn("Хранитель, арбитр, оркестратор", arch)
+        self.assertIn("Единая личность мастера", arch)
+        self.assertIn("Никаких дополнительных моделей", arch)
+        self.assertIn("не входит в NEXT, TURN", arch)
         for action in ("prepare", "revise", "finish", "saved"):
             self.assertIn(action, boot)
         self.assertIn("не игровой ход", boot)
