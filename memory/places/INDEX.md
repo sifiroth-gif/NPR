@@ -418,6 +418,7 @@
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48
 - Футигакурэ, набережная у поворота к дому Шики · `places/futigakure-naberezhnaya-u-povorota-k-domu-shiki` · 1 ход(ов), s49–s49
 - Футигакурэ, открытая учебная площадка · `places/futigakure-otkrytaya-uchebnaya-ploshchadka` · 1 ход(ов), s52–s52
+- Футигакурэ, речное устье старого коллектора · `places/futigakure-rechnoe-uste-starogo-kollektora` · 1 ход(ов), s53–s53
 - Футигакурэ, речной причал · `places/futigakure-rechnoy-prichal` · 1 ход(ов), s53–s53
 - Футигакурэ, торговая улица у оружейной лавки · `places/futigakure-torgovaya-ulitsa-u-oruzheynoy-lavki` · 1 ход(ов), s50–s50
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
@@ -427,6 +428,7 @@
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47
 - Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности · `places/futigakure-vkhod-v-zakrytuyu-trenirovochnuyu-ploshchadku-vnu` · 1 ход(ов), s52–s52
 - Футигакурэ, внешняя часть заболоченной окраины · `places/futigakure-vneshnyaya-chast-zabolochennoy-okrainy` · 1 ход(ов), s52–s52
+- Футигакурэ, восточная низина · `places/futigakure-vostochnaya-nizina` · 1 ход(ов), s53–s53
 - Футигакурэ, заболоченная окраина · `places/futigakure-zabolochennaya-okraina` · 1 ход(ов), s50–s50
 - Футигакурэ, жилой корпус у причала · `places/futigakure-zhiloy-korpus-u-prichala` · 1 ход(ов), s48–s48
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
