@@ -104,6 +104,7 @@
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 11 ход(ов), s53–s53
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
@@ -114,7 +115,6 @@
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, академия · `places/amegakure-akademiya` · 10 ход(ов), s52–s52
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 10 ход(ов), s53–s53
 - Конохагакуре, арена экзамена · `places/konokhagakure-arena-ekzamena` · 10 ход(ов), s42–s42
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
