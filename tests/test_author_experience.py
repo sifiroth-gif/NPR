@@ -105,3 +105,32 @@ class AuthorExperienceTests(unittest.TestCase):
         source = {"commit": "a" * 40, "path": "archive/example.md", "blob": digest}
         self.assertTrue(ae.source_matches(source, raw))
         self.assertFalse(ae.source_matches(source, raw + b" "))
+
+    def test_compare_keeps_order_history_sources_and_limits(self):
+        before = copy.deepcopy(self.data)
+        ids = ["example.second", self.id]
+        result = ae.compare(self.data, ids)
+        self.assertEqual([x["id"] for x in result["cases"]], ids)
+        note = result["cases"][1]
+        self.assertEqual(note["current_revision"], 2)
+        self.assertEqual(note["observation"], self.data["notes"][0]["observation"])
+        self.assertEqual(note["sources"], self.data["notes"][0]["sources"])
+        self.assertEqual(note["revisions"], self.data["notes"][0]["revisions"])
+        note["revisions"][0]["limits"] = "changed"
+        note["sources"].clear()
+        self.assertEqual(self.data, before)
+
+    def test_compare_exposes_withdrawn_reading_without_rewriting_history(self):
+        old = self.data["notes"][0]["revisions"][-1]
+        revised = ae.append_revision(self.data, self.id,
+                                     dict(old, status="withdrawn"),)
+        note = ae.compare(revised, [self.id, "example.second"])["cases"][0]
+        self.assertEqual(note["revisions"][-1]["status"], "withdrawn")
+        self.assertEqual(note["revisions"][:-1], self.data["notes"][0]["revisions"])
+
+    def test_compare_requires_distinct_existing_experiences(self):
+        for bad in ([], [self.id], [self.id, self.id]):
+            with self.assertRaises(ValueError):
+                ae.compare(self.data, bad)
+        with self.assertRaises(KeyError):
+            ae.compare(self.data, [self.id, "missing"])

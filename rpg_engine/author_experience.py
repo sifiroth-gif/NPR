@@ -137,18 +137,45 @@ def recall(data, ident):
     }
 
 
+def compare(data, identities):
+    """Read selected contrasting experiences, without ranking or inference.
+
+    Full observations and source-bound meanings remain visible, including
+    withdrawn readings. The author, not the function, chooses the contrast.
+    """
+    notes = {n["id"]: n for n in validate(data)["notes"]}
+    _require(isinstance(identities, (list, tuple)) and len(identities) >= 2,
+             "select at least two experiences")
+    _require(all(isinstance(ident, str) for ident in identities),
+             "experience identity")
+    _require(len(set(identities)) == len(identities), "duplicate experience")
+    selected = []
+    for ident in identities:
+        if ident not in notes:
+            raise KeyError(ident)
+        note = notes[ident]
+        selected.append({**note, "current_revision": len(note["revisions"])})
+    return copy.deepcopy({"schema": SCHEMA, "cases": selected})
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--path", type=Path, default=PATH)
     parser.add_argument("--previous", type=Path, help="optionally check append-only transition")
-    parser.add_argument("--id", help="read one note including previous meanings")
-    parser.add_argument("--check", action="store_true", help="only check record integrity")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--id", help="read one note including previous meanings")
+    mode.add_argument("--compare", nargs="+", metavar="ID", help="read selected contrasting experiences")
+    mode.add_argument("--check", action="store_true", help="only check record integrity")
     args = parser.parse_args()
+    if args.compare is not None and len(args.compare) < 2:
+        parser.error("--compare requires at least two IDs")
     data = load(args.path)
     if args.previous:
         verify_transition(load(args.previous), data)
     if args.check:
         result = {"schema": SCHEMA, "notes": len(data["notes"]), "valid": True}
+    elif args.compare is not None:
+        result = compare(data, args.compare)
     else:
         result = recall(data, args.id) if args.id else index(data)
     print(json.dumps(result, ensure_ascii=False, indent=2))
