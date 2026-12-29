@@ -20,4 +20,4 @@
 Ход целиком: `archive/turns/sNN/<id>.md`.
 
 ## Индивидуальная речь
-- 9 явно атрибутированных фрагментов: `memory/npc/fuchi_foreman_ivata.voice.md`.
+- 10 явно атрибутированных фрагментов: `memory/npc/fuchi_foreman_ivata.voice.md`.

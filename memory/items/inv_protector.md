@@ -2,15 +2,14 @@
 
 - name: Налобный протектор Футигакурэ
 - holder: shiki
-- where: home:спальня, тумбочка
-- state: Снят.
+- where: worn
+- state: Надет налобный протектор.
 - since: s43.text.026
-- turn: s53.text.004
+- turn: s53.text.012
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
 ## Изменения по ходам
-- s49.text.002: was: where: home:прихожая; now: where: worn; state: Протектор на плече.
 - s49.text.058: was: where: worn; now: where: home:место хранения экипировки; state: Снят.
 - s49.text.087: was: where: home:место хранения экипировки; now: where: worn; state: Надето при обычном утреннем сборе на работу.
 - s49.text.117: was: where: worn; now: where: home:место хранения экипировки; state: Снятое снаряжение оставлено дома при переодевании в .103.; why: Уточнение пропущенного описания переодевания s49.text.103 по вопросу игрока, не новая смена одежды.
@@ -25,3 +24,4 @@
 - s52.text.134: now: where: worn; state: На лбу.; why: Экипировка.
 - s52.text.135: now: where: worn; state: На лбу.; why: Переодевание.
 - s53.text.004: was: where: worn; now: where: home:спальня, тумбочка; state: Снят.
+- s53.text.012: was: where: home:спальня, тумбочка; now: where: worn; state: Надет налобный протектор.

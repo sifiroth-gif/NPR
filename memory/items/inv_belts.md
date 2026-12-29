@@ -2,14 +2,13 @@
 
 - name: Поясные ремни и подвесы
 - holder: shiki
-- where: home:спальня
-- state: Пояс и подвес сняты.
+- where: worn
+- state: Разгрузочные ремни надеты.
 - since: s19.text.046
-- turn: s53.text.004
+- turn: s53.text.012
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 
 ## Изменения по ходам
-- s49.text.044: was: where: Страна Огня:столичное исправительное учреждение, камера хранения; now: where: worn; state: Возвращено при завершении посещения, вновь надето Шики.
 - s49.text.058: was: where: worn; now: where: home:место хранения экипировки; state: Сняты.
 - s49.text.087: was: where: home:место хранения экипировки; now: where: worn; state: Надето при обычном утреннем сборе на работу.
 - s49.text.117: was: where: worn; now: where: worn; state: Очищен и застёгнут при переодевании в .103.; why: Уточнение пропущенного описания переодевания s49.text.103 по вопросу игрока, не новая смена одежды.
@@ -24,3 +23,4 @@
 - s52.text.134: now: where: worn; state: Ремни надеты.; why: Экипировка.
 - s52.text.135: now: where: worn; state: Пояс и подвес Нахара надеты.; why: Переодевание.
 - s53.text.004: was: where: worn; now: where: home:спальня; state: Пояс и подвес сняты.
+- s53.text.012: was: where: home:спальня; now: where: worn; state: Разгрузочные ремни надеты.

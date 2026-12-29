@@ -2,15 +2,14 @@
 
 - name: Личный коммуникатор Шики
 - holder: shiki
-- where: home:спальня, тумбочка
-- state: Лежит рядом с Нахаром.
+- where: carried
+- state: Взят с собой.
 - since: s47.text.032
-- turn: s53.text.004
+- turn: s53.text.012
 - why: Начальная сверка инвентаря: SHIKI.md, s47.text.031–032; без нового игрового действия.
 - count: 1
 
 ## Изменения по ходам
-- s48.text.027: was: holder: shiki; now: holder: shiki
 - s49.text.001: was: where: in:inv_inner_clothes; now: where: held; state: Открыто входящее сообщение Наруто.
 - s49.text.002: was: where: held; now: where: in:inv_inner_clothes; state: Убран в карман.
 - s49.text.003: was: where: in:inv_inner_clothes; now: where: held; state: Получены сведения о месте встречи и времени посещения.
@@ -25,3 +24,4 @@
 - s52.text.049: was: where: shiki; now: where: held; state: В руке Шики, текущий звонок дежурному внутренней безопасности.
 - s52.text.050: was: where: held; now: where: shiki; state: Убран в карман после окончания звонка.
 - s53.text.004: was: where: shiki; now: where: home:спальня, тумбочка; state: Лежит рядом с Нахаром.
+- s53.text.012: was: where: home:спальня, тумбочка; now: where: carried; state: Взят с собой.
