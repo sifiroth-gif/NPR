@@ -8,8 +8,8 @@
 - Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 181 ход(ов), s44–s53
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 85 ход(ов), s15–s50
 - Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 82 ход(ов), s46–s52
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 81 ход(ов), s46–s53
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 81 ход(ов), s01–s52
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 79 ход(ов), s46–s52
 - Страна Рек, южные известняковые горы · `places/strana-rek-yuzhnye-izvestnyakovye-gory` · 66 ход(ов), s14–s19
 - Кусагакуре, дом семьи Мугами · `places/kusagakure-dom-semi-mugami` · 61 ход(ов), s08–s26
 - Страна Рек, Нижний Сиран · `places/strana-rek-nizhniy-siran` · 58 ход(ов), s09–s44
@@ -420,6 +420,7 @@
 - Футигакурэ, набережная у поворота к дому Шики · `places/futigakure-naberezhnaya-u-povorota-k-domu-shiki` · 1 ход(ов), s49–s49
 - Футигакурэ, открытая учебная площадка · `places/futigakure-otkrytaya-uchebnaya-ploshchadka` · 1 ход(ов), s52–s52
 - Футигакурэ, речной причал · `places/futigakure-rechnoy-prichal` · 1 ход(ов), s53–s53
+- Футигакурэ, речной причал возле устья старого коллектора · `places/futigakure-rechnoy-prichal-vozle-ustya-starogo-kollektora` · 1 ход(ов), s53–s53
 - Футигакурэ, торговая улица у оружейной лавки · `places/futigakure-torgovaya-ulitsa-u-oruzheynoy-lavki` · 1 ход(ов), s50–s50
 - Футигакурэ, у калитки дома Мориты · `places/futigakure-u-kalitki-doma-mority` · 1 ход(ов), s44–s44
 - Футигакурэ, у подножия холма после похорон · `places/futigakure-u-podnozhiya-kholma-posle-pokhoron` · 1 ход(ов), s44–s44

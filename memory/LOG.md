@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.037: линия `riku_workbench`
+- s53.text.035: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), линия `drainage_old_collector`
 - s53.text.034: Нахар (бывший Суми) (`npc/nahar`)
 - s53.text.033: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Нахар (бывший Суми) (`npc/nahar`), линия `drainage_old_collector`
 - s53.text.032: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
@@ -57,6 +59,3 @@
 - s52.text.136: Мугами Карин (`npc/karin`)
 - s52.text.135: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `inv_senkage_mantle`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_sumi`, вещь `shiki_carried_gear_s35`
 - s52.text.134: Мугами Карин (`npc/karin`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `inv_protector`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_footwear`, вещь `inv_sumi`, вещь `shiki_carried_gear_s35`
-- s52.text.133: Мугами Карин (`npc/karin`)
-- s52.text.132: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
-- s52.text.131: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
