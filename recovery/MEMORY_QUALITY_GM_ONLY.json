@@ -1,28 +1,28 @@
 {
   "current_focus": [
+    "fuchi_secretary",
     "nahar",
     "shiki",
     "place:3704b4069794914a",
-    "jiro_caravan_guard",
-    "mine_sumie",
     "alliance_intel_mimics_s25",
     "ame_academy_route_s52",
     "bleach_guest_id",
     "bleach_legal_folder",
-    "fuchi_aoki_medical_receipt"
+    "fuchi_aoki_medical_receipt",
+    "fuchi_budget_1305_09_21"
   ],
-  "cursor": "s53.text.046",
+  "cursor": "s53.text.047",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4196,
-  "index_entities": 1836,
-  "index_source_records": 5296,
-  "indexed_cursor": "s53.text.046",
+  "focus_bytes": 4339,
+  "index_entities": 1839,
+  "index_source_records": 5297,
+  "indexed_cursor": "s53.text.047",
   "kinds": {
     "entity": 2,
-    "item": 78,
-    "npc": 442,
+    "item": 79,
+    "npc": 443,
     "place": 1310,
-    "thread": 4
+    "thread": 5
   },
   "missing_critical": [],
   "notes": [
@@ -178,13 +178,13 @@
     {
       "at_1": true,
       "at_5": true,
-      "id": "inv_pouches",
+      "id": "inv_okada_fumi_petition_s53",
       "kind": "item"
     },
     {
       "at_1": true,
       "at_5": true,
-      "id": "inv_protector",
+      "id": "inv_pouches",
       "kind": "item"
     },
     {
@@ -490,6 +490,12 @@
     {
       "at_1": true,
       "at_5": true,
+      "id": "thread:fuchi_okada_housing",
+      "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
       "id": "thread:riku_workbench",
       "kind": "thread"
     },
@@ -501,9 +507,9 @@
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 78,
-  "self_query_at_5": 78,
-  "self_query_count": 78,
+  "self_query_at_1": 79,
+  "self_query_at_5": 79,
+  "self_query_count": 79,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []

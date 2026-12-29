@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.047: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Нахар (бывший Суми) (`npc/nahar`), Окада Фуми (`npc/okada_fumi`), вещь `inv_okada_fumi_petition_s53`, линия `fuchi_okada_housing`
 - s53.text.046: Нахар (бывший Суми) (`npc/nahar`), Сумиэ (`npc/mine_sumie`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), линия `civilian_resettlement_logistics`
 - s53.text.045: Сумиэ (`npc/mine_sumie`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), линия `civilian_resettlement_logistics`
 - s53.text.044: Сумиэ (`npc/mine_sumie`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), линия `civilian_resettlement_logistics`
