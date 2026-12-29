@@ -2,27 +2,27 @@
   "current_focus": [
     "nahar",
     "shiki",
-    "place:9848ed4d6e3336a5",
-    "fuchi_foreman_ivata",
+    "place:3704b4069794914a",
     "alliance_intel_mimics_s25",
     "ame_academy_route_s52",
     "bleach_guest_id",
     "bleach_legal_folder",
     "fuchi_aoki_medical_receipt",
-    "fuchi_budget_1305_09_21"
+    "fuchi_budget_1305_09_21",
+    "fuchi_earth_hostages_receipt_1305_09_13"
   ],
-  "cursor": "s53.text.038",
+  "cursor": "s53.text.039",
   "focus_byte_limit": 6600,
-  "focus_bytes": 4333,
-  "index_entities": 1832,
-  "index_source_records": 5288,
-  "indexed_cursor": "s53.text.038",
+  "focus_bytes": 4076,
+  "index_entities": 1833,
+  "index_source_records": 5289,
+  "indexed_cursor": "s53.text.039",
   "kinds": {
     "entity": 2,
     "item": 77,
     "npc": 441,
     "place": 1310,
-    "thread": 2
+    "thread": 3
   },
   "missing_critical": [],
   "notes": [
@@ -486,12 +486,18 @@
       "at_5": true,
       "id": "thread:riku_workbench",
       "kind": "thread"
+    },
+    {
+      "at_1": true,
+      "at_5": true,
+      "id": "thread:toxicology_course_miho",
+      "kind": "thread"
     }
   ],
   "schema": "npr-memory-quality/1",
-  "self_query_at_1": 76,
-  "self_query_at_5": 76,
-  "self_query_count": 76,
+  "self_query_at_1": 77,
+  "self_query_at_5": 77,
+  "self_query_count": 77,
   "status": "coverage_checks_passed",
   "unattributed_fact_entity_ids": [],
   "unretrieved_probe_ids": []
