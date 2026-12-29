@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.069: Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_riku_sailboat_project_s52`, вещь `inv_riku_sakamoto_drawing_s53`, линия `riku_workbench`
+- s53.text.068: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), линия `medical_school_accreditation`
 - s53.text.067: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), линия `medical_school_accreditation`
 - s53.text.066: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s53.text.065: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
@@ -59,5 +61,3 @@
 - s53.text.012: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Итачи Учиха (`npc/itachi`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_inner_clothes`, вещь `inv_footwear`, вещь `inv_belts`, вещь `inv_strap`, вещь `inv_pouches`, вещь `inv_sumi`, вещь `inv_communicator`, вещь `inv_protector`, вещь `inv_coat`, линия `drainage_old_collector`
 - s53.text.011: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Нахар (бывший Суми) (`npc/nahar`), Итачи Учиха (`npc/itachi`), линия `drainage_old_collector`
 - s53.text.010: Мугами Карин (`npc/karin`), iwata (`npc/iwata`), Итачи Учиха (`npc/itachi`), линия `drainage_old_collector`
-- s53.text.009: Мугами Карин (`npc/karin`)
-- s53.text.008: Мугами Карин (`npc/karin`)

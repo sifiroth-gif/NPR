@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s53.text.067`
+# Карта мира NPR · на ходе `s53.text.069`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -6,9 +6,9 @@
 - места · `places/INDEX` (667) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
 ## Персонажи (474)
-- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin` · в сцене
 - Мугами Рику (Рику) — Младший сын · `npc/mugami_riku` · в сцене
-- Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
+- Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar`
+- Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Жена Хоры (Жена, Хоры) —  · `npc/kaji_hora_wife`
 - Хора — Мужчина в кожаном рабочем фартуке, металлические опилки на … · `npc/kaji_tenant_hora`
 - Мацуда — Работница металлообрабатывающего участка «Хокурё», пользователь ортеза левого п… · `npc/hokuryo_worker_matsuda`
@@ -483,16 +483,16 @@
 
 ## Линии (6)
 - `drainage_old_collector` — 26.09 14:08 Ивата по связи подтвердил передачу двух работников и ниве… · `threads/drainage_old_collector`
-- `riku_workbench` — 26.09 20:39 инструменты, дерево и общие материалы доставлены домой; Р… · `threads/riku_workbench`
+- `riku_workbench` — 26.09 21:08 инструменты и материалы дома, верстак ожидается 29.09. Ри… · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
 - `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ оставила в приё… · `threads/civilian_resettlement_logistics`
 - `fuchi_okada_housing` — 26.09 20:15 Шики обещал Хоре на 27.09 предложения другого жилья сходн… · `threads/fuchi_okada_housing`
-- `medical_school_accreditation` — 26.09 20:54 Шики предложил аккредитацию и намерен поговорить с заведу… · `threads/medical_school_accreditation`
+- `medical_school_accreditation` — 26.09 20:58 Шики поддержал идею Карин и высказал мысль посетить занят… · `threads/medical_school_accreditation`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (365)
+## Вещи (366)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -594,6 +594,7 @@
 - `inv_riku_common_materials_s53` · `items/inv_riku_common_materials_s53`
 - `inv_riku_composite_materials_s53` · `items/inv_riku_composite_materials_s53`
 - `inv_riku_sailboat_project_s52` · `items/inv_riku_sailboat_project_s52`
+- `inv_riku_sakamoto_drawing_s53` · `items/inv_riku_sakamoto_drawing_s53`
 - `inv_riku_wood_materials_s53` · `items/inv_riku_wood_materials_s53`
 - `inv_riku_workshop_receipts_s53` · `items/inv_riku_workshop_receipts_s53`
 - `inv_riku_workshop_tools_s53` · `items/inv_riku_workshop_tools_s53`
