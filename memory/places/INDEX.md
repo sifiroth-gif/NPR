@@ -114,12 +114,12 @@
 - Ад, повреждённая внутренняя опора · `places/ad-povrezhdennaya-vnutrennyaya-opora` · 10 ход(ов), s30–s30
 - Амэгакурэ, академия · `places/amegakure-akademiya` · 10 ход(ов), s52–s52
 - Амэгакурэ, навес на берегу водоёма вне ловушки · `places/amegakure-naves-na-beregu-vodoema-vne-lovushki` · 10 ход(ов), s28–s28
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 10 ход(ов), s53–s53
 - Конохагакуре, арена экзамена · `places/konokhagakure-arena-ekzamena` · 10 ход(ов), s42–s42
 - Кумогакуре, ресторан «Горный источник» · `places/kumogakure-restoran-gornyy-istochnik` · 10 ход(ов), s26–s26
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
 - Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 10 ход(ов), s22–s22
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 9 ход(ов), s53–s53
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19

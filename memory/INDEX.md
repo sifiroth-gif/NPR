@@ -1,15 +1,20 @@
-# Карта мира NPR · на ходе `s53.text.059`
+# Карта мира NPR · на ходе `s53.text.060`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (667) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (470)
+## Персонажи (474)
+- Жена Хоры (Жена, Хоры) —  · `npc/kaji_hora_wife` · в сцене
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
-- Окада Фуми (Окада, Фуми) — Невысокая женщина с широким усталым лицом, гладко зачёсанны… · `npc/okada_fumi` · в сцене
-- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
+- Хора — Мужчина в кожаном рабочем фартуке, металлические опилки на … · `npc/kaji_tenant_hora` · в сцене
+- Мацуда — Работница металлообрабатывающего участка «Хокурё», пользователь ортеза левого п… · `npc/hokuryo_worker_matsuda`
+- Нисимура — Мужчина, отец двоих маленьких сыновей. · `npc/kaji_tenant_nishimura`
 - Окада Мио — Около одиннадцати лет, выцветшее синее платье, школьная тет… · `npc/okada_mio`
+- Окада Фуми (Окада, Фуми) — Невысокая женщина с широким усталым лицом, гладко зачёсанны… · `npc/okada_fumi`
+- Сава — Пожилой одинокий рыбак. · `npc/kaji_tenant_sawa`
+- Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Кадзи Тосихару (Кадзи, Тосихару) —  · `npc/kaji_toshiharu`
 - Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer`
 - Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary`
@@ -119,7 +124,6 @@
 - Кабуто Якуши (Кабуто, Якуши) — генин, участник (на 1283, экзамен) · `npc/kabuto`
 - Хирузен Сарутоби (Хирузен, Сарутоби) — Третий Хокаге (на 1283, экзамен) · `npc/hiruzen`
 - Дежурная медсестра госпиталя Конохи — Сотрудница приёмной. · `npc/leaf_hospital_reception_s40`
-- Мацуда — Работница металлообрабатывающего участка «Хокурё», пользователь ортеза левого п… · `npc/hokuryo_worker_matsuda`
 - Морияма Дзюн (Морияма) — Морияма Дзюн, служащий поставщика «Сэйхо»; предъявил удостоверение, распоряжени… · `npc/service_agent`
 - Работница прачечной — Владелица ортеза, работает в прачечной · `npc/laundry_orthosis_owner_s39`
 - Старший караульный Кусагакуре — Дежурный старший караула 8 апреля 1305. Личное знакомство с Шики не установлено… · `npc/kusa_gate_guard_s37`
@@ -482,7 +486,7 @@
 - `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
 - `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ оставила в приё… · `threads/civilian_resettlement_logistics`
-- `fuchi_okada_housing` — 26.09 19:11 договорённость с Итачи обсудить жильё 27.09 после утренне… · `threads/fuchi_okada_housing`
+- `fuchi_okada_housing` — 26.09 20:06 осмотрено пять комнат из шести; №3 закрыта, два брата по … · `threads/fuchi_okada_housing`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
