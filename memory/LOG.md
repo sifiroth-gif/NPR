@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.056: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
 - s53.text.055: Окада Фуми (`npc/okada_fumi`), Кадзи Тосихару (`npc/kaji_toshiharu`), линия `fuchi_okada_housing`
 - s53.text.054: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
 - s53.text.053: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), вещь `inv_okada_lease_s53`, вещь `inv_okada_rent_receipts_s53`, вещь `inv_okada_buns_s53`, линия `fuchi_okada_housing`
@@ -60,4 +61,3 @@
 - s52.text.155: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
 - s52.text.154: Мугами Карин (`npc/karin`)
 - s52.text.153: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`
-- s52.text.152: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)

@@ -163,6 +163,7 @@
 - За пределами человеческого мира, Лес Чёрной Козы · `places/za-predelami-chelovecheskogo-mira-les-chernoy-kozy` · 7 ход(ов), s23–s24
 - Амэгакурэ, внутренняя галерея центральной башни · `places/amegakure-vnutrennyaya-galereya-tsentralnoy-bashni` · 6 ход(ов), s17–s17
 - Черепаший остров, изолированный тренировочный полигон · `places/cherepashiy-ostrov-izolirovannyy-trenirovochnyy-poligon` · 6 ход(ов), s27–s27
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 6 ход(ов), s53–s53
 - Футигакурэ, тренировочная площадка у реки · `places/futigakure-trenirovochnaya-ploshchadka-u-reki` · 6 ход(ов), s49–s49
 - Конохагакуре, кабинет Шестого Хокагэ · `places/konokhagakure-kabinet-shestogo-khokage` · 6 ход(ов), s29–s29
 - Конохагакуре, кафе возле госпиталя · `places/konokhagakure-kafe-vozle-gospitalya` · 6 ход(ов), s41–s41
@@ -189,7 +190,6 @@
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
 - Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 5 ход(ов), s52–s52
 - Футигакурэ, старый коллектор · `places/futigakure-staryy-kollektor` · 5 ход(ов), s53–s53
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 5 ход(ов), s53–s53
 - Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 5 ход(ов), s52–s52
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
