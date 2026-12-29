@@ -1,12 +1,14 @@
-# Карта мира NPR · на ходе `s53.text.043`
+# Карта мира NPR · на ходе `s53.text.044`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (666) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (466)
+## Персонажи (467)
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
+- Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary` · в сцене
+- Сумиэ — Женщина, в северных выработках носила ватник; сейчас кофта,… · `npc/mine_sumie` · в сцене
 - Масару — Сотрудник, отвечающий за ответы переселенцев и пассажирские списки. · `npc/masaru`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Накамура Михо (Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
@@ -49,7 +51,6 @@
 - Инженер технической службы — инженер технической службы · `npc/fuchi_engineer`
 - Сотрудница госпиталя — ирьёнин, направлена Карин для отбора проб · `npc/fuchi_hospital_sampler`
 - И — по подписи в сцене · `npc/i`
-- Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary`
 - Хаширама Сенджу (Хаширама) — Длинные тёмные волосы, собственное живое тело биологическог… · `npc/hashirama`
 - Кавасэ Мидори (Кавасэ, Мидори) — Женщина в тёмно-синей куртке медицинской службы, старший ме… · `npc/kirigakure_med_kawase_midori`
 - Нао — Пациентка санитарной станции · `npc/shige_patient_nao`
@@ -477,7 +478,7 @@
 - `drainage_old_collector` — 26.09 14:08 Ивата по связи подтвердил передачу двух работников и ниве… · `threads/drainage_old_collector`
 - `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
-- `civilian_resettlement_logistics` — 26.09.1305 15:02 Масару доложил: 2 семьи прибыли 23.09, 4 семьи 25.09… · `threads/civilian_resettlement_logistics`
+- `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ работает в лабо… · `threads/civilian_resettlement_logistics`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
