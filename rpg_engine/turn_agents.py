@@ -631,6 +631,11 @@ class Turn:
                 player=" ".join(row["source"] for row in performed), people=people)
             if attention:
                 context["author_attention"] = attention
+            from . import author_affect
+            affect = author_affect.for_scene(
+                ROOT, cursor=self.ctx.nxt["cursor"], associations=attention)
+            if affect:
+                context["author_affect"] = affect
             if echo := memory.echo():
                 writer_input["echo"] = echo
         self._time("writer_context", writer_start)

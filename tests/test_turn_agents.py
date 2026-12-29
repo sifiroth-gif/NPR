@@ -326,6 +326,24 @@ class TurnTests(unittest.TestCase):
         self.assertIn("courier", turn["d"]["clocks"])
         hot.validate_turn(turn)
 
+    def test_author_affect_delivered_only_as_writer_context(self):
+        from unittest.mock import patch
+        from rpg_engine import author_affect
+        models = Models()
+        flow = LiveTurn(isolated.Context(self.root), models, PLAYER)
+        flow.prepare_dialogue(AT)
+        candidate = {"notice": "Perspective only", "background": [],
+                     "relationship": [], "carryover": [{"id": "example"}]}
+        with patch.object(author_affect, "for_scene", return_value=candidate) as recall:
+            with patch.object(models, "call", wraps=models.call) as call:
+                turn = flow.write(outcome="Шики кивнул.")
+        recall.assert_called_once()
+        _, _, _, payload = call.call_args.args
+        self.assertEqual(payload["literary_memory"]["author_affect"], candidate)
+        self.assertNotIn("author_affect", turn)
+        self.assertNotIn("author_affect", payload["shared_game_context"])
+        self.assertEqual(turn["gm"], GM)
+
     def test_author_attention_delivered_only_as_writer_context(self):
         from unittest.mock import patch
         from rpg_engine import author_attention
