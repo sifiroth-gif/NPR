@@ -261,6 +261,7 @@
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
+- Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 3 ход(ов), s53–s53
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
@@ -415,7 +416,6 @@
 - Футигакурэ, кабинет главы · `places/futigakure-kabinet-glavy` · 1 ход(ов), s43–s43
 - Футигакурэ, хозяйственная служба · `places/futigakure-khozyaystvennaya-sluzhba` · 1 ход(ов), s48–s48
 - Футигакурэ, набережная у поворота к дому Шики · `places/futigakure-naberezhnaya-u-povorota-k-domu-shiki` · 1 ход(ов), s49–s49
-- Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 1 ход(ов), s53–s53
 - Футигакурэ, открытая учебная площадка · `places/futigakure-otkrytaya-uchebnaya-ploshchadka` · 1 ход(ов), s52–s52
 - Футигакурэ, речной причал · `places/futigakure-rechnoy-prichal` · 1 ход(ов), s53–s53
 - Футигакурэ, торговая улица у оружейной лавки · `places/futigakure-torgovaya-ulitsa-u-oruzheynoy-lavki` · 1 ход(ов), s50–s50
