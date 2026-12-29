@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.066: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
+- s53.text.065: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s53.text.064: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s53.text.063: Нахар (бывший Суми) (`npc/nahar`), Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), вещь `inv_riku_workshop_tools_s53`, вещь `inv_riku_wood_materials_s53`, вещь `inv_riku_common_materials_s53`, линия `riku_workbench`
 - s53.text.062: Хора (`npc/kaji_tenant_hora`), Жена Хоры (`npc/kaji_hora_wife`), Нахар (бывший Суми) (`npc/nahar`), линия `fuchi_okada_housing`
@@ -59,5 +61,3 @@
 - s53.text.009: Мугами Карин (`npc/karin`)
 - s53.text.008: Мугами Карин (`npc/karin`)
 - s53.text.007: Мугами Карин (`npc/karin`)
-- s53.text.006: Мугами Карин (`npc/karin`)
-- s53.text.005: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
