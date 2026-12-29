@@ -119,6 +119,7 @@
 - Общество душ, Руконгай · `places/obshchestvo-dush-rukongay` · 10 ход(ов), s35–s35
 - Страна Рек, подземелье святилища Отца змей · `places/strana-rek-podzemele-svyatilishcha-ottsa-zmey` · 10 ход(ов), s20–s20
 - Страна Рек, ущелье Отца змей · `places/strana-rek-ushchele-ottsa-zmey` · 10 ход(ов), s22–s22
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 9 ход(ов), s53–s53
 - Конохагакуре, Гостиница · `places/konokhagakure-gostinitsa` · 9 ход(ов), s01–s15
 - Конохагакуре, восточный тренировочный полигон · `places/konokhagakure-vostochnyy-trenirovochnyy-poligon` · 9 ход(ов), s16–s16
 - Конохагакуре, жилой квартал · `places/konokhagakure-zhiloy-kvartal` · 9 ход(ов), s15–s19
@@ -133,7 +134,6 @@
 - Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 8 ход(ов), s48–s48
 - Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 8 ход(ов), s53–s53
 - Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 8 ход(ов), s51–s51
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 8 ход(ов), s53–s53
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19

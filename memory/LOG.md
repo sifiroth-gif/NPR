@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.059: Итачи Учиха (`npc/itachi`), Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
 - s53.text.058: Итачи Учиха (`npc/itachi`), Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
 - s53.text.057: Итачи Учиха (`npc/itachi`), Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
 - s53.text.056: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
@@ -60,4 +61,3 @@
 - s53.text.002: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s53.text.001: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`)
 - s52.text.156: Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), Мугами Рику (`npc/mugami_riku`)
-- s52.text.155: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`)
