@@ -225,6 +225,7 @@
 - Футигакурэ, болота за речной окраиной · `places/futigakure-bolota-za-rechnoy-okrainoy` · 4 ход(ов), s50–s52
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
+- Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 4 ход(ов), s53–s53
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
 - Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 4 ход(ов), s52–s52
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
@@ -261,7 +262,6 @@
 - Амэгакурэ, нижние ярусы · `places/amegakure-nizhnie-yarusy` · 3 ход(ов), s27–s27
 - Черепаший остров · `places/cherepashiy-ostrov` · 3 ход(ов), s28–s28
 - Футигакурэ, берег протоки за камнями · `places/futigakure-bereg-protoki-za-kamnyami` · 3 ход(ов), s48–s48
-- Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 3 ход(ов), s53–s53
 - Футигакурэ, причал · `places/futigakure-prichal` · 3 ход(ов), s48–s49
 - Футигакурэ, торговая улица · `places/futigakure-torgovaya-ulitsa` · 3 ход(ов), s50–s51
 - Футигакурэ, тренировочная площадка у резиденции · `places/futigakure-trenirovochnaya-ploshchadka-u-rezidentsii` · 3 ход(ов), s51–s51
