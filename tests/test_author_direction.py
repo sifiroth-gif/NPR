@@ -111,3 +111,45 @@ class AuthorDirectionTests(unittest.TestCase):
         row["experience"].clear()
         ad.recall(self.data, self.ident, self.memory)["revisions"].clear()
         self.assertEqual(self.data, before)
+
+    def test_grounds_distinguish_historical_and_current_meaning(self):
+        changed = copy.deepcopy(self.memory)
+        changed["notes"][0]["revisions"].append(dict(
+            changed["notes"][0]["revisions"][0], meaning="Reinterpreted"))
+        chosen = dict(self.interest, state="chosen", aim="Examine",
+                      experience=[{"id": "example.note", "revision": 2}])
+        data = ad.append_revision(self.data, self.ident, chosen, changed)
+        old = ad.grounds(data, self.ident, changed, revision=1)
+        self.assertEqual(old["revision"], 1)
+        self.assertEqual(old["current_revision"], 2)
+        link = old["experience"][0]
+        self.assertEqual(link["basis_revision"], 1)
+        self.assertEqual(link["basis"]["meaning"], "Meaning")
+        self.assertEqual(link["current"]["meaning"], "Reinterpreted")
+        self.assertTrue(link["reconsidered"])
+        now = ad.grounds(data, self.ident, changed)["experience"][0]
+        self.assertFalse(now["reconsidered"])
+        now["basis"]["meaning"] = "mutated"
+        self.assertEqual(changed["notes"][0]["revisions"][1]["meaning"], "Reinterpreted")
+        for bad in (0, 3, True):
+            with self.assertRaises(ValueError):
+                ad.grounds(data, self.ident, changed, revision=bad)
+
+    def test_game_projection_excludes_other_scopes_without_erasing_them(self):
+        data = copy.deepcopy(self.data)
+        research = dict(self.interest, state="chosen", aim="Unrelated research",
+                        continuation="Outside the game")
+        data["entries"].append({"id": "research.example", "scope": "research",
+                                "title": "Research", "revisions": [research]})
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / ad.RELATIVE_PATH
+            path.parent.mkdir(parents=True)
+            path.with_name("EXPERIENCE.json").write_text(json.dumps(self.memory), encoding="utf-8")
+            path.write_text(json.dumps(data), encoding="utf-8")
+            before = path.read_bytes()
+            self.assertIn("example.direction", ad.context(temp))
+            self.assertNotIn("research.example", ad.context(temp))
+            self.assertNotIn("Unrelated research", ad.context(temp))
+            self.assertIn("Unrelated research", ad.context(temp, scope="research"))
+            self.assertIn("Unrelated research", ad.context(temp, scope=None))
+            self.assertEqual(path.read_bytes(), before)

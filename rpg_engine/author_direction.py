@@ -139,7 +139,39 @@ def recall(data, ident, memory):
     raise KeyError(ident)
 
 
-def context(root):
+def grounds(data, ident, memory, *, revision=None):
+    """Read the grounds of a choice without conflating past and present.
+
+    Revision numbers are one-based. This is a read-only view, not a
+    decision policy, a source verifier, or an instruction to pursue a goal.
+    """
+    entry = recall(data, ident, memory)
+    versions = entry["revisions"]
+    number = len(versions) if revision is None else revision
+    _require(type(number) is int and 1 <= number <= len(versions),
+             "unknown direction revision")
+    choice = versions[number - 1]
+    notes = {n["id"]: n for n in memory["notes"]}
+    linked = []
+    for link in choice["experience"]:
+        note = notes[link["id"]]
+        pinned = link["revision"]
+        latest = len(note["revisions"])
+        linked.append({
+            "id": note["id"], "title": note["title"],
+            "observation": note["observation"], "sources": note["sources"],
+            "basis_revision": pinned, "basis": note["revisions"][pinned - 1],
+            "current_revision": latest, "current": note["revisions"][-1],
+            "reconsidered": latest != pinned,
+        })
+    return copy.deepcopy({
+        "id": ident, "scope": entry["scope"], "title": entry["title"],
+        "revision": number, "current_revision": len(versions),
+        "choice": choice, "experience": linked,
+    })
+
+
+def context(root, *, scope="writing"):
     """Current author perspective for the existing full-context route.
 
     A missing or malformed optional author-memory file is disclosed here,
@@ -148,12 +180,13 @@ def context(root):
     header = ("=== Авторская направленность (DIRECTION.json) ===\n"
               "Текущая авторская память, не канон, не план событий и не новая "
               "заявка игрока. Открытый интерес не равен намерению. Приостановленное "
-              "не запускается автоматически. Research относится к авторской "
-              "работе вне игры; в сцене сохраняется свободный литературный выбор.\n")
+              "не запускается автоматически. Это основания и предпочтения, "
+              "не дополнительные обязательные условия. В игре сохраняется "
+              "свободный литературный выбор.\n")
     try:
         path = Path(root) / RELATIVE_PATH
         memory = experience.load(path.with_name("EXPERIENCE.json"))
-        rows = current(load(path, memory=memory), memory)
+        rows = current(load(path, memory=memory), memory, scope=scope)
     except (OSError, ValueError, TypeError, KeyError):
         return header + "Направленность не восстановлена; не считать её утраченной или изобретать прежние решения."
     # Source addresses and all revisions remain in the file; the prompt
@@ -169,14 +202,22 @@ def main():
     parser.add_argument("--previous", type=Path, help="check the append-only transition")
     parser.add_argument("--id", help="recall the full history of one direction")
     parser.add_argument("--scope", help="filter the current projection")
+    parser.add_argument("--grounds", action="store_true", help="read grounds of an identified choice")
+    parser.add_argument("--revision", type=int, help="one-based choice revision for --grounds")
     parser.add_argument("--check", action="store_true", help="check integrity only")
     args = parser.parse_args()
+    if args.grounds and (not args.id or args.check):
+        parser.error("--grounds requires --id and cannot be combined with --check")
+    if args.revision is not None and not args.grounds:
+        parser.error("--revision requires --grounds")
     memory = experience.load(args.experience or args.path.with_name("EXPERIENCE.json"))
     data = load(args.path, memory=memory)
     if args.previous:
         verify_transition(load(args.previous, memory=memory), data, memory)
     if args.check:
         result = {"schema": SCHEMA, "entries": len(data["entries"]), "valid": True}
+    elif args.grounds:
+        result = grounds(data, args.id, memory, revision=args.revision)
     elif args.id:
         result = recall(data, args.id, memory)
     else:
