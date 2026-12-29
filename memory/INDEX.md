@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s53.text.092`
+# Карта мира NPR · на ходе `s53.text.093`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -488,7 +488,7 @@
 - `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ оставила в приё… · `threads/civilian_resettlement_logistics`
 - `fuchi_okada_housing` — 26.09 20:15 Шики обещал Хоре на 27.09 предложения другого жилья сходн… · `threads/fuchi_okada_housing`
 - `medical_school_accreditation` — 26.09 20:58 Шики поддержал идею Карин и высказал мысль посетить занят… · `threads/medical_school_accreditation`
-- `rejuvenation_temporal_research` — Шики рассматривает омоложение себя и Карин; необходимым условием счит… · `threads/rejuvenation_temporal_research`
+- `rejuvenation_temporal_research` — Шики рассматривает омоложение себя и Карин, считает необходимым решит… · `threads/rejuvenation_temporal_research`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
