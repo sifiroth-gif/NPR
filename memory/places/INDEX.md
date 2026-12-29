@@ -133,6 +133,7 @@
 - Футигакурэ, охраняемое место содержания Исиды и его товарищей · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-isidy-i-ego-tovar` · 8 ход(ов), s48–s48
 - Футигакурэ, осушительный участок №4 · `places/futigakure-osushitelnyy-uchastok-n4` · 8 ход(ов), s53–s53
 - Футигакурэ, ресторан на набережной · `places/futigakure-restoran-na-naberezhnoy` · 8 ход(ов), s51–s51
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 8 ход(ов), s53–s53
 - Конохагакуре, Главная арена · `places/konokhagakure-glavnaya-arena` · 8 ход(ов), s02–s02
 - Конохагакуре, сад госпиталя · `places/konokhagakure-sad-gospitalya` · 8 ход(ов), s40–s40
 - Конохагакуре, свободная площадка на окраине тренировочного комплекса · `places/konokhagakure-svobodnaya-ploshchadka-na-okraine-trenirovochn` · 8 ход(ов), s19–s19
@@ -147,7 +148,6 @@
 - За границей проёма святилища Отца змей, берег древнего моря · `places/za-granitsey-proema-svyatilishcha-ottsa-zmey-bereg-drevnego-` · 8 ход(ов), s23–s23
 - Ад, каменный амфитеатр · `places/ad-kamennyy-amfiteatr` · 7 ход(ов), s35–s35
 - Амэгакурэ, водоём вне жилой застройки · `places/amegakure-vodoem-vne-zhiloy-zastroyki` · 7 ход(ов), s28–s28
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 7 ход(ов), s53–s53
 - Конохагакуре, гостиница делегации Кусагакуре · `places/konokhagakure-gostinitsa-delegatsii-kusagakure` · 7 ход(ов), s01–s01
 - Конохагакуре, Медицинское крыло главной арены · `places/konokhagakure-meditsinskoe-krylo-glavnoy-areny` · 7 ход(ов), s02–s02
 - Кусагакуре, частный врачебный кабинет Кирисавы Сэйны · `places/kusagakure-chastnyy-vrachebnyy-kabinet-kirisavy-seyny` · 7 ход(ов), s08–s08
