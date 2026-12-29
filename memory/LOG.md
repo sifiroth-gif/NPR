@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.034: Нахар (бывший Суми) (`npc/nahar`)
+- s53.text.033: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Нахар (бывший Суми) (`npc/nahar`), линия `drainage_old_collector`
 - s53.text.032: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
 - s53.text.031: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
 - s53.text.030: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`, бой
@@ -58,5 +60,3 @@
 - s52.text.133: Мугами Карин (`npc/karin`)
 - s52.text.132: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`)
 - s52.text.131: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s52.text.130: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s52.text.129: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, вещь `inv_coat`, вещь `inv_inner_clothes`, вещь `inv_protector`, вещь `inv_strap`, вещь `inv_belts`, вещь `inv_pouches`, вещь `inv_cases`, вещь `inv_footwear`, вещь `shiki_carried_gear_s35`

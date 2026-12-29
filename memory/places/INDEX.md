@@ -226,6 +226,7 @@
 - Футигакурэ, болота за речной окраиной · `places/futigakure-bolota-za-rechnoy-okrainoy` · 4 ход(ов), s50–s52
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
+- Футигакурэ, речное устье старого коллектора · `places/futigakure-rechnoe-uste-starogo-kollektora` · 4 ход(ов), s53–s53
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
 - Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 4 ход(ов), s52–s52
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
@@ -311,7 +312,6 @@
 - Футигакурэ, дом красильщика · `places/futigakure-dom-krasilshchika` · 2 ход(ов), s48–s48
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
-- Футигакурэ, речное устье старого коллектора · `places/futigakure-rechnoe-uste-starogo-kollektora` · 2 ход(ов), s53–s53
 - Футигакурэ, старый коллектор у речного причала · `places/futigakure-staryy-kollektor-u-rechnogo-prichala` · 2 ход(ов), s53–s53
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
