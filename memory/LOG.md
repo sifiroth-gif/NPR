@@ -2,6 +2,8 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.049: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Окада Фуми (`npc/okada_fumi`)
+- s53.text.048: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Окада Фуми (`npc/okada_fumi`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_okada_address_s53`, линия `fuchi_okada_housing`
 - s53.text.047: Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Нахар (бывший Суми) (`npc/nahar`), Окада Фуми (`npc/okada_fumi`), вещь `inv_okada_fumi_petition_s53`, линия `fuchi_okada_housing`
 - s53.text.046: Нахар (бывший Суми) (`npc/nahar`), Сумиэ (`npc/mine_sumie`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), линия `civilian_resettlement_logistics`
 - s53.text.045: Сумиэ (`npc/mine_sumie`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), линия `civilian_resettlement_logistics`
@@ -59,5 +61,3 @@
 - s52.text.148: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), Мугами Рику (`npc/mugami_riku`)
 - s52.text.147: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), вещь `inv_riku_sailboat_project_s52`
 - s52.text.146: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`)
-- s52.text.145: вещь `inv_riku_sailboat_project_s52`
-- s52.text.144: Нахар (бывший Суми) (`npc/nahar`), вещь `inv_riku_sailboat_project_s52`
