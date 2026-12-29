@@ -5,7 +5,7 @@
 - Общество душ, Сейрейтей · `places/obshchestvo-dush-seyreytey` · 399 ход(ов), s30–s36
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 259 ход(ов), s20–s26
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
-- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 181 ход(ов), s44–s53
+- Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 183 ход(ов), s44–s53
 - Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 94 ход(ов), s46–s53
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 85 ход(ов), s15–s50
 - Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 82 ход(ов), s46–s52
@@ -101,10 +101,10 @@
 - Страна Травы, старый северный указатель · `places/strana-travy-staryy-severnyy-ukazatel` · 13 ход(ов), s12–s12
 - Страна Железа, резиденция Мифунэ · `places/strana-zheleza-rezidentsiya-mifune` · 13 ход(ов), s25–s25
 - Сунагакуре, резиденция Пятого Кадзекагэ · `places/sunagakure-rezidentsiya-pyatogo-kadzekage` · 13 ход(ов), s12–s18
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 12 ход(ов), s53–s53
 - Конохагакуре, ресторан якинику · `places/konokhagakure-restoran-yakiniku` · 12 ход(ов), s18–s18
 - Кусагакуре, Центральный лазарет · `places/kusagakure-tsentralnyy-lazaret` · 12 ход(ов), s02–s02
 - Страна Огня, лесистые предгорья · `places/strana-ognya-lesistye-predgorya` · 12 ход(ов), s14–s22
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 11 ход(ов), s53–s53
 - Конохагакуре, Главная арена экзамена на тюнина · `places/konokhagakure-glavnaya-arena-ekzamena-na-tyunina` · 11 ход(ов), s02–s02
 - Конохагакуре, закрытый полигон пространственных техник · `places/konokhagakure-zakrytyy-poligon-prostranstvennykh-tekhnik` · 11 ход(ов), s17–s17
 - Кусагакуре, Исследовательский корпус № 3 · `places/kusagakure-issledovatelskiy-korpus-n-3` · 11 ход(ов), s02–s02
