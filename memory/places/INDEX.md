@@ -6,7 +6,7 @@
 - Страна Рек, убежище Шики · `places/strana-rek-ubezhishche-shiki` · 259 ход(ов), s20–s26
 - Страна Рек, дом семьи Мугами · `places/strana-rek-dom-semi-mugami` · 218 ход(ов), s28–s42
 - Футигакурэ, дом семьи Мугами · `places/futigakure-dom-semi-mugami` · 181 ход(ов), s44–s53
-- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 88 ход(ов), s46–s53
+- Футигакурэ, резиденция Сэнкагэ · `places/futigakure-rezidentsiya-senkage` · 89 ход(ов), s46–s53
 - Конохагакуре, резиденция Хокагэ · `places/konokhagakure-rezidentsiya-khokage` · 85 ход(ов), s15–s50
 - Футигакурэ, кабинет Сэнкагэ · `places/futigakure-kabinet-senkage` · 82 ход(ов), s46–s52
 - Конохагакуре, госпиталь · `places/konokhagakure-gospital` · 81 ход(ов), s01–s52
