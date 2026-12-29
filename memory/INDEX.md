@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s53.text.041`
+# Карта мира NPR · на ходе `s53.text.042`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,6 +7,7 @@
 
 ## Персонажи (466)
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
+- Масару — Сотрудник, отвечающий за ответы переселенцев и пассажирские списки. · `npc/masaru`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Накамура Михо (Михо) — Врач лечебного отделения торгового дома Аоки · `npc/aoki_doctor_miho`
 - iwata —  · `npc/iwata`
@@ -35,7 +36,6 @@
 - Сэкино Рёхэй (Сэкино, Рёхэй) — Следователь судебной службы Страны Рек, ведёт дело о старой переправе. · `npc/sekino_ryohei`
 - Курода Син — Шиноби Киригакурэ, 19 лет по словам Кисамэ; ученик Кисамэ, не утверждённый насл… · `npc/kuroda_shin`
 - Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer`
-- Масару — Сотрудник, отвечающий за ответы переселенцев и пассажирские списки. · `npc/masaru`
 - Тика Сихоин (Тика, Сихоин) — Старший инструктор особой подготовки Футигакурэ. · `npc/tika_shihoin`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Накамура — Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики. · `npc/hell_inmate_nakamura`
@@ -473,15 +473,16 @@
 - Шигурэ — генин, участник (на 1283, экзамен) · `npc/shigure`
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
-## Линии (3)
+## Линии (4)
 - `drainage_old_collector` — 26.09 14:08 Ивата по связи подтвердил передачу двух работников и ниве… · `threads/drainage_old_collector`
 - `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
+- `civilian_resettlement_logistics` — 26.09.1305 15:02 Масару доложил: 2 семьи прибыли 23.09, 4 семьи 25.09… · `threads/civilian_resettlement_logistics`
 
-## Давние линии (49, в архиве)
-`threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/civilian_resettlement_logistics`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
+## Давние линии (48, в архиве)
+`threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (356)
+## Вещи (357)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -570,6 +571,7 @@
 - `inv_inner_clothes` · `items/inv_inner_clothes`
 - `inv_pouches` · `items/inv_pouches`
 - `inv_protector` · `items/inv_protector`
+- `inv_resettlement_report_s53` · `items/inv_resettlement_report_s53`
 - `inv_riku_adjustable_workbench_s53` · `items/inv_riku_adjustable_workbench_s53`
 - `inv_riku_common_materials_s53` · `items/inv_riku_common_materials_s53`
 - `inv_riku_composite_materials_s53` · `items/inv_riku_composite_materials_s53`

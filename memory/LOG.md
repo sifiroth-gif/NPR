@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.042: Масару (`npc/masaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_resettlement_report_s53`, линия `civilian_resettlement_logistics`
 - s53.text.041: Мугами Карин (`npc/karin`), линия `toxicology_course_miho`
 - s53.text.040: Мугами Карин (`npc/karin`), линия `toxicology_course_miho`
 - s53.text.039: Мугами Карин (`npc/karin`), Накамура Михо (`npc/aoki_doctor_miho`), вещь `inv_riku_adjustable_workbench_s53`, вещь `inv_riku_workshop_tools_s53`, вещь `inv_riku_wood_materials_s53`, вещь `inv_riku_composite_materials_s53`, вещь `inv_riku_common_materials_s53`, вещь `inv_riku_workshop_receipts_s53`, линия `toxicology_course_miho`
@@ -58,4 +59,3 @@
 - s52.text.141: iwata (`npc/iwata`)
 - s52.text.140: iwata (`npc/iwata`)
 - s52.text.139: iwata (`npc/iwata`)
-- s52.text.138: iwata (`npc/iwata`)
