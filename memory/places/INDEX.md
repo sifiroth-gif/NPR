@@ -314,6 +314,7 @@
 - Футигакурэ, старый коллектор у речного причала · `places/futigakure-staryy-kollektor-u-rechnogo-prichala` · 2 ход(ов), s53–s53
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
+- Футигакурэ, водоприёмник III · `places/futigakure-vodopriemnik-iii` · 2 ход(ов), s53–s53
 - Футигакурэ, закрытая тренировочная площадка внутренней службы безопасности · `places/futigakure-zakrytaya-trenirovochnaya-ploshchadka-vnutrenney-` · 2 ход(ов), s52–s52
 - Граница Страны Огня и Страны Рек, у деревянного моста · `places/granitsa-strany-ognya-i-strany-rek-u-derevyannogo-mosta` · 2 ход(ов), s17–s17
 - Конохагакуре, Чайная «Тихая сосна» · `places/konokhagakure-chaynaya-tikhaya-sosna` · 2 ход(ов), s01–s01
@@ -426,7 +427,6 @@
 - Футигакурэ, улица у здания Сэнкагэ · `places/futigakure-ulitsa-u-zdaniya-senkage` · 1 ход(ов), s47–s47
 - Футигакурэ, вход в закрытую тренировочную площадку внутренней службы безопасности · `places/futigakure-vkhod-v-zakrytuyu-trenirovochnuyu-ploshchadku-vnu` · 1 ход(ов), s52–s52
 - Футигакурэ, внешняя часть заболоченной окраины · `places/futigakure-vneshnyaya-chast-zabolochennoy-okrainy` · 1 ход(ов), s52–s52
-- Футигакурэ, водоприёмник III · `places/futigakure-vodopriemnik-iii` · 1 ход(ов), s53–s53
 - Футигакурэ, заболоченная окраина · `places/futigakure-zabolochennaya-okraina` · 1 ход(ов), s50–s50
 - Футигакурэ, жилой корпус у причала · `places/futigakure-zhiloy-korpus-u-prichala` · 1 ход(ов), s48–s48
 - Горное кладбище, подземная полость скопления белых Дзэцу · `places/gornoe-kladbishche-podzemnaya-polost-skopleniya-belykh-dzets` · 1 ход(ов), s26–s26
