@@ -187,6 +187,7 @@
 - За пределами человеческого мира, владения Шинигами · `places/za-predelami-chelovecheskogo-mira-vladeniya-shinigami` · 6 ход(ов), s23–s23
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
 - Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 5 ход(ов), s52–s52
+- Футигакурэ, старый коллектор · `places/futigakure-staryy-kollektor` · 5 ход(ов), s53–s53
 - Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 5 ход(ов), s52–s52
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
@@ -225,7 +226,6 @@
 - Футигакурэ, дом семьи Мориты · `places/futigakure-dom-semi-mority` · 4 ход(ов), s43–s44
 - Футигакурэ, набережная · `places/futigakure-naberezhnaya` · 4 ход(ов), s48–s49
 - Футигакурэ, резиденция · `places/futigakure-rezidentsiya` · 4 ход(ов), s44–s44
-- Футигакурэ, старый коллектор · `places/futigakure-staryy-kollektor` · 4 ход(ов), s53–s53
 - Футигакурэ, судостроительная верфь · `places/futigakure-sudostroitelnaya-verf` · 4 ход(ов), s52–s52
 - Конохагакуре, научно-технический центр · `places/konokhagakure-nauchno-tekhnicheskiy-tsentr` · 4 ход(ов), s41–s41
 - Конохагакуре, торговый квартал · `places/konokhagakure-torgovyy-kvartal` · 4 ход(ов), s15–s18
