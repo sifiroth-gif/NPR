@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.028: Нахар (бывший Суми) (`npc/nahar`), линия `drainage_old_collector`
 - s53.text.027: Нахар (бывший Суми) (`npc/nahar`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), вещь `inv_sumi`, вещь `collector_log_1291`, вещь `collector_plan_1290`, линия `drainage_old_collector`, бой
 - s53.text.026: Нахар (бывший Суми) (`npc/nahar`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`)
 - s53.text.025: Нахар (бывший Суми) (`npc/nahar`)
@@ -59,4 +60,3 @@
 - s52.text.127: Цунадэ (`npc/tsunade`), Джирайя (`npc/jiraiya`), Орочимару (`npc/orochimaru`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_sumi`, бой
 - s52.text.126: Цунадэ (`npc/tsunade`)
 - s52.text.125: Цунадэ (`npc/tsunade`)
-- s52.text.124: Цунадэ (`npc/tsunade`)
