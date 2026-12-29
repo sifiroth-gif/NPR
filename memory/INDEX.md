@@ -1,13 +1,15 @@
-# Карта мира NPR · на ходе `s53.text.049`
+# Карта мира NPR · на ходе `s53.text.050`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
 - Шики · `shiki` (поправки: `shiki-fixes`) · сцена · `SCENE` · часы мира · `threads/CLOCKS.GM_ONLY` · сюжет и события · `PLOT.GM_ONLY` · поправки к миру · `world-fixes`
 - места · `places/INDEX` (666) · фракции · `factions/INDEX.GM_ONLY` · что менялось в памяти · `LOG`
 
-## Персонажи (468)
+## Персонажи (469)
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
 - Служащий секретариата Футигакурэ — Служащий резиденции, готовит документы по распоряжениям Сэнкагэ. · `npc/fuchi_secretary` · в сцене
+- Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer` · в сцене
+- Кадзи Тосихару (Кадзи, Тосихару) —  · `npc/kaji_toshiharu`
 - Окада Фуми (Окада) —  · `npc/okada_fumi`
 - Сумиэ — Женщина, в северных выработках носила ватник; сейчас кофта,… · `npc/mine_sumie`
 - Масару — Сотрудник, отвечающий за ответы переселенцев и пассажирские списки. · `npc/masaru`
@@ -38,7 +40,6 @@
 - Кисамэ Хошигаки (Кисамэ, Хошигаки) — Крупный мужчина, синевато-серая кожа, жаброподобные складки… · `npc/kisame`
 - Сэкино Рёхэй (Сэкино, Рёхэй) — Следователь судебной службы Страны Рек, ведёт дело о старой переправе. · `npc/sekino_ryohei`
 - Курода Син — Шиноби Киригакурэ, 19 лет по словам Кисамэ; ученик Кисамэ, не утверждённый насл… · `npc/kuroda_shin`
-- Сугияма Масато (Глава казначейства Футигакурэ, Сугияма) — Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не по… · `npc/fuchi_treasurer`
 - Тика Сихоин (Тика, Сихоин) — Старший инструктор особой подготовки Футигакурэ. · `npc/tika_shihoin`
 - Саске Учиха (Саске) — генин, участник (на 1283, экзамен) · `npc/sasuke`
 - Накамура — Представитель управления исполнения наказаний Страны Огня, сопровождающий Шики. · `npc/hell_inmate_nakamura`
@@ -480,12 +481,12 @@
 - `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 - `toxicology_course_miho` — 26.09 14:37 Шики определил тему: производственные дисрапторы как осно… · `threads/toxicology_course_miho`
 - `civilian_resettlement_logistics` — Организационный этап завершён, 6 семей прибыли. Сумиэ оставила в приё… · `threads/civilian_resettlement_logistics`
-- `fuchi_okada_housing` — 26.09 17:04 по поручению Шики секретарь лично нашёл Фуми в прачечной … · `threads/fuchi_okada_housing`
+- `fuchi_okada_housing` — 26.09 17:38 местные документы участка 17 изучены (s53.050). Государст… · `threads/fuchi_okada_housing`
 
 ## Давние линии (48, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (359)
+## Вещи (362)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -572,6 +573,9 @@
 - `inv_communicator` · `items/inv_communicator`
 - `inv_footwear` · `items/inv_footwear`
 - `inv_inner_clothes` · `items/inv_inner_clothes`
+- `inv_kaji_building_file_s53` · `items/inv_kaji_building_file_s53`
+- `inv_kaji_land_file_s53` · `items/inv_kaji_land_file_s53`
+- `inv_kaji_utilities_act_s53` · `items/inv_kaji_utilities_act_s53`
 - `inv_okada_address_s53` · `items/inv_okada_address_s53`
 - `inv_okada_fumi_petition_s53` · `items/inv_okada_fumi_petition_s53`
 - `inv_pouches` · `items/inv_pouches`

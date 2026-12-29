@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s53.text.049",
+  "cursor": "s53.text.050",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3160,18 +3160,18 @@
       "projections": [
         {
           "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
-          "seen": "s53.text.049",
-          "state": "Собрал служебные бумаги, объяснил, почему сообщил Фуми о визите; намерен вернуться в приёмную."
+          "seen": "s53.text.050",
+          "state": "По поручению Шики нашёл земельное дело и акт технического осмотра, принёс вместе с Сугиямой."
         },
         {
           "role": "Служащий резиденции, готовит документы по распоряжениям Сэнкагэ.",
-          "state": "Собрал служебные бумаги, объяснил, почему сообщил Фуми о визите; намерен вернуться в приёмную."
+          "state": "По поручению Шики нашёл земельное дело и акт технического осмотра, принёс вместе с Сугиямой."
         }
       ],
       "sources": [
         "recovery/cast/fuchi_secretary.json",
         "recovery/HOT.json",
-        "s53.text.049"
+        "s53.text.050"
       ]
     },
     "fuchi_shipyard_chief": {
@@ -3198,13 +3198,14 @@
     "fuchi_treasurer": {
       "aliases": [
         "fuchi treasurer",
-        "Сугияма Масато"
+        "Сугияма Масато",
+        "fuchi_treasurer"
       ],
       "facts": [],
       "id": "fuchi_treasurer",
       "kind": "npc",
       "label": "Сугияма Масато",
-      "mention_count": 2,
+      "mention_count": 3,
       "mentions": [
         {
           "at": "0028-09-16T08:22:00",
@@ -3219,18 +3220,31 @@
           "source": "archive/session-050-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s50.text.042"
+        },
+        {
+          "at": "0028-09-26T17:38:00",
+          "excerpt": "ись пока в нескольких шкафах. Секретарь вернулся с двумя папками и свёрнутым планом. Вместе с ним пришёл Сугияма Масато. Казначей снял очки, подышал на них и, усевшись перед столом Шики, стал расправлять план. Бумага упрямо сворачивалась. Он придавил углы папк",
+          "source": "archive/session-053-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s53.text.050"
         }
       ],
       "projections": [
         {
           "role": "Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не посредник Хаяма.",
-          "seen": "s51.text.040",
-          "state": "Вернулся к хозяйственной работе; сводку оставил Шики.",
+          "seen": "s53.text.050",
+          "state": "В кабинете представил земельное дело, план и сведения о коммунальном подключении дома Кадзи. Предложил запросить документы личности и полную выписку в Нижнем Сиране.",
           "voice": "Обстоятельный, сдержанно ироничный, говорит конкретно; отделяет поступления от прогнозов и обязательств, спорит по делу."
+        },
+        {
+          "role": "Глава казначейства Футигакурэ, прежний распорядитель из s44.text.027–030; не посредник Хаяма.",
+          "state": "В кабинете представил земельное дело, план и сведения о коммунальном подключении дома Кадзи. Предложил запросить документы личности и полную выписку в Нижнем Сиране."
         }
       ],
       "sources": [
-        "recovery/cast/fuchi_treasurer.json"
+        "recovery/cast/fuchi_treasurer.json",
+        "recovery/HOT.json",
+        "s53.text.050"
       ]
     },
     "fuchikage_haori": {
@@ -5669,6 +5683,69 @@
         "s53.text.012"
       ]
     },
+    "inv_kaji_building_file_s53": {
+      "aliases": [
+        "inv kaji building file s53",
+        "Местная выписка о здании и карточка владельца Кадзи"
+      ],
+      "facts": [],
+      "id": "inv_kaji_building_file_s53",
+      "kind": "item",
+      "label": "Местная выписка о здании и карточка владельца Кадзи",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "fuchi_secretary",
+          "since": "s53.text.050"
+        }
+      ],
+      "sources": [
+        "s53.text.050"
+      ]
+    },
+    "inv_kaji_land_file_s53": {
+      "aliases": [
+        "inv kaji land file s53",
+        "Земельное дело участка №17 и кадастровый план"
+      ],
+      "facts": [],
+      "id": "inv_kaji_land_file_s53",
+      "kind": "item",
+      "label": "Земельное дело участка №17 и кадастровый план",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "fuchi_secretary",
+          "since": "s53.text.050"
+        }
+      ],
+      "sources": [
+        "s53.text.050"
+      ]
+    },
+    "inv_kaji_utilities_act_s53": {
+      "aliases": [
+        "inv kaji utilities act s53",
+        "Акт подключения дома Кадзи к сетям"
+      ],
+      "facts": [],
+      "id": "inv_kaji_utilities_act_s53",
+      "kind": "item",
+      "label": "Акт подключения дома Кадзи к сетям",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "fuchi_secretary",
+          "since": "s53.text.050"
+        }
+      ],
+      "sources": [
+        "s53.text.050"
+      ]
+    },
     "inv_okada_address_s53": {
       "aliases": [
         "inv okada address s53",
@@ -6900,6 +6977,36 @@
       ],
       "sources": [
         "recovery/cast/kagen_patient_adult.json"
+      ]
+    },
+    "kaji_toshiharu": {
+      "aliases": [
+        "kaji toshiharu",
+        "Кадзи Тосихару"
+      ],
+      "facts": [],
+      "id": "kaji_toshiharu",
+      "kind": "npc",
+      "label": "Кадзи Тосихару",
+      "mention_count": 1,
+      "mentions": [
+        {
+          "at": "0028-09-26T17:38:00",
+          "excerpt": "зкий прямоугольник с пристройкой, колодцем и выходом в общий переулок. — Вот он, — ***сказал Сугияма.*** — Кадзи Тосихару. Дом его, земля государственная. Давайте по порядку. **1. Земельная запись и кадастровый план** - Участок: старый пристанный квартал, № 17",
+          "source": "archive/session-053-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s53.text.050"
+        }
+      ],
+      "projections": [
+        {
+          "seen": "s53.text.050",
+          "state": "Вне сцены, место пребывания не установлено, о жалобе и визите Шики не уведомлён."
+        }
+      ],
+      "sources": [
+        "recovery/cast/kaji_toshiharu.json",
+        "s53.text.050"
       ]
     },
     "kakashi": {
@@ -11636,7 +11743,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s53.text.049",
+          "seen": "s53.text.050",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "Сам попросил взять его с собой, если Шики пойдёт, больше не хочет оставаться на подоконнике. Пока лежит там, сенсорная связь включена.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -12146,8 +12253,7 @@
     "okada_fumi": {
       "aliases": [
         "okada fumi",
-        "Окада Фуми",
-        "okada_fumi"
+        "Окада Фуми"
       ],
       "facts": [],
       "id": "okada_fumi",
@@ -12170,8 +12276,7 @@
         }
       ],
       "sources": [
-        "recovery/cast/okada_fumi.json",
-        "s53.text.049"
+        "recovery/cast/okada_fumi.json"
       ]
     },
     "onoki": {
@@ -18843,7 +18948,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s53.text.049",
+        "s53.text.050",
         "s49.text.002",
         "s49.text.095",
         "s49.text.097",
@@ -18858,7 +18963,8 @@
         "s53.text.045",
         "s53.text.046",
         "s53.text.047",
-        "s53.text.048"
+        "s53.text.048",
+        "s53.text.049"
       ]
     },
     "place:372a1c7328fb3e6e": {
@@ -43584,7 +43690,7 @@
       ],
       "projections": [
         {
-          "seen": "s53.text.049",
+          "seen": "s53.text.050",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46065,11 +46171,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "26.09 17:04 по поручению Шики секретарь лично нашёл Фуми в прачечной за рыбным рынком, получил адрес и сообщил о намерении посетить её. Фуми будет дома после 18:00, просит прийти попозже. Точное время не назначено. Обстоятельства аренды не проверены; хозяин не уведомлён."
+          "state": "26.09 17:38 местные документы участка 17 изучены (s53.050). Государственная земля, аренда Кадзи 18000/год до 1313, частный дом, общие сети за смету деревни. Договоры жильцов и размер платы неизвестны, запрос полной выписки и удостоверения предложен, не отправлен. Фуми ожидает визита после 18:00. Хозяин не уведомлён."
         }
       ],
       "sources": [
-        "s53.text.048"
+        "s53.text.050"
       ]
     },
     "thread:riku_workbench": {
@@ -48061,8 +48167,29 @@
       "status": "projected",
       "to": "shiki",
       "type": "held_by"
+    },
+    {
+      "from": "inv_kaji_land_file_s53",
+      "source": "s53.text.050",
+      "status": "projected",
+      "to": "fuchi_secretary",
+      "type": "held_by"
+    },
+    {
+      "from": "inv_kaji_building_file_s53",
+      "source": "s53.text.050",
+      "status": "projected",
+      "to": "fuchi_secretary",
+      "type": "held_by"
+    },
+    {
+      "from": "inv_kaji_utilities_act_s53",
+      "source": "s53.text.050",
+      "status": "projected",
+      "to": "fuchi_secretary",
+      "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5299
+  "source_turns_indexed": 5300
 }
