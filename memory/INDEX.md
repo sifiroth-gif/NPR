@@ -1,4 +1,4 @@
-# Карта мира NPR · на ходе `s53.text.037`
+# Карта мира NPR · на ходе `s53.text.038`
 
 Прежде чем писать о персонаже, вещи или линии, открой её страницу (`memory/<путь>.md`). Нет черты на странице — не выдумывай: открой ход по ссылке или оставь неопределённой. Тайное — в `*.GM_ONLY.md`.
 
@@ -7,9 +7,9 @@
 
 ## Персонажи (466)
 - Нахар (бывший Суми) — Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, свя… · `npc/nahar` · в сцене
-- fuchi_shipyard_chief —  · `npc/fuchi_shipyard_chief`
 - iwata —  · `npc/iwata`
 - Исида Гэнъити (Стекольщик) (Исида, Гэнъити) — Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда · `npc/glassmaker_ishida`
+- fuchi_shipyard_chief —  · `npc/fuchi_shipyard_chief`
 - Итачи Учиха (Итачи, Учиха Итачи) — Лицо с тонкими возрастными морщинами. · `npc/itachi`
 - Мугами Карин (Карин Узумаки, Мугами) — Мугами Карин, жена Шики, мать Юи и Рику. Медик и сенсор; работала в разросшейся… · `npc/karin`
 - Мугами Рику (Рику) — Младший сын · `npc/mugami_riku`
@@ -474,13 +474,13 @@
 - Шиоре — генин, участница (на 1283, экзамен) · `npc/shiore`
 
 ## Линии (2)
-- `drainage_old_collector` — 26.09 12:03 сухой выход III найден и отмечен вешками рабочими, сущест… · `threads/drainage_old_collector`
-- `riku_workbench` — 26.09.1305 12:24 Шики прочитал доставленную личную смету верфи (s53.t… · `threads/riku_workbench`
+- `drainage_old_collector` — 26.09 14:08 Ивата по связи подтвердил передачу двух работников и ниве… · `threads/drainage_old_collector`
+- `riku_workbench` — 26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый … · `threads/riku_workbench`
 
 ## Давние линии (49, в архиве)
 `threads/anbu_transfer`, `threads/arakawa_treatment`, `threads/black_market_new_contracts`, `threads/case19T`, `threads/central_visitors`, `threads/ch09_order_chain`, `threads/civilian_resettlement_logistics`, `threads/danzo_visit`, `threads/exam_yui_28_09`, `threads/eye_hiraishin_range`, `threads/fire_risk_meeting`, `threads/fire_road_survey_attack`, `threads/forbidden_arts`, `threads/haku_legacy_promise`, `threads/ishida_hand`, `threads/jiraiya_rain_investigation`, `threads/kabuto_letter`, `threads/kabuto_name_source`, `threads/kabuto_snake_contract`, `threads/kabuto_tracking_claim`, `threads/karin_evening_together`, `threads/kiri_bingo_negotiations`, `threads/lower_hospital`, `threads/manda_wager`, `threads/market_shadow`, `threads/minagi_commission`, `threads/mu_alliance`, `threads/mu_visibility`, `threads/nemera`, `threads/obsidian_combat`, `threads/order`, `threads/parents`, `threads/player_preference_overlapping_plans`, `threads/reika_meeting`, `threads/roadside_attack`, `threads/root_silence_seals`, `threads/s17_survivors`, `threads/sai_note`, `threads/secret_lab`, `threads/sharingan`, `threads/shige_archive`, `threads/susanoo_active`, `threads/tamura_inquiry`, `threads/tamura_return`, `threads/tenchi_bridge`, `threads/tetsu`, `threads/throwing_training`, `threads/unknown_buyer_mask`, `threads/v7`
 
-## Вещи (350)
+## Вещи (356)
 - `aki_home_address_s15` · `items/aki_home_address_s15`
 - `aki_letter_s19` · `items/aki_letter_s19`
 - `alliance_comms_prototype_s25` · `items/alliance_comms_prototype_s25`
@@ -569,7 +569,13 @@
 - `inv_inner_clothes` · `items/inv_inner_clothes`
 - `inv_pouches` · `items/inv_pouches`
 - `inv_protector` · `items/inv_protector`
+- `inv_riku_adjustable_workbench_s53` · `items/inv_riku_adjustable_workbench_s53`
+- `inv_riku_common_materials_s53` · `items/inv_riku_common_materials_s53`
+- `inv_riku_composite_materials_s53` · `items/inv_riku_composite_materials_s53`
 - `inv_riku_sailboat_project_s52` · `items/inv_riku_sailboat_project_s52`
+- `inv_riku_wood_materials_s53` · `items/inv_riku_wood_materials_s53`
+- `inv_riku_workshop_receipts_s53` · `items/inv_riku_workshop_receipts_s53`
+- `inv_riku_workshop_tools_s53` · `items/inv_riku_workshop_tools_s53`
 - `inv_senkage_mantle` · `items/inv_senkage_mantle`
 - `inv_strap` · `items/inv_strap`
 - `inv_sumi` · `items/inv_sumi`

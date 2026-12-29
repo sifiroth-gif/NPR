@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s53.text.037",
+  "cursor": "s53.text.038",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -3009,7 +3009,7 @@
       "id": "fuchi_foreman_ivata",
       "kind": "npc",
       "label": "Ивата",
-      "mention_count": 25,
+      "mention_count": 26,
       "mentions": [
         {
           "at": "0028-09-17T11:29:00",
@@ -3017,13 +3017,6 @@
           "source": "archive/session-048-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s48.text.033"
-        },
-        {
-          "at": "0028-09-26T11:48:00",
-          "excerpt": "донёсся скрип тачки. Рабочий, толкавший её перед собой, выругался, когда колесо увязло в мокрой земле. Ивата снял камень с угла чертежа. — Гэнъити-сан, у меня есть свежие отметки высот по всей низине. Принесу их после обеда. Вам не придётся снимать поверхность",
-          "source": "archive/session-053-turns.jsonl",
-          "status": "source_candidate_only",
-          "turn": "s53.text.033"
         },
         {
           "at": "0028-09-26T11:50:00",
@@ -3038,6 +3031,13 @@
           "source": "archive/session-053-turns.jsonl",
           "status": "source_candidate_only",
           "turn": "s53.text.035"
+        },
+        {
+          "at": "0028-09-26T14:08:00",
+          "excerpt": "естидесяти тысяч осталось две тысячи восемьсот. Когда Шики снова вошёл в резиденцию, по коммуникатору доложил Ивата: — Нивелир и двух работников передал Исиде. Сопровождение с ним. Начинают с высотных отметок у старого входа. Шики вернул распорядителю остаток ",
+          "source": "archive/session-053-turns.jsonl",
+          "status": "source_candidate_only",
+          "turn": "s53.text.038"
         }
       ],
       "projections": [
@@ -3733,7 +3733,8 @@
     "glassmaker_ishida": {
       "aliases": [
         "glassmaker ishida",
-        "Исида Гэнъити (Стекольщик)"
+        "Исида Гэнъити (Стекольщик)",
+        "glassmaker_ishida"
       ],
       "facts": [],
       "id": "glassmaker_ishida",
@@ -3744,12 +3745,13 @@
       "projections": [
         {
           "role": "Бывший шиноби и горный инженер Ивы, руководитель разыскиваемого отряда",
-          "seen": "s53.text.035",
-          "state": "Забрал журнал для дальнейшего чтения в конторе Иваты, ушёл вместе с ним."
+          "seen": "s53.text.038",
+          "state": "Получил двух работников и нивелир, при установленном сопровождении начинает высотные обмеры у старого входа."
         }
       ],
       "sources": [
-        "recovery/cast/glassmaker_ishida.json"
+        "recovery/cast/glassmaker_ishida.json",
+        "s53.text.038"
       ]
     },
     "grass_roads_patrol_senior": {
@@ -5706,6 +5708,54 @@
         "s53.text.012"
       ]
     },
+    "inv_riku_adjustable_workbench_s53": {
+      "aliases": [
+        "inv riku adjustable workbench s53",
+        "Заказанный регулируемый верстак Рику"
+      ],
+      "facts": [],
+      "id": "inv_riku_adjustable_workbench_s53",
+      "kind": "item",
+      "label": "Заказанный регулируемый верстак Рику",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
+      ]
+    },
+    "inv_riku_common_materials_s53": {
+      "aliases": [
+        "inv riku common materials s53",
+        "Общие материалы парусной модели"
+      ],
+      "facts": [],
+      "id": "inv_riku_common_materials_s53",
+      "kind": "item",
+      "label": "Общие материалы парусной модели",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
+      ]
+    },
+    "inv_riku_composite_materials_s53": {
+      "aliases": [
+        "inv riku composite materials s53",
+        "Материалы композитного корпуса"
+      ],
+      "facts": [],
+      "id": "inv_riku_composite_materials_s53",
+      "kind": "item",
+      "label": "Материалы композитного корпуса",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
+      ]
+    },
     "inv_riku_sailboat_project_s52": {
       "aliases": [
         "inv riku sailboat project s52",
@@ -5726,6 +5776,54 @@
       ],
       "sources": [
         "s52.text.151"
+      ]
+    },
+    "inv_riku_wood_materials_s53": {
+      "aliases": [
+        "inv riku wood materials s53",
+        "Материалы деревянного корпуса"
+      ],
+      "facts": [],
+      "id": "inv_riku_wood_materials_s53",
+      "kind": "item",
+      "label": "Материалы деревянного корпуса",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
+      ]
+    },
+    "inv_riku_workshop_receipts_s53": {
+      "aliases": [
+        "inv riku workshop receipts s53",
+        "Квитанции мастерской Рику"
+      ],
+      "facts": [],
+      "id": "inv_riku_workshop_receipts_s53",
+      "kind": "item",
+      "label": "Квитанции мастерской Рику",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
+      ]
+    },
+    "inv_riku_workshop_tools_s53": {
+      "aliases": [
+        "inv riku workshop tools s53",
+        "Набор инструментов для мастерской Рику"
+      ],
+      "facts": [],
+      "id": "inv_riku_workshop_tools_s53",
+      "kind": "item",
+      "label": "Набор инструментов для мастерской Рику",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [],
+      "sources": [
+        "s53.text.038"
       ]
     },
     "inv_senkage_mantle": {
@@ -6141,12 +6239,13 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s53.text.035",
-          "state": "Получил подтверждение установки вешек у сухого выхода, попросил показать место после обеда. Забрал схему и ушёл вдоль набережной вместе с Исидой; дальнейшее обследование по договорённости."
+          "seen": "s53.text.038",
+          "state": "К 14:08 сообщил Шики по связи, что передал Исиде двух работников и нивелир, сопровождение сохранено. Начинают обмеры у старого входа."
         }
       ],
       "sources": [
-        "recovery/cast/iwata.json"
+        "recovery/cast/iwata.json",
+        "s53.text.038"
       ]
     },
     "izuhara_kasane": {
@@ -11382,7 +11481,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s53.text.037",
+          "seen": "s53.text.038",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "Узнал, что Шики искал насекомоядные растения потому, что они ему нравятся. Выразил личное желание однажды самостоятельно увидеть то, чего не видел Шики, и поделиться этим с ним; понимает, что при отключении общего сенсорного потока теряет зрение.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -18558,11 +18657,11 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s53.text.037",
         "s49.text.002",
         "s49.text.095",
         "s49.text.097",
-        "s53.text.036"
+        "s53.text.036",
+        "s53.text.037"
       ]
     },
     "place:372a1c7328fb3e6e": {
@@ -29312,6 +29411,7 @@
       "mentions": [],
       "projections": [],
       "sources": [
+        "s53.text.038",
         "s51.text.061"
       ]
     },
@@ -43287,7 +43387,7 @@
       ],
       "projections": [
         {
-          "seen": "s53.text.037",
+          "seen": "s53.text.038",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -45726,11 +45826,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "26.09 12:03 сухой выход III найден и отмечен вешками рабочими, существует заросшая тропинка. Ивата велел показать место после обеда; Ивата и Исида ушли от устья с планом и журналом. Совместное обследование и выделение инструмента после обеда и на завтра ещё предстоят. Архивный запрос пока не отправлен."
+          "state": "26.09 14:08 Ивата по связи подтвердил передачу двух работников и нивелира Исиде, сохранение сопровождения; начинают обмеры у старого входа. Итоги и архивный запрос пока неизвестны."
         }
       ],
       "sources": [
-        "s53.text.035"
+        "s53.text.038"
       ]
     },
     "thread:riku_workbench": {
@@ -45747,11 +45847,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "26.09.1305 12:24 Шики прочитал доставленную личную смету верфи (s53.text.037). Общий набор 32000 рё, деревянный корпус 8000 или композитный 11200, общие детали 3500; итоги 43500/46700. Верстак изготовят за три дня после заказа; бесплатные обрезки с верфи; Сакамото предлагает предварительно показать работу со смолой. Письмо, смет"
+          "state": "26.09 14:08 закупки полностью оплачены 57200 личных рё; регулируемый верстак (70–95 см, 11000) доставят и соберут 29.09; инструменты, дерево и общие материалы доставят домой до вечера 26.09; композитный комплект на верфи до занятия Сакамото. Доставка и сборка ещё не состоялись, Рику сохраняет выбор конструкции."
         }
       ],
       "sources": [
-        "s53.text.037"
+        "s53.text.038"
       ]
     },
     "tika": {
@@ -47641,5 +47741,5 @@
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5287
+  "source_turns_indexed": 5288
 }
