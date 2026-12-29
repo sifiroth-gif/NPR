@@ -2,6 +2,9 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.055: Окада Фуми (`npc/okada_fumi`), Кадзи Тосихару (`npc/kaji_toshiharu`), линия `fuchi_okada_housing`
+- s53.text.054: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), линия `fuchi_okada_housing`
+- s53.text.053: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), вещь `inv_okada_lease_s53`, вещь `inv_okada_rent_receipts_s53`, вещь `inv_okada_buns_s53`, линия `fuchi_okada_housing`
 - s53.text.052: Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), Нахар (бывший Суми) (`npc/nahar`), вещь `inv_okada_buns_s53`, вещь `inv_okada_rent_receipts_s53`, линия `fuchi_okada_housing`
 - s53.text.051: Сугияма Масато (`npc/fuchi_treasurer`), Нахар (бывший Суми) (`npc/nahar`), Окада Фуми (`npc/okada_fumi`), Окада Мио (`npc/okada_mio`), вещь `inv_sumi`, вещь `nahar_harness`, линия `fuchi_okada_housing`
 - s53.text.050: Сугияма Масато (`npc/fuchi_treasurer`), Служащий секретариата Футигакурэ (`npc/fuchi_secretary`), Кадзи Тосихару (`npc/kaji_toshiharu`), вещь `inv_kaji_land_file_s53`, вещь `inv_kaji_building_file_s53`, вещь `inv_kaji_utilities_act_s53`, линия `fuchi_okada_housing`
@@ -58,6 +61,3 @@
 - s52.text.154: Мугами Карин (`npc/karin`)
 - s52.text.153: Мугами Карин (`npc/karin`), Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), вещь `inv_senkage_mantle`
 - s52.text.152: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`)
-- s52.text.151: Мугами Рику (`npc/mugami_riku`), Мугами Карин (`npc/karin`), Мугами Юи (`npc/mugami_yui`), вещь `inv_riku_sailboat_project_s52`
-- s52.text.150: Мугами Рику (`npc/mugami_riku`), Мугами Юи (`npc/mugami_yui`), Мугами Карин (`npc/karin`)
-- s52.text.149: fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), вещь `inv_riku_sailboat_project_s52`

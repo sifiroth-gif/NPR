@@ -1,7 +1,7 @@
 {
   "conflicts": [],
   "contract": "Verified facts only from source-bound ledger; cards and source mentions remain projections/candidates.",
-  "cursor": "s53.text.052",
+  "cursor": "s53.text.055",
   "entities": {
     "akamaru": {
       "aliases": [
@@ -5775,11 +5775,12 @@
       "projections": [
         {
           "holder": "okada_mio",
-          "since": "s53.text.052"
+          "since": "s53.text.052",
+          "turn": "s53.text.053"
         }
       ],
       "sources": [
-        "s53.text.052"
+        "s53.text.053"
       ]
     },
     "inv_okada_fumi_petition_s53": {
@@ -5811,6 +5812,27 @@
         "s53.text.047"
       ]
     },
+    "inv_okada_lease_s53": {
+      "aliases": [
+        "inv okada lease s53",
+        "Договор найма комнаты №5 Окады Фуми"
+      ],
+      "facts": [],
+      "id": "inv_okada_lease_s53",
+      "kind": "item",
+      "label": "Договор найма комнаты №5 Окады Фуми",
+      "mention_count": 0,
+      "mentions": [],
+      "projections": [
+        {
+          "holder": "okada_fumi",
+          "since": "s53.text.053"
+        }
+      ],
+      "sources": [
+        "s53.text.053"
+      ]
+    },
     "inv_okada_rent_receipts_s53": {
       "aliases": [
         "inv okada rent receipts s53",
@@ -5825,11 +5847,12 @@
       "projections": [
         {
           "holder": "okada_fumi",
-          "since": "s53.text.052"
+          "since": "s53.text.052",
+          "turn": "s53.text.053"
         }
       ],
       "sources": [
-        "s53.text.052"
+        "s53.text.053"
       ]
     },
     "inv_pouches": {
@@ -7018,7 +7041,8 @@
     "kaji_toshiharu": {
       "aliases": [
         "kaji toshiharu",
-        "Кадзи Тосихару"
+        "Кадзи Тосихару",
+        "kaji_toshiharu"
       ],
       "facts": [],
       "id": "kaji_toshiharu",
@@ -7036,12 +7060,13 @@
       ],
       "projections": [
         {
-          "seen": "s53.text.050",
+          "seen": "s53.text.055",
           "state": "Вне сцены, место пребывания не установлено, о жалобе и визите Шики не уведомлён."
         }
       ],
       "sources": [
-        "recovery/cast/kaji_toshiharu.json"
+        "recovery/cast/kaji_toshiharu.json",
+        "s53.text.055"
       ]
     },
     "kakashi": {
@@ -11778,7 +11803,7 @@
       "projections": [
         {
           "role": "Самостоятельный дух оружия Шики; часть его души, обретшая собственную волю, связанная с физическим оружием.",
-          "seen": "s53.text.052",
+          "seen": "s53.text.055",
           "stance": "Доверие и сотрудничество с Шики при собственной воле; не хочет становиться мечом снова; готов учиться с Шики и Тикой.",
           "state": "На правом поясном подвесе, подключён к Шики; в разговор не вмешивается.",
           "voice": "Любознательный, молодой по опыту, прямой; обращается к Шики по внутреннему каналу. Собственные вопросы и желания, не человеческий ребёнок и не интерфейс.",
@@ -11793,8 +11818,7 @@
       ],
       "sources": [
         "recovery/cast/nahar.json",
-        "recovery/HOT.json",
-        "s53.text.052"
+        "recovery/HOT.json"
       ]
     },
     "nahar_harness": {
@@ -12308,24 +12332,23 @@
       ],
       "projections": [
         {
-          "seen": "s53.text.052",
-          "state": "Дома, разлила чай, предъявила Шики три квитанции и изложила обстоятельства повышения платы."
+          "seen": "s53.text.055",
+          "state": "Сообщила расположение лавки Кадзи по собственному опыту, спросила о намерении Шики посетить его."
         },
         {
-          "state": "Дома, разлила чай, предъявила Шики три квитанции и изложила обстоятельства повышения платы."
+          "state": "Сообщила расположение лавки Кадзи по собственному опыту, спросила о намерении Шики посетить его."
         }
       ],
       "sources": [
         "recovery/cast/okada_fumi.json",
         "recovery/HOT.json",
-        "s53.text.052"
+        "s53.text.055"
       ]
     },
     "okada_mio": {
       "aliases": [
         "okada mio",
-        "Окада Мио",
-        "okada_mio"
+        "Окада Мио"
       ],
       "facts": [],
       "id": "okada_mio",
@@ -12335,17 +12358,16 @@
       "mentions": [],
       "projections": [
         {
-          "seen": "s53.text.052",
-          "state": "Приняла четыре булочки от Шики, поблагодарила, разложила их и яблоко на блюдце; просила мать рассказать о школе."
+          "seen": "s53.text.055",
+          "state": "Замечание о том, что Кадзи всё равно получил деньги после отсрочки, вызвало резкий ответ матери; замолчала."
         },
         {
-          "state": "Приняла четыре булочки от Шики, поблагодарила, разложила их и яблоко на блюдце; просила мать рассказать о школе."
+          "state": "Замечание о том, что Кадзи всё равно получил деньги после отсрочки, вызвало резкий ответ матери; замолчала."
         }
       ],
       "sources": [
         "recovery/cast/okada_mio.json",
-        "recovery/HOT.json",
-        "s53.text.052"
+        "recovery/HOT.json"
       ]
     },
     "onoki": {
@@ -39763,7 +39785,10 @@
       "mentions": [],
       "projections": [],
       "sources": [
-        "s53.text.052"
+        "s53.text.055",
+        "s53.text.052",
+        "s53.text.053",
+        "s53.text.054"
       ]
     },
     "place:f845bacb49f0cc09": {
@@ -43799,7 +43824,7 @@
       ],
       "projections": [
         {
-          "seen": "s53.text.052",
+          "seen": "s53.text.055",
           "state": "Подвижен, ясен, без новых травм; испытывает тёплое чувство от воспоминания Итачи о Шисуи."
         },
         {
@@ -46280,11 +46305,11 @@
       "mentions": [],
       "projections": [
         {
-          "state": "26.09 18:40 Фуми предъявила три квитанции по 4200 рё за июль–сентябрь; сообщила, что Кадзи требует с октября 6500 (+2300, около 55%), ответ до 1.10, её августовский доход 12800. Коммунальные отдельно; договор и версия собственника не выяснены. Шики выслушал, решения нет."
+          "state": "26.09 18:51 Фуми назвала местоположение лавки Кадзи в Нижнем Сиране: от главного рынка к реке по улице торговцев посудой справа, вывеска три красных ковша. Домашний адрес неизвестен. Кадзи обещал приехать 29.09 вечером. Шики пока не назначил встречу и не принял решение."
         }
       ],
       "sources": [
-        "s53.text.052"
+        "s53.text.055"
       ]
     },
     "thread:riku_workbench": {
@@ -48300,19 +48325,26 @@
     },
     {
       "from": "inv_okada_buns_s53",
-      "source": "s53.text.052",
+      "source": "s53.text.053",
       "status": "projected",
       "to": "okada_mio",
       "type": "held_by"
     },
     {
       "from": "inv_okada_rent_receipts_s53",
-      "source": "s53.text.052",
+      "source": "s53.text.053",
+      "status": "projected",
+      "to": "okada_fumi",
+      "type": "held_by"
+    },
+    {
+      "from": "inv_okada_lease_s53",
+      "source": "s53.text.053",
       "status": "projected",
       "to": "okada_fumi",
       "type": "held_by"
     }
   ],
   "schema": "npr-general-memory/1",
-  "source_turns_indexed": 5302
+  "source_turns_indexed": 5305
 }

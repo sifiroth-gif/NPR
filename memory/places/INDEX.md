@@ -189,6 +189,7 @@
 - Ад, раскалённая равнина Ямамото · `places/ad-raskalennaya-ravnina-yamamoto` · 5 ход(ов), s31–s31
 - Амэгакурэ, резиденция Конан · `places/amegakure-rezidentsiya-konan` · 5 ход(ов), s52–s52
 - Футигакурэ, старый коллектор · `places/futigakure-staryy-kollektor` · 5 ход(ов), s53–s53
+- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 5 ход(ов), s53–s53
 - Футигакурэ, учебная площадка · `places/futigakure-uchebnaya-ploshchadka` · 5 ход(ов), s52–s52
 - Горное кладбище, подземная верхняя галерея · `places/gornoe-kladbishche-podzemnaya-verkhnyaya-galereya` · 5 ход(ов), s26–s26
 - Горное кладбище, северные предгорья · `places/gornoe-kladbishche-severnye-predgorya` · 5 ход(ов), s28–s28
@@ -313,7 +314,6 @@
 - Футигакурэ, мост · `places/futigakure-most` · 2 ход(ов), s47–s47
 - Футигакурэ, охраняемое место содержания пятерых · `places/futigakure-okhranyaemoe-mesto-soderzhaniya-pyaterykh` · 2 ход(ов), s48–s48
 - Футигакурэ, старый коллектор у речного причала · `places/futigakure-staryy-kollektor-u-rechnogo-prichala` · 2 ход(ов), s53–s53
-- Футигакурэ, старый пристанный квартал · `places/futigakure-staryy-pristannyy-kvartal` · 2 ход(ов), s53–s53
 - Футигакурэ, столовая на набережной · `places/futigakure-stolovaya-na-naberezhnoy` · 2 ход(ов), s48–s49
 - Футигакурэ, у подножия холма · `places/futigakure-u-podnozhiya-kholma` · 2 ход(ов), s44–s44
 - Футигакурэ, водоприёмник III · `places/futigakure-vodopriemnik-iii` · 2 ход(ов), s53–s53
