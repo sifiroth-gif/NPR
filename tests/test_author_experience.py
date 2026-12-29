@@ -8,15 +8,43 @@ from rpg_engine import author_experience as ae
 
 class AuthorExperienceTests(unittest.TestCase):
     def setUp(self):
-        self.data = ae.load()
-        self.id = "nahar.perception"
+        # The author's real interests and current links are allowed to change.
+        # Test the persistence contract against synthetic notes, not the
+        # author's evolving self-description.
+        self.id = "example.first"
+        source = {"commit": "a" * 40, "path": "archive/example.md", "blob": "b" * 40}
+        def revision(meaning, related):
+            return {"date": "2026-12-29", "status": "working",
+                    "meaning": meaning, "limits": "Example only",
+                    "sources": [], "related": related}
+        def note(ident, revisions):
+            return {"id": ident, "title": ident, "observation": "Example observation",
+                    "sources": [dict(source)], "revisions": revisions}
+        self.data = {"schema": ae.SCHEMA, "notes": [
+            note(self.id, [revision("Earlier meaning", []),
+                           revision("Present meaning", ["example.second"])]),
+            note("example.second", [revision("Related meaning", [])]),
+        ]}
+
+    def test_real_memory_is_valid(self):
+        data = ae.load()
+        self.assertEqual(ae.validate(data), data)
 
     def test_seed_and_recall(self):
         result = ae.recall(self.data, self.id)
-        self.assertGreaterEqual(len(result["note"]["revisions"]), 2)
+        self.assertEqual(len(result["note"]["revisions"]), 2)
         self.assertEqual(result["note"]["id"], self.id)
-        self.assertIn("ordinary.independent_life", [n["id"] for n in result["related"]])
+        self.assertIn("example.second", [n["id"] for n in result["related"]])
         self.assertEqual(len(ae.index(self.data)), len(self.data["notes"]))
+
+    def test_links_can_change_without_erasing_earlier_meaning(self):
+        original = ae.recall(self.data, self.id)["note"]
+        revision = dict(original["revisions"][-1], related=[])
+        updated = ae.append_revision(self.data, self.id, revision)
+        result = ae.recall(updated, self.id)
+        self.assertEqual(result["related"], [])
+        self.assertEqual(result["note"]["revisions"][:-1], original["revisions"])
+        self.assertEqual(result["note"]["revisions"][-1]["related"], [])
 
     def test_new_meaning_keeps_old_observation_and_history(self):
         original = copy.deepcopy(self.data)
