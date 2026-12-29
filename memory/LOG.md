@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.080: Мугами Юи (`npc/mugami_yui`)
 - s53.text.079: Мугами Юи (`npc/mugami_yui`)
 - s53.text.078: Мугами Юи (`npc/mugami_yui`)
 - s53.text.077: Мугами Юи (`npc/mugami_yui`)
@@ -60,4 +61,3 @@
 - s53.text.023: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
 - s53.text.022: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), вещь `collector_plan_1290`, линия `drainage_old_collector`
 - s53.text.021: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), линия `drainage_old_collector`
-- s53.text.020: Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), Нахар (бывший Суми) (`npc/nahar`), вещь `collector_log_1291`, линия `drainage_old_collector`
