@@ -2,6 +2,7 @@
 
 Какие страницы изменил каждый ход. Полные изменения — `archive/deltas/`.
 
+- s53.text.094: Мугами Карин (`npc/karin`)
 - s53.text.093: Мугами Карин (`npc/karin`), линия `rejuvenation_temporal_research`
 - s53.text.092: Мугами Карин (`npc/karin`), линия `rejuvenation_temporal_research`
 - s53.text.091: Мугами Карин (`npc/karin`)
@@ -60,4 +61,3 @@
 - s53.text.038: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), вещь `inv_riku_adjustable_workbench_s53`, вещь `inv_riku_workshop_tools_s53`, вещь `inv_riku_wood_materials_s53`, вещь `inv_riku_composite_materials_s53`, вещь `inv_riku_common_materials_s53`, вещь `inv_riku_workshop_receipts_s53`, линия `riku_workbench`, линия `drainage_old_collector`
 - s53.text.037: линия `riku_workbench`
 - s53.text.035: iwata (`npc/iwata`), Исида Гэнъити (Стекольщик) (`npc/glassmaker_ishida`), fuchi_shipyard_chief (`npc/fuchi_shipyard_chief`), линия `drainage_old_collector`
-- s53.text.034: Нахар (бывший Суми) (`npc/nahar`)
